@@ -1,0 +1,316 @@
+[
+  {
+    "id": "rp-001",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Escalating Post-Op Changes to a Busy Surgeon",
+    "description": "Practice crisp, calm escalation when a fictional post-op patient's drain output rises and blood pressure trends down.",
+    "partner": "Dr. Brandt (Stationsarzt)",
+    "start": "n1",
+    "nodes": {
+      "n1": {
+        "partner_de": "Dr. Brandt, ich bin gerade auf dem Sprung in die Ambulanz — was gibt es?",
+        "partner_en": "Dr. Brandt, I'm just about to head to the outpatient clinic — what's up?",
+        "choices": [
+          {
+            "de": "Herr Doktor, kommen Sie bitte sofort! Mit Herrn Baumann stimmt etwas gar nicht, ich habe Angst.",
+            "quality": "weak",
+            "feedback": "Too vague and emotional. A busy surgeon immediately needs the room, patient name, and objective observations to judge urgency.",
+            "next": "n2_vague"
+          },
+          {
+            "de": "Entschuldigung für die Störung, hätten Sie später vielleicht irgendwann Zeit für Zimmer 8?",
+            "quality": "weak",
+            "feedback": "Too hesitant for a clinical deterioration. Softening urgency too much risks delayed medical review.",
+            "next": "n2_soft"
+          },
+          {
+            "de": "Herr Doktor, kurz zu Herrn Baumann in Zimmer 8, erster postoperativer Tag: Sein Zustand verschlechtert sich — der Blutdruck fällt ab und die Drainage fördert plötzlich deutlich mehr frisch blutig.",
+            "quality": "strong",
+            "feedback": "Excellent ISBAR opening: concise, objective, high signal, appropriate urgency.",
+            "next": "n2_strong"
+          }
+        ]
+      },
+      "n2_vague": {
+        "partner_de": "Moment — welcher Patient, welches Zimmer und was genau messen Sie gerade?",
+        "partner_en": "Hold on — which patient, which room, and what exactly are you measuring right now?",
+        "choices": [
+          {
+            "de": "Entschuldigung — Herr Baumann, Zimmer 8, 1. Post-OP-Tag. Blutdruck ist gefallen, Puls steigt, er ist kaltschweißig und die Redon fördert frisch blutig.",
+            "quality": "strong",
+            "feedback": "Good recovery! You self-corrected calmly and gave concrete clinical parameters.",
+            "next": "n3"
+          },
+          {
+            "de": "Er sieht einfach schlecht aus und hat Schmerzen, schauen Sie lieber selbst.",
+            "quality": "weak",
+            "feedback": "Still lacks measurable data (vitals, drain change). Objective details make your escalation credible.",
+            "next": "n3"
+          }
+        ]
+      },
+      "n2_soft": {
+        "partner_de": "Später wird es eng — ist es denn akut oder kann es bis zur Nachmittagsvisite warten?",
+        "partner_en": "Later will be tight — is it acute or can it wait until the afternoon round?",
+        "choices": [
+          {
+            "de": "Es ist akut: Der Blutdruck ist deutlich abgefallen und die Fördermenge der Drainage hat stark zugenommen. Ich halte eine zeitnahe ärztliche Kontrolle für wichtig.",
+            "quality": "strong",
+            "feedback": "Strong course correction — clear, calm, and appropriately assertive.",
+            "next": "n3"
+          },
+          {
+            "de": "Vielleicht kann es noch warten, ich weiß nicht genau.",
+            "quality": "weak",
+            "feedback": "Never downplay red flags out of politeness. State your observations and ask clearly for timely review.",
+            "next": "n3"
+          }
+        ]
+      },
+      "n2_strong": {
+        "partner_de": "Danke für die klare Meldung. Wie ist er aktuell ansprechbar, und liegt ein sicherer venöser Zugang?",
+        "partner_en": "Thanks for the clear report. How responsive is he right now, and is there a secure IV line?",
+        "choices": [
+          {
+            "de": "Er ist wach und ansprechbar, wirkt aber zunehmend unruhig. Der Zugang liegt und ist durchgängig. Könnten Sie bitte zeitnah vorbeikommen?",
+            "quality": "strong",
+            "feedback": "Precise C1 clinical language ('ansprechbar', 'durchgängig', 'zeitnah').",
+            "next": "n3"
+          },
+          {
+            "de": "Ja, er redet noch und die Nadel ist drin. Kommen Sie?",
+            "quality": "okay",
+            "feedback": "Understandable and gets the message across, though 'ansprechbar' and 'durchgängiger Zugang' sound much more professional.",
+            "next": "n3"
+          }
+        ]
+      },
+      "n3": {
+        "partner_de": "Alles klar, ich komme direkt auf Station. Überwachen Sie bitte engmaschig weiter.",
+        "partner_en": "Alright, I'm coming straight to the ward. Please continue close monitoring.",
+        "end": true,
+        "debrief": "Key takeaway: In acute surgical escalations, lead with Patient + Room + Trend ('verschlechtert sich') + Concrete Data (vitals, drain output, alertness), then state your clear request ('Könnten Sie bitte zeitnah vorbeikommen?')."
+      }
+    }
+  },
+  {
+    "id": "rp-002",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Clarifying an Ambiguous Verbal Order",
+    "description": "A doctor walks past and gives a quick verbal change that doesn't match the written chart. Clarify professionally without creating friction.",
+    "partner": "Dr. Yilmaz (Chirurgin)",
+    "start": "n1",
+    "nodes": {
+      "n1": {
+        "partner_de": "Ach, Frau Becker in Zimmer 2 kann heute übrigens schon ganz normal essen und aufstehen. Ich muss schnell in den OP!",
+        "partner_en": "Oh, by the way, Ms. Becker in Room 2 can already eat normally and get up today. I have to rush to the OR!",
+        "choices": [
+          {
+            "de": "Stopp! Das stimmt aber nicht, in der Kurve steht nüchtern!",
+            "quality": "weak",
+            "feedback": "Saying 'Das stimmt nicht' sounds confrontational. Keep the focus on safety and chart alignment.",
+            "next": "n2_direct"
+          },
+          {
+            "de": "Okay, mache ich!",
+            "quality": "weak",
+            "feedback": "Risky: acting on a hurried verbal order that contradicts the written chart without verifying can compromise patient safety.",
+            "next": "n2_passive"
+          },
+          {
+            "de": "Frau Doktor, ich frage sicherheitshalber ganz kurz nach: In der Kurve steht für Frau Becker noch eine geplante Kontrolluntersuchung nüchtern — wurde die abgesagt?",
+            "quality": "strong",
+            "feedback": "Spot on! 'Sicherheitshalber nachfragen' frames the check as professionalism, not criticism.",
+            "next": "n2_strong"
+          }
+        ]
+      },
+      "n2_direct": {
+        "partner_de": "Oh, Moment — stimmt, da war ja noch die Kontrolle geplant. Gut, dass Sie nachhaken.",
+        "partner_en": "Oh, wait — right, that check was still planned. Good that you follow up.",
+        "choices": [
+          {
+            "de": "Kein Problem — lassen wir sie also nüchtern, bis Sie es nach dem OP kurz schriftlich aktualisieren?",
+            "quality": "strong",
+            "feedback": "Smooth recovery: constructive, collaborative, and gets written confirmation.",
+            "next": "n3"
+          }
+        ]
+      },
+      "n2_passive": {
+        "partner_de": "(Fünf Minuten später fällt dir in der Kurve auf, dass eine Untersuchung nüchtern angesetzt ist.) Du rufst im OP-Vorraum an.",
+        "partner_en": "(Five minutes later you notice in the chart that a fasting exam is scheduled.) You call the OR holding area.",
+        "choices": [
+          {
+            "de": "Entschuldigen Sie die kurze Rückfrage zu Frau Becker: Sie steht für eine Untersuchung noch nüchtern im Plan — soll sie vorerst nüchtern bleiben?",
+            "quality": "strong",
+            "feedback": "Good catch before acting! Always verify discrepancies before carrying out an order.",
+            "next": "n3"
+          }
+        ]
+      },
+      "n2_strong": {
+        "partner_de": "Oh, super, dass Sie das direkt abgleichen! Ich habe sie gerade mit Zimmer 4 verwechselt. Frau Becker bleibt bitte noch nüchtern.",
+        "partner_en": "Oh, great that you checked that right away! I just mixed her up with Room 4. Ms. Becker should please stay fasting.",
+        "choices": [
+          {
+            "de": "Alles klar, Frau Becker bleibt nüchtern — und für Zimmer 4 hinterlegen Sie die Freigabe dann nach dem OP kurz in der Kurve, richtig?",
+            "quality": "strong",
+            "feedback": "Textbook closed-loop communication: you confirmed both patients and requested written chart documentation.",
+            "next": "n3"
+          },
+          {
+            "de": "Okay, gut zu wissen.",
+            "quality": "okay",
+            "feedback": "Polite, though repeating back the final decision ('Frau Becker bleibt nüchtern') adds an extra safety layer.",
+            "next": "n3"
+          }
+        ]
+      },
+      "n3": {
+        "partner_de": "Genau so machen wir es. Vielen Dank für Ihre Aufmerksamkeit!",
+        "partner_en": "That's exactly how we'll do it. Thank you for your attentiveness!",
+        "end": true,
+        "debrief": "Key takeaway: 'Ich frage sicherheitshalber kurz nach' + citing the chart neutrally + closed-loop repeat-back protects patients and builds trust with doctors."
+      }
+    }
+  },
+  {
+    "id": "rp-003",
+    "domain": "work",
+    "cefr": "B2",
+    "title": "Negotiating a Weekend Shift Swap with a Hesitant Colleague",
+    "description": "You need Sunday off for an important personal reason. Your colleague is hesitant because he already worked last weekend.",
+    "partner": "Tobias (Kollege)",
+    "start": "n1",
+    "nodes": {
+      "n1": {
+        "partner_de": "Puh, diesen Sonntag übernehmen? Ich hatte eigentlich gerade letztes Wochenende Dienst und wollte mal frei haben.",
+        "partner_en": "Phew, take over this Sunday? I actually just worked last weekend and wanted some time off.",
+        "choices": [
+          {
+            "de": "Bitte, du musst mir helfen, ich habe sonst gar niemanden!",
+            "quality": "weak",
+            "feedback": "Puts unfair pressure on a colleague and can create resentment.",
+            "next": "n2_pushy"
+          },
+          {
+            "de": "Das verstehe ich total — zwei Wochenenden hintereinander sind anstrengend. Als Ausgleich könnte ich dein nächstes geplantes Sonntagswochenende komplett übernehmen.",
+            "quality": "strong",
+            "feedback": "Empathy first + concrete fair reciprocal offer. Much higher chance of agreement.",
+            "next": "n2_fair"
+          },
+          {
+            "de": "Achso, egal dann, vergiss es einfach.",
+            "quality": "okay",
+            "feedback": "Respects boundaries, but gives up before exploring a mutually fair trade.",
+            "next": "n3_no"
+          }
+        ]
+      },
+      "n2_pushy": {
+        "partner_de": "Naja, ich bin halt auch echt platt gerade. Was würdest du denn im Gegenzug übernehmen?",
+        "partner_en": "Well, I'm really exhausted too right now. What would you take over in return?",
+        "choices": [
+          {
+            "de": "Tut mir leid, ich wollte dich nicht unter Druck setzen. Ich übernehme dafür gerne deinen nächsten Sonntagsdienst oder zwei Spätdienste, wie es dir am besten passt.",
+            "quality": "strong",
+            "feedback": "Great repair! Acknowledging pressure and offering flexibility rebuilds goodwill.",
+            "next": "n3_yes"
+          }
+        ]
+      },
+      "n2_fair": {
+        "partner_de": "Hm, wenn du tatsächlich meinen Sonntag in zwei Wochen übernimmst, hätte ich da ein langes Wochenende. Klingt eigentlich gar nicht schlecht!",
+        "partner_en": "Hmm, if you actually take my Sunday in two weeks, I'd have a long weekend then. Actually doesn't sound bad at all!",
+        "choices": [
+          {
+            "de": "Abgemacht! Ich kläre das mit der Stationsleitung ab und schicke dir gleich eine kurze Bestätigung.",
+            "quality": "strong",
+            "feedback": "Clear, reliable follow-through ('Abgemacht!' + formal approval with Stationsleitung).",
+            "next": "n3_yes"
+          }
+        ]
+      },
+      "n3_yes": {
+        "partner_de": "Super, dann machen wir das so!",
+        "partner_en": "Great, let's do it like that!",
+        "end": true,
+        "debrief": "Key takeaway: Successful shift swaps in German teams pair understanding ('Ich verstehe total, dass …') with a concrete reciprocal benefit ('Als Ausgleich übernehme ich …')."
+      },
+      "n3_no": {
+        "partner_de": "Tut mir leid, aber frag vielleicht mal Sarah — sie wollte diesen Monat noch Stunden sammeln.",
+        "partner_en": "Sorry, maybe ask Sarah though — she still wanted to collect hours this month.",
+        "end": true,
+        "debrief": "Key takeaway: Staying friendly even after a 'no' often earns you a helpful referral to another colleague."
+      }
+    }
+  },
+  {
+    "id": "rp-004",
+    "domain": "everyday",
+    "cefr": "B2",
+    "title": "Calling the Landlord About a Broken Heater",
+    "description": "Handle a slightly dismissive landlord politely, firmly, and accurately in German.",
+    "partner": "Herr Krüger (Vermieter)",
+    "start": "n1",
+    "nodes": {
+      "n1": {
+        "partner_de": "Krüger hier. Die Heizung geht nicht? Haben Sie das Thermostat überhaupt richtig aufgedreht?",
+        "partner_en": "Krüger speaking. The heater doesn't work? Did you even turn the thermostat up properly?",
+        "choices": [
+          {
+            "de": "Ja klar! Warum glauben Sie mir nicht?",
+            "quality": "weak",
+            "feedback": "Escalates emotionally instead of staying factual.",
+            "next": "n2_tense"
+          },
+          {
+            "de": "Ja, das Thermostat steht auf Stufe 5 und ich habe den Heizkörper bereits entlüftet — er bleibt trotzdem komplett kalt. Ich möchte das offiziell als Mangel melden.",
+            "quality": "strong",
+            "feedback": "Calm, factual, and uses the exact tenancy term ('als Mangel melden'), which prompts prompt action.",
+            "next": "n2_calm"
+          }
+        ]
+      },
+      "n2_tense": {
+        "partner_de": "Bleiben Sie mal ruhig, ich frage ja nur, weil es oft daran liegt.",
+        "partner_en": "Stay calm, I'm only asking because that's often the cause.",
+        "choices": [
+          {
+            "de": "Verstehe ich — ich habe beides schon geprüft und auch entlüftet, aber es tut sich leider nichts. Wann könnte ein Techniker vorbeikommen?",
+            "quality": "strong",
+            "feedback": "De-escalated smoothly and steered right back to the solution.",
+            "next": "n2_calm"
+          }
+        ]
+      },
+      "n2_calm": {
+        "partner_de": "Okay, dann rufe ich heute noch den Heizungsbauer an. Sind Sie morgen Vormittag zu Hause?",
+        "partner_en": "Okay, then I'll call the heating technician today. Are you home tomorrow morning?",
+        "choices": [
+          {
+            "de": "Morgen Vormittag habe ich Frühdienst im Krankenhaus, aber ab 15 Uhr bin ich erreichbar — oder übermorgen bis 12 Uhr. Ich schicke Ihnen das auch kurz per E-Mail.",
+            "quality": "strong",
+            "feedback": "Clear scheduling around shift work + smart written follow-up.",
+            "next": "n3"
+          },
+          {
+            "de": "Nein, ich arbeite. Keine Ahnung wann.",
+            "quality": "weak",
+            "feedback": "Always offer two concrete alternative time windows so the repair isn't delayed.",
+            "next": "n3"
+          }
+        ]
+      },
+      "n3": {
+        "partner_de": "Alles klar, ich gebe Ihre Zeiten so an die Firma weiter. Schönen Tag noch!",
+        "partner_en": "Alright, I'll pass your times on to the company like that. Have a nice day!",
+        "end": true,
+        "debrief": "Key takeaway: Stay factual ('entlüftet', 'als Mangel melden'), offer two shift-compatible time slots, and follow up briefly in writing."
+      }
+    }
+  }
+]

@@ -1,0 +1,750 @@
+[
+  {
+    "id": "wk-001",
+    "type": "verb",
+    "de": "einspringen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shifts & Dienstplan",
+    "meaning_en": "to step in / cover a shift for an absent colleague",
+    "meaning_my": "လူစားဝင်ပေးသည် / အစားထိုး ဂျူတီဆင်းပေးသည်",
+    "example_de": "Weil eine Kollegin erkrankt ist, bin ich gestern kurzfristig für den Spätdienst eingesprungen.",
+    "example_en": "Because a colleague fell ill, I stepped in at short notice for the late shift yesterday.",
+    "example_my": "လုပ်ဖော်ကိုင်ဖက်တစ်ယောက် နေမကောင်းဖြစ်သွားလို့ မနေ့က ညနေပိုင်းဂျူတီကို ရုတ်တရက် အစားဝင်ပေးလိုက်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "für jemanden (Akk) einspringen",
+        "note": "To cover for a specific colleague."
+      },
+      {
+        "phrase": "kurzfristig einspringen",
+        "note": "Very common in hospital nursing rosters."
+      }
+    ],
+    "register": "neutral",
+    "notes": "One of the highest-frequency verbs on any German hospital ward.",
+    "common_mistake": "Using 'haben' in Perfekt — 'einspringen' takes 'sein' ('Ich bin eingesprungen').",
+    "reviewed": true,
+    "source_note": "Standard German workplace usage.",
+    "praeteritum": "sprang ein",
+    "partizip2": "eingesprungen",
+    "auxiliary": "sein",
+    "separable": true,
+    "reflexive": false,
+    "valency": "für jemanden (Akk) einspringen"
+  },
+  {
+    "id": "wk-002",
+    "type": "phrase",
+    "de": "den Dienst tauschen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shifts & Dienstplan",
+    "meaning_en": "to swap a shift",
+    "meaning_my": "ဂျူတီလဲသည်",
+    "example_de": "Wäre es für dich möglich, am kommenden Freitag den Frühdienst mit mir zu tauschen?",
+    "example_en": "Would it be possible for you to swap the early shift with me next Friday?",
+    "example_my": "လာမယ့်သောကြာနေ့ မနက်ပိုင်းဂျူတီကို ကျွန်မနဲ့ လဲပေးလို့ အဆင်ပြေမလား။",
+    "collocations": [
+      {
+        "phrase": "einen Dienst mit jemandem tauschen",
+        "note": "Direct swap between two nurses."
+      },
+      {
+        "phrase": "den Diensttausch bei der Stationsleitung eintragen lassen",
+        "note": "Having the ward manager approve/log the swap."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Always clarify Früh-, Spät-, or Nachtdienst and whether it complies with Ruhezeit (rest period rules).",
+    "common_mistake": "Using 'wechseln' ('Dienst wechseln' sounds like switching jobs/roles; use 'tauschen' for swapping shifts).",
+    "reviewed": true,
+    "source_note": "Standard German hospital nursing usage.",
+    "function": "Requesting a shift swap politely",
+    "alternatives": [
+      "Könntest du meinen Dienst am Freitag übernehmen?",
+      "Hättest du Interesse an einem Diensttausch?"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Du",
+        "de": "Sag mal, könntest du am Samstag eventuell den Frühdienst mit mir tauschen? Ich übernehme dafür deinen Spätdienst.",
+        "en": "Hey, could you possibly swap Saturday's early shift with me? I'll take your late shift in return."
+      },
+      {
+        "speaker": "Kollege",
+        "de": "Lass mich kurz im Dienstplan schauen — ja, das müsste passen.",
+        "en": "Let me check the roster quickly — yes, that should work."
+      }
+    ]
+  },
+  {
+    "id": "wk-003",
+    "type": "noun",
+    "de": "Dienstplan",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shifts & Dienstplan",
+    "meaning_en": "duty roster, shift schedule",
+    "meaning_my": "ဂျူတီဇယား",
+    "example_de": "Der Dienstplan für nächsten Monat hängt seit gestern im Dienstzimmer aus.",
+    "example_en": "The duty roster for next month has been posted in the nursing station since yesterday.",
+    "example_my": "နောက်လအတွက် ဂျူတီဇယားကို မနေ့ကတည်းက နာ့စ်အခန်းမှာ ကပ်ထားပြီ။",
+    "collocations": [
+      {
+        "phrase": "einen Wunsch in den Dienstplan eintragen",
+        "note": "To enter a shift preference (Wunschdienstplan)."
+      },
+      {
+        "phrase": "den Dienstplan umstellen / anpassen",
+        "note": "To adjust the roster due to absences."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Notice 'Dienstzimmer' (nursing station / staff office) — standard German hospital term.",
+    "common_mistake": "Calling it 'Zeitplan' (schedule for a project/trip) instead of 'Dienstplan'.",
+    "reviewed": true,
+    "source_note": "Standard German hospital terminology.",
+    "article": "der",
+    "plural": "Dienstpläne"
+  },
+  {
+    "id": "wk-004",
+    "type": "phrase",
+    "de": "Überstunden abbauen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shifts & Urlaub",
+    "meaning_en": "to take time off in lieu / reduce accumulated overtime hours",
+    "meaning_my": "အချိန်ပိုနာရီများကို ခွင့်ရက်အဖြစ် ပြန်နုတ်ယူသည်",
+    "example_de": "Im November möchte ich gerne ein paar Tage frei nehmen, um meine Überstunden abzubauen.",
+    "example_en": "In November I would like to take a few days off to reduce my overtime hours.",
+    "example_my": "နိုဝင်ဘာလထဲမှာ စုထားတဲ့အချိန်ပိုနာရီတွေ ပြန်နုတ်ယူဖို့ ရက်အနည်းငယ် နားချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Überstunden aufbauen / ansammeln",
+        "note": "To accumulate overtime."
+      },
+      {
+        "phrase": "Überstunden abbauen / abfeiern",
+        "note": "'abbauen' is neutral/formal; 'abfeiern' is informal spoken."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very useful when negotiating with Stationsleitung about Freizeitausgleich (time off in lieu).",
+    "common_mistake": "Saying 'Überstunden reduzieren' — idiomatic German always uses 'abbauen'.",
+    "reviewed": true,
+    "source_note": "Standard German workplace usage.",
+    "function": "Requesting time off in lieu of overtime",
+    "alternatives": [
+      "Ich würde gerne Freizeitausgleich nehmen.",
+      "Kann ich nächste Woche Überstunden abfeiern?"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Du",
+        "de": "Ich habe aktuell über 40 Überstunden. Wäre es möglich, nächste Woche zwei Tage abzubauen?",
+        "en": "I currently have over 40 overtime hours. Would it be possible to take two days off next week?"
+      },
+      {
+        "speaker": "Stationsleitung",
+        "de": "Wenn die Besetzung am Donnerstag stabil bleibt, plane ich dich gerne frei ein.",
+        "en": "If staffing remains stable on Thursday, I'll gladly schedule you off."
+      }
+    ]
+  },
+  {
+    "id": "wk-005",
+    "type": "verb",
+    "de": "sich krankmelden",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Calling in Sick",
+    "meaning_en": "to call in sick",
+    "meaning_my": "နေမကောင်း၍ အလုပ်မတက်နိုင်ကြောင်း အကြောင်းကြားသည်",
+    "example_de": "Es tut mir leid, aber ich muss mich heute wegen Fieber krankmelden.",
+    "example_en": "I am sorry, but I have to call in sick today because of a fever.",
+    "example_my": "အားနာပါတယ်၊ ဒီနေ့ ဖျားနေလို့ အလုပ်မတက်နိုင်ကြောင်း အကြောင်းကြားရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "sich frühzeitig krankmelden",
+        "note": "To call in sick as early as possible before shift start."
+      },
+      {
+        "phrase": "sich wieder gesundmelden",
+        "note": "To report back fit for duty."
+      },
+      {
+        "phrase": "die Krankmeldung / eAU (elektronische Arbeitsunfähigkeitsbescheinigung)",
+        "note": "Electronic sick note sent from doctor to Krankenkasse."
+      }
+    ],
+    "register": "neutral",
+    "notes": "In Germany you do NOT have to tell your employer your diagnosis — only that you are arbeitsunfähig and for how long.",
+    "common_mistake": "Giving excessive medical details when calling in sick, or saying 'Ich bin krank melden' (missing reflexive 'mich').",
+    "reviewed": true,
+    "source_note": "Standard German employment practice (eAU system).",
+    "praeteritum": "meldete sich krank",
+    "partizip2": "sich krankgemeldet",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": true,
+    "valency": "sich bei jemandem (Dat) krankmelden"
+  },
+  {
+    "id": "wk-006",
+    "type": "verb",
+    "de": "besprechen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Team Meetings",
+    "meaning_en": "to discuss thoroughly (with a concrete goal)",
+    "meaning_my": "အသေးစိတ် ဆွေးနွေးတိုင်ပင်သည်",
+    "example_de": "Können wir nach der Visite kurz das weitere Vorgehen gemeinsam besprechen?",
+    "example_en": "Can we briefly discuss the next steps together after the ward round?",
+    "example_my": "ဆရာဝန်လှည့်ကြည့်ပြီးရင် ဆက်လုပ်ရမယ့်အစီအစဉ်ကို ခဏလောက် အတူဆွေးနွေးလို့ ရမလား။",
+    "collocations": [
+      {
+        "phrase": "etwas mit jemandem besprechen",
+        "note": "Neutral baseline: discuss a matter with someone."
+      },
+      {
+        "phrase": "das weitere Vorgehen besprechen",
+        "note": "Action-focused: decide the next clinical/team steps."
+      },
+      {
+        "phrase": "einen Fall gemeinsam besprechen",
+        "note": "Collaborative review of a patient case or incident."
+      }
+    ],
+    "register": "neutral",
+    "notes": "More structured than 'reden über'. Notice it takes a direct accusative object without 'über'!",
+    "common_mistake": "Saying 'Wir besprechen über den Patienten' (WRONG!). Never use 'über' with 'besprechen' — say 'Wir besprechen den Fall'.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "besprach",
+    "partizip2": "besprochen",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) mit jemandem (Dat) besprechen"
+  },
+  {
+    "id": "wk-007",
+    "type": "phrase",
+    "de": "Bedenken äußern",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Politely Disagreeing",
+    "meaning_en": "to voice concerns / express reservations",
+    "meaning_my": "စိုးရိမ်ပူပန်မှု / သံသယရှိချက်ကို ယဉ်ကျေးစွာ ထုတ်ဖော်ပြောဆိုသည်",
+    "example_de": "Ich möchte diesbezüglich Bedenken äußern, da die Besetzung im Spätdienst sehr knapp ist.",
+    "example_en": "I would like to voice concerns regarding this, as staffing on the late shift is very tight.",
+    "example_my": "ညနေပိုင်းဂျူတီမှာ ဝန်ထမ်းအင်အား အရမ်းနည်းနေတာကြောင့် ဒီကိစ္စနဲ့ပတ်သက်ပြီး စိုးရိမ်ချက်တစ်ခု တင်ပြချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Bedenken haben / äußern",
+        "note": "Calm, professional way to push back without escalating conflict."
+      },
+      {
+        "phrase": "berechtigte Bedenken ernst nehmen",
+        "note": "To take justified concerns seriously."
+      }
+    ],
+    "register": "formal",
+    "notes": "'Bedenken' is always plural in this expression ('Ich habe Bedenken'). Essential for safe clinical escalation.",
+    "common_mistake": "Using 'Ich habe eine Bedenke' (singular does not exist).",
+    "reviewed": true,
+    "source_note": "Standard professional German.",
+    "function": "Escalating a safety or workload concern professionally",
+    "alternatives": [
+      "Ich sehe das etwas kritisch, weil …",
+      "Ich mache mir Sorgen, dass …"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Du",
+        "de": "Ich habe ehrlich gesagt Bedenken, ob wir Zimmer 12 heute schon ohne Unterstützung mobilisieren können.",
+        "en": "Honestly I have concerns whether we can mobilise Room 12 without assistance today."
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Guter Punkt — dann gehen wir nach der Medikamentenrunde zu zweit rein.",
+        "en": "Good point — then let's go in together after the medication round."
+      }
+    ]
+  },
+  {
+    "id": "wk-008",
+    "type": "phrase",
+    "de": "zur Hand gehen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Asking for Help",
+    "meaning_en": "to lend someone a hand / assist briefly",
+    "meaning_my": "ခဏလောက် ဝိုင်းကူပေးသည်",
+    "example_de": "Hättest du in fünf Minuten kurz Zeit, mir beim Lagern in Zimmer 4 zur Hand zu gehen?",
+    "example_en": "Would you have a quick moment in five minutes to lend me a hand repositioning the patient in Room 4?",
+    "example_my": "ငါးမိနစ်လောက်နေရင် အခန်း ၄ က လူနာကို နေရာရွှေ့ပြောင်းပေးရာမှာ ခဏလောက် ဝိုင်းကူပေးနိုင်မလား။",
+    "collocations": [
+      {
+        "phrase": "jemandem (Dat) kurz zur Hand gehen",
+        "note": "Friendly, collegial request for brief hands-on help."
+      },
+      {
+        "phrase": "jemanden (Akk) unterstützen",
+        "note": "Slightly broader/more formal alternative."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Sounds very natural and collegial on a busy ward — softer than an imperative.",
+    "common_mistake": "Using accusative instead of dative ('mich zur Hand gehen' -> wrong; 'mir zur Hand gehen' -> right).",
+    "reviewed": true,
+    "source_note": "Standard contemporary German.",
+    "function": "Asking a colleague for brief practical help",
+    "alternatives": [
+      "Könntest du mir kurz helfen?",
+      "Bräuchtest du gleich eine zweite Hand?"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Du",
+        "de": "Kannst du mir gleich beim Verbandswechsel kurz zur Hand gehen?",
+        "en": "Can you lend me a quick hand with the dressing change in a moment?"
+      },
+      {
+        "speaker": "Kollege",
+        "de": "Klar, ich mache nur schnell die Doku fertig und komme dann rüber.",
+        "en": "Sure, I'll just finish the documentation quickly and come right over."
+      }
+    ]
+  },
+  {
+    "id": "wk-009",
+    "type": "phrase",
+    "de": "sicherheitshalber nachfragen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Clarifying Misunderstandings",
+    "meaning_en": "to double-check / ask just to be on the safe side",
+    "meaning_my": "သေချာအောင် ထပ်မေးအတည်ပြုသည်",
+    "example_de": "Ich frage sicherheitshalber noch einmal nach: Soll der Patient heute wirklich noch nüchtern bleiben?",
+    "example_en": "I am double-checking just to be safe: should the patient really remain fasting today?",
+    "example_my": "သေချာအောင် တစ်ခေါက်ထပ်မေးပါရစေ — လူနာက ဒီနေ့ တကယ်ပဲ အစာရေစာ ဖြတ်ထားရဦးမှာလားရှင်။",
+    "collocations": [
+      {
+        "phrase": "sicherheitshalber nachfragen",
+        "note": "De-escalates any fear of sounding incompetent — signals clinical thoroughness."
+      },
+      {
+        "phrase": "damit es keine Missverständnisse gibt",
+        "note": "Great follow-up clause when clarifying verbal orders."
+      }
+    ],
+    "register": "formal",
+    "notes": "Gold-standard safety phrase when clarifying unclear verbal instructions from doctors.",
+    "common_mistake": "Saying 'Ich frage nochmal, weil ich nicht verstehe' — 'sicherheitshalber nachfragen' sounds confident and patient-safety oriented.",
+    "reviewed": true,
+    "source_note": "Standard clinical communication German.",
+    "function": "Clarifying an ambiguous instruction professionally",
+    "alternatives": [
+      "Nur um sicherzugehen …",
+      "Habe ich Sie richtig verstanden, dass …?"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Frau Doktor, ich frage sicherheitshalber nach: Ist die Drainage für heute schon zum Ziehen freigegeben?",
+        "en": "Doctor, just double-checking: is the drain already cleared for removal today?"
+      },
+      {
+        "speaker": "Ärztin",
+        "de": "Gut, dass Sie fragen — nein, erst morgen nach der Kontrolle der Fördermenge.",
+        "en": "Good that you ask — no, only tomorrow after checking the drainage output."
+      }
+    ]
+  },
+  {
+    "id": "wk-010",
+    "type": "verb",
+    "de": "klarstellen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Clarifying Misunderstandings",
+    "meaning_en": "to clarify, set the record straight",
+    "meaning_my": "ရှင်းရှင်းလင်းလင်း ဖြစ်အောင် ပြောပြရှင်းလင်းသည်",
+    "example_de": "Mir ist wichtig klarzustellen, dass ich die Information bereits in der Frühübergabe weitergegeben habe.",
+    "example_en": "It is important to me to clarify that I already passed on the information during the morning handover.",
+    "example_my": "မနက်ပိုင်းဂျူတီလွှဲပြောင်းချိန်ကတည်းက ဒီအချက်ကို ပြောပြခဲ့ပြီးသားဖြစ်ကြောင်း ရှင်းရှင်းလင်းလင်း ပြောထားချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas sofort klarstellen",
+        "note": "To clear up a misunderstanding promptly."
+      },
+      {
+        "phrase": "ein Missverständnis ausräumen",
+        "note": "C1 sibling expression: to resolve a misunderstanding."
+      }
+    ],
+    "register": "formal",
+    "notes": "Calm and firm; useful in conflicts or blame situations without getting defensive.",
+    "common_mistake": "Confusing 'klarstellen' (set straight a misunderstanding/fact) with 'erklären' (explain how something works).",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "stellte klar",
+    "partizip2": "klargestellt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) klarstellen"
+  },
+  {
+    "id": "wk-011",
+    "type": "verb",
+    "de": "entlasten",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Workload & Team",
+    "meaning_en": "to relieve someone of workload/pressure",
+    "meaning_my": "အလုပ်ဝန်ထုပ်ဝန်ပိုး လျော့ပါးအောင် ကူညီပေးသည်",
+    "example_de": "Wenn du die Vitalzeichen im linken Flügel übernimmst, entlastet mich das enorm.",
+    "example_en": "If you take over the vital signs in the left wing, that takes a huge load off me.",
+    "example_my": "ဘယ်ဘက်ခြမ်းက လူနာတွေရဲ့ Vital signs တိုင်းတာကို ယူပေးရင် ကျွန်မအတွက် အလုပ်ဝန် အများကြီး ပေါ့သွားမယ်။",
+    "collocations": [
+      {
+        "phrase": "jemanden spürbar / enorm entlasten",
+        "note": "To noticeably relieve a colleague."
+      },
+      {
+        "phrase": "zur Entlastung des Teams",
+        "note": "Formal noun phrase for team meetings or Gefährdungsanzeige discussions."
+      }
+    ],
+    "register": "neutral",
+    "notes": "In orthopedic/surgical contexts, 'entlasten' also means 'to keep weight off a limb' (e.g. 'das operierte Bein entlasten').",
+    "common_mistake": "Forgetting the opposite 'belasten' (to burden / to bear weight on a leg).",
+    "reviewed": true,
+    "source_note": "Standard German workplace & surgical usage.",
+    "praeteritum": "entlastete",
+    "partizip2": "entlastet",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden/etwas (Akk) entlasten"
+  },
+  {
+    "id": "wk-012",
+    "type": "adj",
+    "de": "überlastet",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Workload & Reporting Problems",
+    "meaning_en": "overloaded, stretched beyond capacity",
+    "meaning_my": "အလုပ်ဝန်ပိနေသော / နိုင်နင်းနိုင်စွမ်းထက် ကျော်လွန်နေသော",
+    "example_de": "Mit drei Neuzugängen gleichzeitig ist unsere Station heute deutlich überlastet.",
+    "example_en": "With three new admissions at the same time, our ward is clearly overloaded today.",
+    "example_my": "လူနာအသစ် သုံးယောက် တစ်ပြိုင်တည်း တက်လာတော့ ဒီနေ့ ကျွန်မတို့အဆောင်က အလုပ်ဝန် အရမ်းပိနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "chronisch / akut überlastet sein",
+        "note": "Chronic vs. acute overload."
+      },
+      {
+        "phrase": "eine Überlastungsanzeige stellen",
+        "note": "Formal German workplace notice documenting unsafe understaffing (note: exact internal form name varies by hospital)."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Describes structural workload objectively — more professional than saying 'Ich bin total gestresst'.",
+    "common_mistake": "Confusing 'überfordert' (personally unable to cope / out of one's depth) with 'überlastet' (too much volume/work).",
+    "reviewed": true,
+    "source_note": "Standard German workplace terminology.",
+    "comparative": "stärker überlastet",
+    "superlative": "am stärksten überlastet",
+    "opposite": "ausgeglichen / entlastet"
+  },
+  {
+    "id": "wk-013",
+    "type": "verb",
+    "de": "priorisieren",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Workload & Team",
+    "meaning_en": "to prioritize",
+    "meaning_my": "ဦးစားပေးအစီအစဉ် သတ်မှတ်သည်",
+    "example_de": "Bei diesem hohen Arbeitsaufkommen müssen wir klar priorisieren, was sofort erledigt werden muss.",
+    "example_en": "With this high workload we have to clearly prioritize what must be done immediately.",
+    "example_my": "အလုပ်တွေ ဒီလောက်များနေတဲ့အချိန်မှာ ဘာကိုချက်ချင်းလုပ်ရမလဲဆိုတာ ရှင်းရှင်းလင်းလင်း ဦးစားပေးခွဲထားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "Aufgaben sinnvoll priorisieren",
+        "note": "To prioritize tasks sensibly."
+      },
+      {
+        "phrase": "Prioritäten setzen",
+        "note": "Very common idiomatic equivalent."
+      }
+    ],
+    "register": "formal",
+    "notes": "Sounds composed and structured when talking to a senior nurse or physician under pressure.",
+    "common_mistake": "Overusing English 'Prio 1' in formal meetings when 'höchste Priorität haben' fits better.",
+    "reviewed": true,
+    "source_note": "Standard professional German.",
+    "praeteritum": "priorisierte",
+    "partizip2": "priorisiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) priorisieren"
+  },
+  {
+    "id": "wk-014",
+    "type": "verb",
+    "de": "ansprechen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Conflicts",
+    "meaning_en": "to bring up / address a sensitive topic directly",
+    "meaning_my": "ကိစ္စတစ်ခုကို တိုက်ရိုက်ထုတ်ပြောဆွေးနွေးသည်",
+    "example_de": "Darf ich kurz etwas unter vier Augen ansprechen, was mir gestern aufgefallen ist?",
+    "example_en": "May I briefly bring up something privately that I noticed yesterday?",
+    "example_my": "မနေ့က ကျွန်မ သတိထားမိတဲ့ကိစ္စတစ်ခုကို နှစ်ယောက်တည်း ခဏလောက် ပြောလို့ရမလား။",
+    "collocations": [
+      {
+        "phrase": "ein Problem offen ansprechen",
+        "note": "To address a problem openly."
+      },
+      {
+        "phrase": "jemanden auf etwas (Akk) ansprechen",
+        "note": "To approach someone about a specific issue."
+      },
+      {
+        "phrase": "unter vier Augen sprechen",
+        "note": "One-on-one, in private."
+      }
+    ],
+    "register": "neutral",
+    "notes": "In medical German, 'auf eine Therapie ansprechen' also means 'to respond to a therapy'.",
+    "common_mistake": "Confusing 'jemanden ansprechen' (address/approach someone) with 'mit jemandem sprechen' (talk with someone).",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "sprach an",
+    "partizip2": "angesprochen",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) ansprechen / jemanden (Akk) auf etwas (Akk) ansprechen"
+  },
+  {
+    "id": "wk-015",
+    "type": "noun",
+    "de": "Rückmeldung",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Team Meetings",
+    "meaning_en": "feedback, response, reply",
+    "meaning_my": "အကြောင်းပြန်ချက် / တုံ့ပြန်သုံးသပ်ချက်",
+    "example_de": "Vielen Dank für die schnelle Rückmeldung — dann weiß ich jetzt Bescheid.",
+    "example_en": "Thank you very much for the quick response — now I know where things stand.",
+    "example_my": "မြန်မြန်အကြောင်းပြန်ပေးတဲ့အတွက် ကျေးဇူးအများကြီးတင်ပါတယ်၊ အခုတော့ သေချာသိသွားပါပြီ။",
+    "collocations": [
+      {
+        "phrase": "eine kurze Rückmeldung geben",
+        "note": "To give a quick reply/update."
+      },
+      {
+        "phrase": "auf Rückmeldung warten",
+        "note": "Waiting for a doctor, HR, or landlord to reply."
+      },
+      {
+        "phrase": "konstruktive Rückmeldung",
+        "note": "Natural German alternative to 'konstruktives Feedback'."
+      }
+    ],
+    "register": "formal",
+    "notes": "Standard in German hospital emails, phone calls, and team evaluations.",
+    "common_mistake": "Using 'Antwort' everywhere — 'Rückmeldung' specifically implies reporting back on an open question or task.",
+    "reviewed": true,
+    "source_note": "Standard German workplace usage.",
+    "article": "die",
+    "plural": "Rückmeldungen"
+  },
+  {
+    "id": "wk-016",
+    "type": "verb",
+    "de": "sich einigen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Conflicts & Team Meetings",
+    "meaning_en": "to reach an agreement / agree on a compromise",
+    "meaning_my": "သဘောတူညီမှုရယူသည် / အပေးအယူတည့်သည်",
+    "example_de": "Wir konnten uns in der Teambesprechung auf eine fairere Pausenregelung einigen.",
+    "example_en": "We were able to agree on a fairer break arrangement during the team meeting.",
+    "example_my": "အဖွဲ့အစည်းအဝေးမှာ ပိုပြီးမျှတတဲ့ နားချိန်စည်းကမ်းတစ်ခုအပေါ် သဘောတူညီမှု ရခဲ့ကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "sich auf etwas (Akk) einigen",
+        "note": "Always uses preposition 'auf + Akkusativ'."
+      },
+      {
+        "phrase": "sich gütlich einigen",
+        "note": "To settle amicably without conflict."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Useful for concluding a negotiation or resolving a shift/break conflict.",
+    "common_mistake": "Using 'sich einigen über' instead of 'sich einigen auf + Akk'.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "einigte sich",
+    "partizip2": "sich geeinigt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": true,
+    "valency": "sich mit jemandem (Dat) auf etwas (Akk) einigen"
+  },
+  {
+    "id": "wk-017",
+    "type": "verb",
+    "de": "vorschlagen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Suggesting",
+    "meaning_en": "to suggest, propose",
+    "meaning_my": "အကြံပြုသည်",
+    "example_de": "Ich würde vorschlagen, dass wir die Aufgaben für den Nachmittag kurz neu aufteilen.",
+    "example_en": "I would suggest that we briefly redistribute the tasks for the afternoon.",
+    "example_my": "နေ့လယ်ပိုင်းအတွက် အလုပ်တာဝန်တွေကို ခဏလောက် ပြန်ခွဲဝေကြဖို့ ကျွန်မ အကြံပြုချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Ich würde vorschlagen, dass …",
+        "note": "Polite Konjunktiv II framing for team suggestions."
+      },
+      {
+        "phrase": "einen Kompromiss vorschlagen",
+        "note": "To propose a compromise."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Pairing with 'würde' makes suggestions sound collaborative rather than bossy.",
+    "common_mistake": "Using 'Ich schlage vor zu + Infinitiv' awkwardly when a 'dass'-clause or noun ('Ich schlage vor, wir machen …') is more natural.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "schlug vor",
+    "partizip2": "vorgeschlagen",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "jemandem (Dat) etwas (Akk) vorschlagen"
+  },
+  {
+    "id": "wk-018",
+    "type": "verb",
+    "de": "weiterleiten",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Reporting Problems",
+    "meaning_en": "to forward / pass on (information, a call, a complaint)",
+    "meaning_my": "ဆက်လက်လွှဲပြောင်းပေးသည် / ထပ်ဆင့်ပေးပို့သည်",
+    "example_de": "Ich leite Ihre Anfrage direkt an den zuständigen Stationsarzt weiter.",
+    "example_en": "I will pass your request directly on to the responsible ward physician.",
+    "example_my": "ရှင့်ရဲ့ မေးမြန်းချက်ကို တာဝန်ကျဆောင်ဆရာဝန်ဆီ တိုက်ရိုက်ဆက်ပြောပေးပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Information an jemanden weiterleiten",
+        "note": "To relay information to the right person."
+      },
+      {
+        "phrase": "ein Telefonat weiterleiten",
+        "note": "To transfer a phone call (also 'durchstellen')."
+      }
+    ],
+    "register": "formal",
+    "notes": "Great when relatives ask medical questions that legally must be answered by a doctor.",
+    "common_mistake": "Saying 'weitergeben' vs 'weiterleiten' — both work for info, but 'weiterleiten' implies routing to the responsible authority/person.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "leitete weiter",
+    "partizip2": "weitergeleitet",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) an jemanden (Akk) weiterleiten"
+  },
+  {
+    "id": "wk-019",
+    "type": "adj",
+    "de": "zuständig",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Reporting Problems",
+    "meaning_en": "responsible / in charge (for a specific area or patient)",
+    "meaning_my": "တာဝန်ရှိသော / သက်ဆိုင်ရာ",
+    "example_de": "Wer ist heute im Spätdienst für den Bereich B zuständig?",
+    "example_en": "Who is in charge of Section B on today's late shift?",
+    "example_my": "ဒီနေ့ ညနေပိုင်းဂျူတီမှာ အပိုင်း B အတွက် ဘယ်သူတာဝန်ကျလဲ။",
+    "collocations": [
+      {
+        "phrase": "für jemanden / etwas (Akk) zuständig sein",
+        "note": "Standard phrasing on wards and in public offices."
+      },
+      {
+        "phrase": "die zuständige Ärztin / Behörde",
+        "note": "The responsible physician / authority."
+      }
+    ],
+    "register": "formal",
+    "notes": "Slightly more institutional/role-based than 'verantwortlich' (which carries moral/legal accountability).",
+    "common_mistake": "Using wrong preposition 'zuständig von' instead of 'zuständig für + Akk'.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "comparative": "—",
+    "superlative": "—",
+    "opposite": "unzuständig"
+  },
+  {
+    "id": "wk-020",
+    "type": "phrase",
+    "de": "Ich sehe das etwas anders",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Politely Disagreeing",
+    "meaning_en": "I see that somewhat differently (diplomatic disagreement)",
+    "meaning_my": "ဒီကိစ္စကို ကျွန်မက နည်းနည်းကွဲပြားစွာ မြင်မိပါတယ်",
+    "example_de": "Ich verstehe Ihren Punkt, aber aus pflegerischer Sicht sehe ich das etwas anders.",
+    "example_en": "I understand your point, but from a nursing perspective I see this somewhat differently.",
+    "example_my": "ရှင့်ရဲ့အချက်ကို နားလည်ပါတယ်၊ ဒါပေမဲ့ သူနာပြုရှုထောင့်ကကြည့်ရင်တော့ ကျွန်မ နည်းနည်းကွဲပြားစွာ မြင်မိပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "aus pflegerischer Sicht",
+        "note": "C1 professional framing: 'from a nursing perspective'."
+      },
+      {
+        "phrase": "Ich bin da anderer Meinung, weil …",
+        "note": "Slightly more direct alternative."
+      }
+    ],
+    "register": "formal",
+    "notes": "In German workplace culture, directness is fine when paired with calm reasoning ('weil …').",
+    "common_mistake": "Saying 'Sie haben Unrecht' (too confrontational in team settings).",
+    "reviewed": true,
+    "source_note": "Standard German workplace pragmatics.",
+    "function": "Disagreeing politely with a colleague or superior",
+    "alternatives": [
+      "Da bin ich mir nicht ganz sicher, weil …",
+      "Könnten wir das noch von einer anderen Seite betrachten?"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Kollege",
+        "de": "Wir können die Übergabe heute einfach verkürzen und die Wunddoku später lesen.",
+        "en": "We can just shorten handover today and read the wound documentation later."
+      },
+      {
+        "speaker": "Du",
+        "de": "Ich sehe das etwas anders — gerade bei Zimmer 7 gab es eine Veränderung, die wir direkt besprechen sollten.",
+        "en": "I see that somewhat differently — especially in Room 7 there was a change we should discuss right away."
+      }
+    ]
+  }
+]

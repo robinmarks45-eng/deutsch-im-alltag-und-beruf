@@ -1,0 +1,405 @@
+import { esc, saveProgress } from './store.js';
+import { computeCardStatus } from './srs.js';
+import { speakGerman } from './speech.js';
+
+const filters = { q: '', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all' };
+
+function getFilteredVocab(allVocab, progress) {
+  return allVocab.filter(v => {
+    const st = computeCardStatus(progress, v.id);
+    if (filters.cefr !== 'all' && v.cefr !== filters.cefr) return false;
+    if (filters.domain !== 'all' && v.domain !== filters.domain) return false;
+    if (filters.topic !== 'all' && v.topic !== filters.topic) return false;
+    if (filters.register !== 'all' && v.register !== filters.register) return false;
+    if (filters.status === 'fav' && !progress.favorites.includes(v.id)) return false;
+    if (filters.status === 'weak' && st !== 'weak') return false;
+    if (filters.status === 'mastered' && st !== 'mastered') return false;
+    if (filters.status === 'unreviewed' && v.reviewed !== false) return false;
+    if (filters.status === 'custom' && !String(v.id).startsWith('custom-')) return false;
+    if (filters.q) {
+      const hay = [
+        v.de, v.article, v.meaning_en, v.meaning_my, v.topic,
+        v.example_de, ...(v.collocations || []).map(c => c.phrase)
+      ].join(' ').toLowerCase();
+      if (!hay.includes(filters.q.toLowerCase())) return false;
+    }
+    return true;
+  });
+}
+
+function renderVocabCards(container, ctx) {
+  const { allVocab, progress, openVocabDetail } = ctx;
+  const filtered = getFilteredVocab(allVocab, progress);
+
+  const countEl = container.querySelector('#vocab-count');
+  if (countEl) countEl.innerHTML = `Showing <strong>${filtered.length}</strong> of ${allVocab.length} chunks &amp; entries.`;
+
+  const listEl = container.querySelector('#vocab-list-root');
+  if (!listEl) return;
+
+  listEl.innerHTML = filtered.length === 0
+    ? `<div class="card">No entries match your current filter. Try clearing search or filters.</div>`
+    : filtered.map(v => {
+        const st = computeCardStatus(progress, v.id);
+        const isFav = progress.favorites.includes(v.id);
+        const headDe = v.type === 'noun' && v.article ? `${v.article} ${v.de}` : v.de;
+        return `
+          <article class="vocab-item" data-id="${esc(v.id)}">
+            <div class="vocab-head">
+              <div>
+                <div class="vocab-de">${esc(headDe)}</div>
+                <div class="vocab-en">${esc(v.meaning_en)}</div>
+                <div class="vocab-my my-text">${esc(v.meaning_my || '')}</div>
+              </div>
+              <div style="display:flex;gap:0.3rem;align-items:center;">
+                <button class="btn btn-sm btn-ghost speak-btn" data-speak="${esc(headDe)}" title="Pronounce German">🔊</button>
+                <button class="btn btn-sm btn-ghost fav-btn" data-fav="${esc(v.id)}" title="Favourite">${isFav ? '★' : '☆'}</button>
+              </div>
+            </div>
+            <div class="badge-row">
+              <span class="badge badge-cefr">${esc(v.cefr)}</span>
+              <span class="badge">${esc(v.domain)}</span>
+              <span class="badge">${esc(v.register)}</span>
+              <span class="badge ${st==='mastered'?'badge-ok':st==='weak'?'badge-danger':''}">${esc(st)}</span>
+              ${v.reviewed === false ? '<span class="badge badge-warn">check</span>' : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+  listEl.querySelectorAll('.vocab-item').forEach(el => {
+    el.onclick = (e) => {
+      if (e.target.closest('.speak-btn') || e.target.closest('.fav-btn')) return;
+      openVocabDetail(el.dataset.id);
+    };
+  });
+  listEl.querySelectorAll('.speak-btn').forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      speakGerman(btn.dataset.speak, progress.settings.ttsRate);
+    };
+  });
+  listEl.querySelectorAll('.fav-btn').forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      const id = btn.dataset.fav;
+      const idx = progress.favorites.indexOf(id);
+      if (idx >= 0) progress.favorites.splice(idx, 1);
+      else progress.favorites.push(id);
+      saveProgress(progress);
+      renderVocabCards(container, ctx);
+    };
+  });
+}
+
+export function renderVocab(container, ctx) {
+  const { allVocab, openAddCustomModal } = ctx;
+  const topics = Array.from(new Set(allVocab.map(v => v.topic))).sort();
+
+  container.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h2>Vocabulary Browser</h2>
+        <p id="vocab-count" class="muted small" style="margin:0.15rem 0 0;"></p>
+      </div>
+      <button class="btn btn-primary" id="btn-add-custom">+ Add Custom Word</button>
+    </div>
+
+    <div class="filters-bar">
+      <input type="search" id="f-q" class="grow" placeholder="Search German, English, Burmese, or collocation…" value="${esc(filters.q)}" />
+      <select id="f-domain">
+        <option value="all" ${filters.domain==='all'?'selected':''}>All Domains</option>
+        <option value="everyday" ${filters.domain==='everyday'?'selected':''}>Everyday</option>
+        <option value="work" ${filters.domain==='work'?'selected':''}>Workplace</option>
+        <option value="medical" ${filters.domain==='medical'?'selected':''}>Surgical Nursing</option>
+      </select>
+      <select id="f-cefr">
+        <option value="all" ${filters.cefr==='all'?'selected':''}>All CEFR</option>
+        <option value="B1" ${filters.cefr==='B1'?'selected':''}>B1</option>
+        <option value="B2" ${filters.cefr==='B2'?'selected':''}>B2</option>
+        <option value="C1" ${filters.cefr==='C1'?'selected':''}>C1</option>
+      </select>
+      <select id="f-topic">
+        <option value="all">All Topics</option>
+        ${topics.map(t => `<option value="${esc(t)}" ${filters.topic===t?'selected':''}>${esc(t)}</option>`).join('')}
+      </select>
+      <select id="f-register">
+        <option value="all">All Registers</option>
+        <option value="formal" ${filters.register==='formal'?'selected':''}>Formal</option>
+        <option value="neutral" ${filters.register==='neutral'?'selected':''}>Neutral</option>
+        <option value="informal" ${filters.register==='informal'?'selected':''}>Informal</option>
+      </select>
+      <select id="f-status">
+        <option value="all" ${filters.status==='all'?'selected':''}>All Status</option>
+        <option value="fav" ${filters.status==='fav'?'selected':''}>Favourites</option>
+        <option value="weak" ${filters.status==='weak'?'selected':''}>Weak</option>
+        <option value="mastered" ${filters.status==='mastered'?'selected':''}>Mastered</option>
+        <option value="unreviewed" ${filters.status==='unreviewed'?'selected':''}>Needs Review (reviewed:false)</option>
+        <option value="custom" ${filters.status==='custom'?'selected':''}>My Custom Entries</option>
+      </select>
+    </div>
+
+    <div id="vocab-list-root" class="vocab-list"></div>
+  `;
+
+  // Update only the cards grid so search input keeps focus on every keystroke!
+  const bind = (sel, key) => {
+    const el = container.querySelector(sel);
+    el.oninput = el.onchange = () => {
+      filters[key] = el.value;
+      renderVocabCards(container, ctx);
+    };
+  };
+  bind('#f-q', 'q');
+  bind('#f-domain', 'domain');
+  bind('#f-cefr', 'cefr');
+  bind('#f-topic', 'topic');
+  bind('#f-register', 'register');
+  bind('#f-status', 'status');
+
+  container.querySelector('#btn-add-custom').onclick = openAddCustomModal;
+  renderVocabCards(container, ctx);
+}
+
+export function buildVocabDetailModal(item, ctx) {
+  const { progress, closeModal, navigate, toast, refresh } = ctx;
+  let isFav = progress.favorites.includes(item.id);
+  const isCustom = String(item.id).startsWith('custom-');
+  const st = computeCardStatus(progress, item.id);
+  const headDe = item.type === 'noun' && item.article ? `${item.article} ${item.de}` : item.de;
+  const noteVal = progress.notes[item.id] || '';
+
+  let grammarHtml = '';
+  if (item.type === 'noun') {
+    grammarHtml = `<strong>Noun:</strong> ${esc(item.article)} ${esc(item.de)} · <strong>Plural:</strong> ${esc(item.plural)}`;
+  } else if (item.type === 'verb') {
+    grammarHtml = `<strong>Verb:</strong> ${esc(item.praeteritum)} · ${esc(item.auxiliary)} ${esc(item.partizip2)} · ${item.separable ? 'separable' : 'inseparable'}${item.reflexive ? ' · reflexive' : ''}<br/><strong>Valency:</strong> ${esc(item.valency)}`;
+  } else if (item.type === 'adj') {
+    grammarHtml = `<strong>Adjective:</strong> Comp: ${esc(item.comparative)} · Sup: ${esc(item.superlative)} · Opposite: ${esc(item.opposite)}`;
+  } else if (item.type === 'phrase') {
+    grammarHtml = `<strong>Function:</strong> ${esc(item.function)}<br/><strong>Alternatives:</strong> ${(item.alternatives || []).map(esc).join(' / ')}`;
+  }
+
+  const wrap = document.createElement('div');
+  wrap.className = 'modal-card';
+  wrap.innerHTML = `
+    <div class="modal-head">
+      <div>
+        <div class="badge-row" style="margin:0 0 0.35rem;">
+          <span class="badge badge-cefr">${esc(item.cefr)}</span>
+          <span class="badge">${esc(item.domain)} · ${esc(item.topic)}</span>
+          <span class="badge">${esc(item.register)}</span>
+          <span class="badge">${esc(st)}</span>
+        </div>
+        <h2 style="margin:0;font-size:1.35rem;">${esc(headDe)}</h2>
+        <div style="margin-top:0.2rem;font-weight:600;">${esc(item.meaning_en)}</div>
+        <div class="my-text muted" style="margin-top:0.15rem;">${esc(item.meaning_my || '')}</div>
+      </div>
+      <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+        <button class="btn btn-sm" id="det-speak">🔊 1.0x</button>
+        <button class="btn btn-sm" id="det-speak-slow">🐢 0.75x</button>
+        <button class="btn btn-sm" id="det-fav">${isFav ? '★ Saved' : '☆ Save'}</button>
+        <button class="btn btn-sm" id="det-close">✕</button>
+      </div>
+    </div>
+
+    <div class="callout">${grammarHtml}</div>
+
+    <h3 style="margin:0.85rem 0 0.4rem;font-size:0.95rem;">Collocations &amp; Chunks</h3>
+    <ul style="margin:0;padding-left:1.15rem;">
+      ${(item.collocations || []).map(c => `
+        <li style="margin-bottom:0.35rem;">
+          <strong>${esc(c.phrase)}</strong>
+          <button class="btn btn-sm btn-ghost det-col-speak" data-text="${esc(c.phrase)}" style="padding:0.1rem 0.35rem;">🔊</button>
+          <div class="small muted">${esc(c.note || '')}</div>
+        </li>
+      `).join('')}
+    </ul>
+
+    <h3 style="margin:0.9rem 0 0.35rem;font-size:0.95rem;">Example in Context</h3>
+    <div class="dlg-line">
+      <div class="dlg-head">
+        <strong>${esc(item.example_de)}</strong>
+        <button class="btn btn-sm btn-ghost" id="det-ex-speak">🔊</button>
+      </div>
+      <div class="small">${esc(item.example_en)}</div>
+      <div class="small muted my-text">${esc(item.example_my || '')}</div>
+    </div>
+
+    ${item.mini_dialogue && item.mini_dialogue.length ? `
+      <h3 style="margin:0.9rem 0 0.35rem;font-size:0.95rem;">Short Real Exchange</h3>
+      ${item.mini_dialogue.map(m => `
+        <div class="dlg-line">
+          <div class="dlg-speaker">${esc(m.speaker)}</div>
+          <div>${esc(m.de)}</div>
+          <div class="small muted">${esc(m.en)}</div>
+        </div>
+      `).join('')}
+    ` : ''}
+
+    ${item.notes ? `<div class="callout"><strong>Usage note:</strong> ${esc(item.notes)}</div>` : ''}
+    ${item.common_mistake ? `<div class="callout warn"><strong>Common mistake:</strong> ${esc(item.common_mistake)}</div>` : ''}
+
+    ${item.reviewed === false ? `
+      <div class="callout warn">
+        <strong>Verification needed (reviewed: false):</strong> ${esc(item.source_note)}
+      </div>
+    ` : `<p class="small muted">ID: ${esc(item.id)} · ${esc(item.source_note || '')}</p>`}
+
+    <div class="form-row" style="margin-top:0.8rem;">
+      <label for="det-note">Personal Note (saved automatically to your browser)</label>
+      <textarea id="det-note" rows="2" placeholder="Add your own ward phrase or memory cue…">${esc(noteVal)}</textarea>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-top:0.8rem;">
+      ${isCustom ? `<button class="btn btn-sm btn-danger" id="det-delete">Delete Custom Entry</button>` : `<span></span>`}
+      <button class="btn btn-primary" id="det-practice">Practice This Entry</button>
+    </div>
+  `;
+
+  wrap.querySelector('#det-close').onclick = closeModal;
+  wrap.querySelector('#det-speak').onclick = () => speakGerman(headDe, 1.0);
+  wrap.querySelector('#det-speak-slow').onclick = () => speakGerman(headDe, 0.75);
+  wrap.querySelector('#det-ex-speak').onclick = () => speakGerman(item.example_de, progress.settings.ttsRate);
+  wrap.querySelectorAll('.det-col-speak').forEach(b => {
+    b.onclick = () => speakGerman(b.dataset.text, progress.settings.ttsRate);
+  });
+
+  const favBtn = wrap.querySelector('#det-fav');
+  favBtn.onclick = () => {
+    const idx = progress.favorites.indexOf(item.id);
+    if (idx >= 0) { progress.favorites.splice(idx, 1); isFav = false; }
+    else { progress.favorites.push(item.id); isFav = true; }
+    saveProgress(progress);
+    favBtn.textContent = isFav ? '★ Saved' : '☆ Save';
+    toast(isFav ? 'Added to favourites' : 'Removed from favourites');
+    refresh();
+  };
+
+  wrap.querySelector('#det-note').oninput = (e) => {
+    progress.notes[item.id] = e.target.value;
+    saveProgress(progress);
+  };
+
+  const delBtn = wrap.querySelector('#det-delete');
+  if (delBtn) {
+    delBtn.onclick = () => {
+      if (!confirm(`Delete custom entry "${headDe}"?`)) return;
+      progress.customVocab = (progress.customVocab || []).filter(x => x.id !== item.id);
+      delete progress.srs[item.id];
+      delete progress.notes[item.id];
+      progress.favorites = progress.favorites.filter(id => id !== item.id);
+      saveProgress(progress);
+      toast('Custom entry deleted.');
+      closeModal();
+      refresh();
+    };
+  }
+
+  wrap.querySelector('#det-practice').onclick = () => {
+    closeModal();
+    navigate('train', { singleId: item.id, mode: 'recall' });
+  };
+
+  return wrap;
+}
+
+export function buildAddCustomModal(ctx) {
+  const { progress, closeModal, toast, refresh } = ctx;
+  const wrap = document.createElement('div');
+  wrap.className = 'modal-card';
+  wrap.innerHTML = `
+    <div class="modal-head">
+      <h2 style="margin:0;">Add Custom Entry</h2>
+      <button class="btn btn-sm" id="ac-close">✕</button>
+    </div>
+    <form id="ac-form">
+      <div class="grid-2">
+        <div class="form-row">
+          <label>German word / chunk *</label>
+          <input name="de" required placeholder="e.g. Rücksprache halten" />
+        </div>
+        <div class="form-row">
+          <label>Type</label>
+          <select name="type">
+            <option value="phrase">Phrase / Expression</option>
+            <option value="noun">Noun</option>
+            <option value="verb">Verb</option>
+            <option value="adj">Adjective</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="form-row">
+          <label>Domain</label>
+          <select name="domain">
+            <option value="medical">Surgical Nursing</option>
+            <option value="work">Workplace</option>
+            <option value="everyday">Everyday</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>CEFR</label>
+          <select name="cefr"><option>B2</option><option>C1</option><option>B1</option></select>
+        </div>
+        <div class="form-row">
+          <label>Register</label>
+          <select name="register"><option>neutral</option><option>formal</option><option>informal</option></select>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="form-row"><label>Topic *</label><input name="topic" required placeholder="e.g. Wounds & Dressings" /></div>
+        <div class="form-row"><label>Article / Plural (if noun)</label><input name="article" placeholder="e.g. die / Wunden" /></div>
+      </div>
+      <div class="grid-2">
+        <div class="form-row"><label>English meaning *</label><input name="meaning_en" required /></div>
+        <div class="form-row"><label>Burmese meaning (optional)</label><input name="meaning_my" /></div>
+      </div>
+      <div class="form-row"><label>Example sentence (DE) *</label><input name="example_de" required /></div>
+      <div class="form-row"><label>Example translation (EN)</label><input name="example_en" /></div>
+      <div class="form-row"><label>Collocation / Chunk</label><input name="collocation" placeholder="e.g. mit dem Arzt Rücksprache halten" /></div>
+      <div class="form-row"><label>Common mistake / Note</label><input name="notes" /></div>
+      <div style="display:flex;justify-content:flex-end;gap:0.5rem;margin-top:0.8rem;">
+        <button type="button" class="btn" id="ac-cancel">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Entry</button>
+      </div>
+    </form>
+  `;
+  wrap.querySelector('#ac-close').onclick = closeModal;
+  wrap.querySelector('#ac-cancel').onclick = closeModal;
+  wrap.querySelector('#ac-form').onsubmit = (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const type = fd.get('type');
+    const artParts = String(fd.get('article') || '').split('/').map(s => s.trim());
+    const entry = {
+      id: `custom-${Date.now()}`,
+      type,
+      de: String(fd.get('de')).trim(),
+      cefr: fd.get('cefr'),
+      domain: fd.get('domain'),
+      topic: String(fd.get('topic')).trim(),
+      meaning_en: String(fd.get('meaning_en')).trim(),
+      meaning_my: String(fd.get('meaning_my') || '').trim(),
+      example_de: String(fd.get('example_de')).trim(),
+      example_en: String(fd.get('example_en') || '').trim(),
+      example_my: '',
+      collocations: fd.get('collocation') ? [{ phrase: String(fd.get('collocation')).trim(), note: 'Custom chunk' }] : [{ phrase: String(fd.get('de')).trim(), note: 'Custom entry' }],
+      register: fd.get('register'),
+      notes: String(fd.get('notes') || '').trim(),
+      common_mistake: '',
+      reviewed: true,
+      source_note: 'User custom entry'
+    };
+    if (type === 'noun') { entry.article = artParts[0] || ''; entry.plural = artParts[1] || ''; }
+    if (type === 'verb') { entry.praeteritum = ''; entry.partizip2 = ''; entry.auxiliary = 'haben'; entry.separable = false; entry.reflexive = false; entry.valency = ''; }
+    if (type === 'adj') { entry.comparative = ''; entry.superlative = ''; entry.opposite = ''; }
+    if (type === 'phrase') { entry.function = 'Custom expression'; entry.alternatives = []; entry.mini_dialogue = []; }
+    progress.customVocab.push(entry);
+    saveProgress(progress);
+    toast('Custom entry saved.');
+    closeModal();
+    refresh();
+  };
+  return wrap;
+}

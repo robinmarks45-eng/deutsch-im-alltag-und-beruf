@@ -1,0 +1,709 @@
+[
+  {
+    "id": "md-001",
+    "type": "noun",
+    "de": "Übergabe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Handover (Übergabe)",
+    "meaning_en": "shift handover (oral/bedside report between shifts)",
+    "meaning_my": "ဂျူတီလွှဲပြောင်းအစီရင်ခံခြင်း",
+    "example_de": "Bei der Übergabe habe ich besonders auf die zunehmenden Schmerzen in Zimmer 6 hingewiesen.",
+    "example_en": "During handover I specifically pointed out the increasing pain in Room 6.",
+    "example_my": "ဂျူတီလွှဲပြောင်းချိန်မှာ အခန်း ၆ က လူနာရဲ့ နာကျင်မှုပိုတိုးလာတဲ့အကြောင်းကို အထူးသတိပေးပြောခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Übergabe machen / übergeben",
+        "note": "To conduct/give handover."
+      },
+      {
+        "phrase": "eine strukturierte Übergabe am Patientenbett",
+        "note": "Bedside handover."
+      },
+      {
+        "phrase": "etwas in der Übergabe weitergeben",
+        "note": "To pass on a critical detail during handover."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also called 'Dienstübergabe' or 'Schichtübergabe'. Structure matters: name/age, diagnosis/OP, current state, drains/wounds, open tasks.",
+    "common_mistake": "Using English 'Handover' or translating literally as 'Handübergabe'.",
+    "reviewed": true,
+    "source_note": "Standard German nursing terminology.",
+    "article": "die",
+    "plural": "Übergaben"
+  },
+  {
+    "id": "md-002",
+    "type": "phrase",
+    "de": "Rücksprache halten",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Talking to Doctors",
+    "meaning_en": "to consult / check back with (e.g., a physician)",
+    "meaning_my": "ဆရာဝန်နှင့် တိုင်ပင်အတည်ပြုသည်",
+    "example_de": "Bevor wir den Verband entfernen, halte ich kurz Rücksprache mit dem diensthabenden Arzt.",
+    "example_en": "Before we remove the dressing, I will briefly consult with the doctor on duty.",
+    "example_my": "ပတ်တီးမဖြည်ခင် တာဝန်ကျဆရာဝန်နဲ့ ခဏလောက် တိုင်ပင်အတည်ပြုလိုက်ပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "mit jemandem (Dat) Rücksprache halten",
+        "note": "Formal, very common in nursing documentation and speech."
+      },
+      {
+        "phrase": "nach ärztlicher Rücksprache",
+        "note": "Standard documentation phrase ('after consulting the physician')."
+      }
+    ],
+    "register": "formal",
+    "notes": "One of the most professional C1 phrases in German hospital communication and documentation.",
+    "common_mistake": "Saying 'Rücksprache machen' (wrong verb — always 'halten').",
+    "reviewed": true,
+    "source_note": "Standard German clinical communication.",
+    "function": "Signaling consultation with a physician before acting",
+    "alternatives": [
+      "Ich kläre das kurz ärztlich ab.",
+      "Ich frage noch einmal beim Stationsarzt nach."
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Patient",
+        "de": "Darf ich heute schon wieder duschen?",
+        "en": "Am I allowed to shower again today?"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich halte kurz Rücksprache mit der Ärztin und gebe Ihnen dann direkt Bescheid.",
+        "en": "I will check briefly with the doctor and let you know right away."
+      }
+    ]
+  },
+  {
+    "id": "md-003",
+    "type": "noun",
+    "de": "Anordnung",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Talking to Doctors",
+    "meaning_en": "medical order / physician's instruction",
+    "meaning_my": "ဆရာဝန်၏ ကုသမှုညွှန်ကြားချက်",
+    "example_de": "Könnten Sie die geänderte Anordnung bitte noch schriftlich in der Kurve hinterlegen?",
+    "example_en": "Could you please still enter the changed order in writing in the patient chart?",
+    "example_my": "ပြောင်းလဲလိုက်တဲ့ ညွှန်ကြားချက်ကို လူနာမှတ်တမ်းဇယားထဲမှာ စာနဲ့ထည့်ရေးပေးလို့ ရမလားရှင်။",
+    "collocations": [
+      {
+        "phrase": "eine ärztliche Anordnung",
+        "note": "Physician's order."
+      },
+      {
+        "phrase": "eine Bedarfsmedikation nach Anordnung",
+        "note": "PRN medication as ordered (language phrase only)."
+      },
+      {
+        "phrase": "eine mündliche Anordnung schriftlich fixieren",
+        "note": "Confirming a verbal order in writing."
+      }
+    ],
+    "register": "formal",
+    "notes": "'die Kurve' (patient chart / digital chart) is standard everyday German hospital jargon.",
+    "common_mistake": "Using 'Befehl' (military command) instead of 'Anordnung' or 'Verordnung'.",
+    "reviewed": true,
+    "source_note": "Standard German hospital terminology.",
+    "article": "die",
+    "plural": "Anordnungen"
+  },
+  {
+    "id": "md-004",
+    "type": "adj",
+    "de": "nüchtern",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Pre-/Postoperative Care",
+    "meaning_en": "fasting (nothing by mouth before surgery/procedure); also sober",
+    "meaning_my": "အစာနှင့်ရေ ဖြတ်ထားသော (ခွဲစိတ်မှု/စစ်ဆေးမှုမတိုင်မီ)",
+    "example_de": "Ab Mitternacht müssen Sie bitte für die geplante Operation nüchtern bleiben.",
+    "example_en": "From midnight onwards, you must please remain fasting for the planned operation.",
+    "example_my": "စီစဉ်ထားတဲ့ ခွဲစိတ်မှုအတွက် ညသန်းခေါင်ကစပြီး အစာရေစာ ဖြတ်ထားပေးရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "nüchtern bleiben",
+        "note": "Standard pre-op instruction phrasing."
+      },
+      {
+        "phrase": "Nüchternheit einhalten",
+        "note": "Formal noun used in surgical prep."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Patients sometimes misunderstand whether clear water or smoking is allowed — clarify according to your ward's rules.",
+    "common_mistake": "Saying 'fasten' (which usually means religious/dietary fasting) instead of 'nüchtern bleiben'.",
+    "reviewed": true,
+    "source_note": "Standard German surgical ward vocabulary.",
+    "comparative": "—",
+    "superlative": "—",
+    "opposite": "nicht nüchtern"
+  },
+  {
+    "id": "md-005",
+    "type": "phrase",
+    "de": "Vitalzeichen überwachen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Observation & Vital Signs",
+    "meaning_en": "to monitor vital signs",
+    "meaning_my": "အသက်ရှင်သန်မှုဆိုင်ရာ အခြေခံလက္ခဏာများ (Vital signs) ကို စောင့်ကြည့်တိုင်းတာသည်",
+    "example_de": "Postoperativ überwachen wir die Vitalzeichen zunächst engmaschig.",
+    "example_en": "Postoperatively we initially monitor the vital signs closely.",
+    "example_my": "ခွဲစိတ်ပြီးစအချိန်မှာ Vital signs တွေကို အရင်ဆုံး အနီးကပ် စောင့်ကြည့်စစ်ဆေးပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "engmaschig überwachen / kontrollieren",
+        "note": "C1 clinical adverb: 'closely / at short intervals'."
+      },
+      {
+        "phrase": "stabile / auffällige Vitalzeichen",
+        "note": "Stable vs. abnormal vital signs."
+      }
+    ],
+    "register": "formal",
+    "notes": "'engmaschig' is a high-value C1 clinical word used for vitals, wound checks, and blood glucose.",
+    "common_mistake": "Saying 'Vitalzeichen sehen' instead of 'überwachen', 'kontrollieren', or 'erheben'.",
+    "reviewed": true,
+    "source_note": "Standard German nursing terminology.",
+    "function": "Describing postoperative monitoring",
+    "alternatives": [
+      "die Vitalparameter kontrollieren",
+      "Blutdruck, Puls und Sättigung engmaschig messen"
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Ärztin",
+        "de": "Wie sieht es bei Herrn Weber nach der Verlegung aus dem Aufwachraum aus?",
+        "en": "How is Mr. Weber doing after transfer from the recovery room?"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Die Vitalzeichen sind aktuell stabil; wir überwachen ihn weiterhin engmaschig.",
+        "en": "His vital signs are currently stable; we are continuing to monitor him closely."
+      }
+    ]
+  },
+  {
+    "id": "md-006",
+    "type": "adj",
+    "de": "auffällig",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Observation & Warning Signs",
+    "meaning_en": "abnormal, conspicuous, noteworthy (clinically)",
+    "meaning_my": "ပုံမှန်မဟုတ်သော / သတိပြုဖွယ် ထူးခြားနေသော",
+    "example_de": "Mir ist aufgefallen, dass die Wundumgebung seit heute Morgen auffällig gerötet ist.",
+    "example_en": "I noticed that the area around the wound has been noticeably reddened since this morning.",
+    "example_my": "ဒီမနက်ကစပြီး အနာပတ်လည်က သိသိသာသာ နီရဲနေတာကို ကျွန်မ သတိထားမိတယ်။",
+    "collocations": [
+      {
+        "phrase": "klinisch auffällig / unauffällig sein",
+        "note": "'unauffällig' = unremarkable / normal."
+      },
+      {
+        "phrase": "ein auffälliger Befund",
+        "note": "An abnormal finding."
+      }
+    ],
+    "register": "formal",
+    "notes": "In German medicine, 'unauffällig' is the standard way to say 'normal/unremarkable' (e.g., 'Wunde reizlos und unauffällig').",
+    "common_mistake": "Using 'komisch' or 'seltsam' in clinical handover instead of 'auffällig'.",
+    "reviewed": true,
+    "source_note": "Standard German clinical vocabulary.",
+    "comparative": "auffälliger",
+    "superlative": "am auffälligsten",
+    "opposite": "unauffällig"
+  },
+  {
+    "id": "md-007",
+    "type": "verb",
+    "de": "ausstrahlen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Pain Communication",
+    "meaning_en": "to radiate (pain)",
+    "meaning_my": "နာကျင်မှု ပျံ့နှံ့သွားသည် (ဥပမာ- လက်မောင်း/နောက်ကျောသို့)",
+    "example_de": "Bleibt der Schmerz an einer Stelle, oder strahlt er in den Rücken oder die Schulter aus?",
+    "example_en": "Does the pain stay in one spot, or does it radiate into your back or shoulder?",
+    "example_my": "နာတာက တစ်နေရာတည်းမှာပဲလား၊ နောက်ကျော ဒါမှမဟုတ် ပခုံးဘက်ကိုပါ ပျံ့သွားသလားရှင်။",
+    "collocations": [
+      {
+        "phrase": "in den Arm / das Bein / den Rücken ausstrahlen",
+        "note": "Always uses 'in + Akkusativ' for direction."
+      },
+      {
+        "phrase": "stechende / drückende / ziehende Schmerzen",
+        "note": "Key German pain-quality adjectives."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Clear enough for patients AND precise enough for reporting to physicians.",
+    "common_mistake": "Using 'gehen' ('Geht der Schmerz in den Arm?') — 'ausstrahlen' is the exact natural verb.",
+    "reviewed": true,
+    "source_note": "Standard German clinical communication.",
+    "praeteritum": "strahlte aus",
+    "partizip2": "ausgestrahlt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "in etwas (Akk) ausstrahlen"
+  },
+  {
+    "id": "md-008",
+    "type": "verb",
+    "de": "lindern",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Pain Communication",
+    "meaning_en": "to relieve, ease, alleviate (pain or symptoms)",
+    "meaning_my": "သက်သာလျော့ပါးစေသည် (နာကျင်မှု/ဝေဒနာ)",
+    "example_de": "Haben die Maßnahmen die Schmerzen etwas lindern können?",
+    "example_en": "Were the measures able to relieve the pain somewhat?",
+    "example_my": "လုပ်ပေးလိုက်တဲ့အရာတွေက နာကျင်မှုကို နည်းနည်းသက်သာစေရဲ့လားရှင်။",
+    "collocations": [
+      {
+        "phrase": "Schmerzen / Beschwerden lindern",
+        "note": "Standard clinical & empathetic collocation."
+      },
+      {
+        "phrase": "schmerzlindernd wirken",
+        "note": "To have a pain-relieving effect."
+      }
+    ],
+    "register": "formal",
+    "notes": "Sounds much more caring and natural than 'Schmerzen wegmachen'.",
+    "common_mistake": "Confusing 'lindern' (alleviate symptoms) with 'heilen' (cure a disease).",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "linderte",
+    "partizip2": "gelindert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) lindern"
+  },
+  {
+    "id": "md-009",
+    "type": "noun",
+    "de": "Verbandswechsel",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Wounds & Dressings",
+    "meaning_en": "dressing change",
+    "meaning_my": "အနာပတ်တီး လဲလှယ်ခြင်း",
+    "example_de": "Ich bereite jetzt alles für den sterilen Verbandswechsel vor und erkläre Ihnen jeden Schritt.",
+    "example_en": "I will prepare everything for the sterile dressing change now and explain each step to you.",
+    "example_my": "ပိုးသန့်စင်တဲ့ အနာပတ်တီးလဲဖို့ အခုအားလုံးပြင်ဆင်ပေးမယ်နော်၊ အဆင့်တိုင်းကိုလည်း ရှင်းပြပေးပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "einen sterilen Verbandswechsel durchführen",
+        "note": "Formal clinical verb: 'durchführen'."
+      },
+      {
+        "phrase": "die Wunde beurteilen",
+        "note": "To assess the wound during dressing change."
+      },
+      {
+        "phrase": "reizlose Wundverhältnisse",
+        "note": "Standard documentation phrase: irritation-free wound appearance."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also written 'Verbandwechsel' (without linking -s); both are used in German hospitals.",
+    "common_mistake": "Saying 'den Verband tauschen' — always 'Verbandswechsel' or 'den Verband wechseln'.",
+    "reviewed": true,
+    "source_note": "Standard German surgical nursing term.",
+    "article": "der",
+    "plural": "Verbandswechsel"
+  },
+  {
+    "id": "md-010",
+    "type": "noun",
+    "de": "Wundheilungsstörung",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Wounds & Dressings",
+    "meaning_en": "wound healing disorder / impaired wound healing",
+    "meaning_my": "အနာကျက်နှေးခြင်း သို့မဟုတ် အနာကျက်မှု ပုံမှန်မဟုတ်ခြင်း",
+    "example_de": "Bei der Kontrolle zeigte sich ein Verdacht auf eine beginnende Wundheilungsstörung.",
+    "example_en": "During the check there was suspicion of an incipient wound healing disorder.",
+    "example_my": "စစ်ဆေးကြည့်တဲ့အခါ အနာကျက်မှုပုံမှန်မဟုတ်တဲ့ လက္ခဏာ စတင်နေသလားလို့ သံသယဖြစ်စရာ တွေ့ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "Verdacht auf eine Wundheilungsstörung",
+        "note": "Important: nurses voice 'Verdacht auf …' or describe signs rather than diagnosing."
+      },
+      {
+        "phrase": "Rötung, Schwellung, Überwärmung, Sekretaustritt",
+        "note": "Core descriptive terms for surgical wound observation."
+      }
+    ],
+    "register": "formal",
+    "notes": "In nursing speech, describe observable signs first (e.g., gerötet, überwärmt, nässend) before raising concern to the surgeon.",
+    "common_mistake": "Forgetting 'überwärmt' (warm to the touch) — using 'heiß' sounds too casual in documentation.",
+    "reviewed": false,
+    "source_note": "check: Verify preferred Burmese clinical phrasing for 'Wundheilungsstörung' with learner; German surgical term is standard.",
+    "article": "die",
+    "plural": "Wundheilungsstörungen"
+  },
+  {
+    "id": "md-011",
+    "type": "noun",
+    "de": "Fördermenge",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Drains & Catheters",
+    "meaning_en": "drainage output volume (from a surgical drain)",
+    "meaning_my": "အရည်ထုတ်ပိုက် (Drain) မှ ထွက်ရှိသည့် အရည်ပမာဏ",
+    "example_de": "Die Fördermenge der Redon-Drainage ist seit heute Morgen deutlich angestiegen und wirkt frisch blutig.",
+    "example_en": "The output of the Redon drain has increased noticeably since this morning and appears fresh bloody.",
+    "example_my": "Redon ပိုက်ကနေ ထွက်တဲ့အရည်ပမာဏက ဒီမနက်ကစပြီး သိသိသာသာ များလာပြီး သွေးအသစ်ပုံစံ ဖြစ်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Fördermenge dokumentieren / bilanzieren",
+        "note": "To document drain output."
+      },
+      {
+        "phrase": "serös / blutig-serös / eitrig",
+        "note": "Key adjectives describing drain fluid quality."
+      },
+      {
+        "phrase": "die Drainage zieht / hat keinen Sog mehr",
+        "note": "Checking whether a vacuum drain still has suction."
+      }
+    ],
+    "register": "formal",
+    "notes": "Essential surgical ward word! Distinguishes output volume ('Fördermenge') from fluid quality ('Sekretbeschaffenheit').",
+    "common_mistake": "Using 'Flüssigkeitsmenge' instead of the surgical term 'Fördermenge' (verb: fördern).",
+    "reviewed": false,
+    "source_note": "check: Verify Burmese phrasing for 'Fördermenge' and 'Redon-Drainage' with surgical nursing usage; German term is standard on surgical wards.",
+    "article": "die",
+    "plural": "Fördermengen"
+  },
+  {
+    "id": "md-012",
+    "type": "verb",
+    "de": "mobilisieren",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Mobilisation",
+    "meaning_en": "to mobilise (assist a patient in sitting up, standing, walking)",
+    "meaning_my": "လူနာကို ထိုင်နိုင်/မတ်တတ်ရပ်နိုင်/လမ်းလျှောက်နိုင်အောင် ကူညီလှုပ်ရှားစေသည်",
+    "example_de": "Wenn es Ihr Kreislauf zulässt, mobilisieren wir Sie heute erstmals an die Bettkante.",
+    "example_en": "If your circulation allows it, we will mobilise you to the edge of the bed for the first time today.",
+    "example_my": "သွေးလည်ပတ်မှုအခြေအနေ ခွင့်ပြုရင် ဒီနေ့ ပထမဆုံးအကြိမ်အနေနဲ့ ကုတင်ဘေးစောင်းမှာ ထိုင်နိုင်အောင် ကူညီပေးပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "an die Bettkante mobilisieren",
+        "note": "To mobilise to the edge of the bed."
+      },
+      {
+        "phrase": "mit Unterstützung / am Rollator mobilisieren",
+        "note": "With assistance / using a walker."
+      },
+      {
+        "phrase": "kreislaufstabil sein",
+        "note": "To be hemodynamically stable for mobilisation."
+      }
+    ],
+    "register": "formal",
+    "notes": "Use 'mobilisieren' with colleagues/doctors; with patients you can add plain phrasing like 'kurz an die Bettkante setzen'.",
+    "common_mistake": "Using 'bewegen' in documentation when 'mobilisieren' is the standard nursing term.",
+    "reviewed": true,
+    "source_note": "Standard German nursing terminology.",
+    "praeteritum": "mobilisierte",
+    "partizip2": "mobilisiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden (Akk) an die Bettkante / in den Stand mobilisieren"
+  },
+  {
+    "id": "md-013",
+    "type": "noun",
+    "de": "Flüssigkeitsbilanz",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Nutrition, Fluids & Elimination",
+    "meaning_en": "fluid balance (intake vs. output chart)",
+    "meaning_my": "အရည်ဝင်နှုန်းနှင့် ထွက်နှုန်း ချိန်ညှိမှတ်တမ်း (I/O chart)",
+    "example_de": "Bitte führen wir bei Frau Klein eine genaue Flüssigkeitsbilanz über 24 Stunden.",
+    "example_en": "Please let's keep an accurate 24-hour fluid balance for Ms. Klein.",
+    "example_my": "မစ္စကလိုင်းအတွက် ၂၄ နာရီ အရည်အဝင်အထွက်မှတ်တမ်းကို တိတိကျကျ မှတ်ပေးကြရအောင်။",
+    "collocations": [
+      {
+        "phrase": "eine Flüssigkeitsbilanz führen / erstellen",
+        "note": "To keep a fluid balance chart."
+      },
+      {
+        "phrase": "Einfuhr und Ausfuhr dokumentieren",
+        "note": "Intake (Einfuhr) and output (Ausfuhr)."
+      },
+      {
+        "phrase": "eine positive / negative Bilanz",
+        "note": "Net positive vs. net negative balance."
+      }
+    ],
+    "register": "formal",
+    "notes": "Memorize the pair: 'die Einfuhr' (intake) and 'die Ausfuhr' (output).",
+    "common_mistake": "Saying 'Wasserbilanz' instead of 'Flüssigkeitsbilanz'.",
+    "reviewed": false,
+    "source_note": "check: Verify natural Burmese hospital phrasing for 'Flüssigkeitsbilanz'; German clinical term is standard.",
+    "article": "die",
+    "plural": "Flüssigkeitsbilanzen"
+  },
+  {
+    "id": "md-014",
+    "type": "noun",
+    "de": "Ausscheidung",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nutrition, Fluids & Elimination",
+    "meaning_en": "excretion / urination and bowel movements (clinical umbrella term)",
+    "meaning_my": "ဆီးနှင့်ဝမ်း စွန့်ထုတ်မှု",
+    "example_de": "Bitte beobachten Sie nach der Operation die Urinausscheidung und fragen Sie nach dem ersten Stuhlgang.",
+    "example_en": "Please observe urine output after the operation and ask about the first bowel movement.",
+    "example_my": "ခွဲစိတ်ပြီးနောက် ဆီးစွန့်ထုတ်မှုကို စောင့်ကြည့်ပေးပြီး ပထမဆုံးဝမ်းသွားပြီးပြီလား မေးပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "die Urinausscheidung beobachten",
+        "note": "Monitoring urine output."
+      },
+      {
+        "phrase": "Wasser lassen / Stuhlgang haben",
+        "note": "Polite, patient-friendly expressions (prefer these when talking directly to patients)."
+      },
+      {
+        "phrase": "Harnverhalt / Verstopfung",
+        "note": "Urinary retention / constipation."
+      }
+    ],
+    "register": "formal",
+    "notes": "Use 'Ausscheidung' with colleagues/documentation; with patients, say 'Konnten Sie schon Wasser lassen?' or 'Hatten Sie schon Stuhlgang?'.",
+    "common_mistake": "Using overly clinical 'Miktion' or 'Defäkation' when talking to elderly patients.",
+    "reviewed": true,
+    "source_note": "Standard German nursing communication.",
+    "article": "die",
+    "plural": "Ausscheidungen"
+  },
+  {
+    "id": "md-015",
+    "type": "noun",
+    "de": "Händedesinfektion",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Prevention",
+    "meaning_en": "hand disinfection / hand sanitising",
+    "meaning_my": "လက်ပိုးသတ်သန့်စင်ခြင်း",
+    "example_de": "Bitte führen Sie vor dem Betreten des Isolationszimmers eine gründliche Händedesinfektion durch.",
+    "example_en": "Please perform thorough hand disinfection before entering the isolation room.",
+    "example_my": "သီးသန့်ခွဲထားတဲ့အခန်းထဲ မဝင်ခင် လက်ကို သေချာပိုးသတ်သန့်စင်ပေးပါရှင်။",
+    "collocations": [
+      {
+        "phrase": "eine hygienische Händedesinfektion durchführen",
+        "note": "Standard clinical phrase."
+      },
+      {
+        "phrase": "die Einwirkzeit beachten",
+        "note": "To observe the required contact time."
+      },
+      {
+        "phrase": "Schutzkleidung anlegen / ablegen",
+        "note": "To put on / take off protective gear (PPE)."
+      }
+    ],
+    "register": "formal",
+    "notes": "Notice 'anlegen/ablegen' for Schutzkleidung (gowns/gloves) sounds much more professional than 'anziehen/ausziehen'.",
+    "common_mistake": "Saying 'Hände waschen' when you specifically mean alcohol-based 'Händedesinfektion'.",
+    "reviewed": true,
+    "source_note": "Standard German infection-prevention terminology.",
+    "article": "die",
+    "plural": "Händedesinfektionen"
+  },
+  {
+    "id": "md-016",
+    "type": "phrase",
+    "de": "der Zustand verschlechtert sich",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Warning Signs & Emergencies",
+    "meaning_en": "the patient's condition is deteriorating",
+    "meaning_my": "လူနာ၏ အခြေအနေ ပိုဆိုးလာနေသည်",
+    "example_de": "Herr Doktor, der Allgemeinzustand von Herrn Bergmann hat sich innerhalb der letzten halben Stunde deutlich verschlechtert.",
+    "example_en": "Doctor, Mr. Bergmann's general condition has noticeably deteriorated within the last half hour.",
+    "example_my": "ဆရာ၊ မစ္စတာဘာ့ဂ်မန်းရဲ့ အထွေထွေအခြေအနေက လွန်ခဲ့တဲ့ နာရီဝက်အတွင်း သိသိသာသာ ပိုဆိုးလာပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Allgemeinzustand (AZ) verschlechtert sich akut",
+        "note": "Clear escalation trigger."
+      },
+      {
+        "phrase": "sich stabilisieren / sich bessern",
+        "note": "Opposite trajectories."
+      },
+      {
+        "phrase": "Könnten Sie zeitnah vorbeikommen?",
+        "note": "Polite yet urgent request for physician review ('zeitnah' = promptly)."
+      }
+    ],
+    "register": "formal",
+    "notes": "Always follow up immediately with concrete observations (vitals, alertness, pain, skin color, drain output).",
+    "common_mistake": "Saying 'Der Patient wird schlechter' — 'der Zustand verschlechtert sich' is precise and clinical.",
+    "reviewed": true,
+    "source_note": "Standard German clinical escalation language.",
+    "function": "Escalating acute patient deterioration to a physician",
+    "alternatives": [
+      "Der Patient wirkt zunehmend instabil.",
+      "Es hat sich eine akute Verschlechterung eingestellt."
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Hallo Herr Doktor, der Zustand von Herrn Bergmann in Zimmer 9 verschlechtert sich gerade: Er ist kaltschweißig und der Blutdruck fällt ab.",
+        "en": "Hello Doctor, Mr. Bergmann's condition in Room 9 is deteriorating right now: he is cold-sweaty and his blood pressure is dropping."
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Danke für den schnellen Anruf, ich komme sofort auf Station.",
+        "en": "Thanks for the quick call, I am coming to the ward immediately."
+      }
+    ]
+  },
+  {
+    "id": "md-017",
+    "type": "verb",
+    "de": "dokumentieren",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Documentation",
+    "meaning_en": "to document / record in the patient's chart",
+    "meaning_my": "လူနာမှတ်တမ်းတွင် စနစ်တကျ မှတ်တမ်းတင်သည်",
+    "example_de": "Alle Veränderungen an der Wunde müssen lückenlos und zeitnah dokumentiert werden.",
+    "example_en": "All changes to the wound must be documented completely and promptly.",
+    "example_my": "အနာမှာ ဖြစ်ပေါ်တဲ့ ပြောင်းလဲမှုအားလုံးကို ဟာကွက်မရှိဘဲ အချိန်နဲ့တစ်ပြေးညီ မှတ်တမ်းတင်ထားရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "lückenlos / nachvollziehbar dokumentieren",
+        "note": "Completely / traceably — key legal standard in German nursing."
+      },
+      {
+        "phrase": "einen Verlaufseintrag schreiben",
+        "note": "To write a progress note."
+      }
+    ],
+    "register": "formal",
+    "notes": "German nursing documentation favors objective, non-judgmental phrasing ('Patient äußert Schmerzen' instead of 'Patient jammert').",
+    "common_mistake": "Writing subjective interpretations instead of observable facts in Pflegebericht.",
+    "reviewed": true,
+    "source_note": "Standard German nursing documentation practice.",
+    "praeteritum": "dokumentierte",
+    "partizip2": "dokumentiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) dokumentieren"
+  },
+  {
+    "id": "md-018",
+    "type": "noun",
+    "de": "Aufnahme",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Admission & Discharge",
+    "meaning_en": "hospital admission (also intake, recording)",
+    "meaning_my": "ဆေးရုံတက်ရောက်လက်ခံခြင်း",
+    "example_de": "Bei der stationären Aufnahme erfassen wir zuerst Ihre Vorerkrankungen und Allergien.",
+    "example_en": "During inpatient admission we first record your pre-existing conditions and allergies.",
+    "example_my": "ဆေးရုံအတွင်းလူနာအဖြစ် လက်ခံချိန်မှာ အရင်ရှိပြီးသားရောဂါအခံတွေနဲ့ ဓာတ်မတည့်တာတွေကို အရင်မှတ်တမ်းတင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Aufnahmegespräch führen",
+        "note": "To conduct an admission interview."
+      },
+      {
+        "phrase": "stationäre / ambulante Aufnahme",
+        "note": "Inpatient vs. outpatient admission."
+      },
+      {
+        "phrase": "die Pflegeanamnese erheben",
+        "note": "To take the nursing history."
+      }
+    ],
+    "register": "formal",
+    "notes": "Opposite is 'die Entlassung' (discharge).",
+    "common_mistake": "Confusing 'Aufnahme' (admission) with 'Notaufnahme' (emergency department / ER).",
+    "reviewed": true,
+    "source_note": "Standard German hospital terminology.",
+    "article": "die",
+    "plural": "Aufnahmen"
+  },
+  {
+    "id": "md-019",
+    "type": "noun",
+    "de": "Entlassungsbrief",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Admission & Discharge",
+    "meaning_en": "hospital discharge summary / letter",
+    "meaning_my": "ဆေးရုံဆင်းစာ / ကုသမှုအကျဉ်းချုပ်မှတ်တမ်း",
+    "example_de": "Geben Sie den vorläufigen Entlassungsbrief bitte zeitnah bei Ihrer Hausärztin ab.",
+    "example_en": "Please hand in the preliminary discharge summary promptly to your family doctor.",
+    "example_my": "ယာယီဆေးရုံဆင်းစာကို မိသားစုဆရာဝန်ဆီ အမြန်ဆုံးသွားပြပေးပါနော်။",
+    "collocations": [
+      {
+        "phrase": "der vorläufige Entlassungsbrief / Arztbrief",
+        "note": "Preliminary discharge letter handed to the patient at discharge."
+      },
+      {
+        "phrase": "die Entlassung vorbereiten",
+        "note": "To prepare discharge (meds plan, transport, wound supplies)."
+      }
+    ],
+    "register": "formal",
+    "notes": "Patients often call it 'Arztbrief'. Also check whether a 'Pflegeüberleitungsbogen' is needed for home care/rehab.",
+    "common_mistake": "Saying 'Entlassungspapier' — use 'Entlassungsbrief' or 'Entlassungsbericht'.",
+    "reviewed": true,
+    "source_note": "Standard German hospital terminology.",
+    "article": "der",
+    "plural": "Entlassungsbriefe"
+  },
+  {
+    "id": "md-020",
+    "type": "noun",
+    "de": "Angehörige",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Talking to Patients & Relatives",
+    "meaning_en": "relatives, next of kin",
+    "meaning_my": "လူနာ၏ မိသားစုဝင် / ဆွေမျိုးသားချင်းများ",
+    "example_de": "Aus Gründen der Schweigepflicht darf ich telefonisch leider keine Auskunft an unbekannte Angehörige geben.",
+    "example_en": "For confidentiality reasons, I am unfortunately not allowed to give information by phone to unverified relatives.",
+    "example_my": "လူနာလျှို့ဝှက်ချက်ထိန်းသိမ်းရေးစည်းကမ်းအရ အတည်မပြုရသေးတဲ့ မိသားစုဝင်တွေကို ဖုန်းနဲ့ အချက်အလက်ပေးခွင့် မရှိပါဘူးရှင်။",
+    "collocations": [
+      {
+        "phrase": "die nächsten Angehörigen benachrichtigen",
+        "note": "To notify next of kin."
+      },
+      {
+        "phrase": "ein Angehörigengespräch vereinbaren",
+        "note": "To arrange a formal talk between doctor and relatives."
+      },
+      {
+        "phrase": "der Schweigepflicht unterliegen",
+        "note": "To be bound by medical confidentiality."
+      }
+    ],
+    "register": "formal",
+    "notes": "Nominalized adjective! Declines like an adjective: 'ein Angehöriger', 'eine Angehörige', 'die Angehörigen'.",
+    "common_mistake": "Saying 'die Familie' in formal documentation when 'Angehörige' is the standard legal/clinical term.",
+    "reviewed": true,
+    "source_note": "Standard German hospital & legal terminology.",
+    "article": "der/die",
+    "plural": "Angehörige (die Angehörigen)"
+  }
+]

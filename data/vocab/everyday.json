@@ -1,0 +1,731 @@
+[
+  {
+    "id": "ev-001",
+    "type": "verb",
+    "de": "vereinbaren",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Appointments & Offices",
+    "meaning_en": "to arrange, to agree on (an appointment/terms)",
+    "meaning_my": "ချိန်းဆိုသည် / သဘောတူသတ်မှတ်သည်",
+    "example_de": "Ich möchte gerne telefonisch einen Termin zur Vorsorge vereinbaren.",
+    "example_en": "I would like to arrange a preventive check-up appointment by phone.",
+    "example_my": "ကြိုတင်စစ်ဆေးမှုအတွက် ဖုန်းနဲ့ ရက်ချိန်းတစ်ခု ယူချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Termin vereinbaren",
+        "note": "Standard formal/neutral phrasing for making an appointment."
+      },
+      {
+        "phrase": "etwas verbindlich vereinbaren",
+        "note": "To agree on something bindingly (contracts, schedules)."
+      },
+      {
+        "phrase": "einen Ersatztermin vereinbaren",
+        "note": "To arrange a replacement appointment."
+      }
+    ],
+    "register": "formal",
+    "notes": "More precise and professional than 'einen Termin machen'.",
+    "common_mistake": "Saying 'einen Termin nehmen' (literal calque from English 'take an appointment'). Use 'vereinbaren' or 'ausmachen'.",
+    "reviewed": true,
+    "source_note": "Standard contemporary German (Duden/DWDS usage).",
+    "praeteritum": "vereinbarte",
+    "partizip2": "vereinbart",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) mit jemandem (Dat) vereinbaren"
+  },
+  {
+    "id": "ev-002",
+    "type": "noun",
+    "de": "Bescheinigung",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Appointments & Offices",
+    "meaning_en": "official certificate, written confirmation",
+    "meaning_my": "တရားဝင် ထောက်ခံစာ / အတည်ပြုစာရွက်",
+    "example_de": "Könnten Sie mir bitte eine Bescheinigung über die Anmeldung ausstellen?",
+    "example_en": "Could you please issue me a certificate confirming my registration?",
+    "example_my": "မှတ်ပုံတင်ထားကြောင်း ထောက်ခံစာတစ်စောင် ထုတ်ပေးလို့ ရမလားရှင်။",
+    "collocations": [
+      {
+        "phrase": "eine Bescheinigung ausstellen",
+        "note": "Standard verb for issuing an official certificate."
+      },
+      {
+        "phrase": "eine Bescheinigung vorlegen",
+        "note": "To present/submit a certificate at an office."
+      },
+      {
+        "phrase": "die Meldebescheinigung / Arbeitgeberbescheinigung",
+        "note": "Common compound forms in German bureaucracy."
+      }
+    ],
+    "register": "formal",
+    "notes": "Used across Bürgerbüro, doctors, employers, and banks. Stronger than casual 'Zettel'.",
+    "common_mistake": "Using 'Zertifikat' for everyday administrative confirmations (Zertifikat is mainly for exams/qualifications).",
+    "reviewed": true,
+    "source_note": "Standard administrative German.",
+    "article": "die",
+    "plural": "Bescheinigungen"
+  },
+  {
+    "id": "ev-003",
+    "type": "adj",
+    "de": "fristgerecht",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Appointments & Offices",
+    "meaning_en": "on time, within the official deadline",
+    "meaning_my": "သတ်မှတ်ရက်အတွင်း / အချိန်မီ (တရားဝင်)",
+    "example_de": "Die Unterlagen müssen fristgerecht bis Ende des Monats eingereicht werden.",
+    "example_en": "The documents must be submitted within the deadline by the end of the month.",
+    "example_my": "စာရွက်စာတမ်းတွေကို လကုန်မတိုင်ခင် သတ်မှတ်ရက်အတွင်း တင်သွင်းရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "fristgerecht kündigen",
+        "note": "To give notice within the contractual notice period."
+      },
+      {
+        "phrase": "fristgerecht einreichen / überweisen",
+        "note": "To submit documents or transfer money before the deadline."
+      }
+    ],
+    "register": "formal",
+    "notes": "Essential for Ausländerbehörde, Krankenkasse, rental contracts, and job notices.",
+    "common_mistake": "Confusing 'pünktlich' (punctual for meetings/trains) with 'fristgerecht' (meeting a legal/contractual deadline).",
+    "reviewed": true,
+    "source_note": "Standard legal/administrative German.",
+    "comparative": "— (usually ungraded)",
+    "superlative": "—",
+    "opposite": "verspätet / fristlos (different legal meaning)"
+  },
+  {
+    "id": "ev-004",
+    "type": "noun",
+    "de": "Nebenkostenabrechnung",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Housing & Landlord",
+    "meaning_en": "annual utility/service charge statement",
+    "meaning_my": "နှစ်စဉ် အိမ်ခန်းဝန်ဆောင်ခနှင့် ရေမီးအပူပေးခ ရှင်းတမ်း",
+    "example_de": "In der Nebenkostenabrechnung für letztes Jahr gibt es eine hohe Nachzahlung.",
+    "example_en": "In last year's utility statement there is a high additional payment due.",
+    "example_my": "မနှစ်က အိမ်ခန်းဝန်ဆောင်ခရှင်းတမ်းမှာ ထပ်ဆောင်းပေးရမယ့်ငွေ တော်တော်များနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Nebenkostenabrechnung prüfen",
+        "note": "To check the utility bill for errors."
+      },
+      {
+        "phrase": "Widerspruch gegen die Abrechnung einlegen",
+        "note": "To formally object to an incorrect bill."
+      },
+      {
+        "phrase": "eine Nachzahlung / ein Guthaben haben",
+        "note": "To owe extra vs. receive a refund."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Often also called 'Betriebskostenabrechnung' in formal rental letters.",
+    "common_mistake": "Calling it 'Stromrechnung' — electricity (Strom) is usually paid directly to a provider, separate from Nebenkosten.",
+    "reviewed": true,
+    "source_note": "Standard German tenancy terminology.",
+    "article": "die",
+    "plural": "Nebenkostenabrechnungen"
+  },
+  {
+    "id": "ev-005",
+    "type": "phrase",
+    "de": "einen Mangel melden",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Housing & Landlord",
+    "meaning_en": "to report a defect (in an apartment or product)",
+    "meaning_my": "ချို့ယွင်းချက်ကို အကြောင်းကြားတိုင်ကြားသည်",
+    "example_de": "Ich rufe an, um einen Mangel in meiner Wohnung zu melden: Die Heizung im Schlafzimmer bleibt kalt.",
+    "example_en": "I am calling to report a defect in my apartment: the heater in the bedroom stays cold.",
+    "example_my": "အိမ်ခန်းထဲက ချို့ယွင်းချက်တစ်ခု အကြောင်းကြားချင်လို့ ဖုန်းဆက်တာပါ။ အိပ်ခန်းထဲက အပူပေးစက်က အေးနေတုန်းပဲ။",
+    "collocations": [
+      {
+        "phrase": "einen Mangel schriftlich melden",
+        "note": "Important in Germany for legal proof with landlords."
+      },
+      {
+        "phrase": "einen Mangel beheben lassen",
+        "note": "To have a defect fixed/repaired."
+      }
+    ],
+    "register": "formal",
+    "notes": "'Mangel' (plural: Mängel) is the exact tenancy-law word for heating failure, mold (Schimmel), or leaks.",
+    "common_mistake": "Using 'Problem sagen' instead of 'einen Mangel melden' or 'auf einen Mangel hinweisen'.",
+    "reviewed": true,
+    "source_note": "Standard German tenancy communication.",
+    "function": "Reporting an apartment defect formally",
+    "alternatives": [
+      "Ich möchte Sie auf einen Schaden hinweisen.",
+      "In meiner Wohnung ist etwas defekt."
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Mieterin",
+        "de": "Guten Tag, ich möchte einen Mangel melden: Im Bad tropft der Wasserhahn seit gestern.",
+        "en": "Hello, I would like to report a defect: the tap in the bathroom has been dripping since yesterday."
+      },
+      {
+        "speaker": "Hausverwaltung",
+        "de": "Danke für die Info. Ich beauftrage direkt einen Klempner.",
+        "en": "Thanks for the info. I will call a plumber right away."
+      }
+    ]
+  },
+  {
+    "id": "ev-006",
+    "type": "noun",
+    "de": "Kündigungsfrist",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Housing & Landlord",
+    "meaning_en": "notice period (for terminating a contract)",
+    "meaning_my": "စာချုပ်ဖျက်သိမ်းရန် ကြိုတင်အကြောင်းကြားရမည့်ကာလ",
+    "example_de": "Wie lang ist die Kündigungsfrist bei meinem aktuellen Mietvertrag?",
+    "example_en": "How long is the notice period in my current rental contract?",
+    "example_my": "ကျွန်မရဲ့ လက်ရှိအိမ်ငှားစာချုပ်မှာ ကြိုတင်အကြောင်းကြားရမယ့်ကာလ ဘယ်လောက်ကြာလဲ။",
+    "collocations": [
+      {
+        "phrase": "die Kündigungsfrist einhalten",
+        "note": "To observe/meet the notice period."
+      },
+      {
+        "phrase": "eine Kündigungsfrist von drei Monaten haben",
+        "note": "Standard statutory rental notice period in Germany."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Applies to apartments, mobile phone contracts, gyms, and employment contracts.",
+    "common_mistake": "Forgetting that 'Kündigungsfrist' is feminine (die Frist).",
+    "reviewed": true,
+    "source_note": "Standard German contract vocabulary.",
+    "article": "die",
+    "plural": "Kündigungsfristen"
+  },
+  {
+    "id": "ev-007",
+    "type": "verb",
+    "de": "beantragen",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Banking & Insurance",
+    "meaning_en": "to apply for formally (a permit, benefit, card, leave)",
+    "meaning_my": "တရားဝင် လျှောက်ထားသည်",
+    "example_de": "Ich muss bei der Krankenkasse eine neue Gesundheitskarte beantragen.",
+    "example_en": "I have to apply for a new health insurance card from my health insurer.",
+    "example_my": "ကျန်းမာရေးအာမခံကုမ္ပဏီမှာ ကျန်းမာရေးကတ်အသစ် လျှောက်ထားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Aufenthaltstitel beantragen",
+        "note": "To apply for a residence permit."
+      },
+      {
+        "phrase": "Urlaub / Elternzeit beantragen",
+        "note": "Also high-frequency at work."
+      },
+      {
+        "phrase": "einen Antrag auf etwas (Akk) stellen",
+        "note": "Formal noun-verb equivalent (Funktionsverbgefüge)."
+      }
+    ],
+    "register": "formal",
+    "notes": "Used for benefits, cards, visas, leave. For jobs, use 'sich bewerben um'.",
+    "common_mistake": "Using 'beantragen' for applying for a job (wrong: 'Ich beantrage die Stelle' -> right: 'Ich bewerbe mich um die Stelle').",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "beantragte",
+    "partizip2": "beantragt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) bei jemandem (Dat) beantragen"
+  },
+  {
+    "id": "ev-008",
+    "type": "noun",
+    "de": "Überweisung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Insurance",
+    "meaning_en": "1) bank transfer; 2) medical referral slip",
+    "meaning_my": "၁) ဘဏ်ငွေလွှဲခြင်း၊ ၂) အထူးကုဆရာဝန်ထံ လွှဲပြောင်းစာ",
+    "example_de": "Für den Facharzttermin brauche ich eine Überweisung von meiner Hausärztin.",
+    "example_en": "For the specialist appointment I need a referral from my family doctor.",
+    "example_my": "အထူးကုဆရာဝန်နဲ့ ပြဖို့ မိသားစုဆရာဝန်ဆီက လွှဲစာတစ်စောင် လိုတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Überweisung tätigen / ausführen",
+        "note": "Banking context: to make a bank transfer."
+      },
+      {
+        "phrase": "eine Überweisung zum Facharzt ausstellen",
+        "note": "Healthcare context: to issue a medical referral."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Dual everyday meaning — critical for living in Germany (both Sparkasse/bank and Hausarzt).",
+    "common_mistake": "Confusing 'Überweisung' (bank transfer / referral) with 'Einweisung' (hospital admission referral).",
+    "reviewed": true,
+    "source_note": "Standard German banking & healthcare usage.",
+    "article": "die",
+    "plural": "Überweisungen"
+  },
+  {
+    "id": "ev-009",
+    "type": "noun",
+    "de": "Beitrag",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Banking & Insurance",
+    "meaning_en": "1) contribution/fee (insurance, club); 2) contribution to a discussion",
+    "meaning_my": "၁) အာမခံကြေး/အသင်းဝင်ကြေး၊ ၂) ဆွေးနွေးမှုတွင် ပါဝင်ပြောဆိုချက်",
+    "example_de": "Der monatliche Beitrag für die Krankenkasse wird automatisch vom Gehalt abgezogen.",
+    "example_en": "The monthly health insurance contribution is automatically deducted from the salary.",
+    "example_my": "လစဉ် ကျန်းမာရေးအာမခံကြေးကို လစာထဲကနေ အလိုအလျောက် ဖြတ်ယူပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "den Rundfunkbeitrag zahlen",
+        "note": "Public broadcasting fee (ARD/ZDF) in Germany."
+      },
+      {
+        "phrase": "einen wichtigen Beitrag leisten",
+        "note": "C1 workplace chunk: to make an important contribution."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Notice the plural umlaut: die Beiträge.",
+    "common_mistake": "Using 'Preis' for insurance or broadcasting fees; German uses 'Beitrag' or 'Gebühr'.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "article": "der",
+    "plural": "Beiträge"
+  },
+  {
+    "id": "ev-010",
+    "type": "noun",
+    "de": "Anschluss",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Transport",
+    "meaning_en": "connecting train/bus; also phone/internet connection",
+    "meaning_my": "ဆက်စီးရမည့် ရထား/ဘတ်စ်ကား၊ အင်တာနက်လိုင်းချိတ်ဆက်မှု",
+    "example_de": "Wegen der Verspätung des Regionalzugs habe ich leider meinen Anschluss verpasst.",
+    "example_en": "Because of the regional train's delay, I unfortunately missed my connection.",
+    "example_my": "ဒေသတွင်းရထား နောက်ကျသွားလို့ ဆက်စီးရမယ့်ရထား လွတ်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "den Anschluss verpassen / erreichen",
+        "note": "To miss / catch a connecting train or bus."
+      },
+      {
+        "phrase": "einen Internetanschluss einrichten lassen",
+        "note": "Housing context: setting up home internet."
+      },
+      {
+        "phrase": "im Anschluss an + Akk",
+        "note": "C1 temporal chunk: immediately following something (e.g. 'Im Anschluss an die Übergabe')."
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Im Anschluss an' is extremely useful in both hospital meetings and everyday scheduling.",
+    "common_mistake": "Saying 'die Verbindung verlieren' when you mean missing a connecting train ('den Anschluss verpassen').",
+    "reviewed": true,
+    "source_note": "Standard German (DB / everyday usage).",
+    "article": "der",
+    "plural": "Anschlüsse"
+  },
+  {
+    "id": "ev-011",
+    "type": "verb",
+    "de": "ausfallen",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Transport",
+    "meaning_en": "1) to be cancelled (train, class); 2) to fail/break down; 3) to be off sick (staff)",
+    "meaning_my": "၁) ဖျက်သိမ်းခံရသည်၊ ၂) စက်ပျက်သည်၊ ၃) ဝန်ထမ်းမလာနိုင်ဖြစ်သည်",
+    "example_de": "Heute Morgen fällt der Zug nach Frankfurt leider kurzfristig aus.",
+    "example_en": "This morning the train to Frankfurt is unfortunately cancelled at short notice.",
+    "example_my": "ဒီမနက် ဖရန့်ဖတ်သွားတဲ့ရထားက ရုတ်တရက် ဖျက်သိမ်းလိုက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "kurzfristig ausfallen",
+        "note": "To be cancelled or drop out at short notice."
+      },
+      {
+        "phrase": "krankheitsbedingt ausfallen",
+        "note": "High-frequency hospital phrase: to be absent due to illness."
+      },
+      {
+        "phrase": "die Heizung / der Strom fällt aus",
+        "note": "Heating or power fails."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Crucial verb connecting transport, housing, and shift planning ('Zwei Kollegen fallen heute aus').",
+    "common_mistake": "Using passive 'Der Zug wird ausgefallen' — 'ausfallen' is intransitive and takes 'sein' in Perfekt ('ist ausgefallen').",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "fiel aus",
+    "partizip2": "ausgefallen",
+    "auxiliary": "sein",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas/jemand fällt aus"
+  },
+  {
+    "id": "ev-012",
+    "type": "verb",
+    "de": "nachvollziehen",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Feelings & Opinions",
+    "meaning_en": "to understand someone's reasoning or feelings, to follow logically",
+    "meaning_my": "နားလည်သဘောပေါက်သည် / စာနာနားလည်နိုင်သည်",
+    "example_de": "Ich kann Ihre Sorge gut nachvollziehen, aber die Situation ist im Moment stabil.",
+    "example_en": "I can well understand your concern, but the situation is stable at the moment.",
+    "example_my": "ရှင့်ရဲ့ စိုးရိမ်မှုကို ကျွန်မ ကောင်းကောင်းနားလည်ပါတယ်၊ ဒါပေမဲ့ လောလောဆယ် အခြေအနေက တည်ငြိမ်နေပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas gut / schwer nachvollziehen können",
+        "note": "Almost always paired with 'können'."
+      },
+      {
+        "phrase": "eine Entscheidung nachvollziehen",
+        "note": "To see the logic behind a decision."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Sounds far more empathetic and C1-natural than simply saying 'Ich verstehe Sie'.",
+    "common_mistake": "Forming Partizip II as 'nachgevollzogen' (WRONG!). Because 'vollziehen' is inseparable, the correct Partizip II is 'nachvollzogen' (no '-ge-'). In everyday speech it is mostly used with 'können' ('Das kann ich gut nachvollziehen').",
+    "reviewed": true,
+    "source_note": "Standard contemporary German (Duden confirms separable finite form, mostly used in infinitive with können).",
+    "praeteritum": "vollzog nach",
+    "partizip2": "nachvollzogen",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) nachvollziehen"
+  },
+  {
+    "id": "ev-013",
+    "type": "noun",
+    "de": "Eindruck",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Feelings & Opinions",
+    "meaning_en": "impression, sense",
+    "meaning_my": "ထင်မြင်ချက် / ခံစားရသည့်အသွင်",
+    "example_de": "Ich habe den Eindruck, dass der Patient heute deutlich ruhiger wirkt als gestern.",
+    "example_en": "I have the impression that the patient seems noticeably calmer today than yesterday.",
+    "example_my": "လူနာက မနေ့ကထက် ဒီနေ့ ပိုပြီးတည်ငြိမ်နေပုံရတယ်လို့ ကျွန်မ ထင်မိတယ်။",
+    "collocations": [
+      {
+        "phrase": "den Eindruck haben, dass …",
+        "note": "Polite hedging phrase — avoids sounding overly blunt or diagnostic."
+      },
+      {
+        "phrase": "einen guten / unsicheren Eindruck machen",
+        "note": "To make a good / uncertain impression."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Extremely useful in nursing handovers and polite disagreement because it frames a statement as an observation.",
+    "common_mistake": "Using nominative 'Ich habe der Eindruck' instead of accusative 'den Eindruck'.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "article": "der",
+    "plural": "Eindrücke"
+  },
+  {
+    "id": "ev-014",
+    "type": "phrase",
+    "de": "sich lohnen",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Shopping & Plans",
+    "meaning_en": "to be worth it, to pay off",
+    "meaning_my": "တန်သည် / အကျိုးရှိသည်",
+    "example_de": "Bei den vielen Fahrten im Monat lohnt sich das Deutschlandticket auf jeden Fall.",
+    "example_en": "With so many trips a month, the Deutschlandticket is definitely worth it.",
+    "example_my": "တစ်လကို ခရီးတွေအများကြီးသွားရတာဆိုတော့ Deutschlandticket က သေချာပေါက် တန်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Es lohnt sich, + zu + Infinitiv",
+        "note": "e.g., 'Es lohnt sich, frühzeitig zu buchen.'"
+      },
+      {
+        "phrase": "Das lohnt sich kaum / auf jeden Fall",
+        "note": "Everyday spoken evaluation."
+      }
+    ],
+    "register": "neutral",
+    "notes": "High-frequency spoken expression for evaluating purchases, effort, and plans.",
+    "common_mistake": "Translating 'It is worth it' literally as 'Es ist wert es'. Use 'Es lohnt sich'.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "function": "Evaluating whether something is worth the money or effort",
+    "alternatives": [
+      "Das zahlt sich aus.",
+      "Der Aufwand ist es wert."
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Kollegin",
+        "de": "Meinst du, der Kurs am Wochenende lohnt sich?",
+        "en": "Do you think the weekend course is worth it?"
+      },
+      {
+        "speaker": "Du",
+        "de": "Ja, auf jeden Fall — vor allem, weil der Arbeitgeber die Kosten übernimmt.",
+        "en": "Yes, definitely — especially since the employer covers the costs."
+      }
+    ]
+  },
+  {
+    "id": "ev-015",
+    "type": "verb",
+    "de": "umtauschen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Shopping & Complaints",
+    "meaning_en": "to exchange (a purchased item or currency)",
+    "meaning_my": "ပြန်လဲလှယ်သည် (ပစ္စည်း/ငွေ)",
+    "example_de": "Kann ich die Arbeitsschuhe gegen eine Nummer größer umtauschen?",
+    "example_en": "Can I exchange the work shoes for one size larger?",
+    "example_my": "အလုပ်စီးဖိနပ်ကို တစ်ဆိုက်ပိုကြီးတာနဲ့ ပြန်လဲလို့ ရမလား။",
+    "collocations": [
+      {
+        "phrase": "etwas gegen den Kassenbon umtauschen",
+        "note": "To exchange an item with the receipt."
+      },
+      {
+        "phrase": "etwas zurückgeben und erstattet bekommen",
+        "note": "To return for a refund (different from exchanging)."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Distinguish 'umtauschen' (exchange for another item/size) from 'zurückgeben' (return for money back) and 'reklamieren' (complain about a defective item).",
+    "common_mistake": "Using 'wechseln' for returning clothes/shoes to a store ('wechseln' is for money, batteries, dressings, or clothes you wear).",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "tauschte um",
+    "partizip2": "umgetauscht",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) gegen etwas (Akk) umtauschen"
+  },
+  {
+    "id": "ev-016",
+    "type": "verb",
+    "de": "sich beschweren",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Problems & Complaints",
+    "meaning_en": "to complain formally or informally",
+    "meaning_my": "တိုင်ကြားသည် / မကျေနပ်ကြောင်း ပြောဆိုသည်",
+    "example_de": "Wenn das Paket wieder nicht zugestellt wird, beschwere ich mich beim Kundenservice.",
+    "example_en": "If the parcel is not delivered again, I will complain to customer service.",
+    "example_my": "ပါဆယ်ထုပ် ထပ်ပြီးမရောက်လာရင် ဝန်ဆောင်မှုဌာနကို တိုင်ကြားတော့မယ်။",
+    "collocations": [
+      {
+        "phrase": "sich über etwas (Akk) beschweren",
+        "note": "To complain ABOUT something."
+      },
+      {
+        "phrase": "sich bei jemandem (Dat) beschweren",
+        "note": "To complain TO someone/an institution."
+      },
+      {
+        "phrase": "eine Beschwerde einreichen",
+        "note": "Formal written complaint."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Careful: in medical German, 'die Beschwerden' (plural noun) means physical symptoms/complaints, e.g., 'Haben Sie aktuell Beschwerden?'",
+    "common_mistake": "Confusing 'über + Akk' (topic) and 'bei + Dat' (recipient of complaint).",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "praeteritum": "beschwerte sich",
+    "partizip2": "sich beschwert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": true,
+    "valency": "sich bei jemandem (Dat) über etwas (Akk) beschweren"
+  },
+  {
+    "id": "ev-017",
+    "type": "phrase",
+    "de": "in Frage kommen",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Plans & Opinions",
+    "meaning_en": "to be an option / to be out of the question (negated)",
+    "meaning_my": "စဉ်းစားနိုင်သည့် ရွေးချယ်စရာဖြစ်သည် / (မဖြစ်နိုင်) လုံးဝမစဉ်းစားနိုင်",
+    "example_de": "Eine Wohnung ohne gute Busverbindung zur Klinik kommt für mich nicht in Frage.",
+    "example_en": "An apartment without a good bus connection to the hospital is out of the question for me.",
+    "example_my": "ဆေးရုံကို ဘတ်စ်ကားလမ်းကြောင်းကောင်းကောင်းမရှိတဲ့ အိမ်ခန်းကတော့ ကျွန်မအတွက် လုံးဝရွေးချယ်စရာ မဟုတ်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "für jemanden in Frage kommen",
+        "note": "To be a viable option for someone."
+      },
+      {
+        "phrase": "überhaupt nicht in Frage kommen",
+        "note": "Firm, idiomatic refusal."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also spelled 'infrage kommen' (both Duden-accepted). Works equally well in housing search and shift negotiations.",
+    "common_mistake": "Translating 'out of the question' literally as 'aus der Frage'.",
+    "reviewed": true,
+    "source_note": "Standard German idiom.",
+    "function": "Accepting or firmly ruling out an option",
+    "alternatives": [
+      "Das ist für mich keine Option.",
+      "Das wäre eine denkbare Lösung."
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Kollege",
+        "de": "Käme für dich nächste Woche ein zusätzlicher Nachtdienst in Frage?",
+        "en": "Would an extra night shift next week be an option for you?"
+      },
+      {
+        "speaker": "Du",
+        "de": "Nächste Woche leider gar nicht, aber übernächste Woche könnten wir darüber sprechen.",
+        "en": "Next week unfortunately not at all, but the week after we could talk about it."
+      }
+    ]
+  },
+  {
+    "id": "ev-018",
+    "type": "phrase",
+    "de": "auf dem Laufenden halten",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Small Talk & Plans",
+    "meaning_en": "to keep someone updated / informed",
+    "meaning_my": "နောက်ဆုံးအခြေအနေကို အဆက်မပြတ် အသိပေးထားသည်",
+    "example_de": "Sobald ich Rückmeldung vom Vermieter habe, halte ich dich auf dem Laufenden.",
+    "example_en": "As soon as I have feedback from the landlord, I will keep you updated.",
+    "example_my": "အိမ်ရှင်ဆီက အကြောင်းပြန်ချက်ရတာနဲ့ နောက်ဆုံးအခြေအနေကို ပြောပြပေးမယ်နော်။",
+    "collocations": [
+      {
+        "phrase": "jemanden auf dem Laufenden halten",
+        "note": "Active: keep someone informed."
+      },
+      {
+        "phrase": "auf dem Laufenden sein / bleiben",
+        "note": "State: to stay up to date."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Natural in both everyday messaging and reassuring relatives or colleagues.",
+    "common_mistake": "Forgetting to capitalize 'Laufenden' (nominalized participle).",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "function": "Promising follow-up updates",
+    "alternatives": [
+      "Ich gebe Ihnen Bescheid, sobald es Neuigkeiten gibt.",
+      "Ich melde mich, wenn ich mehr weiß."
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Angehörige",
+        "de": "Wissen Sie schon, wann mein Vater aus dem OP kommt?",
+        "en": "Do you already know when my father will come out of the OR?"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Noch nicht genau, aber wir halten Sie auf dem Laufenden, sobald er im Aufwachraum ist.",
+        "en": "Not exactly yet, but we will keep you updated as soon as he is in the recovery room."
+      }
+    ]
+  },
+  {
+    "id": "ev-019",
+    "type": "adj",
+    "de": "zuverlässig",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Small Talk & Opinions",
+    "meaning_en": "reliable, dependable",
+    "meaning_my": "အားကိုးရသော / ယုံကြည်စိတ်ချရသော",
+    "example_de": "Die neue Buslinie fährt zum Glück sehr zuverlässig, auch am Wochenende.",
+    "example_en": "Fortunately the new bus line runs very reliably, even on weekends.",
+    "example_my": "ဘတ်စ်ကားလိုင်းအသစ်က စနေတနင်္ဂနွေတွေမှာတောင် တော်တော်စိတ်ချရအောင် ပြေးဆွဲပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine zuverlässige Kollegin",
+        "note": "High praise in German workplaces."
+      },
+      {
+        "phrase": "zuverlässig funktionieren",
+        "note": "For devices, transport, or services."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Used for people, transport, medical devices, and information.",
+    "common_mistake": "Confusing 'zuverlässig' (reliable) with 'selbstbewusst' (confident) or 'zulässig' (permissible).",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "comparative": "zuverlässiger",
+    "superlative": "am zuverlässigsten",
+    "opposite": "unzuverlässig"
+  },
+  {
+    "id": "ev-020",
+    "type": "phrase",
+    "de": "Es kommt darauf an, ob …",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Feelings & Opinions",
+    "meaning_en": "It depends on whether …",
+    "meaning_my": "… ဟုတ်မဟုတ်အပေါ် မူတည်ပါတယ်",
+    "example_de": "Ob ich am Samstag mitkommen kann, kommt darauf an, wie mein Dienstplan aussieht.",
+    "example_en": "Whether I can come along on Saturday depends on what my shift schedule looks like.",
+    "example_my": "စနေနေ့ လိုက်နိုင်မလားဆိုတာက ကျွန်မရဲ့ ဂျူတီဇယား ဘယ်လိုထွက်မလဲအပေါ် မူတည်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Es kommt ganz darauf an.",
+        "note": "Spoken short answer: 'It really depends.'"
+      },
+      {
+        "phrase": "Das hängt davon ab, ob / wie …",
+        "note": "Slightly more formal synonym."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Essential B2→C1 spontaneous speech connector that buys thinking time while sounding natural.",
+    "common_mistake": "Using 'Es hängt auf' instead of 'Es hängt davon ab' or 'Es kommt darauf an'.",
+    "reviewed": true,
+    "source_note": "Standard German.",
+    "function": "Expressing a condition or nuanced answer",
+    "alternatives": [
+      "Das hängt davon ab, wie …",
+      "Je nachdem, wie es läuft."
+    ],
+    "mini_dialogue": [
+      {
+        "speaker": "Freundin",
+        "de": "Hast du am Sonntag Zeit für einen Kaffee?",
+        "en": "Do you have time for a coffee on Sunday?"
+      },
+      {
+        "speaker": "Du",
+        "de": "Es kommt darauf an, ob ich meinen Frühdienst noch getauscht bekomme.",
+        "en": "It depends on whether I manage to swap my early shift."
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "vocab_files": [
+    "./data/vocab/everyday.json",
+    "./data/vocab/work.json",
+    "./data/vocab/medical.json"
+  ],
+  "dialogues_files": [
+    "./data/dialogues.json"
+  ],
+  "speaking_file": "./data/speaking.json",
+  "roleplays_file": "./data/roleplays.json"
+}

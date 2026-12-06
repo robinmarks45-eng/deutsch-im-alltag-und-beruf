@@ -1,0 +1,250 @@
+{
+  "discourse": [
+    {
+      "id": "sp-d1",
+      "category": "Hedging & Clinical Assessment",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Soweit ich das beurteilen kann, …",
+      "en": "As far as I can judge / assess, …",
+      "my": "ကျွန်မ သုံးသပ်နိုင်သလောက်တော့ …",
+      "example_de": "Soweit ich das beurteilen kann, kommt der Patient mit der Schmerztherapie heute deutlich besser zurecht.",
+      "example_en": "As far as I can assess, the patient is coping noticeably better with pain management today.",
+      "note": "Signals professional boundaries without sounding unsure."
+    },
+    {
+      "id": "sp-d2",
+      "category": "Hedging & Clinical Assessment",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Ich habe den Eindruck, dass …",
+      "en": "I have the impression that …",
+      "my": "… လို့ ကျွန်မ ထင်မိပါတယ် / ခံစားရပါတယ်",
+      "example_de": "Ich habe den Eindruck, dass die Patientin das Aufklärungsgespräch noch nicht ganz verstanden hat.",
+      "example_en": "I have the impression that the patient has not yet fully understood the consent discussion.",
+      "note": "Great for raising subtle psychosocial or clinical observations during rounds."
+    },
+    {
+      "id": "sp-d3",
+      "category": "Weighing & Conditions",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Das hängt davon ab, ob / wie …",
+      "en": "That depends on whether / how …",
+      "my": "အဲဒါက … ဟုတ်မဟုတ် / ဘယ်လိုလဲအပေါ် မူတည်ပါတယ်",
+      "example_de": "Ob wir heute schon entlassen können, hängt davon ab, wie die Laborwerte ausfallen.",
+      "example_en": "Whether we can discharge today depends on how the lab results turn out.",
+      "note": "Prevents overpromising to patients or relatives."
+    },
+    {
+      "id": "sp-d4",
+      "category": "Diplomatic Pushback",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Einerseits verstehe ich …, andererseits …",
+      "en": "On the one hand I understand …, on the other hand …",
+      "my": "တစ်ဖက်က … ကို နားလည်ပေမယ့် တခြားတစ်ဖက်မှာ …",
+      "example_de": "Einerseits verstehe ich den Zeitdruck, andererseits dürfen wir bei der Übergabe keine kritischen Details weglassen.",
+      "example_en": "On the one hand I understand the time pressure, on the other hand we must not leave out critical details during handover.",
+      "note": "Classic C1 balanced argumentation structure."
+    },
+    {
+      "id": "sp-d5",
+      "category": "Structuring & Summarizing",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Kurz zusammengefasst bedeutet das für uns …",
+      "en": "Briefly summarized, for us this means …",
+      "my": "အတိုချုပ်ပြောရရင် ကျွန်မတို့အတွက် ဒါက … ဆိုလိုပါတယ်",
+      "example_de": "Kurz zusammengefasst bedeutet das für den Spätdienst: engmaschige Kontrolle und Rückruf beim Arzt bei Fieber.",
+      "example_en": "Briefly summarized, for the late shift this means: close monitoring and calling back the doctor in case of fever.",
+      "note": "Closes handovers and team discussions crisply."
+    },
+    {
+      "id": "sp-d6",
+      "category": "Perspective Framing",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Aus pflegerischer Sicht wäre es sinnvoll, …",
+      "en": "From a nursing perspective it would make sense to …",
+      "my": "သူနာပြုရှုထောင့်ကကြည့်ရင် … လုပ်တာ သင့်တော်ပါမယ်",
+      "example_de": "Aus pflegerischer Sicht wäre es sinnvoll, vor der Entlassung noch den Sozialdienst einzubinden.",
+      "example_en": "From a nursing perspective it would make sense to involve social services before discharge.",
+      "note": "Establishes your professional authority calmly in interdisciplinary rounds."
+    },
+    {
+      "id": "sp-d7",
+      "category": "Nuancing & Qualifying",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Im Vergleich zu gestern …",
+      "en": "Compared to yesterday …",
+      "my": "မနေ့ကနဲ့ နှိုင်းယှဉ်ကြည့်ရင် …",
+      "example_de": "Im Vergleich zu gestern ist der Patient heute deutlich mobiler und weniger schmerzgeplagt.",
+      "example_en": "Compared to yesterday, the patient is noticeably more mobile and less troubled by pain today.",
+      "note": "Turns vague descriptions into clear clinical trend reporting."
+    },
+    {
+      "id": "sp-d8",
+      "category": "Polite Suggestion",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Wäre es eine Option, …?",
+      "en": "Would it be an option to …?",
+      "my": "… လုပ်ဖို့ ရွေးချယ်စရာတစ်ခု ဖြစ်နိုင်မလား။",
+      "example_de": "Wäre es eine Option, die Pause heute in zwei Gruppen aufzuteilen?",
+      "example_en": "Would it be an option to split the break into two groups today?",
+      "note": "Low-friction way to suggest workflow improvements."
+    }
+  ],
+  "repair": [
+    {
+      "id": "sp-r1",
+      "strategy": "Forgot a word",
+      "strategy_my": "စကားလုံးမေ့သွားသည့်အခါ",
+      "chunks": [
+        {
+          "de": "Wie heißt das noch gleich … ich meine das Gerät / den Vorgang, mit dem man …",
+          "en": "What is it called again … I mean the device / process used to …"
+        },
+        {
+          "de": "Mir fällt gerade das genaue Fachwort nicht ein, gemeint ist …",
+          "en": "The exact technical word slips my mind right now, what I mean is …"
+        }
+      ]
+    },
+    {
+      "id": "sp-r2",
+      "strategy": "Did not understand",
+      "strategy_my": "နားမလည်လိုက်သည့်အခါ",
+      "chunks": [
+        {
+          "de": "Entschuldigung, der letzte Teil war akustisch schwer zu verstehen — könnten Sie das kurz wiederholen?",
+          "en": "Excuse me, the last part was hard to hear — could you briefly repeat that?"
+        },
+        {
+          "de": "Nur damit ich nichts falsch übernehme: Meinten Sie …?",
+          "en": "Just so I don't take anything down wrongly: did you mean …?"
+        }
+      ]
+    },
+    {
+      "id": "sp-r3",
+      "strategy": "Interrupt politely",
+      "strategy_my": "ယဉ်ကျေးစွာ ကြားဖြတ်ပြောသည့်အခါ",
+      "chunks": [
+        {
+          "de": "Darf ich da ganz kurz einhaken?",
+          "en": "May I briefly jump in right there?"
+        },
+        {
+          "de": "Entschuldigen Sie die Unterbrechung, es geht kurz um Zimmer 8.",
+          "en": "Excuse the interruption, it's briefly about Room 8."
+        }
+      ]
+    },
+    {
+      "id": "sp-r4",
+      "strategy": "Correct myself",
+      "strategy_my": "ကိုယ်ပြောမှားသွားတာကို ပြန်ပြင်သည့်အခါ",
+      "chunks": [
+        {
+          "de": "Entschuldigung, ich muss mich kurz korrigieren: Ich meinte nicht …, sondern …",
+          "en": "Sorry, I need to briefly correct myself: I didn't mean …, but rather …"
+        },
+        {
+          "de": "Genauer gesagt …",
+          "en": "More precisely …"
+        }
+      ]
+    },
+    {
+      "id": "sp-r5",
+      "strategy": "Buy time to think",
+      "strategy_my": "စဉ်းစားဖို့ အချိန်ခဏယူသည့်အခါ",
+      "chunks": [
+        {
+          "de": "Lassen Sie mich kurz überlegen, wie ich das am besten formuliere …",
+          "en": "Let me think for a second how to phrase this best …"
+        },
+        {
+          "de": "Gute Frage — das hängt von zwei Punkten ab …",
+          "en": "Good question — that depends on two points …"
+        }
+      ]
+    },
+    {
+      "id": "sp-r6",
+      "strategy": "Rephrase for clarity",
+      "strategy_my": "ပိုရှင်းအောင် တခြားနည်းနဲ့ ပြန်ပြောသည့်အခါ",
+      "chunks": [
+        {
+          "de": "Anders ausgedrückt: …",
+          "en": "In other words: …"
+        },
+        {
+          "de": "Was mir dabei besonders wichtig ist: …",
+          "en": "What is particularly important to me here is: …"
+        }
+      ]
+    }
+  ],
+  "prompts": [
+    {
+      "id": "sp-p1",
+      "domain": "medical",
+      "cefr": "C1",
+      "seconds": 60,
+      "title": "60-Second Bedside Handover",
+      "instruction": "Give a structured handover for a fictional post-op Day 1 knee surgery patient: vitals stable, moderate pain on movement, dressing dry, drain still in place, mobilisation planned with physiotherapy.",
+      "target_chunks": [
+        "postoperativer Tag",
+        "Vitalzeichen stabil",
+        "reizlos",
+        "Für den Spätdienst steht noch … an"
+      ]
+    },
+    {
+      "id": "sp-p2",
+      "domain": "medical",
+      "cefr": "C1",
+      "seconds": 60,
+      "title": "Reassuring an Anxious Relative Without Breaking Boundaries",
+      "instruction": "A patient's husband is upset because nobody has told him when the biopsy result arrives. Validate his worry, share only what nursing can share, and arrange a doctor's talk.",
+      "target_chunks": [
+        "gut nachvollziehen",
+        "keine Auskunft geben",
+        "weiterleiten",
+        "auf dem Laufenden halten"
+      ]
+    },
+    {
+      "id": "sp-p3",
+      "domain": "work",
+      "cefr": "B2",
+      "seconds": 90,
+      "title": "Proposing a Workflow Change in a Team Meeting",
+      "instruction": "Suggest a fairer system for taking breaks during busy early shifts. Acknowledge one counterargument and offer a compromise.",
+      "target_chunks": [
+        "Ich würde vorschlagen",
+        "Einerseits … andererseits",
+        "sich einigen",
+        "zur Entlastung"
+      ]
+    },
+    {
+      "id": "sp-p4",
+      "domain": "everyday",
+      "cefr": "B2",
+      "seconds": 60,
+      "title": "Calling Your Health Insurance (Krankenkasse)",
+      "instruction": "Call your Krankenkasse because your new health card has not arrived yet and you have a specialist appointment next week. Ask for a temporary written confirmation.",
+      "target_chunks": [
+        "beantragen",
+        "Bescheinigung ausstellen",
+        "Facharzttermin",
+        "Rückmeldung"
+      ]
+    }
+  ]
+}

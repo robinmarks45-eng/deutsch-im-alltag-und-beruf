@@ -1,0 +1,60 @@
+// Text-to-Speech (Web Speech API, de-DE) + Optional Browser Speech Recognition (transcription only)
+
+let cachedDeVoice = null;
+
+function refreshDeVoice() {
+  if (!('speechSynthesis' in window)) return;
+  const voices = window.speechSynthesis.getVoices() || [];
+  cachedDeVoice =
+    voices.find(v => v.lang && v.lang.toLowerCase() === 'de-de') ||
+    voices.find(v => v.lang && v.lang.toLowerCase().startsWith('de')) ||
+    null;
+}
+
+if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+  refreshDeVoice();
+  window.speechSynthesis.onvoiceschanged = refreshDeVoice;
+}
+
+export function speakGerman(text, rate = 0.95) {
+  if (!('speechSynthesis' in window)) {
+    return false;
+  }
+  window.speechSynthesis.cancel();
+  if (!cachedDeVoice) refreshDeVoice();
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'de-DE';
+  utter.rate = Number(rate) || 0.95;
+  if (cachedDeVoice) utter.voice = cachedDeVoice;
+  window.speechSynthesis.speak(utter);
+  return true;
+}
+
+export function isSpeechRecognitionSupported() {
+  return Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
+}
+
+export function startGermanDictation({ onResult, onEnd, onError }) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) {
+    if (onError) onError('Speech recognition is not supported in this browser.');
+    return null;
+  }
+  const rec = new SR();
+  rec.lang = 'de-DE';
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+
+  rec.onresult = (ev) => {
+    const transcript = ev.results?.[0]?.[0]?.transcript || '';
+    if (onResult) onResult(transcript);
+  };
+  rec.onerror = (ev) => {
+    if (onError) onError(ev.error || 'Recognition error');
+  };
+  rec.onend = () => {
+    if (onEnd) onEnd();
+  };
+  rec.start();
+  return rec;
+}

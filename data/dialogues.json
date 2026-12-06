@@ -1,0 +1,613 @@
+[
+  {
+    "id": "dlg-001",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Reporting a Change in a Patient's Condition to a Doctor",
+    "title_de": "Zustandsveränderung beim Arzt melden",
+    "situation": "Post-op Day 1 after abdominal surgery. Fictional patient Herr Bergmann (Room 9) suddenly becomes pale and cold-sweaty, reports stronger abdominal pain, and his drain output increased. You call the ward doctor.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Der Zustand von Herrn … hat sich deutlich verschlechtert.",
+      "Mir ist aufgefallen, dass …",
+      "Die Fördermenge ist innerhalb einer Stunde angestiegen.",
+      "Könnten Sie bitte zeitnah vorbeikommen?"
+    ],
+    "lines": [
+      {
+        "speaker": "Arzt",
+        "de": "Dr. Hoffmann, Chirurgie, guten Tag.",
+        "en": "Dr. Hoffmann, Surgery, hello.",
+        "my": "ခွဲစိတ်ဌာနက ဒေါက်တာဟော့ဖ်မန်းပါ၊ မင်္ဂလာပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Tag Herr Doktor, hier ist die Station 4B. Ich rufe wegen Herrn Bergmann aus Zimmer 9 an — sein Zustand hat sich gerade deutlich verschlechtert.",
+        "en": "Hello Doctor, this is Ward 4B. I'm calling about Mr. Bergmann in Room 9 — his condition has just deteriorated noticeably.",
+        "my": "မင်္ဂလာပါဆရာ၊ အဆောင် 4B ကပါ။ အခန်း ၉ က မစ္စတာဘာ့ဂ်မန်းကိစ္စ ဖုန်းဆက်တာပါ — သူ့အခြေအနေ အခုလေးတင် သိသိသာသာ ပိုဆိုးလာလို့ပါ။"
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Was genau ist Ihnen aufgefallen?",
+        "en": "What exactly did you notice?",
+        "my": "ဘာတွေထူးခြားတာ သတိထားမိလဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Er wirkt blass und kaltschweißig und gibt zunehmende Bauchschmerzen an. Außerdem ist der Blutdruck abgefallen, der Puls ist erhöht, und die Drainage fördert seit einer Stunde deutlich mehr frisch blutiges Sekret.",
+        "en": "He looks pale and cold-sweaty and reports increasing abdominal pain. Also his blood pressure has dropped, his pulse is elevated, and the drain has been putting out noticeably more fresh bloody fluid for the past hour.",
+        "my": "သူက ဖြူဖျော့ပြီး ချွေးအေးတွေထွက်နေသလို ဗိုက်နာတာလည်း ပိုတိုးလာတယ်ပြောပါတယ်။ ပြီးတော့ သွေးပေါင်ကျလာတယ်၊ သွေးခုန်နှုန်းမြန်လာတယ်၊ အရည်ထုတ်ပိုက်ကနေလည်း လွန်ခဲ့တဲ့တစ်နာရီကစပြီး သွေးအသစ်ပုံစံအရည်တွေ သိသိသာသာ ပိုထွက်လာပါတယ်။"
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Verstanden. Behalten Sie die Vitalzeichen bitte engmaschig im Blick — ich bin in drei Minuten auf Station.",
+        "en": "Understood. Please keep a close eye on his vital signs — I'll be on the ward in three minutes.",
+        "my": "နားလည်ပြီ။ Vital signs တွေကို အနီးကပ်စောင့်ကြည့်ထားပေးပါ — သုံးမိနစ်အတွင်း အဆောင်ကို ရောက်ပါမယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Alles klar, wir bleiben beim Patienten und kontrollieren engmaschig weiter.",
+        "en": "Understood, we will stay with the patient and continue close monitoring.",
+        "my": "ဟုတ်ကဲ့ပါဆရာ၊ လူနာအနားမှာနေပြီး အနီးကပ် ဆက်စောင့်ကြည့်ထားပါမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Herr Doktor, ich möchte eine akute Zustandsveränderung bei Herrn Bergmann melden. Könnten Sie bitte zeitnah vorbeikommen?",
+      "informal": "Hey Thomas, kannst du mal schnell auf 4B kommen? Herr Bergmann gefällt mir gerade gar nicht — Druck fällt ab, Drain fördert stark."
+    },
+    "alternatives": [
+      "Der Patient wirkt zunehmend kreislaufinstabil.",
+      "Ich habe den Eindruck, dass wir ihn zeitnah ärztlich anschauen lassen sollten."
+    ],
+    "common_mistakes": "Leading with vague panic ('Kommen Sie schnell, es ist schlimm!') without stating ward, patient name, and concrete observations (ISBAR structure).",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-002",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Übergabe (Surgical Ward Handover)",
+    "title_de": "Strukturierte Dienstübergabe auf der Chirurgie",
+    "situation": "End of early shift. You hand over fictional patient Frau Sommer (Room 3, Day 2 after hip arthroplasty) to the incoming late-shift colleague.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Die Vitalzeichen waren heute stabil.",
+      "Die Wunde zeigte sich beim Verbandswechsel reizlos.",
+      "Für den Spätdienst steht noch … an."
+    ],
+    "lines": [
+      {
+        "speaker": "Kollegin",
+        "de": "Dann machen wir weiter mit Zimmer 3 — Frau Sommer.",
+        "en": "Let's move on to Room 3 — Ms. Sommer.",
+        "my": "အဲဒါဆို အခန်း ၃ — မစ္စဆွမ်မာအကြောင်း ဆက်သွားကြမယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Genau, Frau Sommer, zweiter postoperativer Tag nach Hüft-TEP links. Vitalzeichen waren im Frühdienst durchgehend stabil, sie ist orientiert und kooperativ.",
+        "en": "Right, Ms. Sommer, second post-op day after left hip arthroplasty. Vital signs were stable throughout the early shift; she is oriented and cooperative.",
+        "my": "ဟုတ်တယ်၊ မစ္စဆွမ်မာက ဘယ်ဘက်တင်ပါးဆုံအစားထိုးခွဲစိတ်ပြီး ဒုတိယနေ့ပါ။ မနက်ဂျူတီတစ်လျှောက်လုံး Vital signs တည်ငြိမ်တယ်၊ သတိကောင်းပြီး ပူးပေါင်းဆောင်ရွက်မှုရှိတယ်။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Wie lief es mit Schmerzen und Mobilisation?",
+        "en": "How did it go with pain and mobilisation?",
+        "my": "နာကျင်မှုနဲ့ လှုပ်ရှားလေ့ကျင့်မှုအပိုင်းကရော ဘယ်လိုနေလဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Sie war heute Vormittag mit der Physiotherapie kurz am Gehwagen im Zimmer. Die Wunde war beim Verbandswechsel trocken und reizlos, die Redon-Drainage wurde nach ärztlicher Anordnung gezogen.",
+        "en": "This morning she walked briefly in the room with physiotherapy using a walking frame. The wound was dry and irritation-free during dressing change, and the Redon drain was removed per doctor's order.",
+        "my": "ဒီမနက် ကာယကုထုံးပညာရှင်နဲ့အတူ အခန်းထဲမှာ လမ်းလျှောက်အကူနဲ့ ခဏလျှောက်နိုင်ခဲ့တယ်။ ပတ်တီးလဲတုန်းက အနာက ခြောက်သွေ့ပြီး နီရဲရောင်ရမ်းတာမရှိဘူး၊ Redon ပိုက်ကိုလည်း ဆရာဝန်ညွှန်ကြားချက်အတိုင်း ဖြုတ်လိုက်ပြီ။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Gibt es für den Spätdienst noch etwas Wichtiges zu beachten?",
+        "en": "Is there anything important left to watch out for on the late shift?",
+        "my": "ညနေဂျူတီအတွက် အထူးသတိထားစရာ ကျန်သေးလား။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ja, bitte noch einmal die Wunde kontrollieren, weil die Drainage erst heute rauskam, und gegen 16 Uhr kommen ihre Angehörigen — sie wollten noch kurz nach dem Entlassungstermin fragen.",
+        "en": "Yes, please check the wound once more since the drain just came out today, and around 4 p.m. her relatives are coming — they wanted to briefly ask about the discharge date.",
+        "my": "ဟုတ်တယ်၊ ပိုက်က ဒီနေ့မှဖြုတ်ထားတာမို့ အနာကို တစ်ခေါက်ထပ်ကြည့်ပေးပါဦး။ ပြီးတော့ ညနေ ၄ နာရီလောက် သူ့မိသားစုဝင်တွေလာမယ် — ဆေးရုံဆင်းမယ့်ရက်အကြောင်း မေးချင်လို့တဲ့။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Für den nachfolgenden Dienst steht noch eine erneute Wundkontrolle an.",
+      "informal": "Schau bitte später noch mal kurz auf den Verband, die Redon kam heute erst raus."
+    },
+    "alternatives": [
+      "Im Verlauf des Frühdienstes gab es keine Auffälligkeiten.",
+      "Offen für den Spätdienst ist noch die Abendkontrolle."
+    ],
+    "common_mistakes": "Narrating chronologically without prioritizing open tasks ('Was steht noch an?'). Note: 'Hüft-TEP' = Hüft-Totalendoprothese (standard German surgical abbreviation).",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-003",
+    "domain": "work",
+    "cefr": "C1",
+    "title": "Escalating a Concern to a Senior Nurse (Stationsleitung)",
+    "title_de": "Überlastung und Sicherheitsbedenken bei der Stationsleitung ansprechen",
+    "situation": "Two colleagues called in sick for the afternoon shift, and four fresh post-op patients are expected from the recovery room. You speak calmly to the ward manager.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich möchte kurz ein wichtiges Anliegen ansprechen.",
+      "Bei der aktuellen Besetzung habe ich Bedenken bezüglich der Patientensicherheit.",
+      "Welche Aufgaben sollen wir heute priorisieren?"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Hallo Frau Keller, haben Sie zwei Minuten? Ich muss kurz die Besetzung für heute Nachmittag ansprechen.",
+        "en": "Hello Ms. Keller, do you have two minutes? I need to briefly address staffing for this afternoon.",
+        "my": "မင်္ဂလာပါ မစ္စကယ်လာ၊ နှစ်မိနစ်လောက် အချိန်ရမလားရှင်။ ဒီနေ့မွန်းလွဲပိုင်း ဝန်ထမ်းအင်အားကိစ္စ ခဏတင်ပြချင်လို့ပါ။"
+      },
+      {
+        "speaker": "Stationsleitung",
+        "de": "Ja, komm kurz rein. Was liegt an?",
+        "en": "Yes, come in briefly. What's up?",
+        "my": "ဟုတ်ကဲ့၊ ခဏဝင်ခဲ့ပါ။ ဘာကိစ္စရှိလို့လဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Durch die zwei Krankmeldungen sind wir im Spätdienst nur zu zweit, erwarten aber noch vier frische Post-OP-Patienten aus dem Aufwachraum. Ich habe ehrlich gesagt Bedenken, ob wir alle engmaschigen Kontrollen sicher gewährleisten können.",
+        "en": "Due to the two sick calls there are only two of us on the late shift, yet we expect four fresh post-op patients from the recovery room. Honestly I have concerns whether we can safely ensure all close monitoring checks.",
+        "my": "ဝန်ထမ်းနှစ်ယောက် နေမကောင်းခွင့်ယူသွားတော့ ညနေဂျူတီမှာ ကျွန်မတို့နှစ်ယောက်တည်း ကျန်နေပြီး ခွဲစိတ်ပြီးစလူနာအသစ် ၄ ယောက် ထပ်ဝင်လာဖို့ရှိနေတယ်။ အနီးကပ်စောင့်ကြည့်မှုတွေအားလုံးကို ဘေးကင်းကင်းလုပ်နိုင်ပါ့မလားလို့ စိုးရိမ်မိပါတယ်။"
+      },
+      {
+        "speaker": "Stationsleitung",
+        "de": "Danke, dass du das direkt ansprichst. Ich rufe sofort die Pflegedienstleitung an und schaue, ob jemand aus dem Springerpool einspringen kann.",
+        "en": "Thanks for bringing that up directly. I'll call nursing management right away and see if someone from the float pool can step in.",
+        "my": "အခုလို တိုက်ရိုက်လာပြောပေးတာ ကျေးဇူးတင်တယ်။ သူနာပြုစီမံခန့်ခွဲရေးဌာနကို အခုချက်ချင်းဖုန်းဆက်ပြီး အရန်အဖွဲ့က လူစားဝင်ပေးနိုင်မလား မေးကြည့်လိုက်မယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Das wäre eine große Entlastung. Und falls niemand verfügbar ist: Könnten wir gemeinsam klären, welche nicht dringenden Aufgaben wir verschieben können?",
+        "en": "That would be a huge relief. And in case nobody is available: could we clarify together which non-urgent tasks we can postpone?",
+        "my": "အဲဒါဆို အများကြီးဝန်ပေါ့သွားမှာပါ။ တကယ်လို့ ဘယ်သူမှမအားခဲ့ရင်လည်း အရေးမကြီးတဲ့အလုပ် ဘယ်ဟာတွေကို ရွှေ့ဆိုင်းထားလို့ရမလဲ အတူသတ်မှတ်ထားလို့ ရမလားရှင်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich halte es für notwendig, Sie auf die aktuelle personelle Engpasssituation hinzuweisen.",
+      "informal": "Wir schaffen das zu zweit heute nicht sicher — kannst du bitte schauen, ob wir Unterstützung bekommen?"
+    },
+    "alternatives": [
+      "Ich möchte eine mögliche Überlastung frühzeitig transparent machen.",
+      "Wir bräuchten dringend Unterstützung aus dem Springerpool."
+    ],
+    "common_mistakes": "Waiting until an error happens instead of escalating proactively with concrete numbers (2 nurses vs. 4 fresh post-ops).",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-004",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Clarifying an Unclear Doctor's Order",
+    "title_de": "Eine unklare ärztliche Anordnung sicherheitshalber klären",
+    "situation": "During a busy ward round, the surgeon gave a hurried verbal instruction about mobilisation and removing a wound drain for fictional patient Herr Lindner, which conflicts with yesterday's written note.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich frage sicherheitshalber noch einmal nach …",
+      "In der Kurve steht aktuell noch …",
+      "Könnten Sie das bitte kurz schriftlich anpassen?"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Entschuldigen Sie, Herr Doktor — darf ich sicherheitshalber noch einmal kurz zu Herrn Lindner nachfragen?",
+        "en": "Excuse me, Doctor — may I briefly double-check about Mr. Lindner just to be safe?",
+        "my": "တစ်ဆိတ်လောက်ပါဆရာ — မစ္စတာလင့်ဒ်နာကိစ္စ သေချာအောင် ခဏထပ်မေးလို့ ရမလားရှင်။"
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Ja, bitte — was war unklar?",
+        "en": "Yes, go ahead — what was unclear?",
+        "my": "ဟုတ်ကဲ့ ပြောပါ — ဘာမရှင်းတာရှိလို့လဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Sie meinten eben, die Drainage könne heute raus. In der Kurve von gestern steht aber noch, dass sie erst gezogen wird, wenn die Fördermenge unter dem Zielwert liegt — heute Morgen war es noch recht viel.",
+        "en": "You just mentioned the drain could come out today. However, yesterday's chart still says it should only be pulled once output is below the target threshold — this morning there was still quite a bit.",
+        "my": "ခုနက ဆရာက ဒီနေ့ပိုက်ဖြုတ်လို့ရပြီလို့ ပြောသွားတယ်။ ဒါပေမဲ့ မနေ့ကမှတ်တမ်းထဲမှာ ထွက်နှုန်းသတ်မှတ်ပမာဏအောက်ရောက်မှ ဖြုတ်မယ်လို့ ရေးထားတာတွေ့လို့ပါ — ဒီမနက်အထိတော့ အရည်ထွက်တာ များနေသေးတယ်။"
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Ah, gut, dass Sie darauf achten! Dann lassen wir sie tatsächlich noch bis morgen liegen und beurteilen bei der Frühvisite neu.",
+        "en": "Ah, good that you caught that! Then let's actually leave it in until tomorrow and reassess on the morning round.",
+        "my": "အော် သတိထားမိတာ အရမ်းကောင်းတယ်။ အဲဒါဆို မနက်ဖြန်အထိ ထားထားလိုက်မယ်၊ မနက်ပိုင်းလှည့်ကြည့်မှ ပြန်သုံးသပ်ကြတာပေါ့။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Perfekt, danke. Hinterlegen Sie die aktualisierte Anordnung noch kurz in der Akte, damit der Spätdienst auch Bescheid weiß?",
+        "en": "Perfect, thanks. Will you briefly enter the updated order in the chart so the late shift knows as well?",
+        "my": "ဟုတ်ကဲ့ ကျေးဇူးပါဆရာ။ ညနေဂျူတီလည်း သိရအောင် ပြင်ဆင်ထားတဲ့ညွှန်ကြားချက်ကို မှတ်တမ်းထဲ ခဏထည့်ရေးပေးပါဦးနော်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Damit es zu keinen Missverständnissen kommt, möchte ich die Anordnung noch einmal abgleichen.",
+      "informal": "Du, bei Herrn Lindner widerspricht sich das gerade mit gestern — lassen wir die Redon lieber noch drin?"
+    },
+    "alternatives": [
+      "Habe ich Sie richtig verstanden, dass …?",
+      "Nur um Missverständnisse zu vermeiden …"
+    ],
+    "common_mistakes": "Sounding accusatory ('Sie haben gestern etwas anderes geschrieben!'). Neutral phrasing ('In der Kurve steht aktuell noch …') keeps collaboration smooth.",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-005",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Explaining a Post-Op Procedure / Mobilisation to a Patient",
+    "title_de": "Erste Mobilisation nach der OP verständlich erklären",
+    "situation": "Fictional patient Frau Hartmann is anxious about standing up for the first time after abdominal surgery because she fears the stitches might tear.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich erkläre Ihnen erst einmal in Ruhe, wie wir vorgehen.",
+      "Wir richten uns ganz nach Ihrem Tempo.",
+      "Sagen Sie mir sofort Bescheid, falls Ihnen schwindelig wird."
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Morgen Frau Hartmann. Wenn Sie sich heute stabil fühlen, würden wir gerne versuchen, Sie ganz in Ruhe an die Bettkante zu setzen.",
+        "en": "Good morning Ms. Hartmann. If you feel stable today, we would like to try calmly sitting you on the edge of the bed.",
+        "my": "မင်္ဂလာနံနက်ခင်းပါ မစ္စဟာ့တ်မန်း။ ဒီနေ့ နေရတာတည်ငြိမ်တယ်ဆိုရင် ကုတင်ဘေးစောင်းမှာ ဖြည်းဖြည်းချင်း ထိုင်ကြည့်ကြရအောင်နော်။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Oh je, ich habe aber Angst, dass die Naht aufgeht oder es furchtbar wehtut.",
+        "en": "Oh dear, I'm afraid the stitches might open or it will hurt terribly.",
+        "my": "အို ချုပ်ရိုးပြေသွားမှာ ဒါမှမဟုတ် အရမ်းနာမှာ ကျွန်မကြောက်နေတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Diese Sorge kann ich gut nachvollziehen. Die Wunde ist stabil verschlossen, und ich zeige Ihnen eine Technik über die Seite, mit der der Bauch kaum belastet wird.",
+        "en": "I can well understand that worry. The wound is securely closed, and I will show you a side-rolling technique that puts almost no strain on your abdomen.",
+        "my": "အဲဒီလိုစိုးရိမ်တာကို ကျွန်မ ကောင်းကောင်းနားလည်ပါတယ်။ အနာကို သေချာခိုင်ခိုင်ခံ့ခံ့ ချုပ်ထားပါတယ်၊ ဗိုက်ကို ဖိအားမများစေဘဲ ဘေးတစောင်းလှည့်ထတဲ့နည်းကို ပြပေးပါမယ်။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Und was, wenn mir schwindelig wird?",
+        "en": "And what if I get dizzy?",
+        "my": "မူးလာရင်ရော ဘယ်လိုလုပ်မလဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Wir machen alles Schritt für Schritt in Ihrem Tempo. Sagen Sie mir sofort Bescheid, falls Ihnen schwindelig wird oder die Schmerzen stärker werden — dann legen wir Sie direkt wieder hin.",
+        "en": "We do everything step by step at your pace. Let me know immediately if you feel dizzy or if the pain gets stronger — then we'll lie you right back down.",
+        "my": "ရှင့်အဆင်ပြေတဲ့နှုန်းအတိုင်း တစ်ဆင့်ချင်း လုပ်သွားမှာပါ။ မူးလာရင်ဖြစ်ဖြစ် နာတာပိုတိုးလာရင်ဖြစ်ဖြစ် ချက်ချင်းပြောပါ — အဲဒါဆို ချက်ချင်းပြန်လှဲပေးပါမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Wir gehen heute behutsam vor und achten genau auf Ihren Kreislauf.",
+      "informal": "Kein Stress, wir probieren es ganz langsam — Sie sagen jederzeit Stopp."
+    },
+    "alternatives": [
+      "Atmen Sie dabei ganz ruhig weiter und halten Sie nicht die Luft an.",
+      "Stützen Sie sich gerne mit der Hand an der Matratze ab."
+    ],
+    "common_mistakes": "Using heavy medical jargon ('en-bloc Mobilisation zur Thromboseprophylaxe') without translating it into reassuring everyday German for the patient.",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-006",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Talking to Worried Relatives (Setting Professional Boundaries)",
+    "title_de": "Mit besorgten Angehörigen sprechen und Grenzen wahren",
+    "situation": "The daughter of fictional patient Herr Schulz approaches you in the hallway asking detailed prognostic questions about his surgical pathology results.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich kann gut nachvollziehen, dass Sie sich große Sorgen machen.",
+      "Zur medizinischen Bewertung und den Befunden darf ich leider keine Auskunft geben.",
+      "Ich leite Ihren Gesprächswunsch gerne an die zuständige Ärztin weiter."
+    ],
+    "lines": [
+      {
+        "speaker": "Angehörige",
+        "de": "Entschuldigung, Sie betreuen doch meinen Vater in Zimmer 11! Sagen Sie mir bitte ehrlich: Ist der Befund bösartig?",
+        "en": "Excuse me, you're looking after my father in Room 11, right? Please tell me honestly: is the finding malignant?",
+        "my": "တစ်ဆိတ်လောက်ရှင်၊ အခန်း ၁၁ က ကျွန်မအဖေကို ကြည့်ပေးနေတာမဟုတ်လား။ ပွင့်ပွင့်လင်းလင်းပြောပြပေးပါ — အဖြေက ကင်ဆာဖြစ်နေတာလား။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich kann sehr gut nachvollziehen, wie belastend diese Ungewissheit für Sie ist. Befunde und Diagnosen werden bei uns jedoch grundsätzlich im persönlichen Arztgespräch besprochen — dazu darf ich als Pflegefachkraft keine Auskunft geben.",
+        "en": "I can very well understand how stressful this uncertainty is for you. However, findings and diagnoses are strictly discussed in a personal consultation with the doctor — as a nurse I am not allowed to give information on that.",
+        "my": "မသေချာမရေရာဖြစ်နေရတာ ဘယ်လောက်စိတ်ပင်ပန်းမလဲဆိုတာ ကျွန်မ ကောင်းကောင်းနားလည်ပါတယ်။ ဒါပေမဲ့ စစ်ဆေးချက်အဖြေနဲ့ ရောဂါအမည်တပ်တာတွေကိုတော့ ဆရာဝန်နဲ့ တိုက်ရိုက်ဆွေးနွေးပေးရတာမို့ သူနာပြုတစ်ယောက်အနေနဲ့ ကျွန်မ ဖြေခွင့်မရှိပါဘူးရှင်။"
+      },
+      {
+        "speaker": "Angehörige",
+        "de": "Aber wir warten schon den ganzen Tag und wissen überhaupt nicht, wie es weitergeht!",
+        "en": "But we've been waiting all day and don't know at all what happens next!",
+        "my": "ဒါပေမဲ့ ကျွန်မတို့ တစ်နေကုန်စောင့်နေရပြီး ရှေ့ဆက်ဘာဖြစ်မလဲ လုံးဝမသိရဘူးဖြစ်နေတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Das verstehe ich. Was ich Ihnen sagen kann: Ihrem Vater geht es heute kreislaufmäßig stabil, und er ruht sich gerade aus. Ich notiere mir Ihren Gesprächswunsch und gebe der zuständigen Stationsärztin direkt Bescheid, damit sie heute Nachmittag mit Ihnen sprechen kann.",
+        "en": "I understand that. What I can tell you is that your father's circulation is stable today and he is resting right now. I'll note your request for a consultation and inform the responsible ward doctor right away so she can speak with you this afternoon.",
+        "my": "နားလည်ပါတယ်။ ကျွန်မပြောပြနိုင်တာကတော့ ရှင့်အဖေရဲ့ ဒီနေ့အခြေအနေ တည်ငြိမ်နေပြီး အခုအနားယူနေပါတယ်။ ဆရာဝန်နဲ့တွေ့ချင်တဲ့အကြောင်း မှတ်ထားပြီး ဒီမွန်းလွဲပိုင်း စကားပြောနိုင်အောင် တာဝန်ကျဆရာဝန်မဆီ ချက်ချင်းပြောပေးပါမယ်ရှင်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Aus rechtlichen und fachlichen Gründen obliegt die Befundmitteilung ausschließlich dem ärztlichen Dienst.",
+      "informal": "Das muss wirklich die Ärztin mit Ihnen besprechen, aber ich kümmere mich direkt darum, dass sie zu Ihnen kommt."
+    },
+    "alternatives": [
+      "Möchten Sie, dass ich Ihre Telefonnummer für einen Rückruf hinterlege?",
+      "Sobald die Ärztin aus dem OP zurück ist, gebe ich ihr Ihren Wunsch weiter."
+    ],
+    "common_mistakes": "Giving hints ('Sieht nicht so gut aus' / 'Wird bestimmt harmlos sein') or sounding cold ('Ich darf nichts sagen, fragen Sie den Arzt!'). Validate emotion first, then set the boundary, then offer concrete help.",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-007",
+    "domain": "work",
+    "cefr": "B2",
+    "title": "Asking a Colleague for Help During High Workload",
+    "title_de": "Eine Kollegin bei hohem Arbeitsaufkommen um Hilfe bitten",
+    "situation": "You have an urgent admission arriving while also needing to assist a heavy patient with repositioning in Room 5.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Hättest du in den nächsten Minuten kurz Kapazität?",
+      "Könntest du mir kurz zur Hand gehen?",
+      "Ich revanchiere mich später gerne."
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Du, Miriam — hättest du in den nächsten fünf Minuten kurz Zeit, mir in Zimmer 5 beim Lagern zur Hand zu gehen? Alleine schaffe ich es rückenfreundlich nicht.",
+        "en": "Hey Miriam — would you have a quick moment in the next five minutes to lend me a hand repositioning in Room 5? On my own I can't do it safely for my back.",
+        "my": "မီရီယမ်ရေ — နောက်ငါးမိနစ်လောက်အတွင်း အခန်း ၅ မှာ လူနာနေရာရွှေ့ပေးတာ ခဏလောက် ဝိုင်းကူပေးနိုင်မလား။ တစ်ယောက်တည်းဆို ခါးနာမစိုးလို့ မနိုင်ဘူးဖြစ်နေတယ်။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Gerade bin ich noch mitten in der Infusion, aber in fünf Minuten passt es super.",
+        "en": "Right now I'm still in the middle of an infusion, but in five minutes works great.",
+        "my": "အခုတော့ ဆေးသွင်းနေတာ မပြီးသေးဘူး၊ ဒါပေမဲ့ ငါးမိနစ်နေရင်တော့ အတော်ပဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Super, das entlastet mich total. Und sag gerne Bescheid, wenn du später bei deinen Verbandswechseln eine zweite Hand brauchst.",
+        "en": "Great, that takes a huge load off me. And please let me know if you need a second pair of hands later with your dressing changes.",
+        "my": "ကျေးဇူးပဲ၊ အဲဒါဆို အများကြီးအဆင်ပြေသွားပြီ။ နောက်ပိုင်း ပတ်တီးလဲစရာရှိလို့ ကူဖော်လိုရင်လည်း ပြောနော်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Könnten Sie mich gleich kurz bei der Lagerung in Zimmer 5 unterstützen?",
+      "informal": "Kannst du mir gleich mal kurz in Zimmer 5 mit anpacken?"
+    },
+    "alternatives": [
+      "Schaffst du es gleich kurz rüberzukommen?",
+      "Wollen wir Zimmer 5 schnell zusammen machen?"
+    ],
+    "common_mistakes": "Apologizing excessively ('Es tut mir so furchtbar leid zu stören!') — teamwork on a surgical ward is normal and reciprocal.",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-008",
+    "domain": "work",
+    "cefr": "C1",
+    "title": "Politely Disagreeing in a Team Meeting",
+    "title_de": "In der Teambesprechung sachlich widersprechen",
+    "situation": "A senior colleague proposes moving the afternoon handover earlier by 20 minutes. You think that will clash with visiting hours and unfinished post-op checks.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich sehe den Vorteil, habe aber einen Einwand.",
+      "Soweit ich das beurteilen kann …",
+      "Könnten wir als Kompromiss … testen?"
+    ],
+    "lines": [
+      {
+        "speaker": "Kollege",
+        "de": "Ich schlage vor, wir ziehen die Nachmittagsübergabe um 20 Minuten vor, damit der Frühdienst pünktlicher rauskommt.",
+        "en": "I suggest we move the afternoon handover forward by 20 minutes so the early shift gets out more punctually.",
+        "my": "မနက်ဂျူတီသမားတွေ အချိန်မှန်ပြန်နိုင်အောင် နေ့လယ်ပိုင်းဂျူတီလွှဲပြောင်းချိန်ကို မိနစ် ၂၀ ရှေ့တိုးလိုက်ရင် ကောင်းမယ်လို့ အကြံပြုချင်တယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Den Grundgedanken finde ich gut, aber ich sehe das aus praktischer Sicht etwas anders. Soweit ich das beurteilen kann, kommen genau in diesem Zeitfenster oft noch Patienten aus dem OP zurück.",
+        "en": "I like the basic idea, but from a practical perspective I see it somewhat differently. As far as I can judge, patients often come back from the OR right in that time window.",
+        "my": "အခြေခံရည်ရွယ်ချက်ကိုတော့ သဘောကျပါတယ်၊ ဒါပေမဲ့ လက်တွေ့အပိုင်းကကြည့်ရင် နည်းနည်းကွဲပြားစွာ မြင်မိတယ်။ ကျွန်မသတိထားမိသလောက် အဲဒီအချိန်ပိုင်းက ခွဲစိတ်ခန်းကနေ လူနာတွေပြန်ထွက်လာတတ်တဲ့အချိန် ဖြစ်နေတယ်။"
+      },
+      {
+        "speaker": "Kollege",
+        "de": "Stimmt, daran hatte ich gerade nicht gedacht.",
+        "en": "True, I hadn't thought of that just now.",
+        "my": "ဟုတ်သားပဲ၊ အဲဒါကို ခုနက မေ့သွားတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Könnten wir als Kompromiss zuerst testen, ob eine kürzere, klar strukturierte Übergabe mit Fokus auf Abweichungen schon Zeit spart?",
+        "en": "As a compromise, could we first test whether a shorter, clearly structured handover focusing on deviations already saves time?",
+        "my": "အလယ်အလတ်နည်းလမ်းအနေနဲ့ ထူးခြားပြောင်းလဲချက်တွေကိုပဲ အဓိကထားပြီး တိုတိုနဲ့စနစ်တကျလွှဲပြောင်းကြည့်ရင် အချိန်သက်သာမလား အရင်စမ်းကြည့်ကြရင်ကော။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich möchte diesbezüglich zu bedenken geben, dass …",
+      "informal": "Gute Idee eigentlich, aber ich fürchte, das kollidiert total mit den OP-Rückläufern."
+    },
+    "alternatives": [
+      "Da habe ich ein kleines Aber …",
+      "Aus meiner Erfahrung im Frühdienst wird es da oft eng."
+    ],
+    "common_mistakes": "Disagreeing without offering a constructive alternative ('Das funktioniert sowieso nicht!').",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-009",
+    "domain": "work",
+    "cefr": "B2",
+    "title": "Swapping a Shift (Diensttausch)",
+    "title_de": "Einen Diensttausch kollegial aushandeln",
+    "situation": "You have an important Ausländerbehörde or family appointment on Wednesday morning and ask a colleague if she can swap your Frühdienst for her Spätdienst.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Wäre ein Diensttausch für dich denkbar?",
+      "Ich übernehme dafür selbstverständlich deinen Spätdienst.",
+      "Ich kläre es dann direkt mit der Stationsleitung ab."
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Hi Lisa, ich habe eine kleine Bitte: Ich habe nächsten Mittwochvormittag einen wichtigen Behördentermin, den ich nicht verschieben kann. Käme für dich eventuell ein Diensttausch in Frage?",
+        "en": "Hi Lisa, I have a small favor to ask: I have an important administrative appointment next Wednesday morning that I can't reschedule. Would a shift swap possibly be an option for you?",
+        "my": "ဟိုင်း လီဆာ၊ အကူအညီတစ်ခုလောက် တောင်းချင်လို့ — နောက်တစ်ပတ် ဗုဒ္ဓဟူးမနက်မှာ ရွှေ့လို့မရတဲ့ အရေးကြီးရုံးချိန်းတစ်ခုရှိနေတယ်။ ဂျူတီလဲပေးဖို့ အဆင်ပြေနိုင်မလား။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Welchen Dienst hast du denn am Mittwoch? Ich bin für Spät eingeteilt.",
+        "en": "Which shift do you have on Wednesday? I'm scheduled for late.",
+        "my": "ဗုဒ္ဓဟူးနေ့ နင်က ဘာဂျူတီကျထားတာလဲ။ ငါက ညနေပိုင်းကျထားတာ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich habe Frühdienst. Wenn wir einfach Früh gegen Spät tauschen, passt es bei mir perfekt — und die Ruhezeit bleibt für uns beide eingehalten.",
+        "en": "I have early shift. If we simply swap early for late, it works out perfectly for me — and the statutory rest period stays respected for both of us.",
+        "my": "ငါက မနက်ပိုင်းကျထားတာ။ မနက်နဲ့ညနေ လဲလိုက်ရင် ငါ့အတွက် အတော်ပဲ — နှစ်ယောက်လုံးအတွက် နားချိန်စည်းကမ်းလည်း ကိုက်တယ်။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Ja, Mittwoch früh passt mir sogar ganz gut! Trägst du es bei der Stationsleitung ein?",
+        "en": "Yes, Wednesday early actually suits me quite well! Will you log it with the ward manager?",
+        "my": "အင်း ဗုဒ္ဓဟူးမနက်ဆို ငါ့အတွက်တောင် ပိုအဆင်ပြေသေးတယ်။ အဆောင်တာဝန်ခံဆီမှာ စာရင်းသွင်းထားလိုက်မယ်မဟုတ်လား။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Auf jeden Fall, ich gebe Frau Keller sofort Bescheid. Vielen Dank dir, du rettest mich wirklich!",
+        "en": "Definitely, I'll let Ms. Keller know right away. Thank you so much, you're really saving me!",
+        "my": "သေချာတာပေါ့၊ မစ္စကယ်လာကို ချက်ချင်းပြောလိုက်မယ်။ ကျေးဇူးအများကြီးတင်ပါတယ်၊ တကယ်ကယ်လိုက်တာပဲ။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Wären Sie eventuell bereit, am Mittwoch den Frühdienst gegen den Spätdienst zu tauschen?",
+      "informal": "Hey, könntest du Mittwoch meinen Früh nehmen? Ich mach dafür deinen Spät!"
+    },
+    "alternatives": [
+      "Passt das von deinen Diensten davor und danach?",
+      "Falls es dir nicht passt, sag es bitte ganz offen."
+    ],
+    "common_mistakes": "Forgetting to check 'Ruhezeit' (legal rest period between late shift and next morning's early shift) before proposing a swap.",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-010",
+    "domain": "everyday",
+    "cefr": "B2",
+    "title": "Small Talk in the Break Room",
+    "title_de": "Lockerer Small Talk im Pausenraum",
+    "situation": "15-minute coffee break on a busy weekday. Chatting naturally with a colleague about weekend plans and unwinding after shifts.",
+    "learner_role": "Du",
+    "key_phrases": [
+      "Endlich kurz durchatmen!",
+      "Kommst du am Wochenende mal zum Abschalten?",
+      "Das klingt richtig entspannt."
+    ],
+    "lines": [
+      {
+        "speaker": "Kollege",
+        "de": "Puh, was für ein Vormittag — endlich mal zehn Minuten sitzen!",
+        "en": "Phew, what a morning — finally sitting down for ten minutes!",
+        "my": "ဟူး ဒီမနက်က တကယ်ပင်ပန်းတာပဲ — နောက်ဆုံးတော့ ဆယ်မိနစ်လောက် ထိုင်နားရပြီ။"
+      },
+      {
+        "speaker": "Du",
+        "de": "Absolut, die erste Runde hatte es echt in sich. Hast du dieses Wochenende eigentlich frei?",
+        "en": "Absolutely, the first round was really intense. Do you actually have this weekend off?",
+        "my": "ဟုတ်ပ၊ ပထမအကျော့က တကယ်ကို ကြမ်းတယ်။ ဒီစနေတနင်္ဂနွေ နင်နားရက်ရလား။"
+      },
+      {
+        "speaker": "Kollege",
+        "de": "Ja, zum Glück! Wir wollen am Samstag ein bisschen raus ins Grüne, wenn das Wetter mitspielt. Und bei dir?",
+        "en": "Yes, luckily! We want to get out into nature a bit on Saturday, if the weather cooperates. And you?",
+        "my": "အင်း ကံကောင်းလို့ နားရတယ်။ ရာသီဥတုသာယာရင် စနေနေ့ သဘာဝတောတောင်ဘက် ခဏထွက်မလားလို့။ နင်ကော။"
+      },
+      {
+        "speaker": "Du",
+        "de": "Ich habe Samstag noch Frühdienst, aber am Sonntag will ich einfach mal ausschlafen und in Ruhe kochen — richtig abschalten.",
+        "en": "I still have an early shift on Saturday, but on Sunday I just want to sleep in and cook calmly — really switch off.",
+        "my": "စနေနေ့ မနက်ဂျူတီကျန်သေးတယ်၊ ဒါပေမဲ့ တနင်္ဂနွေနေ့တော့ အဝအိပ်ပြီး အေးအေးဆေးဆေး ဟင်းချက်စားမယ် — အလုပ်အကြောင်းမေ့ပြီး သေချာနားမယ်။"
+      },
+      {
+        "speaker": "Kollege",
+        "de": "Das klingt super. Manchmal braucht man genau so einen ruhigen Tag.",
+        "en": "That sounds great. Sometimes you need exactly a quiet day like that.",
+        "my": "အရမ်းကောင်းတာပေါ့။ တစ်ခါတလေ အဲဒီလို အေးဆေးတဲ့နေ့တစ်နေ့က တကယ်လိုအပ်တယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Haben Sie am kommenden Wochenende frei und etwas Schönes geplant?",
+      "informal": "Und, was steht am Wochenende an — endlich mal frei?"
+    },
+    "alternatives": [
+      "Es war heute ganz schön viel los.",
+      "Ich freue mich schon auf meinen freien Tag."
+    ],
+    "common_mistakes": "Translating 'switch off / unwind' literally as 'ausschalten' (used for devices); for people, always say 'abschalten'.",
+    "reviewed": true
+  },
+  {
+    "id": "dlg-011",
+    "domain": "everyday",
+    "cefr": "B2",
+    "title": "Calling a Landlord About a Heating Defect & Arranging a Repair Appointment",
+    "title_de": "Beim Vermieter einen Heizungsmangel melden und einen Termin abstimmen",
+    "situation": "Your bedroom radiator has stopped heating in winter. Because you work shifts, you need to coordinate a realistic technician time slot.",
+    "learner_role": "Mieterin",
+    "key_phrases": [
+      "Ich rufe an, um einen Mangel in meiner Wohnung zu melden.",
+      "Trotz Entlüften bleibt der Heizkörper komplett kalt.",
+      "Da ich im Schichtdienst arbeite, wäre für mich ein Termin am … ideal."
+    ],
+    "lines": [
+      {
+        "speaker": "Hausverwaltung",
+        "de": "Hausverwaltung Weber, guten Tag.",
+        "en": "Weber Property Management, hello.",
+        "my": "ဝေဘာ အိမ်ရာစီမံခန့်ခွဲရေးရုံးပါ၊ မင်္ဂလာပါ။"
+      },
+      {
+        "speaker": "Mieterin",
+        "de": "Guten Tag, mein Name ist … Ich wohne in der Goethestraße 14, zweites Obergeschoss links. Ich rufe an, um einen Mangel zu melden: Im Schlafzimmer wird die Heizung seit gestern gar nicht mehr warm.",
+        "en": "Hello, my name is … I live at Goethestraße 14, second floor left. I'm calling to report a defect: the heater in the bedroom hasn't warmed up at all since yesterday.",
+        "my": "မင်္ဂလာပါရှင်၊ ကျွန်မနာမည် … ပါ။ ဂိုထေးလမ်း ၁၄၊ ဒုတိယထပ် ဘယ်ဘက်ခန်းမှာ နေပါတယ်။ အိမ်ခန်းချို့ယွင်းချက်တစ်ခု အကြောင်းကြားချင်လို့ပါ — မနေ့ကတည်းက အိပ်ခန်းထဲက အပူပေးစက် လုံးဝမပူတော့လို့ပါ။"
+      },
+      {
+        "speaker": "Hausverwaltung",
+        "de": "Haben Sie schon versucht, den Heizkörper zu entlüften?",
+        "en": "Have you already tried bleeding the radiator?",
+        "my": "အပူပေးစက်ထဲက လေထုတ်ကြည့်ပြီးပြီလား။"
+      },
+      {
+        "speaker": "Mieterin",
+        "de": "Ja, das habe ich schon probiert, aber er bleibt trotzdem komplett kalt. Könnten Sie bitte einen Techniker beauftragen?",
+        "en": "Yes, I already tried that, but it still stays completely cold. Could you please send a technician?",
+        "my": "ဟုတ်ကဲ့ စမ်းကြည့်ပြီးပါပြီ၊ ဒါပေမဲ့ လုံးဝအေးနေတုန်းပဲ။ စက်ပြင်ဆရာတစ်ယောက် စေလွှတ်ပေးလို့ ရမလားရှင်။"
+      },
+      {
+        "speaker": "Hausverwaltung",
+        "de": "In Ordnung, die Heizungsfirma meldet sich bei Ihnen. Wann sind Sie diese Woche erreichbar?",
+        "en": "Alright, the heating company will contact you. When can you be reached this week?",
+        "my": "ဟုတ်ကဲ့၊ အပူပေးစက်ကုမ္ပဏီက ဆက်သွယ်ပါလိမ့်မယ်။ ဒီတစ်ပတ် ဘယ်အချိန်တွေ ဆက်သွယ်လို့အဆင်ပြေမလဲ။"
+      },
+      {
+        "speaker": "Mieterin",
+        "de": "Da ich im Schichtdienst arbeite, passt es mir am Donnerstagvormittag bis 12 Uhr oder am Freitag ab 15 Uhr am besten. Ich schicke Ihnen den Mangel sicherheitshalber auch noch kurz per E-Mail.",
+        "en": "Since I work shifts, Thursday morning until noon or Friday from 3 p.m. suits me best. Just to be safe, I will also send you the defect report briefly by email.",
+        "my": "ကျွန်မက ဂျူတီအလှည့်ကျအလုပ်လုပ်ရတာမို့ ကြာသပတေးမနက် ၁၂ နာရီအထိ ဒါမှမဟုတ် သောကြာနေ့ ညနေ ၃ နာရီနောက်ပိုင်း အဆင်အပြေဆုံးပါ။ သေချာအောင် အီးမေးလ်နဲ့လည်း အကျဉ်းချုပ် ထပ်ပို့ထားပေးပါမယ်ရှင်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich bitte um zeitnahe Mängelbeseitigung und kurze Terminbestätigung.",
+      "informal": "Die Heizung im Schlafzimmer streikt — wann könnte der Handwerker vorbeischauen?"
+    },
+    "alternatives": [
+      "Könnte mich der Handwerker eine halbe Stunde vorher kurz anrufen?",
+      "Falls ich im Dienst bin, kann ich eventuell einer Nachbarin den Schlüssel geben."
+    ],
+    "common_mistakes": "Only calling without sending a brief follow-up email (in German tenancy law, written documentation of a Mangel protects your rights).",
+    "reviewed": true
+  }
+]
