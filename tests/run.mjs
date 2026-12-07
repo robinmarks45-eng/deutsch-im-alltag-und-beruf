@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
-import { resolveBatches, addBatch, peekNext, todayBatches, studiedBatches, mergeDays } from '../js/daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -205,6 +205,14 @@ t('daily: peekNext never hands out a batch; only addBatch (the button) does', ()
   eq(peekNext(p, 3), { state: 'ready', index: 1 });
   addBatch(p, 3, '2026-12-08'); addBatch(p, 3, '2026-12-08');
   eq(peekNext(p, 3).state, 'finished');
+});
+t('daily: undo removes only the newest batch of today and the batch is offered again', () => {
+  const p = {}; addBatch(p, 5, '2026-12-08'); addBatch(p, 5, '2026-12-08'); addBatch(p, 5, '2026-12-08');
+  eq(removeLastBatch(p, '2026-12-08'), 2); eq(todayBatches(p, '2026-12-08'), [0, 1]);
+  eq(peekNext(p, 5), { state: 'ready', index: 2 });
+  removeLastBatch(p, '2026-12-08'); removeLastBatch(p, '2026-12-08');
+  eq(p.daily.days, {}); eq(removeLastBatch(p, '2026-12-08'), null);
+  eq(addBatch(p, 5, '2026-12-09'), { state: 'new', index: 0 });
 });
 t('daily: backup merge keeps batches from both devices', () => {
   eq(mergeDays({ a: 0, b: [1, 2] }, { a: [0, 3], c: 4 }), { a: [0, 3], b: [1, 2], c: 4 });

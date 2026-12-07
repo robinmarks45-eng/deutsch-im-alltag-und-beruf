@@ -4,7 +4,7 @@ import { esc, saveProgress, todayKey } from './store.js';
 import { headword, headwordHtml, formsLineHtml } from './text.js';
 import { computeCardStatus } from './srs.js';
 import { speakGerman, stopSpeaking } from './speech.js';
-import { resolveBatches, addBatch, peekNext, todayBatches, studiedBatches } from './daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches } from './daily.js';
 
 const D = { tab: 'today', selected: 'all', todaySel: null, pos: 0, revealed: false, card: false, key: '' };
 let keyHandler = null;
@@ -164,6 +164,16 @@ export function renderDaily(container, ctx) {
       renderDaily(container, ctx);
       window.scrollTo(0, 0);
     };
+    const undo = async () => {
+      const last = mine[mine.length - 1];
+      const ok = await ctx.confirmDialog(`Remove batch ${last + 1}?`, `Batch ${last + 1} goes back to the waiting list and will be offered again by the Add button. Words you already practised from it keep their progress.`, 'Remove', true);
+      if (!ok) return;
+      removeLastBatch(progress, today);
+      saveProgress(progress);
+      D.todaySel = null;
+      ctx.toast(`Batch ${last + 1} removed`);
+      renderDaily(container, ctx);
+    };
     const addLabel = `+ Add next ${size} words`;
     const addInfo = next.state === 'ready' ? `Batch ${next.index + 1} of ${batches.length} is next.` : '';
     if (batches.length === 0) {
@@ -186,7 +196,10 @@ export function renderDaily(container, ctx) {
         <div class="card cta-card" style="margin-bottom:0.9rem;">
           <div><h3 style="margin:0;">Today · ${mine.length} ${mine.length === 1 ? 'batch' : 'batches'}</h3>
           <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · ${mine.reduce((n, i) => n + batches[i].words.length, 0)} words${next.state === 'ready' ? ' · ' + esc(addInfo) : ''}</p></div>
-          ${next.state === 'ready' ? `<button class="btn btn-primary" id="dl-add">${addLabel}</button>` : '<span class="badge badge-ok">All batches used</span>'}
+          <div class="cta-actions">
+            ${next.state === 'ready' ? `<button class="btn btn-primary" id="dl-add">${addLabel}</button>` : '<span class="badge badge-ok">All batches used</span>'}
+            <button class="btn btn-sm btn-ghost" id="dl-undo">Undo last batch</button>
+          </div>
         </div>
         ${mine.length > 1 ? `<div class="chip-row" role="group" aria-label="Today’s batches">
           ${mine.map((i) => `<button class="seg-chip ${sel === i ? 'active' : ''}" data-sel="${i}">Batch ${i + 1}</button>`).join('')}
@@ -195,6 +208,7 @@ export function renderDaily(container, ctx) {
         ${next.state === 'ready' ? `<div class="dl-bottom-add"><button class="btn btn-primary" id="dl-add2">${addLabel}</button></div>` : ''}
         ${next.state === 'ready' && !(D.card && D.key === 'today:' + sel) ? `<button class="fab-add" id="dl-fab" aria-label="${esc(addLabel)}">+ ${size} words</button>` : ''}`;
       body.querySelectorAll('[data-sel]').forEach((b) => { b.onclick = () => { D.todaySel = b.dataset.sel === 'all' ? 'all' : Number(b.dataset.sel); renderDaily(container, ctx); }; });
+      body.querySelector('#dl-undo').onclick = undo;
       ['#dl-add', '#dl-add2', '#dl-fab'].forEach((q) => { const el = body.querySelector(q); if (el) el.onclick = add; });
       const host = body.querySelector('#dl-words-host');
       host.dataset.label = label;

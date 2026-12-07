@@ -64,6 +64,20 @@ export function addBatch(progress, batchCount, today) {
   return { state: 'new', index: next };
 }
 
+/**
+ * Take back the newest batch added today (a mis-tap). Only the last one can be removed, so the order of
+ * batches never gets holes. Returns the removed index, or null when nothing was added today.
+ */
+export function removeLastBatch(progress, today) {
+  const days = daysOf(progress);
+  const list = indexesOf(days[today]);
+  if (!list.length) return null;
+  const removed = list.pop();
+  if (list.length === 0) delete days[today];
+  else days[today] = list.length === 1 ? list[0] : list;
+  return removed;
+}
+
 /** Batches seen on earlier days, oldest first, one entry per batch: [{date, index}]. */
 export function studiedBatches(progress, today) {
   const days = (progress.daily && progress.daily.days) || {};
