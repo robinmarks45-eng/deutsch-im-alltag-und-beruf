@@ -1,8 +1,10 @@
 // Daily 30: pure logic (no DOM) so it can be tested with Node.
 //
 // data/daily.json holds ordered batches of word ids. progress.daily.days maps a calendar date
-// (yyyy-mm-dd) to the batch shown that day. The next batch is handed out only on a day the
-// learner presses "Get today's words" on the Daily page, so skipped days (and merely opening the page) never use up batches.
+// (yyyy-mm-dd) to the batch(es) handed out that day: a batch index, or a list of indexes when more than
+// one was added on the same day (older saves hold a single number; both forms are read).
+// A batch is handed out only when the learner presses an "Add" button, so opening the page or skipping
+// a day never uses one up, and there is no limit of one batch per day.
 
 export const DEFAULT_BATCH_SIZE = 30;
 
@@ -16,38 +18,50 @@ export function resolveBatches(data, allVocab) {
   });
 }
 
-/**
- * Make sure today has a batch. Returns {state, index}:
- *  'empty'    no batches defined yet
- *  'new'      a batch was assigned just now (caller should save progress)
- *  'ok'       today already had one
- *  'finished' every batch was used on earlier days
- */
-export function ensureToday(progress, batchCount, today) {
+/** The batch indexes stored for one day, as a list (accepts a number or a list). */
+export function indexesOf(value) {
+  if (Array.isArray(value)) return value.filter((i) => Number.isInteger(i));
+  return Number.isInteger(value) ? [value] : [];
+}
+
+function daysOf(progress) {
   if (!progress.daily || typeof progress.daily !== 'object') progress.daily = { days: {} };
   if (!progress.daily.days || typeof progress.daily.days !== 'object') progress.daily.days = {};
-  const days = progress.daily.days;
-  if (batchCount === 0) return { state: 'empty', index: null };
-  if (today in days) return { state: 'ok', index: days[today] };
-  const used = Object.values(days).filter((i) => Number.isInteger(i));
-  const next = used.length ? Math.max(...used) + 1 : 0;
-  if (next >= batchCount) return { state: 'finished', index: null };
-  days[today] = next;
-  return { state: 'new', index: next };
+  return progress.daily.days;
+}
+
+function nextIndex(days) {
+  const used = Object.values(days).flatMap(indexesOf);
+  return used.length ? Math.max(...used) + 1 : 0;
+}
+
+/** Batches handed out on `today`, oldest first: [index, ...]. */
+export function todayBatches(progress, today) {
+  const days = (progress && progress.daily && progress.daily.days) || {};
+  return indexesOf(days[today]);
 }
 
 /**
- * Look at today WITHOUT handing out a batch (opening the page must not use one up).
- *  'empty' | 'ok' (today already has a batch) | 'ready' (a batch is waiting, learner must press the button) | 'finished'
- * ensureToday() is what the button calls to actually hand the batch out.
+ * Look at what the Add button would hand out, WITHOUT handing it out.
+ *  'empty' no batches defined | 'ready' {index} the next batch | 'finished' every batch was used
  */
-export function peekToday(progress, batchCount, today) {
-  const days = (progress && progress.daily && progress.daily.days) || {};
+export function peekNext(progress, batchCount) {
   if (batchCount === 0) return { state: 'empty', index: null };
-  if (today in days) return { state: 'ok', index: days[today] };
-  const used = Object.values(days).filter((i) => Number.isInteger(i));
-  const next = used.length ? Math.max(...used) + 1 : 0;
+  const next = nextIndex((progress && progress.daily && progress.daily.days) || {});
   return next >= batchCount ? { state: 'finished', index: null } : { state: 'ready', index: next };
+}
+
+/**
+ * Hand out the next batch for `today`. Can be called any number of times a day.
+ * Returns {state:'new', index} (caller should save progress), or {state:'finished'|'empty', index:null}.
+ */
+export function addBatch(progress, batchCount, today) {
+  const days = daysOf(progress);
+  if (batchCount === 0) return { state: 'empty', index: null };
+  const next = nextIndex(days);
+  if (next >= batchCount) return { state: 'finished', index: null };
+  days[today] = [...indexesOf(days[today]), next];
+  return { state: 'new', index: next };
 }
 
 /** Batches seen on earlier days, oldest first, one entry per batch: [{date, index}]. */
@@ -56,8 +70,18 @@ export function studiedBatches(progress, today) {
   const seen = new Set();
   const out = [];
   Object.entries(days)
-    .filter(([date, idx]) => date !== today && Number.isInteger(idx))
+    .filter(([date]) => date !== today)
     .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
-    .forEach(([date, index]) => { if (!seen.has(index)) { seen.add(index); out.push({ date, index }); } });
+    .forEach(([date, value]) => indexesOf(value).forEach((index) => { if (!seen.has(index)) { seen.add(index); out.push({ date, index }); } }));
+  return out;
+}
+
+/** Merge two date → batch(es) maps (backup import): keeps every batch from both, no duplicates. */
+export function mergeDays(a, b) {
+  const out = { ...a };
+  for (const [date, value] of Object.entries(b || {})) {
+    const merged = [...new Set([...indexesOf(out[date]), ...indexesOf(value)])].sort((x, y) => x - y);
+    if (merged.length) out[date] = merged.length === 1 ? merged[0] : merged;
+  }
   return out;
 }

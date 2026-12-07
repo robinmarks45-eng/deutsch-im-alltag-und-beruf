@@ -1,5 +1,6 @@
 // Persistence: one JSON blob in localStorage, plus export / import. The API key is never exported.
 import { esc } from './text.js';
+import { mergeDays } from './daily.js';
 export { esc };
 
 export const STORAGE_KEY = 'dab_progress_v1';
@@ -171,9 +172,7 @@ export function validateAndImportProgress(rawText, currentProg, mode = 'merge') 
     const cur = out.dailyLog[k];
     if (!cur || (l.reviews || 0) > (cur.reviews || 0)) out.dailyLog[k] = l;
   }
-  for (const [date, idx] of Object.entries(incoming.daily.days)) {
-    if (!(date in out.daily.days)) out.daily.days[date] = idx;
-  }
+  out.daily.days = mergeDays(out.daily.days, incoming.daily.days);
   if ((incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) out.streak = incoming.streak;
   saveProgress(out);
   return out;

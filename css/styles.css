@@ -407,3 +407,13 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 }
 .daily-mini { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
 .daily-mini > .btn { flex: none; }
+
+/* ---- Daily: Add button that stays reachable ---- */
+.dl-bottom-add { display: flex; justify-content: center; margin: 1rem 0 5.5rem; }
+.fab-add {
+  position: fixed; right: 1rem; bottom: calc(4.6rem + env(safe-area-inset-bottom)); z-index: 40;
+  font: inherit; font-weight: 700; font-size: 0.95rem; padding: 0.7rem 1.05rem; border-radius: 99px;
+  border: 0; background: var(--accent); color: #fff; cursor: pointer; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+[data-theme="dark"] .fab-add { color: #09201e; }
+@media (min-width: 820px) { .fab-add { bottom: 1.5rem; right: 1.75rem; } .dl-bottom-add { margin-bottom: 1.5rem; } }

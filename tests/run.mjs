@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
-import { resolveBatches, ensureToday, peekToday, studiedBatches } from '../js/daily.js';
+import { resolveBatches, addBatch, peekNext, todayBatches, studiedBatches, mergeDays } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -169,35 +169,46 @@ t('daily: resolveBatches skips unknown ids and accepts both batch shapes', () =>
   eq(b.map((x) => x.words.map((w) => w.id)), [['w0', 'w1'], ['w2', 'w3'], ['w4', 'w5']]);
 });
 t('daily: no batches -> empty state, nothing assigned', () => {
-  const p = {}; eq(ensureToday(p, 0, '2026-12-08').state, 'empty'); eq(p.daily.days, {});
+  const p = {}; eq(addBatch(p, 0, '2026-12-08').state, 'empty'); eq(p.daily.days, {});
+  eq(peekNext(p, 0).state, 'empty');
 });
-t('daily: a new batch only on a new day; same day keeps its batch; skipped days do not use batches', () => {
+t('daily: several batches can be added on the same day; skipped days do not use batches', () => {
   const p = {};
-  eq(ensureToday(p, 3, '2026-12-08'), { state: 'new', index: 0 });
-  eq(ensureToday(p, 3, '2026-12-08'), { state: 'ok', index: 0 });
-  eq(ensureToday(p, 3, '2026-12-12'), { state: 'new', index: 1 });   // days in between were skipped
-  eq(studiedBatches(p, '2026-12-12'), [{ date: '2026-12-08', index: 0 }]);
-  eq(ensureToday(p, 3, '2026-12-13'), { state: 'new', index: 2 });
-  eq(ensureToday(p, 3, '2026-12-14'), { state: 'finished', index: null });
-  eq(studiedBatches(p, '2026-12-14').map((s) => s.index), [0, 1, 2]);
+  eq(addBatch(p, 4, '2026-12-08'), { state: 'new', index: 0 });
+  eq(addBatch(p, 4, '2026-12-08'), { state: 'new', index: 1 });      // second batch, same day
+  eq(todayBatches(p, '2026-12-08'), [0, 1]);
+  eq(addBatch(p, 4, '2026-12-12'), { state: 'new', index: 2 });      // days in between were skipped
+  eq(studiedBatches(p, '2026-12-12'), [{ date: '2026-12-08', index: 0 }, { date: '2026-12-08', index: 1 }]);
+  eq(addBatch(p, 4, '2026-12-12'), { state: 'new', index: 3 });
+  eq(addBatch(p, 4, '2026-12-12'), { state: 'finished', index: null });
+  eq(studiedBatches(p, '2026-12-14').map((x) => x.index), [0, 1, 2, 3]);
+});
+t('daily: old saves (one number per day) still work and a second batch extends them', () => {
+  const p = { daily: { days: { '2026-12-07': 0, '2026-12-08': 1 } } };
+  eq(todayBatches(p, '2026-12-08'), [1]);
+  eq(peekNext(p, 5), { state: 'ready', index: 2 });
+  addBatch(p, 5, '2026-12-08');
+  eq(todayBatches(p, '2026-12-08'), [1, 2]);
+  eq(studiedBatches(p, '2026-12-08'), [{ date: '2026-12-07', index: 0 }]);
 });
 t('daily: appending batches later continues after the last one used', () => {
-  const p = {}; ensureToday(p, 1, '2026-12-08');
-  eq(ensureToday(p, 1, '2026-12-09').state, 'finished');
-  eq(ensureToday(p, 2, '2026-12-09'), { state: 'new', index: 1 });
+  const p = {}; addBatch(p, 1, '2026-12-08');
+  eq(addBatch(p, 1, '2026-12-09').state, 'finished');
+  eq(addBatch(p, 2, '2026-12-09'), { state: 'new', index: 1 });
 });
-
-t('daily: peekToday never hands out a batch; only ensureToday (the button) does', () => {
+t('daily: peekNext never hands out a batch; only addBatch (the button) does', () => {
   const p = {};
-  eq(peekToday(p, 3, '2026-12-08'), { state: 'ready', index: 0 });
-  eq(peekToday(p, 3, '2026-12-08'), { state: 'ready', index: 0 });   // opening the page again changes nothing
+  eq(peekNext(p, 3), { state: 'ready', index: 0 });
+  eq(peekNext(p, 3), { state: 'ready', index: 0 });   // opening the page again changes nothing
   eq(p.daily, undefined);
-  eq(peekToday(p, 0, '2026-12-08').state, 'empty');
-  ensureToday(p, 3, '2026-12-08');
-  eq(peekToday(p, 3, '2026-12-08'), { state: 'ok', index: 0 });
-  eq(peekToday(p, 3, '2026-12-09'), { state: 'ready', index: 1 });
-  ensureToday(p, 3, '2026-12-09'); ensureToday(p, 3, '2026-12-10');
-  eq(peekToday(p, 3, '2026-12-11').state, 'finished');
+  addBatch(p, 3, '2026-12-08');
+  eq(peekNext(p, 3), { state: 'ready', index: 1 });
+  addBatch(p, 3, '2026-12-08'); addBatch(p, 3, '2026-12-08');
+  eq(peekNext(p, 3).state, 'finished');
+});
+t('daily: backup merge keeps batches from both devices', () => {
+  eq(mergeDays({ a: 0, b: [1, 2] }, { a: [0, 3], c: 4 }), { a: [0, 3], b: [1, 2], c: 4 });
+  eq(mergeDays({ a: 0 }, { a: 0 }), { a: 0 });
 });
 
 
