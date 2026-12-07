@@ -9,12 +9,14 @@ No build step: plain HTML, CSS, JavaScript ES modules and JSON files. English in
 | Module | What it does |
 |---|---|
 | Dashboard | One button for today's session (due words first, then a few new ones), streak, progress by level, domain and topic. |
-| Vocabulary | 5,928 entries, B1 → C1 (2,085 everyday life, 1,040 workplace, 2,803 hospital and surgical nursing): collocations, a second example, register, common mistake, filters (level, topic, tier), sort by learning order, favourites, personal notes, your own words. |
+| All Words | 5,928 entries, B1 → C1 (2,085 everyday life, 1,040 workplace, 2,803 hospital and surgical nursing): collocations, a second example, register, common mistake, filters (level, topic, tier), sort by learning order, favourites, personal notes, your own words. In a word's detail view, Back / Next (or the arrow keys) step through the list you opened it from. |
+| Daily 30 | A new set of 30 words each day you open the page (a skipped day does not use up a set). Tabs: **Today** and **Studied** (any earlier batch, or all of them). Each set can be viewed as a list or as flashcards with Back / Next. The sets are listed in `data/daily.json`. |
 | Train | 8 exercise types: flip card, active recall, cloze, dictation, speak-it, sentence building, situation choice, and "Mixed", which picks exercises automatically. Spaced repetition (SM-2 style). |
-| Dialogues | 11 scenarios with a "Say it yourself" mode. |
-| Speaking | Discourse phrases, repair strategies, timed prompts. |
-| Roleplay | 4 offline branching scenarios, plus an optional online AI roleplay with your own API key. |
+| Practice | One group with three tabs: **Dialogues** (11 scenarios with a "Say it yourself" mode), **Speaking** (discourse phrases, repair strategies, timed prompts) and **Roleplay** (4 offline branching scenarios, plus an optional online AI roleplay with your own API key). |
 | Settings | Daily goal, new words per day, theme, speech speed, backup and restore, reset. |
+
+### Daily 30 data format
+`data/daily.json` holds `{"batch_size": 30, "batches": [{"ids": ["<vocab id>", ...30 ids]}, ...]}`. Ids come from `data/vocab/*.json`; an id may appear in one batch only (checked by `node tests/run.mjs`). **Only append new batches at the end**: batches already handed out are remembered by position, so inserting or reordering would change what she has "already studied".
 
 ### How "mastered" works
 A word becomes *mastered* only when you have **produced** it correctly (typed or said it) in at least 3 reviews, with the last interval at 7 days or more. Flip cards, multiple choice and re-ordering chunks never count towards mastery. A missed card comes back later the same day and is marked *weak*.

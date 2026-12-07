@@ -19,6 +19,7 @@ export function defaultProgress() {
       dailyTarget: 20,        // reviews per day
       newPerDay: 8,           // new words introduced per day
       ttsRate: 0.9,
+      dailyView: 'list',      // Daily 30 page: 'list' | 'card'
       aiConfig: {
         provider: 'openai',   // 'openai' | 'gemini'
         endpoint: 'https://api.openai.com/v1/chat/completions',
@@ -32,6 +33,7 @@ export function defaultProgress() {
     reviewedLocal: {},        // id -> true : marked as checked by the learner herself
     customVocab: [],
     dailyLog: {},             // yyyy-mm-dd -> {reviews, newSeen, routine:{}}
+    daily: { days: {} },      // Daily 30 page: yyyy-mm-dd -> index of the batch shown that day
     dialogues: {},            // id -> {count, last}
     roleplay: {},             // id -> {count, last, best}
     streak: { current: 0, lastActiveDate: null },
@@ -56,6 +58,7 @@ function mergeWithDefaults(parsed) {
     reviewedLocal: p.reviewedLocal && typeof p.reviewedLocal === 'object' ? p.reviewedLocal : {},
     customVocab: Array.isArray(p.customVocab) ? p.customVocab : [],
     dailyLog: p.dailyLog && typeof p.dailyLog === 'object' ? p.dailyLog : {},
+    daily: { days: p.daily && p.daily.days && typeof p.daily.days === 'object' ? p.daily.days : {} },
     dialogues: p.dialogues && typeof p.dialogues === 'object' ? p.dialogues : {},
     roleplay: p.roleplay && typeof p.roleplay === 'object' ? p.roleplay : {},
     streak: p.streak && typeof p.streak === 'object' ? { ...def.streak, ...p.streak } : def.streak
@@ -168,6 +171,9 @@ export function validateAndImportProgress(rawText, currentProg, mode = 'merge') 
   for (const [k, l] of Object.entries(incoming.dailyLog)) {
     const cur = out.dailyLog[k];
     if (!cur || (l.reviews || 0) > (cur.reviews || 0)) out.dailyLog[k] = l;
+  }
+  for (const [date, idx] of Object.entries(incoming.daily.days)) {
+    if (!(date in out.daily.days)) out.daily.days[date] = idx;
   }
   if ((incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) out.streak = incoming.streak;
   saveProgress(out);

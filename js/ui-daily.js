@@ -1,0 +1,178 @@
+// Daily 30: today's batch of words, plus every earlier batch for review.
+// Two ways to look at any list of words: a compact list, or one flashcard at a time with Back / Next.
+import { esc, saveProgress, todayKey } from './store.js';
+import { headword } from './text.js';
+import { speakGerman, stopSpeaking } from './speech.js';
+import { resolveBatches, ensureToday, studiedBatches } from './daily.js';
+
+const D = { tab: 'today', selected: 'all', pos: 0, revealed: false, key: '' };
+let keyHandler = null;
+
+export function cleanupDaily() {
+  stopSpeaking();
+  if (keyHandler) { document.removeEventListener('keydown', keyHandler); keyHandler = null; }
+}
+
+function fmtDate(key) {
+  const [y, m, d] = key.split('-').map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+}
+
+function grammarLine(v) {
+  if (v.type === 'noun') return v.plural && v.plural !== '–' ? `Plural: ${v.plural}` : 'no plural';
+  if (v.type === 'verb') return [v.praeteritum, [v.auxiliary, v.partizip2].filter(Boolean).join(' ')].filter(Boolean).join(' · ');
+  if (v.type === 'adj') return [v.comparative, v.superlative].filter(Boolean).join(' · ');
+  return '';
+}
+
+function wordListHtml(words) {
+  return `<div class="vocab-list">${words.map((v, i) => `
+    <article class="vocab-item" data-i="${i}">
+      <div class="vocab-head">
+        <div>
+          <div class="vocab-de"><span class="muted small">${i + 1}.</span> ${esc(headword(v))}</div>
+          <div class="vocab-en">${esc(v.meaning_en)}</div>
+          <div class="vocab-my my-text">${esc(v.meaning_my || '')}</div>
+        </div>
+        <button class="btn btn-sm btn-ghost speak-btn" data-speak="${esc(headword(v))}" title="Pronounce German" aria-label="Pronounce">🔊</button>
+      </div>
+    </article>`).join('')}</div>`;
+}
+
+function cardHtml(words) {
+  const v = words[D.pos];
+  const last = words.length - 1;
+  const gl = grammarLine(v);
+  return `
+    <div class="flashcard daily-card">
+      <div class="fc-count small muted">${D.pos + 1} / ${words.length}</div>
+      <div class="fc-de">${esc(headword(v))}
+        <button class="btn btn-sm btn-ghost speak-btn" data-speak="${esc(headword(v))}" title="Pronounce German" aria-label="Pronounce">🔊</button>
+      </div>
+      ${gl ? `<div class="small muted fc-gram">${esc(gl)}</div>` : ''}
+      <div class="fc-back ${D.revealed ? '' : 'hidden'}">
+        <div class="fc-en">${esc(v.meaning_en)}</div>
+        <div class="my-text muted">${esc(v.meaning_my || '')}</div>
+        <div class="dlg-line" style="margin-top:0.8rem;">
+          <div class="dlg-head"><strong>${esc(v.example_de)}</strong>
+            <button class="btn btn-sm btn-ghost speak-btn" data-speak="${esc(v.example_de)}" title="Pronounce example" aria-label="Pronounce example">🔊</button>
+          </div>
+          <div class="small">${esc(v.example_en || '')}</div>
+          <div class="small muted my-text">${esc(v.example_my || '')}</div>
+        </div>
+        <button class="btn btn-sm" id="fc-detail">Full details</button>
+      </div>
+      <div class="fc-nav">
+        <button class="btn" id="fc-prev" ${D.pos === 0 ? 'disabled' : ''}>← Back</button>
+        <button class="btn btn-primary" id="fc-flip">${D.revealed ? 'Hide meaning' : 'Show meaning'}</button>
+        <button class="btn" id="fc-next" ${D.pos === last ? 'disabled' : ''}>Next →</button>
+      </div>
+    </div>`;
+}
+
+/** Draws a list of words as list or flashcards into `host`. */
+function renderWords(host, words, ctx, listKey) {
+  const { progress } = ctx;
+  if (D.key !== listKey) { D.key = listKey; D.pos = 0; D.revealed = false; }
+  if (D.pos > words.length - 1) D.pos = Math.max(0, words.length - 1);
+  const mode = progress.settings.dailyView === 'card' ? 'card' : 'list';
+  const ids = words.map((v) => v.id);
+
+  host.innerHTML = `
+    <div class="tabs" style="margin-bottom:0.75rem;">
+      <button class="tab-btn ${mode === 'list' ? 'active' : ''}" data-mode="list">List</button>
+      <button class="tab-btn ${mode === 'card' ? 'active' : ''}" data-mode="card">Flashcards</button>
+    </div>
+    <div id="dl-words">${words.length === 0 ? '<div class="card">No words in this set.</div>' : mode === 'card' ? cardHtml(words) : wordListHtml(words)}</div>`;
+
+  host.querySelectorAll('[data-mode]').forEach((b) => {
+    b.onclick = () => { progress.settings.dailyView = b.dataset.mode; saveProgress(progress); renderWords(host, words, ctx, listKey); };
+  });
+  host.querySelectorAll('.speak-btn').forEach((b) => {
+    b.onclick = (e) => { e.stopPropagation(); speakGerman(b.dataset.speak, progress.settings.ttsRate); };
+  });
+
+  if (mode === 'list') {
+    host.querySelectorAll('.vocab-item').forEach((el) => {
+      el.onclick = (e) => { if (!e.target.closest('.speak-btn')) ctx.openVocabDetail(ids[Number(el.dataset.i)], ids); };
+    });
+  } else if (words.length) {
+    const go = (n) => { D.pos = Math.min(Math.max(n, 0), words.length - 1); D.revealed = false; stopSpeaking(); renderWords(host, words, ctx, listKey); };
+    const flip = () => { D.revealed = !D.revealed; renderWords(host, words, ctx, listKey); };
+    host.querySelector('#fc-prev').onclick = () => go(D.pos - 1);
+    host.querySelector('#fc-next').onclick = () => go(D.pos + 1);
+    host.querySelector('#fc-flip').onclick = flip;
+    const det = host.querySelector('#fc-detail');
+    if (det) det.onclick = () => ctx.openVocabDetail(ids[D.pos], ids);
+    if (keyHandler) document.removeEventListener('keydown', keyHandler);
+    keyHandler = (e) => {
+      if (!document.getElementById('modal-root').classList.contains('hidden')) return;
+      if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target && e.target.tagName) || '')) return;
+      if (e.key === 'ArrowRight') go(D.pos + 1);
+      else if (e.key === 'ArrowLeft') go(D.pos - 1);
+      else if (e.key === ' ' && !(e.target && e.target.tagName === 'BUTTON')) { e.preventDefault(); flip(); }
+    };
+    document.addEventListener('keydown', keyHandler);
+  }
+  if (mode === 'list' && keyHandler) { document.removeEventListener('keydown', keyHandler); keyHandler = null; }
+}
+
+export function renderDaily(container, ctx) {
+  const { allVocab, progress } = ctx;
+  const today = todayKey();
+  const batches = resolveBatches(ctx.daily, allVocab);
+  const res = ensureToday(progress, batches.length, today);
+  if (res.state === 'new') saveProgress(progress);
+  const studied = studiedBatches(progress, today);
+  const size = (ctx.daily && ctx.daily.batch_size) || 30;
+  if (D.tab === 'studied' && studied.length === 0) D.tab = 'today';
+  cleanupDaily();
+
+  container.innerHTML = `
+    <div class="section-head">
+      <div>
+        <h2>Daily ${size}</h2>
+        <p class="muted small" style="margin:0.15rem 0 0;">A new set of ${size} words each day you open this page. Earlier sets stay here for review.</p>
+      </div>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab-btn ${D.tab === 'today' ? 'active' : ''}" data-dtab="today">Today</button>
+      <button class="tab-btn ${D.tab === 'studied' ? 'active' : ''}" data-dtab="studied" ${studied.length ? '' : 'disabled'}>Studied (${studied.length} ${studied.length === 1 ? 'batch' : 'batches'})</button>
+    </div>
+    <div id="dl-body"></div>`;
+  container.querySelectorAll('[data-dtab]').forEach((b) => {
+    b.onclick = () => { D.tab = b.dataset.dtab; renderDaily(container, ctx); };
+  });
+  const body = container.querySelector('#dl-body');
+
+  if (D.tab === 'today') {
+    if (res.state === 'empty') {
+      body.innerHTML = `<div class="card"><h3>No daily words yet</h3><p class="small muted" style="margin:0;">Today’s words have not been chosen yet. Once they are added, a new set of ${size} appears here every day you open this page.</p></div>`;
+    } else if (res.state === 'finished') {
+      body.innerHTML = `<div class="callout ok"><strong>All ${batches.length} batches are done.</strong> Open the “Studied” tab to review any of them. New batches appear here when they are added.</div>`;
+    } else {
+      const b = batches[res.index];
+      body.innerHTML = `
+        <div class="card cta-card" style="margin-bottom:0.9rem;">
+          <div><h3 style="margin:0;">Batch ${b.index + 1} <span class="muted small">of ${batches.length}</span></h3>
+          <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · ${b.words.length} words</p></div>
+        </div>
+        <div id="dl-words-host"></div>`;
+      renderWords(body.querySelector('#dl-words-host'), b.words, ctx, 'today:' + b.index);
+    }
+  } else {
+    if (D.selected !== 'all' && !studied.some((s) => String(s.index) === String(D.selected))) D.selected = 'all';
+    const allWords = studied.flatMap((s) => (batches[s.index] ? batches[s.index].words : []));
+    body.innerHTML = `
+      <div class="filters-bar">
+        <select id="dl-sel" class="grow" aria-label="Choose batch">
+          <option value="all" ${D.selected === 'all' ? 'selected' : ''}>All studied words (${allWords.length})</option>
+          ${studied.map((s) => `<option value="${s.index}" ${String(D.selected) === String(s.index) ? 'selected' : ''}>Batch ${s.index + 1} · ${esc(fmtDate(s.date))} (${batches[s.index] ? batches[s.index].words.length : 0})</option>`).join('')}
+        </select>
+      </div>
+      <div id="dl-words-host"></div>`;
+    body.querySelector('#dl-sel').onchange = (e) => { D.selected = e.target.value; renderDaily(container, ctx); };
+    const words = D.selected === 'all' ? allWords : (batches[Number(D.selected)] ? batches[Number(D.selected)].words : []);
+    renderWords(body.querySelector('#dl-words-host'), words, ctx, 'studied:' + D.selected);
+  }
+}

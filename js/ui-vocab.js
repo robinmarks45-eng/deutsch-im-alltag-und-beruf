@@ -104,7 +104,7 @@ function renderVocabCards(container, ctx) {
   listEl.querySelectorAll('.vocab-item').forEach(el => {
     el.onclick = (e) => {
       if (e.target.closest('.speak-btn') || e.target.closest('.fav-btn')) return;
-      openVocabDetail(el.dataset.id);
+      openVocabDetail(el.dataset.id, filtered.map(v => v.id)); // Back / Next walk the filtered list
     };
   });
   listEl.querySelectorAll('.speak-btn').forEach(btn => {
@@ -148,7 +148,7 @@ export function renderVocab(container, ctx) {
   container.innerHTML = `
     <div class="section-head">
       <div>
-        <h2>Vocabulary Browser</h2>
+        <h2>All Words</h2>
         <p id="vocab-count" class="muted small" style="margin:0.15rem 0 0;"></p>
       </div>
       <button class="btn btn-primary" id="btn-add-custom">+ Add Custom Word</button>
@@ -251,6 +251,8 @@ export function renderVocab(container, ctx) {
 
 export function buildVocabDetailModal(item, ctx) {
   const { progress, closeModal, navigate, toast, refresh } = ctx;
+  const navIds = Array.isArray(ctx.navIds) ? ctx.navIds : null;
+  const navPos = navIds ? navIds.indexOf(item.id) : -1;
   let isFav = progress.favorites.includes(item.id);
   const isCustom = String(item.id).startsWith('custom-');
   const st = computeCardStatus(progress, item.id);
@@ -362,7 +364,22 @@ export function buildVocabDetailModal(item, ctx) {
       ${isCustom ? `<button class="btn btn-sm btn-danger" id="det-delete">Delete Custom Entry</button>` : `<span></span>`}
       <button class="btn btn-primary" id="det-practice">Practice This Entry</button>
     </div>
+
+    ${navPos >= 0 ? `
+      <div class="modal-nav">
+        <button class="btn" id="det-prev" ${navPos === 0 ? 'disabled' : ''}>← Back</button>
+        <span class="small muted">${navPos + 1} / ${navIds.length}</span>
+        <button class="btn" id="det-next" ${navPos === navIds.length - 1 ? 'disabled' : ''}>Next →</button>
+      </div>` : ''}
   `;
+
+  if (navPos >= 0) {
+    const step = (n) => { if (n >= 0 && n < navIds.length) ctx.openVocabDetail(navIds[n], navIds); };
+    wrap._prev = () => step(navPos - 1);
+    wrap._next = () => step(navPos + 1);
+    wrap.querySelector('#det-prev').onclick = wrap._prev;
+    wrap.querySelector('#det-next').onclick = wrap._next;
+  }
 
   wrap.querySelector('#det-close').onclick = closeModal;
   wrap.querySelector('#det-speak').onclick = () => speakGerman(headDe, 1.0);
@@ -408,7 +425,7 @@ export function buildVocabDetailModal(item, ctx) {
     if (progress.reviewedLocal[item.id]) delete progress.reviewedLocal[item.id]; else progress.reviewedLocal[item.id] = true;
     saveProgress(progress);
     closeModal();
-    ctx.openVocabDetail(item.id);
+    ctx.openVocabDetail(item.id, ctx.navIds);
     refresh();
   };
 

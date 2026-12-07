@@ -311,3 +311,21 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---- word detail Back / Next (sticky at the bottom of the modal) ---- */
+.modal-nav {
+  position: sticky; bottom: -1.25rem; z-index: 2;
+  display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
+  margin: 1rem -1.35rem -1.25rem; padding: 0.65rem 1.35rem;
+  background: var(--surface); border-top: 1px solid var(--border);
+}
+
+/* ---- Daily 30: flashcard view ---- */
+.daily-card { text-align: center; }
+.daily-card .fc-de { font-size: 1.7rem; font-weight: 700; margin: 0.4rem 0 0.1rem; overflow-wrap: anywhere; }
+.daily-card .fc-gram { margin-bottom: 0.4rem; }
+.daily-card .fc-en { font-size: 1.1rem; font-weight: 600; margin-top: 0.6rem; }
+.daily-card .fc-back { text-align: left; margin-top: 0.4rem; }
+.daily-card .fc-back > .btn { margin-top: 0.4rem; }
+.daily-card .fc-nav { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 0.5rem; margin-top: 1.1rem; }
+.practice-tabs { margin-bottom: 0.75rem; }
