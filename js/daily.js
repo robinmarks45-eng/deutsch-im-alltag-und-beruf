@@ -8,9 +8,14 @@
 
 export const DEFAULT_BATCH_SIZE = 30;
 
-/** Turn daily.json into [{index, words}], dropping ids that no longer exist. */
-export function resolveBatches(data, allVocab) {
-  const byId = new Map(allVocab.map((v) => [v.id, v]));
+/**
+ * Turn daily.json into [{index, words}], dropping ids that no longer exist.
+ * With `progress`, words the learner already got in a level set are dropped too: a level set only takes words
+ * that were in no batch at that time, so such a word can only sit in a batch appended later; it is not shown twice.
+ */
+export function resolveBatches(data, allVocab, progress) {
+  const inSets = new Set(((progress && progress.daily && progress.daily.sets) || []).flatMap((s) => (s && s.ids) || []));
+  const byId = new Map(allVocab.filter((v) => !inSets.has(v.id)).map((v) => [v.id, v]));
   const raw = data && Array.isArray(data.batches) ? data.batches : [];
   return raw.map((b, index) => {
     const ids = Array.isArray(b) ? b : b && Array.isArray(b.ids) ? b.ids : [];
