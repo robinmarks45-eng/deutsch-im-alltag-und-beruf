@@ -1,7 +1,8 @@
 // Daily 30: today's batch of words, plus every earlier batch for review.
 // Two ways to look at any list of words: a compact list, or one flashcard at a time with Back / Next.
 import { esc, saveProgress, todayKey } from './store.js';
-import { headword } from './text.js';
+import { headword, headwordHtml, formsLineHtml } from './text.js';
+import { computeCardStatus } from './srs.js';
 import { speakGerman, stopSpeaking } from './speech.js';
 import { resolveBatches, ensureToday, peekToday, studiedBatches } from './daily.js';
 
@@ -18,19 +19,13 @@ function fmtDate(key) {
   return new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
 }
 
-function grammarLine(v) {
-  if (v.type === 'noun') return v.plural && v.plural !== '–' ? `Plural: ${v.plural}` : 'no plural';
-  if (v.type === 'verb') return [v.praeteritum, [v.auxiliary, v.partizip2].filter(Boolean).join(' ')].filter(Boolean).join(' · ');
-  if (v.type === 'adj') return [v.comparative, v.superlative].filter(Boolean).join(' · ');
-  return '';
-}
-
 function wordListHtml(words) {
   return `<div class="vocab-list">${words.map((v, i) => `
     <article class="vocab-item" data-i="${i}">
       <div class="vocab-head">
         <div>
-          <div class="vocab-de"><span class="muted small">${i + 1}.</span> ${esc(headword(v))}</div>
+          <div class="vocab-de"><span class="muted small">${i + 1}.</span> ${headwordHtml(v)}</div>
+          ${formsLineHtml(v)}
           <div class="vocab-en">${esc(v.meaning_en)}</div>
           <div class="vocab-my my-text">${esc(v.meaning_my || '')}</div>
         </div>
@@ -42,14 +37,13 @@ function wordListHtml(words) {
 function cardHtml(words) {
   const v = words[D.pos];
   const last = words.length - 1;
-  const gl = grammarLine(v);
   return `
     <div class="flashcard daily-card">
       <div class="fc-count small muted">${D.pos + 1} / ${words.length}</div>
-      <div class="fc-de">${esc(headword(v))}
+      <div class="fc-de">${headwordHtml(v)}
         <button class="btn btn-sm btn-ghost speak-btn" data-speak="${esc(headword(v))}" title="Pronounce German" aria-label="Pronounce">🔊</button>
       </div>
-      ${gl ? `<div class="small muted fc-gram">${esc(gl)}</div>` : ''}
+      <div class="fc-gram">${formsLineHtml(v)}</div>
       <div class="fc-back ${D.revealed ? '' : 'hidden'}">
         <div class="fc-en">${esc(v.meaning_en)}</div>
         <div class="my-text muted">${esc(v.meaning_my || '')}</div>
@@ -78,16 +72,25 @@ function renderWords(host, words, ctx, listKey) {
   const mode = D.card && words.length ? 'card' : 'list';
   const ids = words.map((v) => v.id);
 
+  // How far this set has come in Train (spaced repetition), so the list shows what is still untouched.
+  let started = 0, mastered = 0, weak = 0;
+  words.forEach((v) => { const st = computeCardStatus(progress, v.id); if (st !== 'new') started++; if (st === 'mastered') mastered++; if (st === 'weak') weak++; });
   host.innerHTML = `
     <div class="words-bar">
-      <span class="small muted">${words.length} ${words.length === 1 ? 'word' : 'words'}</span>
+      <span class="small muted">${words.length} ${words.length === 1 ? 'word' : 'words'}${words.length ? ` · ${started} practised${weak ? ` · <span style="color:var(--danger)">${weak} weak</span>` : ''} · ${mastered} mastered` : ''}</span>
       ${words.length ? (mode === 'card'
         ? '<button class="btn btn-sm" id="fc-exit">← Back to list</button>'
-        : '<button class="btn btn-sm btn-primary" id="fc-start">Study as flashcards</button>') : ''}
+        : `<div class="words-bar-actions">
+             <button class="btn btn-sm" id="fc-start">Flashcards</button>
+             <button class="btn btn-sm btn-primary" id="dl-train" title="Type and say these words in Train; this counts towards mastery">Practise these words</button>
+           </div>`) : ''}
     </div>
+    ${words.length && mode === 'list' ? `<div class="progress-bar" style="margin-bottom:0.75rem;" title="${started} of ${words.length} practised"><div class="progress-fill" style="width:${Math.round((started / words.length) * 100)}%"></div></div>` : ''}
     <div id="dl-words">${words.length === 0 ? '<div class="card">No words in this set.</div>' : mode === 'card' ? cardHtml(words) : wordListHtml(words)}</div>`;
 
   const setCard = (on) => { D.card = on; D.pos = 0; D.revealed = false; stopSpeaking(); renderWords(host, words, ctx, listKey); };
+  const trainBtn = host.querySelector('#dl-train');
+  if (trainBtn) trainBtn.onclick = () => ctx.navigate('train', { ids, label: host.dataset.label || 'Daily words', mode: 'mixed' });
   const startBtn = host.querySelector('#fc-start');
   if (startBtn) startBtn.onclick = () => setCard(true);
   const exitBtn = host.querySelector('#fc-exit');
@@ -173,7 +176,9 @@ export function renderDaily(container, ctx) {
           <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · ${b.words.length} words</p></div>
         </div>
         <div id="dl-words-host"></div>`;
-      renderWords(body.querySelector('#dl-words-host'), b.words, ctx, 'today:' + b.index);
+      const host = body.querySelector('#dl-words-host');
+      host.dataset.label = `Daily batch ${b.index + 1}`;
+      renderWords(host, b.words, ctx, 'today:' + b.index);
     }
   } else {
     if (D.selected !== 'all' && !studied.some((s) => String(s.index) === String(D.selected))) D.selected = 'all';
@@ -188,6 +193,8 @@ export function renderDaily(container, ctx) {
       <div id="dl-words-host"></div>`;
     body.querySelector('#dl-sel').onchange = (e) => { D.selected = e.target.value; renderDaily(container, ctx); };
     const words = D.selected === 'all' ? allWords : (batches[Number(D.selected)] ? batches[Number(D.selected)].words : []);
-    renderWords(body.querySelector('#dl-words-host'), words, ctx, 'studied:' + D.selected);
+    const host = body.querySelector('#dl-words-host');
+    host.dataset.label = D.selected === 'all' ? 'All previous daily words' : `Daily batch ${Number(D.selected) + 1}`;
+    renderWords(host, words, ctx, 'studied:' + D.selected);
   }
 }

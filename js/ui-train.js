@@ -1,6 +1,6 @@
 import { esc, recordActivity, saveProgress, todayKey } from './store.js';
 import { computeCardStatus, reviewCard, buildSession, dailyCounts, isProductionMode, pickMixedMode, ratingChoices } from './srs.js';
-import { gradeTyped, gradeHeadword, gradeDictation, headword, norm, shuffle } from './text.js';
+import { gradeTyped, gradeHeadword, gradeDictation, headword, headwordHtml, formsLineHtml, norm, shuffle } from './text.js';
 import { makeCloze } from './cloze.js';
 import { speakGerman, stopSpeaking, speechSynthesisAvailable, isSpeechRecognitionSupported, startGermanDictation } from './speech.js';
 
@@ -33,15 +33,19 @@ const T = {
   mode: 'mixed',
   scope: 'daily',
   singleId: null,
+  ids: null,                 // a fixed word set (e.g. a Daily batch) instead of the SRS queue
+  idsLabel: '',
   autostart: false,
   s: null                    // session
 };
 
 export function setTrainParams(params = {}) {
   if (params.mode) T.mode = params.mode;
+  T.ids = null; T.idsLabel = '';
   if (params.scope) { T.scope = params.scope; T.singleId = null; }
   if (params.singleId) { T.singleId = params.singleId; T.scope = 'daily'; }
-  T.autostart = !!(params.autostart || params.singleId);
+  if (Array.isArray(params.ids) && params.ids.length) { T.ids = params.ids.slice(); T.idsLabel = params.label || 'Chosen words'; T.singleId = null; }
+  T.autostart = !!(params.autostart || params.singleId || T.ids);
   T.phase = 'menu';
   T.s = null;
 }
@@ -71,7 +75,15 @@ function startSession(ctx) {
   const today = progress.dailyLog[todayKey()] || { newSeen: 0 };
   let ids;
   if (T.singleId) ids = allVocab.some((v) => v.id === T.singleId) ? [T.singleId] : [];
-  else {
+  else if (T.ids) {
+    // A fixed set: weak and due words first, then words not started yet, then the rest; mastered words last.
+    const have = new Set(allVocab.map((v) => v.id));
+    const rank = { weak: 0, due: 1, new: 2, learning: 3, mastered: 4 };
+    ids = T.ids.filter((id) => have.has(id))
+      .map((id, i) => ({ id, i, r: rank[computeCardStatus(progress, id)] ?? 3 }))
+      .sort((a, b) => a.r - b.r || a.i - b.i)
+      .map((x) => x.id);
+  } else {
     ids = buildSession({
       vocab: allVocab, progress, scope: T.scope,
       newLimit: progress.settings.newPerDay, newDoneToday: today.newSeen || 0,
@@ -102,10 +114,10 @@ function renderMenu(container, ctx) {
       <p class="muted small" style="margin:0.15rem 0 0;">A word counts as <strong>mastered</strong> only after you produce it correctly in several spaced reviews. Recognition alone never gets there.</p></div></div>
 
     <div class="card">
-      <div class="grid-3" style="margin-bottom:0.6rem;">
+      <div class="stat-row" style="margin-bottom:0.6rem;">
         <div><div class="stat-label">Due</div><div class="stat-val">${c.due}</div></div>
         <div><div class="stat-label">Weak</div><div class="stat-val" style="color:var(--warn)">${c.weak}</div></div>
-        <div><div class="stat-label">New available today</div><div class="stat-val">${c.newAvailable}</div></div>
+        <div><div class="stat-label">New today</div><div class="stat-val">${c.newAvailable}</div></div>
       </div>
       <div class="form-row"><label for="tr-scope">What to practise</label>
         <select id="tr-scope">${Object.entries(SCOPES).map(([k, l]) => `<option value="${k}" ${T.scope === k ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></div>
@@ -130,7 +142,7 @@ function renderMenu(container, ctx) {
     T.mode = e.target.value;
     container.querySelector('#mode-help').textContent = MODES[T.mode].help;
   };
-  container.querySelector('#tr-start').onclick = () => { T.singleId = null; startSession(ctx); renderTrain(container, ctx); };
+  container.querySelector('#tr-start').onclick = () => { T.singleId = null; T.ids = null; startSession(ctx); renderTrain(container, ctx); };
   container.querySelectorAll('[data-go]').forEach((b) => { b.onclick = () => navigate(b.dataset.go); });
 }
 
@@ -205,9 +217,10 @@ function renderCard(container, ctx) {
   const answerBox = () => `
     <div class="callout" style="margin-top:0.8rem;">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
-        <strong style="font-size:1.1rem;">${esc(hw)}</strong>
+        <strong style="font-size:1.1rem;">${headwordHtml(item)}</strong>
         <button class="btn btn-sm" id="ans-speak" ${tts ? '' : 'disabled'}>🔊 Example</button>
       </div>
+      ${formsLineHtml(item)}
       <div>${esc(item.meaning_en)}</div>
       <div class="my-text muted small">${esc(item.meaning_my || '')}</div>
       <div style="margin-top:0.5rem;">${esc(item.example_de)}</div>
@@ -227,7 +240,7 @@ function renderCard(container, ctx) {
   const head = `
     <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.4rem;">
       <button class="btn btn-sm btn-ghost" id="tr-end">← End session</button>
-      <span class="small muted">${Math.min(S.i + 1, S.queue.length)} / ${S.queue.length}</span>
+      <span class="small muted">${T.ids ? esc(T.idsLabel) + ' · ' : ''}${Math.min(S.i + 1, S.queue.length)} / ${S.queue.length}</span>
     </div>
     <div class="progress-bar" style="margin-bottom:0.8rem;"><div class="progress-fill" style="width:${(S.i / S.queue.length) * 100}%"></div></div>
     <div class="badge-row" style="margin:0 0 0.8rem;">
@@ -248,7 +261,7 @@ function renderCard(container, ctx) {
   if (mode === 'flashcard') {
     body = `
       <div style="text-align:center;padding:1rem 0;">
-        <div style="font-size:1.6rem;font-weight:700;">${esc(hw)}</div>
+        <div style="font-size:1.6rem;font-weight:700;">${headwordHtml(item)}</div>
         <div style="margin-top:0.6rem;"><button class="btn btn-sm" id="fc-speak" ${tts ? '' : 'disabled'}>🔊 Pronounce</button></div>
         ${!computeCardStatus(progress, item.id) || st === 'new' ? '<div class="small muted" style="margin-top:0.5rem;">New word: read the answer, say the example aloud, then rate.</div>' : ''}
       </div>
@@ -307,7 +320,7 @@ function renderCard(container, ctx) {
 
   // ----- shared handlers
   const q = (s) => container.querySelector(s);
-  q('#tr-end').onclick = () => { T.phase = 'summary'; stopSpeaking(); rerender(); };
+  q('#tr-end').onclick = () => { T.phase = 'summary'; stopSpeaking(); renderTrain(container, ctx); };
   q('#tr-inspect').onclick = () => openVocabDetail(item.id);
   const ansSpeak = q('#ans-speak'); if (ansSpeak) ansSpeak.onclick = () => speakGerman(item.example_de, rate);
   container.querySelectorAll('[data-rate]').forEach((b) => { b.onclick = () => finish(b.dataset.rate); });
@@ -407,25 +420,28 @@ function renderSummary(container, ctx) {
   const today = progress.dailyLog[todayKey()] || { newSeen: 0, reviews: 0 };
   const c = dailyCounts({ vocab: ctx.allVocab, progress, newLimit: progress.settings.newPerDay, newDoneToday: today.newSeen || 0 });
   container.innerHTML = `
-    <div class="section-head"><h2>${S.empty ? 'Nothing to practise here' : 'Session finished'}</h2></div>
+    <div class="section-head"><div><h2>${S.empty ? 'Nothing to practise here' : 'Session finished'}</h2>${T.ids ? `<p class="muted small" style="margin:0.15rem 0 0;">${esc(T.idsLabel)} · ${T.ids.length} words</p>` : ''}</div></div>
     <div class="card">
       ${S.empty ? `<p>${T.mode !== 'mixed' && S.skipped ? 'No cards in this scope fit the chosen exercise type. Try “Mixed”.' : 'Nothing is due right now and today’s new-word limit is used up.'}</p>` : `
-      <div class="grid-3">
+      <div class="stat-row">
         <div><div class="stat-label">Cards answered</div><div class="stat-val">${st.n}</div></div>
         <div><div class="stat-label">Went well</div><div class="stat-val">${acc}%</div></div>
         <div><div class="stat-label">New words started</div><div class="stat-val">${st.fresh}</div></div>
       </div>
       <p class="muted small">${st.prodN} production exercises (${st.prodOk} went well). ${S.skipped ? `${S.skipped} cards were skipped because they do not fit this exercise type. ` : ''}${c.due + c.weak ? `${c.due + c.weak} more are due.` : 'Nothing else is due right now.'}</p>`}
       <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-        ${c.due + c.weak + c.newAvailable > 0 ? '<button class="btn btn-primary" id="s-again">Another round</button>' : ''}
+        ${T.ids ? '<button class="btn btn-primary" id="s-repeat">Repeat this set</button><button class="btn" id="s-daily">Back to Daily</button>' : ''}
+        ${!T.ids && c.due + c.weak + c.newAvailable > 0 ? '<button class="btn btn-primary" id="s-again">Another round</button>' : ''}
         <button class="btn" id="s-menu">Training menu</button>
         <button class="btn" id="s-home">Dashboard</button>
-        ${c.newAvailable === 0 && c.fresh > 0 ? '<button class="btn" id="s-extra">5 extra new words</button>' : ''}
+        ${!T.ids && c.newAvailable === 0 && c.fresh > 0 ? '<button class="btn" id="s-extra">5 extra new words</button>' : ''}
       </div>
     </div>`;
   const q = (s) => container.querySelector(s);
   const again = q('#s-again'); if (again) again.onclick = () => { T.singleId = null; T.scope = T.scope === 'extra' ? 'daily' : T.scope; startSession(ctx); renderTrain(container, ctx); };
-  q('#s-menu').onclick = () => { T.phase = 'menu'; T.s = null; renderTrain(container, ctx); };
+  const rep = q('#s-repeat'); if (rep) rep.onclick = () => { startSession(ctx); renderTrain(container, ctx); };
+  const dly = q('#s-daily'); if (dly) dly.onclick = () => navigate('daily');
+  q('#s-menu').onclick = () => { T.phase = 'menu'; T.s = null; T.ids = null; renderTrain(container, ctx); };
   q('#s-home').onclick = () => navigate('dashboard');
   const extra = q('#s-extra'); if (extra) extra.onclick = () => { T.scope = 'extra'; T.singleId = null; startSession(ctx); renderTrain(container, ctx); };
 }

@@ -2,7 +2,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { gradeTyped, gradeHeadword, gradeDictation, norm } from '../js/text.js';
+import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
 import { resolveBatches, ensureToday, peekToday, studiedBatches } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
@@ -198,6 +198,27 @@ t('daily: peekToday never hands out a batch; only ensureToday (the button) does'
   eq(peekToday(p, 3, '2026-12-09'), { state: 'ready', index: 1 });
   ensureToday(p, 3, '2026-12-09'); ensureToday(p, 3, '2026-12-10');
   eq(peekToday(p, 3, '2026-12-11').state, 'finished');
+});
+
+
+// ---- word forms shown next to the headword ----
+t('essential forms: nouns, verbs, adjectives', () => {
+  eq(essentialForms({ type: 'noun', article: 'die', de: 'Wunde', plural: 'Wunden' }).map((f) => f.text), ['die Wunden']);
+  eq(essentialForms({ type: 'noun', article: 'der', de: 'allergische Schock', plural: 'allergische Schocks' })[0].text, 'allergische Schocks');
+  eq(essentialForms({ type: 'noun', article: 'das', de: 'Verständnis', plural: '–' })[0].text, 'no plural');
+  eq(essentialForms({ type: 'noun', article: 'die', de: 'Nebenkosten', plural: 'Nebenkosten', plural_note: 'plural only' })[0].text, 'plural only');
+  eq(essentialForms({ type: 'verb', praeteritum: 'fiel aus', partizip2: 'ausgefallen', auxiliary: 'sein' }).map((f) => f.text), ['fiel aus', 'ist ausgefallen']);
+  eq(essentialForms({ type: 'verb', reflexive: true, praeteritum: 'entschied sich', partizip2: 'entschieden', auxiliary: 'haben' })[1].text, 'hat sich entschieden');
+  eq(essentialForms({ type: 'verb', reflexive: true, praeteritum: 'beschwerte sich', partizip2: 'sich beschwert', auxiliary: 'haben' })[1].text, 'hat sich beschwert');
+  eq(essentialForms({ type: 'adj', comparative: '— (usually ungraded)', superlative: '—' }), []);
+  eq(essentialForms({ type: 'phrase' }), []);
+  eq(articleClass('der'), 'art-der'); eq(articleClass('der/die'), '');
+});
+t('every reflexive verb gets one "sich" in its Perfekt', () => {
+  vocab.filter((v) => v.type === 'verb' && v.reflexive).forEach((v) => {
+    const perf = essentialForms(v).find((f) => f.label === 'Perf.');
+    if (perf) ok((perf.text.match(/\bsich\b/g) || []).length === 1, v.id + ': ' + perf.text);
+  });
 });
 
 // ---- service worker precache list matches real files ----

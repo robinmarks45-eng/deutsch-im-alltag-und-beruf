@@ -1,8 +1,9 @@
 import { esc, saveProgress } from './store.js';
 import { computeCardStatus } from './srs.js';
 import { speakGerman } from './speech.js';
+import { headwordHtml, formsLineHtml, essentialForms } from './text.js';
 
-const filters = { q: '', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all', tier: 'all', basis: 'all', sort: 'default' };
+const filters = { q: '', type: 'all', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all', tier: 'all', basis: 'all', sort: 'default' };
 
 // Tier comes either from the frequency list or from the AI's judgement; say which, everywhere.
 export function tierLabel(v) {
@@ -13,11 +14,17 @@ export function tierLabel(v) {
 }
 
 const PAGE_SIZE = 80;
+const DOMAIN_SHORT = { everyday: 'everyday', work: 'workplace', medical: 'nursing' };
+const TYPE_CHIPS = [['all', 'All'], ['noun', 'Nouns'], ['verb', 'Verbs'], ['adj', 'Adjectives'], ['phrase', 'Phrases']];
+let filtersOpen = false;
+const ADV_KEYS = ['domain', 'cefr', 'topic', 'register', 'status', 'tier', 'basis'];
+const activeAdv = () => ADV_KEYS.filter((k) => filters[k] !== 'all').length + (filters.sort !== 'default' ? 1 : 0);
 let visibleLimit = PAGE_SIZE;
 
 function getFilteredVocab(allVocab, progress) {
   const out = allVocab.filter(v => {
     const st = computeCardStatus(progress, v.id);
+    if (filters.type !== 'all' && v.type !== filters.type) return false;
     if (filters.cefr !== 'all' && v.cefr !== filters.cefr) return false;
     if (filters.domain !== 'all' && v.domain !== filters.domain) return false;
     if (filters.topic !== 'all' && v.topic !== filters.topic) return false;
@@ -68,7 +75,8 @@ function renderVocabCards(container, ctx) {
           <article class="vocab-item" data-id="${esc(v.id)}">
             <div class="vocab-head">
               <div>
-                <div class="vocab-de">${esc(headDe)}</div>
+                <div class="vocab-de">${headwordHtml(v)}</div>
+                ${formsLineHtml(v)}
                 <div class="vocab-en">${esc(v.meaning_en)}</div>
                 <div class="vocab-my my-text">${esc(v.meaning_my || '')}</div>
               </div>
@@ -79,10 +87,9 @@ function renderVocabCards(container, ctx) {
             </div>
             <div class="badge-row">
               <span class="badge badge-cefr">${esc(v.cefr)}</span>
-              <span class="badge">${esc(v.domain)}</span>
-              <span class="badge">${esc(v.register)}</span>
-              ${(() => { const t = tierLabel(v); return `<span class="badge ${t.cls}" title="${esc(t.title)}">${esc(t.text)}</span>`; })()}
-              <span class="badge ${st==='mastered'?'badge-ok':st==='weak'?'badge-danger':''}">${esc(st)}</span>
+              <span class="badge">${esc(DOMAIN_SHORT[v.domain] || v.domain)}</span>
+              ${v.tier === 'core' ? '<span class="badge" title="Needed often (core tier)">core</span>' : ''}
+              ${st !== 'new' ? `<span class="badge ${st==='mastered'?'badge-ok':st==='weak'?'badge-danger':''}">${esc(st)}</span>` : ''}
               ${v.check && !progress.reviewedLocal[v.id] ? '<span class="badge badge-warn" title="A specific doubt is noted on this entry">check</span>' : ''}
             </div>
           </article>
@@ -145,37 +152,43 @@ export function renderVocab(container, ctx) {
   };
   visibleLimit = PAGE_SIZE;
 
+  const updateCount = () => { const el = container.querySelector('#f-count'); if (el) el.textContent = activeAdv() ? `${activeAdv()} active` : ''; };
   container.innerHTML = `
     <div class="section-head">
       <div>
         <h2>All Words</h2>
         <p id="vocab-count" class="muted small" style="margin:0.15rem 0 0;"></p>
       </div>
-      <button class="btn btn-primary" id="btn-add-custom">+ Add Custom Word</button>
+      <button class="btn btn-sm" id="btn-add-custom">+ My own word</button>
     </div>
 
-    <div class="filters-bar">
-      <input type="search" id="f-q" class="grow" placeholder="Search German, English, Burmese, or collocation…" value="${esc(filters.q)}" />
-      <select id="f-domain">
+    <input type="search" id="f-q" class="search-full" placeholder="Search German, English, Burmese…" value="${esc(filters.q)}" />
+    <div class="chip-row" role="group" aria-label="Word type">
+      ${TYPE_CHIPS.map(([k, l]) => `<button class="seg-chip ${filters.type === k ? 'active' : ''}" data-type="${k}" aria-pressed="${filters.type === k}">${l}</button>`).join('')}
+    </div>
+    <details class="filter-panel" id="f-panel" ${filtersOpen ? 'open' : ''}>
+      <summary>More filters &amp; sort <span class="filter-count" id="f-count">${activeAdv() ? `${activeAdv()} active` : ''}</span></summary>
+    <div class="filters-grid">
+      <select id="f-domain" aria-label="Domain">
         <option value="all" ${filters.domain==='all'?'selected':''}>All Domains</option>
         <option value="everyday" ${filters.domain==='everyday'?'selected':''}>Everyday</option>
         <option value="work" ${filters.domain==='work'?'selected':''}>Workplace</option>
         <option value="medical" ${filters.domain==='medical'?'selected':''}>Surgical Nursing</option>
       </select>
-      <select id="f-cefr">
+      <select id="f-cefr" aria-label="Level">
         <option value="all" ${filters.cefr==='all'?'selected':''}>All CEFR</option>
         <option value="B1" ${filters.cefr==='B1'?'selected':''}>B1</option>
         <option value="B2" ${filters.cefr==='B2'?'selected':''}>B2</option>
         <option value="C1" ${filters.cefr==='C1'?'selected':''}>C1</option>
       </select>
-      <select id="f-topic">${topicOptionsHtml()}</select>
-      <select id="f-register">
+      <select id="f-topic" aria-label="Topic">${topicOptionsHtml()}</select>
+      <select id="f-register" aria-label="Register">
         <option value="all">All Registers</option>
         <option value="formal" ${filters.register==='formal'?'selected':''}>Formal</option>
         <option value="neutral" ${filters.register==='neutral'?'selected':''}>Neutral</option>
         <option value="informal" ${filters.register==='informal'?'selected':''}>Informal</option>
       </select>
-      <select id="f-status">
+      <select id="f-status" aria-label="Status">
         <option value="all" ${filters.status==='all'?'selected':''}>All Status</option>
         <option value="fav" ${filters.status==='fav'?'selected':''}>Favourites</option>
         <option value="weak" ${filters.status==='weak'?'selected':''}>Weak</option>
@@ -199,7 +212,9 @@ export function renderVocab(container, ctx) {
         <option value="freq" ${filters.sort==='freq'?'selected':''}>Sort: most useful first</option>
         <option value="az" ${filters.sort==='az'?'selected':''}>Sort: A–Z</option>
       </select>
+      <button class="btn btn-sm btn-ghost" id="f-reset">Clear filters</button>
     </div>
+    </details>
 
     <div id="vocab-list-root" class="vocab-list"></div>
   `;
@@ -212,6 +227,7 @@ export function renderVocab(container, ctx) {
     const handler = () => {
       filters[key] = el.value;
       visibleLimit = PAGE_SIZE;
+      updateCount();
       renderVocabCards(container, ctx);
     };
     if (el.tagName === 'INPUT') {
@@ -246,6 +262,20 @@ export function renderVocab(container, ctx) {
   bind('#f-sort', 'sort');
 
   container.querySelector('#btn-add-custom').onclick = openAddCustomModal;
+  container.querySelector('#f-panel').ontoggle = (e) => { filtersOpen = e.target.open; };
+  container.querySelectorAll('[data-type]').forEach((b) => {
+    b.onclick = () => {
+      filters.type = b.dataset.type;
+      visibleLimit = PAGE_SIZE;
+      container.querySelectorAll('[data-type]').forEach((x) => { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+      renderVocabCards(container, ctx);
+    };
+  });
+  container.querySelector('#f-reset').onclick = () => {
+    ADV_KEYS.forEach((k) => { filters[k] = 'all'; });
+    filters.sort = 'default';
+    renderVocab(container, ctx);
+  };
   renderVocabCards(container, ctx);
 }
 
@@ -258,23 +288,26 @@ export function buildVocabDetailModal(item, ctx) {
   const st = computeCardStatus(progress, item.id);
   const headDe = item.type === 'noun' && item.article ? `${item.article} ${item.de}` : item.de;
   const noteVal = progress.notes[item.id] || '';
+  const forms = essentialForms(item);
 
+  // The forms (plural, Präteritum, Perfekt, comparison) are shown as tap-to-hear chips under the headword;
+  // this box keeps the rest of the grammar.
   let grammarHtml = '';
   if (item.type === 'noun') {
-    grammarHtml = `<strong>Noun:</strong> ${esc(item.article)} ${esc(item.de)} · <strong>Plural:</strong> ${item.plural === '–' ? 'no plural' : esc(item.plural) + (item.plural_note === 'plural only' ? ' (plural only)' : '')}`;
+    grammarHtml = item.article ? `<strong>Gender:</strong> ${esc(item.article)} (${{ der: 'masculine', die: 'feminine', das: 'neuter' }[item.article] || 'see note'})` : '';
   } else if (item.type === 'verb') {
-    grammarHtml = `<strong>Verb:</strong> ${esc(item.praeteritum)} · ${esc(item.auxiliary)} ${esc(item.partizip2)} · ${item.separable ? 'separable' : 'inseparable'}${item.reflexive ? ' · reflexive' : ''}<br/><strong>Valency:</strong> ${esc(item.valency)}`;
+    grammarHtml = `<strong>Verb:</strong> ${item.separable ? 'separable' : 'inseparable'}${item.reflexive ? ' · reflexive' : ''} · Perfekt with <em>${esc(item.auxiliary || 'haben')}</em>${item.valency ? `<br/><strong>Valency:</strong> ${esc(item.valency)}` : ''}`;
   } else if (item.type === 'adj') {
-    grammarHtml = `<strong>Adjective:</strong> Comp: ${esc(item.comparative)} · Sup: ${esc(item.superlative)} · Opposite: ${esc(item.opposite)}`;
+    grammarHtml = item.opposite && !/^[—–-]/.test(item.opposite) ? `<strong>Opposite:</strong> ${esc(item.opposite)}` : '';
   } else if (item.type === 'phrase') {
-    grammarHtml = `<strong>Function:</strong> ${esc(item.function)}<br/><strong>Alternatives:</strong> ${(item.alternatives || []).map(esc).join(' / ')}`;
+    grammarHtml = `<strong>Function:</strong> ${esc(item.function)}${(item.alternatives || []).length ? `<br/><strong>Alternatives:</strong> ${(item.alternatives || []).map(esc).join(' / ')}` : ''}`;
   }
 
   const wrap = document.createElement('div');
   wrap.className = 'modal-card';
   wrap.innerHTML = `
     <div class="modal-head">
-      <div>
+      <div class="modal-head-main">
         <div class="badge-row" style="margin:0 0 0.35rem;">
           <span class="badge badge-cefr">${esc(item.cefr)}</span>
           <span class="badge">${esc(item.domain)} · ${esc(item.topic)}</span>
@@ -282,19 +315,22 @@ export function buildVocabDetailModal(item, ctx) {
           ${(() => { const t = tierLabel(item); return `<span class="badge ${t.cls}" title="${esc(t.title)}">${esc(t.text)}</span>`; })()}
           <span class="badge">${esc(st)}</span>
         </div>
-        <h2 style="margin:0;font-size:1.35rem;">${esc(headDe)}</h2>
-        <div style="margin-top:0.2rem;font-weight:600;">${esc(item.meaning_en)}</div>
-        <div class="my-text muted" style="margin-top:0.15rem;">${esc(item.meaning_my || '')}</div>
       </div>
-      <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
-        <button class="btn btn-sm" id="det-speak">🔊 1.0x</button>
-        <button class="btn btn-sm" id="det-speak-slow">🐢 0.75x</button>
-        <button class="btn btn-sm" id="det-fav">${isFav ? '★ Saved' : '☆ Save'}</button>
-        <button class="btn btn-sm" id="det-close">✕</button>
-      </div>
+      <button class="btn btn-sm modal-close" id="det-close" aria-label="Close">✕</button>
+    </div>
+    <h2 class="det-title">${headwordHtml(item)}</h2>
+    ${forms.length ? `<div class="forms-chips">${forms.map((f) => f.speak
+      ? `<button class="form-chip" data-text="${esc(f.text)}" title="Pronounce"><span class="forms-lbl">${esc(f.label)}</span> ${esc(f.text)} <span aria-hidden="true">🔊</span></button>`
+      : `<span class="form-chip static"><span class="forms-lbl">${esc(f.label)}</span> ${esc(f.text)}</span>`).join('')}</div>` : ''}
+    <div class="det-meaning">${esc(item.meaning_en)}</div>
+    <div class="my-text det-my">${esc(item.meaning_my || '')}</div>
+    <div class="det-actions">
+      <button class="btn btn-sm" id="det-speak">🔊 Normal</button>
+      <button class="btn btn-sm" id="det-speak-slow">🐢 Slow</button>
+      <button class="btn btn-sm" id="det-fav">${isFav ? '★ Saved' : '☆ Save'}</button>
     </div>
 
-    <div class="callout">${grammarHtml}</div>
+    ${grammarHtml ? `<div class="callout">${grammarHtml}</div>` : ''}
 
     <h3 style="margin:0.85rem 0 0.4rem;font-size:0.95rem;">Collocations &amp; Chunks</h3>
     <ul style="margin:0;padding-left:1.15rem;">
@@ -385,6 +421,9 @@ export function buildVocabDetailModal(item, ctx) {
   wrap.querySelector('#det-speak').onclick = () => speakGerman(headDe, 1.0);
   wrap.querySelector('#det-speak-slow').onclick = () => speakGerman(headDe, 0.75);
   wrap.querySelector('#det-ex-speak').onclick = () => speakGerman(item.example_de, progress.settings.ttsRate);
+  wrap.querySelectorAll('.form-chip[data-text]').forEach(b => {
+    b.onclick = () => speakGerman(b.dataset.text, progress.settings.ttsRate);
+  });
   wrap.querySelectorAll('.det-col-speak').forEach(b => {
     b.onclick = () => speakGerman(b.dataset.text, progress.settings.ttsRate);
   });
