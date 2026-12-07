@@ -1,6 +1,6 @@
 // Persistence: one JSON blob in localStorage, plus export / import. The API key is never exported.
 import { esc } from './text.js';
-import { mergeDays } from './daily.js';
+import { mergeDays, mergeSets } from './daily.js';
 export { esc };
 
 export const STORAGE_KEY = 'dab_progress_v1';
@@ -33,7 +33,7 @@ export function defaultProgress() {
     reviewedLocal: {},        // id -> true : marked as checked by the learner herself
     customVocab: [],
     dailyLog: {},             // yyyy-mm-dd -> {reviews, newSeen, routine:{}}
-    daily: { days: {} },      // Daily 30 page: yyyy-mm-dd -> index of the batch shown that day
+    daily: { days: {}, sets: [] }, // Daily 30 page: days: yyyy-mm-dd -> batch index (or list of indexes); sets: extra sets picked by level
     dialogues: {},            // id -> {count, last}
     roleplay: {},             // id -> {count, last, best}
     streak: { current: 0, lastActiveDate: null },
@@ -58,7 +58,10 @@ function mergeWithDefaults(parsed) {
     reviewedLocal: p.reviewedLocal && typeof p.reviewedLocal === 'object' ? p.reviewedLocal : {},
     customVocab: Array.isArray(p.customVocab) ? p.customVocab : [],
     dailyLog: p.dailyLog && typeof p.dailyLog === 'object' ? p.dailyLog : {},
-    daily: { days: p.daily && p.daily.days && typeof p.daily.days === 'object' ? p.daily.days : {} },
+    daily: {
+      days: p.daily && p.daily.days && typeof p.daily.days === 'object' ? p.daily.days : {},
+      sets: p.daily && Array.isArray(p.daily.sets) ? p.daily.sets.filter((x) => x && x.id && Array.isArray(x.ids)) : []
+    },
     dialogues: p.dialogues && typeof p.dialogues === 'object' ? p.dialogues : {},
     roleplay: p.roleplay && typeof p.roleplay === 'object' ? p.roleplay : {},
     streak: p.streak && typeof p.streak === 'object' ? { ...def.streak, ...p.streak } : def.streak
@@ -173,6 +176,7 @@ export function validateAndImportProgress(rawText, currentProg, mode = 'merge') 
     if (!cur || (l.reviews || 0) > (cur.reviews || 0)) out.dailyLog[k] = l;
   }
   out.daily.days = mergeDays(out.daily.days, incoming.daily.days);
+  out.daily.sets = mergeSets(out.daily.sets, incoming.daily.sets);
   if ((incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) out.streak = incoming.streak;
   saveProgress(out);
   return out;
