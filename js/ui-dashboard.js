@@ -1,6 +1,6 @@
 import { esc, todayKey, saveProgress, currentStreak } from './store.js';
 import { summarizeVocabStates, computeCardStatus, dailyCounts } from './srs.js';
-import { resolveBatches, peekNext, todayBatches } from './daily.js';
+import { resolveBatches, peekNext, todayBatches, setsOn, setWords } from './daily.js';
 
 const ROUTINE_STEPS = [
   { id: 'r1', label: 'Today’s session (~8 min)', desc: 'Press “Start today’s session” above: due words first, then a few new ones.' },
@@ -26,12 +26,13 @@ export function renderDashboard(container, ctx) {
   const nextB = peekNext(progress, batches.length);
   const mineB = todayBatches(progress, today).filter((i) => batches[i]);
   let dailyHtml = '';
-  if (mineB.length === 0 && nextB.state === 'ready') {
+  const setsB = setsOn(progress, today);
+  if (mineB.length === 0 && setsB.length === 0 && nextB.state === 'ready') {
     dailyHtml = `<div class="card daily-mini"><div><h3 style="margin:0;">Daily ${batches[nextB.index].words.length}</h3>
       <p class="small muted" style="margin:0.1rem 0 0;">Batch ${nextB.index + 1} of ${batches.length} is waiting.</p></div>
       <button class="btn btn-primary" id="dash-daily">Open Daily</button></div>`;
-  } else if (mineB.length) {
-    const w = mineB.flatMap((i) => batches[i].words);
+  } else if (mineB.length || setsB.length) {
+    const w = [...mineB.flatMap((i) => batches[i].words), ...setsB.flatMap((st) => setWords(st, allVocab))];
     const done = w.filter((v) => computeCardStatus(progress, v.id) !== 'new').length;
     dailyHtml = `<div class="card daily-mini"><div style="flex:1;min-width:0;"><h3 style="margin:0;">Daily today · ${w.length} words</h3>
       <p class="small muted" style="margin:0.1rem 0 0.35rem;">${done} of ${w.length} practised in Train${nextB.state === 'ready' ? ' · you can add more any time' : ''}</p>

@@ -417,3 +417,4 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 }
 [data-theme="dark"] .fab-add { color: #09201e; }
 @media (min-width: 820px) { .fab-add { bottom: 1.5rem; right: 1.75rem; } .dl-bottom-add { margin-bottom: 1.5rem; } }
+.dl-bottom-add { gap: 0.5rem; flex-wrap: wrap; }
