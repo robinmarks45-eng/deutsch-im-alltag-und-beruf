@@ -19,7 +19,6 @@ export function defaultProgress() {
       dailyTarget: 20,        // reviews per day
       newPerDay: 8,           // new words introduced per day
       ttsRate: 0.9,
-      dailyView: 'list',      // Daily 30 page: 'list' | 'card'
       aiConfig: {
         provider: 'openai',   // 'openai' | 'gemini'
         endpoint: 'https://api.openai.com/v1/chat/completions',
