@@ -9,11 +9,11 @@
     "start": "n1",
     "nodes": {
       "n1": {
-        "partner_de": "Dr. Brandt, ich bin gerade auf dem Sprung in die Ambulanz — was gibt es?",
-        "partner_en": "Dr. Brandt, I'm just about to head to the outpatient clinic — what's up?",
+        "partner_de": "Ich bin gerade auf dem Sprung in die Ambulanz — was gibt es?",
+        "partner_en": "I'm just about to head to the outpatient clinic — what's up?",
         "choices": [
           {
-            "de": "Herr Doktor, kommen Sie bitte sofort! Mit Herrn Baumann stimmt etwas gar nicht, ich habe Angst.",
+            "de": "Herr Dr. Brandt, kommen Sie bitte sofort! Mit Herrn Baumann stimmt etwas gar nicht, ich habe Angst.",
             "quality": "weak",
             "feedback": "Too vague and emotional. A busy surgeon immediately needs the room, patient name, and objective observations to judge urgency.",
             "next": "n2_vague"
@@ -25,7 +25,7 @@
             "next": "n2_soft"
           },
           {
-            "de": "Herr Doktor, kurz zu Herrn Baumann in Zimmer 8, erster postoperativer Tag: Sein Zustand verschlechtert sich — der Blutdruck fällt ab und die Drainage fördert plötzlich deutlich mehr frisch blutig.",
+            "de": "Herr Dr. Brandt, kurz zu Herrn Baumann in Zimmer 8, erster postoperativer Tag: Sein Zustand verschlechtert sich — der Blutdruck fällt ab und die Drainage fördert plötzlich deutlich mehr frisch blutig.",
             "quality": "strong",
             "feedback": "Excellent ISBAR opening: concise, objective, high signal, appropriate urgency.",
             "next": "n2_strong"
@@ -46,7 +46,7 @@
             "de": "Er sieht einfach schlecht aus und hat Schmerzen, schauen Sie lieber selbst.",
             "quality": "weak",
             "feedback": "Still lacks measurable data (vitals, drain change). Objective details make your escalation credible.",
-            "next": "n3"
+            "next": "n3_weak"
           }
         ]
       },
@@ -64,7 +64,7 @@
             "de": "Vielleicht kann es noch warten, ich weiß nicht genau.",
             "quality": "weak",
             "feedback": "Never downplay red flags out of politeness. State your observations and ask clearly for timely review.",
-            "next": "n3"
+            "next": "n3_weak"
           }
         ]
       },
@@ -91,8 +91,15 @@
         "partner_en": "Alright, I'm coming straight to the ward. Please continue close monitoring.",
         "end": true,
         "debrief": "Key takeaway: In acute surgical escalations, lead with Patient + Room + Trend ('verschlechtert sich') + Concrete Data (vitals, drain output, alertness), then state your clear request ('Könnten Sie bitte zeitnah vorbeikommen?')."
+      },
+      "n3_weak": {
+        "partner_de": "Na gut, ich schaue sofort selbst nach. Beim nächsten Mal bitte gleich mit Zimmer und Werten melden.",
+        "partner_en": "Fine, I will look myself right away. Next time please report with room and values straight away.",
+        "end": true,
+        "debrief": "Key takeaway: the doctor came, but only after extra questions. Lead with Patient + Room + Trend + concrete data and your request, so the first call is enough."
       }
-    }
+    },
+    "reviewed": false
   },
   {
     "id": "rp-002",
@@ -120,7 +127,7 @@
             "next": "n2_passive"
           },
           {
-            "de": "Frau Doktor, ich frage sicherheitshalber ganz kurz nach: In der Kurve steht für Frau Becker noch eine geplante Kontrolluntersuchung nüchtern — wurde die abgesagt?",
+            "de": "Frau Dr. Yilmaz, ich frage sicherheitshalber ganz kurz nach: In der Kurve steht für Frau Becker noch eine geplante Kontrolluntersuchung nüchtern — wurde die abgesagt?",
             "quality": "strong",
             "feedback": "Spot on! 'Sicherheitshalber nachfragen' frames the check as professionalism, not criticism.",
             "next": "n2_strong"
@@ -136,6 +143,12 @@
             "quality": "strong",
             "feedback": "Smooth recovery: constructive, collaborative, and gets written confirmation.",
             "next": "n3"
+          },
+          {
+            "de": "Mhm, okay.",
+            "quality": "weak",
+            "feedback": "Too passive: no repeat-back, no confirmation that both of you mean the same patient and order.",
+            "next": "n3_weak"
           }
         ]
       },
@@ -148,6 +161,12 @@
             "quality": "strong",
             "feedback": "Good catch before acting! Always verify discrepancies before carrying out an order.",
             "next": "n3"
+          },
+          {
+            "de": "Dann warte ich einfach, bis jemand etwas sagt.",
+            "quality": "weak",
+            "feedback": "Waiting silently leaves the open question unresolved – ask early and in a friendly way.",
+            "next": "n3_weak"
           }
         ]
       },
@@ -174,8 +193,15 @@
         "partner_en": "That's exactly how we'll do it. Thank you for your attentiveness!",
         "end": true,
         "debrief": "Key takeaway: 'Ich frage sicherheitshalber kurz nach' + citing the chart neutrally + closed-loop repeat-back protects patients and builds trust with doctors."
+      },
+      "n3_weak": {
+        "partner_de": "Hm, das war jetzt etwas unklar. Schreiben Sie mir bitte kurz auf, was Sie genau meinen.",
+        "partner_en": "Hm, that was a bit unclear. Please write down briefly what exactly you mean.",
+        "end": true,
+        "debrief": "Key takeaway: vague wording costs time. Name the patient and room, quote the chart neutrally ('In der Kurve steht …') and ask for a clear decision."
       }
-    }
+    },
+    "reviewed": false
   },
   {
     "id": "rp-003",
@@ -219,6 +245,12 @@
             "quality": "strong",
             "feedback": "Great repair! Acknowledging pressure and offering flexibility rebuilds goodwill.",
             "next": "n3_yes"
+          },
+          {
+            "de": "Dann lass es, ich frage jemand anderen.",
+            "quality": "weak",
+            "feedback": "Closes the door abruptly instead of repairing the conversation.",
+            "next": "n3_weak"
           }
         ]
       },
@@ -230,6 +262,12 @@
             "de": "Abgemacht! Ich kläre das mit der Stationsleitung ab und schicke dir gleich eine kurze Bestätigung.",
             "quality": "strong",
             "feedback": "Clear, reliable follow-through ('Abgemacht!' + formal approval with Stationsleitung).",
+            "next": "n3_yes"
+          },
+          {
+            "de": "Okay, danke dir. Ich schreibe es gleich in den Dienstplan, ja?",
+            "quality": "okay",
+            "feedback": "Friendly and clear. Adding the concrete detail (which Sonntag, who changes the plan) would make it even stronger.",
             "next": "n3_yes"
           }
         ]
@@ -245,8 +283,15 @@
         "partner_en": "Sorry, maybe ask Sarah though — she still wanted to collect hours this month.",
         "end": true,
         "debrief": "Key takeaway: Staying friendly even after a 'no' often earns you a helpful referral to another colleague."
+      },
+      "n3_weak": {
+        "partner_de": "Hm, ich weiß nicht. Ich überlege es mir und sage dir morgen Bescheid.",
+        "partner_en": "Hm, I don't know. I'll think about it and let you know tomorrow.",
+        "end": true,
+        "debrief": "Key takeaway: without a concrete offer the colleague stays unconvinced. Name what you give in return."
       }
-    }
+    },
+    "reviewed": false
   },
   {
     "id": "rp-004",
@@ -280,9 +325,15 @@
         "partner_en": "Stay calm, I'm only asking because that's often the cause.",
         "choices": [
           {
-            "de": "Verstehe ich — ich habe beides schon geprüft und auch entlüftet, aber es tut sich leider nichts. Wann könnte ein Techniker vorbeikommen?",
+            "de": "Entschuldigung, das ist verständlich. Ich habe das Thermostat auf 5 gestellt und auch schon entlüftet – er bleibt kalt.",
             "quality": "strong",
-            "feedback": "De-escalated smoothly and steered right back to the solution.",
+            "feedback": "Calm and factual: you say what you already tried.",
+            "next": "n2_calm"
+          },
+          {
+            "de": "Natürlich habe ich das probiert! Das ist doch selbstverständlich.",
+            "quality": "weak",
+            "feedback": "Irritated tone makes the landlord defensive.",
             "next": "n2_calm"
           }
         ]
@@ -301,7 +352,7 @@
             "de": "Nein, ich arbeite. Keine Ahnung wann.",
             "quality": "weak",
             "feedback": "Always offer two concrete alternative time windows so the repair isn't delayed.",
-            "next": "n3"
+            "next": "n3_weak"
           }
         ]
       },
@@ -310,7 +361,14 @@
         "partner_en": "Alright, I'll pass your times on to the company like that. Have a nice day!",
         "end": true,
         "debrief": "Key takeaway: Stay factual ('entlüftet', 'als Mangel melden'), offer two shift-compatible time slots, and follow up briefly in writing."
+      },
+      "n3_weak": {
+        "partner_de": "Dann melden Sie sich bitte, sobald Sie wissen, wann Sie zu Hause sind. Sonst wird das schwierig.",
+        "partner_en": "Then please get back to me as soon as you know when you'll be home. Otherwise it gets difficult.",
+        "end": true,
+        "debrief": "Key takeaway: always offer two concrete time windows, so the repair is not delayed."
       }
-    }
+    },
+    "reviewed": false
   }
 ]

@@ -1,20 +1,26 @@
-const STORAGE_KEY = 'dab_progress_v1';
+// Persistence: one JSON blob in localStorage, plus export / import. The API key is never exported.
+import { esc } from './text.js';
+export { esc };
 
-export function todayKey() {
-  const d = new Date();
+export const STORAGE_KEY = 'dab_progress_v1';
+export const SCHEMA_VERSION = 1;
+
+export function todayKey(ts = Date.now()) {
+  const d = new Date(ts);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
 export function defaultProgress() {
   return {
-    schemaVersion: 1,
+    schemaVersion: SCHEMA_VERSION,
     settings: {
-      theme: 'light',
+      theme: 'auto',          // 'auto' | 'light' | 'dark'
       showBurmese: true,
-      dailyTarget: 15,
-      ttsRate: 0.95,
+      dailyTarget: 20,        // reviews per day
+      newPerDay: 8,           // new words introduced per day
+      ttsRate: 0.9,
       aiConfig: {
-        provider: 'openai', // 'openai' | 'gemini'
+        provider: 'openai',   // 'openai' | 'gemini'
         endpoint: 'https://api.openai.com/v1/chat/completions',
         model: 'gpt-4o-mini',
         apiKey: ''
@@ -23,9 +29,36 @@ export function defaultProgress() {
     srs: {},
     favorites: [],
     notes: {},
+    reviewedLocal: {},        // id -> true : marked as checked by the learner herself
     customVocab: [],
-    dailyLog: {},
-    streak: { current: 0, lastActiveDate: null }
+    dailyLog: {},             // yyyy-mm-dd -> {reviews, newSeen, routine:{}}
+    dialogues: {},            // id -> {count, last}
+    roleplay: {},             // id -> {count, last, best}
+    streak: { current: 0, lastActiveDate: null },
+    lastExport: 0
+  };
+}
+
+function mergeWithDefaults(parsed) {
+  const def = defaultProgress();
+  const p = parsed && typeof parsed === 'object' ? parsed : {};
+  return {
+    ...def,
+    ...p,
+    settings: {
+      ...def.settings,
+      ...(p.settings || {}),
+      aiConfig: { ...def.settings.aiConfig, ...((p.settings && p.settings.aiConfig) || {}) }
+    },
+    srs: p.srs && typeof p.srs === 'object' ? p.srs : {},
+    favorites: Array.isArray(p.favorites) ? p.favorites : [],
+    notes: p.notes && typeof p.notes === 'object' ? p.notes : {},
+    reviewedLocal: p.reviewedLocal && typeof p.reviewedLocal === 'object' ? p.reviewedLocal : {},
+    customVocab: Array.isArray(p.customVocab) ? p.customVocab : [],
+    dailyLog: p.dailyLog && typeof p.dailyLog === 'object' ? p.dailyLog : {},
+    dialogues: p.dialogues && typeof p.dialogues === 'object' ? p.dialogues : {},
+    roleplay: p.roleplay && typeof p.roleplay === 'object' ? p.roleplay : {},
+    streak: p.streak && typeof p.streak === 'object' ? { ...def.streak, ...p.streak } : def.streak
   };
 }
 
@@ -33,58 +66,60 @@ export function loadProgress() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaultProgress();
-    const parsed = JSON.parse(raw);
-    const def = defaultProgress();
-    return {
-      ...def,
-      ...parsed,
-      settings: {
-        ...def.settings,
-        ...(parsed.settings || {}),
-        aiConfig: { ...def.settings.aiConfig, ...((parsed.settings && parsed.settings.aiConfig) || {}) }
-      },
-      srs: parsed.srs || {},
-      favorites: Array.isArray(parsed.favorites) ? parsed.favorites : [],
-      notes: parsed.notes || {},
-      customVocab: Array.isArray(parsed.customVocab) ? parsed.customVocab : [],
-      dailyLog: parsed.dailyLog || {},
-      streak: parsed.streak || def.streak
-    };
+    return mergeWithDefaults(JSON.parse(raw));
   } catch (e) {
-    console.warn('Resetting corrupted progress:', e);
+    console.warn('Could not read saved progress, starting fresh:', e);
     return defaultProgress();
   }
 }
 
+let saveFailed = false;
 export function saveProgress(prog) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(prog));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(prog));
+    saveFailed = false;
+    return true;
+  } catch (e) {
+    // Private mode, blocked storage or full quota. The app keeps working in memory.
+    if (!saveFailed) console.warn('Could not save progress:', e);
+    saveFailed = true;
+    return false;
+  }
 }
+export function lastSaveFailed() { return saveFailed; }
 
-export function recordActivity(prog, count = 1) {
+/** Log learning activity for today and update the streak. opts.isNew counts a first-time word. */
+export function recordActivity(prog, count = 1, opts = {}) {
   const today = todayKey();
-  if (!prog.dailyLog[today]) prog.dailyLog[today] = { reviews: 0, routine: {} };
-  prog.dailyLog[today].reviews += count;
+  const log = (prog.dailyLog[today] ||= { reviews: 0, newSeen: 0, routine: {} });
+  log.reviews += count;
+  if (opts.isNew) log.newSeen = (log.newSeen || 0) + 1;
 
   if (prog.streak.lastActiveDate !== today) {
     const y = new Date();
     y.setDate(y.getDate() - 1);
-    const yKey = `${y.getFullYear()}-${String(y.getMonth() + 1).padStart(2, '0')}-${String(y.getDate()).padStart(2, '0')}`;
-    if (prog.streak.lastActiveDate === yKey) {
-      prog.streak.current += 1;
-    } else {
-      prog.streak.current = 1;
-    }
+    prog.streak.current = prog.streak.lastActiveDate === todayKey(y.getTime()) ? prog.streak.current + 1 : 1;
     prog.streak.lastActiveDate = today;
   }
   saveProgress(prog);
 }
 
+/** Current streak, counting a missed "today" as still alive until midnight. */
+export function currentStreak(prog) {
+  const last = prog.streak.lastActiveDate;
+  if (!last) return 0;
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  return last === todayKey() || last === todayKey(y.getTime()) ? prog.streak.current : 0;
+}
+
 export function exportProgressJSON(prog) {
-  const safeCopy = JSON.parse(JSON.stringify(prog));
-  if (safeCopy.settings && safeCopy.settings.aiConfig) {
-    safeCopy.settings.aiConfig.apiKey = '';
-  }
-  const blob = new Blob([JSON.stringify(safeCopy, null, 2)], { type: 'application/json' });
+  const safe = JSON.parse(JSON.stringify(prog));
+  safe.settings.aiConfig.apiKey = '';
+  safe.lastExport = Date.now();
+  prog.lastExport = safe.lastExport;
+  saveProgress(prog);
+  const payload = { app: 'deutsch-im-alltag-und-beruf', exportedAt: new Date().toISOString(), data: safe };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
@@ -92,56 +127,57 @@ export function exportProgressJSON(prog) {
   document.body.appendChild(a);
   a.click();
   a.remove();
-  URL.revokeObjectURL(url);
+  setTimeout(() => URL.revokeObjectURL(url), 3000);
 }
 
+/**
+ * Validate and import a backup. Returns the new progress object (caller assigns it).
+ * Accepts both the wrapped format {app, data} and a bare progress object (older backups).
+ */
 export function validateAndImportProgress(rawText, currentProg, mode = 'merge') {
-  const incoming = JSON.parse(rawText);
-  if (!incoming || typeof incoming !== 'object' || typeof incoming.srs !== 'object') {
-    throw new Error('Invalid progress JSON file (missing SRS data).');
+  let parsed;
+  try { parsed = JSON.parse(rawText); } catch { throw new Error('This file is not valid JSON.'); }
+  const incomingRaw = parsed && parsed.app === 'deutsch-im-alltag-und-beruf' && parsed.data ? parsed.data : parsed;
+  if (!incomingRaw || typeof incomingRaw !== 'object' || typeof incomingRaw.srs !== 'object' || incomingRaw.srs === null) {
+    throw new Error('This file is not a progress backup from this app (no review data found).');
   }
+  if (typeof incomingRaw.schemaVersion === 'number' && incomingRaw.schemaVersion > SCHEMA_VERSION) {
+    throw new Error('This backup comes from a newer version of the app.');
+  }
+  const incoming = mergeWithDefaults(incomingRaw);
+  const keepAi = currentProg.settings.aiConfig;
+  if (mode === 'dry') return incoming; // validation only: nothing is saved
+
   if (mode === 'replace') {
-    const def = defaultProgress();
-    const merged = {
-      ...def,
-      ...incoming,
-      settings: {
-        ...def.settings,
-        ...(incoming.settings || {}),
-        aiConfig: currentProg.settings.aiConfig
-      }
-    };
-    saveProgress(merged);
-    return merged;
+    incoming.settings.aiConfig = keepAi;
+    saveProgress(incoming);
+    return incoming;
   }
+
   const out = JSON.parse(JSON.stringify(currentProg));
-  for (const [id, rec] of Object.entries(incoming.srs || {})) {
-    if (!out.srs[id] || (rec.lastReviewed || 0) > (out.srs[id].lastReviewed || 0)) {
-      out.srs[id] = rec;
-    }
+  for (const [id, rec] of Object.entries(incoming.srs)) {
+    if (!out.srs[id] || (rec.lastReviewed || 0) > (out.srs[id].lastReviewed || 0)) out.srs[id] = rec;
   }
-  out.favorites = Array.from(new Set([...(out.favorites || []), ...(incoming.favorites || [])]));
-  out.notes = { ...(out.notes || {}), ...(incoming.notes || {}) };
-  const existingCustomIds = new Set((out.customVocab || []).map(x => x.id));
-  for (const item of (incoming.customVocab || [])) {
-    if (item && item.id && !existingCustomIds.has(item.id)) {
-      out.customVocab.push(item);
-    }
+  out.favorites = Array.from(new Set([...out.favorites, ...incoming.favorites]));
+  Object.assign(out.notes, incoming.notes);
+  Object.assign(out.reviewedLocal, incoming.reviewedLocal);
+  Object.assign(out.dialogues, incoming.dialogues);
+  Object.assign(out.roleplay, incoming.roleplay);
+  const have = new Set(out.customVocab.map((x) => x.id));
+  incoming.customVocab.forEach((x) => { if (x && x.id && !have.has(x.id)) out.customVocab.push(x); });
+  for (const [k, l] of Object.entries(incoming.dailyLog)) {
+    const cur = out.dailyLog[k];
+    if (!cur || (l.reviews || 0) > (cur.reviews || 0)) out.dailyLog[k] = l;
   }
-  out.dailyLog = { ...(out.dailyLog || {}), ...(incoming.dailyLog || {}) };
-  if (incoming.streak && (incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) {
-    out.streak = incoming.streak;
-  } else if (incoming.streak && (incoming.streak.current || 0) > (out.streak.current || 0)) {
-    out.streak.current = incoming.streak.current;
-  }
+  if ((incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) out.streak = incoming.streak;
   saveProgress(out);
   return out;
 }
 
-export function esc(str) {
-  return String(str ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+export function resetProgress(prog) {
+  const fresh = defaultProgress();
+  fresh.settings = prog.settings; // keep preferences and the locally stored key
+  Object.keys(prog).forEach((k) => delete prog[k]);
+  Object.assign(prog, fresh);
+  saveProgress(prog);
 }

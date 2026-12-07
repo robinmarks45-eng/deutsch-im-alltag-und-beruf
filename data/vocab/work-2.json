@@ -1,0 +1,632 @@
+[
+  {
+    "id": "wk-021",
+    "type": "verb",
+    "de": "sich absprechen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Asking for Help",
+    "meaning_en": "to coordinate / agree among each other",
+    "meaning_my": "အချင်းချင်း ညှိနှိုင်း သဘောတူသည်",
+    "example_de": "Habt ihr euch schon abgesprochen, wer die Spätschicht übernimmt?",
+    "example_en": "Have you already agreed who is taking the late shift?",
+    "example_my": "ညနေပိုင်း အလုပ်ချိန်ကို ဘယ်သူယူမလဲဆိုတာ ညှိပြီးပြီလား။",
+    "collocations": [
+      {
+        "phrase": "sich mit jemandem absprechen",
+        "note": ""
+      },
+      {
+        "phrase": "sich im Team absprechen",
+        "note": ""
+      },
+      {
+        "phrase": "etwas absprechen",
+        "note": ""
+      },
+      {
+        "phrase": "Das war so abgesprochen.",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Stronger on 'agreeing on a division of tasks' than 'besprechen'. 'Ist das mit der Stationsleitung abgesprochen?' = Has this been cleared with the ward manager?",
+    "common_mistake": "Separable: 'Wir sprechen uns ab.' Participle: 'abgesprochen'.",
+    "praeteritum": "sprach sich ab",
+    "partizip2": "abgesprochen",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": true,
+    "valency": "mit + Dat",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-022",
+    "type": "verb",
+    "de": "übernehmen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shifts & Dienstplan",
+    "meaning_en": "to take over; to take on (a task, a shift, a patient)",
+    "meaning_my": "လက်ခံယူသည်၊ ဆက်လက်တာဝန်ယူသည်",
+    "example_de": "Kannst du morgen meinen Spätdienst übernehmen?",
+    "example_en": "Can you take over my late shift tomorrow?",
+    "example_my": "မနက်ဖြန် ကျွန်မရဲ့ ညနေပိုင်း အလုပ်ချိန်ကို ယူလုပ်ပေးနိုင်မလား။",
+    "collocations": [
+      {
+        "phrase": "einen Dienst übernehmen",
+        "note": ""
+      },
+      {
+        "phrase": "Verantwortung übernehmen",
+        "note": ""
+      },
+      {
+        "phrase": "einen Patienten übernehmen",
+        "note": ""
+      },
+      {
+        "phrase": "die Kosten übernehmen",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "In hospitals: 'eine Patientin von der Intensivstation übernehmen' = to take over a patient (e.g. at transfer). 'Die Kosten übernehmen' = to cover costs.",
+    "common_mistake": "Inseparable: participle 'übernommen' (no ge-).",
+    "praeteritum": "übernahm",
+    "partizip2": "übernommen",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) von jemandem (Dat)",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 1381,
+    "study_order": 1381
+  },
+  {
+    "id": "wk-023",
+    "type": "verb",
+    "de": "tauschen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shifts & Dienstplan",
+    "meaning_en": "to swap, to exchange",
+    "meaning_my": "လဲလှယ်သည်",
+    "example_de": "Könntest du mit mir den Dienst am Samstag tauschen?",
+    "example_en": "Could you swap the Saturday duty with me?",
+    "example_my": "စနေနေ့ အလုပ်ချိန်ကို ကျွန်မနဲ့ လဲလှယ်ပေးနိုင်မလား။",
+    "collocations": [
+      {
+        "phrase": "Dienste tauschen",
+        "note": ""
+      },
+      {
+        "phrase": "die Schicht tauschen",
+        "note": ""
+      },
+      {
+        "phrase": "mit jemandem tauschen",
+        "note": ""
+      },
+      {
+        "phrase": "etwas gegen etwas tauschen",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Dienst' and 'Schicht' are both used for a shift; 'Dienst' is very common in hospitals (Frühdienst, Spätdienst). 'Könntest du …' is more polite than 'Kannst du …'.",
+    "common_mistake": "The person you swap with takes 'mit' + Dat: 'mit mir', not 'zu mir'.",
+    "praeteritum": "tauschte",
+    "partizip2": "getauscht",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) mit jemandem (Dat)",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 3714,
+    "study_order": 3714
+  },
+  {
+    "id": "wk-024",
+    "type": "noun",
+    "de": "Überstunden",
+    "article": "die",
+    "plural": "(nur Plural)",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Workload & Team",
+    "meaning_en": "overtime",
+    "meaning_my": "အချိန်ပိုလုပ်ငန်း၊ အချိန်ပိုနာရီများ",
+    "example_de": "Ich habe diesen Monat schon viele Überstunden gemacht.",
+    "example_en": "I have already done a lot of overtime this month.",
+    "example_my": "ဒီလမှာ အချိန်ပို အများကြီး လုပ်ပြီးပြီ။",
+    "collocations": [
+      {
+        "phrase": "Überstunden machen",
+        "note": ""
+      },
+      {
+        "phrase": "Überstunden abbauen",
+        "note": ""
+      },
+      {
+        "phrase": "Überstunden ausgleichen",
+        "note": ""
+      },
+      {
+        "phrase": "Überstunden anordnen",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Überstunden abbauen' = to take the overtime back as time off. 'Freizeitausgleich' = time off in lieu.",
+    "common_mistake": "",
+    "check": "",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 7538,
+    "study_order": 5000
+  },
+  {
+    "id": "wk-025",
+    "type": "noun",
+    "de": "Frühdienst",
+    "article": "der",
+    "plural": "die Frühdienste",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shifts & Dienstplan",
+    "meaning_en": "early shift",
+    "meaning_my": "မနက်ပိုင်း အလုပ်ချိန်",
+    "example_de": "Morgen habe ich Frühdienst.",
+    "example_en": "Tomorrow I'm on the early shift.",
+    "example_my": "မနက်ဖြန် ကျွန်မ မနက်ပိုင်း အလုပ်ချိန်ပါ။",
+    "collocations": [
+      {
+        "phrase": "Frühdienst haben",
+        "note": ""
+      },
+      {
+        "phrase": "im Frühdienst arbeiten",
+        "note": ""
+      },
+      {
+        "phrase": "vom Frühdienst übernehmen",
+        "note": ""
+      },
+      {
+        "phrase": "Früh-, Spät- und Nachtdienst",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Related: Spätdienst (late), Nachtdienst (night), Wochenenddienst, Bereitschaftsdienst (on-call duty). Colloquially 'Frühschicht' is also heard.",
+    "common_mistake": "'Frühdienst haben' (not 'machen') for being scheduled.",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-026",
+    "type": "noun",
+    "de": "Urlaubsantrag",
+    "article": "der",
+    "plural": "die Urlaubsanträge",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shifts & Urlaub",
+    "meaning_en": "leave request, application for annual leave",
+    "meaning_my": "ခွင့်လျှောက်လွှာ",
+    "example_de": "Ich möchte einen Urlaubsantrag für August einreichen.",
+    "example_en": "I'd like to submit a leave request for August.",
+    "example_my": "သြဂုတ်လအတွက် ခွင့်လျှောက်လွှာ တင်ချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Urlaubsantrag stellen",
+        "note": ""
+      },
+      {
+        "phrase": "einen Urlaubsantrag einreichen",
+        "note": ""
+      },
+      {
+        "phrase": "der Urlaubsantrag wird genehmigt",
+        "note": ""
+      },
+      {
+        "phrase": "der Urlaubsantrag wird abgelehnt",
+        "note": ""
+      }
+    ],
+    "register": "formal",
+    "notes": "'Urlaub' = paid holiday from work, not 'holiday' as a public day (that is 'Feiertag').",
+    "common_mistake": "'Urlaub nehmen', not 'Urlaub machen' for requesting leave at work ('Urlaub machen' = to go on holiday).",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-027",
+    "type": "verb",
+    "de": "genehmigen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shifts & Urlaub",
+    "meaning_en": "to approve, to grant (officially)",
+    "meaning_my": "ခွင့်ပြုသည်၊ အတည်ပြုသည်",
+    "example_de": "Mein Urlaub wurde genehmigt.",
+    "example_en": "My leave has been approved.",
+    "example_my": "ကျွန်မရဲ့ ခွင့်ကို ခွင့်ပြုလိုက်ပါပြီ။",
+    "collocations": [
+      {
+        "phrase": "einen Antrag genehmigen",
+        "note": ""
+      },
+      {
+        "phrase": "Urlaub genehmigen",
+        "note": ""
+      },
+      {
+        "phrase": "genehmigt werden",
+        "note": ""
+      },
+      {
+        "phrase": "eine Genehmigung erhalten",
+        "note": ""
+      }
+    ],
+    "register": "formal",
+    "notes": "Passive is very common: 'wurde genehmigt'. A close synonym is 'bewilligen'.",
+    "common_mistake": "Inseparable: participle 'genehmigt' (no ge-).",
+    "praeteritum": "genehmigte",
+    "partizip2": "genehmigt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk)",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 13035,
+    "study_order": 5000
+  },
+  {
+    "id": "wk-028",
+    "type": "phrase",
+    "de": "Ich sehe das etwas anders.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Politely Disagreeing",
+    "meaning_en": "I see it a bit differently. (polite disagreement)",
+    "meaning_my": "ကျွန်မက အနည်းငယ် ကွဲပြားစွာ မြင်ပါတယ် (ယဉ်ကျေးစွာ သဘောမတူခြင်း)",
+    "example_de": "Ich sehe das etwas anders, weil wir dann zu wenig Personal hätten.",
+    "example_en": "I see it a bit differently, because then we would have too few staff.",
+    "example_my": "ဒါဆို ဝန်ထမ်း မလုံလောက်ဖြစ်မှာမို့ ကျွန်မက အနည်းငယ် ကွဲပြားစွာ မြင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas anders sehen",
+        "note": ""
+      },
+      {
+        "phrase": "das anders sehen als jemand",
+        "note": ""
+      },
+      {
+        "phrase": "ich sehe das genauso",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'etwas' makes it softer. Best followed by a reason with 'weil' or 'denn'. Direct, harsh version: 'Das stimmt nicht.' – avoid with seniors.",
+    "common_mistake": "Do not translate literally 'I am not agree'. Say 'Ich bin anderer Meinung' or 'Ich sehe das anders'.",
+    "function": "politely disagree",
+    "alternatives": [
+      "Da bin ich anderer Meinung.",
+      "Das sehe ich nicht ganz so.",
+      "Ich verstehe deinen Punkt, aber …",
+      "Ich würde das anders einschätzen."
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Wir sollten die Übergabe kürzer machen.",
+        "en": "We should make the handover shorter."
+      },
+      {
+        "s": "B",
+        "de": "Ich sehe das etwas anders: Gerade bei komplexen Patienten brauchen wir die Zeit.",
+        "en": "I see it a bit differently: especially with complex patients we need the time."
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-029",
+    "type": "phrase",
+    "de": "Habe ich das richtig verstanden, dass …?",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Clarifying Misunderstandings",
+    "meaning_en": "Have I understood correctly that …? (checking understanding)",
+    "meaning_my": "… ဆိုတာ ကျွန်မ မှန်ကန်စွာ နားလည်ထားသလား",
+    "example_de": "Habe ich das richtig verstanden, dass ich morgen im Spätdienst bin?",
+    "example_en": "Have I understood correctly that I'm on the late shift tomorrow?",
+    "example_my": "မနက်ဖြန် ကျွန်မ ညနေပိုင်း တာဝန်ကျတယ်ဆိုတာ မှန်ကန်စွာ နားလည်ထားသလား။",
+    "collocations": [
+      {
+        "phrase": "etwas richtig verstehen",
+        "note": ""
+      },
+      {
+        "phrase": "das habe ich anders verstanden",
+        "note": ""
+      },
+      {
+        "phrase": "Habe ich das richtig verstanden?",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Repeating the information in your own words ('dass …') is the best way to catch errors – especially with orders and schedules.",
+    "common_mistake": "After 'dass' the conjugated verb goes to the end.",
+    "function": "check that you understood correctly",
+    "alternatives": [
+      "Nur damit ich sicher bin: …",
+      "Du meinst also, dass …?",
+      "Heißt das, dass …?",
+      "Wenn ich Sie richtig verstehe, …"
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Habe ich das richtig verstanden, dass wir erst um sieben übergeben?",
+        "en": "Have I understood correctly that we hand over at seven?"
+      },
+      {
+        "s": "B",
+        "de": "Genau, erst um sieben.",
+        "en": "Exactly, at seven."
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-030",
+    "type": "phrase",
+    "de": "Hast du kurz Zeit?",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Asking for Help",
+    "meaning_en": "Do you have a moment? (to a colleague)",
+    "meaning_my": "ခဏလောက် အချိန်ရှိလား (လုပ်ဖော်ကိုင်ဖက်ကို)",
+    "example_de": "Hast du kurz Zeit? Ich bräuchte deine Hilfe beim Umlagern.",
+    "example_en": "Do you have a moment? I'd need your help with repositioning.",
+    "example_my": "ခဏလောက် အချိန်ရှိလား။ လူနာကို ဘေးတစောင်းလှည့်ရာမှာ ကူညီစေချင်လို့။",
+    "collocations": [
+      {
+        "phrase": "kurz Zeit haben",
+        "note": ""
+      },
+      {
+        "phrase": "um Hilfe bitten",
+        "note": ""
+      },
+      {
+        "phrase": "jemanden um einen Gefallen bitten",
+        "note": ""
+      }
+    ],
+    "register": "informal",
+    "notes": "Formal version with 'Sie': 'Haben Sie kurz Zeit?'. Many German hospital teams use 'du' among colleagues, but check how people address each other, especially with doctors.",
+    "common_mistake": "Do not say 'Hast du Zeit für mir' – 'für mich' (Akk).",
+    "function": "ask a colleague for a moment of help",
+    "alternatives": [
+      "Hast du einen Moment?",
+      "Hättest du kurz eine Minute?",
+      "Haben Sie kurz Zeit?"
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Hast du kurz Zeit? Ich bräuchte deine Hilfe.",
+        "en": "Do you have a moment? I need your help."
+      },
+      {
+        "s": "B",
+        "de": "Klar, ich komme gleich.",
+        "en": "Sure, I'll be right there."
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-031",
+    "type": "phrase",
+    "de": "Soweit ich das beurteilen kann, …",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Talking to Doctors",
+    "meaning_en": "As far as I can judge, … (limits your claim to your own knowledge)",
+    "meaning_my": "ကျွန်မ ဆုံးဖြတ်နိုင်သလောက်ဆိုရင် … (ကိုယ့်အသိဉာဏ်အတိုင်းအတာ ကန့်သတ်ပြောခြင်း)",
+    "example_de": "Soweit ich das beurteilen kann, hat sich der Zustand nicht verändert.",
+    "example_en": "As far as I can judge, the condition has not changed.",
+    "example_my": "ကျွန်မ ဆုံးဖြတ်နိုင်သလောက်ဆိုရင် အခြေအနေ မပြောင်းလဲပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "soweit ich das beurteilen kann",
+        "note": ""
+      },
+      {
+        "phrase": "etwas beurteilen können",
+        "note": ""
+      },
+      {
+        "phrase": "eine Situation beurteilen",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Useful when you report an observation but do not want to claim a medical diagnosis. The verb 'kann' is at the end of the 'soweit' clause.",
+    "common_mistake": "'soweit' (as far as) is one word here; 'so weit' is a different phrase.",
+    "function": "hedge: limit a statement to what you can judge",
+    "alternatives": [
+      "Soweit ich weiß, …",
+      "Nach meinem Kenntnisstand …",
+      "Meiner Einschätzung nach …"
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Wie geht es Herrn Becker?",
+        "en": "How is Mr Becker?"
+      },
+      {
+        "s": "B",
+        "de": "Soweit ich das beurteilen kann, ist er stabil.",
+        "en": "As far as I can judge, he is stable."
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-032",
+    "type": "noun",
+    "de": "Missverständnis",
+    "article": "das",
+    "plural": "die Missverständnisse",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Clarifying Misunderstandings",
+    "meaning_en": "misunderstanding",
+    "meaning_my": "နားလည်မှုလွဲမှားခြင်း",
+    "example_de": "Da ist wohl ein Missverständnis entstanden.",
+    "example_en": "A misunderstanding seems to have arisen.",
+    "example_my": "နားလည်မှု လွဲမှားမှု ဖြစ်သွားပုံရတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Missverständnis ausräumen",
+        "note": ""
+      },
+      {
+        "phrase": "ein Missverständnis klären",
+        "note": ""
+      },
+      {
+        "phrase": "Missverständnisse vermeiden",
+        "note": ""
+      },
+      {
+        "phrase": "es kommt zu einem Missverständnis",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'wohl' softens the statement and avoids blaming anyone. A neutral way to start a clarification.",
+    "common_mistake": "Spelling: Miss|ver|ständ|nis with double s.",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 4127,
+    "study_order": 4127
+  },
+  {
+    "id": "wk-033",
+    "type": "noun",
+    "de": "Stationsleitung",
+    "article": "die",
+    "plural": "die Stationsleitungen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Workload & Team",
+    "meaning_en": "ward manager (nursing lead of a ward)",
+    "meaning_my": "ဌာန/ဝပ်ဒ် အကြီးအကဲ သူနာပြု",
+    "example_de": "Das müssen wir der Stationsleitung melden.",
+    "example_en": "We have to report this to the ward manager.",
+    "example_my": "ဒါကို ဌာနအကြီးအကဲကို အကြောင်းကြားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Stationsleitung informieren",
+        "note": ""
+      },
+      {
+        "phrase": "mit der Stationsleitung sprechen",
+        "note": ""
+      },
+      {
+        "phrase": "die stellvertretende Stationsleitung",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Pflegedienstleitung' (PDL) is usually the next level above the ward in many hospitals.",
+    "common_mistake": "",
+    "check": "Verify that your hospital uses these titles exactly (structures differ).",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
+  },
+  {
+    "id": "wk-034",
+    "type": "verb",
+    "de": "vertreten",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shifts & Dienstplan",
+    "meaning_en": "to cover for someone; to represent (an opinion)",
+    "meaning_my": "ကိုယ်စားလုပ်ပေးသည်၊ ကိုယ်စားပြုသည်",
+    "example_de": "Kannst du mich morgen vertreten?",
+    "example_en": "Can you cover for me tomorrow?",
+    "example_my": "မနက်ဖြန် ကျွန်မကို ကိုယ်စားလုပ်ပေးနိုင်မလား။",
+    "collocations": [
+      {
+        "phrase": "jemanden vertreten",
+        "note": ""
+      },
+      {
+        "phrase": "eine Kollegin vertreten",
+        "note": ""
+      },
+      {
+        "phrase": "eine Meinung vertreten",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Vertretung' = a substitute or a period of covering. 'eine Meinung vertreten' = to hold a view.",
+    "common_mistake": "Inseparable: participle 'vertreten' (no ge-).",
+    "praeteritum": "vertrat",
+    "partizip2": "vertreten",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden (Akk)",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 4546,
+    "study_order": 4546
+  }
+]

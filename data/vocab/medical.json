@@ -28,10 +28,13 @@
     "register": "neutral",
     "notes": "Also called 'Dienstübergabe' or 'Schichtübergabe'. Structure matters: name/age, diagnosis/OP, current state, drains/wounds, open tasks.",
     "common_mistake": "Using English 'Handover' or translating literally as 'Handübergabe'.",
-    "reviewed": true,
-    "source_note": "Standard German nursing terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Übergaben"
+    "plural": "Übergaben",
+    "tier": "common",
+    "freq_rank": 9251,
+    "study_order": 5000
   },
   {
     "id": "md-002",
@@ -58,8 +61,8 @@
     "register": "formal",
     "notes": "One of the most professional C1 phrases in German hospital communication and documentation.",
     "common_mistake": "Saying 'Rücksprache machen' (wrong verb — always 'halten').",
-    "reviewed": true,
-    "source_note": "Standard German clinical communication.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Signaling consultation with a physician before acting",
     "alternatives": [
       "Ich kläre das kurz ärztlich ab.",
@@ -76,7 +79,9 @@
         "de": "Ich halte kurz Rücksprache mit der Ärztin und gebe Ihnen dann direkt Bescheid.",
         "en": "I will check briefly with the doctor and let you know right away."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-003",
@@ -107,10 +112,13 @@
     "register": "formal",
     "notes": "'die Kurve' (patient chart / digital chart) is standard everyday German hospital jargon.",
     "common_mistake": "Using 'Befehl' (military command) instead of 'Anordnung' or 'Verordnung'.",
-    "reviewed": true,
-    "source_note": "Standard German hospital terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Anordnungen"
+    "plural": "Anordnungen",
+    "tier": "common",
+    "freq_rank": 9342,
+    "study_order": 5000
   },
   {
     "id": "md-004",
@@ -121,9 +129,9 @@
     "topic": "Pre-/Postoperative Care",
     "meaning_en": "fasting (nothing by mouth before surgery/procedure); also sober",
     "meaning_my": "အစာနှင့်ရေ ဖြတ်ထားသော (ခွဲစိတ်မှု/စစ်ဆေးမှုမတိုင်မီ)",
-    "example_de": "Ab Mitternacht müssen Sie bitte für die geplante Operation nüchtern bleiben.",
-    "example_en": "From midnight onwards, you must please remain fasting for the planned operation.",
-    "example_my": "စီစဉ်ထားတဲ့ ခွဲစိတ်မှုအတွက် ညသန်းခေါင်ကစပြီး အစာရေစာ ဖြတ်ထားပေးရပါမယ်။",
+    "example_de": "Bitte bleiben Sie für die geplante Operation nüchtern – auf der Station sagt man Ihnen genau, ab wann.",
+    "example_en": "Please stay fasting for the planned operation – the ward will tell you exactly from when.",
+    "example_my": "စီစဉ်ထားတဲ့ ခွဲစိတ်မှုအတွက် အစာရေစာ ဖြတ်ထားပေးပါ – ဘယ်အချိန်ကစပြီးလဲဆိုတာ ဌာန (Station) က အတိအကျ ပြောပြပါလိမ့်မယ်။",
     "collocations": [
       {
         "phrase": "nüchtern bleiben",
@@ -135,13 +143,16 @@
       }
     ],
     "register": "neutral",
-    "notes": "Patients sometimes misunderstand whether clear water or smoking is allowed — clarify according to your ward's rules.",
+    "notes": "Patients sometimes ask whether water or smoking is allowed – send them to the ward team / the written instruction instead of answering yourself.",
     "common_mistake": "Saying 'fasten' (which usually means religious/dietary fasting) instead of 'nüchtern bleiben'.",
-    "reviewed": true,
-    "source_note": "Standard German surgical ward vocabulary.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "—",
     "superlative": "—",
-    "opposite": "nicht nüchtern"
+    "opposite": "nicht nüchtern",
+    "tier": "common",
+    "freq_rank": 5559,
+    "study_order": 5000
   },
   {
     "id": "md-005",
@@ -168,8 +179,8 @@
     "register": "formal",
     "notes": "'engmaschig' is a high-value C1 clinical word used for vitals, wound checks, and blood glucose.",
     "common_mistake": "Saying 'Vitalzeichen sehen' instead of 'überwachen', 'kontrollieren', or 'erheben'.",
-    "reviewed": true,
-    "source_note": "Standard German nursing terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Describing postoperative monitoring",
     "alternatives": [
       "die Vitalparameter kontrollieren",
@@ -186,7 +197,9 @@
         "de": "Die Vitalzeichen sind aktuell stabil; wir überwachen ihn weiterhin engmaschig.",
         "en": "His vital signs are currently stable; we are continuing to monitor him closely."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-006",
@@ -213,11 +226,14 @@
     "register": "formal",
     "notes": "In German medicine, 'unauffällig' is the standard way to say 'normal/unremarkable' (e.g., 'Wunde reizlos und unauffällig').",
     "common_mistake": "Using 'komisch' or 'seltsam' in clinical handover instead of 'auffällig'.",
-    "reviewed": true,
-    "source_note": "Standard German clinical vocabulary.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "auffälliger",
     "superlative": "am auffälligsten",
-    "opposite": "unauffällig"
+    "opposite": "unauffällig",
+    "tier": "common",
+    "freq_rank": 11454,
+    "study_order": 5000
   },
   {
     "id": "md-007",
@@ -244,14 +260,17 @@
     "register": "neutral",
     "notes": "Clear enough for patients AND precise enough for reporting to physicians.",
     "common_mistake": "Using 'gehen' ('Geht der Schmerz in den Arm?') — 'ausstrahlen' is the exact natural verb.",
-    "reviewed": true,
-    "source_note": "Standard German clinical communication.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "strahlte aus",
     "partizip2": "ausgestrahlt",
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "in etwas (Akk) ausstrahlen"
+    "valency": "in etwas (Akk) ausstrahlen",
+    "tier": "common",
+    "freq_rank": 38259,
+    "study_order": 5000
   },
   {
     "id": "md-008",
@@ -278,14 +297,17 @@
     "register": "formal",
     "notes": "Sounds much more caring and natural than 'Schmerzen wegmachen'.",
     "common_mistake": "Confusing 'lindern' (alleviate symptoms) with 'heilen' (cure a disease).",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "linderte",
     "partizip2": "gelindert",
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) lindern"
+    "valency": "etwas (Akk) lindern",
+    "tier": "common",
+    "freq_rank": 12267,
+    "study_order": 5000
   },
   {
     "id": "md-009",
@@ -314,12 +336,14 @@
       }
     ],
     "register": "neutral",
-    "notes": "Also written 'Verbandwechsel' (without linking -s); both are used in German hospitals.",
-    "common_mistake": "Saying 'den Verband tauschen' — always 'Verbandswechsel' or 'den Verband wechseln'.",
-    "reviewed": true,
-    "source_note": "Standard German surgical nursing term.",
+    "notes": "Compound: Verband + Wechsel, with linking -s.",
+    "common_mistake": "'Den Verband tauschen' is understandable, but 'den Verband wechseln' / 'Verbandswechsel' is the usual wording.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Verbandswechsel"
+    "plural": "Verbandswechsel",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-010",
@@ -347,9 +371,12 @@
     "notes": "In nursing speech, describe observable signs first (e.g., gerötet, überwärmt, nässend) before raising concern to the surgeon.",
     "common_mistake": "Forgetting 'überwärmt' (warm to the touch) — using 'heiß' sounds too casual in documentation.",
     "reviewed": false,
-    "source_note": "check: Verify preferred Burmese clinical phrasing for 'Wundheilungsstörung' with learner; German surgical term is standard.",
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Wundheilungsstörungen"
+    "plural": "Wundheilungsstörungen",
+    "check": "Verify preferred Burmese clinical phrasing for 'Wundheilungsstörung' with learner; German surgical term is standard.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-011",
@@ -379,11 +406,14 @@
     ],
     "register": "formal",
     "notes": "Essential surgical ward word! Distinguishes output volume ('Fördermenge') from fluid quality ('Sekretbeschaffenheit').",
-    "common_mistake": "Using 'Flüssigkeitsmenge' instead of the surgical term 'Fördermenge' (verb: fördern).",
+    "common_mistake": "Mixing up the amount (Fördermenge) with the quality of the fluid (serös, blutig …) when reporting.",
     "reviewed": false,
-    "source_note": "check: Verify Burmese phrasing for 'Fördermenge' and 'Redon-Drainage' with surgical nursing usage; German term is standard on surgical wards.",
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Fördermengen"
+    "plural": "Fördermengen",
+    "check": "Verify Burmese phrasing for 'Fördermenge' and 'Redon-Drainage' with surgical nursing usage; German term is standard on surgical wards.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-012",
@@ -414,14 +444,17 @@
     "register": "formal",
     "notes": "Use 'mobilisieren' with colleagues/doctors; with patients you can add plain phrasing like 'kurz an die Bettkante setzen'.",
     "common_mistake": "Using 'bewegen' in documentation when 'mobilisieren' is the standard nursing term.",
-    "reviewed": true,
-    "source_note": "Standard German nursing terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "mobilisierte",
     "partizip2": "mobilisiert",
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "jemanden (Akk) an die Bettkante / in den Stand mobilisieren"
+    "valency": "jemanden (Akk) an die Bettkante / in den Stand mobilisieren",
+    "tier": "common",
+    "freq_rank": 25832,
+    "study_order": 5000
   },
   {
     "id": "md-013",
@@ -432,9 +465,9 @@
     "topic": "Nutrition, Fluids & Elimination",
     "meaning_en": "fluid balance (intake vs. output chart)",
     "meaning_my": "အရည်ဝင်နှုန်းနှင့် ထွက်နှုန်း ချိန်ညှိမှတ်တမ်း (I/O chart)",
-    "example_de": "Bitte führen wir bei Frau Klein eine genaue Flüssigkeitsbilanz über 24 Stunden.",
-    "example_en": "Please let's keep an accurate 24-hour fluid balance for Ms. Klein.",
-    "example_my": "မစ္စကလိုင်းအတွက် ၂၄ နာရီ အရည်အဝင်အထွက်မှတ်တမ်းကို တိတိကျကျ မှတ်ပေးကြရအောင်။",
+    "example_de": "Bitte führen Sie bei Frau Klein über 24 Stunden eine genaue Flüssigkeitsbilanz.",
+    "example_en": "Please keep an accurate 24-hour fluid balance for Ms. Klein.",
+    "example_my": "မစ္စကလိုင်းအတွက် ၂၄ နာရီ အရည်အဝင်အထွက်မှတ်တမ်းကို တိတိကျကျ မှတ်ထားပေးပါ။",
     "collocations": [
       {
         "phrase": "eine Flüssigkeitsbilanz führen / erstellen",
@@ -451,11 +484,14 @@
     ],
     "register": "formal",
     "notes": "Memorize the pair: 'die Einfuhr' (intake) and 'die Ausfuhr' (output).",
-    "common_mistake": "Saying 'Wasserbilanz' instead of 'Flüssigkeitsbilanz'.",
+    "common_mistake": "Mixing up Einfuhr (intake) and Ausfuhr (output) when documenting.",
     "reviewed": false,
-    "source_note": "check: Verify natural Burmese hospital phrasing for 'Flüssigkeitsbilanz'; German clinical term is standard.",
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Flüssigkeitsbilanzen"
+    "plural": "Flüssigkeitsbilanzen",
+    "check": "Verify natural Burmese hospital phrasing for 'Flüssigkeitsbilanz'; German clinical term is standard.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-014",
@@ -486,10 +522,12 @@
     "register": "formal",
     "notes": "Use 'Ausscheidung' with colleagues/documentation; with patients, say 'Konnten Sie schon Wasser lassen?' or 'Hatten Sie schon Stuhlgang?'.",
     "common_mistake": "Using overly clinical 'Miktion' or 'Defäkation' when talking to elderly patients.",
-    "reviewed": true,
-    "source_note": "Standard German nursing communication.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Ausscheidungen"
+    "plural": "Ausscheidungen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-015",
@@ -520,10 +558,12 @@
     "register": "formal",
     "notes": "Notice 'anlegen/ablegen' for Schutzkleidung (gowns/gloves) sounds much more professional than 'anziehen/ausziehen'.",
     "common_mistake": "Saying 'Hände waschen' when you specifically mean alcohol-based 'Händedesinfektion'.",
-    "reviewed": true,
-    "source_note": "Standard German infection-prevention terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Händedesinfektionen"
+    "plural": "Händedesinfektionen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-016",
@@ -534,9 +574,9 @@
     "topic": "Warning Signs & Emergencies",
     "meaning_en": "the patient's condition is deteriorating",
     "meaning_my": "လူနာ၏ အခြေအနေ ပိုဆိုးလာနေသည်",
-    "example_de": "Herr Doktor, der Allgemeinzustand von Herrn Bergmann hat sich innerhalb der letzten halben Stunde deutlich verschlechtert.",
-    "example_en": "Doctor, Mr. Bergmann's general condition has noticeably deteriorated within the last half hour.",
-    "example_my": "ဆရာ၊ မစ္စတာဘာ့ဂ်မန်းရဲ့ အထွေထွေအခြေအနေက လွန်ခဲ့တဲ့ နာရီဝက်အတွင်း သိသိသာသာ ပိုဆိုးလာပါတယ်။",
+    "example_de": "Herr Dr. Weber, der Allgemeinzustand von Herrn Bergmann hat sich innerhalb der letzten halben Stunde deutlich verschlechtert.",
+    "example_en": "Dr. Weber, Mr. Bergmann's general condition has noticeably deteriorated within the last half hour.",
+    "example_my": "ဒေါက်တာဝေဘာ၊ မစ္စတာဘာ့ဂ်မန်းရဲ့ အထွေထွေအခြေအနေက လွန်ခဲ့တဲ့ နာရီဝက်အတွင်း သိသိသာသာ ပိုဆိုးလာပါတယ်။",
     "collocations": [
       {
         "phrase": "der Allgemeinzustand (AZ) verschlechtert sich akut",
@@ -553,9 +593,9 @@
     ],
     "register": "formal",
     "notes": "Always follow up immediately with concrete observations (vitals, alertness, pain, skin color, drain output).",
-    "common_mistake": "Saying 'Der Patient wird schlechter' — 'der Zustand verschlechtert sich' is precise and clinical.",
-    "reviewed": true,
-    "source_note": "Standard German clinical escalation language.",
+    "common_mistake": "Saying only 'Der Patient wird schlechter' – 'der Zustand verschlechtert sich' plus concrete observations is the more professional report.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Escalating acute patient deterioration to a physician",
     "alternatives": [
       "Der Patient wirkt zunehmend instabil.",
@@ -564,15 +604,17 @@
     "mini_dialogue": [
       {
         "speaker": "Pflegekraft",
-        "de": "Hallo Herr Doktor, der Zustand von Herrn Bergmann in Zimmer 9 verschlechtert sich gerade: Er ist kaltschweißig und der Blutdruck fällt ab.",
-        "en": "Hello Doctor, Mr. Bergmann's condition in Room 9 is deteriorating right now: he is cold-sweaty and his blood pressure is dropping."
+        "de": "Guten Tag, Herr Dr. Weber, hier ist die Pflege von Station 3. Der Zustand von Herrn Bergmann in Zimmer 9 verschlechtert sich gerade: Er ist kaltschweißig und der Blutdruck fällt ab.",
+        "en": "Hello Dr. Weber, this is the nursing team on Ward 3. Mr. Bergmann's condition in Room 9 is deteriorating right now: he is cold-sweaty and his blood pressure is dropping."
       },
       {
         "speaker": "Arzt",
         "de": "Danke für den schnellen Anruf, ich komme sofort auf Station.",
         "en": "Thanks for the quick call, I am coming to the ward immediately."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-017",
@@ -599,14 +641,17 @@
     "register": "formal",
     "notes": "German nursing documentation favors objective, non-judgmental phrasing ('Patient äußert Schmerzen' instead of 'Patient jammert').",
     "common_mistake": "Writing subjective interpretations instead of observable facts in Pflegebericht.",
-    "reviewed": true,
-    "source_note": "Standard German nursing documentation practice.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "dokumentierte",
     "partizip2": "dokumentiert",
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) dokumentieren"
+    "valency": "etwas (Akk) dokumentieren",
+    "tier": "common",
+    "freq_rank": 22666,
+    "study_order": 5000
   },
   {
     "id": "md-018",
@@ -637,10 +682,13 @@
     "register": "formal",
     "notes": "Opposite is 'die Entlassung' (discharge).",
     "common_mistake": "Confusing 'Aufnahme' (admission) with 'Notaufnahme' (emergency department / ER).",
-    "reviewed": true,
-    "source_note": "Standard German hospital terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Aufnahmen"
+    "plural": "Aufnahmen",
+    "tier": "common",
+    "freq_rank": 3422,
+    "study_order": 3422
   },
   {
     "id": "md-019",
@@ -667,10 +715,12 @@
     "register": "formal",
     "notes": "Patients often call it 'Arztbrief'. Also check whether a 'Pflegeüberleitungsbogen' is needed for home care/rehab.",
     "common_mistake": "Saying 'Entlassungspapier' — use 'Entlassungsbrief' or 'Entlassungsbericht'.",
-    "reviewed": true,
-    "source_note": "Standard German hospital terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Entlassungsbriefe"
+    "plural": "Entlassungsbriefe",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-020",
@@ -699,11 +749,14 @@
       }
     ],
     "register": "formal",
-    "notes": "Nominalized adjective! Declines like an adjective: 'ein Angehöriger', 'eine Angehörige', 'die Angehörigen'.",
-    "common_mistake": "Saying 'die Familie' in formal documentation when 'Angehörige' is the standard legal/clinical term.",
-    "reviewed": true,
-    "source_note": "Standard German hospital & legal terminology.",
+    "notes": "Nominalized adjective: 'ein Angehöriger', 'eine Angehörige', 'die Angehörigen'. Whether and what you may tell relatives is decided by your ward's rules – language only here.",
+    "common_mistake": "Using 'Verwandte' (blood relatives) when the person may be a partner or friend – 'Angehörige' is the broader, neutral hospital term.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der/die",
-    "plural": "Angehörige (die Angehörigen)"
+    "plural": "Angehörigen",
+    "tier": "common",
+    "freq_rank": 14403,
+    "study_order": 5000
   }
 ]

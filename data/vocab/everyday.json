@@ -28,14 +28,17 @@
     "register": "formal",
     "notes": "More precise and professional than 'einen Termin machen'.",
     "common_mistake": "Saying 'einen Termin nehmen' (literal calque from English 'take an appointment'). Use 'vereinbaren' or 'ausmachen'.",
-    "reviewed": true,
-    "source_note": "Standard contemporary German (Duden/DWDS usage).",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "vereinbarte",
     "partizip2": "vereinbart",
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) mit jemandem (Dat) vereinbaren"
+    "valency": "etwas (Akk) mit jemandem (Dat) vereinbaren",
+    "tier": "common",
+    "freq_rank": 12042,
+    "study_order": 12042
   },
   {
     "id": "ev-002",
@@ -66,10 +69,13 @@
     "register": "formal",
     "notes": "Used across Bürgerbüro, doctors, employers, and banks. Stronger than casual 'Zettel'.",
     "common_mistake": "Using 'Zertifikat' for everyday administrative confirmations (Zertifikat is mainly for exams/qualifications).",
-    "reviewed": true,
-    "source_note": "Standard administrative German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Bescheinigungen"
+    "plural": "Bescheinigungen",
+    "tier": "common",
+    "freq_rank": 39731,
+    "study_order": 39731
   },
   {
     "id": "ev-003",
@@ -96,11 +102,13 @@
     "register": "formal",
     "notes": "Essential for Ausländerbehörde, Krankenkasse, rental contracts, and job notices.",
     "common_mistake": "Confusing 'pünktlich' (punctual for meetings/trains) with 'fristgerecht' (meeting a legal/contractual deadline).",
-    "reviewed": true,
-    "source_note": "Standard legal/administrative German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "— (usually ungraded)",
     "superlative": "—",
-    "opposite": "verspätet / fristlos (different legal meaning)"
+    "opposite": "verspätet / fristlos (different legal meaning)",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-004",
@@ -131,10 +139,12 @@
     "register": "neutral",
     "notes": "Often also called 'Betriebskostenabrechnung' in formal rental letters.",
     "common_mistake": "Calling it 'Stromrechnung' — electricity (Strom) is usually paid directly to a provider, separate from Nebenkosten.",
-    "reviewed": true,
-    "source_note": "Standard German tenancy terminology.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Nebenkostenabrechnungen"
+    "plural": "Nebenkostenabrechnungen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-005",
@@ -161,8 +171,8 @@
     "register": "formal",
     "notes": "'Mangel' (plural: Mängel) is the exact tenancy-law word for heating failure, mold (Schimmel), or leaks.",
     "common_mistake": "Using 'Problem sagen' instead of 'einen Mangel melden' or 'auf einen Mangel hinweisen'.",
-    "reviewed": true,
-    "source_note": "Standard German tenancy communication.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Reporting an apartment defect formally",
     "alternatives": [
       "Ich möchte Sie auf einen Schaden hinweisen.",
@@ -179,7 +189,9 @@
         "de": "Danke für die Info. Ich beauftrage direkt einen Klempner.",
         "en": "Thanks for the info. I will call a plumber right away."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-006",
@@ -206,10 +218,12 @@
     "register": "neutral",
     "notes": "Applies to apartments, mobile phone contracts, gyms, and employment contracts.",
     "common_mistake": "Forgetting that 'Kündigungsfrist' is feminine (die Frist).",
-    "reviewed": true,
-    "source_note": "Standard German contract vocabulary.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Kündigungsfristen"
+    "plural": "Kündigungsfristen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-007",
@@ -240,14 +254,17 @@
     "register": "formal",
     "notes": "Used for benefits, cards, visas, leave. For jobs, use 'sich bewerben um'.",
     "common_mistake": "Using 'beantragen' for applying for a job (wrong: 'Ich beantrage die Stelle' -> right: 'Ich bewerbe mich um die Stelle').",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "beantragte",
     "partizip2": "beantragt",
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) bei jemandem (Dat) beantragen"
+    "valency": "etwas (Akk) bei jemandem (Dat) beantragen",
+    "tier": "common",
+    "freq_rank": 11389,
+    "study_order": 11389
   },
   {
     "id": "ev-008",
@@ -274,10 +291,13 @@
     "register": "neutral",
     "notes": "Dual everyday meaning — critical for living in Germany (both Sparkasse/bank and Hausarzt).",
     "common_mistake": "Confusing 'Überweisung' (bank transfer / referral) with 'Einweisung' (hospital admission referral).",
-    "reviewed": true,
-    "source_note": "Standard German banking & healthcare usage.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Überweisungen"
+    "plural": "Überweisungen",
+    "tier": "common",
+    "freq_rank": 17737,
+    "study_order": 17737
   },
   {
     "id": "ev-009",
@@ -304,10 +324,13 @@
     "register": "neutral",
     "notes": "Notice the plural umlaut: die Beiträge.",
     "common_mistake": "Using 'Preis' for insurance or broadcasting fees; German uses 'Beitrag' or 'Gebühr'.",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Beiträge"
+    "plural": "Beiträge",
+    "tier": "common",
+    "freq_rank": 6993,
+    "study_order": 6993
   },
   {
     "id": "ev-010",
@@ -338,10 +361,13 @@
     "register": "neutral",
     "notes": "'Im Anschluss an' is extremely useful in both hospital meetings and everyday scheduling.",
     "common_mistake": "Saying 'die Verbindung verlieren' when you mean missing a connecting train ('den Anschluss verpassen').",
-    "reviewed": true,
-    "source_note": "Standard German (DB / everyday usage).",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Anschlüsse"
+    "plural": "Anschlüsse",
+    "tier": "common",
+    "freq_rank": 9133,
+    "study_order": 9133
   },
   {
     "id": "ev-011",
@@ -372,14 +398,17 @@
     "register": "neutral",
     "notes": "Crucial verb connecting transport, housing, and shift planning ('Zwei Kollegen fallen heute aus').",
     "common_mistake": "Using passive 'Der Zug wird ausgefallen' — 'ausfallen' is intransitive and takes 'sein' in Perfekt ('ist ausgefallen').",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "fiel aus",
     "partizip2": "ausgefallen",
     "auxiliary": "sein",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas/jemand fällt aus"
+    "valency": "etwas/jemand fällt aus",
+    "tier": "common",
+    "freq_rank": 11118,
+    "study_order": 11118
   },
   {
     "id": "ev-012",
@@ -406,14 +435,17 @@
     "register": "neutral",
     "notes": "Sounds far more empathetic and C1-natural than simply saying 'Ich verstehe Sie'.",
     "common_mistake": "Forming Partizip II as 'nachgevollzogen' (WRONG!). Because 'vollziehen' is inseparable, the correct Partizip II is 'nachvollzogen' (no '-ge-'). In everyday speech it is mostly used with 'können' ('Das kann ich gut nachvollziehen').",
-    "reviewed": true,
-    "source_note": "Standard contemporary German (Duden confirms separable finite form, mostly used in infinitive with können).",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "vollzog nach",
     "partizip2": "nachvollzogen",
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas (Akk) nachvollziehen"
+    "valency": "etwas (Akk) nachvollziehen",
+    "tier": "common",
+    "freq_rank": 13076,
+    "study_order": 13076
   },
   {
     "id": "ev-013",
@@ -440,10 +472,13 @@
     "register": "neutral",
     "notes": "Extremely useful in nursing handovers and polite disagreement because it frames a statement as an observation.",
     "common_mistake": "Using nominative 'Ich habe der Eindruck' instead of accusative 'den Eindruck'.",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Eindrücke"
+    "plural": "Eindrücke",
+    "tier": "common",
+    "freq_rank": 2404,
+    "study_order": 2404
   },
   {
     "id": "ev-014",
@@ -470,8 +505,8 @@
     "register": "neutral",
     "notes": "High-frequency spoken expression for evaluating purchases, effort, and plans.",
     "common_mistake": "Translating 'It is worth it' literally as 'Es ist wert es'. Use 'Es lohnt sich'.",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Evaluating whether something is worth the money or effort",
     "alternatives": [
       "Das zahlt sich aus.",
@@ -488,7 +523,9 @@
         "de": "Ja, auf jeden Fall — vor allem, weil der Arbeitgeber die Kosten übernimmt.",
         "en": "Yes, definitely — especially since the employer covers the costs."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-015",
@@ -504,7 +541,7 @@
     "example_my": "အလုပ်စီးဖိနပ်ကို တစ်ဆိုက်ပိုကြီးတာနဲ့ ပြန်လဲလို့ ရမလား။",
     "collocations": [
       {
-        "phrase": "etwas gegen den Kassenbon umtauschen",
+        "phrase": "einen Artikel mit Kassenbon umtauschen",
         "note": "To exchange an item with the receipt."
       },
       {
@@ -515,14 +552,17 @@
     "register": "neutral",
     "notes": "Distinguish 'umtauschen' (exchange for another item/size) from 'zurückgeben' (return for money back) and 'reklamieren' (complain about a defective item).",
     "common_mistake": "Using 'wechseln' for returning clothes/shoes to a store ('wechseln' is for money, batteries, dressings, or clothes you wear).",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "tauschte um",
     "partizip2": "umgetauscht",
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas (Akk) gegen etwas (Akk) umtauschen"
+    "valency": "etwas (Akk) gegen etwas (Akk) umtauschen",
+    "tier": "common",
+    "freq_rank": 22595,
+    "study_order": 22595
   },
   {
     "id": "ev-016",
@@ -553,14 +593,16 @@
     "register": "neutral",
     "notes": "Careful: in medical German, 'die Beschwerden' (plural noun) means physical symptoms/complaints, e.g., 'Haben Sie aktuell Beschwerden?'",
     "common_mistake": "Confusing 'über + Akk' (topic) and 'bei + Dat' (recipient of complaint).",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "praeteritum": "beschwerte sich",
     "partizip2": "sich beschwert",
     "auxiliary": "haben",
     "separable": false,
     "reflexive": true,
-    "valency": "sich bei jemandem (Dat) über etwas (Akk) beschweren"
+    "valency": "sich bei jemandem (Dat) über etwas (Akk) beschweren",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-017",
@@ -587,8 +629,8 @@
     "register": "neutral",
     "notes": "Also spelled 'infrage kommen' (both Duden-accepted). Works equally well in housing search and shift negotiations.",
     "common_mistake": "Translating 'out of the question' literally as 'aus der Frage'.",
-    "reviewed": true,
-    "source_note": "Standard German idiom.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Accepting or firmly ruling out an option",
     "alternatives": [
       "Das ist für mich keine Option.",
@@ -605,7 +647,9 @@
         "de": "Nächste Woche leider gar nicht, aber übernächste Woche könnten wir darüber sprechen.",
         "en": "Next week unfortunately not at all, but the week after we could talk about it."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-018",
@@ -632,8 +676,8 @@
     "register": "neutral",
     "notes": "Natural in both everyday messaging and reassuring relatives or colleagues.",
     "common_mistake": "Forgetting to capitalize 'Laufenden' (nominalized participle).",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Promising follow-up updates",
     "alternatives": [
       "Ich gebe Ihnen Bescheid, sobald es Neuigkeiten gibt.",
@@ -650,7 +694,9 @@
         "de": "Noch nicht genau, aber wir halten Sie auf dem Laufenden, sobald er im Aufwachraum ist.",
         "en": "Not exactly yet, but we will keep you updated as soon as he is in the recovery room."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-019",
@@ -677,11 +723,14 @@
     "register": "neutral",
     "notes": "Used for people, transport, medical devices, and information.",
     "common_mistake": "Confusing 'zuverlässig' (reliable) with 'selbstbewusst' (confident) or 'zulässig' (permissible).",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "zuverlässiger",
     "superlative": "am zuverlässigsten",
-    "opposite": "unzuverlässig"
+    "opposite": "unzuverlässig",
+    "tier": "common",
+    "freq_rank": 9656,
+    "study_order": 9656
   },
   {
     "id": "ev-020",
@@ -708,8 +757,8 @@
     "register": "neutral",
     "notes": "Essential B2→C1 spontaneous speech connector that buys thinking time while sounding natural.",
     "common_mistake": "Using 'Es hängt auf' instead of 'Es hängt davon ab' or 'Es kommt darauf an'.",
-    "reviewed": true,
-    "source_note": "Standard German.",
+    "reviewed": false,
+    "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "function": "Expressing a condition or nuanced answer",
     "alternatives": [
       "Das hängt davon ab, wie …",
@@ -726,6 +775,8 @@
         "de": "Es kommt darauf an, ob ich meinen Frühdienst noch getauscht bekomme.",
         "en": "It depends on whether I manage to swap my early shift."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   }
 ]

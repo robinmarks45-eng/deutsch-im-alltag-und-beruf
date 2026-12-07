@@ -1,9 +1,9 @@
-import { esc, todayKey, saveProgress, exportProgressJSON, validateAndImportProgress, defaultProgress } from './store.js';
-import { summarizeVocabStates, computeCardStatus } from './srs.js';
+import { esc, todayKey, saveProgress, currentStreak } from './store.js';
+import { summarizeVocabStates, computeCardStatus, dailyCounts } from './srs.js';
 
 const ROUTINE_STEPS = [
-  { id: 'r1', label: 'Due production reviews (~6 min)', desc: 'Clear due cards using Meaning→DE or Cloze.' },
-  { id: 'r2', label: 'Study 3–5 new chunks (~4 min)', desc: 'Read collocations, register, and common mistakes aloud.' },
+  { id: 'r1', label: 'Today’s session (~8 min)', desc: 'Press “Start today’s session” above: due words first, then a few new ones.' },
+  { id: 'r2', label: 'Study 3–5 new chunks (~4 min)', desc: 'Open an entry and read the collocations, register and common mistake aloud.' },
   { id: 'r3', label: 'One dialogue or speaking drill (~5 min)', desc: 'Use "Say It Yourself" or a 60-second prompt.' },
   { id: 'r4', label: 'Weak-word repair (~3 min)', desc: 'Re-practice any weak items via dictation or sentence building.' }
 ];
@@ -12,8 +12,12 @@ export function renderDashboard(container, ctx) {
   const { allVocab, progress, navigate, openVocabDetail, toast, refresh } = ctx;
   const { counts, weakItems, dueItems } = summarizeVocabStates(allVocab, progress);
   const today = todayKey();
-  const todayRec = progress.dailyLog[today] || { reviews: 0, routine: {} };
-  const target = progress.settings.dailyTarget || 15;
+  const todayRec = progress.dailyLog[today] || { reviews: 0, newSeen: 0, routine: {} };
+  const target = progress.settings.dailyTarget || 20;
+  const newLimit = progress.settings.newPerDay ?? 8;
+  const newDoneToday = todayRec.newSeen || 0;
+  const dc = dailyCounts({ vocab: allVocab, progress, newLimit, newDoneToday });
+  const sessionSize = dc.due + dc.weak + dc.newAvailable;
   const pctToday = Math.min(100, Math.round((todayRec.reviews / target) * 100));
 
   const cefrLevels = ['B1', 'B2', 'C1'];
@@ -46,11 +50,22 @@ export function renderDashboard(container, ctx) {
     <div class="section-head">
       <div>
         <h2>Dashboard</h2>
-        <p class="muted small" style="margin:0.15rem 0 0;">Active recall first — a word counts as <strong>mastered</strong> only after 3+ spaced-day production reviews.</p>
+        <p class="muted small" style="margin:0.15rem 0 0;">A word counts as <strong>mastered</strong> only after you produced it correctly in 3+ reviews spread over several days.</p>
       </div>
-      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
-        <button class="btn btn-primary" id="dash-start-due">Start Reviews (${dueItems.length} due)</button>
-        <button class="btn" id="dash-start-new">Learn New (${counts.new})</button>
+    </div>
+
+    <div class="card cta-card">
+      <div>
+        <h3 style="margin:0 0 0.2rem;">${sessionSize ? 'Today’s session' : 'Nothing is due right now'}</h3>
+        <p class="small muted" style="margin:0;">${sessionSize
+          ? `${dc.due + dc.weak} to review · ${dc.newAvailable} new word${dc.newAvailable === 1 ? '' : 's'} · each round has up to 20 cards (about ${Math.max(3, Math.round(Math.min(sessionSize, 20) * 0.6))} minutes)`
+          : (dc.fresh ? 'You reached today’s new-word limit. You can still practise or add a few extra words.' : 'All words are scheduled. Practise freely below.')}</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="dash-start-daily" ${sessionSize ? '' : 'disabled'}>Start today’s session</button>
+        <button class="btn" id="dash-weak" ${counts.weak ? '' : 'disabled'}>Weak words (${counts.weak})</button>
+        <button class="btn" id="dash-extra" ${dc.fresh > dc.newAvailable ? '' : 'disabled'}>+5 new words</button>
+        <button class="btn" id="dash-practice">Free practice</button>
       </div>
     </div>
 
@@ -72,7 +87,7 @@ export function renderDashboard(container, ctx) {
       </div>
       <div class="stat-card">
         <div class="stat-label">Study Streak</div>
-        <div class="stat-val">${progress.streak.current || 0} d</div>
+        <div class="stat-val">${currentStreak(progress)} d</div>
         <div class="small muted">Consistent daily practice</div>
       </div>
     </div>
@@ -169,31 +184,19 @@ export function renderDashboard(container, ctx) {
       </details>
     </div>
 
-    <div class="card">
-      <h3>Settings, Backup &amp; Sync (Local-Only Storage)</h3>
-      <div class="filters-bar" style="align-items:center;">
-        <label class="small" for="inp-daily-target"><strong>Daily target:</strong></label>
-        <input id="inp-daily-target" type="number" min="5" max="100" value="${target}" style="width:82px;" />
-        <button class="btn btn-sm" id="btn-save-target">Save Target</button>
-        <span style="flex:1"></span>
-        <button class="btn btn-sm" id="btn-export-json">Export Progress (.json)</button>
-        <label class="btn btn-sm" style="cursor:pointer;">
-          Import Progress (.json)
-          <input id="inp-import-json" type="file" accept="application/json" style="display:none;" />
-        </label>
-        <button class="btn btn-sm btn-danger" id="btn-reset-progress">Reset Progress</button>
-      </div>
-      <p class="small muted" style="margin:0.35rem 0 0;">All progress, personal notes, and custom words stay in your browser's localStorage. Export a JSON backup regularly when switching devices.</p>
-    </div>
   `;
 
-  container.querySelector('#dash-start-due').onclick = () => navigate('train', { scope: dueItems.length ? 'due' : 'all', mode: 'recall' });
-  container.querySelector('#dash-start-new').onclick = () => navigate('train', { scope: 'new', mode: 'flashcard' });
+  const on = (sel, fn) => { const el = container.querySelector(sel); if (el) el.onclick = fn; };
+  on('#dash-start-daily', () => navigate('train', { scope: 'daily', mode: 'mixed', autostart: true }));
+  on('#dash-weak', () => navigate('train', { scope: 'weak', mode: 'mixed', autostart: true }));
+  on('#dash-extra', () => navigate('train', { scope: 'extra', mode: 'mixed', autostart: true }));
+  on('#dash-practice', () => navigate('train', { scope: 'all', mode: 'mixed' }));
 
   container.querySelectorAll('.routine-cb').forEach(cb => {
     cb.onchange = () => {
-      if (!progress.dailyLog[today]) progress.dailyLog[today] = { reviews: 0, routine: {} };
-      progress.dailyLog[today].routine[cb.dataset.step] = cb.checked;
+      const rec = (progress.dailyLog[today] ||= { reviews: 0, newSeen: 0, routine: {} });
+      rec.routine = rec.routine || {};
+      rec.routine[cb.dataset.step] = cb.checked;
       saveProgress(progress);
     };
   });
@@ -201,54 +204,4 @@ export function renderDashboard(container, ctx) {
   container.querySelectorAll('[data-open-id]').forEach(btn => {
     btn.onclick = () => openVocabDetail(btn.dataset.openId);
   });
-
-  container.querySelector('#btn-save-target').onclick = () => {
-    const val = Math.max(5, Math.min(100, Number(container.querySelector('#inp-daily-target').value) || 15));
-    progress.settings.dailyTarget = val;
-    saveProgress(progress);
-    toast(`Daily target updated to ${val}`);
-    refresh();
-  };
-
-  container.querySelector('#btn-export-json').onclick = () => {
-    exportProgressJSON(progress);
-    toast('Progress backup downloaded (API key excluded).');
-  };
-
-  container.querySelector('#inp-import-json').onchange = (ev) => {
-    const file = ev.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      try {
-        const useMerge = confirm('Click OK to MERGE with existing progress.\nClick Cancel to choose Replace or abort.');
-        let mode = 'merge';
-        if (!useMerge) {
-          if (!confirm('Click OK to REPLACE all existing progress with this backup, or Cancel to abort.')) return;
-          mode = 'replace';
-        }
-        const updated = validateAndImportProgress(reader.result, progress, mode);
-        Object.assign(progress, updated);
-        toast(`Progress imported (${mode} mode).`);
-        refresh();
-      } catch (err) {
-        toast(`Import failed: ${err.message}`);
-      } finally {
-        ev.target.value = '';
-      }
-    };
-    reader.readAsText(file);
-  };
-
-  container.querySelector('#btn-reset-progress').onclick = () => {
-    if (!confirm('Reset all SRS progress, streak, and notes? Custom words will also be cleared unless you exported a backup.')) return;
-    const fresh = defaultProgress();
-    fresh.settings.theme = progress.settings.theme;
-    fresh.settings.showBurmese = progress.settings.showBurmese;
-    fresh.settings.aiConfig = progress.settings.aiConfig;
-    Object.assign(progress, fresh);
-    saveProgress(progress);
-    toast('Progress reset.');
-    refresh();
-  };
 }
