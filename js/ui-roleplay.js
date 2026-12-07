@@ -1,11 +1,14 @@
-import { esc, saveProgress } from './store.js';
-import { speakGerman } from './speech.js';
+import { esc, saveProgress, recordActivity } from './store.js';
+import { speakGerman, stopSpeaking } from './speech.js';
+import { shuffle } from './text.js';
 
 const rpState = {
   tab: 'local',
   selectedId: null,
   nodeId: null,
   history: [],
+  order: [],
+  recorded: false,
   aiMessages: [],
   aiBusy: false,
   aiScenario: 'You are Dr. Klein, a busy surgical ward physician in Germany. The learner is a surgical nurse reporting a fictional patient with rising post-op pain and mild fever. Stay in character in natural German (2-3 sentences), then add a short [Feedback] section in English focusing ONLY on errors affecting meaning, clarity, or clinical professionalism (ignore minor slips).'
@@ -15,6 +18,20 @@ function startLocalScenario(rp) {
   rpState.selectedId = rp.id;
   rpState.nodeId = rp.start;
   rpState.history = [];
+  rpState.recorded = false;
+  setOrder(rp);
+}
+
+// Answer options are shuffled per step, so the best answer is not always in the same place.
+function setOrder(rp) {
+  const node = rp.nodes[rpState.nodeId];
+  rpState.order = node && node.choices ? shuffle(node.choices.map((_, i) => i)) : [];
+}
+
+function summarize(history) {
+  const n = { strong: 0, okay: 0, weak: 0 };
+  history.forEach(h => { n[h.quality] = (n[h.quality] || 0) + 1; });
+  return n;
 }
 
 async function callByokAI(ai, systemPrompt, messages) {
@@ -56,6 +73,7 @@ async function callByokAI(ai, systemPrompt, messages) {
 
 export function renderRoleplay(container, ctx) {
   const { roleplays, progress, toast } = ctx;
+  stopSpeaking();
   const activeRp = roleplays.find(r => r.id === rpState.selectedId) || roleplays[0];
   if (!rpState.selectedId && activeRp) startLocalScenario(activeRp);
 
@@ -86,7 +104,7 @@ export function renderRoleplay(container, ctx) {
     body.innerHTML = `
       <div class="filters-bar">
         <select id="rp-sel" class="grow">
-          ${roleplays.map(r => `<option value="${esc(r.id)}" ${r.id===activeRp.id?'selected':''}>[${r.cefr}] ${esc(r.title)}</option>`).join('')}
+          ${roleplays.map(r => `<option value="${esc(r.id)}" ${r.id===activeRp.id?'selected':''}>[${r.cefr}] ${esc(r.title)}${progress.roleplay[r.id] ? ` (done ${progress.roleplay[r.id].count}×)` : ''}</option>`).join('')}
         </select>
         <button class="btn btn-sm" id="rp-restart">Restart Scenario</button>
       </div>
@@ -123,13 +141,17 @@ export function renderRoleplay(container, ctx) {
           <div class="small muted">${esc(node.partner_en)}</div>
         </div>
 
-        ${node.end ? `
-          <div class="callout ok"><strong>Scenario Debrief:</strong> ${esc(node.debrief)}</div>
-          <button class="btn btn-primary" id="rp-again">Practice Again</button>
-        ` : `
+        ${node.end ? (() => {
+          const sm = summarize(rpState.history);
+          return `
+          <div class="callout ok"><strong>Scenario debrief:</strong> ${esc(node.debrief)}</div>
+          <div class="callout"><strong>Your answers:</strong> ${sm.strong} strong · ${sm.okay} okay · ${sm.weak} to improve.
+            ${sm.weak ? 'Try again and compare how the strong answers are built.' : 'Nicely done.'}</div>
+          <button class="btn btn-primary" id="rp-again">Practice again</button>`;
+        })() : `
           <h4 style="margin:0.9rem 0 0.45rem;font-size:0.9rem;">Choose your response:</h4>
-          ${node.choices.map((c, i) => `
-            <button class="choice-btn rp-choice" data-cidx="${i}">${esc(c.de)}</button>
+          ${rpState.order.map(i => `
+            <button class="choice-btn rp-choice" data-cidx="${i}">${esc(node.choices[i].de)}</button>
           `).join('')}
         `}
       </div>
@@ -154,6 +176,16 @@ export function renderRoleplay(container, ctx) {
           feedback: ch.feedback
         });
         rpState.nodeId = ch.next;
+        const nextNode = activeRp.nodes[ch.next];
+        if (!nextNode) { toast('This scenario has a broken link. Please report it.'); rpState.nodeId = activeRp.start; rpState.history = []; }
+        setOrder(activeRp);
+        if (nextNode && nextNode.end && !rpState.recorded) {
+          rpState.recorded = true;
+          const sm = summarize(rpState.history);
+          const rec = progress.roleplay[activeRp.id] || { count: 0, best: 0 };
+          progress.roleplay[activeRp.id] = { count: rec.count + 1, last: Date.now(), best: Math.max(rec.best || 0, sm.strong), total: rpState.history.length };
+          recordActivity(progress, 1);
+        }
         renderRoleplay(container, ctx);
       };
     });
@@ -162,7 +194,7 @@ export function renderRoleplay(container, ctx) {
     const isGemini = ai.provider === 'gemini';
     body.innerHTML = `
       <div class="callout warn">
-        <strong>Optional Online Feature (BYOK):</strong> Requires an active internet connection and your own API key.
+        <strong>Optional online feature (bring your own key):</strong> The AI can make mistakes, also in its German and its feedback. Use fictional patients only and never type real patient data.<br /> Requires an active internet connection and your own API key.
         Your key is stored <strong>only in your browser's localStorage</strong>, never hard-coded, and automatically stripped from exported progress backups.
       </div>
       <div class="card">
@@ -208,7 +240,7 @@ export function renderRoleplay(container, ctx) {
 
         <div id="ai-chat-log">
           ${rpState.aiMessages.length === 0
-            ? `<p class="small muted">Type a German opening line below (e.g., "Guten Tag Herr Doktor, ich rufe von Station 4B an…") to begin.</p>`
+            ? `<p class="small muted">Type a German opening line below (e.g., "Guten Tag Dr. Klein, ich rufe von Station 4B an …") to begin.</p>`
             : rpState.aiMessages.map(m => `
                 <div class="dlg-line ${m.role==='user'?'learner':''}">
                   <div class="dlg-speaker">${m.role==='user'?'You':'Roleplay Partner + Feedback'}</div>

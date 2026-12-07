@@ -1,0 +1,560 @@
+[
+  {
+    "id": "ev-021",
+    "type": "verb",
+    "de": "verschieben",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Appointments & Offices",
+    "meaning_en": "to postpone / move (an appointment)",
+    "meaning_my": "ရွှေ့ဆိုင်းသည်၊ ရက်ရွှေ့သည်",
+    "example_de": "Könnte ich den Termin auf Donnerstag verschieben?",
+    "example_en": "Could I move the appointment to Thursday?",
+    "example_my": "ရက်ချိန်းကို ကြာသပတေးနေ့ကို ရွှေ့လို့ရမလား။",
+    "collocations": [
+      {
+        "phrase": "einen Termin verschieben",
+        "note": ""
+      },
+      {
+        "phrase": "etwas auf nächste Woche verschieben",
+        "note": ""
+      },
+      {
+        "phrase": "die Besprechung verschieben",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'auf' + Akk gives the new date; 'um' + Akk gives the shift ('um eine Stunde verschieben').",
+    "common_mistake": "Not 'bis Donnerstag verschieben' – use 'auf Donnerstag'.",
+    "praeteritum": "verschob",
+    "partizip2": "verschoben",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) auf + Akk",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-022",
+    "type": "noun",
+    "de": "Nebenkosten",
+    "article": "die",
+    "plural": "(nur Plural)",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Housing & Landlord",
+    "meaning_en": "running costs on top of the basic rent (building services such as water, waste, stairwell lighting)",
+    "meaning_my": "အိမ်ငှားခအပြင် ထပ်ပေးရသော အဆောက်အအုံ အသုံးစရိတ်များ",
+    "example_de": "Sind die Nebenkosten in der Miete enthalten?",
+    "example_en": "Are the running costs included in the rent?",
+    "example_my": "အိမ်ငှားခထဲမှာ Nebenkosten ပါပြီးသားလား။",
+    "collocations": [
+      {
+        "phrase": "die Nebenkosten abrechnen",
+        "note": ""
+      },
+      {
+        "phrase": "Nebenkosten nachzahlen",
+        "note": ""
+      },
+      {
+        "phrase": "Miete plus Nebenkosten",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Kaltmiete' = rent without Nebenkosten, 'Warmmiete' = rent including them (usually without electricity). What exactly is included depends on the contract.",
+    "common_mistake": "Used almost only in the plural.",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-023",
+    "type": "noun",
+    "de": "Kaution",
+    "article": "die",
+    "plural": "die Kautionen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Housing & Landlord",
+    "meaning_en": "deposit (rental security deposit)",
+    "meaning_my": "အိမ်ငှားစရန်ငွေ (အာမခံအပ်ငွေ)",
+    "example_de": "Die Kaution beträgt drei Monatsmieten.",
+    "example_en": "The deposit is three months' rent.",
+    "example_my": "စရန်ငွေက အိမ်လခ သုံးလစာ ဖြစ်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Kaution zahlen",
+        "note": ""
+      },
+      {
+        "phrase": "die Kaution zurückbekommen",
+        "note": ""
+      },
+      {
+        "phrase": "eine Kaution hinterlegen",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also used for bail in criminal law – the context makes the meaning clear.",
+    "common_mistake": "",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-024",
+    "type": "phrase",
+    "de": "Könnten Sie mir bitte weiterhelfen?",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Appointments & Offices",
+    "meaning_en": "Could you help me with this, please? (formal, when you are stuck)",
+    "meaning_my": "ကျေးဇူးပြုပြီး ကူညီပေးနိုင်မလား (ယဉ်ကျေးစွာ မေးရာတွင်)",
+    "example_de": "Entschuldigung, könnten Sie mir bitte weiterhelfen? Ich suche das Büro der Hausverwaltung.",
+    "example_en": "Excuse me, could you help me? I'm looking for the property management office.",
+    "example_my": "တောင်းပန်ပါတယ်၊ ကူညီပေးနိုင်မလား။ အိမ်ရာစီမံခန့်ခွဲရေးရုံးကို ရှာနေပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "jemandem weiterhelfen",
+        "note": ""
+      },
+      {
+        "phrase": "bei einem Problem weiterhelfen",
+        "note": ""
+      }
+    ],
+    "register": "formal",
+    "notes": "'weiterhelfen' implies the person is stuck at a point and needs the next step. 'Sie' form for strangers, offices, patients' relatives.",
+    "common_mistake": "",
+    "function": "ask a stranger or an office for help politely",
+    "alternatives": [
+      "Entschuldigung, können Sie mir kurz helfen?",
+      "Ich bräuchte kurz Ihre Hilfe.",
+      "Wissen Sie vielleicht, an wen ich mich wenden kann?"
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Guten Tag, könnten Sie mir bitte weiterhelfen?",
+        "en": "Hello, could you help me please?"
+      },
+      {
+        "s": "B",
+        "de": "Natürlich. Worum geht es denn?",
+        "en": "Of course. What is it about?"
+      },
+      {
+        "s": "A",
+        "de": "Ich brauche einen Termin für die Ummeldung.",
+        "en": "I need an appointment to register my change of address."
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-025",
+    "type": "adj",
+    "de": "verfügbar",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Appointments & Offices",
+    "meaning_en": "available (a thing, a time slot, a person's time)",
+    "meaning_my": "ရရှိနိုင်သော၊ အားလပ်သော",
+    "example_de": "Ist der Termin am Montag noch verfügbar?",
+    "example_en": "Is the Monday appointment still available?",
+    "example_my": "တနင်္လာနေ့ ရက်ချိန်း ကျန်သေးလား။",
+    "collocations": [
+      {
+        "phrase": "noch verfügbar sein",
+        "note": ""
+      },
+      {
+        "phrase": "nicht verfügbar sein",
+        "note": ""
+      },
+      {
+        "phrase": "jederzeit verfügbar",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "For a person's availability you can also say 'Ich bin erreichbar' (reachable) or 'Ich habe Zeit'.",
+    "common_mistake": "Not usually compared (no 'verfügbarer' in normal use).",
+    "comparative": null,
+    "superlative": null,
+    "opposite": "nicht verfügbar",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-026",
+    "type": "verb",
+    "de": "sich entscheiden",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Plans & Opinions",
+    "meaning_en": "to decide (for / against something)",
+    "meaning_my": "ဆုံးဖြတ်သည်၊ ရွေးချယ်ဆုံးဖြတ်သည်",
+    "example_de": "Ich habe mich für den Frühdienst entschieden.",
+    "example_en": "I have decided on the early shift.",
+    "example_my": "ကျွန်မ မနက်ပိုင်း အလုပ်ချိန်ကို ရွေးချယ် ဆုံးဖြတ်လိုက်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "sich für etwas entscheiden",
+        "note": ""
+      },
+      {
+        "phrase": "sich gegen etwas entscheiden",
+        "note": ""
+      },
+      {
+        "phrase": "sich schnell entscheiden",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'entscheiden' (non-reflexive) = to decide something as an authority ('Die Ärztin entscheidet.').",
+    "common_mistake": "Preposition is 'für' / 'gegen', not 'zu'.",
+    "praeteritum": "entschied sich",
+    "partizip2": "entschieden",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": true,
+    "valency": "für / gegen + Akk",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-027",
+    "type": "verb",
+    "de": "bedauern",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Problems & Complaints",
+    "meaning_en": "to regret, to be sorry (formal)",
+    "meaning_my": "စိတ်မကောင်းဖြစ်သည်၊ ဝမ်းနည်းသည် (တရားဝင်)",
+    "example_de": "Ich bedauere, dass es zu diesem Missverständnis gekommen ist.",
+    "example_en": "I regret that this misunderstanding came about.",
+    "example_my": "ဒီနားလည်မှုလွဲမှားမှု ဖြစ်ခဲ့ရတာကို စိတ်မကောင်းပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "etwas sehr bedauern",
+        "note": ""
+      },
+      {
+        "phrase": "bedauern, dass …",
+        "note": ""
+      },
+      {
+        "phrase": "zutiefst bedauern",
+        "note": ""
+      }
+    ],
+    "register": "formal",
+    "notes": "More formal than 'Es tut mir leid'. Typical in letters, official statements and formal talks with relatives.",
+    "common_mistake": "In everyday speech 'Es tut mir leid' sounds warmer; 'bedauern' can sound distant.",
+    "praeteritum": "bedauerte",
+    "partizip2": "bedauert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk)",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-028",
+    "type": "noun",
+    "de": "Versicherung",
+    "article": "die",
+    "plural": "die Versicherungen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Insurance",
+    "meaning_en": "insurance; insurance company",
+    "meaning_my": "အာမခံ၊ အာမခံကုမ္ပဏီ",
+    "example_de": "Meine Krankenversicherung übernimmt die Kosten nicht vollständig.",
+    "example_en": "My health insurance does not cover the costs completely.",
+    "example_my": "ကျွန်မရဲ့ ကျန်းမာရေးအာမခံက ကုန်ကျစရိတ်ကို အပြည့်အဝ မပေးပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "eine Versicherung abschließen",
+        "note": ""
+      },
+      {
+        "phrase": "bei einer Versicherung versichert sein",
+        "note": ""
+      },
+      {
+        "phrase": "die Versicherung meldet sich",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Krankenversicherung' = health insurance, 'Haftpflichtversicherung' = liability insurance. 'die Kosten übernehmen' = to cover the costs.",
+    "common_mistake": "",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-029",
+    "type": "verb",
+    "de": "überweisen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Insurance",
+    "meaning_en": "to transfer (money); to refer (a patient)",
+    "meaning_my": "ငွေလွှဲသည်၊ (လူနာကို) လွှဲပို့သည်",
+    "example_de": "Ich habe die Miete gestern überwiesen.",
+    "example_en": "I transferred the rent yesterday.",
+    "example_my": "မနေ့က အိမ်လခကို ငွေလွှဲလိုက်ပါပြီ။",
+    "collocations": [
+      {
+        "phrase": "Geld überweisen",
+        "note": ""
+      },
+      {
+        "phrase": "die Miete überweisen",
+        "note": ""
+      },
+      {
+        "phrase": "auf ein Konto überweisen",
+        "note": ""
+      },
+      {
+        "phrase": "an einen Facharzt überweisen",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Same verb in medicine: a GP refers a patient to a specialist ('an einen Facharzt überweisen'). Inseparable: Partizip II has no ge-.",
+    "common_mistake": "Participle is 'überwiesen', not 'geüberwiesen'.",
+    "praeteritum": "überwies",
+    "partizip2": "überwiesen",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) auf / an + Akk",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-030",
+    "type": "phrase",
+    "de": "Ich habe den Eindruck, dass …",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Feelings & Opinions",
+    "meaning_en": "I have the impression that … (a careful way to state an opinion)",
+    "meaning_my": "ကျွန်မမှာ … ဆိုတဲ့ အထင်/ခံစားချက် ရှိပါတယ် (သတိထား၍ ထင်မြင်ချက်ပေးခြင်း)",
+    "example_de": "Ich habe den Eindruck, dass wir uns nicht richtig verstanden haben.",
+    "example_en": "I have the impression that we have not understood each other properly.",
+    "example_my": "ကျွန်မတို့ တစ်ယောက်ကိုတစ်ယောက် မှန်မှန်ကန်ကန် နားမလည်ခဲ့ဘူးလို့ ထင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "den Eindruck haben, dass …",
+        "note": ""
+      },
+      {
+        "phrase": "einen guten Eindruck machen",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "After 'dass' the verb goes to the end. Softer than a direct statement – useful when you give feedback or disagree.",
+    "common_mistake": "Not 'Ich habe Eindruck' – the article is needed: 'den Eindruck'.",
+    "function": "state a careful impression or observation",
+    "alternatives": [
+      "Mir kommt es so vor, als ob …",
+      "Ich werde das Gefühl nicht los, dass …",
+      "Es scheint mir, dass …"
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Ich habe den Eindruck, dass die Aufgaben nicht fair verteilt sind.",
+        "en": "I have the impression that the tasks are not distributed fairly."
+      },
+      {
+        "s": "B",
+        "de": "Woran machst du das fest?",
+        "en": "What makes you say that?"
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-031",
+    "type": "phrase",
+    "de": "Das hängt davon ab, ob …",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Feelings & Opinions",
+    "meaning_en": "That depends on whether …",
+    "meaning_my": "ဒါဟာ … ဟုတ်မဟုတ်ပေါ် မူတည်ပါတယ်",
+    "example_de": "Das hängt davon ab, ob wir noch einen Termin bekommen.",
+    "example_en": "That depends on whether we still get an appointment.",
+    "example_my": "ဒါဟာ ကျွန်မတို့ ရက်ချိန်း ထပ်ရနိုင်မရနိုင်ပေါ် မူတည်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "abhängen von + Dat",
+        "note": ""
+      },
+      {
+        "phrase": "davon abhängen, ob / wie / wann …",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Use 'ob' for yes/no conditions and 'wie / wann / wo' for open conditions. Spoken alternative: 'Das kommt darauf an, ob …'.",
+    "common_mistake": "'abhängen' is separable: in a main clause 'ab' goes to the end ('Es hängt davon ab, …'). Do not say 'Das hängt von ob …' – you need 'davon'.",
+    "function": "explain that the answer depends on a condition",
+    "alternatives": [
+      "Das kommt darauf an, ob …",
+      "Das ist davon abhängig, ob …",
+      "Kommt drauf an."
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Schaffst du es bis neun?",
+        "en": "Will you make it by nine?"
+      },
+      {
+        "s": "B",
+        "de": "Das hängt davon ab, ob der Bus pünktlich kommt.",
+        "en": "That depends on whether the bus is on time."
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-032",
+    "type": "phrase",
+    "de": "Wie wäre es, wenn wir …?",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Plans & Opinions",
+    "meaning_en": "How about if we …? (making a suggestion)",
+    "meaning_my": "ကျွန်မတို့ … လုပ်ရင် ဘယ်လိုလဲ (အကြံပြုခြင်း)",
+    "example_de": "Wie wäre es, wenn wir uns am Samstag um zehn treffen?",
+    "example_en": "How about we meet on Saturday at ten?",
+    "example_my": "စနေနေ့ ၁၀ နာရီမှာ တွေ့ရင် ဘယ်လိုလဲ။",
+    "collocations": [
+      {
+        "phrase": "Wie wäre es mit + Dat …?",
+        "note": ""
+      },
+      {
+        "phrase": "Wie wäre es, wenn …?",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "Konjunktiv II makes the suggestion soft. 'Wie wäre es mit Donnerstag?' is the short version.",
+    "common_mistake": "Do not say 'Wie ist es, wenn …' for suggestions.",
+    "function": "suggest something to another person",
+    "alternatives": [
+      "Wollen wir vielleicht …?",
+      "Ich würde vorschlagen, dass wir …",
+      "Was hältst du davon, wenn wir …?"
+    ],
+    "mini_dialogue": [
+      {
+        "s": "A",
+        "de": "Wie wäre es, wenn wir die Schichten tauschen?",
+        "en": "How about we swap shifts?"
+      },
+      {
+        "s": "B",
+        "de": "Gute Idee, das klappt bei mir.",
+        "en": "Good idea, that works for me."
+      }
+    ],
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-033",
+    "type": "verb",
+    "de": "sich verspäten",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Transport",
+    "meaning_en": "to be late, to run late",
+    "meaning_my": "နောက်ကျသည်",
+    "example_de": "Ich verspäte mich leider um etwa zehn Minuten.",
+    "example_en": "Unfortunately I'll be about ten minutes late.",
+    "example_my": "စိတ်မကောင်းပါဘူး၊ ဆယ်မိနစ်လောက် နောက်ကျပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "sich um zehn Minuten verspäten",
+        "note": ""
+      },
+      {
+        "phrase": "der Zug hat Verspätung",
+        "note": ""
+      },
+      {
+        "phrase": "sich verspäten, weil …",
+        "note": ""
+      }
+    ],
+    "register": "neutral",
+    "notes": "For trains and buses: 'Der Zug hat Verspätung' / 'verspätet sich'. 'zu spät kommen' is the plain everyday alternative.",
+    "common_mistake": "'sich verspäten' is reflexive – do not drop 'sich'.",
+    "praeteritum": "verspätete sich",
+    "partizip2": "verspätet",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": true,
+    "valency": "um + Akk (duration)",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  },
+  {
+    "id": "ev-034",
+    "type": "verb",
+    "de": "klappen",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Plans & Opinions",
+    "meaning_en": "to work out, to go well (colloquial)",
+    "meaning_my": "အဆင်ပြေသည်၊ အောင်မြင်သည် (ပြောစကား)",
+    "example_de": "Das klappt bei mir leider nicht.",
+    "example_en": "Unfortunately that doesn't work for me.",
+    "example_my": "စိတ်မကောင်းပါဘူး၊ ကျွန်မအတွက် အဆင်မပြေပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "Das klappt (gut).",
+        "note": ""
+      },
+      {
+        "phrase": "Hat es geklappt?",
+        "note": ""
+      },
+      {
+        "phrase": "Es klappt nicht.",
+        "note": ""
+      }
+    ],
+    "register": "informal",
+    "notes": "Very common in spoken German among colleagues. In formal writing use 'Das ist mir leider nicht möglich'.",
+    "common_mistake": "The subject is impersonal 'es' / 'das' – the person goes into 'bei mir', not the subject.",
+    "praeteritum": "klappte",
+    "partizip2": "geklappt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "intransitive (bei + Dat for the person)",
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+  }
+]

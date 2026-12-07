@@ -1,9 +1,12 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "vocab_files": [
     "./data/vocab/everyday.json",
+    "./data/vocab/everyday-2.json",
     "./data/vocab/work.json",
-    "./data/vocab/medical.json"
+    "./data/vocab/work-2.json",
+    "./data/vocab/medical.json",
+    "./data/vocab/medical-2.json"
   ],
   "dialogues_files": [
     "./data/dialogues.json"

@@ -58,3 +58,17 @@ export function startGermanDictation({ onResult, onEnd, onError }) {
   rec.start();
   return rec;
 }
+
+export function speechSynthesisAvailable() {
+  return typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+}
+
+export function hasGermanVoice() {
+  if (!speechSynthesisAvailable()) return false;
+  refreshDeVoice();
+  return !!cachedDeVoice;
+}
+
+export function stopSpeaking() {
+  if (speechSynthesisAvailable()) window.speechSynthesis.cancel();
+}

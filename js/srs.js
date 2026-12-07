@@ -1,4 +1,4 @@
-// SM-2-inspired SRS with strict PRODUCTION mastery rule:
+// SM-2-inspired spaced repetition with a strict PRODUCTION mastery rule. Pure logic, no DOM (unit-tested in Node).
 // States: 'new' | 'learning' | 'due' | 'weak' | 'mastered'
 // A word becomes 'mastered' ONLY after >= 3 successful PRODUCTION reviews across separate spaced days (interval >= 7 days).
 // Recognition-only reviews can move 'new' -> 'learning', never to 'mastered'.
@@ -122,23 +122,64 @@ export function summarizeVocabStates(vocabList, prog) {
   return { counts, weakItems, dueItems };
 }
 
-export function normalizeGerman(str) {
-  return String(str || '')
-    .trim()
-    .toLowerCase()
-    .replace(/[.,!?;:„“"'()–—…]/g, '')
-    .replace(/\s+/g, ' ');
+// ---------------------------------------------------------------------------------------------
+// Exercise types. Only exercises where the learner has to PRODUCE the German form count towards
+// mastery. Recognition (flip card, multiple choice, re-ordering ready-made chunks) never does.
+export const PRODUCTION_MODES = new Set(['recall', 'cloze', 'dictation', 'speak']);
+export function isProductionMode(mode) { return PRODUCTION_MODES.has(mode); }
+
+const LADDER_WORD = ['recall', 'cloze', 'dictation', 'recall', 'cloze'];
+const LADDER_PHRASE = ['speak', 'cloze', 'dictation', 'speak', 'cloze'];
+
+/** Exercise chosen automatically ("Mixed" mode): new words are introduced by a flip card, then production only. */
+export function pickMixedMode(rec, item, { tts = true } = {}) {
+  if (!rec || (rec.reps === 0 && rec.lapses === 0)) return 'flashcard';
+  const ladder = item.type === 'phrase' ? LADDER_PHRASE : LADDER_WORD;
+  const mode = ladder[(rec.reps + rec.lapses) % ladder.length];
+  if (mode === 'dictation' && !tts) return 'cloze';
+  return mode;
 }
 
-export function checkGermanAnswer(userInput, targetDe, article = '') {
-  const u = normalizeGerman(userInput);
-  const t = normalizeGerman(targetDe);
-  const withArt = article ? normalizeGerman(`${article} ${targetDe}`) : '';
-  if (!u) return { match: 'empty' };
-  if (u === t || (withArt && u === withArt)) return { match: 'exact' };
-  const fold = s => s.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
-  if (fold(u) === fold(t) || (withArt && fold(u) === fold(withArt))) {
-    return { match: 'close', note: 'Matches meaning — watch umlauts (ä/ö/ü) or ß spelling.' };
+/** Which rating buttons make sense after an auto-graded answer. First entry is the suggested one. */
+export function ratingChoices(result) {
+  if (result === 'exact') return [['good', 'Good'], ['easy', 'Easy'], ['hard', 'Hard']];
+  if (result === 'near') return [['hard', 'Hard'], ['good', 'Good (typo only)'], ['again', 'Again']];
+  if (result === 'wrong') return [['again', 'Again'], ['hard', 'Hard (typo only)']];
+  return [['again', 'Again'], ['hard', 'Hard'], ['good', 'Good'], ['easy', 'Easy']]; // self-rated
+}
+
+/**
+ * Build a session queue (array of entry ids).
+ * scope: 'daily' (due + weak, then new up to the daily limit) | 'weak' | 'new' | 'extra' (5 more new words)
+ *        | 'all' | 'everyday' | 'work' | 'medical' (random practice from that pool)
+ */
+export function buildSession({ vocab, progress, scope = 'daily', now = Date.now(), newLimit = 8, newDoneToday = 0, size = 20, rand = Math.random }) {
+  const status = (v) => computeCardStatus(progress, v.id, now);
+  const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  const isNew = (v) => status(v) === 'new';
+  // New words are introduced in 'study order' (most useful first); entries without one keep their file order.
+  const byOrder = (list) => list.map((v, i) => [v, i]).sort((a, b) => ((a[0].study_order ?? 99999) - (b[0].study_order ?? 99999)) || (a[1] - b[1])).map((x) => x[0]);
+  const dueFirst = (list) => list.slice().sort((a, b) => ((progress.srs[a.id]?.dueAt) || 0) - ((progress.srs[b.id]?.dueAt) || 0));
+
+  if (scope === 'daily') {
+    const due = dueFirst(vocab.filter((v) => { const s = status(v); return s === 'due' || s === 'weak'; }));
+    const room = Math.max(0, size - due.length);
+    const fresh = byOrder(vocab.filter(isNew)).slice(0, Math.min(Math.max(0, newLimit - newDoneToday), room));
+    return [...due.slice(0, size), ...fresh].map((v) => v.id);
   }
-  return { match: 'diff' };
+  if (scope === 'weak') return shuffle(vocab.filter((v) => status(v) === 'weak')).map((v) => v.id);
+  if (scope === 'new') return byOrder(vocab.filter(isNew)).slice(0, Math.max(0, newLimit - newDoneToday)).map((v) => v.id);
+  if (scope === 'extra') return byOrder(vocab.filter(isNew)).slice(0, 5).map((v) => v.id);
+  const pool = ['everyday', 'work', 'medical'].includes(scope) ? vocab.filter((v) => v.domain === scope) : vocab;
+  return shuffle(pool).slice(0, size).map((v) => v.id);
+}
+
+/** Numbers behind the dashboard buttons. */
+export function dailyCounts({ vocab, progress, now = Date.now(), newLimit = 8, newDoneToday = 0 }) {
+  let due = 0, weak = 0, fresh = 0;
+  for (const v of vocab) {
+    const s = computeCardStatus(progress, v.id, now);
+    if (s === 'due') due++; else if (s === 'weak') weak++; else if (s === 'new') fresh++;
+  }
+  return { due, weak, newAvailable: Math.min(fresh, Math.max(0, newLimit - newDoneToday)), fresh };
 }

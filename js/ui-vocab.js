@@ -2,10 +2,10 @@ import { esc, saveProgress } from './store.js';
 import { computeCardStatus } from './srs.js';
 import { speakGerman } from './speech.js';
 
-const filters = { q: '', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all' };
+const filters = { q: '', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all', tier: 'all', sort: 'default' };
 
 function getFilteredVocab(allVocab, progress) {
-  return allVocab.filter(v => {
+  const out = allVocab.filter(v => {
     const st = computeCardStatus(progress, v.id);
     if (filters.cefr !== 'all' && v.cefr !== filters.cefr) return false;
     if (filters.domain !== 'all' && v.domain !== filters.domain) return false;
@@ -14,7 +14,7 @@ function getFilteredVocab(allVocab, progress) {
     if (filters.status === 'fav' && !progress.favorites.includes(v.id)) return false;
     if (filters.status === 'weak' && st !== 'weak') return false;
     if (filters.status === 'mastered' && st !== 'mastered') return false;
-    if (filters.status === 'unreviewed' && v.reviewed !== false) return false;
+    if (filters.status === 'doubt' && !(v.check && !progress.reviewedLocal[v.id])) return false;
     if (filters.status === 'custom' && !String(v.id).startsWith('custom-')) return false;
     if (filters.q) {
       const hay = [
@@ -23,8 +23,12 @@ function getFilteredVocab(allVocab, progress) {
       ].join(' ').toLowerCase();
       if (!hay.includes(filters.q.toLowerCase())) return false;
     }
+    if (filters.tier !== 'all' && (v.tier || 'common') !== filters.tier) return false;
     return true;
   });
+  if (filters.sort === 'freq') out.sort((a, b) => (a.study_order ?? 99999) - (b.study_order ?? 99999));
+  else if (filters.sort === 'az') out.sort((a, b) => String(a.de).localeCompare(String(b.de), 'de'));
+  return out;
 }
 
 function renderVocabCards(container, ctx) {
@@ -61,7 +65,7 @@ function renderVocabCards(container, ctx) {
               <span class="badge">${esc(v.domain)}</span>
               <span class="badge">${esc(v.register)}</span>
               <span class="badge ${st==='mastered'?'badge-ok':st==='weak'?'badge-danger':''}">${esc(st)}</span>
-              ${v.reviewed === false ? '<span class="badge badge-warn">check</span>' : ''}
+              ${v.check && !progress.reviewedLocal[v.id] ? '<span class="badge badge-warn" title="A specific doubt is noted on this entry">check</span>' : ''}
             </div>
           </article>
         `;
@@ -134,8 +138,19 @@ export function renderVocab(container, ctx) {
         <option value="fav" ${filters.status==='fav'?'selected':''}>Favourites</option>
         <option value="weak" ${filters.status==='weak'?'selected':''}>Weak</option>
         <option value="mastered" ${filters.status==='mastered'?'selected':''}>Mastered</option>
-        <option value="unreviewed" ${filters.status==='unreviewed'?'selected':''}>Needs Review (reviewed:false)</option>
+        <option value="doubt" ${filters.status==='doubt'?'selected':''}>With a noted doubt (check)</option>
         <option value="custom" ${filters.status==='custom'?'selected':''}>My Custom Entries</option>
+      </select>
+      <select id="f-tier" aria-label="Usefulness">
+        <option value="all">All usefulness</option>
+        <option value="core" ${filters.tier==='core'?'selected':''}>Core (needed often)</option>
+        <option value="common" ${filters.tier==='common'?'selected':''}>Common</option>
+        <option value="specialist" ${filters.tier==='specialist'?'selected':''}>Specialist</option>
+      </select>
+      <select id="f-sort" aria-label="Sort">
+        <option value="default" ${filters.sort==='default'?'selected':''}>Sort: topic order</option>
+        <option value="freq" ${filters.sort==='freq'?'selected':''}>Sort: most useful first</option>
+        <option value="az" ${filters.sort==='az'?'selected':''}>Sort: A–Z</option>
       </select>
     </div>
 
@@ -145,10 +160,13 @@ export function renderVocab(container, ctx) {
   // Update only the cards grid so search input keeps focus on every keystroke!
   const bind = (sel, key) => {
     const el = container.querySelector(sel);
-    el.oninput = el.onchange = () => {
+    // Text input: react to typing only. A 'change' event on blur would re-render the list between
+    // mousedown and mouseup and swallow the first tap on a card.
+    const handler = () => {
       filters[key] = el.value;
       renderVocabCards(container, ctx);
     };
+    if (el.tagName === 'INPUT') el.oninput = handler; else el.onchange = handler;
   };
   bind('#f-q', 'q');
   bind('#f-domain', 'domain');
@@ -156,6 +174,8 @@ export function renderVocab(container, ctx) {
   bind('#f-topic', 'topic');
   bind('#f-register', 'register');
   bind('#f-status', 'status');
+  bind('#f-tier', 'tier');
+  bind('#f-sort', 'sort');
 
   container.querySelector('#btn-add-custom').onclick = openAddCustomModal;
   renderVocabCards(container, ctx);
@@ -237,14 +257,28 @@ export function buildVocabDetailModal(item, ctx) {
       `).join('')}
     ` : ''}
 
+    ${(item.more_examples || []).length ? `
+      <h4 style="margin:0.8rem 0 0.35rem;font-size:0.92rem;">More examples</h4>
+      ${item.more_examples.map(x => `
+        <div class="dlg-line">
+          <div style="display:flex;justify-content:space-between;gap:0.5rem;"><div>${esc(x.de)}</div>
+          <button class="btn btn-sm btn-ghost det-col-speak" data-text="${esc(x.de)}" title="Pronounce German">🔊</button></div>
+          <div class="small muted">${esc(x.en || '')}</div>
+          ${x.my ? `<div class="small muted my-text">${esc(x.my)}</div>` : ''}
+        </div>`).join('')}` : ''}
+
+    ${item.freq_rank ? `<p class="small muted" style="margin:0.5rem 0 0;">Frequency: rank ≈ ${esc(item.freq_rank)} in a German film-subtitle word list (spoken language). Rank 1 is the most frequent word. Forms of one word are counted separately, so the true rank is a bit better.</p>` : ''}
     ${item.notes ? `<div class="callout"><strong>Usage note:</strong> ${esc(item.notes)}</div>` : ''}
     ${item.common_mistake ? `<div class="callout warn"><strong>Common mistake:</strong> ${esc(item.common_mistake)}</div>` : ''}
 
+    ${item.check && !progress.reviewedLocal[item.id] ? `
+      <div class="callout warn"><strong>Noted doubt:</strong> ${esc(item.check)}</div>` : ''}
     ${item.reviewed === false ? `
-      <div class="callout warn">
-        <strong>Verification needed (reviewed: false):</strong> ${esc(item.source_note)}
-      </div>
-    ` : `<p class="small muted">ID: ${esc(item.id)} · ${esc(item.source_note || '')}</p>`}
+      <p class="small muted" style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+        <span>${progress.reviewedLocal[item.id] ? 'Marked by you as checked.' : esc(item.source_note || 'Not yet checked by a native speaker or dictionary.')}</span>
+        <button class="btn btn-sm btn-ghost" id="det-checked">${progress.reviewedLocal[item.id] ? 'Undo “checked”' : 'Mark as checked by me'}</button>
+      </p>` : `<p class="small muted">${esc(item.source_note || '')}</p>`}
+    <p class="small muted" style="margin:0;">ID: ${esc(item.id)}</p>
 
     <div class="form-row" style="margin-top:0.8rem;">
       <label for="det-note">Personal Note (saved automatically to your browser)</label>
@@ -283,8 +317,8 @@ export function buildVocabDetailModal(item, ctx) {
 
   const delBtn = wrap.querySelector('#det-delete');
   if (delBtn) {
-    delBtn.onclick = () => {
-      if (!confirm(`Delete custom entry "${headDe}"?`)) return;
+    delBtn.onclick = async () => {
+      if (!(await ctx.confirmDialog('Delete this entry?', `“${esc(headDe)}” and its progress will be removed.`, 'Delete', true))) return;
       progress.customVocab = (progress.customVocab || []).filter(x => x.id !== item.id);
       delete progress.srs[item.id];
       delete progress.notes[item.id];
@@ -296,9 +330,18 @@ export function buildVocabDetailModal(item, ctx) {
     };
   }
 
+  const chk = wrap.querySelector('#det-checked');
+  if (chk) chk.onclick = () => {
+    if (progress.reviewedLocal[item.id]) delete progress.reviewedLocal[item.id]; else progress.reviewedLocal[item.id] = true;
+    saveProgress(progress);
+    closeModal();
+    ctx.openVocabDetail(item.id);
+    refresh();
+  };
+
   wrap.querySelector('#det-practice').onclick = () => {
     closeModal();
-    navigate('train', { singleId: item.id, mode: 'recall' });
+    navigate('train', { singleId: item.id, mode: 'mixed' });
   };
 
   return wrap;
@@ -389,7 +432,7 @@ export function buildAddCustomModal(ctx) {
       notes: String(fd.get('notes') || '').trim(),
       common_mistake: '',
       reviewed: true,
-      source_note: 'User custom entry'
+      source_note: 'Your own entry'
     };
     if (type === 'noun') { entry.article = artParts[0] || ''; entry.plural = artParts[1] || ''; }
     if (type === 'verb') { entry.praeteritum = ''; entry.partizip2 = ''; entry.auxiliary = 'haben'; entry.separable = false; entry.reflexive = false; entry.valency = ''; }

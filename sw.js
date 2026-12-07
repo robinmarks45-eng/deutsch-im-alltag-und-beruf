@@ -1,4 +1,7 @@
-const CACHE_NAME = 'dab-cache-v2';
+// Service worker: network-first for everything on this origin, cache as the offline fallback.
+// With network-first there is no need to bump a version for every content change: online users
+// always get the newest files, offline users get the last copy they saw.
+const CACHE_NAME = 'dab-cache-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -10,6 +13,8 @@ const CORE_ASSETS = [
   './icons/icon-512.svg',
   './js/app.js',
   './js/store.js',
+  './js/text.js',
+  './js/cloze.js',
   './js/srs.js',
   './js/speech.js',
   './js/ui-dashboard.js',
@@ -18,14 +23,19 @@ const CORE_ASSETS = [
   './js/ui-dialogues.js',
   './js/ui-speaking.js',
   './js/ui-roleplay.js',
+  './js/ui-settings.js',
   './data/manifest.json',
   './data/vocab/everyday.json',
+  './data/vocab/everyday-2.json',
   './data/vocab/work.json',
+  './data/vocab/work-2.json',
   './data/vocab/medical.json',
+  './data/vocab/medical-2.json',
   './data/dialogues.json',
   './data/speaking.json',
   './data/roleplays.json'
 ];
+const NETWORK_TIMEOUT_MS = 4000;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -35,33 +45,39 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
-    ).then(() => self.clients.claim())
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
   );
 });
 
+function fetchWithTimeout(request) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('timeout')), NETWORK_TIMEOUT_MS);
+    fetch(request).then((res) => { clearTimeout(timer); resolve(res); }, (err) => { clearTimeout(timer); reject(err); });
+  });
+}
+
 self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
-  const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin) return;
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return; // AI requests etc. are never cached
 
-  // Network-first for JSON data so content updates load when online, falling back to cache offline
-  if (url.pathname.endsWith('.json')) {
-    event.respondWith(
-      fetch(event.request)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-          return res;
-        })
-        .catch(() => caches.match(event.request))
-    );
-    return;
-  }
-
-  // Cache-first for app shell assets
-  event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
-  );
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    try {
+      const res = await fetchWithTimeout(req);
+      if (res && res.ok) cache.put(req, res.clone());
+      return res;
+    } catch (err) {
+      const cached = await cache.match(req, { ignoreSearch: true });
+      if (cached) return cached;
+      if (req.mode === 'navigate') {
+        const shell = await cache.match('./index.html');
+        if (shell) return shell;
+      }
+      return new Response('Offline and not cached yet.', { status: 503, headers: { 'Content-Type': 'text/plain' } });
+    }
+  })());
 });

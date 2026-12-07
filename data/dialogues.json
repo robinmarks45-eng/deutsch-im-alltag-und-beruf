@@ -8,10 +8,9 @@
     "situation": "Post-op Day 1 after abdominal surgery. Fictional patient Herr Bergmann (Room 9) suddenly becomes pale and cold-sweaty, reports stronger abdominal pain, and his drain output increased. You call the ward doctor.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Der Zustand von Herrn … hat sich deutlich verschlechtert.",
-      "Mir ist aufgefallen, dass …",
-      "Die Fördermenge ist innerhalb einer Stunde angestiegen.",
-      "Könnten Sie bitte zeitnah vorbeikommen?"
+      "Ich rufe wegen Herrn … an — sein Zustand hat sich gerade deutlich verschlechtert.",
+      "Die Drainage fördert seit einer Stunde deutlich mehr …",
+      "Behalten Sie die Vitalzeichen bitte engmaschig im Blick."
     ],
     "lines": [
       {
@@ -22,7 +21,7 @@
       },
       {
         "speaker": "Pflegekraft",
-        "de": "Guten Tag Herr Doktor, hier ist die Station 4B. Ich rufe wegen Herrn Bergmann aus Zimmer 9 an — sein Zustand hat sich gerade deutlich verschlechtert.",
+        "de": "Guten Tag, Herr Dr. Hoffmann, hier ist die Station 4B. Ich rufe wegen Herrn Bergmann aus Zimmer 9 an — sein Zustand hat sich gerade deutlich verschlechtert.",
         "en": "Hello Doctor, this is Ward 4B. I'm calling about Mr. Bergmann in Room 9 — his condition has just deteriorated noticeably.",
         "my": "မင်္ဂလာပါဆရာ၊ အဆောင် 4B ကပါ။ အခန်း ၉ က မစ္စတာဘာ့ဂ်မန်းကိစ္စ ဖုန်းဆက်တာပါ — သူ့အခြေအနေ အခုလေးတင် သိသိသာသာ ပိုဆိုးလာလို့ပါ။"
       },
@@ -52,7 +51,7 @@
       }
     ],
     "formal_vs_informal": {
-      "formal": "Herr Doktor, ich möchte eine akute Zustandsveränderung bei Herrn Bergmann melden. Könnten Sie bitte zeitnah vorbeikommen?",
+      "formal": "Herr Dr. Hoffmann, ich möchte eine akute Zustandsveränderung bei Herrn Bergmann melden. Könnten Sie bitte zeitnah vorbeikommen?",
       "informal": "Hey Thomas, kannst du mal schnell auf 4B kommen? Herr Bergmann gefällt mir gerade gar nicht — Druck fällt ab, Drain fördert stark."
     },
     "alternatives": [
@@ -60,7 +59,7 @@
       "Ich habe den Eindruck, dass wir ihn zeitnah ärztlich anschauen lassen sollten."
     ],
     "common_mistakes": "Leading with vague panic ('Kommen Sie schnell, es ist schlimm!') without stating ward, patient name, and concrete observations (ISBAR structure).",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-002",
@@ -71,9 +70,9 @@
     "situation": "End of early shift. You hand over fictional patient Frau Sommer (Room 3, Day 2 after hip arthroplasty) to the incoming late-shift colleague.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Die Vitalzeichen waren heute stabil.",
-      "Die Wunde zeigte sich beim Verbandswechsel reizlos.",
-      "Für den Spätdienst steht noch … an."
+      "Vitalzeichen waren im Frühdienst durchgehend stabil.",
+      "Die Wunde war beim Verbandswechsel trocken und reizlos.",
+      "Bitte noch einmal die Wunde kontrollieren, …"
     ],
     "lines": [
       {
@@ -122,7 +121,7 @@
       "Offen für den Spätdienst ist noch die Abendkontrolle."
     ],
     "common_mistakes": "Narrating chronologically without prioritizing open tasks ('Was steht noch an?'). Note: 'Hüft-TEP' = Hüft-Totalendoprothese (standard German surgical abbreviation).",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-003",
@@ -133,9 +132,9 @@
     "situation": "Two colleagues called in sick for the afternoon shift, and four fresh post-op patients are expected from the recovery room. You speak calmly to the ward manager.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Ich möchte kurz ein wichtiges Anliegen ansprechen.",
-      "Bei der aktuellen Besetzung habe ich Bedenken bezüglich der Patientensicherheit.",
-      "Welche Aufgaben sollen wir heute priorisieren?"
+      "Ich muss kurz die Besetzung für heute Nachmittag ansprechen.",
+      "Ich habe ehrlich gesagt Bedenken, ob wir alle engmaschigen Kontrollen sicher gewährleisten können.",
+      "Könnten wir gemeinsam klären, welche nicht dringenden Aufgaben wir verschieben können?"
     ],
     "lines": [
       {
@@ -146,7 +145,7 @@
       },
       {
         "speaker": "Stationsleitung",
-        "de": "Ja, komm kurz rein. Was liegt an?",
+        "de": "Ja, kommen Sie kurz rein. Was liegt an?",
         "en": "Yes, come in briefly. What's up?",
         "my": "ဟုတ်ကဲ့၊ ခဏဝင်ခဲ့ပါ။ ဘာကိစ္စရှိလို့လဲ။"
       },
@@ -158,7 +157,7 @@
       },
       {
         "speaker": "Stationsleitung",
-        "de": "Danke, dass du das direkt ansprichst. Ich rufe sofort die Pflegedienstleitung an und schaue, ob jemand aus dem Springerpool einspringen kann.",
+        "de": "Danke, dass Sie das direkt ansprechen. Ich rufe sofort die Pflegedienstleitung an und schaue, ob jemand aus dem Springerpool einspringen kann.",
         "en": "Thanks for bringing that up directly. I'll call nursing management right away and see if someone from the float pool can step in.",
         "my": "အခုလို တိုက်ရိုက်လာပြောပေးတာ ကျေးဇူးတင်တယ်။ သူနာပြုစီမံခန့်ခွဲရေးဌာနကို အခုချက်ချင်းဖုန်းဆက်ပြီး အရန်အဖွဲ့က လူစားဝင်ပေးနိုင်မလား မေးကြည့်လိုက်မယ်။"
       },
@@ -178,7 +177,7 @@
       "Wir bräuchten dringend Unterstützung aus dem Springerpool."
     ],
     "common_mistakes": "Waiting until an error happens instead of escalating proactively with concrete numbers (2 nurses vs. 4 fresh post-ops).",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-004",
@@ -189,16 +188,16 @@
     "situation": "During a busy ward round, the surgeon gave a hurried verbal instruction about mobilisation and removing a wound drain for fictional patient Herr Lindner, which conflicts with yesterday's written note.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Ich frage sicherheitshalber noch einmal nach …",
-      "In der Kurve steht aktuell noch …",
-      "Könnten Sie das bitte kurz schriftlich anpassen?"
+      "… darf ich sicherheitshalber noch einmal kurz … nachfragen?",
+      "In der Kurve von gestern steht aber noch, dass …",
+      "Könnten Sie die aktualisierte Anordnung bitte noch kurz in der Akte hinterlegen?"
     ],
     "lines": [
       {
         "speaker": "Pflegekraft",
-        "de": "Entschuldigen Sie, Herr Doktor — darf ich sicherheitshalber noch einmal kurz zu Herrn Lindner nachfragen?",
+        "de": "Entschuldigen Sie, Herr Dr. Lang — darf ich sicherheitshalber noch einmal kurz zu Herrn Lindner nachfragen?",
         "en": "Excuse me, Doctor — may I briefly double-check about Mr. Lindner just to be safe?",
-        "my": "တစ်ဆိတ်လောက်ပါဆရာ — မစ္စတာလင့်ဒ်နာကိစ္စ သေချာအောင် ခဏထပ်မေးလို့ ရမလားရှင်။"
+        "my": "တစ်ဆိတ်လောက်ပါဒေါက်တာလန်း — မစ္စတာလင့်ဒ်နာကိစ္စ သေချာအောင် ခဏထပ်မေးလို့ ရမလားရှင်။"
       },
       {
         "speaker": "Arzt",
@@ -208,9 +207,9 @@
       },
       {
         "speaker": "Pflegekraft",
-        "de": "Sie meinten eben, die Drainage könne heute raus. In der Kurve von gestern steht aber noch, dass sie erst gezogen wird, wenn die Fördermenge unter dem Zielwert liegt — heute Morgen war es noch recht viel.",
-        "en": "You just mentioned the drain could come out today. However, yesterday's chart still says it should only be pulled once output is below the target threshold — this morning there was still quite a bit.",
-        "my": "ခုနက ဆရာက ဒီနေ့ပိုက်ဖြုတ်လို့ရပြီလို့ ပြောသွားတယ်။ ဒါပေမဲ့ မနေ့ကမှတ်တမ်းထဲမှာ ထွက်နှုန်းသတ်မှတ်ပမာဏအောက်ရောက်မှ ဖြုတ်မယ်လို့ ရေးထားတာတွေ့လို့ပါ — ဒီမနက်အထိတော့ အရည်ထွက်တာ များနေသေးတယ်။"
+        "de": "Sie meinten eben, die Drainage könne heute raus. In der Kurve von gestern steht aber noch, dass sie erst gezogen wird, wenn die Fördermenge deutlich zurückgegangen ist — heute Morgen war es noch recht viel.",
+        "en": "You just mentioned the drain could come out today. However, yesterday's chart still says it should only be pulled once the output has clearly decreased — this morning there was still quite a bit.",
+        "my": "ခုနက ဆရာက ဒီနေ့ပိုက်ဖြုတ်လို့ရပြီလို့ ပြောသွားတယ်။ ဒါပေမဲ့ မနေ့ကမှတ်တမ်းထဲမှာ ထွက်နှုန်း သိသိသာသာ လျော့သွားမှ ဖြုတ်မယ်လို့ ရေးထားတာတွေ့လို့ပါ — ဒီမနက်အထိတော့ အရည်ထွက်တာ များနေသေးတယ်။"
       },
       {
         "speaker": "Arzt",
@@ -220,9 +219,9 @@
       },
       {
         "speaker": "Pflegekraft",
-        "de": "Perfekt, danke. Hinterlegen Sie die aktualisierte Anordnung noch kurz in der Akte, damit der Spätdienst auch Bescheid weiß?",
-        "en": "Perfect, thanks. Will you briefly enter the updated order in the chart so the late shift knows as well?",
-        "my": "ဟုတ်ကဲ့ ကျေးဇူးပါဆရာ။ ညနေဂျူတီလည်း သိရအောင် ပြင်ဆင်ထားတဲ့ညွှန်ကြားချက်ကို မှတ်တမ်းထဲ ခဏထည့်ရေးပေးပါဦးနော်။"
+        "de": "Perfekt, danke. Könnten Sie die aktualisierte Anordnung bitte noch kurz in der Akte hinterlegen, damit der Spätdienst auch Bescheid weiß?",
+        "en": "Perfect, thanks. Could you please briefly enter the updated order in the chart so the late shift knows as well?",
+        "my": "ဟုတ်ကဲ့ ကျေးဇူးပါ။ ညနေဂျူတီလည်း သိရအောင် ပြင်ဆင်ထားတဲ့ညွှန်ကြားချက်ကို မှတ်တမ်းထဲ ခဏထည့်ရေးပေးနိုင်မလားရှင်။"
       }
     ],
     "formal_vs_informal": {
@@ -234,7 +233,7 @@
       "Nur um Missverständnisse zu vermeiden …"
     ],
     "common_mistakes": "Sounding accusatory ('Sie haben gestern etwas anderes geschrieben!'). Neutral phrasing ('In der Kurve steht aktuell noch …') keeps collaboration smooth.",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-005",
@@ -245,9 +244,9 @@
     "situation": "Fictional patient Frau Hartmann is anxious about standing up for the first time after abdominal surgery because she fears the stitches might tear.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Ich erkläre Ihnen erst einmal in Ruhe, wie wir vorgehen.",
-      "Wir richten uns ganz nach Ihrem Tempo.",
-      "Sagen Sie mir sofort Bescheid, falls Ihnen schwindelig wird."
+      "Diese Sorge kann ich gut nachvollziehen.",
+      "Wir machen alles Schritt für Schritt in Ihrem Tempo.",
+      "Sagen Sie mir sofort Bescheid, falls Ihnen schwindelig wird …"
     ],
     "lines": [
       {
@@ -290,7 +289,7 @@
       "Stützen Sie sich gerne mit der Hand an der Matratze ab."
     ],
     "common_mistakes": "Using heavy medical jargon ('en-bloc Mobilisation zur Thromboseprophylaxe') without translating it into reassuring everyday German for the patient.",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-006",
@@ -301,9 +300,9 @@
     "situation": "The daughter of fictional patient Herr Schulz approaches you in the hallway asking detailed prognostic questions about his surgical pathology results.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Ich kann gut nachvollziehen, dass Sie sich große Sorgen machen.",
-      "Zur medizinischen Bewertung und den Befunden darf ich leider keine Auskunft geben.",
-      "Ich leite Ihren Gesprächswunsch gerne an die zuständige Ärztin weiter."
+      "Ich kann sehr gut nachvollziehen, wie belastend diese Ungewissheit für Sie ist.",
+      "Befunde und Diagnosen werden bei uns jedoch grundsätzlich im persönlichen Arztgespräch …",
+      "Ich notiere mir Ihren Gesprächswunsch …"
     ],
     "lines": [
       {
@@ -340,7 +339,7 @@
       "Sobald die Ärztin aus dem OP zurück ist, gebe ich ihr Ihren Wunsch weiter."
     ],
     "common_mistakes": "Giving hints ('Sieht nicht so gut aus' / 'Wird bestimmt harmlos sein') or sounding cold ('Ich darf nichts sagen, fragen Sie den Arzt!'). Validate emotion first, then set the boundary, then offer concrete help.",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-007",
@@ -351,9 +350,9 @@
     "situation": "You have an urgent admission arriving while also needing to assist a heavy patient with repositioning in Room 5.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Hättest du in den nächsten Minuten kurz Kapazität?",
-      "Könntest du mir kurz zur Hand gehen?",
-      "Ich revanchiere mich später gerne."
+      "Hättest du in den nächsten fünf Minuten kurz Zeit, mir … zur Hand zu gehen?",
+      "Das entlastet mich total.",
+      "Sag gerne Bescheid, wenn du … eine zweite Hand brauchst."
     ],
     "lines": [
       {
@@ -384,7 +383,7 @@
       "Wollen wir Zimmer 5 schnell zusammen machen?"
     ],
     "common_mistakes": "Apologizing excessively ('Es tut mir so furchtbar leid zu stören!') — teamwork on a surgical ward is normal and reciprocal.",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-008",
@@ -395,9 +394,9 @@
     "situation": "A senior colleague proposes moving the afternoon handover earlier by 20 minutes. You think that will clash with visiting hours and unfinished post-op checks.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Ich sehe den Vorteil, habe aber einen Einwand.",
-      "Soweit ich das beurteilen kann …",
-      "Könnten wir als Kompromiss … testen?"
+      "Den Grundgedanken finde ich gut, aber ich sehe das … etwas anders.",
+      "Soweit ich das beurteilen kann, …",
+      "Könnten wir als Kompromiss zuerst testen, ob …"
     ],
     "lines": [
       {
@@ -434,7 +433,7 @@
       "Aus meiner Erfahrung im Frühdienst wird es da oft eng."
     ],
     "common_mistakes": "Disagreeing without offering a constructive alternative ('Das funktioniert sowieso nicht!').",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-009",
@@ -445,9 +444,9 @@
     "situation": "You have an important Ausländerbehörde or family appointment on Wednesday morning and ask a colleague if she can swap your Frühdienst for her Spätdienst.",
     "learner_role": "Pflegekraft",
     "key_phrases": [
-      "Wäre ein Diensttausch für dich denkbar?",
-      "Ich übernehme dafür selbstverständlich deinen Spätdienst.",
-      "Ich kläre es dann direkt mit der Stationsleitung ab."
+      "Ich habe eine kleine Bitte: …",
+      "Wenn wir einfach Früh gegen Spät tauschen, passt es bei mir perfekt.",
+      "Ich gebe Frau Keller sofort Bescheid."
     ],
     "lines": [
       {
@@ -490,7 +489,7 @@
       "Falls es dir nicht passt, sag es bitte ganz offen."
     ],
     "common_mistakes": "Forgetting to check 'Ruhezeit' (legal rest period between late shift and next morning's early shift) before proposing a swap.",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-010",
@@ -501,9 +500,9 @@
     "situation": "15-minute coffee break on a busy weekday. Chatting naturally with a colleague about weekend plans and unwinding after shifts.",
     "learner_role": "Du",
     "key_phrases": [
-      "Endlich kurz durchatmen!",
-      "Kommst du am Wochenende mal zum Abschalten?",
-      "Das klingt richtig entspannt."
+      "Hast du dieses Wochenende eigentlich frei?",
+      "Die erste Runde hatte es echt in sich.",
+      "Am Sonntag will ich einfach mal ausschlafen …"
     ],
     "lines": [
       {
@@ -546,7 +545,7 @@
       "Ich freue mich schon auf meinen freien Tag."
     ],
     "common_mistakes": "Translating 'switch off / unwind' literally as 'ausschalten' (used for devices); for people, always say 'abschalten'.",
-    "reviewed": true
+    "reviewed": false
   },
   {
     "id": "dlg-011",
@@ -557,9 +556,9 @@
     "situation": "Your bedroom radiator has stopped heating in winter. Because you work shifts, you need to coordinate a realistic technician time slot.",
     "learner_role": "Mieterin",
     "key_phrases": [
-      "Ich rufe an, um einen Mangel in meiner Wohnung zu melden.",
-      "Trotz Entlüften bleibt der Heizkörper komplett kalt.",
-      "Da ich im Schichtdienst arbeite, wäre für mich ein Termin am … ideal."
+      "Ich rufe an, um einen Mangel zu melden: …",
+      "Ja, das habe ich schon probiert, aber er bleibt trotzdem komplett kalt.",
+      "Da ich im Schichtdienst arbeite, passt es mir am … am besten."
     ],
     "lines": [
       {
@@ -608,6 +607,6 @@
       "Falls ich im Dienst bin, kann ich eventuell einer Nachbarin den Schlüssel geben."
     ],
     "common_mistakes": "Only calling without sending a brief follow-up email (in German tenancy law, written documentation of a Mangel protects your rights).",
-    "reviewed": true
+    "reviewed": false
   }
 ]

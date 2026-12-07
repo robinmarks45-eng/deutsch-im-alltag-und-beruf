@@ -1,4 +1,4 @@
-import { esc } from './store.js';
+import { esc, saveProgress, recordActivity } from './store.js';
 import { speakGerman, isSpeechRecognitionSupported, startGermanDictation } from './speech.js';
 
 const dlgState = {
@@ -6,7 +6,8 @@ const dlgState = {
   selectedId: null,
   showEn: true,
   practiceMode: false,
-  revealedLines: {}
+  revealedLines: {},
+  typed: {}
 };
 
 export function renderDialogues(container, ctx) {
@@ -76,7 +77,7 @@ export function renderDialogues(container, ctx) {
                 ${hidden ? `
                   <div class="small muted" style="margin-bottom:0.4rem;">
                     <strong>Cue (EN):</strong> ${esc(line.en)}
-                    <div class="my-text"><strong>Cue (MY):</strong> ${esc(line.my || '')}</div>
+                    ${line.my ? `<div class="my-text"><strong>Cue (MY):</strong> ${esc(line.my)}</div>` : ''}
                   </div>
                   <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
                     <input type="text" class="grow prac-inp" id="prac-inp-${i}" placeholder="Speak aloud or type your German response…" />
@@ -84,9 +85,10 @@ export function renderDialogues(container, ctx) {
                     <button class="btn btn-sm btn-primary prac-rev" data-idx="${i}">Reveal Model</button>
                   </div>
                 ` : `
-                  <div style="font-weight:500;">${esc(line.de)}</div>
+                  ${isLearner && dlgState.typed[`${selected.id}-${i}`] ? `<div class="small" style="margin-bottom:0.3rem;"><strong>Your answer:</strong> ${esc(dlgState.typed[`${selected.id}-${i}`])}</div>` : ''}
+                  <div style="font-weight:500;">${isLearner && dlgState.practiceMode ? '<span class="small muted">Model: </span>' : ''}${esc(line.de)}</div>
                   ${dlgState.showEn ? `<div class="small muted" style="margin-top:0.2rem;">${esc(line.en)}</div>` : ''}
-                  <div class="small muted my-text" style="margin-top:0.15rem;">${esc(line.my || '')}</div>
+                  ${line.my ? `<div class="small muted my-text" style="margin-top:0.15rem;">${esc(line.my)}</div>` : ''}
                 `}
               </div>
             `;
@@ -107,6 +109,10 @@ export function renderDialogues(container, ctx) {
           </div>
         </div>
         <div class="callout warn"><strong>Common Mistake:</strong> ${esc(selected.common_mistakes)}</div>
+        <div style="display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap;margin-top:0.5rem;">
+          <button class="btn btn-primary btn-sm" id="dlg-done">Mark as practised</button>
+          <span class="small muted">${progress.dialogues[selected.id] ? `Practised ${progress.dialogues[selected.id].count}×` : 'Not practised yet'}</span>
+        </div>
       </div>
     ` : ''}
   `;
@@ -119,6 +125,7 @@ export function renderDialogues(container, ctx) {
   container.querySelector('#dlg-select').onchange = (e) => {
     dlgState.selectedId = e.target.value;
     dlgState.revealedLines = {};
+    dlgState.typed = {};
     renderDialogues(container, ctx);
   };
   container.querySelector('#dlg-toggle-en').onclick = () => {
@@ -128,6 +135,7 @@ export function renderDialogues(container, ctx) {
   container.querySelector('#dlg-toggle-prac').onclick = () => {
     dlgState.practiceMode = !dlgState.practiceMode;
     dlgState.revealedLines = {};
+    dlgState.typed = {};
     renderDialogues(container, ctx);
   };
   container.querySelectorAll('.dlg-speak, .dlg-kp').forEach(b => {
@@ -135,6 +143,8 @@ export function renderDialogues(container, ctx) {
   });
   container.querySelectorAll('.prac-rev').forEach(b => {
     b.onclick = () => {
+      const inp = container.querySelector(`#prac-inp-${b.dataset.idx}`);
+      if (inp && inp.value.trim()) dlgState.typed[`${selected.id}-${b.dataset.idx}`] = inp.value.trim();
       dlgState.revealedLines[`${selected.id}-${b.dataset.idx}`] = true;
       renderDialogues(container, ctx);
     };
@@ -150,4 +160,12 @@ export function renderDialogues(container, ctx) {
       });
     };
   });
+  const done = container.querySelector('#dlg-done');
+  if (done) done.onclick = () => {
+    const rec = progress.dialogues[selected.id] || { count: 0 };
+    progress.dialogues[selected.id] = { count: rec.count + 1, last: Date.now() };
+    recordActivity(progress, 1);
+    toast('Marked as practised.');
+    renderDialogues(container, ctx);
+  };
 }
