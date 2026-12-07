@@ -5,7 +5,7 @@ import { headword } from './text.js';
 import { speakGerman, stopSpeaking } from './speech.js';
 import { resolveBatches, ensureToday, studiedBatches } from './daily.js';
 
-const D = { tab: 'today', selected: 'all', pos: 0, revealed: false, key: '' };
+const D = { tab: 'today', selected: 'all', pos: 0, revealed: false, card: false, key: '' };
 let keyHandler = null;
 
 export function cleanupDaily() {
@@ -73,21 +73,25 @@ function cardHtml(words) {
 /** Draws a list of words as list or flashcards into `host`. */
 function renderWords(host, words, ctx, listKey) {
   const { progress } = ctx;
-  if (D.key !== listKey) { D.key = listKey; D.pos = 0; D.revealed = false; }
+  if (D.key !== listKey) { D.key = listKey; D.pos = 0; D.revealed = false; D.card = false; } // a new list always opens as a list
   if (D.pos > words.length - 1) D.pos = Math.max(0, words.length - 1);
-  const mode = progress.settings.dailyView === 'card' ? 'card' : 'list';
+  const mode = D.card && words.length ? 'card' : 'list';
   const ids = words.map((v) => v.id);
 
   host.innerHTML = `
-    <div class="tabs" style="margin-bottom:0.75rem;">
-      <button class="tab-btn ${mode === 'list' ? 'active' : ''}" data-mode="list">List</button>
-      <button class="tab-btn ${mode === 'card' ? 'active' : ''}" data-mode="card">Flashcards</button>
+    <div class="words-bar">
+      <span class="small muted">${words.length} ${words.length === 1 ? 'word' : 'words'}</span>
+      ${words.length ? (mode === 'card'
+        ? '<button class="btn btn-sm" id="fc-exit">← Back to list</button>'
+        : '<button class="btn btn-sm btn-primary" id="fc-start">Study as flashcards</button>') : ''}
     </div>
     <div id="dl-words">${words.length === 0 ? '<div class="card">No words in this set.</div>' : mode === 'card' ? cardHtml(words) : wordListHtml(words)}</div>`;
 
-  host.querySelectorAll('[data-mode]').forEach((b) => {
-    b.onclick = () => { progress.settings.dailyView = b.dataset.mode; saveProgress(progress); renderWords(host, words, ctx, listKey); };
-  });
+  const setCard = (on) => { D.card = on; D.pos = 0; D.revealed = false; stopSpeaking(); renderWords(host, words, ctx, listKey); };
+  const startBtn = host.querySelector('#fc-start');
+  if (startBtn) startBtn.onclick = () => setCard(true);
+  const exitBtn = host.querySelector('#fc-exit');
+  if (exitBtn) exitBtn.onclick = () => setCard(false);
   host.querySelectorAll('.speak-btn').forEach((b) => {
     b.onclick = (e) => { e.stopPropagation(); speakGerman(b.dataset.speak, progress.settings.ttsRate); };
   });
@@ -132,12 +136,12 @@ export function renderDaily(container, ctx) {
     <div class="section-head">
       <div>
         <h2>Daily ${size}</h2>
-        <p class="muted small" style="margin:0.15rem 0 0;">A new set of ${size} words each day you open this page. Earlier sets stay here for review.</p>
+        <p class="muted small" style="margin:0.15rem 0 0;">A new set of ${size} words each day you open this page. Earlier sets stay under “Previous days” for review.</p>
       </div>
     </div>
     <div class="tabs" role="tablist">
       <button class="tab-btn ${D.tab === 'today' ? 'active' : ''}" data-dtab="today">Today</button>
-      <button class="tab-btn ${D.tab === 'studied' ? 'active' : ''}" data-dtab="studied" ${studied.length ? '' : 'disabled'}>Studied (${studied.length} ${studied.length === 1 ? 'batch' : 'batches'})</button>
+      <button class="tab-btn ${D.tab === 'studied' ? 'active' : ''}" data-dtab="studied" ${studied.length ? '' : 'disabled'}>Previous days (${studied.length})</button>
     </div>
     <div id="dl-body"></div>`;
   container.querySelectorAll('[data-dtab]').forEach((b) => {
@@ -149,7 +153,7 @@ export function renderDaily(container, ctx) {
     if (res.state === 'empty') {
       body.innerHTML = `<div class="card"><h3>No daily words yet</h3><p class="small muted" style="margin:0;">Today’s words have not been chosen yet. Once they are added, a new set of ${size} appears here every day you open this page.</p></div>`;
     } else if (res.state === 'finished') {
-      body.innerHTML = `<div class="callout ok"><strong>All ${batches.length} batches are done.</strong> Open the “Studied” tab to review any of them. New batches appear here when they are added.</div>`;
+      body.innerHTML = `<div class="callout ok"><strong>All ${batches.length} batches are done.</strong> Open the “Previous days” tab to review any of them. New batches appear here when they are added.</div>`;
     } else {
       const b = batches[res.index];
       body.innerHTML = `
@@ -166,7 +170,7 @@ export function renderDaily(container, ctx) {
     body.innerHTML = `
       <div class="filters-bar">
         <select id="dl-sel" class="grow" aria-label="Choose batch">
-          <option value="all" ${D.selected === 'all' ? 'selected' : ''}>All studied words (${allWords.length})</option>
+          <option value="all" ${D.selected === 'all' ? 'selected' : ''}>All previous words (${allWords.length})</option>
           ${studied.map((s) => `<option value="${s.index}" ${String(D.selected) === String(s.index) ? 'selected' : ''}>Batch ${s.index + 1} · ${esc(fmtDate(s.date))} (${batches[s.index] ? batches[s.index].words.length : 0})</option>`).join('')}
         </select>
       </div>
