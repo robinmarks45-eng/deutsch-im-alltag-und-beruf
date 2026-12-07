@@ -99,3 +99,73 @@ export function mergeDays(a, b) {
   }
   return out;
 }
+
+// ---- Level sets: extra sets of 30 picked by CEFR level, kept apart from the numbered batches ----
+//
+// progress.daily.sets = [{id, date, level, ids}]. They never touch data/daily.json or progress.daily.days.
+// Words come only from entries that are in NO batch of daily.json (so a word can never turn up twice) and
+// in no earlier level set, most useful first (study_order: tier, then level, then frequency).
+// Entries with a noted doubt (`check`) and the learner's own entries are left out, as for the batches.
+
+function setsOf(progress) {
+  if (!progress.daily || typeof progress.daily !== 'object') progress.daily = { days: {} };
+  if (!Array.isArray(progress.daily.sets)) progress.daily.sets = [];
+  return progress.daily.sets;
+}
+
+/** Words that a level set may still draw from, best first. */
+export function levelPool(allVocab, dailyData, progress, level) {
+  const taken = new Set();
+  ((dailyData && dailyData.batches) || []).forEach((b) => (Array.isArray(b) ? b : (b && b.ids) || []).forEach((id) => taken.add(id)));
+  ((progress.daily && progress.daily.sets) || []).forEach((s) => (s.ids || []).forEach((id) => taken.add(id)));
+  return allVocab
+    .filter((v) => v.cefr === level && !taken.has(v.id) && !v.check && !String(v.id).startsWith('custom-'))
+    .sort((a, b) => (a.study_order ?? 99999) - (b.study_order ?? 99999));
+}
+
+/** How many words are left per level: {B1: n, B2: n, C1: n}. */
+export function levelCounts(allVocab, dailyData, progress, levels = ['B1', 'B2', 'C1']) {
+  const out = {};
+  levels.forEach((l) => { out[l] = levelPool(allVocab, dailyData, progress, l).length; });
+  return out;
+}
+
+/** Create a level set from the next `size` words of that level. Returns {state:'new', set} or {state:'empty'}. */
+export function addLevelSet(progress, allVocab, dailyData, level, size, today, now = Date.now()) {
+  const pool = levelPool(allVocab, dailyData, progress, level).slice(0, size);
+  if (!pool.length) return { state: 'empty', set: null };
+  const set = { id: 's' + now.toString(36) + setsOf(progress).length, date: today, level, ids: pool.map((v) => v.id) };
+  setsOf(progress).push(set);
+  return { state: 'new', set };
+}
+
+export function removeSet(progress, id) {
+  const sets = setsOf(progress);
+  const i = sets.findIndex((s) => s.id === id);
+  if (i < 0) return false;
+  sets.splice(i, 1);
+  return true;
+}
+
+export function setsOn(progress, today) {
+  return ((progress.daily && progress.daily.sets) || []).filter((s) => s && s.date === today);
+}
+
+/** Level sets from earlier days, oldest first. */
+export function studiedSets(progress, today) {
+  return ((progress.daily && progress.daily.sets) || []).filter((s) => s && s.date !== today);
+}
+
+/** Resolve a set's ids to vocab entries (ids that no longer exist are dropped). */
+export function setWords(set, allVocab) {
+  const byId = new Map(allVocab.map((v) => [v.id, v]));
+  return (set.ids || []).map((id) => byId.get(id)).filter(Boolean);
+}
+
+/** Union of two set lists by id (backup import). */
+export function mergeSets(a, b) {
+  const out = Array.isArray(a) ? a.slice() : [];
+  const have = new Set(out.map((s) => s.id));
+  (Array.isArray(b) ? b : []).forEach((s) => { if (s && s.id && Array.isArray(s.ids) && !have.has(s.id)) { out.push(s); have.add(s.id); } });
+  return out;
+}

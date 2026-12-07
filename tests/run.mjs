@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
-import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays } from '../js/daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -213,6 +213,26 @@ t('daily: undo removes only the newest batch of today and the batch is offered a
   removeLastBatch(p, '2026-12-08'); removeLastBatch(p, '2026-12-08');
   eq(p.daily.days, {}); eq(removeLastBatch(p, '2026-12-08'), null);
   eq(addBatch(p, 5, '2026-12-09'), { state: 'new', index: 0 });
+});
+t('level sets: only words outside every batch and earlier sets, best first, never touching the batches', () => {
+  const V = [1, 2, 3, 4, 5, 6].map((i) => ({ id: 'v' + i, cefr: i % 2 ? 'B1' : 'B2', study_order: 10 - i }));
+  V.push({ id: 'chk', cefr: 'B1', study_order: 0, check: 'doubt' }, { id: 'custom-1', cefr: 'B1', study_order: 0 });
+  const data = { batches: [{ ids: ['v1'] }] };
+  const p = { daily: { days: { '2026-12-08': 0 } } };
+  eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['v5', 'v3']);          // v1 is in a batch; check/custom left out; best study_order first
+  const r = addLevelSet(p, V, data, 'B1', 1, '2026-12-08', 1);
+  eq(r.set.ids, ['v5']); eq(p.daily.days, { '2026-12-08': 0 });             // batches untouched
+  eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['v3']);                 // not offered twice
+  eq(addLevelSet(p, V, data, 'B1', 5, '2026-12-08', 2).set.ids, ['v3']);    // smaller than requested when the pool runs out
+  eq(addLevelSet(p, V, data, 'B1', 5, '2026-12-08', 3).state, 'empty');
+  eq(levelCounts(V, data, p), { B1: 0, B2: 3, C1: 0 });
+  eq(setsOn(p, '2026-12-08').length, 2); eq(studiedSets(p, '2026-12-08'), []); eq(studiedSets(p, '2026-12-09').length, 2);
+  ok(removeSet(p, r.set.id)); eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['v5']);   // removing gives the words back
+  eq(mergeSets([{ id: 'a', ids: ['x'] }], [{ id: 'a', ids: ['x'] }, { id: 'b', ids: ['y'] }]).map((x) => x.id), ['a', 'b']);
+});
+t('level sets: real data has enough unbatched words in every level', () => {
+  const c = levelCounts(vocab, dailyData, {});
+  ok(c.B1 >= 30 && c.B2 >= 30 && c.C1 >= 30, JSON.stringify(c));
 });
 t('daily: backup merge keeps batches from both devices', () => {
   eq(mergeDays({ a: 0, b: [1, 2] }, { a: [0, 3], c: 4 }), { a: [0, 3], b: [1, 2], c: 4 });
