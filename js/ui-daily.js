@@ -4,9 +4,9 @@ import { esc, saveProgress, todayKey } from './store.js';
 import { headword, headwordHtml, formsLineHtml } from './text.js';
 import { computeCardStatus } from './srs.js';
 import { speakGerman, stopSpeaking } from './speech.js';
-import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, setWords } from './daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, levelPool, addLevelSet, removeSet, setsOn, studiedSets, setWords, setLabel, SET_TYPES, SET_DOMAINS } from './daily.js';
 
-const D = { tab: 'today', selected: 'all', todaySel: null, pos: 0, revealed: false, card: false, key: '' };
+const D = { tab: 'today', selected: 'all', todaySel: null, pref: { level: 'B1', type: 'all', domain: 'all', size: 30 }, pos: 0, revealed: false, card: false, key: '' };
 let keyHandler = null;
 
 export function cleanupDaily() {
@@ -143,7 +143,7 @@ export function renderDaily(container, ctx) {
   const levelSeen = {};
   const items = [
     ...mine.map((i) => ({ key: 'b' + i, label: `Batch ${i + 1}`, words: batches[i].words, batch: i })),
-    ...mySets.map((st) => { levelSeen[st.level] = (levelSeen[st.level] || 0) + 1; return { key: 's' + st.id, label: `${st.level} set${levelSeen[st.level] > 1 ? ' ' + levelSeen[st.level] : ''}`, words: setWords(st, allVocab), set: st }; })
+    ...mySets.map((st) => { const base = setLabel(st); levelSeen[base] = (levelSeen[base] || 0) + 1; return { key: 's' + st.id, label: base + (levelSeen[base] > 1 ? ' ' + levelSeen[base] : ''), words: setWords(st, allVocab), set: st }; })
   ];
 
   container.innerHTML = `
@@ -174,24 +174,49 @@ export function renderDaily(container, ctx) {
       }
       rerender();
     };
-    // Extra sets by level: words that are in no batch, so the numbered batches stay exactly as they are.
-    const addByLevel = async () => {
-      const counts = levelCounts(allVocab, ctx.daily, progress);
-      const actions = Object.entries(counts).filter(([, n]) => n > 0).map(([l, n]) => ({ label: `${l} · ${n} left`, value: l, kind: 'primary' }));
-      if (!actions.length) return ctx.toast('No words left outside the batches.');
-      const level = await ctx.dialog({
-        title: `Add ${size} words by level`,
-        body: `Picks the ${size} most useful words of that level that are <strong>not</strong> in the numbered batches. The batches stay unchanged, and these words never come up again in a batch.`,
-        actions
-      });
-      if (!level) return;
-      const got = addLevelSet(progress, allVocab, ctx.daily, level, size, today);
-      if (got.state === 'new') {
-        saveProgress(progress);
-        D.todaySel = 's' + got.set.id;
-        ctx.toast(`${level} set added (${got.set.ids.length} words)`);
-      }
-      rerender();
+    // Extra sets picked by level / word type / domain: words that are in no numbered batch, so the batches stay as they are.
+    const addByLevel = () => {
+      const P = D.pref;
+      const wrap = document.createElement('div');
+      wrap.className = 'modal-card modal-small';
+      const group = (id, title, opts) => `<div class="opt-group"><div class="opt-title">${title}</div><div class="opt-chips" data-g="${id}">${opts.map(([v, l]) => `<button type="button" class="seg-chip" data-v="${esc(String(v))}">${esc(l)}</button>`).join('')}</div></div>`;
+      wrap.innerHTML = `
+        <div class="modal-head"><h3 style="margin:0">Add words by level</h3><button class="btn btn-sm modal-close" id="lv-x" aria-label="Close">✕</button></div>
+        <p class="small muted" style="margin:0 0 0.6rem;">Picks the most useful words that are <strong>not</strong> in the numbered batches. The batches stay unchanged and these words never come up again in a batch.</p>
+        ${group('level', 'Level', [['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['all', 'Any']])}
+        ${group('type', 'Word type', SET_TYPES)}
+        ${group('domain', 'Topic area', SET_DOMAINS)}
+        ${group('size', 'How many', [[10, '10'], [20, '20'], [size, String(size)]])}
+        <p class="small" id="lv-info" style="margin:0.4rem 0 0.8rem;"></p>
+        <div class="dialog-actions"><button class="btn btn-primary" id="lv-add">Add</button><button class="btn btn-ghost" id="lv-cancel">Cancel</button></div>`;
+      const refresh = () => {
+        wrap.querySelectorAll('[data-g]').forEach((g) => g.querySelectorAll('[data-v]').forEach((b) => {
+          const on = String(P[g.dataset.g]) === b.dataset.v;
+          b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on));
+        }));
+        const n = levelPool(allVocab, ctx.daily, progress, P).length;
+        const take = Math.min(n, P.size);
+        wrap.querySelector('#lv-info').innerHTML = n ? `<strong>${n}</strong> words available · this adds <strong>${take}</strong>.` : '<span style="color:var(--warn)">No words left for this choice. Try another level or type.</span>';
+        wrap.querySelector('#lv-add').disabled = !n;
+      };
+      wrap.querySelectorAll('[data-g]').forEach((g) => g.querySelectorAll('[data-v]').forEach((b) => {
+        b.onclick = () => { P[g.dataset.g] = g.dataset.g === 'size' ? Number(b.dataset.v) : b.dataset.v; refresh(); };
+      }));
+      wrap.querySelector('#lv-x').onclick = ctx.closeModal;
+      wrap.querySelector('#lv-cancel').onclick = ctx.closeModal;
+      wrap.querySelector('#lv-add').onclick = () => {
+        const got = addLevelSet(progress, allVocab, ctx.daily, P, P.size, today);
+        ctx.closeModal();
+        if (got.state === 'new') {
+          saveProgress(progress);
+          D.todaySel = 's' + got.set.id;
+          ctx.toast(`${setLabel(got.set)} added (${got.set.ids.length} words)`);
+        }
+        rerender();
+      };
+      wrap._cancel = ctx.closeModal;
+      refresh();
+      ctx.openModal(wrap);
     };
     const undo = async () => {
       const last = mine[mine.length - 1];
@@ -274,7 +299,7 @@ export function renderDaily(container, ctx) {
     // previous days: numbered batches and level sets, each as one option
     const options = [
       ...studied.map((st) => ({ value: String(st.index), date: st.date, label: `Batch ${st.index + 1}`, words: batches[st.index] ? batches[st.index].words : [] })),
-      ...oldSets.map((st) => ({ value: 's:' + st.id, date: st.date, label: `${st.level} set`, words: setWords(st, allVocab) }))
+      ...oldSets.map((st) => ({ value: 's:' + st.id, date: st.date, label: setLabel(st), words: setWords(st, allVocab) }))
     ].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
     if (D.selected !== 'all' && !options.some((o) => o.value === String(D.selected))) D.selected = 'all';
     const allWords = options.flatMap((o) => o.words);

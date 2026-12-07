@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
-import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets } from '../js/daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -229,6 +229,22 @@ t('level sets: only words outside every batch and earlier sets, best first, neve
   eq(setsOn(p, '2026-12-08').length, 2); eq(studiedSets(p, '2026-12-08'), []); eq(studiedSets(p, '2026-12-09').length, 2);
   ok(removeSet(p, r.set.id)); eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['v5']);   // removing gives the words back
   eq(mergeSets([{ id: 'a', ids: ['x'] }], [{ id: 'a', ids: ['x'] }, { id: 'b', ids: ['y'] }]).map((x) => x.id), ['a', 'b']);
+});
+t('level sets: filter by word type and topic area, and a mixed set keeps phrases to ~40 %', () => {
+  const V = [];
+  for (let i = 0; i < 20; i++) V.push({ id: 'p' + i, cefr: 'B1', type: 'phrase', domain: 'medical', study_order: i });
+  for (let i = 0; i < 20; i++) V.push({ id: 'n' + i, cefr: 'B1', type: i % 2 ? 'noun' : 'verb', domain: i < 10 ? 'work' : 'everyday', study_order: 100 + i });
+  const none = { batches: [] };
+  eq(levelPool(V, none, {}, { level: 'B1', type: 'verb' }).every((v) => v.type === 'verb'), true);
+  eq(levelPool(V, none, {}, { level: 'B1', domain: 'work' }).every((v) => v.domain === 'work'), true);
+  const mixed = pickWords(levelPool(V, none, {}, 'B1'), 10, 'all');
+  eq(mixed.length, 10); eq(mixed.filter((v) => v.type === 'phrase').length, 4);          // phrases come first by order, capped at 40 %
+  eq(pickWords(levelPool(V, none, {}, { level: 'B1', type: 'phrase' }), 10, 'phrase').length, 10);
+  const few = [{ id: 'a', type: 'phrase', study_order: 1 }, { id: 'b', type: 'phrase', study_order: 2 }];
+  eq(pickWords(few, 2, 'all').length, 2);                                                   // fills up with phrases when nothing else is left
+  const p = {}; const r = addLevelSet(p, V, none, { level: 'B1', type: 'verb', domain: 'work' }, 30, '2026-12-08', 1);
+  eq(r.set.ids.length, 5); eq(setLabel(r.set), 'B1 workplace verbs');
+  eq(setLabel({ level: 'all', type: 'all', domain: 'all' }), 'Mixed set'); eq(setLabel({ level: 'B2', type: 'all' }), 'B2 set'); eq(setLabel({ level: 'C1' }), 'C1 set');
 });
 t('level sets: real data has enough unbatched words in every level', () => {
   const c = levelCounts(vocab, dailyData, {});
