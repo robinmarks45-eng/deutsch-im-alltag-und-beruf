@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
-import { resolveBatches, ensureToday, studiedBatches } from '../js/daily.js';
+import { resolveBatches, ensureToday, peekToday, studiedBatches } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -185,6 +185,19 @@ t('daily: appending batches later continues after the last one used', () => {
   const p = {}; ensureToday(p, 1, '2026-12-08');
   eq(ensureToday(p, 1, '2026-12-09').state, 'finished');
   eq(ensureToday(p, 2, '2026-12-09'), { state: 'new', index: 1 });
+});
+
+t('daily: peekToday never hands out a batch; only ensureToday (the button) does', () => {
+  const p = {};
+  eq(peekToday(p, 3, '2026-12-08'), { state: 'ready', index: 0 });
+  eq(peekToday(p, 3, '2026-12-08'), { state: 'ready', index: 0 });   // opening the page again changes nothing
+  eq(p.daily, undefined);
+  eq(peekToday(p, 0, '2026-12-08').state, 'empty');
+  ensureToday(p, 3, '2026-12-08');
+  eq(peekToday(p, 3, '2026-12-08'), { state: 'ok', index: 0 });
+  eq(peekToday(p, 3, '2026-12-09'), { state: 'ready', index: 1 });
+  ensureToday(p, 3, '2026-12-09'); ensureToday(p, 3, '2026-12-10');
+  eq(peekToday(p, 3, '2026-12-11').state, 'finished');
 });
 
 // ---- service worker precache list matches real files ----
