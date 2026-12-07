@@ -164,6 +164,11 @@ t('daily.json: batches are lists of existing, unique ids (30 each unless batch_s
 });
 const fakeVocab = Array.from({ length: 6 }, (_, i) => ({ id: 'w' + i, de: 'x' + i }));
 const fakeDaily = { batches: [{ ids: ['w0', 'w1'] }, { ids: ['w2', 'w3', 'missing'] }, ['w4', 'w5']] };
+t('daily: words already taken in a level set are not shown again in a later batch', () => {
+  const p = { daily: { days: {}, sets: [{ id: 's1', date: '2026-12-08', level: 'B1', ids: ['w3'] }] } };
+  eq(resolveBatches(fakeDaily, fakeVocab, p)[1].words.map((w) => w.id), ['w2']);
+  eq(resolveBatches(fakeDaily, fakeVocab, {})[1].words.map((w) => w.id), ['w2', 'w3']);
+});
 t('daily: resolveBatches skips unknown ids and accepts both batch shapes', () => {
   const b = resolveBatches(fakeDaily, fakeVocab);
   eq(b.map((x) => x.words.map((w) => w.id)), [['w0', 'w1'], ['w2', 'w3'], ['w4', 'w5']]);

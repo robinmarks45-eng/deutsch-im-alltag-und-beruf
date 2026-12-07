@@ -128,7 +128,7 @@ function renderWords(host, words, ctx, listKey, onMode) {
 export function renderDaily(container, ctx) {
   const { allVocab, progress } = ctx;
   const today = todayKey();
-  const batches = resolveBatches(ctx.daily, allVocab);
+  const batches = resolveBatches(ctx.daily, allVocab, progress);
   const next = peekNext(progress, batches.length);          // looking only: a batch is handed out when an Add button is pressed
   const size = (ctx.daily && ctx.daily.batch_size) || 30;
   const mine = todayBatches(progress, today).filter((i) => batches[i]);

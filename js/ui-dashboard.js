@@ -22,7 +22,7 @@ export function renderDashboard(container, ctx) {
   const pctToday = Math.min(100, Math.round((todayRec.reviews / target) * 100));
 
   // Daily 30 status, so the main daily task is visible from Home too.
-  const batches = resolveBatches(ctx.daily, allVocab);
+  const batches = resolveBatches(ctx.daily, allVocab, progress);
   const nextB = peekNext(progress, batches.length);
   const mineB = todayBatches(progress, today).filter((i) => batches[i]);
   let dailyHtml = '';
