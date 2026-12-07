@@ -4,9 +4,9 @@ import { esc, saveProgress, todayKey } from './store.js';
 import { headword, headwordHtml, formsLineHtml } from './text.js';
 import { computeCardStatus } from './srs.js';
 import { speakGerman, stopSpeaking } from './speech.js';
-import { resolveBatches, ensureToday, peekToday, studiedBatches } from './daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches } from './daily.js';
 
-const D = { tab: 'today', selected: 'all', pos: 0, revealed: false, card: false, key: '' };
+const D = { tab: 'today', selected: 'all', todaySel: null, pos: 0, revealed: false, card: false, key: '' };
 let keyHandler = null;
 
 export function cleanupDaily() {
@@ -65,11 +65,12 @@ function cardHtml(words) {
 }
 
 /** Draws a list of words as list or flashcards into `host`. */
-function renderWords(host, words, ctx, listKey) {
+function renderWords(host, words, ctx, listKey, onMode) {
   const { progress } = ctx;
   if (D.key !== listKey) { D.key = listKey; D.pos = 0; D.revealed = false; D.card = false; } // a new list always opens as a list
   if (D.pos > words.length - 1) D.pos = Math.max(0, words.length - 1);
   const mode = D.card && words.length ? 'card' : 'list';
+  if (onMode) onMode();
   const ids = words.map((v) => v.id);
 
   // How far this set has come in Train (spaced repetition), so the list shows what is still untouched.
@@ -88,7 +89,7 @@ function renderWords(host, words, ctx, listKey) {
     ${words.length && mode === 'list' ? `<div class="progress-bar" style="margin-bottom:0.75rem;" title="${started} of ${words.length} practised"><div class="progress-fill" style="width:${Math.round((started / words.length) * 100)}%"></div></div>` : ''}
     <div id="dl-words">${words.length === 0 ? '<div class="card">No words in this set.</div>' : mode === 'card' ? cardHtml(words) : wordListHtml(words)}</div>`;
 
-  const setCard = (on) => { D.card = on; D.pos = 0; D.revealed = false; stopSpeaking(); renderWords(host, words, ctx, listKey); };
+  const setCard = (on) => { D.card = on; D.pos = 0; D.revealed = false; stopSpeaking(); renderWords(host, words, ctx, listKey, onMode); };
   const trainBtn = host.querySelector('#dl-train');
   if (trainBtn) trainBtn.onclick = () => ctx.navigate('train', { ids, label: host.dataset.label || 'Daily words', mode: 'mixed' });
   const startBtn = host.querySelector('#fc-start');
@@ -104,8 +105,8 @@ function renderWords(host, words, ctx, listKey) {
       el.onclick = (e) => { if (!e.target.closest('.speak-btn')) ctx.openVocabDetail(ids[Number(el.dataset.i)], ids); };
     });
   } else if (words.length) {
-    const go = (n) => { D.pos = Math.min(Math.max(n, 0), words.length - 1); D.revealed = false; stopSpeaking(); renderWords(host, words, ctx, listKey); };
-    const flip = () => { D.revealed = !D.revealed; renderWords(host, words, ctx, listKey); };
+    const go = (n) => { D.pos = Math.min(Math.max(n, 0), words.length - 1); D.revealed = false; stopSpeaking(); renderWords(host, words, ctx, listKey, onMode); };
+    const flip = () => { D.revealed = !D.revealed; renderWords(host, words, ctx, listKey, onMode); };
     host.querySelector('#fc-prev').onclick = () => go(D.pos - 1);
     host.querySelector('#fc-next').onclick = () => go(D.pos + 1);
     host.querySelector('#fc-flip').onclick = flip;
@@ -128,7 +129,8 @@ export function renderDaily(container, ctx) {
   const { allVocab, progress } = ctx;
   const today = todayKey();
   const batches = resolveBatches(ctx.daily, allVocab);
-  const res = peekToday(progress, batches.length, today);   // looking only: a batch is handed out when the button is pressed
+  const next = peekNext(progress, batches.length);          // looking only: a batch is handed out when an Add button is pressed
+  const mine = todayBatches(progress, today).filter((i) => batches[i]);
   const studied = studiedBatches(progress, today);
   const size = (ctx.daily && ctx.daily.batch_size) || 30;
   if (D.tab === 'studied' && studied.length === 0) D.tab = 'today';
@@ -138,7 +140,7 @@ export function renderDaily(container, ctx) {
     <div class="section-head">
       <div>
         <h2>Daily ${size}</h2>
-        <p class="muted small" style="margin:0.15rem 0 0;">Press the button once a day to get a new set of ${size} words. Earlier sets stay under “Previous days” for review.</p>
+        <p class="muted small" style="margin:0.15rem 0 0;">Add a new set of ${size} words whenever you are ready, as many as you like. Earlier days stay under “Previous days”.</p>
       </div>
     </div>
     <div class="tabs" role="tablist">
@@ -152,33 +154,70 @@ export function renderDaily(container, ctx) {
   const body = container.querySelector('#dl-body');
 
   if (D.tab === 'today') {
-    if (res.state === 'empty') {
-      body.innerHTML = `<div class="card"><h3>No daily words yet</h3><p class="small muted" style="margin:0;">Today’s words have not been chosen yet. Once they are added, you can get a new set of ${size} here once a day.</p></div>`;
-    } else if (res.state === 'finished') {
-      body.innerHTML = `<div class="callout ok"><strong>All ${batches.length} batches are done.</strong> Open the “Previous days” tab to review any of them. New batches appear here when they are added.</div>`;
-    } else if (res.state === 'ready') {
-      body.innerHTML = `
-        <div class="card cta-card">
-          <div><h3 style="margin:0;">Ready for today’s ${size} words?</h3>
-          <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · Batch ${res.index + 1} of ${batches.length}. Nothing is used up until you press the button.</p></div>
-          <button class="btn btn-primary" id="dl-get">Get today’s words</button>
-        </div>`;
-      body.querySelector('#dl-get').onclick = () => {
-        const got = ensureToday(progress, batches.length, today);
-        if (got.state === 'new') saveProgress(progress);
-        renderDaily(container, ctx);
-      };
+    const add = () => {
+      const got = addBatch(progress, batches.length, today);
+      if (got.state === 'new') {
+        saveProgress(progress);
+        D.todaySel = got.index;
+        ctx.toast(`Batch ${got.index + 1} added (${batches[got.index].words.length} words)`);
+      }
+      renderDaily(container, ctx);
+      window.scrollTo(0, 0);
+    };
+    const undo = async () => {
+      const last = mine[mine.length - 1];
+      const ok = await ctx.confirmDialog(`Remove batch ${last + 1}?`, `Batch ${last + 1} goes back to the waiting list and will be offered again by the Add button. Words you already practised from it keep their progress.`, 'Remove', true);
+      if (!ok) return;
+      removeLastBatch(progress, today);
+      saveProgress(progress);
+      D.todaySel = null;
+      ctx.toast(`Batch ${last + 1} removed`);
+      renderDaily(container, ctx);
+    };
+    const addLabel = `+ Add next ${size} words`;
+    const addInfo = next.state === 'ready' ? `Batch ${next.index + 1} of ${batches.length} is next.` : '';
+    if (batches.length === 0) {
+      body.innerHTML = `<div class="card"><h3>No daily words yet</h3><p class="small muted" style="margin:0;">No sets have been added yet. Once they are, you can add a new set of ${size} here.</p></div>`;
+    } else if (mine.length === 0) {
+      body.innerHTML = next.state === 'ready'
+        ? `<div class="card cta-card">
+             <div><h3 style="margin:0;">Ready for ${size} new words?</h3>
+             <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · ${esc(addInfo)} Nothing is used up until you press the button.</p></div>
+             <button class="btn btn-primary" id="dl-get">Get today’s words</button>
+           </div>`
+        : `<div class="callout ok"><strong>All ${batches.length} batches are done.</strong> Open “Previous days” to review any of them. New batches appear here when they are added.</div>`;
+      const g = body.querySelector('#dl-get'); if (g) g.onclick = add;
     } else {
-      const b = batches[res.index];
+      if (D.todaySel !== 'all' && !mine.includes(D.todaySel)) D.todaySel = mine[mine.length - 1]; // default: the newest batch
+      const sel = D.todaySel;
+      const words = sel === 'all' ? mine.flatMap((i) => batches[i].words) : batches[sel].words;
+      const label = sel === 'all' ? `Today’s words (${mine.length} batches)` : `Daily batch ${sel + 1}`;
       body.innerHTML = `
         <div class="card cta-card" style="margin-bottom:0.9rem;">
-          <div><h3 style="margin:0;">Batch ${b.index + 1} <span class="muted small">of ${batches.length}</span></h3>
-          <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · ${b.words.length} words</p></div>
+          <div><h3 style="margin:0;">Today · ${mine.length} ${mine.length === 1 ? 'batch' : 'batches'}</h3>
+          <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · ${mine.reduce((n, i) => n + batches[i].words.length, 0)} words${next.state === 'ready' ? ' · ' + esc(addInfo) : ''}</p></div>
+          <div class="cta-actions">
+            ${next.state === 'ready' ? `<button class="btn btn-primary" id="dl-add">${addLabel}</button>` : '<span class="badge badge-ok">All batches used</span>'}
+            <button class="btn btn-sm btn-ghost" id="dl-undo">Undo last batch</button>
+          </div>
         </div>
-        <div id="dl-words-host"></div>`;
+        ${mine.length > 1 ? `<div class="chip-row" role="group" aria-label="Today’s batches">
+          ${mine.map((i) => `<button class="seg-chip ${sel === i ? 'active' : ''}" data-sel="${i}">Batch ${i + 1}</button>`).join('')}
+          <button class="seg-chip ${sel === 'all' ? 'active' : ''}" data-sel="all">All</button></div>` : ''}
+        <div id="dl-words-host"></div>
+        ${next.state === 'ready' ? `<div class="dl-bottom-add"><button class="btn btn-primary" id="dl-add2">${addLabel}</button></div>` : ''}
+        ${next.state === 'ready' && !(D.card && D.key === 'today:' + sel) ? `<button class="fab-add" id="dl-fab" aria-label="${esc(addLabel)}">+ ${size} words</button>` : ''}`;
+      body.querySelectorAll('[data-sel]').forEach((b) => { b.onclick = () => { D.todaySel = b.dataset.sel === 'all' ? 'all' : Number(b.dataset.sel); renderDaily(container, ctx); }; });
+      body.querySelector('#dl-undo').onclick = undo;
+      ['#dl-add', '#dl-add2', '#dl-fab'].forEach((q) => { const el = body.querySelector(q); if (el) el.onclick = add; });
       const host = body.querySelector('#dl-words-host');
-      host.dataset.label = `Daily batch ${b.index + 1}`;
-      renderWords(host, b.words, ctx, 'today:' + b.index);
+      host.dataset.label = label;
+      renderWords(host, words, ctx, 'today:' + sel, () => {
+        // flashcard mode hides the floating Add button, list mode shows it again
+        const fab = body.querySelector('#dl-fab');
+        if (fab) fab.classList.toggle('hidden', D.card);
+        const bot = body.querySelector('.dl-bottom-add'); if (bot) bot.classList.toggle('hidden', D.card);
+      });
     }
   } else {
     if (D.selected !== 'all' && !studied.some((s) => String(s.index) === String(D.selected))) D.selected = 'all';

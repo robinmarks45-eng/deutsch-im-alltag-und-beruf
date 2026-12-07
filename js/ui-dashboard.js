@@ -1,6 +1,6 @@
 import { esc, todayKey, saveProgress, currentStreak } from './store.js';
 import { summarizeVocabStates, computeCardStatus, dailyCounts } from './srs.js';
-import { resolveBatches, peekToday } from './daily.js';
+import { resolveBatches, peekNext, todayBatches } from './daily.js';
 
 const ROUTINE_STEPS = [
   { id: 'r1', label: 'Today’s session (~8 min)', desc: 'Press “Start today’s session” above: due words first, then a few new ones.' },
@@ -23,19 +23,20 @@ export function renderDashboard(container, ctx) {
 
   // Daily 30 status, so the main daily task is visible from Home too.
   const batches = resolveBatches(ctx.daily, allVocab);
-  const dly = peekToday(progress, batches.length, today);
+  const nextB = peekNext(progress, batches.length);
+  const mineB = todayBatches(progress, today).filter((i) => batches[i]);
   let dailyHtml = '';
-  if (dly.state === 'ready') {
-    dailyHtml = `<div class="card daily-mini"><div><h3 style="margin:0;">Daily ${batches[dly.index].words.length}</h3>
-      <p class="small muted" style="margin:0.1rem 0 0;">Batch ${dly.index + 1} of ${batches.length} is waiting.</p></div>
-      <button class="btn btn-primary" id="dash-daily">Open today’s words</button></div>`;
-  } else if (dly.state === 'ok' && batches[dly.index]) {
-    const w = batches[dly.index].words;
+  if (mineB.length === 0 && nextB.state === 'ready') {
+    dailyHtml = `<div class="card daily-mini"><div><h3 style="margin:0;">Daily ${batches[nextB.index].words.length}</h3>
+      <p class="small muted" style="margin:0.1rem 0 0;">Batch ${nextB.index + 1} of ${batches.length} is waiting.</p></div>
+      <button class="btn btn-primary" id="dash-daily">Open Daily</button></div>`;
+  } else if (mineB.length) {
+    const w = mineB.flatMap((i) => batches[i].words);
     const done = w.filter((v) => computeCardStatus(progress, v.id) !== 'new').length;
-    dailyHtml = `<div class="card daily-mini"><div style="flex:1;min-width:0;"><h3 style="margin:0;">Daily ${w.length} · batch ${dly.index + 1}</h3>
-      <p class="small muted" style="margin:0.1rem 0 0.35rem;">${done} of ${w.length} practised in Train</p>
+    dailyHtml = `<div class="card daily-mini"><div style="flex:1;min-width:0;"><h3 style="margin:0;">Daily today · ${w.length} words</h3>
+      <p class="small muted" style="margin:0.1rem 0 0.35rem;">${done} of ${w.length} practised in Train${nextB.state === 'ready' ? ' · you can add more any time' : ''}</p>
       <div class="progress-bar"><div class="progress-fill" style="width:${Math.round((done / Math.max(1, w.length)) * 100)}%"></div></div></div>
-      <button class="btn ${done < w.length ? 'btn-primary' : ''}" id="dash-daily">${done < w.length ? 'Continue' : 'Review'}</button></div>`;
+      <button class="btn ${done < w.length ? 'btn-primary' : ''}" id="dash-daily">${done < w.length ? 'Continue' : 'Open Daily'}</button></div>`;
   }
 
   const cefrLevels = ['B1', 'B2', 'C1'];
