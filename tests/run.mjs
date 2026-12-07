@@ -83,6 +83,48 @@ t('vocab: no duplicate headwords (same type, case-insensitive)', () => {
   });
 });
 
+t('vocab: study_order is a unique whole number for every entry', () => {
+  const seen = new Set();
+  vocab.forEach((v) => {
+    ok(Number.isInteger(v.study_order), v.id + ' study_order missing');
+    ok(!seen.has(v.study_order), v.id + ' study_order duplicate ' + v.study_order);
+    seen.add(v.study_order);
+  });
+});
+t('vocab: every entry has a tier', () => vocab.forEach((v) => ok(['core', 'common', 'specialist'].includes(v.tier), v.id + ' tier')));
+t('vocab: tier basis is honest (frequency only with a rank that gives that tier)', () => vocab.forEach((v) => {
+  ok(['frequency', 'ai_estimate'].includes(v.tier_basis), v.id + ' tier_basis');
+  if (v.tier_basis === 'frequency') {
+    const ft = v.freq_rank <= 5000 ? 'core' : v.freq_rank <= 15000 ? 'common' : 'specialist';
+    ok(Number.isInteger(v.freq_rank) && ft === v.tier, v.id + ' frequency tier mismatch');
+  }
+  if (v.domain === 'everyday' && v.freq_rank) ok(v.tier_basis === 'frequency', v.id + ' everyday entry with rank must use it');
+}));
+t('vocab: note language tags are de/en only', () => vocab.forEach((v) => {
+  ['notes_lang', 'common_mistake_lang'].forEach((k) => { if (v[k] !== undefined) ok(['de', 'en'].includes(v[k]), v.id + ' ' + k); });
+  if (v.clinical_note !== undefined) ok(v.clinical_note === true, v.id + ' clinical_note');
+}));
+t('vocab: same headword in two entries only for known homographs (different word class)', () => {
+  const ALLOWED = new Set(['vertrauen', 'schaden', 'nutzen', 'misstrauen', 'verfahren', 'mittel', 'tropfen', 'zittern']);
+  const seen = new Map();
+  vocab.forEach((v) => {
+    const k = v.de.toLowerCase();
+    if (seen.has(k)) ok(ALLOWED.has(k), v.id + ' repeats headword ' + v.de + ' (also ' + seen.get(k) + ')');
+    seen.set(k, v.id);
+  });
+});
+t('vocab: nouns have a plural written as a full word, or – for none', () => vocab.filter((v) => v.type === 'noun').forEach((v) => {
+  ok(v.plural && (v.plural === '–' || !/^(die |-|¨|kein |nur )|[()]/.test(v.plural)), v.id + ' plural format: ' + v.plural);
+}));
+t('vocab: one field name per idea (no legacy variants)', () => vocab.forEach((v) => {
+  ['perfect', 'perfekt', 'participle2', 'prateritum', 'preterite', 'past_3sg', 'present_3sg', 'praesens_er', 'case_government', 'conjugation', 'usage_context', 'antonym'].forEach((k) => ok(!(k in v), v.id + ' legacy field ' + k));
+  if (v.partizip2) ok(!/^(hat|ist)\s/.test(v.partizip2), v.id + ' partizip2 contains auxiliary');
+}));
+t('vocab: no medication doses, infusion volumes or device settings in the example sentences (language-only rule)', () => vocab.forEach((v) => {
+  const bad = /\b\d+([.,]\d+)?\s?(mg|µg|mcg|IE|I\.E\.)(?!\/(dl|l)\b)|\b\d+\s?(ml|mmHg)\s?(pro (Stunde|Minute)|\/h)|auf \d+ mmHg|\bmit \d+ mmHg (anlegen|aufpumpen)/i;
+  [v.example_de, ...(v.more_examples || []).map((x) => x.de)].forEach((x) => ok(!bad.test(x), v.id + ' dose/setting in example: ' + x));
+}));
+
 const dlg = J(manifest.dialogues_files[0]);
 t('dialogues: key phrases appear in lines', () => dlg.forEach((d) => {
   const body = d.lines.map((l) => norm(l.de)).join(' | ');

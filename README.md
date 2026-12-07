@@ -9,7 +9,7 @@ No build step: plain HTML, CSS, JavaScript ES modules and JSON files. English in
 | Module | What it does |
 |---|---|
 | Dashboard | One button for today's session (due words first, then a few new ones), streak, progress by level, domain and topic. |
-| Vocabulary | 671 entries, B1 → C1 (248 everyday life, 152 workplace, 271 hospital and surgical nursing): collocations, a second example, register, common mistake, filters (level, topic, tier), sort by learning order, favourites, personal notes, your own words. |
+| Vocabulary | 5,928 entries, B1 → C1 (2,085 everyday life, 1,040 workplace, 2,803 hospital and surgical nursing): collocations, a second example, register, common mistake, filters (level, topic, tier), sort by learning order, favourites, personal notes, your own words. |
 | Train | 8 exercise types: flip card, active recall, cloze, dictation, speak-it, sentence building, situation choice, and "Mixed", which picks exercises automatically. Spaced repetition (SM-2 style). |
 | Dialogues | 11 scenarios with a "Say it yourself" mode. |
 | Speaking | Discourse phrases, repair strategies, timed prompts. |
@@ -20,18 +20,27 @@ No build step: plain HTML, CSS, JavaScript ES modules and JSON files. English in
 A word becomes *mastered* only when you have **produced** it correctly (typed or said it) in at least 3 reviews, with the last interval at 7 days or more. Flip cards, multiple choice and re-ordering chunks never count towards mastery. A missed card comes back later the same day and is marked *weak*.
 
 ### Where the words come from and in what order
-- **Everyday words** were picked from a German word-frequency list (OpenSubtitles, 50k forms; `hermitdave/frequencywords`). New words are introduced in frequency order (`freq_rank` → `study_order`), so the most common ones come first.
+- **Everyday words** were picked from a German word-frequency list (OpenSubtitles, 50k forms; `hermitdave/frequencywords`). Only 438 entries have a `freq_rank`. New words are introduced in `study_order`, a unique number for every entry: tier first (core, common, specialist), then level (B1, B2, C1), then frequency where known, with the three domains mixed in proportion so that all of them move forward together.
 - **Limits of that list:** it is *spoken film and TV subtitle* language, counted per word form, so it is noisy and contains almost no medical vocabulary. It tells you what is common in speech, not what is important on a ward.
-- **Hospital and workplace words have no frequency list.** They are sorted by a judgement tier instead: *core* (needed again and again), *common*, *specialist*. This is an estimate by the AI that wrote them, not a measurement.
+- **Tier and where it comes from.** Every entry has a tier (*core*, *common*, *specialist*) and a `tier_basis`, shown on every card:
+  - `frequency` (341 entries): the tier is set from the frequency rank: core ≤ 5,000, common ≤ 15,000, specialist above. All everyday entries with a rank use it. For hospital and workplace entries the subtitle list may only *raise* a tier, never lower it, because film subtitles under-count ward words (*Narkose* is rank ≈ 17,900).
+  - `ai_estimate` (5,587 entries): the AI's judgement, not a measurement. The card says "AI estimate". The AI was generous: about 46 % of all entries are marked *core*.
+  - Verbs are counted per form (*erkundigen*, *erkundigt* …), so their real rank is better than shown; a few useful verbs therefore land in *specialist*.
 - CEFR levels (B1/B2/C1) are also an AI estimate, not an official classification.
 
 ### Speech
 German speech output uses the browser's `de-DE` voice. Speech recognition only turns your voice into text. **It cannot judge your pronunciation**, and the app never claims that it does.
 
 ## Content status: please read
-The first 106 vocabulary entries, the dialogues and the roleplays were drafted with AI (Gemini, then edited and audited by Claude). The other 565 vocabulary entries were drafted by Claude (several parallel drafts, merged and de-duplicated by script). **None of it has been checked by a native speaker or against a dictionary**, so every entry has `"reviewed": false`. The app says this openly. Entries with a specific doubt carry a `check` note and a badge. You can mark entries as checked yourself (this only changes your own copy). Use a teacher, Duden or DWDS for anything you are unsure about.
+Everything was drafted with AI and **none of it has been checked by a native speaker or against a dictionary**, so every entry has `"reviewed": false` (the app says this openly). Roughly: 4,476 entries were drafted by Gemini, the rest by Claude (some of them picked with a frequency list). The dialogues and roleplays were drafted with AI too.
 
-The content is language-only: no clinical protocols, no dosing. All patients and names are fictional. Nothing here replaces your ward's own procedures.
+What *has* been done: a scripted audit of all entries (unique ids, no empty fields, a working gap for every entry, one field name per idea, plurals written the same way, no duplicate headwords) and a read-through of a sample of about 45 Gemini entries, in which no German error was found. A sample is not proof. Noun genders were also checked against suffix rules (no mismatch found). 7 duplicate entries were removed, and numeric doses, infusion volumes and device settings were taken out of the example sentences to keep the content language-only (lab values and vital signs stay, as they are part of reporting). Entries with a specific doubt carry a `check` note and a badge. You can mark entries as checked yourself (this only changes your own copy). Use a teacher, Duden or DWDS for anything you are unsure about.
+
+### Language of the notes
+About 980 `notes` and 800 `common_mistake` texts are written in German (mostly the hospital entries), the rest in English. They stay in German on purpose: for a B2 → C1 nurse they are reading practice in the register of ward documentation, and translating them with AI would add a second unchecked layer. Each entry carries `notes_lang` / `common_mistake_lang` (a word-count heuristic, so a few mixed texts may be tagged wrong); the app labels German notes *Hinweis (Deutsch)* and *Typischer Fehler*.
+
+### Clinical content
+Example sentences contain no doses or device settings. Some notes, however, do give clinical advice (for example "never as a bolus", normal ranges, positioning rules). 136 such entries are flagged `clinical_note` by a pattern search and show a line saying the advice is AI-drafted, unchecked, and that the ward's procedures and the doctor's order come first. The pattern search will have missed some. All patients and names are fictional. Nothing here replaces your ward's own procedures.
 
 ## Deploy on GitHub Pages
 1. Put all files at the root of the repository (`index.html`, `css/`, `js/`, `data/`, `icons/`, `sw.js`, `manifest.webmanifest`, `.nojekyll`, `README.md`, `tests/`).
@@ -45,6 +54,8 @@ python3 -m http.server 8080
 
 ## Offline and updates
 The service worker is **network-first**: when online you always get the newest files, when offline you get the last copy. You do not need to bump a version number when you change content. Only add new files to `CORE_ASSETS` in `sw.js` so they are available offline from the first visit (the tests check this).
+
+The vocabulary is about 12 MB of JSON (about 3 MB when the server compresses it). It loads in under a second on a normal connection; the first visit on a slow mobile connection will take longer.
 
 ## Backup
 Progress lives in this browser's `localStorage` (key `dab_progress_v1`). Use Settings → Export before clearing browser data or changing phone. The API key is never exported. Import can *merge* (keeps the newer record per word) or *replace*.
@@ -65,5 +76,5 @@ Checks answer grading, the spaced-repetition rules, data structure (unique ids, 
 ## Known limitations
 - Voice quality and German voice availability depend on the phone or browser. Speech recognition does not work in every browser.
 - The online AI roleplay needs internet, your own key and a provider that allows browser requests (CORS). Its German and feedback can contain mistakes.
-- 671 entries are unreviewed. Burmese meanings are the weakest part: for technical terms without a common Burmese word the entry gives an explanation, and some carry a `check` note. A German teacher (for German) and a Burmese-speaking colleague (for Burmese) are the most valuable next step.
+- All 5,928 entries are unreviewed. Burmese meanings are the weakest part: for technical terms without a common Burmese word the entry gives an explanation, and some carry a `check` note. A German teacher (for German) and a Burmese-speaking colleague (for Burmese) are the most valuable next step.
 - Progress is per browser. There is no account or cloud sync; use export/import to move between devices.

@@ -1,7 +1,7 @@
 // Service worker: network-first for everything on this origin, cache as the offline fallback.
 // With network-first there is no need to bump a version for every content change: online users
 // always get the newest files, offline users get the last copy they saw.
-const CACHE_NAME = 'dab-cache-v3';
+const CACHE_NAME = 'dab-cache-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -28,12 +28,35 @@ const CORE_ASSETS = [
   './data/vocab/everyday.json',
   './data/vocab/everyday-2.json',
   './data/vocab/everyday-3.json',
+  './data/vocab/everyday-4.json',
+  './data/vocab/everyday-5.json',
+  './data/vocab/everyday-6.json',
+  './data/vocab/everyday-7.json',
+  './data/vocab/everyday-8.json',
+  './data/vocab/everyday-9.json',
+  './data/vocab/everyday-10.json',
+  './data/vocab/everyday-11.json',
   './data/vocab/work.json',
   './data/vocab/work-2.json',
   './data/vocab/work-3.json',
+  './data/vocab/work-4.json',
+  './data/vocab/work-5.json',
+  './data/vocab/work-6.json',
+  './data/vocab/work-7.json',
   './data/vocab/medical.json',
   './data/vocab/medical-2.json',
   './data/vocab/medical-3.json',
+  './data/vocab/medical-4.json',
+  './data/vocab/medical-5.json',
+  './data/vocab/medical-6.json',
+  './data/vocab/medical-7.json',
+  './data/vocab/medical-8.json',
+  './data/vocab/medical-9.json',
+  './data/vocab/medical-10.json',
+  './data/vocab/medical-11.json',
+  './data/vocab/medical-12.json',
+  './data/vocab/medical-13.json',
+  './data/vocab/medical-14.json',
   './data/dialogues.json',
   './data/speaking.json',
   './data/roleplays.json'

@@ -169,6 +169,8 @@ html, body {
 .badge-cefr { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
 .badge-warn { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
 .badge-ok { background: var(--ok-soft); color: var(--ok); border-color: transparent; }
+.badge-est { border-style: dashed; opacity: 0.85; }
+.callout-clinical { border-left: 3px solid var(--warn); padding-left: 0.5rem; margin: 0.4rem 0; }
 .badge-danger { background: var(--danger-soft); color: var(--danger); border-color: transparent; }
 
 .filters-bar {
