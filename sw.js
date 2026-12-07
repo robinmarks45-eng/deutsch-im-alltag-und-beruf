@@ -1,7 +1,7 @@
 // Service worker: network-first for everything on this origin, cache as the offline fallback.
 // With network-first there is no need to bump a version for every content change: online users
 // always get the newest files, offline users get the last copy they saw.
-const CACHE_NAME = 'dab-cache-v5';
+const CACHE_NAME = 'dab-cache-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -84,7 +84,9 @@ self.addEventListener('activate', (event) => {
 function fetchWithTimeout(request) {
   return new Promise((resolve, reject) => {
     const timer = setTimeout(() => reject(new Error('timeout')), NETWORK_TIMEOUT_MS);
-    fetch(request).then((res) => { clearTimeout(timer); resolve(res); }, (err) => { clearTimeout(timer); reject(err); });
+    // no-cache = always revalidate with the server. Without it the browser's own HTTP cache (GitHub Pages
+    // allows ~10 minutes) can hand out an old app.js next to a new index.html, which breaks navigation.
+    fetch(request, { cache: 'no-cache' }).then((res) => { clearTimeout(timer); resolve(res); }, (err) => { clearTimeout(timer); reject(err); });
   });
 }
 
