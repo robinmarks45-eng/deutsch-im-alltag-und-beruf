@@ -117,3 +117,59 @@ export function shuffle(arr) {
   }
   return a;
 }
+
+/** CSS class for a noun's gender colour (der = blue, die = red, das = green). */
+export function articleClass(article) {
+  return { der: 'art-der', die: 'art-die', das: 'art-das' }[String(article || '').trim()] || '';
+}
+
+/** Headword as HTML with the article coloured by gender. Text is escaped. */
+export function headwordHtml(item) {
+  if (item.type === 'noun' && item.article) {
+    const cls = articleClass(item.article);
+    return `<span class="art ${cls}">${esc(item.article)}</span> ${esc(item.de)}`;
+  }
+  return esc(item.de);
+}
+
+const isForm = (s) => s && !/^[—–-]/.test(String(s).trim());
+
+/**
+ * The essential forms a learner needs next to the headword, as [{label, text}]:
+ * plural for nouns; Präteritum and Perfekt for verbs; comparative / superlative for adjectives.
+ * Placeholders such as "–" or "— (usually ungraded)" are left out.
+ */
+export function essentialForms(item) {
+  if (item.type === 'noun') {
+    if (!item.plural || item.plural === '–' || item.plural === '-') return [{ label: 'Pl.', text: 'no plural', speak: false }];
+    if (item.plural_note === 'plural only') return [{ label: 'Pl.', text: 'plural only', speak: false }];
+    // "die" only before a bare noun: "allergische Schocks" is stored without article, and "die allergische Schocks" would be wrong.
+    const pl = /^[A-ZÄÖÜ]/.test(item.plural) ? `die ${item.plural}` : item.plural;
+    return [{ label: 'Pl.', text: pl, speak: true }];
+  }
+  if (item.type === 'verb') {
+    const out = [];
+    if (isForm(item.praeteritum)) out.push({ label: 'Prät.', text: item.praeteritum, speak: true });
+    if (isForm(item.partizip2)) {
+      // The data writes reflexive participles both as "sich beschwert" and as "entschieden"; show one form: "hat sich entschieden".
+      const p2 = String(item.partizip2).replace(/^sich\s+/, '');
+      const aux = item.auxiliary === 'sein' ? 'ist' : item.auxiliary === 'haben' ? 'hat' : item.auxiliary;
+      out.push({ label: 'Perf.', text: [aux, item.reflexive ? 'sich' : '', p2].filter(Boolean).join(' '), speak: true });
+    }
+    return out;
+  }
+  if (item.type === 'adj') {
+    const out = [];
+    if (isForm(item.comparative)) out.push({ label: 'Komp.', text: item.comparative, speak: true });
+    if (isForm(item.superlative)) out.push({ label: 'Sup.', text: item.superlative, speak: true });
+    return out;
+  }
+  return [];
+}
+
+/** One compact line of forms for lists, e.g. "Pl. die Wunden" or "Prät. vereinbarte · Perf. hat vereinbart". */
+export function formsLineHtml(item) {
+  const f = essentialForms(item);
+  if (!f.length) return '';
+  return `<div class="forms-line">${f.map((x) => `<span><span class="forms-lbl">${esc(x.label)}</span> ${esc(x.text)}</span>`).join('<span class="forms-sep">·</span>')}</div>`;
+}

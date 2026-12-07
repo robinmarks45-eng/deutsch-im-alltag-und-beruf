@@ -1,5 +1,6 @@
 import { esc, todayKey, saveProgress, currentStreak } from './store.js';
 import { summarizeVocabStates, computeCardStatus, dailyCounts } from './srs.js';
+import { resolveBatches, peekToday } from './daily.js';
 
 const ROUTINE_STEPS = [
   { id: 'r1', label: 'Today’s session (~8 min)', desc: 'Press “Start today’s session” above: due words first, then a few new ones.' },
@@ -19,6 +20,23 @@ export function renderDashboard(container, ctx) {
   const dc = dailyCounts({ vocab: allVocab, progress, newLimit, newDoneToday });
   const sessionSize = dc.due + dc.weak + dc.newAvailable;
   const pctToday = Math.min(100, Math.round((todayRec.reviews / target) * 100));
+
+  // Daily 30 status, so the main daily task is visible from Home too.
+  const batches = resolveBatches(ctx.daily, allVocab);
+  const dly = peekToday(progress, batches.length, today);
+  let dailyHtml = '';
+  if (dly.state === 'ready') {
+    dailyHtml = `<div class="card daily-mini"><div><h3 style="margin:0;">Daily ${batches[dly.index].words.length}</h3>
+      <p class="small muted" style="margin:0.1rem 0 0;">Batch ${dly.index + 1} of ${batches.length} is waiting.</p></div>
+      <button class="btn btn-primary" id="dash-daily">Open today’s words</button></div>`;
+  } else if (dly.state === 'ok' && batches[dly.index]) {
+    const w = batches[dly.index].words;
+    const done = w.filter((v) => computeCardStatus(progress, v.id) !== 'new').length;
+    dailyHtml = `<div class="card daily-mini"><div style="flex:1;min-width:0;"><h3 style="margin:0;">Daily ${w.length} · batch ${dly.index + 1}</h3>
+      <p class="small muted" style="margin:0.1rem 0 0.35rem;">${done} of ${w.length} practised in Train</p>
+      <div class="progress-bar"><div class="progress-fill" style="width:${Math.round((done / Math.max(1, w.length)) * 100)}%"></div></div></div>
+      <button class="btn ${done < w.length ? 'btn-primary' : ''}" id="dash-daily">${done < w.length ? 'Continue' : 'Review'}</button></div>`;
+  }
 
   const cefrLevels = ['B1', 'B2', 'C1'];
   const domains = [
@@ -68,6 +86,8 @@ export function renderDashboard(container, ctx) {
         <button class="btn" id="dash-practice">Free practice</button>
       </div>
     </div>
+
+    ${dailyHtml}
 
     <div class="grid-4" style="margin-bottom:1rem;">
       <div class="stat-card">
@@ -191,6 +211,7 @@ export function renderDashboard(container, ctx) {
   on('#dash-weak', () => navigate('train', { scope: 'weak', mode: 'mixed', autostart: true }));
   on('#dash-extra', () => navigate('train', { scope: 'extra', mode: 'mixed', autostart: true }));
   on('#dash-practice', () => navigate('train', { scope: 'all', mode: 'mixed' }));
+  on('#dash-daily', () => navigate('daily'));
 
   container.querySelectorAll('.routine-cb').forEach(cb => {
     cb.onchange = () => {
