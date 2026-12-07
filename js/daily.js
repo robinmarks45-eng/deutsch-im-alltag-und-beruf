@@ -113,28 +113,67 @@ function setsOf(progress) {
   return progress.daily.sets;
 }
 
+export const SET_TYPES = [['all', 'Any'], ['noun', 'Nouns'], ['verb', 'Verbs'], ['adj', 'Adjectives'], ['phrase', 'Phrases']];
+export const SET_DOMAINS = [['all', 'Any'], ['everyday', 'Everyday'], ['work', 'Workplace'], ['medical', 'Nursing']];
+const TYPE_WORD = { noun: 'nouns', verb: 'verbs', adj: 'adjectives', phrase: 'phrases' };
+const DOMAIN_WORD = { everyday: 'everyday', work: 'workplace', medical: 'nursing' };
+
+/** A filter may be a level string ('B1') or {level, type, domain}; 'all' or missing means no restriction. */
+function norm(filter) {
+  const f = typeof filter === 'string' ? { level: filter } : (filter || {});
+  return { level: f.level || 'all', type: f.type || 'all', domain: f.domain || 'all' };
+}
+
+/** Short name of a set, e.g. "B1 verbs", "B2 nursing nouns", "Mixed set". */
+export function setLabel(set) {
+  const f = norm(set);
+  const parts = [f.level !== 'all' ? f.level : '', DOMAIN_WORD[f.domain] || '', TYPE_WORD[f.type] || ''].filter(Boolean);
+  if (!parts.length) return 'Mixed set';
+  return parts.join(' ') + (f.type === 'all' ? ' set' : '');
+}
+
 /** Words that a level set may still draw from, best first. */
-export function levelPool(allVocab, dailyData, progress, level) {
+export function levelPool(allVocab, dailyData, progress, filter) {
+  const f = norm(filter);
   const taken = new Set();
   ((dailyData && dailyData.batches) || []).forEach((b) => (Array.isArray(b) ? b : (b && b.ids) || []).forEach((id) => taken.add(id)));
   ((progress.daily && progress.daily.sets) || []).forEach((s) => (s.ids || []).forEach((id) => taken.add(id)));
   return allVocab
-    .filter((v) => v.cefr === level && !taken.has(v.id) && !v.check && !String(v.id).startsWith('custom-'))
+    .filter((v) => (f.level === 'all' || v.cefr === f.level) && (f.type === 'all' || v.type === f.type) && (f.domain === 'all' || v.domain === f.domain)
+      && !taken.has(v.id) && !v.check && !String(v.id).startsWith('custom-'))
     .sort((a, b) => (a.study_order ?? 99999) - (b.study_order ?? 99999));
 }
 
-/** How many words are left per level: {B1: n, B2: n, C1: n}. */
-export function levelCounts(allVocab, dailyData, progress, levels = ['B1', 'B2', 'C1']) {
+/** How many words are left per level: {B1: n, B2: n, C1: n}, optionally within a type / domain. */
+export function levelCounts(allVocab, dailyData, progress, levels = ['B1', 'B2', 'C1'], rest = {}) {
   const out = {};
-  levels.forEach((l) => { out[l] = levelPool(allVocab, dailyData, progress, l).length; });
+  levels.forEach((l) => { out[l] = levelPool(allVocab, dailyData, progress, { ...rest, level: l }).length; });
   return out;
 }
 
-/** Create a level set from the next `size` words of that level. Returns {state:'new', set} or {state:'empty'}. */
-export function addLevelSet(progress, allVocab, dailyData, level, size, today, now = Date.now()) {
-  const pool = levelPool(allVocab, dailyData, progress, level).slice(0, size);
-  if (!pool.length) return { state: 'empty', set: null };
-  const set = { id: 's' + now.toString(36) + setsOf(progress).length, date: today, level, ids: pool.map((v) => v.id) };
+/**
+ * Take `size` words from a pool (best first). With no type chosen the set is mixed like the numbered batches:
+ * phrases make up at most ~40 %, filled up with more phrases only if there are not enough other words.
+ */
+export function pickWords(pool, size, type = 'all') {
+  if (type !== 'all') return pool.slice(0, size);
+  const maxPhrases = Math.floor(size * 0.4);
+  const out = []; const skipped = [];
+  let ph = 0;
+  for (const v of pool) {
+    if (out.length >= size) break;
+    if (v.type === 'phrase') { if (ph < maxPhrases) { out.push(v); ph++; } else skipped.push(v); } else out.push(v);
+  }
+  for (const v of skipped) { if (out.length >= size) break; out.push(v); }
+  return out;
+}
+
+/** Create a set from the next `size` words that match the filter. Returns {state:'new', set} or {state:'empty'}. */
+export function addLevelSet(progress, allVocab, dailyData, filter, size, today, now = Date.now()) {
+  const f = norm(filter);
+  const picked = pickWords(levelPool(allVocab, dailyData, progress, f), size, f.type);
+  if (!picked.length) return { state: 'empty', set: null };
+  const set = { id: 's' + now.toString(36) + setsOf(progress).length, date: today, level: f.level, type: f.type, domain: f.domain, ids: picked.map((v) => v.id) };
   setsOf(progress).push(set);
   return { state: 'new', set };
 }

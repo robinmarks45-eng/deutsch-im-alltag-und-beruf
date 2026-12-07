@@ -278,6 +278,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
   background: var(--text); color: var(--bg); padding: 0.55rem 1rem;
   border-radius: 99px; font-size: 0.88rem; font-weight: 600; box-shadow: var(--shadow);
 }
+@media (max-width: 819px) { .toast { bottom: 8.4rem; max-width: 92vw; text-align: center; } }
 @media (min-width: 820px) { .toast { bottom: 1.5rem; } }
 
 /* ---- additions: icons, focus, dashboard call-to-action, in-app dialogs ---- */
@@ -418,3 +419,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 [data-theme="dark"] .fab-add { color: #09201e; }
 @media (min-width: 820px) { .fab-add { bottom: 1.5rem; right: 1.75rem; } .dl-bottom-add { margin-bottom: 1.5rem; } }
 .dl-bottom-add { gap: 0.5rem; flex-wrap: wrap; }
+
+/* Add by level dialog */
+.opt-group { margin-bottom: 0.6rem; }
+.opt-title { font-size: 0.78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.3rem; }
+.opt-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.modal-small .dialog-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
