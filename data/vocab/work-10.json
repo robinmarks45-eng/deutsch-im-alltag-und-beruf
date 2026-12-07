@@ -1,0 +1,3950 @@
+[
+  {
+    "type": "phrase",
+    "de": "Lass uns kurz festhalten, was für morgen noch offen bleibt.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "Let's briefly note down what remains open for tomorrow.",
+    "meaning_my": "မနက်ဖြန်အတွက် ဘာတွေကျန်သေးလဲဆိုတာ ခဏမှတ်သားထားရအောင်။",
+    "example_de": "Am Ende unserer Einarbeitungswoche lass uns kurz festhalten, was für morgen noch offen bleibt.",
+    "example_en": "At the end of our onboarding week, let's briefly note down what remains open for tomorrow.",
+    "example_my": "လုပ်ငန်းခွင်မိတ်ဆက်သင်ကြားတဲ့အပတ်အဆုံးမှာ မနက်ဖြန်အတွက် ဘာတွေကျန်သေးလဲဆိုတာ ခဏမှတ်သားထားရအောင်။",
+    "more_examples": [
+      {
+        "de": "Im Einarbeitungskatalog halten wir alle bereits geübten Tätigkeiten schriftlich fest.",
+        "en": "In the onboarding checklist, we record all already practiced tasks in writing.",
+        "my": "လုပ်ငန်းခွင်သင်ကြားမှုစာရင်းထဲမှာ လေ့ကျင့်ပြီးသားအလုပ်တွေအားလုံးကို စာနဲ့မှတ်တမ်းတင်ထားတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "schriftlich festhalten",
+        "note": "to record in writing"
+      },
+      {
+        "phrase": "offene Punkte klären",
+        "note": "to clarify open items"
+      }
+    ],
+    "register": "neutral",
+    "notes": "'festhalten' means both 'to hold onto' and 'to record/capture in writing or agreement'.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'halten' without the separable prefix 'fest'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "summarizing remaining onboarding items",
+    "alternatives": [
+      "Welche Themen wollen wir morgen noch üben?",
+      "Notieren wir uns kurz die offenen Lernziele."
+    ],
+    "id": "wk-1541",
+    "study_order": 3645
+  },
+  {
+    "type": "phrase",
+    "de": "Wenn dir etwas an unseren Abläufen auffällt, sag es uns gern.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "If you notice anything about our workflows, please feel free to tell us.",
+    "meaning_my": "ကျွန်တော်တို့ရဲ့ လုပ်ငန်းစဉ်တွေနဲ့ပတ်သက်ပြီး သတိထားမိတာရှိရင် ပွင့်ပွင့်လင်းလင်း ပြောပြပါနော်။",
+    "example_de": "Ein frischer Blick von außen ist wertvoll – wenn dir etwas an unseren Abläufen auffällt, sag es uns gern.",
+    "example_en": "A fresh outside perspective is valuable—if you notice anything about our workflows, please feel free to tell us.",
+    "example_my": "အပြင်ကလာတဲ့ အမြင်သစ်က တကယ်တန်ဖိုးရှိပါတယ်၊ ကျွန်တော်တို့ရဲ့ လုပ်ငန်းစဉ်တွေမှာ သတိထားမိတာရှိရင် ပွင့်ပွင့်လင်းလင်း ပြောပြပါနော်။",
+    "more_examples": [
+      {
+        "de": "Neue Mitarbeitende entdecken oft Verbesserungsmöglichkeiten, die wir im Alltag übersehen.",
+        "en": "New employees often spot improvement opportunities that we overlook in daily routine.",
+        "my": "ဝန်ထမ်းအသစ်တွေက နေ့စဉ်လုပ်ရိုးလုပ်စဉ်ထဲမှာ ကျွန်တော်တို့ မမြင်မိတဲ့ တိုးတက်စရာအချက်တွေကို တွေ့တတ်ကြတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein frischer Blick von außen",
+        "note": "a fresh pair of eyes from outside"
+      },
+      {
+        "phrase": "Verbesserungsvorschläge einbringen",
+        "note": "to contribute improvement suggestions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Invites upward/peer feedback from newcomers, countering 'Betriebsblindheit' (organizational blindness).",
+    "notes_lang": "en",
+    "common_mistake": "Using 'auf unseren Abläufen' instead of 'an unseren Abläufen'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "inviting fresh perspectives from newcomers",
+    "alternatives": [
+      "Wir freuen uns immer über Anregungen von neuen Kolleginnen.",
+      "Sag ruhig, wenn du irgendwo eine bessere Lösung kennst."
+    ],
+    "id": "wk-1542",
+    "study_order": 3649
+  },
+  {
+    "type": "phrase",
+    "de": "Ich hätte da eine kleine Anregung zur Übergabe.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "I'd have a small suggestion regarding handover.",
+    "meaning_my": "တာဝန်လွှဲပြောင်းမှုနဲ့ပတ်သက်ပြီး အကြံပြုချက်လေးတစ်ခု ရှိပါတယ်။",
+    "example_de": "Wenn es gerade passt: Ich hätte da eine kleine Anregung zur Übergabe.",
+    "example_en": "If now is a good time: I'd have a small suggestion regarding handover.",
+    "example_my": "အခုအချိန်အဆင်ပြေမယ်ဆိုရင် တာဝန်လွှဲပြောင်းမှုနဲ့ပတ်သက်ပြီး အကြံပြုချက်လေးတစ်ခု ရှိပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Ihre Anregung zur besseren Strukturierung der Visitenliste wurde direkt umgesetzt.",
+        "en": "Your suggestion for better structuring the rounds list was implemented right away.",
+        "my": "လူနာလှည့်ကြည့်စာရင်းကို ပိုစနစ်တကျဖြစ်အောင် အကြံပြုချက်ကို ချက်ချင်းအကောင်အထည်ဖော်လိုက်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine Anregung geben",
+        "note": "to offer a constructive suggestion"
+      },
+      {
+        "phrase": "etwas direkt umsetzen",
+        "note": "to implement something directly"
+      }
+    ],
+    "register": "formal",
+    "notes": "'Anregung' is softer and more collaborative than 'Kritik' or 'Verbesserungsvorschlag'.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'Anregung' (suggestion/inspiration) with 'Aufregung' (excitement/agitation).",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "introducing a gentle workflow suggestion",
+    "alternatives": [
+      "Darf ich einen kleinen Vorschlag machen?",
+      "Ich hätte eine Idee, wie wir die Übergabe noch klarer machen können."
+    ],
+    "id": "wk-1543",
+    "study_order": 3652
+  },
+  {
+    "type": "phrase",
+    "de": "Mir war gar nicht bewusst, dass das so bei dir ankam.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "I wasn't aware at all that it came across that way to you.",
+    "meaning_my": "အဲဒီလိုမျိုး ခံစားသွားရမယ်လို့ ကျွန်တော် လုံးဝမသိလိုက်မိဘူး။",
+    "example_de": "Danke, dass du es ansprichst – mir war gar nicht bewusst, dass das so bei dir ankam.",
+    "example_en": "Thank you for bringing it up—I wasn't aware at all that it came across that way to you.",
+    "example_my": "ထုတ်ပြောပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်၊ အဲဒီလိုမျိုး ခံစားသွားရမယ်လို့ ကျွန်တော် လုံးဝမသိလိုက်မိဘူး။",
+    "more_examples": [
+      {
+        "de": "Manchmal klaffen eigene Absicht und Wirkung beim Gegenüber weit auseinander.",
+        "en": "Sometimes one's own intention and its effect on the other person diverge widely.",
+        "my": "တစ်ခါတလေ ကိုယ့်ရဲ့ရည်ရွယ်ချက်နဲ့ တစ်ဖက်လူအပေါ် သက်ရောက်ပုံက အများကြီးကွာဟနေတတ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "bei jemandem ankommen",
+        "note": "to come across to someone"
+      },
+      {
+        "phrase": "sich einer Sache bewusst sein",
+        "note": "to be aware of something"
+      }
+    ],
+    "register": "neutral",
+    "notes": "De-escalates interpersonal misunderstandings gracefully without getting defensive.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'ich war nicht bewusst' instead of dative 'mir war nicht bewusst'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "acknowledging unintended impact in feedback",
+    "alternatives": [
+      "Oh, das habe ich so gar nicht bemerkt – danke für die Klarstellung.",
+      "Tut mir leid, dass das falsch rüberkam."
+    ],
+    "id": "wk-1544",
+    "study_order": 3656
+  },
+  {
+    "type": "phrase",
+    "de": "Wollen wir die Checkliste für die Einarbeitung kurz aktualisieren?",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "Shall we briefly update the onboarding checklist?",
+    "meaning_my": "လုပ်ငန်းခွင်သင်ကြားမှု စစ်ဆေးရန်စာရင်းကို ခဏပြန်ဖြည့်စွက်လိုက်ကြမလား။",
+    "example_de": "Du hast heute zum ersten Mal eine Aufnahme allein vorbereitet – wollen wir die Checkliste für die Einarbeitung kurz aktualisieren?",
+    "example_en": "You prepared an admission on your own for the first time today—shall we briefly update the onboarding checklist?",
+    "example_my": "ဒီနေ့ လူနာအသစ်လက်ခံဖို့ ကိုယ်တိုင်ပထမဆုံးပြင်ဆင်နိုင်ခဲ့ပြီဆိုတော့ လုပ်ငန်းခွင်သင်ကြားမှု စစ်ဆေးရန်စာရင်းကို ခဏပြန်ဖြည့်စွက်လိုက်ကြမလား။",
+    "more_examples": [
+      {
+        "de": "Die abgehakte Einarbeitungscheckliste wird am Ende der Probezeit an die Leitung übergeben.",
+        "en": "The signed-off onboarding checklist is handed to management at the end of the probation period.",
+        "my": "အမှန်ခြစ်ပြီးသား လုပ်ငန်းခွင်သင်ကြားမှုစာရင်းကို အစမ်းခန့်ကာလအဆုံးမှာ တာဝန်ခံဆီ တင်ပြရတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Checkliste abhaken",
+        "note": "to tick off the checklist"
+      },
+      {
+        "phrase": "das Einarbeitungskonzept",
+        "note": "structured onboarding concept/plan"
+      }
+    ],
+    "register": "neutral",
+    "notes": "German hospitals use formal 'Einarbeitungsbögen' or checklists that both mentor and new hire sign.",
+    "notes_lang": "en",
+    "common_mistake": "Forgetting to document completed onboarding milestones, which can cause issues during Probezeit reviews.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "tracking onboarding milestones formally",
+    "alternatives": [
+      "Tragen wir das gleich im Einarbeitungsbogen ein.",
+      "Lass uns kurz abhaken, was du schon sicher beherrschst."
+    ],
+    "id": "wk-1545",
+    "study_order": 3659
+  },
+  {
+    "type": "phrase",
+    "de": "Ich möchte dir eine konstruktive Rückmeldung entlang der Fakten geben.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "I would like to give you constructive feedback based on the facts.",
+    "meaning_my": "အချက်အလက်တွေအပေါ် အခြေခံပြီး အပြုသဘောဆောင်တဲ့ အကြံပြုချက်တစ်ခု ပေးချင်ပါတယ်။",
+    "example_de": "Lass uns kurz ins Dienstzimmer gehen – ich möchte dir eine konstruktive Rückmeldung entlang der Fakten geben.",
+    "example_en": "Let's step into the duty room briefly—I would like to give you constructive feedback based on the facts.",
+    "example_my": "တာဝန်ကျအခန်းထဲ ခဏဝင်ရအောင်၊ အချက်အလက်တွေအပေါ် အခြေခံပြီး အပြုသဘောဆောင်တဲ့ အကြံပြုချက်တစ်ခု ပေးချင်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Rückmeldungen entlang überprüfbarer Fakten lassen sich deutlich leichter annehmen.",
+        "en": "Feedback grounded in verifiable facts is much easier to accept.",
+        "my": "စစ်ဆေးအတည်ပြုနိုင်တဲ့ အချက်အလက်တွေအပေါ် အခြေခံတဲ့ အကြံပြုချက်တွေက လက်ခံရပိုလွယ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "konstruktive Rückmeldung",
+        "note": "constructive feedback"
+      },
+      {
+        "phrase": "entlang der Fakten argumentieren",
+        "note": "to argue strictly along the facts"
+      }
+    ],
+    "register": "formal",
+    "notes": "Ideal C1 framing for Oberärzte, Stationsleitungen, or Praxisanleiter conducting formal feedback sessions.",
+    "notes_lang": "en",
+    "common_mistake": "Mixing personal speculation with factual observations during a critical review.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "framing formal, fact-based feedback",
+    "alternatives": [
+      "Ich möchte sachlich mit dir besprechen, was mir aufgefallen ist.",
+      "Lass uns gemeinsam auf die konkreten Fakten schauen."
+    ],
+    "id": "wk-1546",
+    "study_order": 7412
+  },
+  {
+    "type": "phrase",
+    "de": "Während der Probezeit findet ein strukturiertes Halbjahresgespräch statt.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "During the probation period, a structured six-month review takes place.",
+    "meaning_my": "အစမ်းခန့်ကာလအတွင်းမှာ စနစ်တကျ ခြောက်လပြည့် သုံးသပ်ဆွေးနွေးပွဲ ပြုလုပ်လေ့ရှိပါတယ်။",
+    "example_de": "Keine Sorge, das ist Standard: Während der Probezeit findet ein strukturiertes Halbjahresgespräch statt.",
+    "example_en": "Don't worry, that's standard: during the probation period, a structured six-month review takes place.",
+    "example_my": "စိတ်မပူပါနဲ့၊ ဒါက ပုံမှန်လုပ်ထုံးလုပ်နည်းပါ၊ အစမ်းခန့်ကာလအတွင်း စနစ်တကျ ခြောက်လပြည့် သုံးသပ်ဆွေးနွေးပွဲ ပြုလုပ်လေ့ရှိပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Im Probezeitgespräch werden gegenseitige Erwartungen und Entwicklungsziele festgehalten.",
+        "en": "In the probation review, mutual expectations and development goals are documented.",
+        "my": "အစမ်းခန့်ကာလ သုံးသပ်ဆွေးနွေးပွဲမှာ အပြန်အလှန်မျှော်လင့်ချက်တွေနဲ့ တိုးတက်မှုပန်းတိုင်တွေကို မှတ်တမ်းတင်ထားတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Probezeit bestehen",
+        "note": "to pass the probation period"
+      },
+      {
+        "phrase": "ein strukturiertes Gespräch führen",
+        "note": "to hold a structured review"
+      }
+    ],
+    "register": "formal",
+    "notes": "In Germany, hospital employment contracts normally have a 6-month Probezeit with a formal review around month 3–5.",
+    "notes_lang": "en",
+    "common_mistake": "Assuming a Probezeitgespräch only happens when something went wrong.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "explaining German probation review procedures",
+    "alternatives": [
+      "Vor Ablauf der Probezeit führen wir ein reguläres Feedbackgespräch.",
+      "Nach drei Monaten gibt es ein formelles Zwischengespräch."
+    ],
+    "id": "wk-1547",
+    "study_order": 7416
+  },
+  {
+    "type": "phrase",
+    "de": "Wir arbeiten nach dem Vier-Augen-Prinzip bei allen risikoreichen Tätigkeiten.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "We work according to the dual-check (four-eyes) principle for all high-risk tasks.",
+    "meaning_my": "အန္တရာယ်များတဲ့ လုပ်ငန်းစဉ်အားလုံးမှာ နှစ်ယောက်တိုက်ဆိုင်စစ်ဆေးတဲ့စနစ်နဲ့ အလုပ်လုပ်ပါတယ်။",
+    "example_de": "Gerade bei Blutprodukten gilt: Wir arbeiten nach dem Vier-Augen-Prinzip bei allen risikoreichen Tätigkeiten.",
+    "example_en": "Especially with blood products: we work according to the dual-check principle for all high-risk tasks.",
+    "example_my": "အထူးသဖြင့် သွေးသွင်းပစ္စည်းတွေမှာ အန္တရာယ်များတဲ့ လုပ်ငန်းစဉ်အားလုံးအတွက် နှစ်ယောက်တိုက်ဆိုင်စစ်ဆေးတဲ့စနစ်နဲ့ အလုပ်လုပ်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Das Vier-Augen-Prinzip ist ein zentraler Baustein der Patientensicherheit im Krankenhaus.",
+        "en": "The dual-check principle is a central pillar of patient safety in hospitals.",
+        "my": "နှစ်ယောက်တိုက်ဆိုင်စစ်ဆေးတဲ့စနစ်ဟာ ဆေးရုံတွေမှာ လူနာဘေးကင်းရေးရဲ့ အဓိကအခြေခံအုတ်မြစ်ဖြစ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "das Vier-Augen-Prinzip",
+        "note": "the four-eyes / double-check principle"
+      },
+      {
+        "phrase": "risikoreiche Tätigkeiten absichern",
+        "note": "to safeguard high-risk procedures"
+      }
+    ],
+    "register": "formal",
+    "notes": "Mandatory clinical safety concept in German hospitals; never take a colleague asking for a double-check as distrust.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'unter vier Augen' (privately) with 'Vier-Augen-Prinzip' (independent safety double-check).",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "teaching clinical safety verification standards",
+    "alternatives": [
+      "Solche Schritte prüfen wir immer zu zweit gegen.",
+      "Hier ist eine doppelte Kontrolle zwingend vorgeschrieben."
+    ],
+    "id": "wk-1548",
+    "study_order": 7419
+  },
+  {
+    "type": "phrase",
+    "de": "Können wir das als Beinahe-Fehler anonym im CIRS melden?",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "Can we report this anonymously as a near-miss in CIRS?",
+    "meaning_my": "ဒါကို အမှားဖြစ်လုနီးပါးအခြေအနေအဖြစ် CIRS စနစ်ထဲမှာ အမည်မဖော်ဘဲ တင်ပြထားလို့ရမလား။",
+    "example_de": "Es ist niemandem etwas passiert, aber können wir das als Beinahe-Fehler anonym im CIRS melden?",
+    "example_en": "Nothing happened to anyone, but can we report this anonymously as a near-miss in CIRS?",
+    "example_my": "ဘယ်သူ့ကိုမှ ထိခိုက်မှုမရှိခဲ့ပေမယ့် ဒါကို အမှားဖြစ်လုနီးပါးအခြေအနေအဖြစ် CIRS စနစ်ထဲမှာ အမည်မဖော်ဘဲ တင်ပြထားလို့ရမလား။",
+    "more_examples": [
+      {
+        "de": "Das CIRS dient dazu, aus Beinahe-Fehlern systemisch zu lernen, ohne Einzelne zu beschuldigen.",
+        "en": "CIRS serves to learn systemically from near-misses without blaming individuals.",
+        "my": "CIRS စနစ်ဟာ တစ်ဦးတစ်ယောက်ကို အပြစ်တင်ဖို့မဟုတ်ဘဲ အမှားဖြစ်လုနီးပါးကိစ္စတွေကနေ စနစ်တစ်ခုလုံး သင်ခန်းစာယူနိုင်ဖို့ ဖြစ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein Beinahe-Fehler",
+        "note": "a near-miss incident"
+      },
+      {
+        "phrase": "im CIRS melden",
+        "note": "to report in the Critical Incident Reporting System"
+      }
+    ],
+    "register": "formal",
+    "notes": "CIRS (Critical Incident Reporting System) is mandatory across German hospitals for anonymous patient-safety learning.",
+    "notes_lang": "en",
+    "common_mistake": "Thinking CIRS is a disciplinary reporting tool rather than a strictly anonymous learning system.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "using hospital safety reporting systems",
+    "alternatives": [
+      "Das ist ein klassischer Fall für eine CIRS-Meldung.",
+      "Lass uns diesen Beinahe-Zwischenfall im Fehlermeldesystem erfassen."
+    ],
+    "id": "wk-1549",
+    "study_order": 7423
+  },
+  {
+    "type": "phrase",
+    "de": "Die Praxisanleitung begleitet dich gezielt bei den ersten komplexen Maßnahmen.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "The clinical instructor guides you specifically through your first complex procedures.",
+    "meaning_my": "လက်တွေ့သင်ကြားရေးနည်းပြက ပထမဆုံး ရှုပ်ထွေးတဲ့ကုသမှုလုပ်ငန်းစဉ်တွေမှာ သေချာတွဲဖက်လမ်းညွှန်ပေးပါလိမ့်မယ်။",
+    "example_de": "Du wirst nicht ins kalte Wasser geworfen – die Praxisanleitung begleitet dich gezielt bei den ersten komplexen Maßnahmen.",
+    "example_en": "You won't be thrown in at the deep end—the clinical instructor guides you specifically through your first complex procedures.",
+    "example_my": "အစိမ်းသက်သက် ပစ်ထားမှာမဟုတ်ပါဘူး၊ လက်တွေ့သင်ကြားရေးနည်းပြက ပထမဆုံး ရှုပ်ထွေးတဲ့လုပ်ငန်းစဉ်တွေမှာ သေချာတွဲဖက်လမ်းညွှန်ပေးပါလိမ့်မယ်။",
+    "more_examples": [
+      {
+        "de": "Für die Praxisanleitung sind feste Zeiten im Dienstplan hinterlegt.",
+        "en": "Dedicated hours for clinical instruction are scheduled in the duty roster.",
+        "my": "လက်တွေ့သင်ကြားမှုအတွက် တာဝန်ဇယားထဲမှာ သီးသန့်အချိန်တွေ ထည့်သွင်းသတ်မှတ်ထားပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Praxisanleitung",
+        "note": "certified clinical nursing instructor/preceptor"
+      },
+      {
+        "phrase": "jemanden gezielt begleiten",
+        "note": "to mentor/accompany someone purposefully"
+      }
+    ],
+    "register": "formal",
+    "notes": "'Praxisanleiter/in' is a legally defined, certified mentoring role in German nursing training and onboarding.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'Praxisanleitung' (hospital clinical preceptor) with 'Arztpraxis' (outpatient doctor's office).",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "explaining formal clinical preceptorship",
+    "alternatives": [
+      "Deine Praxisanleiterin plant feste Anleitungszeiten mit dir ein.",
+      "Bei neuen Tätigkeiten wirst du fachlich eng begleitet."
+    ],
+    "cloze": "die Praxisanleitung begleitet dich gezielt bei den ersten komplexen Maßnahmen",
+    "id": "wk-1550",
+    "study_order": 7426
+  },
+  {
+    "type": "phrase",
+    "de": "Es ist wichtig, zwischen Sachebene und Beziehungsebene zu trennen.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "It's important to separate the factual level from the relationship level.",
+    "meaning_my": "အလုပ်အကြောင်းအရာအပိုင်းနဲ့ ပုဂ္ဂိုလ်ရေးဆက်ဆံရေးအပိုင်းကို ခွဲခြားထားဖို့ အရေးကြီးပါတယ်။",
+    "example_de": "In einer kritischen Nachbesprechung ist es wichtig, zwischen Sachebene und Beziehungsebene zu trennen.",
+    "example_en": "In a critical debriefing, it's important to separate the factual level from the relationship level.",
+    "example_my": "ဝေဖန်သုံးသပ်တဲ့ ဆွေးနွေးပွဲမှာ အလုပ်အကြောင်းအရာအပိုင်းနဲ့ ပုဂ္ဂိုလ်ရေးဆက်ဆံရေးအပိုင်းကို ခွဲခြားထားဖို့ အရေးကြီးပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Wenn wir auf der Sachebene bleiben, finden wir deutlich schneller eine tragfähige Lösung.",
+        "en": "When we stay on the factual level, we find a viable solution much faster.",
+        "my": "အလုပ်အကြောင်းအရာအပိုင်းမှာပဲ အာရုံစိုက်ဆွေးနွေးရင် ခိုင်မာတဲ့အဖြေကို အများကြီးပိုမြန်မြန် ရှာတွေ့နိုင်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "auf der Sachebene bleiben",
+        "note": "to stay objective/on the factual level"
+      },
+      {
+        "phrase": "die Beziehungsebene wahren",
+        "note": "to protect the interpersonal relationship"
+      }
+    ],
+    "register": "formal",
+    "notes": "Rooted in Schulz von Thun's 4-ears communication model, widely taught in German medical communication training.",
+    "notes_lang": "en",
+    "common_mistake": "Forgetting 'zu' before 'trennen' ('wichtig, zwischen ... trennen').",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "maintaining objectivity in difficult feedback",
+    "alternatives": [
+      "Mir geht es hier rein um die Sache, nicht um dich persönlich.",
+      "Lass uns das bitte strikt sachlich betrachten."
+    ],
+    "cloze": "ist es wichtig, zwischen Sachebene und Beziehungsebene zu trennen",
+    "id": "wk-1551",
+    "study_order": 7430
+  },
+  {
+    "type": "phrase",
+    "de": "Ich spüre gerade eine gewisse Spannung – wollen wir das kurz klären?",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "I sense a certain tension right now—shall we briefly clear the air?",
+    "meaning_my": "အခုလောလောဆယ် တင်းမာမှုနည်းနည်းရှိနေသလို ခံစားရတယ်၊ ခဏလောက် ရှင်းလင်းဆွေးနွေးလိုက်ကြမလား။",
+    "example_de": "Bevor wir so in den nächsten Dienst gehen: Ich spüre gerade eine gewisse Spannung – wollen wir das kurz klären?",
+    "example_en": "Before we head into the next shift like this: I sense a certain tension right now—shall we briefly clear the air?",
+    "example_my": "ဒီအတိုင်း နောက်တာဝန်ချိန်ထဲ မဝင်ခင် ပြောပါရစေ၊ အခု တင်းမာမှုနည်းနည်းရှိနေသလို ခံစားရတယ်၊ ခဏလောက် ရှင်းလင်းဆွေးနွေးလိုက်ကြမလား။",
+    "more_examples": [
+      {
+        "de": "Ungeklärte Spannungen im Team belasten auf Dauer die Zusammenarbeit auf Station.",
+        "en": "Unresolved tensions in the team burden collaboration on the ward in the long run.",
+        "my": "အဖွဲ့ထဲမှာ မရှင်းလင်းဘဲထားတဲ့ တင်းမာမှုတွေက ရေရှည်မှာ လူနာဆောင်ပူးပေါင်းဆောင်ရွက်မှုကို ထိခိုက်စေတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Spannungen abbauen",
+        "note": "to reduce/defuse tension"
+      },
+      {
+        "phrase": "die Luft reinigen",
+        "note": "idiom: to clear the air"
+      }
+    ],
+    "register": "neutral",
+    "notes": "High-EQ conflict-resolution opener that names the elephant in the room without blaming.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'Du bist angespannt' (mind-reading) instead of 'Ich spüre gerade eine gewisse Spannung'.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "addressing unspoken team tension proactively",
+    "alternatives": [
+      "Ich habe das Gefühl, zwischen uns steht noch etwas im Raum.",
+      "Lass uns das kurz aus der Welt schaffen."
+    ],
+    "id": "wk-1552",
+    "study_order": 7433
+  },
+  {
+    "type": "phrase",
+    "de": "Wir sollten die Aufgabenabgrenzung zwischen Pflege und ärztlichem Dienst klar halten.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "We should keep the division of responsibilities between nursing and medical staff clear.",
+    "meaning_my": "သူနာပြုအဖွဲ့နဲ့ ဆရာဝန်အဖွဲ့ကြား တာဝန်ခွဲဝေသတ်မှတ်ချက်ကို ရှင်းရှင်းလင်းလင်း ထားသင့်တယ်။",
+    "example_de": "Um Doppelarbeit zu vermeiden, sollten wir die Aufgabenabgrenzung zwischen Pflege und ärztlichem Dienst klar halten.",
+    "example_en": "To avoid duplicate work, we should keep the division of responsibilities between nursing and medical staff clear.",
+    "example_my": "အလုပ်နှစ်ထပ်မဖြစ်အောင် သူနာပြုအဖွဲ့နဲ့ ဆရာဝန်အဖွဲ့ကြား တာဝန်ခွဲဝေသတ်မှတ်ချက်ကို ရှင်းရှင်းလင်းလင်း ထားသင့်တယ်။",
+    "more_examples": [
+      {
+        "de": "Eine klare Aufgabenabgrenzung beugt Missverständnissen an den Schnittstellen vor.",
+        "en": "A clear division of responsibilities prevents misunderstandings at the interfaces.",
+        "my": "ရှင်းလင်းတဲ့ တာဝန်ခွဲဝေမှုက ဌာနချင်းဆက်စပ်နေတဲ့နေရာတွေမှာ နားလည်မှုလွဲတာကို ကာကွယ်ပေးတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Aufgabenabgrenzung",
+        "note": "clear demarcation of responsibilities"
+      },
+      {
+        "phrase": "der ärztliche Dienst",
+        "note": "the medical/physician staff"
+      }
+    ],
+    "register": "formal",
+    "notes": "Key interprofessional term in German hospitals, especially around delegation of tasks like blood draws or IV placement.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'die Doktoren' instead of the formal institutional term 'der ärztliche Dienst'.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "clarifying interprofessional role boundaries",
+    "alternatives": [
+      "Wer genau für welche Aufgabe zuständig ist, sollte eindeutig geregelt sein.",
+      "Lass uns die Zuständigkeiten sauber voneinander abgrenzen."
+    ],
+    "cloze": "sollten wir die Aufgabenabgrenzung zwischen Pflege und ärztlichem Dienst klar halten",
+    "id": "wk-1553",
+    "study_order": 7437
+  },
+  {
+    "type": "phrase",
+    "de": "Dein Weiterbildungsbefugter führt mit dir das jährliche Weiterbildungsgespräch.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "Your supervising specialist (training director) conducts the annual residency review with you.",
+    "meaning_my": "အထူးကုသင်တန်းကြီးကြပ်သူဆရာဝန်က နှစ်စဉ်သင်တန်းတိုးတက်မှု သုံးသပ်ဆွေးနွေးပွဲကို ပြုလုပ်ပေးပါလိမ့်မယ်။",
+    "example_de": "Vergiss nicht dein Logbuch mitzubringen – dein Weiterbildungsbefugter führt mit dir das jährliche Weiterbildungsgespräch.",
+    "example_en": "Don't forget to bring your logbook—your supervising specialist conducts the annual residency review with you.",
+    "example_my": "မှတ်တမ်းစာအုပ် ယူလာဖို့ မမေ့နဲ့နော်၊ အထူးကုသင်တန်းကြီးကြပ်သူဆရာဝန်က နှစ်စဉ်သင်တန်းတိုးတက်မှု သုံးသပ်ဆွေးနွေးပွဲ ပြုလုပ်ပေးမှာပါ။",
+    "more_examples": [
+      {
+        "de": "Im Weiterbildungsgespräch werden die erreichten Kompetenzen im elektronischen Logbuch dokumentiert.",
+        "en": "In the residency review, achieved competencies are documented in the electronic logbook.",
+        "my": "သင်တန်းသုံးသပ်ဆွေးနွေးပွဲမှာ ရရှိပြီးသား ကျွမ်းကျင်မှုတွေကို အီလက်ထရွန်နစ်မှတ်တမ်းစာအုပ်ထဲ ထည့်သွင်းမှတ်တမ်းတင်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "der Weiterbildungsbefugte",
+        "note": "authorized residency training supervisor (usually Chefarzt/Oberarzt)"
+      },
+      {
+        "phrase": "das Logbuch führen",
+        "note": "to maintain the residency logbook"
+      }
+    ],
+    "register": "formal",
+    "notes": "Essential German medical residency (Facharztweiterbildung) terminology under the Landesärztekammer rules.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'Ausbildung' (vocational training, e.g. nursing) with 'Weiterbildung' (postgraduate medical specialty training).",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "navigating German medical residency reviews",
+    "alternatives": [
+      "Einmal im Jahr dokumentiert der Chefarzt deinen Ausbildungsstand im Logbuch.",
+      "Im Jahresgespräch planen wir deine nächsten Rotationen."
+    ],
+    "id": "wk-1554",
+    "study_order": 7440
+  },
+  {
+    "type": "phrase",
+    "de": "Ich bitte um eine schriftliche Einarbeitungsbestätigung für meine Unterlagen.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "I request a written onboarding/device-training confirmation for my records.",
+    "meaning_my": "ကျွန်တော့်မှတ်တမ်းအတွက် လုပ်ငန်းခွင်သင်ကြားပြီးစီးကြောင်း စာဖြင့်အတည်ပြုချက်တစ်စောင် တောင်းခံပါရစေ။",
+    "example_de": "Nach der Geräteeinweisung bitte ich um eine schriftliche Einarbeitungsbestätigung für meine Unterlagen.",
+    "example_en": "After the medical-device briefing, I request a written training confirmation for my records.",
+    "example_my": "စက်ပစ္စည်းအသုံးပြုပုံသင်တန်းပြီးတဲ့နောက် ကျွန်တော့်မှတ်တမ်းအတွက် စာဖြင့်အတည်ပြုချက်တစ်စောင် တောင်းခံပါရစေ။",
+    "more_examples": [
+      {
+        "de": "Die dokumentierte Geräteeinweisung nach Medizinproduktegesetz ist für alle Pflicht.",
+        "en": "Documented device training under medical-device regulations is mandatory for everyone.",
+        "my": "ဆေးဘက်ဆိုင်ရာစက်ပစ္စည်းဥပဒေအရ မှတ်တမ်းတင်ထားတဲ့ စက်ပစ္စည်းအသုံးပြုပုံသင်တန်းဟာ အားလုံးအတွက် မဖြစ်မနေလိုအပ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Geräteeinweisung",
+        "note": "mandatory medical-device operating briefing"
+      },
+      {
+        "phrase": "für meine Unterlagen",
+        "note": "for my personal/HR records"
+      }
+    ],
+    "register": "formal",
+    "notes": "In Germany, operating certain medical devices (MPG/MPBetreibV) legally requires a documented 'Einweisung' in the Gerätepass.",
+    "notes_lang": "en",
+    "common_mistake": "Operating a ward device without signing the official Einweisungsprotokoll.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "documenting mandatory clinical onboarding",
+    "alternatives": [
+      "Könnten Sie mir die Einweisung kurz im Gerätepass abzeichnen?",
+      "Ich bräuchte noch die Unterschrift für das Einarbeitungsprotokoll."
+    ],
+    "cloze": "bitte ich um eine schriftliche Einarbeitungsbestätigung für meine Unterlagen",
+    "id": "wk-1555",
+    "study_order": 7444
+  },
+  {
+    "type": "phrase",
+    "de": "Wir pflegen hier eine flache Hierarchie, also sprich Bedenken offen an.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "We maintain a flat hierarchy here, so voice concerns openly.",
+    "meaning_my": "ဒီမှာ အထက်အောက်အဆင့်အတန်း သိပ်မကွာတဲ့ ပွင့်လင်းတဲ့ယဉ်ကျေးမှုရှိလို့ စိုးရိမ်စရာရှိရင် ပွင့်ပွင့်လင်းလင်း ပြောပါ။",
+    "example_de": "Auch gegenüber den Oberärzten gilt: Wir pflegen hier eine flache Hierarchie, also sprich Bedenken offen an.",
+    "example_en": "Even with the senior physicians: we maintain a flat hierarchy here, so voice concerns openly.",
+    "example_my": "အကြီးတန်းဆရာဝန်တွေနဲ့ ဆက်ဆံတဲ့အခါမှာတောင် ဒီမှာ ပွင့်လင်းတဲ့ယဉ်ကျေးမှုရှိလို့ စိုးရိမ်စရာရှိရင် ပွင့်ပွင့်လင်းလင်း ပြောပါ။",
+    "more_examples": [
+      {
+        "de": "Eine flache Hierarchie erleichtert das rechtzeitige Ansprechen von Sicherheitsbedenken.",
+        "en": "A flat hierarchy makes it easier to voice safety concerns in time.",
+        "my": "အထက်အောက်အဆင့်အတန်း မတင်းကျပ်တဲ့ ပွင့်လင်းတဲ့ယဉ်ကျေးမှုက ဘေးကင်းရေးစိုးရိမ်ချက်တွေကို အချိန်မီတင်ပြနိုင်အောင် ကူညီပေးတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine flache Hierarchie pflegen",
+        "note": "to cultivate a flat hierarchy"
+      },
+      {
+        "phrase": "Bedenken offen ansprechen",
+        "note": "to raise concerns openly"
+      }
+    ],
+    "register": "formal",
+    "notes": "Modern German clinics emphasize 'Speak-Up Culture' where junior doctors and nurses can question orders respectfully.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'flache Hierarchie' with informality—even in flat hierarchies, professional respect and 'Sie' with senior doctors may still apply.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "encouraging speak-up safety culture",
+    "alternatives": [
+      "Bei uns darf und soll jede und jeder kritisch nachfragen.",
+      "Sicherheitsbedenken haben hier immer Vorrang vor Hierarchie."
+    ],
+    "id": "wk-1556",
+    "study_order": 7447
+  },
+  {
+    "type": "phrase",
+    "de": "Lass uns nach dem belastenden Einsatz kurz ein Debriefing machen.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "Let's do a brief debriefing after that stressful incident.",
+    "meaning_my": "စိတ်ဖိစီးစရာကောင်းတဲ့ အရေးပေါ်အခြေအနေပြီးတဲ့နောက် ခဏလောက် ပြန်လည်သုံးသပ်ဆွေးနွေးပွဲလေး လုပ်ကြရအောင်။",
+    "example_de": "Die Reanimation war für alle sehr fordernd – lass uns nach dem belastenden Einsatz kurz ein Debriefing machen.",
+    "example_en": "The resuscitation was very demanding for everyone—let's do a brief debriefing after that stressful incident.",
+    "example_my": "အသက်ကယ်နှလုံးနှိုးဆွမှုက အားလုံးအတွက် အရမ်းပင်ပန်းခဲ့တယ်၊ အခု ခဏလောက် ပြန်လည်သုံးသပ်ဆွေးနွေးပွဲလေး လုပ်ကြရအောင်။",
+    "more_examples": [
+      {
+        "de": "Ein kurzes Team-Debriefing hilft, fachlich zu lernen und emotional abzuschalten.",
+        "en": "A short team debriefing helps the team learn clinically and decompress emotionally.",
+        "my": "အဖွဲ့လိုက် ခဏပြန်လည်သုံးသပ်ဆွေးနွေးတာက ဆေးပညာပိုင်းသင်ခန်းစာရစေသလို စိတ်ပိုင်းဆိုင်ရာလည်း သက်သာရာရစေတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein Debriefing machen",
+        "note": "to hold a post-incident debrief"
+      },
+      {
+        "phrase": "einen belastenden Einsatz verarbeiten",
+        "note": "to process a stressful clinical event"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Both 'Debriefing' and 'Nachbesprechung' are widely used in German hospitals after emergencies or deaths.",
+    "notes_lang": "en",
+    "common_mistake": "Skipping emotional decompression after a code blue or unexpected patient deterioration.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "initiating a post-incident team debrief",
+    "alternatives": [
+      "Sollen wir den Notfall kurz gemeinsam nachbesprechen?",
+      "Nehmen wir uns zehn Minuten, um das Erlebte kurz zu sortieren."
+    ],
+    "id": "wk-1557",
+    "study_order": 5934
+  },
+  {
+    "type": "phrase",
+    "de": "Ich verstehe gut, dass Sie gerade sehr besorgt sind.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I completely understand that you are very worried right now.",
+    "meaning_my": "အခုလောလောဆယ် အရမ်းစိုးရိမ်နေတယ်ဆိုတာ ကျွန်တော် ကောင်းကောင်းနားလည်ပါတယ်။",
+    "example_de": "Ich verstehe gut, dass Sie gerade sehr besorgt sind – lassen Sie uns gemeinsam schauen, wie es weitergeht.",
+    "example_en": "I completely understand that you are very worried right now—let's look together at how we proceed.",
+    "example_my": "အခုလောလောဆယ် အရမ်းစိုးရိမ်နေတယ်ဆိုတာ ကျွန်တော် ကောင်းကောင်းနားလည်ပါတယ်၊ ရှေ့ဆက်ဘယ်လိုလုပ်မလဲဆိုတာ အတူတူကြည့်ကြရအောင်။",
+    "more_examples": [
+      {
+        "de": "Wenn Angehörige wütend wirken, steckt dahinter fast immer große Angst.",
+        "en": "When relatives seem angry, deep fear almost always lies behind it.",
+        "my": "လူနာမိသားစုဝင်တွေ စိတ်ဆိုးနေပုံပေါ်တဲ့အခါ အဲဒီနောက်ကွယ်မှာ စိုးရိမ်ကြောက်ရွံ့မှုတွေ အမြဲရှိနေတတ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Verständnis zeigen",
+        "note": "to show understanding/empathy"
+      },
+      {
+        "phrase": "sehr besorgt sein",
+        "note": "to be very worried"
+      }
+    ],
+    "register": "formal",
+    "notes": "First step of verbal de-escalation: validate the underlying emotion before explaining facts.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'Beruhigen Sie sich!' (Calm down!), which almost always escalates anger instead of calming it.",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "validating a stressed patient or relative",
+    "alternatives": [
+      "Ich kann Ihre Sorge sehr gut nachvollziehen.",
+      "Es ist völlig verständlich, dass diese Situation Sie belastet."
+    ],
+    "id": "wk-1558",
+    "study_order": 474
+  },
+  {
+    "type": "phrase",
+    "de": "Bitte sprechen Sie ruhig mit mir, damit ich Ihnen helfen kann.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "Please speak calmly with me so that I can help you.",
+    "meaning_my": "ကျွန်တော် ကူညီပေးနိုင်အောင် ကျေးဇူးပြုပြီး စိတ်အေးအေးထားပြီး ပြောပြပေးပါ။",
+    "example_de": "Ich möchte Ihr Anliegen ernst nehmen – bitte sprechen Sie ruhig mit mir, damit ich Ihnen helfen kann.",
+    "example_en": "I want to take your concern seriously—please speak calmly with me so that I can help you.",
+    "example_my": "တင်ပြချက်ကို အလေးအနက်ထားချင်ပါတယ်၊ ကျွန်တော် ကူညီပေးနိုင်အောင် ကျေးဇူးပြုပြီး စိတ်အေးအေးထားပြီး ပြောပြပေးပါ။",
+    "more_examples": [
+      {
+        "de": "Wenn wir in einem ruhigen Ton bleiben, können wir das Problem viel schneller klären.",
+        "en": "If we stay in a calm tone, we can resolve the problem much faster.",
+        "my": "တည်တည်ငြိမ်ငြိမ် လေသံနဲ့ပြောကြရင် ပြဿနာကို အများကြီးပိုမြန်မြန် ဖြေရှင်းနိုင်ပါလိမ့်မယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ruhig miteinander sprechen",
+        "note": "to speak calmly with each other"
+      },
+      {
+        "phrase": "jemandem weiterhelfen",
+        "note": "to help someone further"
+      }
+    ],
+    "register": "formal",
+    "notes": "Sets a respectful boundary while keeping the focus on helping, not scolding.",
+    "notes_lang": "en",
+    "common_mistake": "Using imperative 'Sprechen Sie nicht laut!' (confrontational) instead of framing around being able to help.",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "de-escalating a raised voice respectfully",
+    "alternatives": [
+      "Lassen Sie uns das bitte in Ruhe klären.",
+      "Ich höre Ihnen gern zu, wenn wir in einem ruhigen Ton sprechen."
+    ],
+    "id": "wk-1559",
+    "study_order": 478
+  },
+  {
+    "type": "phrase",
+    "de": "Es tut mir leid, dass Sie so lange warten mussten.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I'm sorry that you had to wait so long.",
+    "meaning_my": "ဒီလောက်အကြာကြီး စောင့်လိုက်ရတဲ့အတွက် တောင်းပန်ပါတယ်။",
+    "example_de": "Es tut mir leid, dass Sie so lange warten mussten – wir hatten einen dringenden Notfall auf Station.",
+    "example_en": "I'm sorry that you had to wait so long—we had an urgent emergency on the ward.",
+    "example_my": "ဒီလောက်အကြာကြီး စောင့်လိုက်ရတဲ့အတွက် တောင်းပန်ပါတယ်၊ လူနာဆောင်မှာ အရေးပေါ်လူနာတစ်ယောက် ပေါ်လာလို့ပါ။",
+    "more_examples": [
+      {
+        "de": "Eine ehrliche Entschuldigung für lange Wartezeiten nimmt sofort viel Druck aus dem Gespräch.",
+        "en": "A sincere apology for long wait times immediately takes a lot of pressure out of the conversation.",
+        "my": "အကြာကြီးစောင့်ရတဲ့အတွက် ရိုးရိုးသားသား တောင်းပန်လိုက်တာက ဆွေးနွေးမှုထဲက တင်းမာမှုတွေကို ချက်ချင်းလျော့ကျစေတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "lange warten müssen",
+        "note": "to have to wait a long time"
+      },
+      {
+        "phrase": "um Verständnis bitten",
+        "note": "to ask for understanding"
+      }
+    ],
+    "register": "formal",
+    "notes": "Acknowledging wait times directly—without giving confidential details about other patients—disarms frustration fast.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'Es tut mir leid, dass Sie warten' (present tense) when they already waited ('warten mussten').",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "apologizing for delays on the ward",
+    "alternatives": [
+      "Entschuldigen Sie bitte die lange Wartezeit.",
+      "Vielen Dank für Ihre Geduld, wir holen das jetzt in Ruhe nach."
+    ],
+    "id": "wk-1560",
+    "study_order": 481
+  },
+  {
+    "type": "phrase",
+    "de": "Wir schalten frühzeitig den Sozialdienst für die Entlassung ein.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "We'll involve social services early for the discharge.",
+    "meaning_my": "ဆေးရုံဆင်းဖို့အတွက် လူမှုဝန်ဆောင်မှုဌာနကို စောစောစီးစီး ချိတ်ဆက်ထားပါမယ်။",
+    "example_de": "Da Ihr Vater zu Hause Hilfe benötigt, schalten wir frühzeitig den Sozialdienst für die Entlassung ein.",
+    "example_en": "Since your father needs help at home, we'll involve social services early for the discharge.",
+    "example_my": "အဖေက အိမ်ပြန်ရောက်ရင် အကူအညီလိုမှာမို့ ဆေးရုံဆင်းဖို့အတွက် လူမှုဝန်ဆောင်မှုဌာနကို စောစောစီးစီး ချိတ်ဆက်ထားပါမယ်။",
+    "more_examples": [
+      {
+        "de": "Der Sozialdienst berät Angehörige zu Reha, Pflegegrad und ambulanten Diensten.",
+        "en": "Social services advises relatives on rehab, care levels, and outpatient nursing services.",
+        "my": "လူမှုဝန်ဆောင်မှုဌာနက မိသားစုဝင်တွေကို ပြန်လည်ထူထောင်ရေး၊ ပြုစုစောင့်ရှောက်မှုအဆင့်နဲ့ အိမ်တိုင်ရာရောက်သူနာပြုဝန်ဆောင်မှုတွေအကြောင်း အကြံပေးပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "den Sozialdienst einschalten",
+        "note": "to bring in hospital social services"
+      },
+      {
+        "phrase": "die Entlassung vorbereiten",
+        "note": "to prepare the discharge"
+      }
+    ],
+    "register": "formal",
+    "notes": "In Germany, the hospital 'Sozialdienst' handles rehab applications (AHB), Pflegegrad, Kurzzeitpflege, and home-care setup.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'rufen' instead of the standard institutional verb 'einschalten' (to involve a department/service).",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "initiating hospital social services for discharge",
+    "alternatives": [
+      "Ich melde Ihren Vater heute noch beim Sozialdienst an.",
+      "Unser Sozialdienst unterstützt Sie bei der weiteren Versorgung."
+    ],
+    "cloze": "schalten wir frühzeitig den Sozialdienst für die Entlassung ein",
+    "id": "wk-1561",
+    "study_order": 1226
+  },
+  {
+    "type": "phrase",
+    "de": "Ist die häusliche Versorgung nach der Entlassung schon gesichert?",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "Is home care already secured after discharge?",
+    "meaning_my": "ဆေးရုံဆင်းပြီးရင် အိမ်မှာ ပြုစုစောင့်ရှောက်မယ့်အစီအစဉ် သေချာပြီလား။",
+    "example_de": "Bevor wir den Entlasstag festlegen: Ist die häusliche Versorgung nach der Entlassung schon gesichert?",
+    "example_en": "Before we set the discharge date: is home care already secured after discharge?",
+    "example_my": "ဆေးရုံဆင်းမယ့်ရက် မသတ်မှတ်ခင် မေးပါရစေ၊ ဆေးရုံဆင်းပြီးရင် အိမ်မှာ ပြုစုစောင့်ရှောက်မယ့်အစီအစဉ် သေချာပြီလား။",
+    "more_examples": [
+      {
+        "de": "Ohne gesicherte häusliche Versorgung dürfen ältere Patienten nicht einfach entlassen werden.",
+        "en": "Without secured home care, elderly patients cannot simply be discharged.",
+        "my": "အိမ်မှာ ပြုစုစောင့်ရှောက်မယ့်အစီအစဉ် မသေချာဘဲ သက်ကြီးလူနာတွေကို ဒီအတိုင်း ဆေးရုံဆင်းပေးလို့ မရပါဘူး။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die häusliche Versorgung",
+        "note": "home care / domestic care arrangements"
+      },
+      {
+        "phrase": "gesichert sein",
+        "note": "to be secured/arranged"
+      }
+    ],
+    "register": "formal",
+    "notes": "Core German Entlassmanagement (discharge management) checklist question before signing off discharge.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'Hauspflege' instead of the standard medical-social term 'häusliche Versorgung'.",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "verifying post-discharge home care",
+    "alternatives": [
+      "Wie ist die Betreuung zu Hause organisiert?",
+      "Steht schon fest, wer Sie nach der Entlassung zu Hause unterstützt?"
+    ],
+    "id": "wk-1562",
+    "study_order": 1229
+  },
+  {
+    "type": "phrase",
+    "de": "Ich übergebe dir jetzt noch die offenen Punkte für den Spätdienst.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "I'll now hand over the remaining open items for the late shift.",
+    "meaning_my": "ညနေဆိုင်းအတွက် ကျန်နေသေးတဲ့အချက်တွေကို အခု လွှဲပြောင်းပေးလိုက်မယ်နော်။",
+    "example_de": "Alle Zimmer sind versorgt – ich übergebe dir jetzt noch die offenen Punkte für den Spätdienst.",
+    "example_en": "All rooms are taken care of—I'll now hand over the remaining open items for the late shift.",
+    "example_my": "အခန်းအားလုံး ပြုစုပြီးသွားပြီ၊ ညနေဆိုင်းအတွက် ကျန်နေသေးတဲ့အချက်တွေကို အခု လွှဲပြောင်းပေးလိုက်မယ်နော်။",
+    "more_examples": [
+      {
+        "de": "Bei der Übergabe nennen wir immer zuerst die instabilen Patienten und offenen Befunde.",
+        "en": "At handover we always name unstable patients and pending results first.",
+        "my": "တာဝန်လွှဲပြောင်းချိန်မှာ အခြေအနေမတည်ငြိမ်တဲ့လူနာတွေနဲ့ စောင့်နေဆဲအဖြေတွေကို အမြဲအရင်ဆုံး ပြောလေ့ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "offene Punkte übergeben",
+        "note": "to hand over pending tasks"
+      },
+      {
+        "phrase": "eine strukturierte Übergabe",
+        "note": "a structured shift handover"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Clean shift-end wrap-up phrase ensuring continuity of care.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'die offenen Sachen geben' instead of 'die offenen Punkte übergeben'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "handing over remaining tasks at shift end",
+    "alternatives": [
+      "Das sind noch die letzten offenen Aufgaben für euch.",
+      "Lass uns noch kurz die offenen To-dos durchgehen."
+    ],
+    "id": "wk-1563",
+    "study_order": 1599
+  },
+  {
+    "type": "phrase",
+    "de": "Ist bei dir noch etwas offen, bevor ich Feierabend mache?",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "Is anything still open on your end before I head off shift?",
+    "meaning_my": "ကျွန်တော် အလုပ်မဆင်းခင် မေးစရာ ဒါမှမဟုတ် ကျန်နေတာ တစ်ခုခုရှိသေးလား။",
+    "example_de": "Die Dokumentation ist abgeschlossen – ist bei dir noch etwas offen, bevor ich Feierabend mache?",
+    "example_en": "Documentation is complete—is anything still open on your end before I head off shift?",
+    "example_my": "မှတ်တမ်းရေးတာအားလုံး ပြီးသွားပြီ၊ ကျွန်တော် အလုပ်မဆင်းခင် ကျန်နေတာ တစ်ခုခုရှိသေးလား။",
+    "more_examples": [
+      {
+        "de": "Vor dem Feierabend frage ich immer kurz im Team, ob noch eine Frage offen ist.",
+        "en": "Before heading off work, I always ask the team briefly if any question is still open.",
+        "my": "အလုပ်မဆင်းခင် အဖွဲ့ထဲမှာ မေးစရာကျန်သေးလားဆိုတာ အမြဲခဏမေးလေ့ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Feierabend machen",
+        "note": "to finish work for the day/shift"
+      },
+      {
+        "phrase": "noch etwas offen sein",
+        "note": "for something to still be unresolved"
+      }
+    ],
+    "register": "informal",
+    "notes": "Courteous shift-end check-in before leaving the ward.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'ich mache Ende' instead of the deeply idiomatic German 'Feierabend machen'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "checking in before leaving at shift end",
+    "alternatives": [
+      "Brauchst du noch kurz etwas von mir, bevor ich gehe?",
+      "Gibt es noch offene Fragen zur Übergabe?"
+    ],
+    "id": "wk-1564",
+    "study_order": 1602
+  },
+  {
+    "type": "phrase",
+    "de": "Komm gut nach Hause und erhol dich gut!",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "Get home safely and rest up well!",
+    "meaning_my": "အိမ်ကို ဘေးကင်းကင်းပြန်ပြီး ကောင်းကောင်းအနားယူပါနော်။",
+    "example_de": "Das war ein intensiver Dienst heute – komm gut nach Hause und erhol dich gut!",
+    "example_en": "That was an intense shift today—get home safely and rest up well!",
+    "example_my": "ဒီနေ့ တာဝန်ချိန် တော်တော်ပင်ပန်းခဲ့တယ်၊ အိမ်ကို ဘေးကင်းကင်းပြန်ပြီး ကောင်းကောင်းအနားယူပါနော်။",
+    "more_examples": [
+      {
+        "de": "Nach dem Nachtdienst wünschen sich alle immer nur: Komm gut nach Hause und schlaf gut!",
+        "en": "After the night shift, everyone always just wishes each other: get home safely and sleep well!",
+        "my": "ညဆိုင်းပြီးရင် အားလုံးက အိမ်ဘေးကင်းကင်းပြန်ပြီး ကောင်းကောင်းအိပ်နားပါလို့ပဲ ဆုတောင်းပေးကြတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "gut nach Hause kommen",
+        "note": "to get home safely"
+      },
+      {
+        "phrase": "sich gut erholen",
+        "note": "to rest and recover well"
+      }
+    ],
+    "register": "informal",
+    "notes": "Warm, authentic German shift-end farewell among ward colleagues.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'geh gut nach Hause' instead of 'komm gut nach Hause'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "wishing a colleague well at shift end",
+    "alternatives": [
+      "Schönen Feierabend und ruh dich gut aus!",
+      "Bis morgen – erhol dich nach dem harten Dienst!"
+    ],
+    "id": "wk-1565",
+    "study_order": 1606
+  },
+  {
+    "type": "phrase",
+    "de": "Lassen Sie uns kurz in ein ruhiges Zimmer gehen.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "Let's step briefly into a quiet room.",
+    "meaning_my": "တိတ်ဆိတ်တဲ့အခန်းထဲ ခဏလောက် ဝင်ပြောကြရအောင်။",
+    "example_de": "Auf dem Flur ist es zu unruhig – lassen Sie uns kurz in ein ruhiges Zimmer gehen.",
+    "example_en": "It's too busy in the hallway—let's step briefly into a quiet room.",
+    "example_my": "စင်္ကြံလမ်းမှာ ဆူညံနေလို့ တိတ်ဆိတ်တဲ့အခန်းထဲ ခဏလောက် ဝင်ပြောကြရအောင်။",
+    "more_examples": [
+      {
+        "de": "Ein Ortswechsel weg vom offenen Flur deeskaliert hitzige Gespräche oft sofort.",
+        "en": "Changing location away from the open hallway often de-escalates heated talks immediately.",
+        "my": "လူရှုပ်တဲ့စင်္ကြံလမ်းကနေ တိတ်ဆိတ်တဲ့အခန်းထဲ ပြောင်းပြောလိုက်တာက တင်းမာနေတဲ့ဆွေးနွေးမှုကို ချက်ချင်းပြေလျော့စေတတ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in ein ruhiges Zimmer gehen",
+        "note": "to move to a quiet room for privacy"
+      },
+      {
+        "phrase": "Privatsphäre schaffen",
+        "note": "to create privacy"
+      }
+    ],
+    "register": "formal",
+    "notes": "Changing the physical environment protects patient confidentiality (Schweigepflicht) and removes an audience.",
+    "notes_lang": "en",
+    "common_mistake": "Discussing angry complaints loudly at the nursing station in front of other patients.",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "moving a tense conversation to a private space",
+    "alternatives": [
+      "Kommen Sie bitte kurz mit ins Besprechungszimmer.",
+      "Hier auf dem Gang können andere mithören, gehen wir kurz nebenan."
+    ],
+    "id": "wk-1566",
+    "study_order": 485
+  },
+  {
+    "type": "phrase",
+    "de": "Ich höre Ihnen genau zu – schildern Sie mir bitte, was passiert ist.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I'm listening carefully to you—please describe to me what happened.",
+    "meaning_my": "ကျွန်တော် သေချာနားထောင်နေပါတယ်၊ ဘာဖြစ်ခဲ့လဲဆိုတာ ပြောပြပေးပါ။",
+    "example_de": "Nehmen Sie gern Platz – ich höre Ihnen genau zu, schildern Sie mir bitte, was passiert ist.",
+    "example_en": "Please have a seat—I'm listening carefully to you; please describe to me what happened.",
+    "example_my": "ထိုင်ပါခင်ဗျာ၊ ကျွန်တော် သေချာနားထောင်နေပါတယ်၊ ဘာဖြစ်ခဲ့လဲဆိုတာ ပြောပြပေးပါ။",
+    "more_examples": [
+      {
+        "de": "Aktives Zuhören ohne Unterbrechen ist der wirksamste Schritt zur Deeskalation.",
+        "en": "Active listening without interrupting is the most effective step in de-escalation.",
+        "my": "ကြားဖြတ်မပြောဘဲ သေချာအာရုံစိုက်နားထောင်ပေးတာက စိတ်ဆိုးဒေါသကို ပြေလျော့စေတဲ့ အထိရောက်ဆုံးနည်းလမ်းပါပဲ။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "jemandem genau zuhören",
+        "note": "to listen carefully to someone (dative)"
+      },
+      {
+        "phrase": "den Vorfall schildern",
+        "note": "to describe/recount the incident"
+      }
+    ],
+    "register": "formal",
+    "notes": "Sitting down and inviting the full story lets the angry person vent and feel respected.",
+    "notes_lang": "en",
+    "common_mistake": "Using accusative 'ich höre Sie zu' instead of dative 'ich höre Ihnen zu'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "practicing active listening during conflict",
+    "alternatives": [
+      "Erzählen Sie mir bitte in Ruhe, was Sie geärgert hat.",
+      "Ich nehme mir jetzt Zeit und höre mir Ihr Anliegen genau an."
+    ],
+    "cloze": "ich höre Ihnen genau zu, schildern Sie mir bitte, was passiert ist",
+    "id": "wk-1567",
+    "study_order": 3663
+  },
+  {
+    "type": "phrase",
+    "de": "Ich verstehe Ihren Ärger, aber Beleidigungen akzeptiere ich nicht.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I understand your anger, but I do not accept insults.",
+    "meaning_my": "စိတ်ဆိုးနေတာကို နားလည်ပါတယ်၊ ဒါပေမဲ့ ရိုင်းစိုင်းစော်ကားပြောဆိုတာမျိုးကိုတော့ လက်မခံနိုင်ပါဘူး။",
+    "example_de": "Ich verstehe Ihren Ärger, aber Beleidigungen akzeptiere ich nicht – lassen Sie uns sachlich bleiben.",
+    "example_en": "I understand your anger, but I do not accept insults—let's stay factual.",
+    "example_my": "စိတ်ဆိုးနေတာကို နားလည်ပါတယ်၊ ဒါပေမဲ့ ရိုင်းစိုင်းစော်ကားပြောဆိုတာကိုတော့ လက်မခံနိုင်ပါဘူး၊ အချက်အလက်ကျကျ ဆက်ပြောကြရအောင်။",
+    "more_examples": [
+      {
+        "de": "Klare Grenzen zu setzen schützt das Personal vor verbaler Gewalt auf Station.",
+        "en": "Setting clear boundaries protects staff from verbal abuse on the ward.",
+        "my": "ရှင်းလင်းတဲ့ စည်းကမ်းဘောင်သတ်မှတ်ထားတာက ဝန်ထမ်းတွေကို နှုတ်အားဖြင့် စော်ကားခံရမှုကနေ ကာကွယ်ပေးတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Beleidigungen nicht akzeptieren",
+        "note": "to refuse verbal insults"
+      },
+      {
+        "phrase": "eine klare Grenze setzen",
+        "note": "to set a firm boundary"
+      }
+    ],
+    "register": "formal",
+    "notes": "Calm, firm boundary-setting: acknowledges emotion while rejecting verbal abuse.",
+    "notes_lang": "en",
+    "common_mistake": "Shouting back or engaging in personal arguments instead of stating a calm boundary.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "setting a firm boundary against verbal abuse",
+    "alternatives": [
+      "Ich möchte Ihnen helfen, aber nicht in diesem Ton.",
+      "Bitte bleiben Sie respektvoll, sonst müssen wir das Gespräch unterbrechen."
+    ],
+    "id": "wk-1568",
+    "study_order": 3666
+  },
+  {
+    "type": "phrase",
+    "de": "Wir sitzen hier auf derselben Seite – uns liegt das Wohl Ihrer Mutter am Herzen.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "We're on the same side here—your mother's wellbeing is close to our hearts.",
+    "meaning_my": "ကျွန်တော်တို့အားလုံး တစ်ဖက်တည်းမှာ ရှိနေကြတာပါ၊ အမေ့ရဲ့ ကျန်းမာရေးကောင်းမွန်ဖို့က ကျွန်တော်တို့အားလုံးရဲ့ အဓိကရည်မှန်းချက်ပါ။",
+    "example_de": "Wir sitzen hier auf derselben Seite – uns liegt das Wohl Ihrer Mutter am Herzen, genauso wie Ihnen.",
+    "example_en": "We're on the same side here—your mother's wellbeing is close to our hearts, just as it is to you.",
+    "example_my": "ကျွန်တော်တို့ တစ်ဖက်တည်းမှာ ရှိနေကြတာပါ၊ အမေ့ရဲ့ ကျန်းမာရေးကောင်းမွန်ဖို့က မိသားစုလိုပဲ ကျွန်တော်တို့အတွက်လည်း အရေးကြီးပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Das gemeinsame Ziel zu betonen verwandelt Konfrontation oft sofort in Kooperation.",
+        "en": "Emphasizing the shared goal often transforms confrontation into cooperation right away.",
+        "my": "တူညီတဲ့ရည်မှန်းချက်ကို အလေးပေးပြောဆိုလိုက်တာက ထိပ်တိုက်တွေ့ဆုံမှုကို ပူးပေါင်းဆောင်ရွက်မှုအဖြစ် ချက်ချင်းပြောင်းလဲစေတတ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "jemandem am Herzen liegen",
+        "note": "idiom: to be genuinely important to someone"
+      },
+      {
+        "phrase": "das Patientenwohl",
+        "note": "the patient's wellbeing"
+      }
+    ],
+    "register": "formal",
+    "notes": "Classic de-escalation pivot: shifts the frame from 'you vs. hospital' to 'us together for the patient'.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'wir sind auf dem gleichen Platz' instead of 'auf derselben Seite' / 'am Herzen liegen'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "rebuilding alliance with upset relatives",
+    "alternatives": [
+      "Wir verfolgen beide dasselbe Ziel: die beste Versorgung für Ihre Mutter.",
+      "Uns allen geht es darum, dass Ihre Mutter hier gut versorgt ist."
+    ],
+    "id": "wk-1569",
+    "study_order": 3670
+  },
+  {
+    "type": "phrase",
+    "de": "Ich kläre das sofort ab und melde mich innerhalb einer Stunde bei Ihnen.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I'll check into that right away and get back to you within an hour.",
+    "meaning_my": "အဲဒါကို ချက်ချင်းစုံစမ်းစစ်ဆေးပြီး တစ်နာရီအတွင်း ပြန်လည်အကြောင်းကြားပေးပါ့မယ်။",
+    "example_de": "Ich kann Ihnen die Frage noch nicht endgültig beantworten, aber ich kläre das sofort ab und melde mich innerhalb einer Stunde bei Ihnen.",
+    "example_en": "I can't give you a final answer yet, but I'll check into that right away and get back to you within an hour.",
+    "example_my": "အခုချက်ချင်း အပြီးသတ်အဖြေ မပေးနိုင်သေးပေမယ့် အဲဒါကို ချက်ချင်းစစ်ဆေးပြီး တစ်နာရီအတွင်း ပြန်လည်အကြောင်းကြားပေးပါ့မယ်။",
+    "more_examples": [
+      {
+        "de": "Verbindliche Rückmeldezeiten schaffen Vertrauen bei verunsicherten Patienten und Angehörigen.",
+        "en": "Reliable callback times build trust with anxious patients and relatives.",
+        "my": "တိကျတဲ့ ပြန်လည်ဆက်သွယ်မယ့်အချိန် ပေးထားတာက စိတ်ပူနေတဲ့ လူနာနဲ့မိသားစုတွေရဲ့ ယုံကြည်မှုကို တည်ဆောက်ပေးတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "etwas sofort abklären",
+        "note": "to clarify/check something immediately"
+      },
+      {
+        "phrase": "innerhalb einer Stunde",
+        "note": "within one hour (genitive)"
+      }
+    ],
+    "register": "formal",
+    "notes": "Giving a realistic, concrete timeframe stops relatives from calling the nursing station every five minutes.",
+    "notes_lang": "en",
+    "common_mistake": "Promising 'in fünf Minuten' when you know it will take an hour—always promise a realistic window.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "giving a concrete callback commitment",
+    "alternatives": [
+      "Ich erkundige mich direkt beim Arzt und gebe Ihnen bis sechzehn Uhr Bescheid.",
+      "Sie bekommen heute Nachmittag garantiert eine Rückmeldung von mir."
+    ],
+    "cloze": "ich kläre das sofort ab und melde mich innerhalb einer Stunde bei Ihnen",
+    "id": "wk-1570",
+    "study_order": 3673
+  },
+  {
+    "type": "phrase",
+    "de": "Darf ich kurz zusammenfassen, was Ihnen jetzt am wichtigsten ist?",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "May I briefly summarize what is most important to you right now?",
+    "meaning_my": "အခုလောလောဆယ် အရေးကြီးဆုံးလိုအပ်ချက်က ဘာလဲဆိုတာ ခဏအကျဉ်းချုပ်ပြန်ပြောကြည့်လို့ရမလား။",
+    "example_de": "Sie haben viele Punkte genannt – darf ich kurz zusammenfassen, was Ihnen jetzt am wichtigsten ist?",
+    "example_en": "You've raised many points—may I briefly summarize what is most important to you right now?",
+    "example_my": "အချက်တွေ အများကြီးပြောပြသွားပြီမို့ အခုလောလောဆယ် အရေးကြီးဆုံးက ဘာလဲဆိုတာ ခဏအကျဉ်းချုပ်ပြန်ပြောကြည့်လို့ရမလား။",
+    "more_examples": [
+      {
+        "de": "Durch kurzes Zusammenfassen spürt das Gegenüber, dass es wirklich gehört wurde.",
+        "en": "Through a brief summary, the other person feels truly heard.",
+        "my": "အကျဉ်းချုပ်ပြန်ပြောပြလိုက်တာကြောင့် တစ်ဖက်လူက သူပြောတာကို တကယ်နားထောင်ပေးတယ်လို့ ခံစားရတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "kurz zusammenfassen",
+        "note": "to summarize briefly"
+      },
+      {
+        "phrase": "auf den Punkt bringen",
+        "note": "to get to the core point"
+      }
+    ],
+    "register": "formal",
+    "notes": "Paraphrasing ('Spiegeln / Zusammenfassen') is a core clinical communication technique for overwhelmed families.",
+    "notes_lang": "en",
+    "common_mistake": "Forgetting to check if the summary is accurate ('Habe ich das so richtig verstanden?').",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "paraphrasing to de-escalate and clarify",
+    "alternatives": [
+      "Wenn ich Sie richtig verstehe, geht es Ihnen vor allem um...",
+      "Lassen Sie mich kurz prüfen, ob ich Ihre Hauptsorge richtig erfasst habe."
+    ],
+    "id": "wk-1571",
+    "study_order": 3677
+  },
+  {
+    "type": "phrase",
+    "de": "Ich verstehe, dass Sie enttäuscht sind, weil die Entlassung verschoben wurde.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I understand that you are disappointed because the discharge was postponed.",
+    "meaning_my": "ဆေးရုံဆင်းရမယ့်ရက် ရွှေ့ဆိုင်းလိုက်ရလို့ စိတ်ပျက်သွားတယ်ဆိုတာ ကျွန်တော် နားလည်ပါတယ်။",
+    "example_de": "Ich verstehe, dass Sie enttäuscht sind, weil die Entlassung verschoben wurde, aber wir möchten kein Risiko eingehen.",
+    "example_en": "I understand that you are disappointed because the discharge was postponed, but we don't want to take any risk.",
+    "example_my": "ဆေးရုံဆင်းရက် ရွှေ့ဆိုင်းလိုက်ရလို့ စိတ်ပျက်သွားတာ နားလည်ပါတယ်၊ ဒါပေမဲ့ ဘေးအန္တရာယ်တစ်ခုခု မဖြစ်စေချင်လို့ပါ။",
+    "more_examples": [
+      {
+        "de": "Wenn wir den medizinischen Grund klar erklären, akzeptieren die meisten Patienten eine Verschiebung.",
+        "en": "When we clearly explain the medical reason, most patients accept a postponement.",
+        "my": "ဆေးပညာဆိုင်ရာ အကြောင်းရင်းကို ရှင်းရှင်းလင်းလင်း ရှင်းပြလိုက်ရင် လူနာအများစုက ရက်ရွှေ့တာကို လက်ခံကြပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Entlassung verschieben",
+        "note": "to postpone discharge"
+      },
+      {
+        "phrase": "kein Risiko eingehen",
+        "note": "not to take a risk"
+      }
+    ],
+    "register": "formal",
+    "notes": "Validates disappointment before linking the delay directly to patient safety.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'wurde verschoben' without explaining the concrete safety reason behind it.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "delivering disappointing schedule news empathetically",
+    "alternatives": [
+      "Ich weiß, Sie hatten sich sehr auf heute gefreut.",
+      "Es tut mir leid, dass wir den Entlasstag um einen Tag verschieben müssen."
+    ],
+    "id": "wk-1572",
+    "study_order": 3680
+  },
+  {
+    "type": "phrase",
+    "de": "Aus Datenschutzgründen darf ich telefonisch leider keine Auskunft geben.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "For data-protection reasons, I'm unfortunately not allowed to give information over the phone.",
+    "meaning_my": "အချက်အလက်လုံခြုံရေးစည်းမျဉ်းအရ ဖုန်းကနေတစ်ဆင့် လူနာအချက်အလက် ပြောပြခွင့်မရှိပါဘူး။",
+    "example_de": "Ich verstehe Ihre Sorge, aber aus Datenschutzgründen darf ich telefonisch leider keine Auskunft geben.",
+    "example_en": "I understand your concern, but for data-protection reasons I'm unfortunately not allowed to give information over the phone.",
+    "example_my": "စိုးရိမ်နေတာကို နားလည်ပါတယ်၊ ဒါပေမဲ့ အချက်အလက်လုံခြုံရေးစည်းမျဉ်းအရ ဖုန်းကနေတစ်ဆင့် လူနာအချက်အလက် ပြောပြခွင့်မရှိပါဘူး။",
+    "more_examples": [
+      {
+        "de": "Ohne Schweigepflichtentbindung dürfen wir nur der benannten Bezugsperson Auskunft erteilen.",
+        "en": "Without a confidentiality waiver, we may only provide information to the designated contact person.",
+        "my": "လျှို့ဝှက်ချက်ထိန်းသိမ်းခွင့် ကင်းလွတ်လွှာမရှိဘဲ သတ်မှတ်ထားတဲ့ ဆက်သွယ်ရမယ့်သူတစ်ဦးတည်းကိုပဲ အချက်အလက်ပေးခွင့်ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "aus Datenschutzgründen",
+        "note": "for data-protection reasons"
+      },
+      {
+        "phrase": "Auskunft geben / erteilen",
+        "note": "to give/disclose information"
+      }
+    ],
+    "register": "formal",
+    "notes": "Very frequent real-life ward situation in Germany due to strict ärztliche Schweigepflicht (§ 203 StGB) and DSGVO.",
+    "notes_lang": "en",
+    "common_mistake": "Giving clinical updates to an unverified caller just because they sound distressed.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "upholding confidentiality politely on the phone",
+    "alternatives": [
+      "Wegen der Schweigepflicht kann ich am Telefon keine Befunde nennen.",
+      "Bitte kommen Sie persönlich vorbei oder sprechen Sie direkt mit dem Patienten."
+    ],
+    "id": "wk-1573",
+    "study_order": 3684
+  },
+  {
+    "type": "phrase",
+    "de": "Ich hole gern die diensthabende Ärztin für ein klärendes Gespräch dazu.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I'd be happy to bring in the physician on duty for a clarifying conversation.",
+    "meaning_my": "သေချာရှင်းလင်းဆွေးနွေးနိုင်အောင် တာဝန်ကျဆရာဝန်ကို ခေါ်ပေးပါ့မယ်။",
+    "example_de": "Zu den genauen Befunden hole ich gern die diensthabende Ärztin für ein klärendes Gespräch dazu.",
+    "example_en": "Regarding the exact findings, I'd be happy to bring in the physician on duty for a clarifying conversation.",
+    "example_my": "စစ်ဆေးချက်အဖြေအတိအကျနဲ့ပတ်သက်ပြီး သေချာရှင်းလင်းဆွေးနွေးနိုင်အောင် တာဝန်ကျဆရာဝန်ကို ခေါ်ပေးပါ့မယ်။",
+    "more_examples": [
+      {
+        "de": "Bei komplexen medizinischen Rückfragen ist ein gemeinsames Arzt-Angehörigen-Gespräch sinnvoll.",
+        "en": "For complex medical follow-up questions, a joint doctor-family conversation makes sense.",
+        "my": "ရှုပ်ထွေးတဲ့ ဆေးပညာမေးခွန်းတွေအတွက် ဆရာဝန်နဲ့ မိသားစုဝင်တွေ အတူဆွေးနွေးတာ အသင့်တော်ဆုံးပါ။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein klärendes Gespräch",
+        "note": "a clarifying conversation"
+      },
+      {
+        "phrase": "die diensthabende Ärztin",
+        "note": "the female physician on duty"
+      }
+    ],
+    "register": "formal",
+    "notes": "De-escalates medical questions smoothly while respecting professional scope of practice.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'die arbeitende Ärztin' instead of 'die diensthabende Ärztin'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "escalating a medical question to the physician",
+    "alternatives": [
+      "Ich organisiere gern einen kurzen Gesprächstermin mit dem Stationsarzt.",
+      "Dazu kann Ihnen unser Arzt am besten Auskunft geben – ich rufe ihn kurz an."
+    ],
+    "cloze": "hole ich gern die diensthabende Ärztin für ein klärendes Gespräch dazu",
+    "id": "wk-1574",
+    "study_order": 3687
+  },
+  {
+    "type": "phrase",
+    "de": "Lassen Sie uns kurz eine kleine Pause machen und gleich in Ruhe weiterreden.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "Let's take a short pause and continue talking calmly in a moment.",
+    "meaning_my": "ခဏလောက် နားလိုက်ကြပြီး ခဏနေမှ စိတ်အေးအေးထားပြီး ဆက်ပြောကြရအောင်။",
+    "example_de": "Ich merke, dass die Emotionen gerade sehr hochkochen – lassen Sie uns kurz eine kleine Pause machen und gleich in Ruhe weiterreden.",
+    "example_en": "I notice emotions are running very high right now—let's take a short pause and continue talking calmly in a moment.",
+    "example_my": "အခု စိတ်ခံစားချက်တွေ အရမ်းပြင်းထန်နေတာ သတိထားမိပါတယ်၊ ခဏလောက် နားလိုက်ကြပြီး ခဏနေမှ စိတ်အေးအေးထားပြီး ဆက်ပြောကြရအောင်။",
+    "more_examples": [
+      {
+        "de": "Eine fünfminütige Unterbrechung verhindert oft, dass ein schwieriges Gespräch komplett eskaliert.",
+        "en": "A five-minute break often prevents a difficult conversation from escalating completely.",
+        "my": "ငါးမိနစ်လောက် ခဏရပ်နားလိုက်တာက ခက်ခဲတဲ့ဆွေးနွေးမှုတစ်ခု ပိုမဆိုးရွားသွားအောင် ကာကွယ်ပေးတတ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine kurze Pause einlegen",
+        "note": "to take a brief timeout"
+      },
+      {
+        "phrase": "in Ruhe weiterreden",
+        "note": "to continue speaking calmly"
+      }
+    ],
+    "register": "formal",
+    "notes": "Effective timeout technique when a family member or patient is too agitated to process information.",
+    "notes_lang": "en",
+    "common_mistake": "Walking out abruptly without saying when you will return.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "taking a de-escalating timeout",
+    "alternatives": [
+      "Wollen wir kurz fünf Minuten durchatmen und dann weitersehen?",
+      "Ich hole Ihnen erst mal ein Glas Wasser, dann sprechen wir weiter."
+    ],
+    "id": "wk-1575",
+    "study_order": 3691
+  },
+  {
+    "type": "phrase",
+    "de": "Ich nehme Ihr Anliegen auf jeden Fall mit in die Teamsitzung.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I will definitely bring your concern into the team meeting.",
+    "meaning_my": "တင်ပြတဲ့အချက်ကို အဖွဲ့လိုက်အစည်းအဝေးမှာ သေချာပေါက် တင်ပြဆွေးနွေးပေးပါ့မယ်။",
+    "example_de": "Danke für Ihre offene Rückmeldung – ich nehme Ihr Anliegen auf jeden Fall mit in die Teamsitzung.",
+    "example_en": "Thank you for your candid feedback—I will definitely bring your concern into the team meeting.",
+    "example_my": "ပွင့်ပွင့်လင်းလင်း ပြောပြပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်၊ ဒီအချက်ကို အဖွဲ့လိုက်အစည်းအဝေးမှာ သေချာပေါက် တင်ပြဆွေးနွေးပေးပါ့မယ်။",
+    "more_examples": [
+      {
+        "de": "Wenn Patienten spüren, dass ihre Beschwerde ernst genommen wird, sinkt der Frust sofort.",
+        "en": "When patients feel their complaint is taken seriously, frustration drops immediately.",
+        "my": "လူနာတွေက သူတို့ရဲ့တိုင်ကြားချက်ကို အလေးအနက်ထားတယ်လို့ ခံစားရရင် စိတ်ပျက်ဒေါသထွက်မှု ချက်ချင်းလျော့သွားတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein Anliegen mitnehmen",
+        "note": "to take a concern forward"
+      },
+      {
+        "phrase": "in der Teamsitzung besprechen",
+        "note": "to discuss in the team meeting"
+      }
+    ],
+    "register": "formal",
+    "notes": "Shows institutional accountability without making unrealistic instant promises.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'Problem' repeatedly when 'Anliegen' (concern/request) sounds much more respectful.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "handling a patient complaint constructively",
+    "alternatives": [
+      "Ich gebe das direkt an unsere Stationsleitung weiter.",
+      "Ihr Hinweis ist wichtig, wir besprechen das im Team."
+    ],
+    "id": "wk-1576",
+    "study_order": 3694
+  },
+  {
+    "type": "phrase",
+    "de": "Wir können gern einen ambulanten Pflegedienst organisieren.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "We'd be happy to arrange an outpatient home-nursing service.",
+    "meaning_my": "အိမ်တိုင်ရာရောက် သူနာပြုဝန်ဆောင်မှုကို ကျွန်တော်တို့ စီစဉ်ချိတ်ဆက်ပေးလို့ရပါတယ်။",
+    "example_de": "Für die tägliche Wundversorgung zu Hause können wir gern einen ambulanten Pflegedienst organisieren.",
+    "example_en": "For daily wound care at home, we'd be happy to arrange an outpatient home-nursing service.",
+    "example_my": "အိမ်မှာ နေ့စဉ်အနာဆေးထည့်ဖို့အတွက် အိမ်တိုင်ရာရောက် သူနာပြုဝန်ဆောင်မှုကို ကျွန်တော်တို့ စီစဉ်ချိတ်ဆက်ပေးလို့ရပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Viele ambulante Pflegedienste haben aktuell lange Wartelisten, deshalb starten wir früh.",
+        "en": "Many outpatient nursing services currently have long waiting lists, so we start early.",
+        "my": "အိမ်တိုင်ရာရောက် သူနာပြုဝန်ဆောင်မှုအများစုမှာ လက်ရှိ စောင့်ဆိုင်းစာရင်းရှည်နေလို့ စောစောစီးစီး စီစဉ်ရပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ambulanter Pflegedienst",
+        "note": "outpatient/home-care nursing service"
+      },
+      {
+        "phrase": "einen Pflegedienst beauftragen",
+        "note": "to commission a home-care service"
+      }
+    ],
+    "register": "formal",
+    "notes": "Standard German post-hospital care option covered under Behandlungspflege (SGB V) or Pflegeversicherung (SGB XI).",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'ambulant' (outpatient/at home) with English 'ambulance' (German: Krankenwagen/RTW).",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "arranging home-nursing support for discharge",
+    "alternatives": [
+      "Unser Sozialdienst sucht gemeinsam mit Ihnen einen passenden Pflegedienst.",
+      "Brauchen Sie Unterstützung bei der Suche nach einem Pflegedienst?"
+    ],
+    "cloze": "können wir gern einen ambulanten Pflegedienst organisieren",
+    "id": "wk-1577",
+    "study_order": 488
+  },
+  {
+    "type": "phrase",
+    "de": "Die benötigten Hilfsmittel sind bereits über das Sanitätshaus bestellt.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "The required medical aids have already been ordered through the medical-supply store.",
+    "meaning_my": "လိုအပ်တဲ့ အထောက်အကူပြုပစ္စည်းတွေကို ဆေးဘက်ဆိုင်ရာပစ္စည်းအရောင်းဆိုင်ကနေ မှာယူပြီးသွားပါပြီ။",
+    "example_de": "Pflegebett und Rollator kommen morgen – die benötigten Hilfsmittel sind bereits über das Sanitätshaus bestellt.",
+    "example_en": "The nursing bed and walker arrive tomorrow—the required medical aids have already been ordered through the medical-supply store.",
+    "example_my": "လူနာခုတင်နဲ့ လမ်းလျှောက်အထောက်အကူပြုဘီးက မနက်ဖြန်ရောက်ပါမယ်၊ လိုအပ်တဲ့ပစ္စည်းတွေကို ဆေးဘက်ဆိုင်ရာပစ္စည်းဆိုင်ကနေ မှာပြီးသွားပါပြီ။",
+    "more_examples": [
+      {
+        "de": "Ohne rechtzeitige Hilfsmittelversorgung verzögert sich die Entlassung oft unnötig.",
+        "en": "Without timely medical-aid provision, discharge is often delayed unnecessarily.",
+        "my": "အထောက်အကူပြုပစ္စည်းတွေ အချိန်မီမစီစဉ်နိုင်ရင် ဆေးရုံဆင်းမယ့်ရက် မလိုအပ်ဘဲ နောက်ကျသွားတတ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Hilfsmittel verordnen",
+        "note": "to prescribe medical aids"
+      },
+      {
+        "phrase": "das Sanitätshaus",
+        "note": "medical-supply store"
+      }
+    ],
+    "register": "formal",
+    "notes": "'Sanitätshaus' is the standard German provider for home nursing beds, walkers, wheelchairs, and commodes.",
+    "notes_lang": "en",
+    "common_mistake": "Translating 'Hilfsmittel' as 'Medikamente'—Hilfsmittel are physical aids (Rollator, Pflegebett, Toilettenstuhl).",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "confirming discharge medical equipment",
+    "alternatives": [
+      "Der Rollator und das Pflegebett wurden schon angefordert.",
+      "Das Sanitätshaus liefert die Hilfsmittel direkt zu Ihnen nach Hause."
+    ],
+    "id": "wk-1578",
+    "study_order": 3698
+  },
+  {
+    "type": "phrase",
+    "de": "Wir stellen Ihnen einen aktuellen Medikationsplan für zu Hause mit.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "We'll provide you with an up-to-date medication plan to take home.",
+    "meaning_my": "အိမ်ပြန်ယူသွားဖို့ လက်ရှိသောက်ရမယ့် ဆေးဝါးဇယားအသစ်တစ်စောင် ထည့်ပေးလိုက်ပါမယ်။",
+    "example_de": "Hier sehen Sie alle Änderungen auf einen Blick – wir stellen Ihnen einen aktuellen Medikationsplan für zu Hause mit.",
+    "example_en": "Here you can see all changes at a glance—we'll provide you with an up-to-date medication plan to take home.",
+    "example_my": "အပြောင်းအလဲအားလုံးကို ဒီမှာ တစ်ချက်တည်းကြည့်နိုင်ပါတယ်၊ အိမ်ပြန်ယူသွားဖို့ လက်ရှိဆေးဝါးဇယားအသစ် ထည့်ပေးလိုက်ပါမယ်။",
+    "more_examples": [
+      {
+        "de": "Den bundeseinheitlichen Medikationsplan sollten Sie auch in der Apotheke vorzeigen.",
+        "en": "You should also show the standardized federal medication plan at the pharmacy.",
+        "my": "နိုင်ငံတစ်ဝန်းတစ်ပြေးညီသုံးတဲ့ ဆေးဝါးဇယားကို ဆေးဆိုင်မှာလည်း ပြသထားသင့်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "der bundeseinheitliche Medikationsplan",
+        "note": "standardized German medication plan (BMP)"
+      },
+      {
+        "phrase": "Änderungen deutlich markieren",
+        "note": "to clearly highlight changes"
+      }
+    ],
+    "register": "formal",
+    "notes": "Standard German discharge document (BMP); clearly distinguishes newly added, paused, or stopped medications.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'Medizinliste' instead of the official term 'Medikationsplan'.",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "handing over the discharge medication schedule",
+    "alternatives": [
+      "Ihren aktualisierten Medikationsplan erhalten Sie zusammen mit dem Arztbrief.",
+      "Alle Medikamente für zu Hause stehen übersichtlich auf diesem Plan."
+    ],
+    "id": "wk-1579",
+    "study_order": 492
+  },
+  {
+    "type": "phrase",
+    "de": "Ist der Krankentransport für morgen Vormittag schon angemeldet?",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "Has medical transport already been booked for tomorrow morning?",
+    "meaning_my": "မနက်ဖြန်မနက်အတွက် လူနာပို့ဆောင်ရေးကား ကြိုတင်စာရင်းသွင်းပြီးပြီလား။",
+    "example_de": "Herr Otto kann nicht im normalen Taxi fahren – ist der Krankentransport für morgen Vormittag schon angemeldet?",
+    "example_en": "Mr. Otto cannot ride in a regular taxi—has medical transport already been booked for tomorrow morning?",
+    "example_my": "ဦးအော်တိုက ပုံမှန်တက္ကစီနဲ့ ပြန်လို့မရဘူး၊ မနက်ဖြန်မနက်အတွက် လူနာပို့ဆောင်ရေးကား ကြိုတင်စာရင်းသွင်းပြီးပြီလား။",
+    "more_examples": [
+      {
+        "de": "Für den Krankentransport braucht der Patient unbedingt einen unterschriebenen Transportschein.",
+        "en": "For medical transport, the patient definitely needs a signed transport voucher.",
+        "my": "လူနာပို့ဆောင်ရေးကားအတွက် ဆရာဝန်လက်မှတ်ထိုးထားတဲ့ လူနာသယ်ယူပို့ဆောင်ခွင့်လက်မှတ် မဖြစ်မနေလိုအပ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Krankentransport anmelden",
+        "note": "to book non-emergency medical transport (KTW)"
+      },
+      {
+        "phrase": "der Transportschein",
+        "note": "official medical transport prescription"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In Germany, 'Krankentransport' (KTW) requires an official 'Verordnung einer Krankenbeförderung' (Transportschein).",
+    "notes_lang": "en",
+    "common_mistake": "Calling a non-emergency transport 'Notarzt' or 'Krankenwagen' ambiguously instead of 'Krankentransport'.",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "coordinating discharge transport logistics",
+    "alternatives": [
+      "Haben wir den KTW für zehn Uhr bestellt?",
+      "Liegt der Transportschein für morgen schon unterschrieben bereit?"
+    ],
+    "id": "wk-1580",
+    "study_order": 495
+  },
+  {
+    "type": "phrase",
+    "de": "Wir schreiben Ihnen ein Überbrückungsrezept für das Wochenende aus.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "We'll write you a bridging prescription for the weekend.",
+    "meaning_my": "စနေတနင်္ဂနွေပိတ်ရက်အတွက် ကြားဖြတ်ဆေးစာတစ်စောင် ရေးပေးလိုက်ပါမယ်။",
+    "example_de": "Da Ihre Hausarztpraxis erst am Montag öffnet, schreiben wir Ihnen ein Überbrückungsrezept für das Wochenende aus.",
+    "example_en": "Since your family doctor's office doesn't open until Monday, we'll write you a bridging prescription for the weekend.",
+    "example_my": "မိသားစုဆရာဝန်ဆေးခန်းက တနင်္လာနေ့မှ ဖွင့်မှာမို့ စနေတနင်္ဂနွေပိတ်ရက်အတွက် ကြားဖြတ်ဆေးစာ ရေးပေးလိုက်ပါမယ်။",
+    "more_examples": [
+      {
+        "de": "Im Rahmen des Entlassmanagements dürfen Kliniken kleine Packungsgrößen zur Überbrückung verordnen.",
+        "en": "As part of discharge management, hospitals may prescribe small pack sizes to bridge the gap.",
+        "my": "ဆေးရုံဆင်းစီမံခန့်ခွဲမှုအရ ဆေးရုံတွေက ကြားဖြတ်ကာလအတွက် ဆေးထုပ်အသေးလေးတွေ ညွှန်ကြားရေးပေးခွင့်ရှိပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein Rezept ausstellen / ausschreiben",
+        "note": "to issue/write a prescription"
+      },
+      {
+        "phrase": "zur Überbrückung",
+        "note": "to bridge the gap until the next doctor visit"
+      }
+    ],
+    "register": "formal",
+    "notes": "Under German Entlassmanagement (§ 39 SGB V), hospital discharge prescriptions (Entlassrezepte) are valid for 3 working days and cover N1 pack sizes.",
+    "notes_lang": "en",
+    "common_mistake": "Assuming a German hospital routinely hands out a full month's supply of medication on discharge.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "explaining discharge bridging prescriptions",
+    "alternatives": [
+      "Sie bekommen von uns ein Entlassrezept für die ersten Tage.",
+      "Damit Sie übers Wochenende versorgt sind, stellen wir ein kleines Rezept aus."
+    ],
+    "cloze": "schreiben wir Ihnen ein Überbrückungsrezept für das Wochenende aus",
+    "id": "wk-1581",
+    "study_order": 3701
+  },
+  {
+    "type": "phrase",
+    "de": "Die Kurzzeitpflege ist ab Freitag fest zugesagt.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "Short-term inpatient care is firmly confirmed starting Friday.",
+    "meaning_my": "သောကြာနေ့ကစပြီး ရေတိုပြုစုစောင့်ရှောက်ရေးဂေဟာနေရာ အတိအကျအတည်ပြုပြီးသွားပါပြီ။",
+    "example_de": "Gute Nachrichten vom Sozialdienst: Die Kurzzeitpflege ist ab Freitag fest zugesagt.",
+    "example_en": "Good news from social services: short-term care is firmly confirmed starting Friday.",
+    "example_my": "လူမှုဝန်ဆောင်မှုဌာနက သတင်းကောင်းရောက်လာပါပြီ၊ သောကြာနေ့ကစပြီး ရေတိုပြုစုစောင့်ရှောက်ရေးဂေဟာနေရာ အတိအကျအတည်ပြုပြီးသွားပါပြီ။",
+    "more_examples": [
+      {
+        "de": "Nach einer größeren Operation hilft die Kurzzeitpflege, die Übergangszeit sicher zu überbrücken.",
+        "en": "After a major surgery, short-term care helps bridge the transition period safely.",
+        "my": "ခွဲစိတ်မှုကြီးပြီးတဲ့နောက် ရေတိုပြုစုစောင့်ရှောက်ရေးဂေဟာက အသွင်ကူးပြောင်းကာလကို ဘေးကင်းကင်း ကျော်ဖြတ်နိုင်အောင် ကူညီပေးတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Kurzzeitpflege",
+        "note": "short-term residential nursing care"
+      },
+      {
+        "phrase": "fest zugesagt sein",
+        "note": "to be firmly confirmed"
+      }
+    ],
+    "register": "formal",
+    "notes": "Key German post-discharge destination when a patient cannot yet return home alone and rehab is not indicated.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'Kurzzeitpflege' (short-term nursing home stay) with 'Reha' (medical rehabilitation).",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "confirming a short-term care placement",
+    "alternatives": [
+      "Der Platz in der Kurzzeitpflege steht ab Freitag bereit.",
+      "Die Einrichtung hat die Übernahme ab Freitag bestätigt."
+    ],
+    "id": "wk-1582",
+    "study_order": 3705
+  },
+  {
+    "type": "phrase",
+    "de": "Auf Zimmer vierzehn müsst ihr heute Abend besonders achten.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "You'll need to keep a particularly close eye on Room 14 tonight.",
+    "meaning_my": "ဒီနေ့ညနေ အခန်း ၁၄ ကို အထူးသတိထား စောင့်ကြည့်ပေးရမယ်နော်။",
+    "example_de": "Noch ein wichtiger Hinweis zur Übergabe: Auf Zimmer vierzehn müsst ihr heute Abend besonders achten.",
+    "example_en": "One more important handover note: you'll need to keep a particularly close eye on Room 14 tonight.",
+    "example_my": "တာဝန်လွှဲပြောင်းမှုအတွက် အရေးကြီးတဲ့အချက်တစ်ခု ကျန်သေးတယ်၊ ဒီနေ့ညနေ အခန်း ၁၄ ကို အထူးသတိထား စောင့်ကြည့်ပေးရမယ်။",
+    "more_examples": [
+      {
+        "de": "Der Patient auf Zimmer vierzehn wirkte am Nachmittag zunehmend unruhig.",
+        "en": "The patient in Room 14 seemed increasingly restless in the afternoon.",
+        "my": "အခန်း ၁၄ က လူနာက နေ့လယ်ပိုင်းမှာ တဖြည်းဖြည်း ဂနာမငြိမ်ဖြစ်လာပုံရတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "auf jemanden achten",
+        "note": "to watch out for / pay attention to (auf + Akk.)"
+      },
+      {
+        "phrase": "ein waches Auge haben",
+        "note": "to keep a watchful eye"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Highlighting high-risk/watcher patients ('Wackelkandidaten') is the core of safe shift wrap-up.",
+    "notes_lang": "en",
+    "common_mistake": "Using dative after 'achten auf' when it requires accusative.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "flagging a watcher patient at handover",
+    "alternatives": [
+      "Behaltet bitte Herrn Maier auf Zimmer vierzehn gut im Blick.",
+      "Zimmer vierzehn ist heute unser Wackelkandidat."
+    ],
+    "id": "wk-1583",
+    "study_order": 1609
+  },
+  {
+    "type": "phrase",
+    "de": "Die ausstehenden Laborwerte müssen im Spätdienst noch kontrolliert werden.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "The pending lab values still need to be checked during the late shift.",
+    "meaning_my": "မရောက်သေးတဲ့ ဓာတ်ခွဲခန်းအဖြေတွေကို ညနေဆိုင်းမှာ ပြန်စစ်ဆေးပေးရဦးမယ်။",
+    "example_de": "Wir haben das Blut erst um dreizehn Uhr abgenommen – die ausstehenden Laborwerte müssen im Spätdienst noch kontrolliert werden.",
+    "example_en": "We only drew the blood at 1 p.m.—the pending lab values still need to be checked during the late shift.",
+    "example_my": "နေ့လယ် ၁ နာရီမှ သွေးဖောက်လိုက်ရလို့ မရောက်သေးတဲ့ ဓာတ်ခွဲခန်းအဖြေတွေကို ညနေဆိုင်းမှာ ပြန်စစ်ဆေးပေးရဦးမယ်။",
+    "more_examples": [
+      {
+        "de": "Ausstehende Befunde markieren wir auf der Stationsliste immer farbig.",
+        "en": "We always highlight pending results in color on the ward list.",
+        "my": "မရောက်သေးတဲ့ စစ်ဆေးချက်အဖြေတွေကို လူနာဆောင်စာရင်းမှာ အမြဲအရောင်ခြယ်မှတ်သားထားလေ့ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ausstehende Laborwerte",
+        "note": "pending lab results"
+      },
+      {
+        "phrase": "Befunde kontrollieren",
+        "note": "to review/check results"
+      }
+    ],
+    "register": "formal",
+    "notes": "'ausstehend' (pending/outstanding) is the exact clinical adjective for labs, imaging, or consults not yet back.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'wartende Werte' instead of 'ausstehende Werte'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "handing over pending diagnostic results",
+    "alternatives": [
+      "Die Blutergebnisse stehen noch aus, schaut da bitte später rein.",
+      "Bitte prüft heute Nachmittag noch die offenen Laborbefunde."
+    ],
+    "id": "wk-1584",
+    "study_order": 3708
+  },
+  {
+    "type": "phrase",
+    "de": "Ich übergebe dir jetzt das Diensttelefon und die Schlüssel.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "I'm handing over the ward phone and the keys to you now.",
+    "meaning_my": "တာဝန်ကျဖုန်းနဲ့ သော့တွေကို အခု လွှဲပေးလိုက်မယ်နော်။",
+    "example_de": "Wenn es keine Fragen mehr gibt, übergebe ich dir jetzt das Diensttelefon und die Schlüssel.",
+    "example_en": "If there are no more questions, I'm handing over the ward phone and the keys to you now.",
+    "example_my": "မေးစရာမရှိတော့ဘူးဆိုရင် တာဝန်ကျဖုန်းနဲ့ သော့တွေကို အခု လွှဲပေးလိုက်မယ်နော်။",
+    "more_examples": [
+      {
+        "de": "Die Übergabe des BtM-Schlüssels wird bei jedem Schichtwechsel mit Unterschrift protokolliert.",
+        "en": "Handover of the controlled-substances key is logged with a signature at every shift change.",
+        "my": "ထိန်းချုပ်ဆေးဝါးဗီရိုသော့ လွှဲပြောင်းတာကို ဆိုင်းပြောင်းတိုင်း လက်မှတ်ထိုးပြီး မှတ်တမ်းတင်ရတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Schlüssel übergeben",
+        "note": "to hand over the ward keys"
+      },
+      {
+        "phrase": "den Schichtwechsel abschließen",
+        "note": "to complete the shift change"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Ritual closing moment of a German hospital shift—always verify narcotic-cabinet (BtM) keys before leaving!",
+    "notes_lang": "en",
+    "common_mistake": "Accidentally taking the ward DECT phone or keys home in your scrub pocket.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "completing physical shift handover",
+    "alternatives": [
+      "Hier sind Pieper und Stationsschlüssel für dich.",
+      "Den BtM-Schlüssel zeichnen wir noch kurz gemeinsam ab."
+    ],
+    "cloze": "übergebe ich dir jetzt das Diensttelefon und die Schlüssel",
+    "id": "wk-1585",
+    "study_order": 1613
+  },
+  {
+    "type": "phrase",
+    "de": "Ich melde mich jetzt offiziell ab – schönen Dienst euch!",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "I'm officially signing off now—have a good shift, everyone!",
+    "meaning_my": "ကျွန်တော် အခု တရားဝင်တာဝန်ပြီးဆုံးကြောင်း အသိပေးပြီး ပြန်တော့မယ်နော်၊ တာဝန်ချိန် အဆင်ပြေကြပါစေ။",
+    "example_de": "Alles ist übergeben, ich melde mich jetzt offiziell ab – schönen Dienst euch!",
+    "example_en": "Everything has been handed over; I'm officially signing off now—have a good shift, everyone!",
+    "example_my": "အားလုံးလွှဲပြောင်းပြီးသွားပြီမို့ ကျွန်တော် အခု ပြန်တော့မယ်နော်၊ တာဝန်ချိန် အဆင်ပြေကြပါစေ။",
+    "more_examples": [
+      {
+        "de": "Auf Station sagt man zum Abschied lieber 'schönen Dienst' oder 'ruhigen Dienst' – manche sind beim Wort 'ruhig' aber abergläubisch!",
+        "en": "On the ward people prefer saying 'schönen Dienst'—though many staff are superstitious about saying 'ruhigen Dienst' (quiet shift)!",
+        "my": "လူနာဆောင်မှာ နှုတ်ဆက်ရင် 'တာဝန်ချိန်အဆင်ပြေပါစေ' လို့ ပြောလေ့ရှိပြီး 'အေးအေးဆေးဆေးဖြစ်ပါစေ' လို့ပြောရင် အလုပ်ပိုရှုပ်တတ်တယ်ဆိုပြီး အယူသီးကြတဲ့သူတွေလည်း ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sich abmelden",
+        "note": "to sign off / let the team know you are leaving"
+      },
+      {
+        "phrase": "schönen Dienst wünschen",
+        "note": "to wish colleagues a good shift"
+      }
+    ],
+    "register": "informal",
+    "notes": "Cultural tip: Just like in English-speaking hospitals, many German ward staff jokingly forbid saying 'ruhigen Dienst!' for fear of jinxing the shift.",
+    "notes_lang": "en",
+    "common_mistake": "Leaving the ward silently without signing off with the incoming shift.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "signing off warmly at shift end",
+    "alternatives": [
+      "Ich mache mich jetzt auf den Weg – euch einen guten Spätdienst!",
+      "So, ich bin dann mal weg – bleibt entspannt!"
+    ],
+    "id": "wk-1586",
+    "study_order": 1616
+  },
+  {
+    "type": "phrase",
+    "de": "Können wir das Pflegeüberleitungsformular heute noch fertigstellen?",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "Can we still finish the nursing transfer/care-transition form today?",
+    "meaning_my": "သူနာပြုပြုစုမှုလွှဲပြောင်းမှတ်တမ်းပုံစံကို ဒီနေ့အပြီးဖြည့်လို့ရမလား။",
+    "example_de": "Der Pflegedienst kommt schon morgen früh – können wir das Pflegeüberleitungsformular heute noch fertigstellen?",
+    "example_en": "The home-care service is already coming tomorrow morning—can we still finish the nursing transfer form today?",
+    "example_my": "အိမ်တိုင်ရာရောက်သူနာပြုအဖွဲ့က မနက်ဖြန်မနက်တင် ရောက်တော့မှာမို့ ပြုစုမှုလွှဲပြောင်းမှတ်တမ်းပုံစံကို ဒီနေ့အပြီးဖြည့်လို့ရမလား။",
+    "more_examples": [
+      {
+        "de": "Im Pflegeüberleitungsbogen stehen alle wichtigen Infos zu Mobilität, Wunden und Hilfsmitteln.",
+        "en": "The nursing transfer sheet contains all key info on mobility, wounds, and aids.",
+        "my": "သူနာပြုပြုစုမှုလွှဲပြောင်းမှတ်တမ်းထဲမှာ လှုပ်ရှားနိုင်စွမ်း၊ အနာအခြေအနေနဲ့ အထောက်အကူပြုပစ္စည်းအချက်အလက်အားလုံး ပါဝင်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "das Pflegeüberleitungsformular",
+        "note": "nursing care-transition/transfer form"
+      },
+      {
+        "phrase": "nahtlose Weiterversorgung",
+        "note": "seamless continuity of care"
+      }
+    ],
+    "register": "formal",
+    "notes": "Standard German nursing handover document sent to a Pflegedienst, nursing home (Pflegeheim), or rehab clinic.",
+    "notes_lang": "en",
+    "common_mistake": "Sending a patient to a nursing home with only the medical letter and no Pflegeüberleitungsbogen.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "preparing nursing discharge documentation",
+    "alternatives": [
+      "Ist der Pflegeüberleitungsbogen schon ausgedruckt?",
+      "Wir müssen die Pflegeüberleitung heute noch abschließen."
+    ],
+    "id": "wk-1587",
+    "study_order": 3712
+  },
+  {
+    "type": "phrase",
+    "de": "Ich kann verstehen, dass Ihnen diese Entscheidung schwerfällt.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "I can understand that this decision is difficult for you.",
+    "meaning_my": "ဒီဆုံးဖြတ်ချက်ချရတာ ခက်ခဲမယ်ဆိုတာ ကျွန်တော် နားလည်ပါတယ်။",
+    "example_de": "Nehmen Sie sich gern bis morgen Zeit – ich kann verstehen, dass Ihnen diese Entscheidung schwerfällt.",
+    "example_en": "Please feel free to take until tomorrow—I can understand that this decision is difficult for you.",
+    "example_my": "မနက်ဖြန်အထိ အေးဆေးစဉ်းစားချိန်ယူလို့ရပါတယ်၊ ဒီဆုံးဖြတ်ချက်ချရတာ ခက်ခဲမယ်ဆိုတာ ကျွန်တော် နားလည်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Bei Entscheidungen über ein Pflegeheim brauchen Familien oft etwas Bedenkzeit.",
+        "en": "For decisions about a nursing home, families often need some time to think.",
+        "my": "ဘိုးဘွားပြုစုစောင့်ရှောက်ရေးဂေဟာ ပို့ဖို့လိုမျိုး ဆုံးဖြတ်ချက်တွေမှာ မိသားစုတွေက စဉ်းစားချိန်လိုအပ်တတ်ကြတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "jemandem schwerfallen",
+        "note": "to be difficult for someone (dative)"
+      },
+      {
+        "phrase": "Bedenkzeit geben",
+        "note": "to give time to think"
+      }
+    ],
+    "register": "formal",
+    "notes": "Compassionate phrasing for families facing difficult care-transition or therapy-goal decisions.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'ist schwer für Sie' instead of the much more natural German verb 'Ihnen schwerfällt'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "showing empathy during tough family decisions",
+    "alternatives": [
+      "Es ist völlig verständlich, dass Sie das erst in der Familie besprechen möchten.",
+      "Kein Druck – schlafen Sie erst einmal eine Nacht darüber."
+    ],
+    "id": "wk-1588",
+    "study_order": 3715
+  },
+  {
+    "type": "phrase",
+    "de": "Mir ist wichtig, dass wir offen und respektvoll miteinander umgehen.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "It's important to me that we treat each other openly and respectfully.",
+    "meaning_my": "ကျွန်တော်တို့အချင်းချင်း ပွင့်ပွင့်လင်းလင်းနဲ့ လေးလေးစားစား ဆက်ဆံကြဖို့က ကျွန်တော့်အတွက် အရေးကြီးပါတယ်။",
+    "example_de": "Auch wenn es gerade angespannt ist: Mir ist wichtig, dass wir offen und respektvoll miteinander umgehen.",
+    "example_en": "Even if things are tense right now: it's important to me that we treat each other openly and respectfully.",
+    "example_my": "အခုလောလောဆယ် တင်းမာနေပေမယ့် ကျွန်တော်တို့အချင်းချင်း ပွင့်ပွင့်လင်းလင်းနဲ့ လေးလေးစားစား ဆက်ဆံကြဖို့က အရေးကြီးပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Ein respektvoller Umgangston ist die Basis jeder guten Zusammenarbeit – im Team wie mit Angehörigen.",
+        "en": "A respectful tone is the foundation of every good collaboration—in the team as well as with relatives.",
+        "my": "လေးစားမှုရှိတဲ့ ပြောဆိုဆက်ဆံရေးဟာ အဖွဲ့တွင်းမှာရော လူနာမိသားစုတွေနဲ့ပါ ကောင်းမွန်စွာပူးပေါင်းနိုင်ဖို့ အခြေခံဖြစ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "respektvoll miteinander umgehen",
+        "note": "to treat one another respectfully"
+      },
+      {
+        "phrase": "auf Augenhöhe kommunizieren",
+        "note": "to communicate as equals"
+      }
+    ],
+    "register": "formal",
+    "notes": "Works equally well with agitated relatives and during tense interprofessional disagreements.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'ich bin wichtig' (means 'I am important') instead of 'mir ist wichtig' ('it matters to me').",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "establishing respectful communication norms",
+    "alternatives": [
+      "Lassen Sie uns bitte auf Augenhöhe miteinander sprechen.",
+      "Respektvoller Umgang ist mir in jedem Gespräch wichtig."
+    ],
+    "id": "wk-1589",
+    "study_order": 3719
+  },
+  {
+    "type": "phrase",
+    "de": "Lass uns noch schnell die Klingelanlage und den Notfallwagen checken.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "Let's quickly check the call-bell system and the crash cart.",
+    "meaning_my": "လူနာခေါ်ခေါင်းလောင်းစနစ်နဲ့ အရေးပေါ်ကုသရေးလှည်းကို ခဏမြန်မြန်စစ်ဆေးလိုက်ရအောင်။",
+    "example_de": "Bevor wir übergeben, lass uns noch schnell die Klingelanlage und den Notfallwagen checken.",
+    "example_en": "Before we hand over, let's quickly check the call-bell system and the crash cart.",
+    "example_my": "တာဝန်မလွှဲခင် လူနာခေါ်ခေါင်းလောင်းစနစ်နဲ့ အရေးပေါ်ကုသရေးလှည်းကို ခဏမြန်မြန်စစ်ဆေးလိုက်ရအောင်။",
+    "more_examples": [
+      {
+        "de": "Die tägliche Kontrolle der Plombe am Notfallwagen gehört fest zur Schichtroutine.",
+        "en": "The daily check of the seal on the crash cart is firmly part of the shift routine.",
+        "my": "အရေးပေါ်ကုသရေးလှည်းက လုံခြုံရေးချိပ်ကို နေ့စဉ်စစ်ဆေးတာဟာ တာဝန်ချိန်ပုံမှန်လုပ်ငန်းစဉ်ထဲမှာ အတိအကျပါဝင်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "den Notfallwagen prüfen",
+        "note": "to check the crash cart"
+      },
+      {
+        "phrase": "die Plombe kontrollieren",
+        "note": "to verify the tamper-evident seal"
+      }
+    ],
+    "register": "informal",
+    "notes": "Leaving the ward stocked and safety-checked for the incoming shift is unwritten gold-standard ward etiquette.",
+    "notes_lang": "en",
+    "common_mistake": "Leaving an unsealed or unstocked crash cart for the incoming night shift.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "performing end-of-shift safety checks",
+    "alternatives": [
+      "Wir prüfen noch kurz die Vollständigkeit am Notfallwagen.",
+      "Hast du den Notfallwagen heute schon abgehakt?"
+    ],
+    "id": "wk-1590",
+    "study_order": 1620
+  },
+  {
+    "type": "phrase",
+    "de": "Wir haben heute echt viel geschafft – lass uns das kurz anerkennen.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "We really accomplished a lot today—let's briefly acknowledge that.",
+    "meaning_my": "ဒီနေ့ တကယ်ကို အလုပ်တွေအများကြီး ပြီးမြောက်အောင်လုပ်နိုင်ခဲ့ကြတယ်၊ ဒါကို ခဏလောက် အသိအမှတ်ပြုကြရအောင်။",
+    "example_de": "Trotz der Unterbesetzung haben wir heute echt viel geschafft – lass uns das kurz anerkennen.",
+    "example_en": "Despite the understaffing, we really accomplished a lot today—let's briefly acknowledge that.",
+    "example_my": "ဝန်ထမ်းအင်အားမလုံလောက်တဲ့ကြားက ဒီနေ့ အလုပ်တွေအများကြီး ပြီးမြောက်အောင်လုပ်နိုင်ခဲ့ကြတယ်၊ ဒါကို အသိအမှတ်ပြုကြရအောင်။",
+    "more_examples": [
+      {
+        "de": "Nach einem anstrengenden Tag hilft ein positiver Abschluss, die Arbeit auch mental loszulassen.",
+        "en": "After an exhausting day, a positive wrap-up helps you let go of work mentally too.",
+        "my": "ပင်ပန်းတဲ့တစ်နေ့တာအပြီးမှာ အကောင်းမြင်စိတ်နဲ့ အဆုံးသတ်လိုက်တာက အလုပ်ဖိစီးမှုကို စိတ်ထဲကနေပါ လျှော့ချနိုင်အောင် ကူညီပေးတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "etwas anerkennen",
+        "note": "to acknowledge/appreciate an achievement"
+      },
+      {
+        "phrase": "mental abschalten",
+        "note": "to switch off mentally after work"
+      }
+    ],
+    "register": "informal",
+    "notes": "Healthy psychological wrap-up habit that counters burnout after grueling shifts.",
+    "notes_lang": "en",
+    "common_mistake": "Leaving every hard shift focusing only on what didn't get done.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "closing a tough shift with team recognition",
+    "alternatives": [
+      "Wir können heute wirklich stolz auf unsere Leistung sein.",
+      "Das war heute eine starke Teamleistung!"
+    ],
+    "cloze": "haben wir heute echt viel geschafft – lass uns das kurz anerkennen",
+    "id": "wk-1591",
+    "study_order": 3722
+  },
+  {
+    "type": "phrase",
+    "de": "Der Antrag auf einen Pflegegrad wurde über den Sozialdienst gestellt.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "The application for a care-dependency level was submitted via social services.",
+    "meaning_my": "ပြုစုစောင့်ရှောက်မှုအဆင့် လျှောက်လွှာကို လူမှုဝန်ဆောင်မှုဌာနကတစ်ဆင့် တင်ပြီးသွားပါပြီ။",
+    "example_de": "Damit die Pflegekasse Leistungen übernimmt, wurde der Antrag auf einen Pflegegrad über den Sozialdienst gestellt.",
+    "example_en": "So that long-term care insurance covers benefits, the application for a care level was submitted via social services.",
+    "example_my": "ပြုစုစောင့်ရှောက်မှုအာမခံက ကုန်ကျစရိတ်ကျခံပေးနိုင်အောင် ပြုစုစောင့်ရှောက်မှုအဆင့် လျှောက်လွှာကို လူမှုဝန်ဆောင်မှုဌာနကတစ်ဆင့် တင်ပြီးသွားပါပြီ။",
+    "more_examples": [
+      {
+        "de": "Bei einem akuten Versorgungsbedarf kann ein Eilantrag auf Pflegegrad gestellt werden.",
+        "en": "In cases of acute care need, an expedited application for a care level can be filed.",
+        "my": "အရေးတကြီး ပြုစုစောင့်ရှောက်မှုလိုအပ်တဲ့အခါ ပြုစုစောင့်ရှောက်မှုအဆင့် အမြန်လျှောက်လွှာ တင်လို့ရပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Antrag auf Pflegegrad stellen",
+        "note": "to apply for a German care level (1–5)"
+      },
+      {
+        "phrase": "die Pflegekasse",
+        "note": "statutory long-term care insurance fund"
+      }
+    ],
+    "register": "formal",
+    "notes": "Germany has 5 Pflegegrade (1–5), assessed by the Medizinischer Dienst (MD); hospitals can trigger an 'Eilbegutachtung'.",
+    "notes_lang": "en",
+    "common_mistake": "Using the outdated pre-2017 term 'Pflegestufe' instead of 'Pflegegrad'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "explaining Pflegegrad applications to families",
+    "alternatives": [
+      "Der Sozialdienst hat den Eilantrag bei der Pflegekasse eingereicht.",
+      "Der Medizinische Dienst wird zeitnah zur Begutachtung kommen."
+    ],
+    "cloze": "wurde der Antrag auf einen Pflegegrad über den Sozialdienst gestellt",
+    "id": "wk-1592",
+    "study_order": 3726
+  },
+  {
+    "type": "phrase",
+    "de": "Ich muss jetzt pünktlich gehen, sonst komme ich über die Höchstarbeitszeit.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "I have to leave on time now, otherwise I'll exceed the maximum working hours.",
+    "meaning_my": "အခု အချိန်မှန်ပြန်မှဖြစ်မယ်၊ မဟုတ်ရင် အများဆုံးအလုပ်လုပ်ခွင့်အချိန် ကျော်သွားလိမ့်မယ်။",
+    "example_de": "Die Übergabe ist komplett – ich muss jetzt pünktlich gehen, sonst komme ich über die Höchstarbeitszeit.",
+    "example_en": "Handover is complete—I have to leave on time now, otherwise I'll exceed the maximum working hours.",
+    "example_my": "တာဝန်လွှဲပြောင်းမှုအားလုံး ပြီးသွားပြီ၊ အခု အချိန်မှန်ပြန်မှဖြစ်မယ်၊ မဟုတ်ရင် အများဆုံးအလုပ်လုပ်ခွင့်အချိန် ကျော်သွားလိမ့်မယ်။",
+    "more_examples": [
+      {
+        "de": "Laut Arbeitszeitgesetz darf die tägliche Arbeitszeit zehn Stunden nicht überschreiten.",
+        "en": "Under the Working Hours Act, daily working time may not exceed ten hours.",
+        "my": "အလုပ်ချိန်ဥပဒေအရ တစ်နေ့တာအလုပ်ချိန်က ဆယ်နာရီထက် မကျော်လွန်ရပါဘူး။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Höchstarbeitszeit einhalten",
+        "note": "to observe maximum working hours"
+      },
+      {
+        "phrase": "pünktlich ablösen",
+        "note": "to relieve on time"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Under German Arbeitszeitgesetz (§ 3 ArbZG), exceeding 10 hours/day (outside specific Bereitschaftsdienst agreements) is a legal violation.",
+    "notes_lang": "en",
+    "common_mistake": "Feeling guilty about leaving on time after a complete handover.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "leaving on time within labor-law limits",
+    "alternatives": [
+      "Ich habe meine zehn Stunden gleich voll und muss los.",
+      "Wegen des Arbeitszeitgesetzes muss ich jetzt wirklich ausstempeln."
+    ],
+    "id": "wk-1593",
+    "study_order": 3729
+  },
+  {
+    "type": "phrase",
+    "de": "Vergiss nicht, dich am Terminal auszustempeln.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "Don't forget to clock out at the terminal.",
+    "meaning_my": "အချိန်မှတ်စက်မှာ အလုပ်ဆင်းချိန် ကတ်ရိုက်ဖို့ မမေ့နဲ့နော်။",
+    "example_de": "Schönen Feierabend – und vergiss nicht, dich am Terminal auszustempeln!",
+    "example_en": "Have a nice evening—and don't forget to clock out at the terminal!",
+    "example_my": "ကောင်းသောညနေခင်းပါနော်၊ အချိန်မှတ်စက်မှာ အလုပ်ဆင်းချိန် ကတ်ရိုက်ဖို့ မမေ့နဲ့နော်။",
+    "more_examples": [
+      {
+        "de": "Wenn man vergisst auszustempeln, muss die Zeit später manuell korrigiert werden.",
+        "en": "If you forget to clock out, the time has to be manually corrected later.",
+        "my": "အလုပ်ဆင်းချိန် ကတ်ရိုက်ဖို့မေ့သွားရင် နောက်မှ အချိန်စာရင်းကို လူကိုယ်တိုင်ပြန်ပြင်ခိုင်းရတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sich ein- und ausstempeln",
+        "note": "to clock in and clock out"
+      },
+      {
+        "phrase": "die elektronische Zeiterfassung",
+        "note": "electronic time tracking"
+      }
+    ],
+    "register": "informal",
+    "notes": "Most German clinics use badge-tap terminals ('Zeiterfassungsterminal') near the locker rooms or ward entrance.",
+    "notes_lang": "en",
+    "common_mistake": "Forgetting the reflexive pronoun ('vergiss nicht auszustempeln' is heard, but 'dich auszustempeln' is clearer).",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "reminding a colleague to clock out",
+    "alternatives": [
+      "Denk noch ans Ausstempeln beim Rausgehen!",
+      "Hast du deinen Dienstschluss schon im System erfasst?"
+    ],
+    "id": "wk-1594",
+    "study_order": 1623
+  },
+  {
+    "type": "phrase",
+    "de": "Bei offenen Fragen können die Angehörigen morgen gern zur Sprechzeit anrufen.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "If relatives have remaining questions, they're welcome to call during office/consultation hours tomorrow.",
+    "meaning_my": "မိသားစုဝင်တွေဘက်က မေးစရာကျန်သေးရင် မနက်ဖြန် ဆွေးနွေးချိန်အတွင်း ဖုန်းဆက်မေးနိုင်ပါတယ်။",
+    "example_de": "Ich habe der Familie alles Wichtige erklärt – bei offenen Fragen können die Angehörigen morgen gern zur Sprechzeit anrufen.",
+    "example_en": "I've explained everything important to the family—if relatives have remaining questions, they're welcome to call during consultation hours tomorrow.",
+    "example_my": "မိသားစုကို အရေးကြီးတာတွေအားလုံး ရှင်းပြပြီးပြီ၊ မေးစရာကျန်သေးရင် မနက်ဖြန် ဆွေးနွေးချိန်အတွင်း ဖုန်းဆက်မေးနိုင်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Feste Angehörigensprechzeiten strukturieren den Stationsalltag für Ärzte und Familien gleichermaßen.",
+        "en": "Fixed relative consultation hours structure ward life for doctors and families alike.",
+        "my": "သတ်မှတ်ထားတဲ့ လူနာမိသားစုဆွေးနွေးချိန်တွေက ဆရာဝန်တွေအတွက်ရော မိသားစုတွေအတွက်ပါ လူနာဆောင်နေ့စဉ်လုပ်ငန်းကို စနစ်တကျဖြစ်စေတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Angehörigensprechzeit",
+        "note": "designated family consultation hours"
+      },
+      {
+        "phrase": "offene Fragen klären",
+        "note": "to clarify remaining questions"
+      }
+    ],
+    "register": "formal",
+    "notes": "Most German hospital wards designate a daily 1–2 hour window (e.g., 14:00–15:30) for physician-family updates.",
+    "notes_lang": "en",
+    "common_mistake": "Calling it 'Besuchszeit' (visiting hours) when referring specifically to physician 'Angehörigensprechzeit'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "setting clear communication windows for families",
+    "alternatives": [
+      "Die ärztliche Sprechzeit für Angehörige ist täglich zwischen vierzehn und fünfzehn Uhr.",
+      "Für weitere Rückfragen stehen wir morgen in der Sprechzeit zur Verfügung."
+    ],
+    "id": "wk-1595",
+    "study_order": 3733
+  },
+  {
+    "type": "phrase",
+    "de": "Falls sich die Situation weiter zuspitzt, ziehen wir den Sicherheitsdienst hinzu.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "If the situation escalates further, we will call in hospital security.",
+    "meaning_my": "အခြေအနေ ဒီထက်ပိုတင်းမာလာရင် ဆေးရုံလုံခြုံရေးအဖွဲ့ကို ခေါ်ရပါလိမ့်မယ်။",
+    "example_de": "Bleib bitte im Sichtfeld – falls sich die Situation weiter zuspitzt, ziehen wir den Sicherheitsdienst hinzu.",
+    "example_en": "Please stay in line of sight—if the situation escalates further, we will call in hospital security.",
+    "example_my": "မြင်ကွင်းထဲမှာပဲ နေပေးပါ၊ အခြေအနေ ဒီထက်ပိုတင်းမာလာရင် ဆေးရုံလုံခြုံရေးအဖွဲ့ကို ခေါ်ရပါလိမ့်မယ်။",
+    "more_examples": [
+      {
+        "de": "Bei drohender Gewalt hat der Eigenschutz des Personals immer oberste Priorität.",
+        "en": "In cases of threatened violence, staff self-protection always has top priority.",
+        "my": "အကြမ်းဖက်မှုအန္တရာယ်ရှိလာရင် ဝန်ထမ်းတွေရဲ့ ကိုယ်ပိုင်လုံခြုံရေးက အမြဲတမ်း ပထမဦးစားပေးဖြစ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sich zuspitzen",
+        "note": "to escalate / come to a head"
+      },
+      {
+        "phrase": "den Sicherheitsdienst hinzuziehen",
+        "note": "to call in security"
+      }
+    ],
+    "register": "formal",
+    "notes": "Critical safety protocol phrase for acute agitation or verbal/physical threats on the ward or in the ER.",
+    "notes_lang": "en",
+    "common_mistake": "Trying to physically restrain an aggressive visitor alone instead of stepping back and calling Sicherheitsdienst.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "activating safety escalation protocols",
+    "alternatives": [
+      "Bei weiterer Eskalation verständigen wir sofort die Sicherheit.",
+      "Achte bitte auf deinen Fluchtweg und ruf im Zweifel direkt die Sicherheitszentrale."
+    ],
+    "id": "wk-1596",
+    "study_order": 7451
+  },
+  {
+    "type": "phrase",
+    "de": "Wir dokumentieren den Vorfall sachlich und wertfrei im Verlaufsbericht.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "We'll document the incident factually and without judgment in the progress note.",
+    "meaning_my": "ဒီဖြစ်ရပ်ကို ပုဂ္ဂိုလ်ရေးဝေဖန်ချက်မပါဘဲ အချက်အလက်ကျကျ လူနာမှတ်တမ်းထဲမှာ ရေးမှတ်ထားပါမယ်။",
+    "example_de": "Nach der verbalen Auseinandersetzung dokumentieren wir den Vorfall sachlich und wertfrei im Verlaufsbericht.",
+    "example_en": "After the verbal altercation, we'll document the incident factually and without judgment in the progress note.",
+    "example_my": "နှုတ်အားဖြင့် အငြင်းပွားမှုဖြစ်ပြီးတဲ့နောက် ဒီဖြစ်ရပ်ကို ပုဂ္ဂိုလ်ရေးဝေဖန်ချက်မပါဘဲ အချက်အလက်ကျကျ လူနာမှတ်တမ်းထဲမှာ ရေးမှတ်ထားပါမယ်။",
+    "more_examples": [
+      {
+        "de": "Wertfreie Dokumentation mit wörtlichen Zitaten ist im Streitfall rechtlich besonders aussagekräftig.",
+        "en": "Non-judgmental documentation with verbatim quotes is legally particularly strong in a dispute.",
+        "my": "ကိုယ်ပိုင်ဝေဖန်ချက်မပါဘဲ ပြောခဲ့တဲ့စကားအတိအကျနဲ့ မှတ်တမ်းတင်ထားတာက အငြင်းပွားမှုဖြစ်လာရင် ဥပဒေကြောင်းအရ အရမ်းခိုင်မာတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sachlich und wertfrei dokumentieren",
+        "note": "to document objectively and non-judgmentally"
+      },
+      {
+        "phrase": "der Verlaufsbericht",
+        "note": "clinical progress note"
+      }
+    ],
+    "register": "formal",
+    "notes": "Medico-legal gold standard in Germany: write observable behavior and direct quotes, never labels like 'unverschämt'.",
+    "notes_lang": "en",
+    "common_mistake": "Writing emotional judgments ('Patient war extrem unhöflich') instead of objective facts in the medical record.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "applying medico-legal documentation standards",
+    "alternatives": [
+      "Halte bitte genau die Fakten und Uhrzeiten in der Akte fest.",
+      "In der Doku bleiben wir strikt objektiv und zitieren bei Bedarf wörtlich."
+    ],
+    "cloze": "dokumentieren wir den Vorfall sachlich und wertfrei im Verlaufsbericht",
+    "id": "wk-1597",
+    "study_order": 7454
+  },
+  {
+    "type": "phrase",
+    "de": "Die Anschlussheilbehandlung wurde bei der Rentenversicherung beantragt.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "Follow-up rehabilitation (AHB) has been applied for with the pension insurance fund.",
+    "meaning_my": "ဆေးရုံဆင်းပြီးနောက်ပိုင်း ပြန်လည်ထူထောင်ရေးကုသမှု (AHB) ကို ပင်စင်အာမခံဌာနမှာ လျှောက်ထားပြီးပါပြီ။",
+    "example_de": "Die Kostenzusage steht noch aus, aber die Anschlussheilbehandlung wurde bei der Rentenversicherung beantragt.",
+    "example_en": "Cost approval is still pending, but follow-up rehabilitation has been applied for with the pension insurance fund.",
+    "example_my": "ကုန်ကျစရိတ်အတည်ပြုချက် စောင့်နေဆဲဖြစ်ပေမယ့် ပြန်လည်ထူထောင်ရေးကုသမှု (AHB) ကို ပင်စင်အာမခံဌာနမှာ လျှောက်ထားပြီးပါပြီ။",
+    "more_examples": [
+      {
+        "de": "Eine Anschlussheilbehandlung startet in der Regel innerhalb von vierzehn Tagen nach der Entlassung.",
+        "en": "Follow-up rehabilitation generally starts within fourteen days after discharge.",
+        "my": "ဆေးရုံဆင်းပြီးနောက်ပိုင်း ပြန်လည်ထူထောင်ရေးကုသမှုက ပုံမှန်အားဖြင့် ဆေးရုံဆင်းပြီး ၁၄ ရက်အတွင်း စတင်လေ့ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Anschlussheilbehandlung (AHB)",
+        "note": "post-acute inpatient medical rehabilitation"
+      },
+      {
+        "phrase": "die Kostenzusage abwarten",
+        "note": "to await insurer cost approval"
+      }
+    ],
+    "register": "formal",
+    "notes": "In Germany, AHB for working-age patients is usually funded by Deutsche Rentenversicherung (DRV), and for retirees by the Krankenkasse.",
+    "notes_lang": "en",
+    "common_mistake": "Assuming the hospital alone decides the rehab start date without waiting for the insurer's Kostenzusage.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "coordinating German post-acute rehab (AHB)",
+    "alternatives": [
+      "Der Sozialdienst hat den AHB-Antrag bereits an die DRV geschickt.",
+      "Sobald die Kostenzusage da ist, erhalten wir den Aufnahmetermin der Rehaklinik."
+    ],
+    "id": "wk-1598",
+    "study_order": 7458
+  },
+  {
+    "type": "phrase",
+    "de": "Wir müssen das Entlassmanagement gemäß Rahmenvertrag fristgerecht einleiten.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "We must initiate discharge management on time in accordance with the framework agreement.",
+    "meaning_my": "စံသတ်မှတ်ချက်သဘောတူညီချက်အရ ဆေးရုံဆင်းစီမံခန့်ခွဲမှုကို အချိန်မီ စတင်ဆောင်ရွက်ရမယ်။",
+    "example_de": "Schon bei der Aufnahme prüfen wir den Bedarf, denn wir müssen das Entlassmanagement gemäß Rahmenvertrag fristgerecht einleiten.",
+    "example_en": "We assess needs right at admission, because we must initiate discharge management on time in accordance with the framework agreement.",
+    "example_my": "ဆေးရုံတက်ခါစကတည်းက လိုအပ်ချက်တွေကို စစ်ဆေးထားရပါတယ်၊ ဘာလို့လဲဆိုတော့ ဆေးရုံဆင်းစီမံခန့်ခွဲမှုကို အချိန်မီ စတင်ဆောင်ရွက်ရမှာမို့ပါ။",
+    "more_examples": [
+      {
+        "de": "Ohne schriftliche Einwilligung des Patienten darf das formelle Entlassmanagement nicht durchgeführt werden.",
+        "en": "Without the patient's written consent, formal discharge management may not be carried out.",
+        "my": "လူနာရဲ့ စာဖြင့်သဘောတူညီချက်မရှိဘဲ တရားဝင်ဆေးရုံဆင်းစီမံခန့်ခွဲမှုကို ဆောင်ရွက်ခွင့်မရှိပါဘူး။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "das Entlassmanagement einleiten",
+        "note": "to initiate formal discharge management"
+      },
+      {
+        "phrase": "fristgerecht handeln",
+        "note": "to act within the required deadline"
+      }
+    ],
+    "register": "formal",
+    "notes": "Refers to the statutory German 'Rahmenvertrag Entlassmanagement' (§ 39 Abs. 1a SGB V), requiring early screening and patient consent.",
+    "notes_lang": "en",
+    "common_mistake": "Starting discharge planning only on the morning of discharge instead of at admission.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "following German statutory discharge rules",
+    "alternatives": [
+      "Das Assessment für das Entlassmanagement erfolgt idealerweise am Aufnahmetag.",
+      "Liegt die unterschriebene Einwilligung zum Entlassmanagement schon vor?"
+    ],
+    "id": "wk-1599",
+    "study_order": 7461
+  },
+  {
+    "type": "phrase",
+    "de": "Ohne gültige Vorsorgevollmacht darf der Angehörige nicht rechtlich entscheiden.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "Without a valid healthcare power of attorney, the relative may not make legal decisions.",
+    "meaning_my": "တရားဝင်ကိုယ်စားလှယ်လွှဲစာ (Vorsorgevollmacht) မရှိဘဲ မိသားစုဝင်က ဥပဒေကြောင်းအရ ဆုံးဖြတ်ခွင့်မရှိပါဘူး။",
+    "example_de": "Auch bei Ehepartnern müssen wir prüfen, ob eine Vollmacht vorliegt – ohne gültige Vorsorgevollmacht darf der Angehörige nicht rechtlich entscheiden.",
+    "example_en": "Even with spouses we must check whether a power of attorney exists—without a valid healthcare power of attorney, the relative may not make legal decisions.",
+    "example_my": "ဇနီးမောင်နှံဖြစ်နေရင်တောင် ကိုယ်စားလှယ်လွှဲစာ ရှိမရှိ စစ်ဆေးရပါတယ်၊ တရားဝင်ကိုယ်စားလှယ်လွှဲစာမရှိဘဲ မိသားစုဝင်က ဥပဒေအရ ဆုံးဖြတ်ခွင့်မရှိပါဘူး။",
+    "more_examples": [
+      {
+        "de": "Liegt keine Vorsorgevollmacht vor, muss gegebenenfalls eine gesetzliche Betreuung angeregt werden.",
+        "en": "If no power of attorney exists, a court-appointed legal guardianship may have to be initiated.",
+        "my": "တရားဝင်ကိုယ်စားလှယ်လွှဲစာ မရှိဘူးဆိုရင် လိုအပ်ပါက တရားရုံးကခန့်အပ်တဲ့ အုပ်ထိန်းသူတစ်ဦး လျှောက်ထားရနိုင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Vorsorgevollmacht",
+        "note": "durable power of attorney for healthcare/finances"
+      },
+      {
+        "phrase": "eine gesetzliche Betreuung anregen",
+        "note": "to initiate court-appointed guardianship"
+      }
+    ],
+    "register": "formal",
+    "notes": "Crucial German medical-law fact: adult children or parents have NO automatic decision-making right (spouses only have limited emergency Ehegattennotvertretungsrecht since 2023).",
+    "notes_lang": "en",
+    "common_mistake": "Assuming a patient's adult child can automatically sign consent forms in Germany without a Vorsorgevollmacht.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "explaining German healthcare proxy rules",
+    "alternatives": [
+      "Bitte bringen Sie eine Kopie der Vorsorgevollmacht und der Patientenverfügung mit.",
+      "Wir müssen rechtlich klären, wer bevollmächtigt ist."
+    ],
+    "id": "wk-1600",
+    "study_order": 7465
+  },
+  {
+    "type": "phrase",
+    "de": "Wir prüfen gemeinsam, ob eine spezialisierte ambulante Palliativversorgung infrage kommt.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "We'll assess together whether specialized outpatient palliative care (SAPV) is an option.",
+    "meaning_my": "အိမ်တိုင်ရာရောက် အထူးပြုသက်သာပြုစုစောင့်ရှောက်မှု (SAPV) လိုအပ်သင့်တော်မှု ရှိမရှိ အတူတူစစ်ဆေးကြည့်ပါမယ်။",
+    "example_de": "Um Ihrem Vater den Wunsch nach einem Verbleib zu Hause zu erfüllen, prüfen wir gemeinsam, ob eine spezialisierte ambulante Palliativversorgung infrage kommt.",
+    "example_en": "To fulfill your father's wish to stay at home, we'll assess together whether specialized outpatient palliative care is an option.",
+    "example_my": "အဖေ့ရဲ့ အိမ်မှာပဲနေချင်တဲ့ဆန္ဒကို ဖြည့်ဆည်းပေးနိုင်ဖို့ အိမ်တိုင်ရာရောက် အထူးပြုသက်သာပြုစုစောင့်ရှောက်မှု (SAPV) သင့်တော်မှု ရှိမရှိ အတူတူစစ်ဆေးကြည့်ပါမယ်။",
+    "more_examples": [
+      {
+        "de": "Das SAPV-Team ist rund um die Uhr erreichbar und unterstützt Patienten sowie Angehörige zu Hause.",
+        "en": "The SAPV team is reachable around the clock and supports patients as well as relatives at home.",
+        "my": "SAPV အဖွဲ့ဟာ ၂၄ နာရီပတ်လုံး ဆက်သွယ်နိုင်ပြီး အိမ်မှာရှိတဲ့ လူနာနဲ့ မိသားစုဝင်တွေကို ပံ့ပိုးကူညီပေးပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "spezialisierte ambulante Palliativversorgung (SAPV)",
+        "note": "specialized home palliative care team"
+      },
+      {
+        "phrase": "für jemanden infrage kommen",
+        "note": "to be a suitable option for someone"
+      }
+    ],
+    "register": "formal",
+    "notes": "SAPV is a key German healthcare resource enabling dignified discharge home for seriously ill patients.",
+    "notes_lang": "en",
+    "common_mistake": "Forgetting to prescribe SAPV early enough before discharge so the team can take over seamlessly.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "coordinating palliative discharge (SAPV)",
+    "alternatives": [
+      "Wir können das örtliche SAPV-Team schon vor der Entlassung hinzuziehen.",
+      "Eine SAPV-Verordnung ermöglicht eine enge Begleitung zu Hause."
+    ],
+    "cloze": "prüfen wir gemeinsam, ob eine spezialisierte ambulante Palliativversorgung infrage kommt",
+    "id": "wk-1601",
+    "study_order": 7468
+  },
+  {
+    "type": "phrase",
+    "de": "Ich spiegle Ihnen kurz, wie die Situation gerade auf mich wirkt.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "Let me briefly mirror back to you how the situation is coming across to me right now.",
+    "meaning_my": "အခုအခြေအနေက ကျွန်တော့်အမြင်မှာ ဘယ်လိုဖြစ်နေလဲဆိုတာ ခဏလောက် ပြန်လည်ထင်ဟပ်ပြောပြပါရစေ။",
+    "example_de": "Ich spiegle Ihnen kurz, wie die Situation gerade auf mich wirkt: Sie haben das Gefühl, nicht ausreichend informiert worden zu sein.",
+    "example_en": "Let me briefly mirror back to you how the situation is coming across to me right now: you feel you haven't been informed sufficiently.",
+    "example_my": "အခုအခြေအနေကို ကျွန်တော်မြင်မိသလို ခဏပြန်ပြောပြပါရစေ၊ လုံလောက်တဲ့အချက်အလက် မရခဲ့ဘူးလို့ ခံစားနေရတာမဟုတ်လား။",
+    "more_examples": [
+      {
+        "de": "Das verbale Spiegeln von Emotionen ist eine bewährte Technik in der professionellen Deeskalation.",
+        "en": "Verbally mirroring emotions is a proven technique in professional de-escalation.",
+        "my": "စိတ်ခံစားချက်တွေကို နှုတ်နဲ့ပြန်လည်ထင်ဟပ်ပြောပြပေးတာဟာ ကျွမ်းကျင်တဲ့ စိတ်ငြိမ်စေရေးနည်းလမ်းကောင်းတစ်ခု ဖြစ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Emotionen spiegeln",
+        "note": "to reflect/mirror emotions back"
+      },
+      {
+        "phrase": "auf jemanden wirken",
+        "note": "to come across to someone"
+      }
+    ],
+    "register": "formal",
+    "notes": "Advanced communication technique ('aktives Spiegeln') that makes agitated people feel immediately understood.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'spiegeln' sarcastically instead of with genuine, calm curiosity.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "mirroring emotions to defuse escalation",
+    "alternatives": [
+      "Mein Eindruck ist, dass Sie sich gerade ziemlich überfordert fühlen.",
+      "Korrigieren Sie mich gern, aber ich habe das Gefühl, dass Sie vor allem Angst haben."
+    ],
+    "id": "wk-1602",
+    "study_order": 7472
+  },
+  {
+    "type": "phrase",
+    "de": "Die Übergabe erfolgt heute strukturiert nach dem SBAR-Schema.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "Today's handover will follow the structured SBAR scheme.",
+    "meaning_my": "ဒီနေ့ တာဝန်လွှဲပြောင်းဆွေးနွေးမှုကို SBAR စနစ်အတိုင်း စနစ်တကျ လုပ်ဆောင်ပါမယ်။",
+    "example_de": "Besonders bei den instabilen Patienten erfolgt die Übergabe heute strukturiert nach dem SBAR-Schema.",
+    "example_en": "Especially for unstable patients, today's handover will follow the structured SBAR scheme.",
+    "example_my": "အထူးသဖြင့် အခြေအနေမတည်ငြိမ်တဲ့လူနာတွေအတွက် ဒီနေ့ တာဝန်လွှဲပြောင်းမှုကို SBAR စနစ်အတိုင်း စနစ်တကျ လုပ်ဆောင်ပါမယ်။",
+    "more_examples": [
+      {
+        "de": "Das SBAR-Schema hilft, Situation, Hintergrund, Einschätzung und Empfehlung präzise zu übermitteln.",
+        "en": "The SBAR scheme helps convey Situation, Background, Assessment, and Recommendation precisely.",
+        "my": "SBAR စနစ်က အခြေအနေ၊ နောက်ခံအကြောင်းအရာ၊ သုံးသပ်ချက်နဲ့ အကြံပြုချက်တွေကို တိတိကျကျ လွှဲပြောင်းပေးနိုင်အောင် ကူညီပေးတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "nach dem SBAR-Schema übergeben",
+        "note": "to hand over using SBAR"
+      },
+      {
+        "phrase": "präzise kommunizieren",
+        "note": "to communicate precisely"
+      }
+    ],
+    "register": "formal",
+    "notes": "SBAR (Situation, Background, Assessment, Recommendation) is increasingly standard in German hospital handovers and emergency calls.",
+    "notes_lang": "en",
+    "common_mistake": "Rambling chronologically through a 10-day stay instead of leading with the acute Situation.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "using standardized clinical handover frameworks",
+    "alternatives": [
+      "Lass uns die kritischen Fälle kurz nach SBAR durchgehen.",
+      "Nenn mir bitte zuerst die aktuelle Situation und deine Einschätzung."
+    ],
+    "cloze": "erfolgt die Übergabe heute strukturiert nach dem SBAR-Schema",
+    "id": "wk-1603",
+    "study_order": 7475
+  },
+  {
+    "type": "phrase",
+    "de": "Der Patient möchte entgegen ärztlichem Rat entlassen werden.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "The patient wants to be discharged against medical advice (AMA).",
+    "meaning_my": "လူနာက ဆရာဝန်ရဲ့အကြံပြုချက်ကို ဆန့်ကျင်ပြီး ကိုယ့်သဘောနဲ့ကိုယ် ဆေးရုံဆင်းချင်နေတယ်။",
+    "example_de": "Bitte bereite das Formular vor: Der Patient möchte entgegen ärztlichem Rat entlassen werden.",
+    "example_en": "Please prepare the form: the patient wants to be discharged against medical advice.",
+    "example_my": "ပုံစံစာရွက် ပြင်ဆင်ထားပေးပါ၊ လူနာက ဆရာဝန်ရဲ့အကြံပြုချက်ကို ဆန့်ကျင်ပြီး ကိုယ့်သဘောနဲ့ကိုယ် ဆေးရုံဆင်းချင်နေတယ်။",
+    "more_examples": [
+      {
+        "de": "Vor einer Entlassung gegen ärztlichen Rat muss der Patient umfassend über alle Risiken aufgeklärt werden.",
+        "en": "Before a discharge against medical advice, the patient must be thoroughly informed of all risks.",
+        "my": "ဆရာဝန်အကြံပြုချက်နဲ့ဆန့်ကျင်ပြီး ဆေးရုံမဆင်းခင် ဖြစ်နိုင်ခြေရှိတဲ့အန္တရာယ်အားလုံးကို လူနာကို သေချာရှင်းပြရမယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "entgegen ärztlichem Rat",
+        "note": "against medical advice (AMA)"
+      },
+      {
+        "phrase": "auf eigene Verantwortung gehen",
+        "note": "to leave on one's own responsibility"
+      }
+    ],
+    "register": "formal",
+    "notes": "Legally critical ward scenario: verify decision-making capacity (Einwilligungsfähigkeit), explain risks clearly, and document signature.",
+    "notes_lang": "en",
+    "common_mistake": "Letting a patient walk out without documented risk disclosure and checking Einwilligungsfähigkeit.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "handling an AMA discharge professionally",
+    "alternatives": [
+      "Der Patient besteht auf einer Entlassung auf eigene Verantwortung.",
+      "Wir müssen die ärztliche Aufklärung über die Risiken sauber dokumentieren."
+    ],
+    "id": "wk-1604",
+    "study_order": 7479
+  },
+  {
+    "type": "phrase",
+    "de": "Wir binden das Beschwerdemanagement ein, wenn wir das hier nicht lösen können.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "We can involve the hospital complaints department if we cannot resolve this here.",
+    "meaning_my": "ဒီနေရာမှာ ဖြေရှင်းလို့မရနိုင်ဘူးဆိုရင် ဆေးရုံတိုင်ကြားမှုစီမံခန့်ခွဲရေးဌာနနဲ့ ချိတ်ဆက်ပေးလို့ရပါတယ်။",
+    "example_de": "Sie haben jederzeit das Recht auf eine unabhängige Prüfung – wir binden das Beschwerdemanagement ein, wenn wir das hier nicht lösen können.",
+    "example_en": "You have the right to an independent review at any time—we can involve the complaints department if we cannot resolve this here.",
+    "example_my": "အချိန်မရွေး လွတ်လပ်စွာစစ်ဆေးခံခွင့်ရှိပါတယ်၊ ဒီမှာ ဖြေရှင်းလို့မရနိုင်ဘူးဆိုရင် ဆေးရုံတိုင်ကြားမှုစီမံခန့်ခွဲရေးဌာနနဲ့ ချိတ်ဆက်ပေးလို့ရပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Auch die ehrenamtliche Patientenfürsprache steht Patienten als neutrale Ansprechstelle offen.",
+        "en": "The volunteer patient advocate is also available to patients as a neutral point of contact.",
+        "my": "စေတနာ့ဝန်ထမ်း လူနာအကျိုးဆောင်ကိုယ်စားလှယ်ကလည်း လူနာတွေအတွက် ကြားနေဆက်သွယ်ရမယ့်နေရာအဖြစ် ရှိနေပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "das Beschwerdemanagement einbinden",
+        "note": "to involve the complaints office"
+      },
+      {
+        "phrase": "die Patientenfürsprache",
+        "note": "independent hospital patient advocate"
+      }
+    ],
+    "register": "formal",
+    "notes": "Offering the official 'Beschwerdemanagement' or 'Patientenfürsprecher' signals transparency and defuses power struggles.",
+    "notes_lang": "en",
+    "common_mistake": "Reacting defensively when a patient threatens to complain instead of calmly offering the official channel.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "offering formal hospital complaint channels",
+    "alternatives": [
+      "Gern gebe ich Ihnen die Kontaktdaten unseres Beschwerdemanagements.",
+      "Sie können sich jederzeit auch an unsere unabhängige Patientenfürsprache wenden."
+    ],
+    "id": "wk-1605",
+    "study_order": 7482
+  },
+  {
+    "type": "phrase",
+    "de": "Die geriatrische Frührehabilitation wird direkt im Haus weitergeführt.",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "Geriatric early rehabilitation will be continued directly in-house.",
+    "meaning_my": "သက်ကြီးရွယ်အို အစောပိုင်းပြန်လည်ထူထောင်ရေးကုသမှုကို ဒီဆေးရုံထဲမှာပဲ တိုက်ရိုက်ဆက်လက်လုပ်ဆောင်သွားပါမယ်။",
+    "example_de": "Ihre Mutter muss nicht sofort verlegt werden – die geriatrische Frührehabilitation wird direkt im Haus weitergeführt.",
+    "example_en": "Your mother doesn't have to be transferred right away—geriatric early rehabilitation will be continued directly in-house.",
+    "example_my": "အမေ့ကို ချက်ချင်းတခြားဆေးရုံလွှဲစရာမလိုပါဘူး၊ သက်ကြီးရွယ်အို အစောပိုင်းပြန်လည်ထူထောင်ရေးကုသမှုကို ဒီဆေးရုံထဲမှာပဲ ဆက်လက်လုပ်ဆောင်သွားပါမယ်။",
+    "more_examples": [
+      {
+        "de": "In der geriatrischen Frühreha arbeiten Ärzte, Pflege, Physio- und Ergotherapie eng zusammen.",
+        "en": "In geriatric early rehab, physicians, nursing, physical therapy, and occupational therapy work closely together.",
+        "my": "သက်ကြီးရွယ်အို အစောပိုင်းပြန်လည်ထူထောင်ရေးမှာ ဆရာဝန်၊ သူနာပြု၊ ရုပ်ပိုင်းဆိုင်ရာကုထုံးနဲ့ လုပ်ငန်းကုထုံးပညာရှင်တွေ အနီးကပ်ပူးပေါင်းလုပ်ဆောင်ကြတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die geriatrische Frührehabilitation",
+        "note": "inpatient geriatric early rehabilitation (geriatrische Komplexbehandlung)"
+      },
+      {
+        "phrase": "im Haus weiterführen",
+        "note": "to continue in-house at the same hospital"
+      }
+    ],
+    "register": "formal",
+    "notes": "Very common discharge/transfer pathway on German Internal Medicine and Trauma wards.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'Verlegung ins Pflegeheim' (nursing home) with 'geriatrische Frühreha' (activating hospital rehab).",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "explaining inpatient geriatric rehab pathways",
+    "alternatives": [
+      "Wir planen eine interne Verlegung auf unsere Geriatrie.",
+      "Ziel der Frühreha ist es, die Selbstständigkeit im Alltag wiederherzustellen."
+    ],
+    "id": "wk-1606",
+    "study_order": 5938
+  },
+  {
+    "type": "phrase",
+    "de": "Ich übergebe die Verantwortung für die Station jetzt formell an den Nachtdienst.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "I am now formally handing over responsibility for the ward to the night shift.",
+    "meaning_my": "လူနာဆောင်ရဲ့တာဝန်ကို ညဆိုင်းအဖွဲ့ဆီ အခု တရားဝင်လွှဲပြောင်းပေးလိုက်ပါပြီ။",
+    "example_de": "Alle kritischen Patienten sind besprochen – ich übergebe die Verantwortung für die Station jetzt formell an den Nachtdienst.",
+    "example_en": "All critical patients have been discussed—I am now formally handing over responsibility for the ward to the night shift.",
+    "example_my": "အရေးကြီးလူနာအားလုံး ဆွေးနွေးပြီးသွားပြီမို့ လူနာဆောင်ရဲ့တာဝန်ကို ညဆိုင်းအဖွဲ့ဆီ အခု တရားဝင်လွှဲပြောင်းပေးလိုက်ပါပြီ။",
+    "more_examples": [
+      {
+        "de": "Erst nach abgeschlossener Übergabe geht die rechtliche Verantwortung auf die nächste Schicht über.",
+        "en": "Only after handover is completed does legal responsibility pass to the next shift.",
+        "my": "တာဝန်လွှဲပြောင်းမှု ပြီးဆုံးမှသာ ဥပဒေကြောင်းအရ တာဝန်ယူမှုက နောက်ဆိုင်းဆီ ကူးပြောင်းသွားပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Verantwortung übergeben",
+        "note": "to formally transfer responsibility"
+      },
+      {
+        "phrase": "auf die nächste Schicht übergehen",
+        "note": "to pass to the next shift"
+      }
+    ],
+    "register": "formal",
+    "notes": "Reflects German clinical-legal reality: you cannot leave a ward until your successor has formally accepted handover.",
+    "notes_lang": "en",
+    "common_mistake": "Walking out at 21:00 sharp before the night shift has arrived and received handover.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "function": "marking formal medico-legal shift handover",
+    "alternatives": [
+      "Damit liegt die Station ab jetzt in euren Händen.",
+      "Die Übergabe ist abgeschlossen – ich übergebe an den Nachtdienst."
+    ],
+    "id": "wk-1607",
+    "study_order": 7486
+  },
+  {
+    "type": "verb",
+    "de": "ausstempeln",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "to clock out",
+    "meaning_my": "အလုပ်ဆင်းချိန် ကတ်ရိုက်မှတ်တမ်းတင်သည်",
+    "example_de": "Nach der Übergabe gehe ich mich umziehen und stemple mich am Ausgang aus.",
+    "example_en": "After handover, I'll go change clothes and clock out at the exit.",
+    "example_my": "တာဝန်လွှဲပြောင်းပြီးရင် အဝတ်အစားလဲပြီး အထွက်ပေါက်မှာ အလုပ်ဆင်းချိန် ကတ်ရိုက်မယ်။",
+    "more_examples": [
+      {
+        "de": "Ich habe gestern in der Eile vergessen, mich pünktlich auszustempeln.",
+        "en": "In my rush yesterday, I forgot to clock out on time.",
+        "my": "မနေ့က အလျင်လိုနေတာနဲ့ အချိန်မှန် အလုပ်ဆင်းကတ်ရိုက်ဖို့ မေ့သွားတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sich ein- und ausstempeln",
+        "note": "to clock in and out"
+      },
+      {
+        "phrase": "pünktlich ausstempeln",
+        "note": "to clock out on time"
+      }
+    ],
+    "register": "informal",
+    "notes": "Everyday German hospital term for badge-based electronic time tracking (opposite: 'einstempeln').",
+    "notes_lang": "en",
+    "common_mistake": "Using 'ausschreiben' instead of 'ausstempeln' for clocking out.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "praeteritum": "stempelte aus",
+    "partizip2": "ausgestempelt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "(sich) ausstempeln",
+    "cloze": "stemple mich am Ausgang aus",
+    "id": "wk-1608",
+    "study_order": 1728
+  },
+  {
+    "type": "verb",
+    "de": "nachbesprechen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "to debrief / review afterward",
+    "meaning_my": "ဖြစ်ရပ်ပြီးနောက် ပြန်လည်သုံးသပ်ဆွေးနွေးသည်",
+    "example_de": "Wir sollten das schwierige Angehörigengespräch morgen kurz im Team nachbesprechen.",
+    "example_en": "We should briefly debrief the difficult family conversation in the team tomorrow.",
+    "example_my": "ခက်ခဲခဲ့တဲ့ လူနာမိသားစုဆွေးနွေးပွဲအကြောင်း မနက်ဖြန် အဖွဲ့ထဲမှာ ခဏပြန်သုံးသပ်ဆွေးနွေးသင့်တယ်။",
+    "more_examples": [
+      {
+        "de": "Nach jedem Notfall besprechen wir sachlich nach, was gut lief und was wir verbessern können.",
+        "en": "After every emergency, we objectively debrief what went well and what we can improve.",
+        "my": "အရေးပေါ်အခြေအနေတိုင်းပြီးရင် ဘာတွေကောင်းခဲ့ပြီး ဘာတွေပြုပြင်နိုင်မလဲဆိုတာ အချက်အလက်ကျကျ ပြန်သုံးသပ်ဆွေးနွေးကြတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Einsatz nachbesprechen",
+        "note": "to debrief a clinical incident"
+      },
+      {
+        "phrase": "gemeinsam nachbesprechen",
+        "note": "to review together afterward"
+      }
+    ],
+    "register": "neutral",
+    "notes": "German equivalent of 'to debrief'; separable verb ('bespricht nach', 'besprach nach', 'nachbesprochen').",
+    "notes_lang": "en",
+    "common_mistake": "Writing 'nachgebesprochen'—since 'besprechen' has inseparable 'be-', Partizip II is 'nachbesprochen' (no 'ge-').",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "praeteritum": "besprach nach",
+    "partizip2": "nachbesprochen",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etw. (Akk.) nachbesprechen",
+    "id": "wk-1609",
+    "study_order": 3873
+  },
+  {
+    "type": "verb",
+    "de": "sich zuspitzen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "to escalate / come to a head",
+    "meaning_my": "အခြေအနေ ပိုမိုတင်းမာဆိုးရွားလာသည်",
+    "example_de": "Als der Besucher begann zu schreien, spitzte sich die Lage auf dem Stationsflur rasch zu.",
+    "example_en": "When the visitor started shouting, the situation in the ward hallway escalated rapidly.",
+    "example_my": "ဧည့်သည်က စအော်လိုက်ချိန်မှာ လူနာဆောင်စင်္ကြံက အခြေအနေ ရုတ်တရက် ပိုတင်းမာလာတယ်။",
+    "more_examples": [
+      {
+        "de": "Wir greifen deeskalierend ein, bevor sich ein Konflikt unnötig zuspitzt.",
+        "en": "We intervene to de-escalate before a conflict escalates unnecessarily.",
+        "my": "ပဋိပက္ခတစ်ခု မလိုအပ်ဘဲ ပိုမတင်းမာခင် ကျွန်တော်တို့ ကြိုတင်ထိန်းသိမ်းဖြေရှင်းလေ့ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die Lage spitzt sich zu",
+        "note": "the situation is coming to a head"
+      },
+      {
+        "phrase": "ein Konflikt spitzt sich zu",
+        "note": "a conflict escalates"
+      }
+    ],
+    "register": "formal",
+    "notes": "Idiomatic C1 verb for describing escalating tension or deteriorating staffing situations.",
+    "notes_lang": "en",
+    "common_mistake": "Forgetting the reflexive pronoun 'sich' ('die Lage spitzt zu' is incorrect).",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "praeteritum": "spitzte sich zu",
+    "partizip2": "zugespitzt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": true,
+    "valency": "sich (Akk.) zuspitzen",
+    "cloze": "spitzte sich die Lage auf dem Stationsflur rasch zu",
+    "id": "wk-1610",
+    "study_order": 7580
+  },
+  {
+    "type": "verb",
+    "de": "hinterfragen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "to critically question / examine (routines or orders)",
+    "meaning_my": "ပြန်လည်ဆန်းစစ်မေးခွန်းထုတ်သည်",
+    "example_de": "In einer guten Sicherheitskultur dürfen auch junge Kolleginnen unklare Abläufe konstruktiv hinterfragen.",
+    "example_en": "In a good safety culture, even junior colleagues are allowed to constructively question unclear workflows.",
+    "example_my": "ကောင်းမွန်တဲ့ ဘေးကင်းရေးယဉ်ကျေးမှုမှာ အငယ်တန်းလုပ်ဖော်ကိုင်ဖက်တွေကလည်း မရှင်းလင်းတဲ့လုပ်ငန်းစဉ်တွေကို အပြုသဘောနဲ့ မေးခွန်းထုတ်ဆန်းစစ်ခွင့်ရှိတယ်။",
+    "more_examples": [
+      {
+        "de": "Durch das kritische Hinterfragen der Verordnung wurde eine Doppelmedikation verhindert.",
+        "en": "By critically questioning the order, a duplicate medication was prevented.",
+        "my": "ညွှန်ကြားချက်ကို သေချာပြန်ဆန်းစစ်မေးမြန်းလိုက်လို့ ဆေးနှစ်ထပ်ပေးမိမယ့်အန္တရာယ်ကို ကာကွယ်နိုင်ခဲ့တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Routinen konstruktiv hinterfragen",
+        "note": "to constructively question routines"
+      },
+      {
+        "phrase": "kritisch hinterfragen",
+        "note": "to examine critically"
+      }
+    ],
+    "register": "formal",
+    "notes": "Inseparable verb ('hinterfragt', never 'hintergefragt').",
+    "notes_lang": "en",
+    "common_mistake": "Separating 'hinter-' ('Ich frage das hinter' is incorrect; it's 'Ich hinterfrage das').",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "praeteritum": "hinterfragte",
+    "partizip2": "hinterfragt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etw. (Akk.) hinterfragen",
+    "id": "wk-1611",
+    "study_order": 7584
+  },
+  {
+    "type": "adj",
+    "de": "ausgelastet",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shift Life & Workload Phrases",
+    "meaning_en": "at full capacity / fully booked / stretched",
+    "meaning_my": "အလုပ်အပြည့်အဝပြည့်ကျပ်နေသော",
+    "example_de": "Mit allen belegten Betten sind wir heute auf Station komplett ausgelastet.",
+    "example_en": "With all beds occupied, we are completely at capacity on the ward today.",
+    "example_my": "ခုတင်အားလုံးလူနာပြည့်နေလို့ ဒီနေ့ လူနာဆောင်မှာ အလုပ်အပြည့်အဝ ပြည့်ကျပ်နေတယ်။",
+    "more_examples": [
+      {
+        "de": "Auch wenn wir stark ausgelastet sind, nehmen wir uns Zeit für kritische Fragen.",
+        "en": "Even when we are heavily stretched, we take time for critical questions.",
+        "my": "အလုပ်တွေအရမ်းပြည့်ကျပ်နေရင်တောင် အရေးကြီးတဲ့မေးခွန်းတွေအတွက် အချိန်ပေးပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "komplett ausgelastet sein",
+        "note": "to be completely at capacity"
+      },
+      {
+        "phrase": "kapazitiv ausgelastet",
+        "note": "at full operational capacity"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Professional, neutral way to say 'completely full/busy' without sounding panicked.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'ausgelastet' (at full capacity) with 'überlastet' (overloaded beyond capacity).",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "ausgelasteter",
+    "superlative": "am ausgelastetsten",
+    "opposite": "unterfordert",
+    "id": "wk-1612",
+    "study_order": 4352
+  },
+  {
+    "type": "adj",
+    "de": "eingespielt",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Break Negotiation & Team Support",
+    "meaning_en": "well-coordinated / smoothly working together (like a well-oiled team)",
+    "meaning_my": "အချိတ်အဆက်မိပြီး အသားကျနေသော",
+    "example_de": "In einem eingespielten Team reicht im Notfall oft schon ein kurzer Blick.",
+    "example_en": "In a well-coordinated team, a quick glance is often enough in an emergency.",
+    "example_my": "အချိတ်အဆက်မိပြီး အသားကျနေတဲ့အဖွဲ့မှာ အရေးပေါ်အခြေအနေဆိုရင် တစ်ချက်ကြည့်လိုက်ရုံနဲ့တင် နားလည်ကြတယ်။",
+    "more_examples": [
+      {
+        "de": "Nach einigen Monaten waren Pflege und Stationsärzte hervorragend aufeinander eingespielt.",
+        "en": "After a few months, nursing and ward doctors were superbly attuned to one another.",
+        "my": "လအနည်းငယ်အကြာမှာ သူနာပြုတွေနဲ့ လူနာဆောင်ဆရာဝန်တွေ တစ်ယောက်နဲ့တစ်ယောက် အရမ်းအချိတ်အဆက်မိသွားကြတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein eingespieltes Team",
+        "note": "a well-oiled / tightly coordinated team"
+      },
+      {
+        "phrase": "gut aufeinander eingespielt sein",
+        "note": "to be well attuned to one another"
+      }
+    ],
+    "register": "neutral",
+    "notes": "High-praise workplace adjective describing seamless teamwork.",
+    "notes_lang": "en",
+    "common_mistake": "Translating literally as 'played in' rather than 'well-coordinated / experienced together'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "eingespielter",
+    "superlative": "am eingespieltesten",
+    "opposite": "uneingespielt",
+    "cloze": "eingespielten",
+    "id": "wk-1613",
+    "study_order": 4356
+  },
+  {
+    "type": "adj",
+    "de": "souverän",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "poised / confident / masterful under pressure",
+    "meaning_my": "တည်ငြိမ်ကျွမ်းကျင်ပြီး ယုံကြည်မှုအပြည့်ရှိသော",
+    "example_de": "Trotz der angespannten Stimmung blieb die junge Ärztin im Gespräch vollkommen souverän.",
+    "example_en": "Despite the tense atmosphere, the young physician remained completely poised during the conversation.",
+    "example_my": "အခြေအနေတင်းမာနေပေမယ့် ဆရာဝန်မငယ်လေးက ဆွေးနွေးပွဲတစ်လျှောက်လုံး လုံးဝတည်ငြိမ်ကျွမ်းကျင်နေခဲ့တယ်။",
+    "more_examples": [
+      {
+        "de": "Er leitet die Frühbesprechung sehr souverän und strukturiert.",
+        "en": "He leads the morning meeting very confidently and in a structured way.",
+        "my": "သူက မနက်ပိုင်းအစည်းအဝေးကို တည်ငြိမ်ကျွမ်းကျင်ပြီး စနစ်တကျ ဦးဆောင်နိုင်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "souverän auftreten",
+        "note": "to carry oneself with poise"
+      },
+      {
+        "phrase": "eine Situation souverän meistern",
+        "note": "to handle a situation masterfully"
+      }
+    ],
+    "register": "formal",
+    "notes": "One of the best adjectives in German for praising clinical leadership and de-escalation.",
+    "notes_lang": "en",
+    "common_mistake": "Mispronouncing the ending—it's pronounced like French '-rän' [zuveˈʁɛːn].",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "souveräner",
+    "superlative": "am souveränsten",
+    "opposite": "unsicher",
+    "id": "wk-1614",
+    "study_order": 4359
+  },
+  {
+    "type": "adj",
+    "de": "aufgebracht",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "upset / agitated / worked up",
+    "meaning_my": "စိတ်ဆိုးဒေါသထွက်နေသော / တုန်လှုပ်နေသော",
+    "example_de": "Ein sehr aufgebrachter Angehöriger wartet am Stützpunkt und möchte den Arzt sprechen.",
+    "example_en": "A very upset relative is waiting at the nursing station and wants to speak with the doctor.",
+    "example_my": "တော်တော်စိတ်ဆိုးနေတဲ့ လူနာမိသားစုဝင်တစ်ယောက် သူနာပြုကောင်တာမှာ စောင့်နေပြီး ဆရာဝန်နဲ့ တွေ့ချင်နေတယ်။",
+    "more_examples": [
+      {
+        "de": "Bei aufgebrachten Patienten hilft es, langsam zu sprechen und körperlichen Abstand zu wahren.",
+        "en": "With agitated patients, it helps to speak slowly and maintain physical distance.",
+        "my": "စိတ်ဆိုးဒေါသထွက်နေတဲ့ လူနာတွေနဲ့ဆိုရင် ဖြည်းဖြည်းချင်းပြောပြီး ခန္ဓာကိုယ်အကွာအဝေးကို ထိန်းထားတာက အကူအညီဖြစ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein aufgebrachter Angehöriger",
+        "note": "an agitated/upset relative"
+      },
+      {
+        "phrase": "aufgebracht reagieren",
+        "note": "to react heatedly"
+      }
+    ],
+    "register": "neutral",
+    "notes": "More accurate and professional than 'wütend' when briefing a colleague before entering a room.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'aufgebracht' (agitated/angry) with 'angebracht' (appropriate).",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "aufgebrachter",
+    "superlative": "am aufgebrachtesten",
+    "opposite": "gelassen",
+    "cloze": "aufgebrachter",
+    "id": "wk-1615",
+    "study_order": 4363
+  },
+  {
+    "type": "adj",
+    "de": "ausstehend",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "pending / outstanding (labs, consults, approvals)",
+    "meaning_my": "မရောက်သေးသော / စောင့်ဆိုင်းနေဆဲဖြစ်သော",
+    "example_de": "Auf der Übergabeliste sind alle ausstehenden Befunde gelb markiert.",
+    "example_en": "On the handover list, all pending results are highlighted in yellow.",
+    "example_my": "တာဝန်လွှဲပြောင်းစာရင်းမှာ မရောက်သေးတဲ့ စစ်ဆေးချက်အဖြေအားလုံးကို အဝါရောင်ခြယ်မှတ်သားထားတယ်။",
+    "more_examples": [
+      {
+        "de": "Die noch ausstehende Kostenzusage der Krankenkasse verzögert leider die Verlegung in die Reha.",
+        "en": "The still-pending cost approval from the health insurer is unfortunately delaying transfer to rehab.",
+        "my": "ကျန်းမာရေးအာမခံကုမ္ပဏီက ကုန်ကျစရိတ်အတည်ပြုချက် မရောက်သေးတာကြောင့် ပြန်လည်ထူထောင်ရေးဆေးရုံလွှဲဖို့ နောက်ကျနေတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ausstehende Befunde",
+        "note": "pending test results"
+      },
+      {
+        "phrase": "ausstehende Rückmeldung",
+        "note": "pending response/feedback"
+      }
+    ],
+    "register": "formal",
+    "notes": "Present participle of 'ausstehen'; super crisp word for handover lists.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'offenstehend' instead of 'ausstehend' for pending lab results.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "–",
+    "superlative": "–",
+    "opposite": "vorliegend",
+    "cloze": "ausstehenden",
+    "id": "wk-1616",
+    "study_order": 4366
+  },
+  {
+    "type": "adj",
+    "de": "strukturiert",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift-End Wrap-Up & Handover",
+    "meaning_en": "structured / well-organized",
+    "meaning_my": "စနစ်တကျရှိသော",
+    "example_de": "Eine strukturierte Übergabe spart Zeit und erhöht die Patientensicherheit spürbar.",
+    "example_en": "A structured handover saves time and noticeably increases patient safety.",
+    "example_my": "စနစ်တကျရှိတဲ့ တာဝန်လွှဲပြောင်းမှုက အချိန်ကုန်သက်သာစေပြီး လူနာဘေးကင်းရေးကိုလည်း သိသိသာသာ မြှင့်တင်ပေးတယ်။",
+    "more_examples": [
+      {
+        "de": "Gerade bei hoher Arbeitsdichte hilft es, sehr strukturiert vorzugehen.",
+        "en": "Especially with high work density, it helps to proceed in a very structured way.",
+        "my": "အထူးသဖြင့် အလုပ်သိပ်သည်းများပြားချိန်မှာ စနစ်တကျလုပ်ဆောင်သွားတာက အများကြီးအထောက်အကူဖြစ်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "strukturiert arbeiten",
+        "note": "to work in a structured manner"
+      },
+      {
+        "phrase": "eine strukturierte Einarbeitung",
+        "note": "a structured onboarding"
+      }
+    ],
+    "register": "neutral",
+    "notes": "One of the most prized traits in German clinical work culture.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'organisiert' for a meeting or handover when 'strukturiert' is the exact German collocation.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "strukturierter",
+    "superlative": "am strukturiertesten",
+    "opposite": "chaotisch",
+    "cloze": "strukturierte",
+    "id": "wk-1617",
+    "study_order": 2022
+  },
+  {
+    "type": "adj",
+    "de": "gestaffelt",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Break Negotiation & Team Support",
+    "meaning_en": "staggered / tiered (e.g., breaks or shift start times)",
+    "meaning_my": "အလှည့်ကျခွဲထားသော / အဆင့်လိုက်စီစဉ်ထားသော",
+    "example_de": "Durch gestaffelte Pausenzeiten bleibt die Station durchgehend sicher besetzt.",
+    "example_en": "Through staggered break times, the ward remains safely staffed throughout.",
+    "example_my": "နားချိန်တွေကို အလှည့်ကျခွဲထားတာကြောင့် လူနာဆောင်မှာ တစ်ချိန်လုံး ဝန်ထမ်းအင်အား ဘေးကင်းလုံလောက်စွာ ရှိနေတယ်။",
+    "more_examples": [
+      {
+        "de": "Wir planen gestaffelte Entlassungen am Vormittag, damit die Zimmer rechtzeitig gereinigt werden.",
+        "en": "We plan staggered discharges in the morning so rooms are cleaned on time.",
+        "my": "အခန်းတွေ အချိန်မီသန့်ရှင်းရေးလုပ်နိုင်အောင် မနက်ပိုင်းမှာ ဆေးရုံဆင်းချိန်တွေကို အလှည့်ကျခွဲစီစဉ်ထားတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "gestaffelte Pausen",
+        "note": "staggered breaks"
+      },
+      {
+        "phrase": "zeitlich gestaffelt",
+        "note": "staggered in time"
+      }
+    ],
+    "register": "formal",
+    "notes": "Crisp operational adjective for organizing breaks, discharges, or ward coverage.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'geteilt' (split into pieces) when you mean 'gestaffelt' (staggered across team members).",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "–",
+    "superlative": "–",
+    "opposite": "gleichzeitig",
+    "cloze": "gestaffelte",
+    "id": "wk-1618",
+    "study_order": 8193
+  },
+  {
+    "type": "adj",
+    "de": "wertfrei",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "non-judgmental / value-free",
+    "meaning_my": "ဝေဖန်ဆုံးဖြတ်ချက်မပါသော / ဘက်မလိုက်သော",
+    "example_de": "In der klinischen Dokumentation beschreiben wir auffälliges Verhalten stets sachlich und wertfrei.",
+    "example_en": "In clinical documentation, we always describe unusual behavior factually and non-judgmentally.",
+    "example_my": "ဆေးဘက်ဆိုင်ရာမှတ်တမ်းတွေမှာ ထူးခြားတဲ့အပြုအမူတွေကို အမြဲတမ်း အချက်အလက်ကျကျနဲ့ ဝေဖန်ချက်မပါဘဲ ရေးသားပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Wertfreies Zuhören öffnet im Konfliktgespräch oft Türen, die Vorwürfe verschließen.",
+        "en": "Non-judgmental listening often opens doors in conflict talks that accusations close.",
+        "my": "ဝေဖန်ဆုံးဖြတ်ချက်မပါဘဲ နားထောင်ပေးတာက အပြစ်တင်စကားတွေကြောင့် ပိတ်သွားတဲ့တံခါးတွေကို ပြန်ဖွင့်ပေးနိုင်တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "wertfrei dokumentieren",
+        "note": "to document without judgment"
+      },
+      {
+        "phrase": "wertfreies Feedback",
+        "note": "non-judgmental feedback"
+      }
+    ],
+    "register": "formal",
+    "notes": "Key C1 medico-legal and communication term; literally 'free of value judgments'.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'wertfrei' (non-judgmental) with 'wertlos' (worthless)!",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "wertfreier",
+    "superlative": "am wertfreiesten",
+    "opposite": "wertend",
+    "id": "wk-1619",
+    "study_order": 8196
+  },
+  {
+    "type": "adj",
+    "de": "pflegeintensiv",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shift Life & Workload Phrases",
+    "meaning_en": "care-intensive / requiring high nursing effort",
+    "meaning_my": "အထူးဂရုတစိုက်ပြုစုရန်လိုအပ်သော",
+    "example_de": "Auf unserer Seite liegen aktuell fünf sehr pflegeintensive Patienten.",
+    "example_en": "On our wing, there are currently five very care-intensive patients.",
+    "example_my": "လက်ရှိ ကျွန်တော်တို့ဘက်ခြမ်းမှာ အထူးဂရုတစိုက်ပြုစုရမယ့် လူနာ ငါးယောက် ရှိနေတယ်။",
+    "more_examples": [
+      {
+        "de": "Die Zimmerverteilung berücksichtigt nicht nur die Patientenzahl, sondern auch, wie pflegeintensiv die Fälle sind.",
+        "en": "Room allocation considers not just the number of patients, but also how care-intensive the cases are.",
+        "my": "အခန်းတာဝန်ခွဲဝေတဲ့အခါ လူနာအရေအတွက်တင်မကဘဲ ဘယ်လောက်အထူးပြုစုရမလဲဆိုတာကိုပါ ထည့်သွင်းစဉ်းစားတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "pflegeintensive Patienten",
+        "note": "high-dependency / care-intensive patients"
+      },
+      {
+        "phrase": "besonders pflegeintensiv",
+        "note": "particularly care-intensive"
+      }
+    ],
+    "register": "formal",
+    "notes": "Standard German hospital compound adjective used when balancing nursing workload fairly across wings.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'schwere Patienten' (ambiguous: heavy weight vs. severe illness) instead of precise 'pflegeintensive Patienten'.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "pflegeintensiver",
+    "superlative": "am pflegeintensivsten",
+    "opposite": "selbstständig",
+    "cloze": "pflegeintensive",
+    "id": "wk-1620",
+    "study_order": 6827
+  },
+  {
+    "type": "adj",
+    "de": "nahtlos",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "seamless (e.g., care transition from hospital to home)",
+    "meaning_my": "ချောမွေ့ဆက်စပ်မှုရှိသော / ကြားမပြတ်သော",
+    "example_de": "Ziel unseres Entlassmanagements ist ein nahtloser Übergang in die ambulante Weiterversorgung.",
+    "example_en": "The goal of our discharge management is a seamless transition into outpatient follow-up care.",
+    "example_my": "ကျွန်တော်တို့ရဲ့ ဆေးရုံဆင်းစီမံခန့်ခွဲမှုရည်မှန်းချက်က ပြင်ပလူနာဆက်လက်ပြုစုမှုဆီ ကြားမပြတ်ချောမွေ့စွာ ကူးပြောင်းနိုင်ဖို့ပါ။",
+    "more_examples": [
+      {
+        "de": "Dank der frühen Anmeldung übernahm der Pflegedienst die Patientin nahtlos am Entlasstag.",
+        "en": "Thanks to early registration, the home-care service took over the patient seamlessly on discharge day.",
+        "my": "ကြိုတင်စာရင်းသွင်းထားတာကြောင့် အိမ်တိုင်ရာရောက်သူနာပြုအဖွဲ့က ဆေးရုံဆင်းတဲ့နေ့မှာပဲ ကြားမပြတ်ချောမွေ့စွာ လွှဲပြောင်းပြုစုနိုင်ခဲ့တယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein nahtloser Übergang",
+        "note": "a seamless transition"
+      },
+      {
+        "phrase": "nahtlose Weiterversorgung",
+        "note": "seamless continuity of care"
+      }
+    ],
+    "register": "formal",
+    "notes": "Literally 'without a seam'; very common in German discharge-management and quality-management texts.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'glatt' instead of the standard professional term 'nahtlos' for care transitions.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "comparative": "–",
+    "superlative": "–",
+    "opposite": "lückenhaft",
+    "cloze": "nahtloser",
+    "id": "wk-1621",
+    "study_order": 8200
+  },
+  {
+    "type": "noun",
+    "de": "Einarbeitung",
+    "article": "die",
+    "plural": "Einarbeitungen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "onboarding / job induction",
+    "meaning_my": "လုပ်ငန်းခွင်မိတ်ဆက်သင်ကြားမှု",
+    "example_de": "Eine sorgfältige Einarbeitung gibt neuen Pflegekräften und Ärzten von Anfang an Sicherheit.",
+    "example_en": "Thorough onboarding gives new nurses and physicians confidence right from the start.",
+    "example_my": "သေချာစနစ်တကျ လုပ်ငန်းခွင်မိတ်ဆက်သင်ကြားပေးမှုက သူနာပြုအသစ်နဲ့ ဆရာဝန်အသစ်တွေကို အစကတည်းက ယုံကြည်မှုရှိစေတယ်။",
+    "more_examples": [
+      {
+        "de": "Während der ersten zwei Wochen der Einarbeitung läufst du zusätzlich zum regulären Dienstplan mit.",
+        "en": "During the first two weeks of onboarding, you shadow supernumerarily alongside the regular roster.",
+        "my": "လုပ်ငန်းခွင်သင်ကြားမှု ပထမနှစ်ပတ်အတွင်း ပုံမှန်တာဝန်ဇယားအပြင် အပိုတွဲဖက်အနေနဲ့ လိုက်ပါလေ့လာရပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "strukturierte Einarbeitung",
+        "note": "structured onboarding"
+      },
+      {
+        "phrase": "in der Einarbeitung sein",
+        "note": "to be in the onboarding phase"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Nouns ending in '-ung' are always feminine ('die').",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'Einarbeitung' (job onboarding) with 'Ausbildung' (multi-year vocational training).",
+    "common_mistake_lang": "en",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "id": "wk-1622",
+    "study_order": 600
+  },
+  {
+    "type": "noun",
+    "de": "Unterbesetzung",
+    "article": "die",
+    "plural": "Unterbesetzungen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Shift Life & Workload Phrases",
+    "meaning_en": "understaffing",
+    "meaning_my": "ဝန်ထမ်းအင်အား မလုံလောက်မှု",
+    "example_de": "Trotz der akuten Unterbesetzung blieb die Stimmung im Team ruhig und solidarisch.",
+    "example_en": "Despite the acute understaffing, the mood in the team remained calm and supportive.",
+    "example_my": "ဝန်ထမ်းအင်အား ရုတ်တရက်မလုံလောက်ဖြစ်နေပေမယ့် အဖွဲ့ထဲကစိတ်ဓာတ်က တည်ငြိမ်ပြီး အချင်းချင်းစည်းလုံးနေခဲ့တယ်။",
+    "more_examples": [
+      {
+        "de": "Dauerhafte Unterbesetzung muss frühzeitig an die Pflegedienstleitung gemeldet werden.",
+        "en": "Chronic understaffing must be reported early to nursing management.",
+        "my": "ရေရှည်ဝန်ထမ်းအင်အားမလုံလောက်မှုကို သူနာပြုအုပ်ချုပ်ရေးဌာနဆီ စောစောစီးစီး တင်ပြရမယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "akute Unterbesetzung",
+        "note": "acute understaffing"
+      },
+      {
+        "phrase": "chronische Unterbesetzung",
+        "note": "chronic understaffing"
+      }
+    ],
+    "register": "formal",
+    "notes": "Abstract noun corresponding to the adjective 'unterbesetzt'.",
+    "notes_lang": "en",
+    "common_mistake": "Using 'Personalmangel' and 'Unterbesetzung' interchangeably without noting that 'Unterbesetzung' specifically describes an understaffed shift/ward.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "id": "wk-1623",
+    "study_order": 4279
+  },
+  {
+    "type": "noun",
+    "de": "Hilfsmittel",
+    "article": "das",
+    "plural": "Hilfsmittel",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "medical / mobility aid (walker, nursing bed, wheelchair)",
+    "meaning_my": "လူနာအထောက်အကူပြုပစ္စည်း",
+    "example_de": "Für die sichere Mobilisation zu Hause haben wir rechtzeitig ein passendes Hilfsmittel verordnet.",
+    "example_en": "For safe mobilization at home, we prescribed a suitable mobility aid in good time.",
+    "example_my": "အိမ်မှာ ဘေးကင်းကင်း လှုပ်ရှားသွားလာနိုင်အောင် သင့်တော်တဲ့ အထောက်အကူပြုပစ္စည်းကို အချိန်မီ ညွှန်ကြားပေးထားတယ်။",
+    "more_examples": [
+      {
+        "de": "Rollator, Toilettenstuhl und Pflegebett zählen zu den häufigsten Hilfsmitteln nach Klinikaufenthalten.",
+        "en": "Walkers, commodes, and nursing beds are among the most common aids after hospital stays.",
+        "my": "လမ်းလျှောက်ဘီး၊ လူနာအိမ်သာထိုင်ခုံနဲ့ လူနာခုတင်တွေဟာ ဆေးရုံဆင်းပြီးနောက် အသုံးအများဆုံး အထောက်အကူပြုပစ္စည်းတွေပါ။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Hilfsmittel verordnen",
+        "note": "to prescribe medical aids"
+      },
+      {
+        "phrase": "die Hilfsmittelversorgung",
+        "note": "provision of medical aids"
+      }
+    ],
+    "register": "formal",
+    "notes": "Plural is identical to singular ('die Hilfsmittel'); supplied via a Sanitätshaus.",
+    "notes_lang": "en",
+    "common_mistake": "Confusing 'Hilfsmittel' (physical aids like walkers) with 'Heilmittel' (therapies like physiotherapy/ergotherapy).",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "id": "wk-1624",
+    "study_order": 1980
+  },
+  {
+    "type": "noun",
+    "de": "Sanitätshaus",
+    "article": "das",
+    "plural": "Sanitätshäuser",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "medical-supply store",
+    "meaning_my": "ဆေးဘက်ဆိုင်ရာ အထောက်အကူပြုပစ္စည်းအရောင်းဆိုင်",
+    "example_de": "Das Sanitätshaus liefert das Pflegebett noch vor der Entlassung direkt in die Wohnung des Patienten.",
+    "example_en": "The medical-supply store delivers the nursing bed directly to the patient's apartment before discharge.",
+    "example_my": "ဆေးဘက်ဆိုင်ရာပစ္စည်းအရောင်းဆိုင်က ဆေးရုံမဆင်းခင်မှာပဲ လူနာခုတင်ကို လူနာရဲ့အိမ်အရောက် ပို့ပေးပါလိမ့်မယ်။",
+    "more_examples": [
+      {
+        "de": "Für Kompressionsstrümpfe nimmt das Sanitätshaus häufig schon auf Station Maß.",
+        "en": "For compression stockings, the medical-supply store often takes measurements right on the ward.",
+        "my": "သွေးကြောဖိအားထိန်းခြေအိတ်တွေအတွက် ဆေးဘက်ဆိုင်ရာပစ္စည်းဆိုင်က လူနာဆောင်မှာတင် လာတိုင်းတာပေးလေ့ရှိတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "über das Sanitätshaus bestellen",
+        "note": "to order via the medical-supply store"
+      },
+      {
+        "phrase": "das Rezept ans Sanitätshaus schicken",
+        "note": "to send the prescription to the supply store"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Everyday German healthcare institution that bridges hospital discharge and home-care equipment.",
+    "notes_lang": "en",
+    "common_mistake": "Calling a Sanitätshaus an 'Apotheke' (pharmacy)—pharmacies handle medications, Sanitätshäuser handle orthopedic/care aids.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "id": "wk-1625",
+    "study_order": 4282
+  },
+  {
+    "type": "noun",
+    "de": "Umgangston",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "tone of voice / manner of speaking with one another",
+    "meaning_my": "ပြောဆိုဆက်ဆံမှုလေသံ",
+    "example_de": "Trotz hoher Arbeitsbelastung legen wir großen Wert auf einen respektvollen Umgangston auf Station.",
+    "example_en": "Despite high workload, we place great value on a respectful tone on the ward.",
+    "example_my": "အလုပ်ဝန်ပိနေပေမယ့် လူနာဆောင်မှာ လေးစားမှုရှိတဲ့ ပြောဆိုဆက်ဆံမှုလေသံကို ကျွန်တော်တို့ အရမ်းတန်ဖိုးထားတယ်။",
+    "more_examples": [
+      {
+        "de": "Ein freundlicher Umgangston erleichtert neuen Kolleginnen den Start enorm.",
+        "en": "A friendly tone makes starting out much easier for new colleagues.",
+        "my": "ဖော်ရွေတဲ့ ပြောဆိုဆက်ဆံမှုလေသံက လုပ်ဖော်ကိုင်ဖက်အသစ်တွေ အလုပ်စတင်ရာမှာ အများကြီးလွယ်ကူစေတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein respektvoller Umgangston",
+        "note": "a respectful tone"
+      },
+      {
+        "phrase": "ein rauer Umgangston",
+        "note": "a harsh/rough tone"
+      }
+    ],
+    "register": "neutral",
+    "notes": "No plural in standard usage; literally 'interaction tone'.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'Sprechton' instead of the established compound 'Umgangston'.",
+    "common_mistake_lang": "en",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "id": "wk-1626",
+    "study_order": 4286
+  },
+  {
+    "type": "noun",
+    "de": "Aufnahmesperre",
+    "article": "die",
+    "plural": "Aufnahmesperren",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Shift Life & Workload Phrases",
+    "meaning_en": "admission freeze / diversion of new admissions",
+    "meaning_my": "လူနာအသစ်လက်ခံမှု ယာယီရပ်ဆိုင်းခြင်း",
+    "example_de": "Wegen akuter Überbelegung wurde für vier Stunden eine vorübergehende Aufnahmesperre verhängt.",
+    "example_en": "Due to acute overcrowding, a temporary admission freeze was imposed for four hours.",
+    "example_my": "လူနာအလွန်အကျွံပြည့်ကျပ်နေလို့ လေးနာရီကြာ ယာယီလူနာအသစ်လက်ခံမှုရပ်ဆိုင်းခြင်း သတ်မှတ်လိုက်ရတယ်။",
+    "more_examples": [
+      {
+        "de": "Eine Aufnahmesperre wird immer in enger Abstimmung mit der ärztlichen Leitung beschlossen.",
+        "en": "An admission freeze is always decided in close coordination with medical leadership.",
+        "my": "လူနာအသစ်လက်ခံမှုရပ်ဆိုင်းတာကို ဆေးရုံအုပ်ချုပ်ရေးဆရာဝန်အဖွဲ့နဲ့ အနီးကပ်ညှိနှိုင်းပြီးမှ အမြဲဆုံးဖြတ်ရတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine Aufnahmesperre verhängen",
+        "note": "to impose an admission freeze"
+      },
+      {
+        "phrase": "die Aufnahmesperre aufheben",
+        "note": "to lift the admission freeze"
+      }
+    ],
+    "register": "formal",
+    "notes": "Hospital operations term when a ward or ER reaches unsafe capacity.",
+    "notes_lang": "en",
+    "common_mistake": "Saying 'Patientenstopp' instead of the official clinical term 'Aufnahmesperre'.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "id": "wk-1627",
+    "study_order": 8070
+  },
+  {
+    "type": "noun",
+    "de": "Pflegeüberleitungsbogen",
+    "article": "der",
+    "plural": "Pflegeüberleitungsbögen",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "nursing care-transition / transfer report",
+    "meaning_my": "သူနာပြုပြုစုစောင့်ရှောက်မှု လွှဲပြောင်းမှတ်တမ်းလွှာ",
+    "example_de": "Auf dem Pflegeüberleitungsbogen dokumentieren wir Mobilität, Hautzustand und besondere Pflegebedarfe.",
+    "example_en": "On the nursing transfer report we document mobility, skin status, and special care needs.",
+    "example_my": "သူနာပြုပြုစုမှုလွှဲပြောင်းမှတ်တမ်းလွှာမှာ လူနာရဲ့လှုပ်ရှားနိုင်စွမ်း၊ အရေပြားအခြေအနေနဲ့ အထူးပြုစုမှုလိုအပ်ချက်တွေကို ရေးမှတ်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Ohne vollständigen Pflegeüberleitungsbogen fehlen dem weiterbehandelnden Pflegedienst wichtige Informationen.",
+        "en": "Without a complete nursing transfer report, the receiving home-care service lacks important information.",
+        "my": "ပြည့်စုံတဲ့ သူနာပြုပြုစုမှုလွှဲပြောင်းမှတ်တမ်းလွှာမပါရင် ဆက်လက်ပြုစုမယ့်အဖွဲ့အတွက် အရေးကြီးအချက်အလက်တွေ လိုအပ်နေလိမ့်မယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "den Pflegeüberleitungsbogen ausfüllen",
+        "note": "to complete the nursing transfer form"
+      },
+      {
+        "phrase": "eine nahtlose Pflegeüberleitung",
+        "note": "seamless nursing care transition"
+      }
+    ],
+    "register": "formal",
+    "notes": "Nursing counterpart to the medical 'Arztbrief' during discharge or transfer to a nursing home/Pflegedienst.",
+    "notes_lang": "en",
+    "common_mistake": "Forming the plural as 'Pflegeüberleitungsbogens' instead of 'Pflegeüberleitungsbögen'.",
+    "common_mistake_lang": "en",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "reviewed": false,
+    "source_note": "Pack 14 – Hospital shift life, de-escalation, feedback & onboarding (v1.5)",
+    "id": "wk-1628",
+    "study_order": 6736
+  }
+]

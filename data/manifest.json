@@ -12,6 +12,12 @@
     "./data/vocab/everyday-9.json",
     "./data/vocab/everyday-10.json",
     "./data/vocab/everyday-11.json",
+    "./data/vocab/everyday-12.json",
+    "./data/vocab/everyday-13.json",
+    "./data/vocab/everyday-14.json",
+    "./data/vocab/everyday-15.json",
+    "./data/vocab/everyday-16.json",
+    "./data/vocab/everyday-17.json",
     "./data/vocab/work.json",
     "./data/vocab/work-2.json",
     "./data/vocab/work-3.json",
@@ -19,6 +25,9 @@
     "./data/vocab/work-5.json",
     "./data/vocab/work-6.json",
     "./data/vocab/work-7.json",
+    "./data/vocab/work-8.json",
+    "./data/vocab/work-9.json",
+    "./data/vocab/work-10.json",
     "./data/vocab/medical.json",
     "./data/vocab/medical-2.json",
     "./data/vocab/medical-3.json",
@@ -32,7 +41,10 @@
     "./data/vocab/medical-11.json",
     "./data/vocab/medical-12.json",
     "./data/vocab/medical-13.json",
-    "./data/vocab/medical-14.json"
+    "./data/vocab/medical-14.json",
+    "./data/vocab/medical-15.json",
+    "./data/vocab/medical-16.json",
+    "./data/vocab/medical-17.json"
   ],
   "dialogues_files": [
     "./data/dialogues.json"

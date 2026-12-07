@@ -9,7 +9,7 @@ No build step: plain HTML, CSS, JavaScript ES modules and JSON files. English in
 | Module | What it does |
 |---|---|
 | Dashboard | One button for today's session (due words first, then a few new ones), streak, progress by level, domain and topic. |
-| All Words | 5,928 entries, B1 → C1 (2,085 everyday life, 1,040 workplace, 2,803 hospital and surgical nursing): collocations, a second example, register, common mistake, filters (level, topic, tier), sort by learning order, favourites, personal notes, your own words. In a word's detail view, Back / Next (or the arrow keys) step through the list you opened it from. |
+| All Words | 8,526 entries, B1 → C1 (3,472 everyday life, 1,628 workplace, 3,426 hospital and surgical nursing): collocations, a second example, register, common mistake, filters (level, topic, tier), sort by learning order, favourites, personal notes, your own words. In a word's detail view, Back / Next (or the arrow keys) step through the list you opened it from. |
 | Daily 30 | A new set of 30 words each day you open the page (a skipped day does not use up a set). Tabs: **Today** and **Previous days** (any earlier batch, or all of them). Every set opens as a list with its word count; "Study as flashcards" starts flashcard mode (Back / Next) in both tabs. The sets are listed in `data/daily.json`. |
 | Train | 8 exercise types: flip card, active recall, cloze, dictation, speak-it, sentence building, situation choice, and "Mixed", which picks exercises automatically. Spaced repetition (SM-2 style). |
 | Practice | One group with three tabs: **Dialogues** (11 scenarios with a "Say it yourself" mode), **Speaking** (discourse phrases, repair strategies, timed prompts) and **Roleplay** (4 offline branching scenarios, plus an optional online AI roleplay with your own API key). |
@@ -17,6 +17,8 @@ No build step: plain HTML, CSS, JavaScript ES modules and JSON files. English in
 
 ### Daily 30 data format
 `data/daily.json` holds `{"batch_size": 30, "batches": [{"ids": ["<vocab id>", ...30 ids]}, ...]}`. Ids come from `data/vocab/*.json`; an id may appear in one batch only (checked by `node tests/run.mjs`). **Only append new batches at the end**: batches already handed out are remembered by position, so inserting or reordering would change what she has "already studied".
+
+The current file has 20 batches (600 core words) in two parts. Each batch object also carries an optional `part` label ("Part 1 · Top priority" = batches 1–10, "Part 2 · Next priority" = 11–20); the app ignores it. Batches are ordered by priority: measured frequency rank first, then an AI/hand-judged utility score for hospital and daily life; each has 12 everyday / 6 work / 12 medical words with mixed word types.
 
 ### How "mastered" works
 A word becomes *mastered* only when you have **produced** it correctly (typed or said it) in at least 3 reviews, with the last interval at 7 days or more. Flip cards, multiple choice and re-ordering chunks never count towards mastery. A missed card comes back later the same day and is marked *weak*.
@@ -26,7 +28,7 @@ A word becomes *mastered* only when you have **produced** it correctly (typed or
 - **Limits of that list:** it is *spoken film and TV subtitle* language, counted per word form, so it is noisy and contains almost no medical vocabulary. It tells you what is common in speech, not what is important on a ward.
 - **Tier and where it comes from.** Every entry has a tier (*core*, *common*, *specialist*) and a `tier_basis`, shown on every card:
   - `frequency` (341 entries): the tier is set from the frequency rank: core ≤ 5,000, common ≤ 15,000, specialist above. All everyday entries with a rank use it. For hospital and workplace entries the subtitle list may only *raise* a tier, never lower it, because film subtitles under-count ward words (*Narkose* is rank ≈ 17,900).
-  - `ai_estimate` (5,587 entries): the AI's judgement, not a measurement. The card says "AI estimate". The AI was generous: about 46 % of all entries are marked *core*.
+  - `ai_estimate` (8,185 entries): the AI's judgement, not a measurement. The card says "AI estimate". AI-estimated tiers were recalibrated in v1.5 so that *core* is strictly the top ~16 % (1,380 daily essentials), *common* ~51 % (4,356) and *specialist* ~33 % (2,790).
   - Verbs are counted per form (*erkundigen*, *erkundigt* …), so their real rank is better than shown; a few useful verbs therefore land in *specialist*.
 - CEFR levels (B1/B2/C1) are also an AI estimate, not an official classification.
 
@@ -78,5 +80,5 @@ Checks answer grading, the spaced-repetition rules, data structure (unique ids, 
 ## Known limitations
 - Voice quality and German voice availability depend on the phone or browser. Speech recognition does not work in every browser.
 - The online AI roleplay needs internet, your own key and a provider that allows browser requests (CORS). Its German and feedback can contain mistakes.
-- All 5,928 entries are unreviewed. Burmese meanings are the weakest part: for technical terms without a common Burmese word the entry gives an explanation, and some carry a `check` note. A German teacher (for German) and a Burmese-speaking colleague (for Burmese) are the most valuable next step.
+- All 8,526 entries are unreviewed. Burmese meanings are the weakest part: for technical terms without a common Burmese word the entry gives an explanation, and some carry a `check` note. A German teacher (for German) and a Burmese-speaking colleague (for Burmese) are the most valuable next step.
 - Progress is per browser. There is no account or cloud sync; use export/import to move between devices.
