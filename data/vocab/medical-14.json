@@ -1,34 +1,1523 @@
 [
-{"type":"noun","de":"Metastase","article":"die","plural":"Metastasen","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"metastasis; secondary tumor deposit","meaning_my":"ကင်ဆာပျံ့နှံ့မှု / အခြားအင်္ဂါသို့ကူးစက်ပျံ့နှံ့သောအကျိတ်","example_de":"Im CT wurden glücklicherweise keine Metastasen in der Leber oder Lunge gesehen.","example_en":"Fortunately, no metastases in the liver or lungs were seen on the CT scan.","example_my":"ကံကောင်းစွာပဲ CT စကင်န်မှာ အသည်းနဲ့အဆုတ်ထဲ ကင်ဆာပျံ့နှံ့မှုမရှိတာကို တွေ့ရပါတယ်။","more_examples":[{"de":"Manche einzelnen Lebermetastasen können heute chirurgisch entfernt werden.","en":"Some isolated liver metastases can be surgically removed today.","my":"တချို့သီးခြားဖြစ်နေတဲ့ အသည်းပျံ့နှံ့အကျိတ်တွေကို ယနေ့ခေတ်မှာ ခွဲစိတ်ဖယ်ရှားနိုင်ပါတယ်။"}],"collocations":[{"phrase":"Metastasen bilden / streuen","note":"to form metastases / to spread"},{"phrase":"Leber- / Lungen- / Knochenmetastase","note":"liver / lung / bone metastasis"},{"phrase":"ohne Nachweis von Metastasen","note":"with no evidence of metastases"}],"register":"formal","notes":"Patient-friendly German equivalent: 'Tochtergeschwulst' or 'Absiedlung'. Very frequent in surgical oncology handover reports.","common_mistake":"Confusing 'Primärtumor' (original tumor) with 'Metastase' (spread to a distant organ).","tier":"core","study_order":2628,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","cloze":"Metastasen","id":"md-2772","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Tumor","article":"der","plural":"Tumoren","cefr":"B1","domain":"medical","topic":"Clinical Findings","meaning_en":"tumor; mass; swelling","meaning_my":"အကျိတ်","example_de":"Der Tumor konnte während der Operation vollständig entfernt werden.","example_en":"The tumor could be completely removed during the operation.","example_my":"ခွဲစိတ်မှုအတွင်း အကျိတ်ကို အကုန်အစင် ဖယ်ရှားနိုင်ခဲ့ပါတယ်။","more_examples":[{"de":"Nicht jeder Tumor ist bösartig; erst der Laborbefund gibt Sicherheit.","en":"Not every tumor is malignant; only the lab report provides certainty.","my":"အကျိတ်တိုင်းက ကင်ဆာအကျိတ်မဟုတ်ပါဘူး၊ ဓာတ်ခွဲခန်းအဖြေရမှပဲ သေချာသိနိုင်ပါမယ်ရှင်။"}],"collocations":[{"phrase":"ein gutartiger / maligner Tumor","note":"a benign / malignant tumor"},{"phrase":"einen Tumor operativ entfernen","note":"to surgically remove a tumor"},{"phrase":"Verdacht auf einen Tumor","note":"suspected tumor"}],"register":"neutral","notes":"Medically, 'Tumor' simply means any tissue growth/swelling (benign or malignant), though patients often immediately fear cancer—reassure them gently until histology is back.","common_mistake":"Using the plural 'Tumore' in formal writing; in medical German, 'Tumoren' is preferred.","tier":"core","study_order":1162,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2773","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Zyste","article":"die","plural":"Zysten","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"cyst","meaning_my":"အရည်အိတ်","example_de":"Im Ultraschall zeigte sich eine harmlose Zyste an der Niere.","example_en":"The ultrasound showed a harmless cyst on the kidney.","example_my":"အာထရာဆောင်းမှာ ကျောက်ကပ်ပေါ် အန္တရာယ်မရှိတဲ့ အရည်အိတ်တစ်ခု တွေ့ရှိခဲ့ပါတယ်။","more_examples":[{"de":"Die schmerzhafte Zyste im Kniebereich wurde ambulant entfernt.","en":"The painful cyst in the knee area was removed on an outpatient basis.","my":"ဒူးတစ်ဝိုက်က နာကျင်နေတဲ့ အရည်အိတ်ကို ပြင်ပလူနာအနေနဲ့ ခွဲစိတ်ဖယ်ရှားပေးခဲ့ပါတယ်။"}],"collocations":[{"phrase":"eine flüssigkeitsgefüllte Zyste","note":"a fluid-filled cyst"},{"phrase":"eine Zyste entfernen / punktieren","note":"to remove / aspirate a cyst"},{"phrase":"Nieren- / Eierstock- / Bakerzyste","note":"kidney / ovarian / Baker's cyst"}],"register":"neutral","notes":"A fluid- or tissue-filled sac, usually benign. Surgical removal is done if it grows large, causes pain, or becomes infected.","common_mistake":"Spelling with 'C' (*Cyste) instead of German 'Z' ('Zyste').","tier":"common","study_order":4735,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2774","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Polyp","article":"der","plural":"Polypen","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"polyp","meaning_my":"အသားပို","example_de":"Während der Darmspiegelung wurde ein kleiner Polyp sofort abgetragen.","example_en":"During the colonoscopy, a small polyp was immediately removed.","example_my":"အူမကြီးမှန်ပြောင်းကြည့်စစ်ဆေးနေစဉ် အသားပိုသေးသေးတစ်ခုကို ချက်ချင်းဖယ်ရှားပေးခဲ့ပါတယ်။","more_examples":[{"de":"Nach der Entfernung eines größeren Polyps achten wir auf mögliche Blutungen im Stuhl.","en":"After the removal of a larger polyp, we watch for possible bleeding in the stool.","my":"ပိုကြီးတဲ့အသားပိုတစ်ခု ဖယ်ရှားပြီးနောက် ဝမ်းထဲသွေးပါမပါ ကျွန်မတို့ စောင့်ကြည့်ပါတယ်။"}],"collocations":[{"phrase":"einen Polypen abtragen","note":"to excise/remove a polyp (weak noun: accusative 'Polypen'!)"},{"phrase":"Darmpolyp / Nasenpolyp","note":"colon polyp / nasal polyp"},{"phrase":"gutartiger Polyp","note":"benign polyp"}],"register":"neutral","notes":"'Polyp' is a weak masculine noun (n-Deklination): 'der Polyp', but 'einen Polypen', 'des Polypen'. Very common in gastroenterology and visceral surgery.","common_mistake":"Forgetting the '-en' ending in accusative/dative/genitive singular ('einen Polypen', not *'einen Polyp').","tier":"common","study_order":4737,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2775","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Entzündungsherd","article":"der","plural":"Entzündungsherde","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"focus of inflammation; source of infection","meaning_my":"ရောင်ရမ်းမှုနှင့်ပိုးဝင်မှုဗဟိုချက်","example_de":"Bei anhaltendem Fieber suchen die Ärzte gezielt nach dem Entzündungsherd.","example_en":"With persistent fever, the doctors specifically search for the focus of inflammation.","example_my":"အဖျားဆက်တိုက်တက်နေတဲ့အခါ ဆရာဝန်တွေက ရောင်ရမ်းမှုဗဟိုချက်ကို သေချာရှာဖွေကြပါတယ်။","more_examples":[{"de":"Nach der Sanierung des Entzündungsherdes sind die Entzündungswerte rasch gesunken.","en":"After eliminating the source of infection, the inflammatory markers dropped rapidly.","my":"ပိုးဝင်နေတဲ့ဗဟိုချက်ကို ရှင်းလင်းကုသပြီးနောက် ရောင်ရမ်းမှုအမှတ်အသားတွေ မြန်မြန်ဆန်ဆန် ကျဆင်းသွားပါတယ်။"}],"collocations":[{"phrase":"einen Entzündungsherd lokalisieren","note":"to locate a focus of infection/inflammation"},{"phrase":"den Entzündungsherd sanieren","note":"to surgically clear/eliminate the focus of infection"},{"phrase":"verborgener Entzündungsherd","note":"hidden source of infection"}],"register":"formal","notes":"Medical synonym: 'Fokus' (e.g., 'Fokussuche' = searching for the source of sepsis/fever). 'Herd' here means 'focal point/origin', not kitchen stove.","common_mistake":"Taking 'Herd' literally as 'stove'; in medical German it means 'lesion' or 'focus' (e.g., 'Krankheitsherd', 'Entzündungsherd').","tier":"common","study_order":4739,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2776","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Engstelle","article":"die","plural":"Engstellen","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"narrowing; constriction; stenosis","meaning_my":"ကျဉ်းမြောင်းနေသောနေရာ (သွေးကြော/အူလမ်းကြောင်းကျဉ်းခြင်း)","example_de":"Die Engstelle in der Beinarterie wurde mit einem Ballon aufgedehnt.","example_en":"The narrowing in the leg artery was dilated with a balloon.","example_my":"ခြေထောက်သွေးလွှတ်ကြောထဲက ကျဉ်းနေတဲ့နေရာကို ဘောလုံးငယ်နဲ့ ချဲ့ပေးခဲ့ပါတယ်။","more_examples":[{"de":"Wegen einer Engstelle im Darm kam es zu starken Bauchschmerzen.","en":"Because of a narrowing in the bowel, severe abdominal pain occurred.","my":"အူလမ်းကြောင်းကျဉ်းနေတဲ့နေရာကြောင့် ပြင်းထန်တဲ့ဗိုက်အောင့်ဝေဒနာ ဖြစ်ပေါ်ခဲ့ပါတယ်။"}],"collocations":[{"phrase":"eine Engstelle aufdehnen / beseitigen","note":"to dilate / eliminate a narrowing"},{"phrase":"Engstelle im Gefäß / im Darm","note":"narrowing in a vessel / in the bowel"},{"phrase":"hochgradige Engstelle","note":"high-grade stenosis"}],"register":"neutral","notes":"Patient-friendly German word for 'Stenose' (stenosis). Very helpful when explaining vascular, cardiac, biliary, or bowel narrowings to patients.","common_mistake":"Using only 'Stenose' with lay patients who may not understand it; 'Engstelle' is immediately clear.","tier":"common","study_order":4742,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2777","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Verwachsung","article":"die","plural":"Verwachsungen","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"adhesion (internal scar tissue binding organs together)","meaning_my":"ခွဲစိတ်ပြီးအတွင်းအင်္ဂါချင်းကပ်ငြိနေခြင်း","example_de":"Nach mehreren Bauchoperationen können Verwachsungen zu einem Darmverschluss führen.","example_en":"After several abdominal operations, adhesions can lead to a bowel obstruction.","example_my":"ဝမ်းဗိုက်ခွဲစိတ်မှုအကြိမ်ကြိမ်လုပ်ပြီးနောက် အတွင်းအင်္ဂါချင်းကပ်ငြိတာတွေက အူပိတ်ခြင်းကို ဖြစ်စေနိုင်ပါတယ်။","more_examples":[{"de":"Während der Operation mussten die Chirurgen zunächst zahlreiche Verwachsungen lösen.","en":"During the operation, the surgeons first had to release numerous adhesions.","my":"ခွဲစိတ်မှုအတွင်း ခွဲစိတ်ဆရာဝန်တွေက ပထမဆုံး ကပ်ငြိနေတဲ့အသားမျှင်တွေအများကြီးကို ခွာထုတ်ခဲ့ရပါတယ်။"}],"collocations":[{"phrase":"Verwachsungen lösen","note":"to perform adhesiolysis (release adhesions)"},{"phrase":"Verwachsungen im Bauchraum","note":"abdominal adhesions"},{"phrase":"Beschwerden durch Verwachsungen","note":"symptoms caused by adhesions"}],"register":"neutral","notes":"Medical term: 'Adhäsion' (procedure to release them: 'Adhäsiolyse'). Usually used in the plural ('Verwachsungen').","common_mistake":"Confusing 'Verwachsung' (internal tissue adhesion) with 'Wachstum' (growth).","tier":"common","study_order":4743,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","cloze":"Verwachsungen","id":"md-2778","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Narbenbildung","article":"die","plural":"–","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"scar formation; scarring","meaning_my":"အမာရွတ်ဖြစ်ပေါ်ခြင်း","example_de":"Eine gute Wundpflege und Sonnenschutz helfen gegen überschießende Narbenbildung.","example_en":"Good wound care and sun protection help prevent excessive scar formation.","example_my":"ကောင်းမွန်တဲ့အနာဂရုစိုက်မှုနဲ့ နေရောင်ကာကွယ်မှုတွေက အမာရွတ်ထူထူဖြစ်ပေါ်တာကို ကာကွယ်ပေးပါတယ်။","more_examples":[{"de":"Durch die minimalinvasive Technik ist die Narbenbildung deutlich geringer.","en":"Thanks to the minimally invasive technique, scar formation is significantly less.","my":"မှန်ပြောင်းခွဲစိတ်နည်းကြောင့် အမာရွတ်ဖြစ်ပေါ်မှုက သိသိသာသာ နည်းပါးပါတယ်။"}],"collocations":[{"phrase":"überschießende Narbenbildung","note":"hypertrophic scarring / keloid formation"},{"phrase":"starke / geringe Narbenbildung","note":"heavy / minimal scarring"},{"phrase":"Narbenpflege zur Vorbeugung von Narbenbildung","note":"scar care to prevent excessive scarring"}],"register":"neutral","notes":"Common in patient discharge education after surgery, burns, or skin grafts.","common_mistake":"Confusing 'die Narbe' (the scar itself) with 'die Narbenbildung' (the process of scarring).","tier":"common","study_order":4746,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2779","plural_note":"no plural","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Bewegungseinschränkung","article":"die","plural":"Bewegungseinschränkungen","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"restricted mobility; limited range of motion","meaning_my":"လှုပ်ရှားမှုကန့်သတ်ချက် / လှုပ်ရှားရခက်ခဲခြင်း","example_de":"Nach der Schulteroperation hat Frau Neumann noch eine deutliche Bewegungseinschränkung.","example_en":"After the shoulder operation, Ms. Neumann still has a noticeable restriction in movement.","example_my":"ပခုံးခွဲစိတ်ပြီးနောက် မစ္စနွိုင်းမန်းမှာ လှုပ်ရှားမှုကန့်သတ်ချက် သိသိသာသာ ရှိနေသေးပါတယ်။","more_examples":[{"de":"Ich dokumentiere jede neue Bewegungseinschränkung sofort im Pflegebericht.","en":"I document every new restriction of movement immediately in the nursing report.","my":"လှုပ်ရှားမှုကန့်သတ်ချက်အသစ်တိုင်းကို ကျွန်မ သူနာပြုမှတ်တမ်းထဲမှာ ချက်ချင်းမှတ်တမ်းတင်ပါတယ်။"}],"collocations":[{"phrase":"eine Bewegungseinschränkung im Gelenk","note":"limited range of motion in a joint"},{"phrase":"schmerzbedingte Bewegungseinschränkung","note":"pain-related restriction of movement"},{"phrase":"Bewegungseinschränkungen abbauen","note":"to reduce mobility restrictions"}],"register":"formal","notes":"Key documentation term on orthopedic, trauma, and neurosurgical wards. Always note whether it is pain-related ('schmerzbedingt') or neurological.","common_mistake":"Omitting the linking '-s-' (*Bewegungeinschränkung); '-ung' compounds always take '-s-'.","tier":"core","study_order":2630,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2780","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"noun","de":"Schonhaltung","article":"die","plural":"Schonhaltungen","cefr":"B2","domain":"medical","topic":"Clinical Findings","meaning_en":"protective posture; guarding posture","meaning_my":"နာကျင်မှုသက်သာအောင်ကာကွယ်ထားသောကိုယ်နေဟန်ထား","example_de":"Der Patient nimmt wegen der Bauchschmerzen eine deutliche Schonhaltung im Bett ein.","example_en":"Because of the abdominal pain, the patient assumes a clear protective posture in bed.","example_my":"ဗိုက်အောင့်တာကြောင့် လူနာက ကုတင်ပေါ်မှာ နာကျင်မှုသက်သာအောင် ခွေခွေလေးနေတဲ့ ကိုယ်နေဟန်ထား ဖြစ်နေပါတယ်။","more_examples":[{"de":"Durch rechtzeitige Schmerztherapie verhindern wir eine dauerhafte Schonhaltung beim Gehen.","en":"Through timely pain therapy, we prevent a permanent protective posture while walking.","my":"အချိန်မီ အနာသက်သာဆေးပေးခြင်းအားဖြင့် လမ်းလျှောက်တဲ့အခါ ကိုယ်နေဟန်ထားပုံပျက်သွားတာကို ကျွန်မတို့ ကာကွယ်နိုင်ပါတယ်။"}],"collocations":[{"phrase":"eine Schonhaltung einnehmen","note":"to adopt a protective/guarding posture"},{"phrase":"eine Schonhaltung vermeiden","note":"to avoid a guarding posture"},{"phrase":"schmerzbedingte Schonhaltung","note":"pain-induced guarding posture"}],"register":"neutral","notes":"Important clinical observation: even if a patient denies pain verbally, a 'Schonhaltung' (e.g., pulling knees up, limping, guarding an arm) signals pain and can lead to contractures or pneumonia.","common_mistake":"Confusing 'Schonhaltung' (unhealthy guarding posture due to pain) with 'Lagerung' (intentional therapeutic positioning by nurses).","tier":"common","study_order":4748,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2781","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"transplantieren","praeteritum":"transplantierte","partizip2":"transplantiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) + jemandem (Dat.) transplantieren","cefr":"B2","domain":"medical","topic":"Surgical Procedures","meaning_en":"to transplant (an organ or tissue)","meaning_my":"ကိုယ်အင်္ဂါ သို့မဟုတ် အရေပြားအစားထိုးကုသသည်","example_de":"Dem Patienten wurde im letzten Jahr erfolgreich eine Spenderniere transplantiert.","example_en":"A donor kidney was successfully transplanted into the patient last year.","example_my":"မနှစ်က လူနာကို အလှူရှင်ကျောက်ကပ်တစ်လုံး အောင်မြင်စွာ အစားထိုးကုသပေးခဲ့ပါတယ်။","cloze":"transplantiert","more_examples":[{"de":"Bei großen Brandwunden transplantieren die Chirurgen körpereigene Haut.","en":"For large burn wounds, surgeons transplant the patient's own skin.","my":"ကြီးမားတဲ့ မီးလောင်ဒဏ်ရာတွေမှာ ခွဲစိတ်ဆရာဝန်တွေက လူနာရဲ့ကိုယ်ပိုင်အရေပြားကို အစားထိုးကုသပေးကြပါတယ်။"}],"collocations":[{"phrase":"ein Organ / eine Niere transplantieren","note":"to transplant an organ / a kidney"},{"phrase":"Haut transplantieren","note":"to graft/transplant skin"},{"phrase":"erfolgreich transplantiert werden","note":"to be successfully transplanted"}],"register":"formal","notes":"Like all '-ieren' verbs, the Partizip II takes no 'ge-' ('transplantiert'). Used for living biological tissue/organs—contrast with 'implantieren' (artificial devices).","common_mistake":"Confusing 'transplantieren' (biological organs/tissue) with 'implantieren' (artificial implants like stents or pacemakers).","tier":"core","study_order":2631,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2782","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"implantieren","praeteritum":"implantierte","partizip2":"implantiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) + jemandem (Dat.) implantieren","cefr":"B2","domain":"medical","topic":"Implants & Devices","meaning_en":"to implant (a medical device or prosthesis)","meaning_my":"ဆေးဘက်ဆိုင်ရာကိရိယာ/အစားထိုးပစ္စည်းကို ခန္ဓာကိုယ်တွင်းထည့်သွင်းသည်","example_de":"Morgen wird Herrn Krüger ein neuer Herzschrittmacher implantiert.","example_en":"Tomorrow a new pacemaker will be implanted in Mr. Krüger.","example_my":"မနက်ဖြန် မစ္စတာခရူဂါကို နှလုံးခုန်နှုန်းထိန်းစက်အသစ်တစ်ခု ထည့်သွင်းတပ်ဆင်ပေးပါမယ်။","cloze":"implantiert","more_examples":[{"de":"Die Ärzte haben der Patientin ein künstliches Hüftgelenk implantiert.","en":"The doctors implanted an artificial hip joint in the patient.","my":"ဆရာဝန်တွေက လူနာအမျိုးသမီးကို တင်ပါးဆုံရိုးအဆစ်တု ထည့်သွင်းတပ်ဆင်ပေးခဲ့ပါတယ်။"}],"collocations":[{"phrase":"einen Stent / Schrittmacher implantieren","note":"to implant a stent / pacemaker"},{"phrase":"eine Prothese implantieren","note":"to implant a prosthesis"},{"phrase":"minimalinvasiv implantieren","note":"to implant minimally invasively"}],"register":"formal","notes":"Used for artificial/foreign medical materials placed inside the body (pacemakers, stents, prostheses, cochlear implants). Opposite: 'explantieren'.","common_mistake":"Adding 'ge-' to the past participle (*geimplantiert); verbs ending in '-ieren' never take 'ge-'.","tier":"core","study_order":2634,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2783","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"explantieren","praeteritum":"explantierte","partizip2":"explantiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) explantieren","cefr":"C1","domain":"medical","topic":"Implants & Devices","meaning_en":"to explant; to surgically remove an implant or donor organ","meaning_my":"ထည့်သွင်းထားသောကိရိယာ/ပစ္စည်းကို ခွဲစိတ်ပြန်ထုတ်သည်","example_de":"Wegen der tiefen Infektion musste die infizierte Prothese leider explantiert werden.","example_en":"Because of the deep infection, the infected prosthesis unfortunately had to be explanted.","example_my":"အတွင်းပိုင်းပိုးဝင်မှုပြင်းထန်တာကြောင့် ပိုးဝင်နေတဲ့အဆစ်တုကို ဝမ်းနည်းစွာနဲ့ ခွဲစိတ်ပြန်ထုတ်ခဲ့ရပါတယ်။","cloze":"explantiert","more_examples":[{"de":"Nach abgeschlossener Chemotherapie wird der Katheter oft wieder explantiert.","en":"After completed chemotherapy, the catheter is often explanted again.","my":"ကင်ဆာဆေးသွင်းကုသမှုပြီးဆုံးတဲ့အခါ ထည့်သွင်းထားတဲ့ပိုက်ကို မကြာခဏ ပြန်လည်ခွဲစိတ်ထုတ်ယူလေ့ရှိပါတယ်။"}],"collocations":[{"phrase":"eine infizierte Prothese explantieren","note":"to explant an infected prosthesis"},{"phrase":"ein Implantat explantieren","note":"to remove an implant"},{"phrase":"Spenderorgane explantieren","note":"to retrieve/explant donor organs"}],"register":"formal","notes":"Direct opposite of 'implantieren'. Frequently seen in orthopedic infection revisions (Prothesenwechsel) and organ donation contexts.","common_mistake":"Confusing 'explantieren' (removing an implant) with 'entfernen' (general removal, e.g., stitches or drains).","tier":"specialist","study_order":5918,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2784","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"amputieren","praeteritum":"amputierte","partizip2":"amputiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) + jemandem (Dat.) amputieren","cefr":"B2","domain":"medical","topic":"Surgical Procedures","meaning_en":"to amputate","meaning_my":"ခြေလက်အင်္ဂါဖြတ်တောက်ဖယ်ရှားသည်","example_de":"Aufgrund der schweren Durchblutungsstörung musste der abgestorbene Zeh amputiert werden.","example_en":"Due to the severe circulatory disorder, the necrotic toe had to be amputated.","example_my":"သွေးလည်ပတ်မှုပြင်းထန်စွာချို့ယွင်းတာကြောင့် အသားပုပ်နေတဲ့ခြေချောင်းကို ဖြတ်တောက်ဖယ်ရှားခဲ့ရပါတယ်။","cloze":"amputiert","more_examples":[{"de":"Die Gefäßchirurgen versuchen immer, so wenig Gewebe wie möglich zu amputieren.","en":"Vascular surgeons always try to amputate as little tissue as possible.","my":"သွေးကြောခွဲစိတ်ဆရာဝန်တွေက တတ်နိုင်သမျှ အသားအနည်းဆုံးပဲ ဖြတ်တောက်ရအောင် အမြဲကြိုးစားကြပါတယ်။"}],"collocations":[{"phrase":"einen Zeh / ein Bein amputieren","note":"to amputate a toe / a leg"},{"phrase":"amputiert werden müssen","note":"to have to be amputated"},{"phrase":"oberhalb / unterhalb des Knies amputieren","note":"to amputate above / below the knee"}],"register":"formal","notes":"In German clinical documentation, patients are often described with 'Z. n. Unterschenkelamputation' or 'beidseits amputiert'.","common_mistake":"Forgetting dative for the person affected: 'Dem Patienten wurde der Fuß amputiert' (not *'Den Patienten...').","tier":"common","study_order":4750,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2785","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"dilatieren","praeteritum":"dilatierte","partizip2":"dilatiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) dilatieren","cefr":"C1","domain":"medical","topic":"Surgical Procedures","meaning_en":"to dilate; to widen (a vessel, duct, or esophagus)","meaning_my":"ချဲ့သည် (သွေးကြော သို့မဟုတ် ပြွန်လမ်းကြောင်းကို ချဲ့သည်)","example_de":"Im Herzkatheterlabor wurde das verengte Herzkranzgefäß erfolgreich dilatiert.","example_en":"In the cardiac catheterization lab, the narrowed coronary artery was successfully dilated.","example_my":"နှလုံးသွေးကြောစစ်ဆေးခန်းမှာ ကျဉ်းနေတဲ့နှလုံးသွေးလွှတ်ကြောကို အောင်မြင်စွာ ချဲ့ပေးနိုင်ခဲ့ပါတယ်။","cloze":"dilatiert","more_examples":[{"de":"Die Engstelle in der Speiseröhre lässt sich mit einem Ballon dilatieren.","en":"The narrowing in the esophagus can be dilated with a balloon.","my":"အစာရေမျိုပြွန်ထဲက ကျဉ်းနေတဲ့နေရာကို ဘောလုံးငယ်နဲ့ ချဲ့ပေးလို့ရပါတယ်။"}],"collocations":[{"phrase":"ein Gefäß / eine Stenose dilatieren","note":"to dilate a vessel / a stenosis"},{"phrase":"mit einem Ballon dilatieren","note":"to dilate with a balloon (PTA/PTCA)"},{"phrase":"dilatierte Pupillen / Gefäße","note":"dilated pupils / vessels (participle as adjective)"}],"register":"formal","notes":"Patient-friendly German equivalent: 'aufdehnen' or 'erweitern'. Also used as an adjective ('dilatiert' = dilated/enlarged).","common_mistake":"Confusing 'dilatieren' (to widen) with 'ligieren' (to tie off/ligate).","tier":"specialist","study_order":5919,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2786","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"drainieren","praeteritum":"drainierte","partizip2":"drainiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) drainieren","cefr":"C1","domain":"medical","topic":"Surgical Procedures","meaning_en":"to drain (an abscess, wound, or body cavity)","meaning_my":"အရည် သို့မဟုတ် ပြည်ကို ပိုက်ဖြင့်ဖောက်ထုတ်သည်","example_de":"Der tiefe Abszess im Bauchraum wurde unter CT-Kontrolle erfolgreich drainiert.","example_en":"The deep abscess in the abdominal cavity was successfully drained under CT guidance.","example_my":"ဝမ်းဗိုက်အတွင်းပိုင်းက နက်ရှိုင်းတဲ့ပြည်တည်နာကို CT စကင်န်အကူအညီနဲ့ အောင်မြင်စွာ ပိုက်ထည့်ဖောက်ထုတ်ခဲ့ပါတယ်။","cloze":"drainiert","more_examples":[{"de":"Ich überprüfe, ob die Wunde gut drainiert wird und der Schlauch nicht abgeknickt ist.","en":"I check whether the wound is draining well and the tube is not kinked.","my":"အနာကနေ အရည်ကောင်းကောင်းထွက်မထွက်နဲ့ ပိုက်ခေါက်နေမနေ ကျွန်မ စစ်ဆေးပါတယ်။"}],"collocations":[{"phrase":"einen Abszess / Erguss drainieren","note":"to drain an abscess / effusion"},{"phrase":"eine Wunde nach außen drainieren","note":"to drain a wound externally"},{"phrase":"ausreichend drainiert sein","note":"to be adequately drained"}],"register":"formal","notes":"Pronounced [dʁɛˈniːʁən]. Also occasionally spelled 'dränieren', though 'drainieren' is standard in German hospital charts.","common_mistake":"Mispronouncing 'ai' as German 'ei' [aɪ̯]; it retains the French vowel sound [ɛ] ('dränieren').","tier":"specialist","study_order":5920,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2787","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"lavagieren","praeteritum":"lavagierte","partizip2":"lavagiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) lavagieren","cefr":"C1","domain":"medical","topic":"Surgical Procedures","meaning_en":"to lavage; to irrigate/flush out (a cavity or wound)","meaning_my":"ဆေးရည်ဖြင့်အတွင်းပိုင်းဆေးကြောသန့်စင်သည်","example_de":"Bei der Bauchfellentzündung wurde der gesamte Bauchraum gründlich lavagiert.","example_en":"In the case of peritonitis, the entire abdominal cavity was thoroughly lavaged.","example_my":"ဝမ်းဗိုက်မြှေးရောင်ရမ်းမှုမှာ ဝမ်းဗိုက်တစ်ခုလုံးကို ဆေးရည်နဲ့ သေချာဆေးကြောသန့်စင်ပေးခဲ့ပါတယ်။","cloze":"lavagiert","more_examples":[{"de":"Wir bereiten warme Kochsalzlösung vor, um die große Wunde zu lavagieren.","en":"We prepare warm saline solution to irrigate the large wound.","my":"ကြီးမားတဲ့အနာကို ဆေးကြောသန့်စင်ဖို့ ကျွန်မတို့ ဆားရည်နွေးနွေးလေး ပြင်ဆင်ထားပါတယ်။"}],"collocations":[{"phrase":"den Bauchraum / ein Gelenk lavagieren","note":"to irrigate the abdomen / a joint"},{"phrase":"mit Ringer- oder Kochsalzlösung lavagieren","note":"to lavage with Ringer's or saline solution"},{"phrase":"programmiert lavagieren","note":"to perform scheduled repeat lavage (Etappenlavage)"}],"register":"formal","notes":"From French 'lavage', pronounced [lavaˈʒiːʁən]. Everyday German synonym: 'ausspülen' or 'spülen'.","common_mistake":"Pronouncing the 'g' hard like in 'gehen'; it is pronounced softly [ʒ] like in 'Garage'.","tier":"specialist","study_order":5922,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2788","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"debridieren","praeteritum":"debridierte","partizip2":"debridiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) debridieren","cefr":"C1","domain":"medical","topic":"Surgical Procedures","meaning_en":"to debride (a wound)","meaning_my":"အနာမှအသားသေနှင့်အညစ်အကြေးများကို ဖယ်ရှားသန့်စင်သည်","example_de":"Der Arzt debridiert die chronische Wunde am Unterschenkel mit dem scharfen Löffel.","example_en":"The doctor debrides the chronic wound on the lower leg with a curette.","example_my":"ဆရာဝန်က ခြေသလုံးပေါ်က နာတာရှည်အနာကို ခွဲစိတ်ဇွန်းနဲ့ အသားသေတွေ ခြစ်ထုတ်သန့်စင်ပေးနေပါတယ်။","cloze":"debridiert","more_examples":[{"de":"Erst nachdem die Wunde sauber debridiert wurde, kann neues Gewebe nachwachsen.","en":"Only after the wound has been cleanly debrided can new tissue grow back.","my":"အနာကို သန့်သန့်ရှင်းရှင်း အသားသေဖယ်ရှားပြီးမှပဲ အသားနုအသစ်တွေ ပြန်တက်လာနိုင်ပါတယ်။"}],"collocations":[{"phrase":"eine Wunde chirurgisch debridieren","note":"to surgically debride a wound"},{"phrase":"Nekrosen und Beläge debridieren","note":"to debride necrotic tissue and slough"},{"phrase":"sauber debridierter Wundgrund","note":"cleanly debrided wound bed"}],"register":"formal","notes":"Verb corresponding to 'das Débridement'. Usually written without the accent in German clinical notes.","common_mistake":"Performing sharp surgical debridement without a physician's order—nurses in Germany may only do mechanical/autolytic cleansing unless specifically delegated and trained.","tier":"specialist","study_order":5923,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2789","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"bestrahlen","praeteritum":"bestrahlte","partizip2":"bestrahlt","auxiliary":"haben","separable":false,"reflexive":false,"valency":"etwas (Akk.) / jemanden (Akk.) bestrahlen","cefr":"B2","domain":"medical","topic":"Surgical Procedures","meaning_en":"to irradiate; to treat with radiation","meaning_my":"ဓာတ်ရောင်ခြည်ပေး၍ကုသသည်","example_de":"Nach der Operation wird das Operationsgebiet über mehrere Wochen gezielt bestrahlt.","example_en":"After the operation, the surgical area is specifically irradiated over several weeks.","example_my":"ခွဲစိတ်ပြီးနောက် ခွဲစိတ်ထားတဲ့နေရာကို ရက်သတ္တပတ်အတော်ကြာ ဓာတ်ရောင်ခြည်နဲ့ တိတိကျကျ ကုသပေးပါမယ်။","cloze":"bestrahlt","more_examples":[{"de":"Auf der bestrahlten Haut sollten Sie keine parfümierten Cremes auftragen.","en":"You should not apply perfumed creams to the irradiated skin.","my":"ဓာတ်ရောင်ခြည်ပေးထားတဲ့အရေပြားပေါ်မှာ အမွှေးနံ့ပါတဲ့လိမ်းဆေးတွေ မလိမ်းသင့်ပါဘူးရှင်။"}],"collocations":[{"phrase":"einen Tumor bestrahlen","note":"to irradiate a tumor"},{"phrase":"bestrahlte Haut schonen","note":"to protect irradiated skin"},{"phrase":"präoperativ / postoperativ bestrahlen","note":"to irradiate pre-op / post-op"}],"register":"neutral","notes":"Inseparable verb (prefix 'be-'), so Partizip II is 'bestrahlt' (no 'ge-'). Noun form: 'die Bestrahlung'.","common_mistake":"Adding 'ge-' (*gebestrahlt); verbs starting with 'be-' never take 'ge-'.","tier":"common","study_order":4752,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2790","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"verb","de":"rehabilitieren","praeteritum":"rehabilitierte","partizip2":"rehabilitiert","auxiliary":"haben","separable":false,"reflexive":false,"valency":"jemanden (Akk.) rehabilitieren","cefr":"B2","domain":"medical","topic":"Specialty & Palliative Care","meaning_en":"to rehabilitate (medically)","meaning_my":"ပြန်လည်ထူထောင်ရေးကုသပေးသည်","example_de":"Ziel der Behandlung ist es, den Patienten nach dem schweren Unfall vollständig zu rehabilitieren.","example_en":"The goal of the treatment is to fully rehabilitate the patient after the severe accident.","example_my":"ကုသမှုရဲ့ရည်ရွယ်ချက်ကတော့ ပြင်းထန်တဲ့မတော်တဆမှုပြီးနောက် လူနာကို အပြည့်အဝပြန်လည်ထူထောင်ပေးဖို့ ဖြစ်ပါတယ်။","more_examples":[{"de":"Durch gute Zusammenarbeit von Pflege und Therapie lassen sich viele Patienten rasch rehabilitieren.","en":"Through good cooperation between nursing and therapy, many patients can be rehabilitated quickly.","my":"သူနာပြုတွေနဲ့ ကုထုံးပညာရှင်တွေ ကောင်းကောင်းပူးပေါင်းဆောင်ရွက်ခြင်းအားဖြင့် လူနာအများအပြားကို မြန်မြန်ဆန်ဆန် ပြန်လည်ထူထောင်ပေးနိုင်ပါတယ်။"}],"collocations":[{"phrase":"einen Patienten medizinisch rehabilitieren","note":"to medically rehabilitate a patient"},{"phrase":"beruflich rehabilitieren","note":"to vocationally rehabilitate"},{"phrase":"vollständig rehabilitiert sein","note":"to be fully rehabilitated"}],"register":"formal","notes":"In daily hospital speech, nurses more often use the noun 'die Reha' (e.g., 'auf Reha gehen' / 'eine Reha beantragen'), while 'rehabilitieren' is common in formal reports.","common_mistake":"Misspelling with double 'l' (*rehabillitieren); only one 'l'.","tier":"common","study_order":4754,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2791","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"palliativ","opposite":"kurativ","cefr":"B2","domain":"medical","topic":"Specialty & Palliative Care","meaning_en":"palliative (symptom-relieving, not curative)","meaning_my":"ဝေဒနာသက်သာစေရေးဦးတည်သော","example_de":"Bei dieser fortgeschrittenen Erkrankung verfolgen wir ein palliatives Therapiekonzept.","example_en":"In this advanced illness, we are following a palliative therapy concept.","example_my":"ဒီလိုအဆင့်မြင့်နေပြီဖြစ်တဲ့ ရောဂါအခြေအနေမှာ ကျွန်မတို့က ဝေဒနာသက်သာစေရေးဦးတည်တဲ့ ကုသမှုအစီအစဉ်ကို လိုက်နာဆောင်ရွက်ပါတယ်။","cloze":"palliatives","more_examples":[{"de":"Auch ein palliativer Eingriff kann sinnvoll sein, zum Beispiel um einen Darmverschluss zu beheben.","en":"Even a palliative procedure can be useful, for example to relieve a bowel obstruction.","my":"ဥပမာ အူပိတ်တာကို ဖြေရှင်းပေးဖို့အတွက် ဝေဒနာသက်သာစေရေးခွဲစိတ်မှုတစ်ခုကလည်း အကျိုးရှိနိုင်ပါတယ်။"}],"collocations":[{"phrase":"palliative Versorgung / Behandlung","note":"palliative care / treatment"},{"phrase":"palliativ betreut werden","note":"to receive palliative care"},{"phrase":"palliative Sedierung","note":"palliative sedation"}],"register":"formal","notes":"Cannot be compared (no comparative/superlative). Direct opposite of 'kurativ'.","common_mistake":"Thinking 'palliativ' means 'no surgery'; palliative surgery (e.g., bypass or stenting) is common to relieve pain or obstruction.","tier":"core","study_order":2636,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2792","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"kurativ","opposite":"palliativ","cefr":"C1","domain":"medical","topic":"Specialty & Palliative Care","meaning_en":"curative (aimed at complete cure)","meaning_my":"အမြစ်ပြတ်ပျောက်ကင်းစေရန်ရည်ရွယ်သော","example_de":"Da der Tumor früh erkannt wurde, ist die Operation mit kurativem Ziel geplant.","example_en":"Since the tumor was detected early, the operation is planned with curative intent.","example_my":"အကျိတ်ကို စောစောစီးစီး ရှာဖွေတွေ့ရှိခဲ့တာကြောင့် အမြစ်ပြတ်ပျောက်ကင်းစေဖို့ ရည်ရွယ်ပြီး ခွဲစိတ်ဖို့ စီစဉ်ထားပါတယ်။","cloze":"kurativem","more_examples":[{"de":"Im Tumorboard wurde ein kurativer Behandlungsansatz beschlossen.","en":"A curative treatment approach was decided upon in the tumor board.","my":"ကင်ဆာအထူးကုဆွေးနွေးပွဲမှာ အမြစ်ပြတ်ပျောက်ကင်းစေမယ့် ကုသမှုနည်းလမ်းကို ဆုံးဖြတ်ခဲ့ပါတယ်။"}],"collocations":[{"phrase":"kurativer Ansatz / kuratives Ziel","note":"curative approach / curative intent"},{"phrase":"kurative Therapie","note":"curative therapy"},{"phrase":"nicht mehr kurativ behandelbar","note":"no longer curatively treatable"}],"register":"formal","notes":"Medical counterpart to 'palliativ'. Always appears in oncological surgical plans and Tumorboard reports.","common_mistake":"Spelling with 'c' (*curativ) instead of German 'k'.","tier":"specialist","study_order":5924,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2793","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"offen-chirurgisch","opposite":"minimalinvasiv","cefr":"C1","domain":"medical","topic":"Surgical Procedures","meaning_en":"open-surgical (via a larger incision)","meaning_my":"ဗိုက်/အရေပြားဖွင့်၍ခွဲစိတ်သော","example_de":"Wegen starker Verwachsungen musste der Eingriff offen-chirurgisch fortgesetzt werden.","example_en":"Because of severe adhesions, the procedure had to be continued as an open surgery.","example_my":"အတွင်းအင်္ဂါချင်းကပ်ငြိမှု ပြင်းထန်တာကြောင့် ခွဲစိတ်မှုကို ဗိုက်ဖွင့်ခွဲစိတ်နည်းနဲ့ ဆက်လက်ပြုလုပ်ခဲ့ရပါတယ်။","more_examples":[{"de":"Nach einer offen-chirurgischen Bauchoperation sind die Wundschmerzen oft stärker.","en":"After an open abdominal operation, wound pain is often stronger.","my":"ဗိုက်ဖွင့်ခွဲစိတ်မှုပြီးနောက် အနာနာကျင်မှုက မကြာခဏ ပိုပြင်းထန်တတ်ပါတယ်။"}],"collocations":[{"phrase":"ein offen-chirurgischer Eingriff","note":"an open surgical procedure"},{"phrase":"offen-chirurgisch operieren","note":"to operate via open surgery"},{"phrase":"Umstieg auf ein offen-chirurgisches Verfahren","note":"conversion from laparoscopic to open surgery"}],"register":"formal","notes":"Contrast with 'minimalinvasiv' or 'laparoskopisch'. Expect a larger incision, longer healing time, and higher pain-management needs.","common_mistake":"Translating 'offen' as leaving the wound unclosed; here it means traditional open incision access rather than keyhole access.","tier":"specialist","study_order":5925,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2794","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"notfallmäßig","opposite":"elektiv","cefr":"B2","domain":"medical","topic":"Surgical Procedures","meaning_en":"emergency; on an emergency basis","meaning_my":"အရေးပေါ်ဖြစ်သော / အရေးပေါ်အနေဖြင့်","example_de":"Der Patient wurde heute Nacht notfallmäßig wegen eines Darmverschlusses operiert.","example_en":"The patient was operated on tonight as an emergency due to a bowel obstruction.","example_my":"အူပိတ်တာကြောင့် လူနာကို ဒီနေ့ည အရေးပေါ်ခွဲစိတ်ကုသပေးခဲ့ရပါတယ်။","more_examples":[{"de":"Bei einer notfallmäßigen Aufnahme nehme ich zuerst die wichtigsten Vitalzeichen auf.","en":"During an emergency admission, I first record the most important vital signs.","my":"အရေးပေါ်လူနာလက်ခံရတဲ့အခါ ကျွန်မ ပထမဆုံး အရေးကြီးတဲ့ အသက်ရှင်မှုလက္ခဏာတွေကို တိုင်းတာမှတ်တမ်းတင်ပါတယ်။"}],"collocations":[{"phrase":"notfallmäßig operieren / aufnehmen","note":"to operate / admit on an emergency basis"},{"phrase":"ein notfallmäßiger Eingriff","note":"an emergency procedure"},{"phrase":"notfallmäßige Vorstellung","note":"emergency presentation"}],"register":"neutral","notes":"Direct opposite of 'elektiv' (planned/scheduled). Very common in surgical handovers to explain why a patient had no prior preparation.","common_mistake":"Confusing 'notfallmäßig' (emergency) with 'notwendig' (necessary—elective surgeries are also necessary!).","tier":"core","study_order":2637,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2795","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"elektiv","opposite":"notfallmäßig","cefr":"C1","domain":"medical","topic":"Surgical Procedures","meaning_en":"elective; scheduled/planned (non-emergency)","meaning_my":"ကြိုတင်စီစဉ်ထားသော (အရေးပေါ်မဟုတ်သော)","example_de":"Herr Hoffmann kommt morgen zur elektiven Leistenbruchoperation auf unsere Station.","example_en":"Mr. Hoffmann is coming to our ward tomorrow for his elective inguinal hernia operation.","example_my":"မစ္စတာဟော့ဖ်မန်းက ကြိုတင်စီစဉ်ထားတဲ့ ပေါင်ခြံအူကျခွဲစိတ်မှုအတွက် မနက်ဖြန် ကျွန်မတို့လူနာဆောင်ကို ရောက်လာပါမယ်။","cloze":"elektiven","more_examples":[{"de":"Bei einem Infekt muss eine elektive Operation manchmal verschoben werden.","en":"In the case of an infection, an elective operation sometimes has to be postponed.","my":"ပိုးဝင်ဖျားနာနေရင် ကြိုတင်စီစဉ်ထားတဲ့ခွဲစိတ်မှုကို တစ်ခါတလေ ရက်ရွှေ့ဆိုင်းရတတ်ပါတယ်။"}],"collocations":[{"phrase":"ein elektiver Eingriff","note":"an elective/planned procedure"},{"phrase":"elektive Aufnahme","note":"scheduled hospital admission"},{"phrase":"elektiv operiert werden","note":"to undergo planned surgery"}],"register":"formal","notes":"Does NOT mean 'optional/cosmetic' in German hospitals—it simply means the operation date can be planned in advance (as opposed to 'notfallmäßig').","common_mistake":"Thinking 'elektiv' means 'unnecessary'; it means 'scheduled in advance' rather than an immediate emergency.","tier":"specialist","study_order":5927,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2796","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"ambulant","opposite":"stationär","cefr":"B1","domain":"medical","topic":"Specialty & Palliative Care","meaning_en":"outpatient (without overnight hospital stay)","meaning_my":"ပြင်ပလူနာအဖြစ် (ဆေးရုံညမအိပ်ဘဲ)","example_de":"Kleinere Eingriffe wie eine Gelenkspiegelung werden oft ambulant durchgeführt.","example_en":"Minor procedures such as an arthroscopy are often performed on an outpatient basis.","example_my":"အဆစ်မှန်ပြောင်းကြည့်ခွဲစိတ်မှုလို အသေးစားခွဲစိတ်မှုတွေကို မကြာခဏ ပြင်ပလူနာအနေနဲ့ပဲ ပြုလုပ်ကြပါတယ်။","more_examples":[{"de":"Nach der ambulanten Operation müssen Sie sich von jemandem abholen lassen.","en":"After the outpatient operation, you must have someone pick you up.","my":"ပြင်ပလူနာခွဲစိတ်မှုပြီးနောက် တစ်ယောက်ယောက်က လာကြိုပေးဖို့ လိုအပ်ပါတယ်ရှင်။"}],"collocations":[{"phrase":"ambulant operieren / behandeln","note":"to operate / treat on an outpatient basis"},{"phrase":"ambulanter Pflegedienst","note":"home nursing care service"},{"phrase":"ambulante Weiterbehandlung","note":"outpatient follow-up treatment"}],"register":"neutral","notes":"Used both for outpatient surgery/clinic visits and home care ('ambulanter Pflegedienst'). Direct opposite: 'stationär'.","common_mistake":"Confusing 'ambulant' (outpatient) with English 'ambulance' (in German, ambulance is 'der Rettungswagen / RTW').","tier":"core","study_order":1164,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2797","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"stationär","opposite":"ambulant","cefr":"B1","domain":"medical","topic":"Specialty & Palliative Care","meaning_en":"inpatient (requiring overnight hospital admission)","meaning_my":"အတွင်းလူနာအဖြစ် (ဆေးရုံတက်ရောက်၍)","example_de":"Zur weiteren Beobachtung bleibt Frau Zimmermann noch zwei Nächte stationär.","example_en":"For further observation, Ms. Zimmermann will remain an inpatient for two more nights.","example_my":"ဆက်လက်စောင့်ကြည့်ဖို့အတွက် မစ္စဇင်မာမန်းက နောက်ထပ်နှစ်ည ဆေးရုံတက်နေရပါဦးမယ်။","more_examples":[{"de":"Der Patient wurde gestern stationär auf der Viszeralchirurgie aufgenommen.","en":"The patient was admitted as an inpatient to visceral surgery yesterday.","my":"လူနာကို မနေ့က ဝမ်းတွင်းခွဲစိတ်ဌာနမှာ အတွင်းလူနာအဖြစ် လက်ခံထားပါတယ်။"}],"collocations":[{"phrase":"stationär aufnehmen","note":"to admit as an inpatient"},{"phrase":"stationäre Behandlung / Aufnahme","note":"inpatient treatment / admission"},{"phrase":"teilstationär","note":"day-clinic / partial inpatient care"}],"register":"neutral","notes":"One of the most frequent words in German hospitals. Contrast with 'ambulant' (outpatient) and 'teilstationär' (day clinic).","common_mistake":"Forgetting the umlaut 'ä' (*stationar) or confusing it with English 'stationary' (not moving).","tier":"core","study_order":1166,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2798","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"gutartig","opposite":"maligne","cefr":"B1","domain":"medical","topic":"Clinical Findings","meaning_en":"benign (non-cancerous)","meaning_my":"ကင်ဆာမဟုတ်သော / အန္တရာယ်မရှိသော (အကျိတ်)","example_de":"Die gute Nachricht ist, dass der entfernte Knoten vollständig gutartig war.","example_en":"The good news is that the removed nodule was completely benign.","example_my":"သတင်းကောင်းကတော့ ဖယ်ရှားလိုက်တဲ့အကျိတ်က လုံးဝကင်ဆာမဟုတ်တဲ့ အကျိတ်ကောင်းဖြစ်နေတာပါရှင်။","more_examples":[{"de":"Auch ein gutartiger Tumor muss manchmal operiert werden, wenn er auf Nerven drückt.","en":"Even a benign tumor sometimes has to be operated on if it presses on nerves.","my":"ကင်ဆာမဟုတ်တဲ့အကျိတ်ဖြစ်နေရင်တောင် အာရုံကြောတွေကို ဖိနေရင် တစ်ခါတလေ ခွဲစိတ်ဖယ်ရှားရပါတယ်။"}],"collocations":[{"phrase":"ein gutartiger Befund / Tumor","note":"a benign finding / tumor"},{"phrase":"gutartige Veränderung","note":"benign lesion/change"},{"phrase":"gutartig verlaufen","note":"to take a benign course"}],"register":"neutral","notes":"Medical Latin synonym: 'benigne'. Always use 'gutartig' when speaking with patients so they understand immediately.","common_mistake":"Using 'gut' alone (*ein guter Tumor); the medical adjective is always 'gutartig'.","tier":"core","study_order":1169,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2799","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"adj","de":"maligne","opposite":"gutartig","cefr":"C1","domain":"medical","topic":"Clinical Findings","meaning_en":"malignant (cancerous)","meaning_my":"ကင်ဆာဖြစ်သော / ပျံ့နှံ့နိုင်သော (အကျိတ်)","example_de":"Im Laborbefund bestätigte sich leider ein maligner Tumor im Dickdarm.","example_en":"The lab report unfortunately confirmed a malignant tumor in the colon.","example_my":"ဓာတ်ခွဲခန်းအဖြေမှာ အူမကြီးထဲ ကင်ဆာအကျိတ်ဖြစ်နေတာကို ဝမ်းနည်းစွာနဲ့ အတည်ပြုတွေ့ရှိခဲ့ပါတယ်။","cloze":"maligner","more_examples":[{"de":"Bei malignen Erkrankungen besprechen wir jeden Fall im interdisziplinären Tumorboard.","en":"For malignant diseases, we discuss every case in the multidisciplinary tumor board.","my":"ကင်ဆာရောဂါတွေမှာ ကျွန်မတို့ လူနာတစ်ဦးချင်းစီရဲ့အခြေအနေကို ကင်ဆာအထူးကုဆွေးနွေးပွဲမှာ ဆွေးနွေးကြပါတယ်။"}],"collocations":[{"phrase":"ein maligner Prozess / Tumor","note":"a malignant process / tumor"},{"phrase":"maligne Entartung","note":"malignant transformation"},{"phrase":"Verdacht auf ein malignes Geschehen","note":"suspected malignancy"}],"register":"formal","notes":"Medical Latin term corresponding to 'bösartig' (opposite: 'benigne' / 'gutartig'). Note that the base form ends in '-e' ('maligne'), which drops before declension endings ('ein maligner Tumor').","common_mistake":"Writing *maligneer instead of 'maligner' when declining it before a noun.","tier":"specialist","study_order":5928,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2800","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"phrase","de":"ein Konsil anfordern","function":"Requesting an interdepartmental specialist consultation","alternatives":["ein Konsil anmelden","einen Konsiliararzt hinzuziehen","konsiliarisch mitbeurteilen lassen"],"cefr":"B2","domain":"medical","topic":"Specialty & Palliative Care","meaning_en":"to request a specialist consultation (from another hospital department)","meaning_my":"အခြားအထူးကုဌာနမှ အကြံဉာဏ်နှင့်စစ်ဆေးမှု တောင်းခံသည်","example_de":"Wegen der unklaren Hautveränderung sollten wir heute ein Konsil in der Dermatologie anfordern.","example_en":"Because of the unclear skin change, we should request a dermatology consultation today.","example_my":"အကြောင်းရင်းမသိရတဲ့ အရေပြားပြောင်းလဲမှုကြောင့် ဒီနေ့ အရေပြားအထူးကုဌာနကနေ စစ်ဆေးအကြံပေးမှု တောင်းခံသင့်ပါတယ်။","cloze":"ein Konsil in der Dermatologie anfordern","more_examples":[{"de":"Ich frage den Stationsarzt, ob wir für Frau Berger ein kardiologisches Konsil anfordern sollen.","en":"I will ask the ward doctor whether we should request a cardiology consultation for Ms. Berger.","my":"မစ္စဘာဂါအတွက် နှလုံးအထူးကုဌာနရဲ့ စစ်ဆေးအကြံပေးမှု တောင်းခံသင့်မသင့် ကျွန်မ လူနာဆောင်ဆရာဝန်ကို မေးကြည့်ပါမယ်။"}],"collocations":[{"phrase":"ein dringendes Konsil anfordern","note":"to request an urgent consultation"},{"phrase":"im System ein Konsil anfordern","note":"to order a consult in the hospital IT system (KIS)"}],"register":"formal","notes":"Used daily in German hospitals. Physicians formally place the order in the KIS (hospital information system), and nurses often remind them or track when the specialist arrives.","common_mistake":"Saying *ein Konsil machen (that refers to the specialist performing the exam); requesting it is 'ein Konsil anfordern' or 'anmelden'.","tier":"core","study_order":2640,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2801","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"phrase","de":"die Nachsorge planen","function":"Coordinating post-discharge follow-up care","alternatives":["die Nachsorge organisieren","die Weiterbehandlung koordinieren","Nachsorgetermine vereinbaren"],"cefr":"B2","domain":"medical","topic":"Specialty & Palliative Care","meaning_en":"to plan follow-up care / aftercare","meaning_my":"ဆေးရုံဆင်းပြီးနောက်ပိုင်း ပြန်လည်စစ်ဆေးစောင့်ရှောက်မှုကို စီစဉ်သည်","example_de":"Gemeinsam mit dem Entlassmanagement und der Familie müssen wir die Nachsorge frühzeitig planen.","example_en":"Together with discharge management and the family, we need to plan follow-up care early.","example_my":"ဆေးရုံဆင်းစီမံခန့်ခွဲရေးအဖွဲ့နဲ့ မိသားစုတို့ပူးပေါင်းပြီး ဆေးရုံဆင်းပြီးနောက်ပိုင်း စောင့်ရှောက်မှုကို ကျွန်မတို့ စောစောစီးစီး စီစဉ်ရပါမယ်။","cloze":"die Nachsorge frühzeitig planen","more_examples":[{"de":"Nach der Stomaanlage planen wir die Nachsorge eng mit einem Homecare-Unternehmen.","en":"After the ostomy surgery, we plan the aftercare closely with a homecare provider.","my":"ဝမ်းလမ်းကြောင်းလွှဲအပေါက်ဖောက်ပြီးနောက် ဆေးရုံဆင်းစောင့်ရှောက်မှုကို အိမ်တိုင်ရာရောက်ကျန်းမာရေးဝန်ဆောင်မှုကုမ္ပဏီနဲ့ ကျွန်မတို့ အနီးကပ်စီစဉ်ပါတယ်။"}],"collocations":[{"phrase":"die ambulante Nachsorge planen","note":"to plan outpatient aftercare"},{"phrase":"die onkologische Nachsorge planen","note":"to plan oncological follow-up"}],"register":"neutral","notes":"In Germany, 'Entlassmanagement' (discharge management) is legally required in hospitals, and nurses play a central role in flagging aftercare needs early.","common_mistake":"Confusing 'Nachsorge' (post-treatment follow-up) with 'Vorsorge' (preventive checkup).","tier":"common","study_order":4756,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2802","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"},
-{"type":"phrase","de":"minimalinvasiv operieren","function":"Describing the surgical approach to colleagues or patients","alternatives":["laparoskopisch operieren","in Schlüssellochtechnik operieren","minimalinvasiv vorgehen"],"cefr":"B2","domain":"medical","topic":"Surgical Procedures","meaning_en":"to operate minimally invasively (using keyhole surgery)","meaning_my":"အပေါက်ငယ်ဖောက်မှန်ပြောင်းနည်းဖြင့် ခွဲစိတ်သည်","example_de":"Wenn keine Komplikationen auftreten, können die Ärzte den Leistenbruch minimalinvasiv operieren.","example_en":"If no complications occur, the doctors can operate on the inguinal hernia minimally invasively.","example_my":"နောက်ဆက်တွဲပြဿနာမရှိဘူးဆိုရင် ဆရာဝန်တွေက ပေါင်ခြံအူကျတာကို အပေါက်ငယ်ဖောက်မှန်ပြောင်းနည်းနဲ့ ခွဲစိတ်ပေးနိုင်ပါတယ်။","more_examples":[{"de":"Die Patientin fragt mich, ob man ihre Gallenblase minimalinvasiv operieren kann.","en":"The patient asks me whether her gallbladder can be operated on minimally invasively.","my":"လူနာအမျိုးသမီးက သူမရဲ့သည်းခြေအိတ်ကို အပေါက်ငယ်ဖောက်မှန်ပြောင်းနည်းနဲ့ ခွဲစိတ်လို့ရမရ ကျွန်မကို မေးပါတယ်။"}],"collocations":[{"phrase":"einen Tumor minimalinvasiv operieren","note":"to operate on a tumor minimally invasively"},{"phrase":"minimalinvasiv statt offen operieren","note":"to operate minimally invasively instead of open"}],"register":"neutral","notes":"Very useful phrase when answering patient questions before surgery or reading surgical consent forms ('Aufklärungsbogen').","common_mistake":"Saying *minimalinvasiv machen; always pair with 'operieren', 'vorgehen', or 'durchführen'.","tier":"common","study_order":4759,"reviewed":false,"source_note":"AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.","id":"md-2803","tier_basis":"ai_estimate","notes_lang":"en","common_mistake_lang":"en"}
+  {
+    "type": "noun",
+    "de": "Metastase",
+    "article": "die",
+    "plural": "Metastasen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "metastasis; secondary tumor deposit",
+    "meaning_my": "ကင်ဆာပျံ့နှံ့မှု / အခြားအင်္ဂါသို့ကူးစက်ပျံ့နှံ့သောအကျိတ်",
+    "example_de": "Im CT wurden glücklicherweise keine Metastasen in der Leber oder Lunge gesehen.",
+    "example_en": "Fortunately, no metastases in the liver or lungs were seen on the CT scan.",
+    "example_my": "ကံကောင်းစွာပဲ CT စကင်န်မှာ အသည်းနဲ့အဆုတ်ထဲ ကင်ဆာပျံ့နှံ့မှုမရှိတာကို တွေ့ရပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Manche einzelnen Lebermetastasen können heute chirurgisch entfernt werden.",
+        "en": "Some isolated liver metastases can be surgically removed today.",
+        "my": "တချို့သီးခြားဖြစ်နေတဲ့ အသည်းပျံ့နှံ့အကျိတ်တွေကို ယနေ့ခေတ်မှာ ခွဲစိတ်ဖယ်ရှားနိုင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Metastasen bilden / streuen",
+        "note": "to form metastases / to spread"
+      },
+      {
+        "phrase": "Leber- / Lungen- / Knochenmetastase",
+        "note": "liver / lung / bone metastasis"
+      },
+      {
+        "phrase": "ohne Nachweis von Metastasen",
+        "note": "with no evidence of metastases"
+      }
+    ],
+    "register": "formal",
+    "notes": "Patient-friendly German equivalent: 'Tochtergeschwulst' or 'Absiedlung'. Very frequent in surgical oncology handover reports.",
+    "common_mistake": "Confusing 'Primärtumor' (original tumor) with 'Metastase' (spread to a distant organ).",
+    "tier": "core",
+    "study_order": 1335,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Metastasen",
+    "id": "md-2772",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Tumor",
+    "article": "der",
+    "plural": "Tumoren",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "tumor; mass; swelling",
+    "meaning_my": "အကျိတ်",
+    "example_de": "Der Tumor konnte während der Operation vollständig entfernt werden.",
+    "example_en": "The tumor could be completely removed during the operation.",
+    "example_my": "ခွဲစိတ်မှုအတွင်း အကျိတ်ကို အကုန်အစင် ဖယ်ရှားနိုင်ခဲ့ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Nicht jeder Tumor ist bösartig; erst der Laborbefund gibt Sicherheit.",
+        "en": "Not every tumor is malignant; only the lab report provides certainty.",
+        "my": "အကျိတ်တိုင်းက ကင်ဆာအကျိတ်မဟုတ်ပါဘူး၊ ဓာတ်ခွဲခန်းအဖြေရမှပဲ သေချာသိနိုင်ပါမယ်ရှင်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein gutartiger / maligner Tumor",
+        "note": "a benign / malignant tumor"
+      },
+      {
+        "phrase": "einen Tumor operativ entfernen",
+        "note": "to surgically remove a tumor"
+      },
+      {
+        "phrase": "Verdacht auf einen Tumor",
+        "note": "suspected tumor"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Medically, 'Tumor' simply means any tissue growth/swelling (benign or malignant), though patients often immediately fear cancer—reassure them gently until histology is back.",
+    "common_mistake": "Using the plural 'Tumore' in formal writing; in medical German, 'Tumoren' is preferred.",
+    "tier": "core",
+    "study_order": 708,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2773",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Zyste",
+    "article": "die",
+    "plural": "Zysten",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "cyst",
+    "meaning_my": "အရည်အိတ်",
+    "example_de": "Im Ultraschall zeigte sich eine harmlose Zyste an der Niere.",
+    "example_en": "The ultrasound showed a harmless cyst on the kidney.",
+    "example_my": "အာထရာဆောင်းမှာ ကျောက်ကပ်ပေါ် အန္တရာယ်မရှိတဲ့ အရည်အိတ်တစ်ခု တွေ့ရှိခဲ့ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Die schmerzhafte Zyste im Kniebereich wurde ambulant entfernt.",
+        "en": "The painful cyst in the knee area was removed on an outpatient basis.",
+        "my": "ဒူးတစ်ဝိုက်က နာကျင်နေတဲ့ အရည်အိတ်ကို ပြင်ပလူနာအနေနဲ့ ခွဲစိတ်ဖယ်ရှားပေးခဲ့ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine flüssigkeitsgefüllte Zyste",
+        "note": "a fluid-filled cyst"
+      },
+      {
+        "phrase": "eine Zyste entfernen / punktieren",
+        "note": "to remove / aspirate a cyst"
+      },
+      {
+        "phrase": "Nieren- / Eierstock- / Bakerzyste",
+        "note": "kidney / ovarian / Baker's cyst"
+      }
+    ],
+    "register": "neutral",
+    "notes": "A fluid- or tissue-filled sac, usually benign. Surgical removal is done if it grows large, causes pain, or becomes infected.",
+    "common_mistake": "Spelling with 'C' (*Cyste) instead of German 'Z' ('Zyste').",
+    "tier": "common",
+    "study_order": 4415,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2774",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Polyp",
+    "article": "der",
+    "plural": "Polypen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "polyp",
+    "meaning_my": "အသားပို",
+    "example_de": "Während der Darmspiegelung wurde ein kleiner Polyp sofort abgetragen.",
+    "example_en": "During the colonoscopy, a small polyp was immediately removed.",
+    "example_my": "အူမကြီးမှန်ပြောင်းကြည့်စစ်ဆေးနေစဉ် အသားပိုသေးသေးတစ်ခုကို ချက်ချင်းဖယ်ရှားပေးခဲ့ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Nach der Entfernung eines größeren Polyps achten wir auf mögliche Blutungen im Stuhl.",
+        "en": "After the removal of a larger polyp, we watch for possible bleeding in the stool.",
+        "my": "ပိုကြီးတဲ့အသားပိုတစ်ခု ဖယ်ရှားပြီးနောက် ဝမ်းထဲသွေးပါမပါ ကျွန်မတို့ စောင့်ကြည့်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Polypen abtragen",
+        "note": "to excise/remove a polyp (weak noun: accusative 'Polypen'!)"
+      },
+      {
+        "phrase": "Darmpolyp / Nasenpolyp",
+        "note": "colon polyp / nasal polyp"
+      },
+      {
+        "phrase": "gutartiger Polyp",
+        "note": "benign polyp"
+      }
+    ],
+    "register": "neutral",
+    "notes": "'Polyp' is a weak masculine noun (n-Deklination): 'der Polyp', but 'einen Polypen', 'des Polypen'. Very common in gastroenterology and visceral surgery.",
+    "common_mistake": "Forgetting the '-en' ending in accusative/dative/genitive singular ('einen Polypen', not *'einen Polyp').",
+    "tier": "common",
+    "study_order": 4417,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2775",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Entzündungsherd",
+    "article": "der",
+    "plural": "Entzündungsherde",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "focus of inflammation; source of infection",
+    "meaning_my": "ရောင်ရမ်းမှုနှင့်ပိုးဝင်မှုဗဟိုချက်",
+    "example_de": "Bei anhaltendem Fieber suchen die Ärzte gezielt nach dem Entzündungsherd.",
+    "example_en": "With persistent fever, the doctors specifically search for the focus of inflammation.",
+    "example_my": "အဖျားဆက်တိုက်တက်နေတဲ့အခါ ဆရာဝန်တွေက ရောင်ရမ်းမှုဗဟိုချက်ကို သေချာရှာဖွေကြပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Nach der Sanierung des Entzündungsherdes sind die Entzündungswerte rasch gesunken.",
+        "en": "After eliminating the source of infection, the inflammatory markers dropped rapidly.",
+        "my": "ပိုးဝင်နေတဲ့ဗဟိုချက်ကို ရှင်းလင်းကုသပြီးနောက် ရောင်ရမ်းမှုအမှတ်အသားတွေ မြန်မြန်ဆန်ဆန် ကျဆင်းသွားပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Entzündungsherd lokalisieren",
+        "note": "to locate a focus of infection/inflammation"
+      },
+      {
+        "phrase": "den Entzündungsherd sanieren",
+        "note": "to surgically clear/eliminate the focus of infection"
+      },
+      {
+        "phrase": "verborgener Entzündungsherd",
+        "note": "hidden source of infection"
+      }
+    ],
+    "register": "formal",
+    "notes": "Medical synonym: 'Fokus' (e.g., 'Fokussuche' = searching for the source of sepsis/fever). 'Herd' here means 'focal point/origin', not kitchen stove.",
+    "common_mistake": "Taking 'Herd' literally as 'stove'; in medical German it means 'lesion' or 'focus' (e.g., 'Krankheitsherd', 'Entzündungsherd').",
+    "tier": "common",
+    "study_order": 4419,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2776",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Engstelle",
+    "article": "die",
+    "plural": "Engstellen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "narrowing; constriction; stenosis",
+    "meaning_my": "ကျဉ်းမြောင်းနေသောနေရာ (သွေးကြော/အူလမ်းကြောင်းကျဉ်းခြင်း)",
+    "example_de": "Die Engstelle in der Beinarterie wurde mit einem Ballon aufgedehnt.",
+    "example_en": "The narrowing in the leg artery was dilated with a balloon.",
+    "example_my": "ခြေထောက်သွေးလွှတ်ကြောထဲက ကျဉ်းနေတဲ့နေရာကို ဘောလုံးငယ်နဲ့ ချဲ့ပေးခဲ့ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Wegen einer Engstelle im Darm kam es zu starken Bauchschmerzen.",
+        "en": "Because of a narrowing in the bowel, severe abdominal pain occurred.",
+        "my": "အူလမ်းကြောင်းကျဉ်းနေတဲ့နေရာကြောင့် ပြင်းထန်တဲ့ဗိုက်အောင့်ဝေဒနာ ဖြစ်ပေါ်ခဲ့ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine Engstelle aufdehnen / beseitigen",
+        "note": "to dilate / eliminate a narrowing"
+      },
+      {
+        "phrase": "Engstelle im Gefäß / im Darm",
+        "note": "narrowing in a vessel / in the bowel"
+      },
+      {
+        "phrase": "hochgradige Engstelle",
+        "note": "high-grade stenosis"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Patient-friendly German word for 'Stenose' (stenosis). Very helpful when explaining vascular, cardiac, biliary, or bowel narrowings to patients.",
+    "common_mistake": "Using only 'Stenose' with lay patients who may not understand it; 'Engstelle' is immediately clear.",
+    "tier": "common",
+    "study_order": 4420,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2777",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Verwachsung",
+    "article": "die",
+    "plural": "Verwachsungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "adhesion (internal scar tissue binding organs together)",
+    "meaning_my": "ခွဲစိတ်ပြီးအတွင်းအင်္ဂါချင်းကပ်ငြိနေခြင်း",
+    "example_de": "Nach mehreren Bauchoperationen können Verwachsungen zu einem Darmverschluss führen.",
+    "example_en": "After several abdominal operations, adhesions can lead to a bowel obstruction.",
+    "example_my": "ဝမ်းဗိုက်ခွဲစိတ်မှုအကြိမ်ကြိမ်လုပ်ပြီးနောက် အတွင်းအင်္ဂါချင်းကပ်ငြိတာတွေက အူပိတ်ခြင်းကို ဖြစ်စေနိုင်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Während der Operation mussten die Chirurgen zunächst zahlreiche Verwachsungen lösen.",
+        "en": "During the operation, the surgeons first had to release numerous adhesions.",
+        "my": "ခွဲစိတ်မှုအတွင်း ခွဲစိတ်ဆရာဝန်တွေက ပထမဆုံး ကပ်ငြိနေတဲ့အသားမျှင်တွေအများကြီးကို ခွာထုတ်ခဲ့ရပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "Verwachsungen lösen",
+        "note": "to perform adhesiolysis (release adhesions)"
+      },
+      {
+        "phrase": "Verwachsungen im Bauchraum",
+        "note": "abdominal adhesions"
+      },
+      {
+        "phrase": "Beschwerden durch Verwachsungen",
+        "note": "symptoms caused by adhesions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Medical term: 'Adhäsion' (procedure to release them: 'Adhäsiolyse'). Usually used in the plural ('Verwachsungen').",
+    "common_mistake": "Confusing 'Verwachsung' (internal tissue adhesion) with 'Wachstum' (growth).",
+    "tier": "common",
+    "study_order": 4422,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Verwachsungen",
+    "id": "md-2778",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Narbenbildung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "scar formation; scarring",
+    "meaning_my": "အမာရွတ်ဖြစ်ပေါ်ခြင်း",
+    "example_de": "Eine gute Wundpflege und Sonnenschutz helfen gegen überschießende Narbenbildung.",
+    "example_en": "Good wound care and sun protection help prevent excessive scar formation.",
+    "example_my": "ကောင်းမွန်တဲ့အနာဂရုစိုက်မှုနဲ့ နေရောင်ကာကွယ်မှုတွေက အမာရွတ်ထူထူဖြစ်ပေါ်တာကို ကာကွယ်ပေးပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Durch die minimalinvasive Technik ist die Narbenbildung deutlich geringer.",
+        "en": "Thanks to the minimally invasive technique, scar formation is significantly less.",
+        "my": "မှန်ပြောင်းခွဲစိတ်နည်းကြောင့် အမာရွတ်ဖြစ်ပေါ်မှုက သိသိသာသာ နည်းပါးပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "überschießende Narbenbildung",
+        "note": "hypertrophic scarring / keloid formation"
+      },
+      {
+        "phrase": "starke / geringe Narbenbildung",
+        "note": "heavy / minimal scarring"
+      },
+      {
+        "phrase": "Narbenpflege zur Vorbeugung von Narbenbildung",
+        "note": "scar care to prevent excessive scarring"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common in patient discharge education after surgery, burns, or skin grafts.",
+    "common_mistake": "Confusing 'die Narbe' (the scar itself) with 'die Narbenbildung' (the process of scarring).",
+    "tier": "common",
+    "study_order": 4424,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2779",
+    "plural_note": "no plural",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Bewegungseinschränkung",
+    "article": "die",
+    "plural": "Bewegungseinschränkungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "restricted mobility; limited range of motion",
+    "meaning_my": "လှုပ်ရှားမှုကန့်သတ်ချက် / လှုပ်ရှားရခက်ခဲခြင်း",
+    "example_de": "Nach der Schulteroperation hat Frau Neumann noch eine deutliche Bewegungseinschränkung.",
+    "example_en": "After the shoulder operation, Ms. Neumann still has a noticeable restriction in movement.",
+    "example_my": "ပခုံးခွဲစိတ်ပြီးနောက် မစ္စနွိုင်းမန်းမှာ လှုပ်ရှားမှုကန့်သတ်ချက် သိသိသာသာ ရှိနေသေးပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Ich dokumentiere jede neue Bewegungseinschränkung sofort im Pflegebericht.",
+        "en": "I document every new restriction of movement immediately in the nursing report.",
+        "my": "လှုပ်ရှားမှုကန့်သတ်ချက်အသစ်တိုင်းကို ကျွန်မ သူနာပြုမှတ်တမ်းထဲမှာ ချက်ချင်းမှတ်တမ်းတင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine Bewegungseinschränkung im Gelenk",
+        "note": "limited range of motion in a joint"
+      },
+      {
+        "phrase": "schmerzbedingte Bewegungseinschränkung",
+        "note": "pain-related restriction of movement"
+      },
+      {
+        "phrase": "Bewegungseinschränkungen abbauen",
+        "note": "to reduce mobility restrictions"
+      }
+    ],
+    "register": "formal",
+    "notes": "Key documentation term on orthopedic, trauma, and neurosurgical wards. Always note whether it is pain-related ('schmerzbedingt') or neurological.",
+    "common_mistake": "Omitting the linking '-s-' (*Bewegungeinschränkung); '-ung' compounds always take '-s-'.",
+    "tier": "core",
+    "study_order": 1336,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2780",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "noun",
+    "de": "Schonhaltung",
+    "article": "die",
+    "plural": "Schonhaltungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "protective posture; guarding posture",
+    "meaning_my": "နာကျင်မှုသက်သာအောင်ကာကွယ်ထားသောကိုယ်နေဟန်ထား",
+    "example_de": "Der Patient nimmt wegen der Bauchschmerzen eine deutliche Schonhaltung im Bett ein.",
+    "example_en": "Because of the abdominal pain, the patient assumes a clear protective posture in bed.",
+    "example_my": "ဗိုက်အောင့်တာကြောင့် လူနာက ကုတင်ပေါ်မှာ နာကျင်မှုသက်သာအောင် ခွေခွေလေးနေတဲ့ ကိုယ်နေဟန်ထား ဖြစ်နေပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Durch rechtzeitige Schmerztherapie verhindern wir eine dauerhafte Schonhaltung beim Gehen.",
+        "en": "Through timely pain therapy, we prevent a permanent protective posture while walking.",
+        "my": "အချိန်မီ အနာသက်သာဆေးပေးခြင်းအားဖြင့် လမ်းလျှောက်တဲ့အခါ ကိုယ်နေဟန်ထားပုံပျက်သွားတာကို ကျွန်မတို့ ကာကွယ်နိုင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine Schonhaltung einnehmen",
+        "note": "to adopt a protective/guarding posture"
+      },
+      {
+        "phrase": "eine Schonhaltung vermeiden",
+        "note": "to avoid a guarding posture"
+      },
+      {
+        "phrase": "schmerzbedingte Schonhaltung",
+        "note": "pain-induced guarding posture"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Important clinical observation: even if a patient denies pain verbally, a 'Schonhaltung' (e.g., pulling knees up, limping, guarding an arm) signals pain and can lead to contractures or pneumonia.",
+    "common_mistake": "Confusing 'Schonhaltung' (unhealthy guarding posture due to pain) with 'Lagerung' (intentional therapeutic positioning by nurses).",
+    "tier": "common",
+    "study_order": 4425,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2781",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "transplantieren",
+    "praeteritum": "transplantierte",
+    "partizip2": "transplantiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) + jemandem (Dat.) transplantieren",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to transplant (an organ or tissue)",
+    "meaning_my": "ကိုယ်အင်္ဂါ သို့မဟုတ် အရေပြားအစားထိုးကုသသည်",
+    "example_de": "Dem Patienten wurde im letzten Jahr erfolgreich eine Spenderniere transplantiert.",
+    "example_en": "A donor kidney was successfully transplanted into the patient last year.",
+    "example_my": "မနှစ်က လူနာကို အလှူရှင်ကျောက်ကပ်တစ်လုံး အောင်မြင်စွာ အစားထိုးကုသပေးခဲ့ပါတယ်။",
+    "cloze": "transplantiert",
+    "more_examples": [
+      {
+        "de": "Bei großen Brandwunden transplantieren die Chirurgen körpereigene Haut.",
+        "en": "For large burn wounds, surgeons transplant the patient's own skin.",
+        "my": "ကြီးမားတဲ့ မီးလောင်ဒဏ်ရာတွေမှာ ခွဲစိတ်ဆရာဝန်တွေက လူနာရဲ့ကိုယ်ပိုင်အရေပြားကို အစားထိုးကုသပေးကြပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein Organ / eine Niere transplantieren",
+        "note": "to transplant an organ / a kidney"
+      },
+      {
+        "phrase": "Haut transplantieren",
+        "note": "to graft/transplant skin"
+      },
+      {
+        "phrase": "erfolgreich transplantiert werden",
+        "note": "to be successfully transplanted"
+      }
+    ],
+    "register": "formal",
+    "notes": "Like all '-ieren' verbs, the Partizip II takes no 'ge-' ('transplantiert'). Used for living biological tissue/organs—contrast with 'implantieren' (artificial devices).",
+    "common_mistake": "Confusing 'transplantieren' (biological organs/tissue) with 'implantieren' (artificial implants like stents or pacemakers).",
+    "tier": "specialist",
+    "study_order": 6056,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2782",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "implantieren",
+    "praeteritum": "implantierte",
+    "partizip2": "implantiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) + jemandem (Dat.) implantieren",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Implants & Devices",
+    "meaning_en": "to implant (a medical device or prosthesis)",
+    "meaning_my": "ဆေးဘက်ဆိုင်ရာကိရိယာ/အစားထိုးပစ္စည်းကို ခန္ဓာကိုယ်တွင်းထည့်သွင်းသည်",
+    "example_de": "Morgen wird Herrn Krüger ein neuer Herzschrittmacher implantiert.",
+    "example_en": "Tomorrow a new pacemaker will be implanted in Mr. Krüger.",
+    "example_my": "မနက်ဖြန် မစ္စတာခရူဂါကို နှလုံးခုန်နှုန်းထိန်းစက်အသစ်တစ်ခု ထည့်သွင်းတပ်ဆင်ပေးပါမယ်။",
+    "cloze": "implantiert",
+    "more_examples": [
+      {
+        "de": "Die Ärzte haben der Patientin ein künstliches Hüftgelenk implantiert.",
+        "en": "The doctors implanted an artificial hip joint in the patient.",
+        "my": "ဆရာဝန်တွေက လူနာအမျိုးသမီးကို တင်ပါးဆုံရိုးအဆစ်တု ထည့်သွင်းတပ်ဆင်ပေးခဲ့ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Stent / Schrittmacher implantieren",
+        "note": "to implant a stent / pacemaker"
+      },
+      {
+        "phrase": "eine Prothese implantieren",
+        "note": "to implant a prosthesis"
+      },
+      {
+        "phrase": "minimalinvasiv implantieren",
+        "note": "to implant minimally invasively"
+      }
+    ],
+    "register": "formal",
+    "notes": "Used for artificial/foreign medical materials placed inside the body (pacemakers, stents, prostheses, cochlear implants). Opposite: 'explantieren'.",
+    "common_mistake": "Adding 'ge-' to the past participle (*geimplantiert); verbs ending in '-ieren' never take 'ge-'.",
+    "tier": "specialist",
+    "study_order": 6058,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2783",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "explantieren",
+    "praeteritum": "explantierte",
+    "partizip2": "explantiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) explantieren",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Implants & Devices",
+    "meaning_en": "to explant; to surgically remove an implant or donor organ",
+    "meaning_my": "ထည့်သွင်းထားသောကိရိယာ/ပစ္စည်းကို ခွဲစိတ်ပြန်ထုတ်သည်",
+    "example_de": "Wegen der tiefen Infektion musste die infizierte Prothese leider explantiert werden.",
+    "example_en": "Because of the deep infection, the infected prosthesis unfortunately had to be explanted.",
+    "example_my": "အတွင်းပိုင်းပိုးဝင်မှုပြင်းထန်တာကြောင့် ပိုးဝင်နေတဲ့အဆစ်တုကို ဝမ်းနည်းစွာနဲ့ ခွဲစိတ်ပြန်ထုတ်ခဲ့ရပါတယ်။",
+    "cloze": "explantiert",
+    "more_examples": [
+      {
+        "de": "Nach abgeschlossener Chemotherapie wird der Katheter oft wieder explantiert.",
+        "en": "After completed chemotherapy, the catheter is often explanted again.",
+        "my": "ကင်ဆာဆေးသွင်းကုသမှုပြီးဆုံးတဲ့အခါ ထည့်သွင်းထားတဲ့ပိုက်ကို မကြာခဏ ပြန်လည်ခွဲစိတ်ထုတ်ယူလေ့ရှိပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine infizierte Prothese explantieren",
+        "note": "to explant an infected prosthesis"
+      },
+      {
+        "phrase": "ein Implantat explantieren",
+        "note": "to remove an implant"
+      },
+      {
+        "phrase": "Spenderorgane explantieren",
+        "note": "to retrieve/explant donor organs"
+      }
+    ],
+    "register": "formal",
+    "notes": "Direct opposite of 'implantieren'. Frequently seen in orthopedic infection revisions (Prothesenwechsel) and organ donation contexts.",
+    "common_mistake": "Confusing 'explantieren' (removing an implant) with 'entfernen' (general removal, e.g., stitches or drains).",
+    "tier": "specialist",
+    "study_order": 7497,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2784",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "amputieren",
+    "praeteritum": "amputierte",
+    "partizip2": "amputiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) + jemandem (Dat.) amputieren",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to amputate",
+    "meaning_my": "ခြေလက်အင်္ဂါဖြတ်တောက်ဖယ်ရှားသည်",
+    "example_de": "Aufgrund der schweren Durchblutungsstörung musste der abgestorbene Zeh amputiert werden.",
+    "example_en": "Due to the severe circulatory disorder, the necrotic toe had to be amputated.",
+    "example_my": "သွေးလည်ပတ်မှုပြင်းထန်စွာချို့ယွင်းတာကြောင့် အသားပုပ်နေတဲ့ခြေချောင်းကို ဖြတ်တောက်ဖယ်ရှားခဲ့ရပါတယ်။",
+    "cloze": "amputiert",
+    "more_examples": [
+      {
+        "de": "Die Gefäßchirurgen versuchen immer, so wenig Gewebe wie möglich zu amputieren.",
+        "en": "Vascular surgeons always try to amputate as little tissue as possible.",
+        "my": "သွေးကြောခွဲစိတ်ဆရာဝန်တွေက တတ်နိုင်သမျှ အသားအနည်းဆုံးပဲ ဖြတ်တောက်ရအောင် အမြဲကြိုးစားကြပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Zeh / ein Bein amputieren",
+        "note": "to amputate a toe / a leg"
+      },
+      {
+        "phrase": "amputiert werden müssen",
+        "note": "to have to be amputated"
+      },
+      {
+        "phrase": "oberhalb / unterhalb des Knies amputieren",
+        "note": "to amputate above / below the knee"
+      }
+    ],
+    "register": "formal",
+    "notes": "In German clinical documentation, patients are often described with 'Z. n. Unterschenkelamputation' or 'beidseits amputiert'.",
+    "common_mistake": "Forgetting dative for the person affected: 'Dem Patienten wurde der Fuß amputiert' (not *'Den Patienten...').",
+    "tier": "specialist",
+    "study_order": 6061,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2785",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "dilatieren",
+    "praeteritum": "dilatierte",
+    "partizip2": "dilatiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) dilatieren",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to dilate; to widen (a vessel, duct, or esophagus)",
+    "meaning_my": "ချဲ့သည် (သွေးကြော သို့မဟုတ် ပြွန်လမ်းကြောင်းကို ချဲ့သည်)",
+    "example_de": "Im Herzkatheterlabor wurde das verengte Herzkranzgefäß erfolgreich dilatiert.",
+    "example_en": "In the cardiac catheterization lab, the narrowed coronary artery was successfully dilated.",
+    "example_my": "နှလုံးသွေးကြောစစ်ဆေးခန်းမှာ ကျဉ်းနေတဲ့နှလုံးသွေးလွှတ်ကြောကို အောင်မြင်စွာ ချဲ့ပေးနိုင်ခဲ့ပါတယ်။",
+    "cloze": "dilatiert",
+    "more_examples": [
+      {
+        "de": "Die Engstelle in der Speiseröhre lässt sich mit einem Ballon dilatieren.",
+        "en": "The narrowing in the esophagus can be dilated with a balloon.",
+        "my": "အစာရေမျိုပြွန်ထဲက ကျဉ်းနေတဲ့နေရာကို ဘောလုံးငယ်နဲ့ ချဲ့ပေးလို့ရပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein Gefäß / eine Stenose dilatieren",
+        "note": "to dilate a vessel / a stenosis"
+      },
+      {
+        "phrase": "mit einem Ballon dilatieren",
+        "note": "to dilate with a balloon (PTA/PTCA)"
+      },
+      {
+        "phrase": "dilatierte Pupillen / Gefäße",
+        "note": "dilated pupils / vessels (participle as adjective)"
+      }
+    ],
+    "register": "formal",
+    "notes": "Patient-friendly German equivalent: 'aufdehnen' or 'erweitern'. Also used as an adjective ('dilatiert' = dilated/enlarged).",
+    "common_mistake": "Confusing 'dilatieren' (to widen) with 'ligieren' (to tie off/ligate).",
+    "tier": "specialist",
+    "study_order": 7499,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2786",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "drainieren",
+    "praeteritum": "drainierte",
+    "partizip2": "drainiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) drainieren",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to drain (an abscess, wound, or body cavity)",
+    "meaning_my": "အရည် သို့မဟုတ် ပြည်ကို ပိုက်ဖြင့်ဖောက်ထုတ်သည်",
+    "example_de": "Der tiefe Abszess im Bauchraum wurde unter CT-Kontrolle erfolgreich drainiert.",
+    "example_en": "The deep abscess in the abdominal cavity was successfully drained under CT guidance.",
+    "example_my": "ဝမ်းဗိုက်အတွင်းပိုင်းက နက်ရှိုင်းတဲ့ပြည်တည်နာကို CT စကင်န်အကူအညီနဲ့ အောင်မြင်စွာ ပိုက်ထည့်ဖောက်ထုတ်ခဲ့ပါတယ်။",
+    "cloze": "drainiert",
+    "more_examples": [
+      {
+        "de": "Ich überprüfe, ob die Wunde gut drainiert wird und der Schlauch nicht abgeknickt ist.",
+        "en": "I check whether the wound is draining well and the tube is not kinked.",
+        "my": "အနာကနေ အရည်ကောင်းကောင်းထွက်မထွက်နဲ့ ပိုက်ခေါက်နေမနေ ကျွန်မ စစ်ဆေးပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Abszess / Erguss drainieren",
+        "note": "to drain an abscess / effusion"
+      },
+      {
+        "phrase": "eine Wunde nach außen drainieren",
+        "note": "to drain a wound externally"
+      },
+      {
+        "phrase": "ausreichend drainiert sein",
+        "note": "to be adequately drained"
+      }
+    ],
+    "register": "formal",
+    "notes": "Pronounced [dʁɛˈniːʁən]. Also occasionally spelled 'dränieren', though 'drainieren' is standard in German hospital charts.",
+    "common_mistake": "Mispronouncing 'ai' as German 'ei' [aɪ̯]; it retains the French vowel sound [ɛ] ('dränieren').",
+    "tier": "specialist",
+    "study_order": 7501,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2787",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "lavagieren",
+    "praeteritum": "lavagierte",
+    "partizip2": "lavagiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) lavagieren",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to lavage; to irrigate/flush out (a cavity or wound)",
+    "meaning_my": "ဆေးရည်ဖြင့်အတွင်းပိုင်းဆေးကြောသန့်စင်သည်",
+    "example_de": "Bei der Bauchfellentzündung wurde der gesamte Bauchraum gründlich lavagiert.",
+    "example_en": "In the case of peritonitis, the entire abdominal cavity was thoroughly lavaged.",
+    "example_my": "ဝမ်းဗိုက်မြှေးရောင်ရမ်းမှုမှာ ဝမ်းဗိုက်တစ်ခုလုံးကို ဆေးရည်နဲ့ သေချာဆေးကြောသန့်စင်ပေးခဲ့ပါတယ်။",
+    "cloze": "lavagiert",
+    "more_examples": [
+      {
+        "de": "Wir bereiten warme Kochsalzlösung vor, um die große Wunde zu lavagieren.",
+        "en": "We prepare warm saline solution to irrigate the large wound.",
+        "my": "ကြီးမားတဲ့အနာကို ဆေးကြောသန့်စင်ဖို့ ကျွန်မတို့ ဆားရည်နွေးနွေးလေး ပြင်ဆင်ထားပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "den Bauchraum / ein Gelenk lavagieren",
+        "note": "to irrigate the abdomen / a joint"
+      },
+      {
+        "phrase": "mit Ringer- oder Kochsalzlösung lavagieren",
+        "note": "to lavage with Ringer's or saline solution"
+      },
+      {
+        "phrase": "programmiert lavagieren",
+        "note": "to perform scheduled repeat lavage (Etappenlavage)"
+      }
+    ],
+    "register": "formal",
+    "notes": "From French 'lavage', pronounced [lavaˈʒiːʁən]. Everyday German synonym: 'ausspülen' or 'spülen'.",
+    "common_mistake": "Pronouncing the 'g' hard like in 'gehen'; it is pronounced softly [ʒ] like in 'Garage'.",
+    "tier": "specialist",
+    "study_order": 7504,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2788",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "debridieren",
+    "praeteritum": "debridierte",
+    "partizip2": "debridiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) debridieren",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to debride (a wound)",
+    "meaning_my": "အနာမှအသားသေနှင့်အညစ်အကြေးများကို ဖယ်ရှားသန့်စင်သည်",
+    "example_de": "Der Arzt debridiert die chronische Wunde am Unterschenkel mit dem scharfen Löffel.",
+    "example_en": "The doctor debrides the chronic wound on the lower leg with a curette.",
+    "example_my": "ဆရာဝန်က ခြေသလုံးပေါ်က နာတာရှည်အနာကို ခွဲစိတ်ဇွန်းနဲ့ အသားသေတွေ ခြစ်ထုတ်သန့်စင်ပေးနေပါတယ်။",
+    "cloze": "debridiert",
+    "more_examples": [
+      {
+        "de": "Erst nachdem die Wunde sauber debridiert wurde, kann neues Gewebe nachwachsen.",
+        "en": "Only after the wound has been cleanly debrided can new tissue grow back.",
+        "my": "အနာကို သန့်သန့်ရှင်းရှင်း အသားသေဖယ်ရှားပြီးမှပဲ အသားနုအသစ်တွေ ပြန်တက်လာနိုင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "eine Wunde chirurgisch debridieren",
+        "note": "to surgically debride a wound"
+      },
+      {
+        "phrase": "Nekrosen und Beläge debridieren",
+        "note": "to debride necrotic tissue and slough"
+      },
+      {
+        "phrase": "sauber debridierter Wundgrund",
+        "note": "cleanly debrided wound bed"
+      }
+    ],
+    "register": "formal",
+    "notes": "Verb corresponding to 'das Débridement'. Usually written without the accent in German clinical notes.",
+    "common_mistake": "Performing sharp surgical debridement without a physician's order—nurses in Germany may only do mechanical/autolytic cleansing unless specifically delegated and trained.",
+    "tier": "specialist",
+    "study_order": 7506,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2789",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "bestrahlen",
+    "praeteritum": "bestrahlte",
+    "partizip2": "bestrahlt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk.) / jemanden (Akk.) bestrahlen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to irradiate; to treat with radiation",
+    "meaning_my": "ဓာတ်ရောင်ခြည်ပေး၍ကုသသည်",
+    "example_de": "Nach der Operation wird das Operationsgebiet über mehrere Wochen gezielt bestrahlt.",
+    "example_en": "After the operation, the surgical area is specifically irradiated over several weeks.",
+    "example_my": "ခွဲစိတ်ပြီးနောက် ခွဲစိတ်ထားတဲ့နေရာကို ရက်သတ္တပတ်အတော်ကြာ ဓာတ်ရောင်ခြည်နဲ့ တိတိကျကျ ကုသပေးပါမယ်။",
+    "cloze": "bestrahlt",
+    "more_examples": [
+      {
+        "de": "Auf der bestrahlten Haut sollten Sie keine parfümierten Cremes auftragen.",
+        "en": "You should not apply perfumed creams to the irradiated skin.",
+        "my": "ဓာတ်ရောင်ခြည်ပေးထားတဲ့အရေပြားပေါ်မှာ အမွှေးနံ့ပါတဲ့လိမ်းဆေးတွေ မလိမ်းသင့်ပါဘူးရှင်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Tumor bestrahlen",
+        "note": "to irradiate a tumor"
+      },
+      {
+        "phrase": "bestrahlte Haut schonen",
+        "note": "to protect irradiated skin"
+      },
+      {
+        "phrase": "präoperativ / postoperativ bestrahlen",
+        "note": "to irradiate pre-op / post-op"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Inseparable verb (prefix 'be-'), so Partizip II is 'bestrahlt' (no 'ge-'). Noun form: 'die Bestrahlung'.",
+    "common_mistake": "Adding 'ge-' (*gebestrahlt); verbs starting with 'be-' never take 'ge-'.",
+    "tier": "specialist",
+    "study_order": 6063,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2790",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "verb",
+    "de": "rehabilitieren",
+    "praeteritum": "rehabilitierte",
+    "partizip2": "rehabilitiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden (Akk.) rehabilitieren",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Specialty & Palliative Care",
+    "meaning_en": "to rehabilitate (medically)",
+    "meaning_my": "ပြန်လည်ထူထောင်ရေးကုသပေးသည်",
+    "example_de": "Ziel der Behandlung ist es, den Patienten nach dem schweren Unfall vollständig zu rehabilitieren.",
+    "example_en": "The goal of the treatment is to fully rehabilitate the patient after the severe accident.",
+    "example_my": "ကုသမှုရဲ့ရည်ရွယ်ချက်ကတော့ ပြင်းထန်တဲ့မတော်တဆမှုပြီးနောက် လူနာကို အပြည့်အဝပြန်လည်ထူထောင်ပေးဖို့ ဖြစ်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Durch gute Zusammenarbeit von Pflege und Therapie lassen sich viele Patienten rasch rehabilitieren.",
+        "en": "Through good cooperation between nursing and therapy, many patients can be rehabilitated quickly.",
+        "my": "သူနာပြုတွေနဲ့ ကုထုံးပညာရှင်တွေ ကောင်းကောင်းပူးပေါင်းဆောင်ရွက်ခြင်းအားဖြင့် လူနာအများအပြားကို မြန်မြန်ဆန်ဆန် ပြန်လည်ထူထောင်ပေးနိုင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Patienten medizinisch rehabilitieren",
+        "note": "to medically rehabilitate a patient"
+      },
+      {
+        "phrase": "beruflich rehabilitieren",
+        "note": "to vocationally rehabilitate"
+      },
+      {
+        "phrase": "vollständig rehabilitiert sein",
+        "note": "to be fully rehabilitated"
+      }
+    ],
+    "register": "formal",
+    "notes": "In daily hospital speech, nurses more often use the noun 'die Reha' (e.g., 'auf Reha gehen' / 'eine Reha beantragen'), while 'rehabilitieren' is common in formal reports.",
+    "common_mistake": "Misspelling with double 'l' (*rehabillitieren); only one 'l'.",
+    "tier": "specialist",
+    "study_order": 6065,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2791",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "palliativ",
+    "opposite": "kurativ",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Specialty & Palliative Care",
+    "meaning_en": "palliative (symptom-relieving, not curative)",
+    "meaning_my": "ဝေဒနာသက်သာစေရေးဦးတည်သော",
+    "example_de": "Bei dieser fortgeschrittenen Erkrankung verfolgen wir ein palliatives Therapiekonzept.",
+    "example_en": "In this advanced illness, we are following a palliative therapy concept.",
+    "example_my": "ဒီလိုအဆင့်မြင့်နေပြီဖြစ်တဲ့ ရောဂါအခြေအနေမှာ ကျွန်မတို့က ဝေဒနာသက်သာစေရေးဦးတည်တဲ့ ကုသမှုအစီအစဉ်ကို လိုက်နာဆောင်ရွက်ပါတယ်။",
+    "cloze": "palliatives",
+    "more_examples": [
+      {
+        "de": "Auch ein palliativer Eingriff kann sinnvoll sein, zum Beispiel um einen Darmverschluss zu beheben.",
+        "en": "Even a palliative procedure can be useful, for example to relieve a bowel obstruction.",
+        "my": "ဥပမာ အူပိတ်တာကို ဖြေရှင်းပေးဖို့အတွက် ဝေဒနာသက်သာစေရေးခွဲစိတ်မှုတစ်ခုကလည်း အကျိုးရှိနိုင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "palliative Versorgung / Behandlung",
+        "note": "palliative care / treatment"
+      },
+      {
+        "phrase": "palliativ betreut werden",
+        "note": "to receive palliative care"
+      },
+      {
+        "phrase": "palliative Sedierung",
+        "note": "palliative sedation"
+      }
+    ],
+    "register": "formal",
+    "notes": "Cannot be compared (no comparative/superlative). Direct opposite of 'kurativ'.",
+    "common_mistake": "Thinking 'palliativ' means 'no surgery'; palliative surgery (e.g., bypass or stenting) is common to relieve pain or obstruction.",
+    "tier": "specialist",
+    "study_order": 7196,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2792",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "kurativ",
+    "opposite": "palliativ",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Specialty & Palliative Care",
+    "meaning_en": "curative (aimed at complete cure)",
+    "meaning_my": "အမြစ်ပြတ်ပျောက်ကင်းစေရန်ရည်ရွယ်သော",
+    "example_de": "Da der Tumor früh erkannt wurde, ist die Operation mit kurativem Ziel geplant.",
+    "example_en": "Since the tumor was detected early, the operation is planned with curative intent.",
+    "example_my": "အကျိတ်ကို စောစောစီးစီး ရှာဖွေတွေ့ရှိခဲ့တာကြောင့် အမြစ်ပြတ်ပျောက်ကင်းစေဖို့ ရည်ရွယ်ပြီး ခွဲစိတ်ဖို့ စီစဉ်ထားပါတယ်။",
+    "cloze": "kurativem",
+    "more_examples": [
+      {
+        "de": "Im Tumorboard wurde ein kurativer Behandlungsansatz beschlossen.",
+        "en": "A curative treatment approach was decided upon in the tumor board.",
+        "my": "ကင်ဆာအထူးကုဆွေးနွေးပွဲမှာ အမြစ်ပြတ်ပျောက်ကင်းစေမယ့် ကုသမှုနည်းလမ်းကို ဆုံးဖြတ်ခဲ့ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "kurativer Ansatz / kuratives Ziel",
+        "note": "curative approach / curative intent"
+      },
+      {
+        "phrase": "kurative Therapie",
+        "note": "curative therapy"
+      },
+      {
+        "phrase": "nicht mehr kurativ behandelbar",
+        "note": "no longer curatively treatable"
+      }
+    ],
+    "register": "formal",
+    "notes": "Medical counterpart to 'palliativ'. Always appears in oncological surgical plans and Tumorboard reports.",
+    "common_mistake": "Spelling with 'c' (*curativ) instead of German 'k'.",
+    "tier": "specialist",
+    "study_order": 8515,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2793",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "offen-chirurgisch",
+    "opposite": "minimalinvasiv",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "open-surgical (via a larger incision)",
+    "meaning_my": "ဗိုက်/အရေပြားဖွင့်၍ခွဲစိတ်သော",
+    "example_de": "Wegen starker Verwachsungen musste der Eingriff offen-chirurgisch fortgesetzt werden.",
+    "example_en": "Because of severe adhesions, the procedure had to be continued as an open surgery.",
+    "example_my": "အတွင်းအင်္ဂါချင်းကပ်ငြိမှု ပြင်းထန်တာကြောင့် ခွဲစိတ်မှုကို ဗိုက်ဖွင့်ခွဲစိတ်နည်းနဲ့ ဆက်လက်ပြုလုပ်ခဲ့ရပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Nach einer offen-chirurgischen Bauchoperation sind die Wundschmerzen oft stärker.",
+        "en": "After an open abdominal operation, wound pain is often stronger.",
+        "my": "ဗိုက်ဖွင့်ခွဲစိတ်မှုပြီးနောက် အနာနာကျင်မှုက မကြာခဏ ပိုပြင်းထန်တတ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein offen-chirurgischer Eingriff",
+        "note": "an open surgical procedure"
+      },
+      {
+        "phrase": "offen-chirurgisch operieren",
+        "note": "to operate via open surgery"
+      },
+      {
+        "phrase": "Umstieg auf ein offen-chirurgisches Verfahren",
+        "note": "conversion from laparoscopic to open surgery"
+      }
+    ],
+    "register": "formal",
+    "notes": "Contrast with 'minimalinvasiv' or 'laparoskopisch'. Expect a larger incision, longer healing time, and higher pain-management needs.",
+    "common_mistake": "Translating 'offen' as leaving the wound unclosed; here it means traditional open incision access rather than keyhole access.",
+    "tier": "specialist",
+    "study_order": 8516,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2794",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "notfallmäßig",
+    "opposite": "elektiv",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "emergency; on an emergency basis",
+    "meaning_my": "အရေးပေါ်ဖြစ်သော / အရေးပေါ်အနေဖြင့်",
+    "example_de": "Der Patient wurde heute Nacht notfallmäßig wegen eines Darmverschlusses operiert.",
+    "example_en": "The patient was operated on tonight as an emergency due to a bowel obstruction.",
+    "example_my": "အူပိတ်တာကြောင့် လူနာကို ဒီနေ့ည အရေးပေါ်ခွဲစိတ်ကုသပေးခဲ့ရပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Bei einer notfallmäßigen Aufnahme nehme ich zuerst die wichtigsten Vitalzeichen auf.",
+        "en": "During an emergency admission, I first record the most important vital signs.",
+        "my": "အရေးပေါ်လူနာလက်ခံရတဲ့အခါ ကျွန်မ ပထမဆုံး အရေးကြီးတဲ့ အသက်ရှင်မှုလက္ခဏာတွေကို တိုင်းတာမှတ်တမ်းတင်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "notfallmäßig operieren / aufnehmen",
+        "note": "to operate / admit on an emergency basis"
+      },
+      {
+        "phrase": "ein notfallmäßiger Eingriff",
+        "note": "an emergency procedure"
+      },
+      {
+        "phrase": "notfallmäßige Vorstellung",
+        "note": "emergency presentation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Direct opposite of 'elektiv' (planned/scheduled). Very common in surgical handovers to explain why a patient had no prior preparation.",
+    "common_mistake": "Confusing 'notfallmäßig' (emergency) with 'notwendig' (necessary—elective surgeries are also necessary!).",
+    "tier": "specialist",
+    "study_order": 7197,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2795",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "elektiv",
+    "opposite": "notfallmäßig",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "elective; scheduled/planned (non-emergency)",
+    "meaning_my": "ကြိုတင်စီစဉ်ထားသော (အရေးပေါ်မဟုတ်သော)",
+    "example_de": "Herr Hoffmann kommt morgen zur elektiven Leistenbruchoperation auf unsere Station.",
+    "example_en": "Mr. Hoffmann is coming to our ward tomorrow for his elective inguinal hernia operation.",
+    "example_my": "မစ္စတာဟော့ဖ်မန်းက ကြိုတင်စီစဉ်ထားတဲ့ ပေါင်ခြံအူကျခွဲစိတ်မှုအတွက် မနက်ဖြန် ကျွန်မတို့လူနာဆောင်ကို ရောက်လာပါမယ်။",
+    "cloze": "elektiven",
+    "more_examples": [
+      {
+        "de": "Bei einem Infekt muss eine elektive Operation manchmal verschoben werden.",
+        "en": "In the case of an infection, an elective operation sometimes has to be postponed.",
+        "my": "ပိုးဝင်ဖျားနာနေရင် ကြိုတင်စီစဉ်ထားတဲ့ခွဲစိတ်မှုကို တစ်ခါတလေ ရက်ရွှေ့ဆိုင်းရတတ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein elektiver Eingriff",
+        "note": "an elective/planned procedure"
+      },
+      {
+        "phrase": "elektive Aufnahme",
+        "note": "scheduled hospital admission"
+      },
+      {
+        "phrase": "elektiv operiert werden",
+        "note": "to undergo planned surgery"
+      }
+    ],
+    "register": "formal",
+    "notes": "Does NOT mean 'optional/cosmetic' in German hospitals—it simply means the operation date can be planned in advance (as opposed to 'notfallmäßig').",
+    "common_mistake": "Thinking 'elektiv' means 'unnecessary'; it means 'scheduled in advance' rather than an immediate emergency.",
+    "tier": "specialist",
+    "study_order": 8517,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2796",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "ambulant",
+    "opposite": "stationär",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Specialty & Palliative Care",
+    "meaning_en": "outpatient (without overnight hospital stay)",
+    "meaning_my": "ပြင်ပလူနာအဖြစ် (ဆေးရုံညမအိပ်ဘဲ)",
+    "example_de": "Kleinere Eingriffe wie eine Gelenkspiegelung werden oft ambulant durchgeführt.",
+    "example_en": "Minor procedures such as an arthroscopy are often performed on an outpatient basis.",
+    "example_my": "အဆစ်မှန်ပြောင်းကြည့်ခွဲစိတ်မှုလို အသေးစားခွဲစိတ်မှုတွေကို မကြာခဏ ပြင်ပလူနာအနေနဲ့ပဲ ပြုလုပ်ကြပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Nach der ambulanten Operation müssen Sie sich von jemandem abholen lassen.",
+        "en": "After the outpatient operation, you must have someone pick you up.",
+        "my": "ပြင်ပလူနာခွဲစိတ်မှုပြီးနောက် တစ်ယောက်ယောက်က လာကြိုပေးဖို့ လိုအပ်ပါတယ်ရှင်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ambulant operieren / behandeln",
+        "note": "to operate / treat on an outpatient basis"
+      },
+      {
+        "phrase": "ambulanter Pflegedienst",
+        "note": "home nursing care service"
+      },
+      {
+        "phrase": "ambulante Weiterbehandlung",
+        "note": "outpatient follow-up treatment"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Used both for outpatient surgery/clinic visits and home care ('ambulanter Pflegedienst'). Direct opposite: 'stationär'.",
+    "common_mistake": "Confusing 'ambulant' (outpatient) with English 'ambulance' (in German, ambulance is 'der Rettungswagen / RTW').",
+    "tier": "common",
+    "study_order": 2238,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2797",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "stationär",
+    "opposite": "ambulant",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Specialty & Palliative Care",
+    "meaning_en": "inpatient (requiring overnight hospital admission)",
+    "meaning_my": "အတွင်းလူနာအဖြစ် (ဆေးရုံတက်ရောက်၍)",
+    "example_de": "Zur weiteren Beobachtung bleibt Frau Zimmermann noch zwei Nächte stationär.",
+    "example_en": "For further observation, Ms. Zimmermann will remain an inpatient for two more nights.",
+    "example_my": "ဆက်လက်စောင့်ကြည့်ဖို့အတွက် မစ္စဇင်မာမန်းက နောက်ထပ်နှစ်ည ဆေးရုံတက်နေရပါဦးမယ်။",
+    "more_examples": [
+      {
+        "de": "Der Patient wurde gestern stationär auf der Viszeralchirurgie aufgenommen.",
+        "en": "The patient was admitted as an inpatient to visceral surgery yesterday.",
+        "my": "လူနာကို မနေ့က ဝမ်းတွင်းခွဲစိတ်ဌာနမှာ အတွင်းလူနာအဖြစ် လက်ခံထားပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stationär aufnehmen",
+        "note": "to admit as an inpatient"
+      },
+      {
+        "phrase": "stationäre Behandlung / Aufnahme",
+        "note": "inpatient treatment / admission"
+      },
+      {
+        "phrase": "teilstationär",
+        "note": "day-clinic / partial inpatient care"
+      }
+    ],
+    "register": "neutral",
+    "notes": "One of the most frequent words in German hospitals. Contrast with 'ambulant' (outpatient) and 'teilstationär' (day clinic).",
+    "common_mistake": "Forgetting the umlaut 'ä' (*stationar) or confusing it with English 'stationary' (not moving).",
+    "tier": "common",
+    "study_order": 2240,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2798",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "gutartig",
+    "opposite": "maligne",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "benign (non-cancerous)",
+    "meaning_my": "ကင်ဆာမဟုတ်သော / အန္တရာယ်မရှိသော (အကျိတ်)",
+    "example_de": "Die gute Nachricht ist, dass der entfernte Knoten vollständig gutartig war.",
+    "example_en": "The good news is that the removed nodule was completely benign.",
+    "example_my": "သတင်းကောင်းကတော့ ဖယ်ရှားလိုက်တဲ့အကျိတ်က လုံးဝကင်ဆာမဟုတ်တဲ့ အကျိတ်ကောင်းဖြစ်နေတာပါရှင်။",
+    "more_examples": [
+      {
+        "de": "Auch ein gutartiger Tumor muss manchmal operiert werden, wenn er auf Nerven drückt.",
+        "en": "Even a benign tumor sometimes has to be operated on if it presses on nerves.",
+        "my": "ကင်ဆာမဟုတ်တဲ့အကျိတ်ဖြစ်နေရင်တောင် အာရုံကြောတွေကို ဖိနေရင် တစ်ခါတလေ ခွဲစိတ်ဖယ်ရှားရပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein gutartiger Befund / Tumor",
+        "note": "a benign finding / tumor"
+      },
+      {
+        "phrase": "gutartige Veränderung",
+        "note": "benign lesion/change"
+      },
+      {
+        "phrase": "gutartig verlaufen",
+        "note": "to take a benign course"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Medical Latin synonym: 'benigne'. Always use 'gutartig' when speaking with patients so they understand immediately.",
+    "common_mistake": "Using 'gut' alone (*ein guter Tumor); the medical adjective is always 'gutartig'.",
+    "tier": "core",
+    "study_order": 770,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2799",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "adj",
+    "de": "maligne",
+    "opposite": "gutartig",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Clinical Findings",
+    "meaning_en": "malignant (cancerous)",
+    "meaning_my": "ကင်ဆာဖြစ်သော / ပျံ့နှံ့နိုင်သော (အကျိတ်)",
+    "example_de": "Im Laborbefund bestätigte sich leider ein maligner Tumor im Dickdarm.",
+    "example_en": "The lab report unfortunately confirmed a malignant tumor in the colon.",
+    "example_my": "ဓာတ်ခွဲခန်းအဖြေမှာ အူမကြီးထဲ ကင်ဆာအကျိတ်ဖြစ်နေတာကို ဝမ်းနည်းစွာနဲ့ အတည်ပြုတွေ့ရှိခဲ့ပါတယ်။",
+    "cloze": "maligner",
+    "more_examples": [
+      {
+        "de": "Bei malignen Erkrankungen besprechen wir jeden Fall im interdisziplinären Tumorboard.",
+        "en": "For malignant diseases, we discuss every case in the multidisciplinary tumor board.",
+        "my": "ကင်ဆာရောဂါတွေမှာ ကျွန်မတို့ လူနာတစ်ဦးချင်းစီရဲ့အခြေအနေကို ကင်ဆာအထူးကုဆွေးနွေးပွဲမှာ ဆွေးနွေးကြပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein maligner Prozess / Tumor",
+        "note": "a malignant process / tumor"
+      },
+      {
+        "phrase": "maligne Entartung",
+        "note": "malignant transformation"
+      },
+      {
+        "phrase": "Verdacht auf ein malignes Geschehen",
+        "note": "suspected malignancy"
+      }
+    ],
+    "register": "formal",
+    "notes": "Medical Latin term corresponding to 'bösartig' (opposite: 'benigne' / 'gutartig'). Note that the base form ends in '-e' ('maligne'), which drops before declension endings ('ein maligner Tumor').",
+    "common_mistake": "Writing *maligneer instead of 'maligner' when declining it before a noun.",
+    "tier": "specialist",
+    "study_order": 8518,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2800",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "phrase",
+    "de": "ein Konsil anfordern",
+    "function": "Requesting an interdepartmental specialist consultation",
+    "alternatives": [
+      "ein Konsil anmelden",
+      "einen Konsiliararzt hinzuziehen",
+      "konsiliarisch mitbeurteilen lassen"
+    ],
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Specialty & Palliative Care",
+    "meaning_en": "to request a specialist consultation (from another hospital department)",
+    "meaning_my": "အခြားအထူးကုဌာနမှ အကြံဉာဏ်နှင့်စစ်ဆေးမှု တောင်းခံသည်",
+    "example_de": "Wegen der unklaren Hautveränderung sollten wir heute ein Konsil in der Dermatologie anfordern.",
+    "example_en": "Because of the unclear skin change, we should request a dermatology consultation today.",
+    "example_my": "အကြောင်းရင်းမသိရတဲ့ အရေပြားပြောင်းလဲမှုကြောင့် ဒီနေ့ အရေပြားအထူးကုဌာနကနေ စစ်ဆေးအကြံပေးမှု တောင်းခံသင့်ပါတယ်။",
+    "cloze": "ein Konsil in der Dermatologie anfordern",
+    "more_examples": [
+      {
+        "de": "Ich frage den Stationsarzt, ob wir für Frau Berger ein kardiologisches Konsil anfordern sollen.",
+        "en": "I will ask the ward doctor whether we should request a cardiology consultation for Ms. Berger.",
+        "my": "မစ္စဘာဂါအတွက် နှလုံးအထူးကုဌာနရဲ့ စစ်ဆေးအကြံပေးမှု တောင်းခံသင့်မသင့် ကျွန်မ လူနာဆောင်ဆရာဝန်ကို မေးကြည့်ပါမယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "ein dringendes Konsil anfordern",
+        "note": "to request an urgent consultation"
+      },
+      {
+        "phrase": "im System ein Konsil anfordern",
+        "note": "to order a consult in the hospital IT system (KIS)"
+      }
+    ],
+    "register": "formal",
+    "notes": "Used daily in German hospitals. Physicians formally place the order in the KIS (hospital information system), and nurses often remind them or track when the specialist arrives.",
+    "common_mistake": "Saying *ein Konsil machen (that refers to the specialist performing the exam); requesting it is 'ein Konsil anfordern' or 'anmelden'.",
+    "tier": "specialist",
+    "study_order": 5841,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2801",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "phrase",
+    "de": "die Nachsorge planen",
+    "function": "Coordinating post-discharge follow-up care",
+    "alternatives": [
+      "die Nachsorge organisieren",
+      "die Weiterbehandlung koordinieren",
+      "Nachsorgetermine vereinbaren"
+    ],
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Specialty & Palliative Care",
+    "meaning_en": "to plan follow-up care / aftercare",
+    "meaning_my": "ဆေးရုံဆင်းပြီးနောက်ပိုင်း ပြန်လည်စစ်ဆေးစောင့်ရှောက်မှုကို စီစဉ်သည်",
+    "example_de": "Gemeinsam mit dem Entlassmanagement und der Familie müssen wir die Nachsorge frühzeitig planen.",
+    "example_en": "Together with discharge management and the family, we need to plan follow-up care early.",
+    "example_my": "ဆေးရုံဆင်းစီမံခန့်ခွဲရေးအဖွဲ့နဲ့ မိသားစုတို့ပူးပေါင်းပြီး ဆေးရုံဆင်းပြီးနောက်ပိုင်း စောင့်ရှောက်မှုကို ကျွန်မတို့ စောစောစီးစီး စီစဉ်ရပါမယ်။",
+    "cloze": "die Nachsorge frühzeitig planen",
+    "more_examples": [
+      {
+        "de": "Nach der Stomaanlage planen wir die Nachsorge eng mit einem Homecare-Unternehmen.",
+        "en": "After the ostomy surgery, we plan the aftercare closely with a homecare provider.",
+        "my": "ဝမ်းလမ်းကြောင်းလွှဲအပေါက်ဖောက်ပြီးနောက် ဆေးရုံဆင်းစောင့်ရှောက်မှုကို အိမ်တိုင်ရာရောက်ကျန်းမာရေးဝန်ဆောင်မှုကုမ္ပဏီနဲ့ ကျွန်မတို့ အနီးကပ်စီစဉ်ပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "die ambulante Nachsorge planen",
+        "note": "to plan outpatient aftercare"
+      },
+      {
+        "phrase": "die onkologische Nachsorge planen",
+        "note": "to plan oncological follow-up"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In Germany, 'Entlassmanagement' (discharge management) is legally required in hospitals, and nurses play a central role in flagging aftercare needs early.",
+    "common_mistake": "Confusing 'Nachsorge' (post-treatment follow-up) with 'Vorsorge' (preventive checkup).",
+    "tier": "specialist",
+    "study_order": 5844,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2802",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  },
+  {
+    "type": "phrase",
+    "de": "minimalinvasiv operieren",
+    "function": "Describing the surgical approach to colleagues or patients",
+    "alternatives": [
+      "laparoskopisch operieren",
+      "in Schlüssellochtechnik operieren",
+      "minimalinvasiv vorgehen"
+    ],
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Surgical Procedures",
+    "meaning_en": "to operate minimally invasively (using keyhole surgery)",
+    "meaning_my": "အပေါက်ငယ်ဖောက်မှန်ပြောင်းနည်းဖြင့် ခွဲစိတ်သည်",
+    "example_de": "Wenn keine Komplikationen auftreten, können die Ärzte den Leistenbruch minimalinvasiv operieren.",
+    "example_en": "If no complications occur, the doctors can operate on the inguinal hernia minimally invasively.",
+    "example_my": "နောက်ဆက်တွဲပြဿနာမရှိဘူးဆိုရင် ဆရာဝန်တွေက ပေါင်ခြံအူကျတာကို အပေါက်ငယ်ဖောက်မှန်ပြောင်းနည်းနဲ့ ခွဲစိတ်ပေးနိုင်ပါတယ်။",
+    "more_examples": [
+      {
+        "de": "Die Patientin fragt mich, ob man ihre Gallenblase minimalinvasiv operieren kann.",
+        "en": "The patient asks me whether her gallbladder can be operated on minimally invasively.",
+        "my": "လူနာအမျိုးသမီးက သူမရဲ့သည်းခြေအိတ်ကို အပေါက်ငယ်ဖောက်မှန်ပြောင်းနည်းနဲ့ ခွဲစိတ်လို့ရမရ ကျွန်မကို မေးပါတယ်။"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "einen Tumor minimalinvasiv operieren",
+        "note": "to operate on a tumor minimally invasively"
+      },
+      {
+        "phrase": "minimalinvasiv statt offen operieren",
+        "note": "to operate minimally invasively instead of open"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very useful phrase when answering patient questions before surgery or reading surgical consent forms ('Aufklärungsbogen').",
+    "common_mistake": "Saying *minimalinvasiv machen; always pair with 'operieren', 'vorgehen', or 'durchführen'.",
+    "tier": "specialist",
+    "study_order": 5846,
+    "reviewed": false,
+    "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
+    "id": "md-2803",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en"
+  }
 ]
