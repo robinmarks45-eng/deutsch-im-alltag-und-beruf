@@ -39,7 +39,9 @@
     "reflexive": true,
     "valency": "mit + Dat",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-022",
@@ -81,7 +83,10 @@
     "reflexive": false,
     "valency": "etwas (Akk) von jemandem (Dat)",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 1381,
+    "study_order": 1381
   },
   {
     "id": "wk-023",
@@ -123,7 +128,10 @@
     "reflexive": false,
     "valency": "etwas (Akk) mit jemandem (Dat)",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 3714,
+    "study_order": 3714
   },
   {
     "id": "wk-024",
@@ -162,7 +170,10 @@
     "common_mistake": "",
     "check": "",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 7538,
+    "study_order": 5000
   },
   {
     "id": "wk-025",
@@ -200,7 +211,9 @@
     "notes": "Related: Spätdienst (late), Nachtdienst (night), Wochenenddienst, Bereitschaftsdienst (on-call duty). Colloquially 'Frühschicht' is also heard.",
     "common_mistake": "'Frühdienst haben' (not 'machen') for being scheduled.",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-026",
@@ -238,7 +251,9 @@
     "notes": "'Urlaub' = paid holiday from work, not 'holiday' as a public day (that is 'Feiertag').",
     "common_mistake": "'Urlaub nehmen', not 'Urlaub machen' for requesting leave at work ('Urlaub machen' = to go on holiday).",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-027",
@@ -280,7 +295,10 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 13035,
+    "study_order": 5000
   },
   {
     "id": "wk-028",
@@ -331,7 +349,9 @@
       }
     ],
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-029",
@@ -382,7 +402,9 @@
       }
     ],
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-030",
@@ -432,7 +454,9 @@
       }
     ],
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-031",
@@ -482,7 +506,9 @@
       }
     ],
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-032",
@@ -520,7 +546,10 @@
     "notes": "'wohl' softens the statement and avoids blaming anyone. A neutral way to start a clarification.",
     "common_mistake": "Spelling: Miss|ver|ständ|nis with double s.",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 4127,
+    "study_order": 4127
   },
   {
     "id": "wk-033",
@@ -555,7 +584,9 @@
     "common_mistake": "",
     "check": "Verify that your hospital uses these titles exactly (structures differ).",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-034",
@@ -593,6 +624,9 @@
     "reflexive": false,
     "valency": "jemanden (Akk)",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker."
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "tier": "common",
+    "freq_rank": 4546,
+    "study_order": 4546
   }
 ]

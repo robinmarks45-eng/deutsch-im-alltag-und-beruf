@@ -27,10 +27,13 @@ const CORE_ASSETS = [
   './data/manifest.json',
   './data/vocab/everyday.json',
   './data/vocab/everyday-2.json',
+  './data/vocab/everyday-3.json',
   './data/vocab/work.json',
   './data/vocab/work-2.json',
+  './data/vocab/work-3.json',
   './data/vocab/medical.json',
   './data/vocab/medical-2.json',
+  './data/vocab/medical-3.json',
   './data/dialogues.json',
   './data/speaking.json',
   './data/roleplays.json'

@@ -31,7 +31,10 @@
     "auxiliary": "sein",
     "separable": true,
     "reflexive": false,
-    "valency": "für jemanden (Akk) einspringen"
+    "valency": "für jemanden (Akk) einspringen",
+    "tier": "common",
+    "freq_rank": 13412,
+    "study_order": 5000
   },
   {
     "id": "wk-002",
@@ -76,7 +79,9 @@
         "de": "Lass mich kurz im Dienstplan schauen — ja, das müsste passen.",
         "en": "Let me check the roster quickly — yes, that should work."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-003",
@@ -106,7 +111,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Dienstpläne"
+    "plural": "Dienstpläne",
+    "tier": "common",
+    "freq_rank": 24569,
+    "study_order": 5000
   },
   {
     "id": "wk-004",
@@ -151,7 +159,9 @@
         "de": "Wenn die Besetzung am Donnerstag stabil bleibt, plane ich dich gerne frei ein.",
         "en": "If staffing remains stable on Thursday, I'll gladly schedule you off."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-005",
@@ -189,7 +199,9 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": true,
-    "valency": "sich bei jemandem (Dat) krankmelden"
+    "valency": "sich bei jemandem (Dat) krankmelden",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-006",
@@ -227,7 +239,10 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) mit jemandem (Dat) besprechen"
+    "valency": "etwas (Akk) mit jemandem (Dat) besprechen",
+    "tier": "common",
+    "freq_rank": 1905,
+    "study_order": 1905
   },
   {
     "id": "wk-007",
@@ -272,7 +287,9 @@
         "de": "Guter Punkt — dann gehen wir nach der Medikamentenrunde zu zweit rein.",
         "en": "Good point — then let's go in together after the medication round."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-008",
@@ -317,7 +334,9 @@
         "de": "Klar, ich mache nur schnell die Doku fertig und komme dann rüber.",
         "en": "Sure, I'll just finish the documentation quickly and come right over."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-009",
@@ -362,7 +381,9 @@
         "de": "Gut, dass Sie fragen — nein, erst morgen nach der Kontrolle der Fördermenge.",
         "en": "Good that you ask — no, only tomorrow after checking the drainage output."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-010",
@@ -396,7 +417,10 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas (Akk) klarstellen"
+    "valency": "etwas (Akk) klarstellen",
+    "tier": "common",
+    "freq_rank": 6473,
+    "study_order": 5000
   },
   {
     "id": "wk-011",
@@ -430,7 +454,10 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "jemanden/etwas (Akk) entlasten"
+    "valency": "jemanden/etwas (Akk) entlasten",
+    "tier": "common",
+    "freq_rank": 14921,
+    "study_order": 5000
   },
   {
     "id": "wk-012",
@@ -461,7 +488,10 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "stärker überlastet",
     "superlative": "am stärksten überlastet",
-    "opposite": "ausgeglichen / entlastet"
+    "opposite": "ausgeglichen / entlastet",
+    "tier": "common",
+    "freq_rank": 15522,
+    "study_order": 5000
   },
   {
     "id": "wk-013",
@@ -495,7 +525,9 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) priorisieren"
+    "valency": "etwas (Akk) priorisieren",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-014",
@@ -533,7 +565,10 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas (Akk) ansprechen / jemanden (Akk) auf etwas (Akk) ansprechen"
+    "valency": "etwas (Akk) ansprechen / jemanden (Akk) auf etwas (Akk) ansprechen",
+    "tier": "common",
+    "freq_rank": 8531,
+    "study_order": 5000
   },
   {
     "id": "wk-015",
@@ -567,7 +602,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Rückmeldungen"
+    "plural": "Rückmeldungen",
+    "tier": "common",
+    "freq_rank": 36765,
+    "study_order": 5000
   },
   {
     "id": "wk-016",
@@ -601,7 +639,9 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": true,
-    "valency": "sich mit jemandem (Dat) auf etwas (Akk) einigen"
+    "valency": "sich mit jemandem (Dat) auf etwas (Akk) einigen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "wk-017",
@@ -635,7 +675,10 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "jemandem (Dat) etwas (Akk) vorschlagen"
+    "valency": "jemandem (Dat) etwas (Akk) vorschlagen",
+    "tier": "common",
+    "freq_rank": 5078,
+    "study_order": 5000
   },
   {
     "id": "wk-018",
@@ -669,7 +712,10 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas (Akk) an jemanden (Akk) weiterleiten"
+    "valency": "etwas (Akk) an jemanden (Akk) weiterleiten",
+    "tier": "common",
+    "freq_rank": 19453,
+    "study_order": 5000
   },
   {
     "id": "wk-019",
@@ -700,7 +746,10 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "—",
     "superlative": "—",
-    "opposite": "unzuständig"
+    "opposite": "unzuständig",
+    "tier": "common",
+    "freq_rank": 4704,
+    "study_order": 4704
   },
   {
     "id": "wk-020",
@@ -745,6 +794,8 @@
         "de": "Ich sehe das etwas anders — gerade bei Zimmer 7 gab es eine Veränderung, die wir direkt besprechen sollten.",
         "en": "I see that somewhat differently — especially in Room 7 there was a change we should discuss right away."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   }
 ]

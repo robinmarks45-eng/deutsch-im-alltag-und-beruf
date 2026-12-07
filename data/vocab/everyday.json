@@ -35,7 +35,10 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) mit jemandem (Dat) vereinbaren"
+    "valency": "etwas (Akk) mit jemandem (Dat) vereinbaren",
+    "tier": "common",
+    "freq_rank": 12042,
+    "study_order": 12042
   },
   {
     "id": "ev-002",
@@ -69,7 +72,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Bescheinigungen"
+    "plural": "Bescheinigungen",
+    "tier": "common",
+    "freq_rank": 39731,
+    "study_order": 39731
   },
   {
     "id": "ev-003",
@@ -100,7 +106,9 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "— (usually ungraded)",
     "superlative": "—",
-    "opposite": "verspätet / fristlos (different legal meaning)"
+    "opposite": "verspätet / fristlos (different legal meaning)",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-004",
@@ -134,7 +142,9 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Nebenkostenabrechnungen"
+    "plural": "Nebenkostenabrechnungen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-005",
@@ -179,7 +189,9 @@
         "de": "Danke für die Info. Ich beauftrage direkt einen Klempner.",
         "en": "Thanks for the info. I will call a plumber right away."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-006",
@@ -209,7 +221,9 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Kündigungsfristen"
+    "plural": "Kündigungsfristen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-007",
@@ -247,7 +261,10 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) bei jemandem (Dat) beantragen"
+    "valency": "etwas (Akk) bei jemandem (Dat) beantragen",
+    "tier": "common",
+    "freq_rank": 11389,
+    "study_order": 11389
   },
   {
     "id": "ev-008",
@@ -277,7 +294,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Überweisungen"
+    "plural": "Überweisungen",
+    "tier": "common",
+    "freq_rank": 17737,
+    "study_order": 17737
   },
   {
     "id": "ev-009",
@@ -307,7 +327,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Beiträge"
+    "plural": "Beiträge",
+    "tier": "common",
+    "freq_rank": 6993,
+    "study_order": 6993
   },
   {
     "id": "ev-010",
@@ -341,7 +364,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Anschlüsse"
+    "plural": "Anschlüsse",
+    "tier": "common",
+    "freq_rank": 9133,
+    "study_order": 9133
   },
   {
     "id": "ev-011",
@@ -379,7 +405,10 @@
     "auxiliary": "sein",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas/jemand fällt aus"
+    "valency": "etwas/jemand fällt aus",
+    "tier": "common",
+    "freq_rank": 11118,
+    "study_order": 11118
   },
   {
     "id": "ev-012",
@@ -413,7 +442,10 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas (Akk) nachvollziehen"
+    "valency": "etwas (Akk) nachvollziehen",
+    "tier": "common",
+    "freq_rank": 13076,
+    "study_order": 13076
   },
   {
     "id": "ev-013",
@@ -443,7 +475,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Eindrücke"
+    "plural": "Eindrücke",
+    "tier": "common",
+    "freq_rank": 2404,
+    "study_order": 2404
   },
   {
     "id": "ev-014",
@@ -488,7 +523,9 @@
         "de": "Ja, auf jeden Fall — vor allem, weil der Arbeitgeber die Kosten übernimmt.",
         "en": "Yes, definitely — especially since the employer covers the costs."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-015",
@@ -522,7 +559,10 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "etwas (Akk) gegen etwas (Akk) umtauschen"
+    "valency": "etwas (Akk) gegen etwas (Akk) umtauschen",
+    "tier": "common",
+    "freq_rank": 22595,
+    "study_order": 22595
   },
   {
     "id": "ev-016",
@@ -560,7 +600,9 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": true,
-    "valency": "sich bei jemandem (Dat) über etwas (Akk) beschweren"
+    "valency": "sich bei jemandem (Dat) über etwas (Akk) beschweren",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-017",
@@ -605,7 +647,9 @@
         "de": "Nächste Woche leider gar nicht, aber übernächste Woche könnten wir darüber sprechen.",
         "en": "Next week unfortunately not at all, but the week after we could talk about it."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-018",
@@ -650,7 +694,9 @@
         "de": "Noch nicht genau, aber wir halten Sie auf dem Laufenden, sobald er im Aufwachraum ist.",
         "en": "Not exactly yet, but we will keep you updated as soon as he is in the recovery room."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "ev-019",
@@ -681,7 +727,10 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "zuverlässiger",
     "superlative": "am zuverlässigsten",
-    "opposite": "unzuverlässig"
+    "opposite": "unzuverlässig",
+    "tier": "common",
+    "freq_rank": 9656,
+    "study_order": 9656
   },
   {
     "id": "ev-020",
@@ -726,6 +775,8 @@
         "de": "Es kommt darauf an, ob ich meinen Frühdienst noch getauscht bekomme.",
         "en": "It depends on whether I manage to swap my early shift."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   }
 ]

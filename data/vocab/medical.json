@@ -31,7 +31,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Übergaben"
+    "plural": "Übergaben",
+    "tier": "common",
+    "freq_rank": 9251,
+    "study_order": 5000
   },
   {
     "id": "md-002",
@@ -76,7 +79,9 @@
         "de": "Ich halte kurz Rücksprache mit der Ärztin und gebe Ihnen dann direkt Bescheid.",
         "en": "I will check briefly with the doctor and let you know right away."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-003",
@@ -110,7 +115,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Anordnungen"
+    "plural": "Anordnungen",
+    "tier": "common",
+    "freq_rank": 9342,
+    "study_order": 5000
   },
   {
     "id": "md-004",
@@ -141,7 +149,10 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "—",
     "superlative": "—",
-    "opposite": "nicht nüchtern"
+    "opposite": "nicht nüchtern",
+    "tier": "common",
+    "freq_rank": 5559,
+    "study_order": 5000
   },
   {
     "id": "md-005",
@@ -186,7 +197,9 @@
         "de": "Die Vitalzeichen sind aktuell stabil; wir überwachen ihn weiterhin engmaschig.",
         "en": "His vital signs are currently stable; we are continuing to monitor him closely."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-006",
@@ -217,7 +230,10 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "comparative": "auffälliger",
     "superlative": "am auffälligsten",
-    "opposite": "unauffällig"
+    "opposite": "unauffällig",
+    "tier": "common",
+    "freq_rank": 11454,
+    "study_order": 5000
   },
   {
     "id": "md-007",
@@ -251,7 +267,10 @@
     "auxiliary": "haben",
     "separable": true,
     "reflexive": false,
-    "valency": "in etwas (Akk) ausstrahlen"
+    "valency": "in etwas (Akk) ausstrahlen",
+    "tier": "common",
+    "freq_rank": 38259,
+    "study_order": 5000
   },
   {
     "id": "md-008",
@@ -285,7 +304,10 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) lindern"
+    "valency": "etwas (Akk) lindern",
+    "tier": "common",
+    "freq_rank": 12267,
+    "study_order": 5000
   },
   {
     "id": "md-009",
@@ -319,7 +341,9 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Verbandswechsel"
+    "plural": "Verbandswechsel",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-010",
@@ -350,7 +374,9 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
     "plural": "Wundheilungsstörungen",
-    "check": "Verify preferred Burmese clinical phrasing for 'Wundheilungsstörung' with learner; German surgical term is standard."
+    "check": "Verify preferred Burmese clinical phrasing for 'Wundheilungsstörung' with learner; German surgical term is standard.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-011",
@@ -385,7 +411,9 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
     "plural": "Fördermengen",
-    "check": "Verify Burmese phrasing for 'Fördermenge' and 'Redon-Drainage' with surgical nursing usage; German term is standard on surgical wards."
+    "check": "Verify Burmese phrasing for 'Fördermenge' and 'Redon-Drainage' with surgical nursing usage; German term is standard on surgical wards.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-012",
@@ -423,7 +451,10 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "jemanden (Akk) an die Bettkante / in den Stand mobilisieren"
+    "valency": "jemanden (Akk) an die Bettkante / in den Stand mobilisieren",
+    "tier": "common",
+    "freq_rank": 25832,
+    "study_order": 5000
   },
   {
     "id": "md-013",
@@ -458,7 +489,9 @@
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
     "plural": "Flüssigkeitsbilanzen",
-    "check": "Verify natural Burmese hospital phrasing for 'Flüssigkeitsbilanz'; German clinical term is standard."
+    "check": "Verify natural Burmese hospital phrasing for 'Flüssigkeitsbilanz'; German clinical term is standard.",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-014",
@@ -492,7 +525,9 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Ausscheidungen"
+    "plural": "Ausscheidungen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-015",
@@ -526,7 +561,9 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Händedesinfektionen"
+    "plural": "Händedesinfektionen",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-016",
@@ -575,7 +612,9 @@
         "de": "Danke für den schnellen Anruf, ich komme sofort auf Station.",
         "en": "Thanks for the quick call, I am coming to the ward immediately."
       }
-    ]
+    ],
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-017",
@@ -609,7 +648,10 @@
     "auxiliary": "haben",
     "separable": false,
     "reflexive": false,
-    "valency": "etwas (Akk) dokumentieren"
+    "valency": "etwas (Akk) dokumentieren",
+    "tier": "common",
+    "freq_rank": 22666,
+    "study_order": 5000
   },
   {
     "id": "md-018",
@@ -643,7 +685,10 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "die",
-    "plural": "Aufnahmen"
+    "plural": "Aufnahmen",
+    "tier": "common",
+    "freq_rank": 3422,
+    "study_order": 3422
   },
   {
     "id": "md-019",
@@ -673,7 +718,9 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der",
-    "plural": "Entlassungsbriefe"
+    "plural": "Entlassungsbriefe",
+    "tier": "common",
+    "study_order": 5000
   },
   {
     "id": "md-020",
@@ -707,6 +754,9 @@
     "reviewed": false,
     "source_note": "AI-drafted (Gemini, then edited by Claude). Not yet checked against a dictionary or by a native speaker.",
     "article": "der/die",
-    "plural": "Angehörigen"
+    "plural": "Angehörigen",
+    "tier": "common",
+    "freq_rank": 14403,
+    "study_order": 5000
   }
 ]

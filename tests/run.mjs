@@ -63,6 +63,26 @@ t('cloze works for every entry', () => vocab.forEach((v) => {
   ok(c && c.prompt && c.prompt.includes('___') && c.answer, v.id + ' no cloze');
 }));
 
+t('vocab: ids unique across all files and new fields well-formed', () => {
+  const seen = new Set();
+  vocab.forEach((v) => {
+    ok(!seen.has(v.id), v.id + ' duplicate id'); seen.add(v.id);
+    if (v.tier !== undefined) ok(['core', 'common', 'specialist'].includes(v.tier), v.id + ' tier');
+    if (v.study_order !== undefined) ok(Number.isFinite(v.study_order), v.id + ' study_order');
+    if (v.freq_rank !== undefined) ok(Number.isInteger(v.freq_rank) && v.freq_rank > 0, v.id + ' freq_rank');
+    (v.more_examples || []).forEach((x) => ok(x.de && x.en && x.my, v.id + ' more_examples shape'));
+    ok((v.collocations || []).length >= 1, v.id + ' collocations');
+  });
+});
+t('vocab: no duplicate headwords (same type, case-insensitive)', () => {
+  const seen = new Map();
+  vocab.forEach((v) => {
+    const k = v.type + ':' + v.de.toLowerCase();
+    ok(!seen.has(k), v.id + ' duplicates ' + seen.get(k) + ' (' + v.de + ')');
+    seen.set(k, v.id);
+  });
+});
+
 const dlg = J(manifest.dialogues_files[0]);
 t('dialogues: key phrases appear in lines', () => dlg.forEach((d) => {
   const body = d.lines.map((l) => norm(l.de)).join(' | ');
