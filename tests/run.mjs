@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
+import { resolveBatches, ensureToday, studiedBatches } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -150,12 +151,48 @@ t('roleplays: no dead links, every path ends, all reachable', () => rps.forEach(
   eq([...seen].sort(), Object.keys(r.nodes).sort(), r.id + ' unreachable nodes');
 }));
 
+// ---- Daily 30 ----
+const dailyData = J(manifest.daily_file);
+t('daily.json: batches are lists of existing, unique ids (30 each unless batch_size says otherwise)', () => {
+  const size = dailyData.batch_size || 30;
+  const seenIds = new Set();
+  (dailyData.batches || []).forEach((b, i) => {
+    const list = Array.isArray(b) ? b : b.ids;
+    eq(list.length, size, 'batch ' + (i + 1) + ' size');
+    list.forEach((id) => { ok(ids.has(id), 'batch ' + (i + 1) + ' unknown id ' + id); ok(!seenIds.has(id), 'id used twice in daily batches: ' + id); seenIds.add(id); });
+  });
+});
+const fakeVocab = Array.from({ length: 6 }, (_, i) => ({ id: 'w' + i, de: 'x' + i }));
+const fakeDaily = { batches: [{ ids: ['w0', 'w1'] }, { ids: ['w2', 'w3', 'missing'] }, ['w4', 'w5']] };
+t('daily: resolveBatches skips unknown ids and accepts both batch shapes', () => {
+  const b = resolveBatches(fakeDaily, fakeVocab);
+  eq(b.map((x) => x.words.map((w) => w.id)), [['w0', 'w1'], ['w2', 'w3'], ['w4', 'w5']]);
+});
+t('daily: no batches -> empty state, nothing assigned', () => {
+  const p = {}; eq(ensureToday(p, 0, '2026-12-08').state, 'empty'); eq(p.daily.days, {});
+});
+t('daily: a new batch only on a new day; same day keeps its batch; skipped days do not use batches', () => {
+  const p = {};
+  eq(ensureToday(p, 3, '2026-12-08'), { state: 'new', index: 0 });
+  eq(ensureToday(p, 3, '2026-12-08'), { state: 'ok', index: 0 });
+  eq(ensureToday(p, 3, '2026-12-12'), { state: 'new', index: 1 });   // days in between were skipped
+  eq(studiedBatches(p, '2026-12-12'), [{ date: '2026-12-08', index: 0 }]);
+  eq(ensureToday(p, 3, '2026-12-13'), { state: 'new', index: 2 });
+  eq(ensureToday(p, 3, '2026-12-14'), { state: 'finished', index: null });
+  eq(studiedBatches(p, '2026-12-14').map((s) => s.index), [0, 1, 2]);
+});
+t('daily: appending batches later continues after the last one used', () => {
+  const p = {}; ensureToday(p, 1, '2026-12-08');
+  eq(ensureToday(p, 1, '2026-12-09').state, 'finished');
+  eq(ensureToday(p, 2, '2026-12-09'), { state: 'new', index: 1 });
+});
+
 // ---- service worker precache list matches real files ----
 const sw = readFileSync(path.join(root, 'sw.js'), 'utf8');
 const listed = [...sw.matchAll(/'\.\/([^']*)'/g)].map((m) => m[1]).filter((p) => p && p !== '');
 t('sw precache files exist', () => listed.forEach((p) => ok(existsSync(path.join(root, p)), 'missing ' + p)));
 t('every js/data file is precached', () => {
-  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2)];
+  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2)];
   need.forEach((p) => ok(listed.includes(p), 'not precached: ' + p));
 });
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "vocab_files": [
     "./data/vocab/everyday.json",
     "./data/vocab/everyday-2.json",
@@ -38,5 +38,6 @@
     "./data/dialogues.json"
   ],
   "speaking_file": "./data/speaking.json",
-  "roleplays_file": "./data/roleplays.json"
+  "roleplays_file": "./data/roleplays.json",
+  "daily_file": "./data/daily.json"
 }

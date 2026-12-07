@@ -2,16 +2,19 @@ import { loadProgress, saveProgress, esc, lastSaveFailed } from './store.js';
 import { renderDashboard } from './ui-dashboard.js';
 import { renderVocab, buildVocabDetailModal, buildAddCustomModal } from './ui-vocab.js';
 import { renderTrain, setTrainParams, leaveTrain, enterTrain } from './ui-train.js';
-import { renderDialogues } from './ui-dialogues.js';
-import { renderSpeaking, cleanupSpeaking } from './ui-speaking.js';
-import { renderRoleplay } from './ui-roleplay.js';
+import { renderDaily, cleanupDaily } from './ui-daily.js';
+import { renderPractice, cleanupPractice, PRACTICE_TABS } from './ui-practice.js';
 import { renderSettings } from './ui-settings.js';
 
-const VIEWS = ['dashboard', 'vocab', 'train', 'dialogues', 'speaking', 'roleplay', 'settings'];
+// 'vocab' is the All Words page, 'daily' the Daily 30 page, 'practice' groups Dialogues, Speaking
+// and Roleplay. The old routes #/dialogues, #/speaking and #/roleplay still work: they open that tab.
+const VIEWS = ['dashboard', 'vocab', 'daily', 'train', 'practice', 'settings'];
 
 const state = {
   view: 'dashboard',
+  practiceTab: 'dialogues',
   baseVocab: [],
+  daily: { batch_size: 30, batches: [] },
   dialogues: [],
   speaking: { discourse: [], repair: [], prompts: [] },
   roleplays: [],
@@ -53,7 +56,7 @@ function toast(msg) {
 let lastFocus = null;
 function openModal(node) {
   const root = document.getElementById('modal-root');
-  lastFocus = document.activeElement;
+  if (root.classList.contains('hidden')) lastFocus = document.activeElement; // keep the original opener while stepping Back/Next
   root.innerHTML = '';
   root.appendChild(node);
   root.classList.remove('hidden');
@@ -102,6 +105,7 @@ function confirmDialog(title, body, okLabel = 'OK', danger = false) {
 function makeCtx() {
   return {
     allVocab: getAllVocab(),
+    daily: state.daily,
     dialogues: state.dialogues,
     speaking: state.speaking,
     roleplays: state.roleplays,
@@ -114,9 +118,10 @@ function makeCtx() {
     openModal,
     dialog,
     confirmDialog,
-    openVocabDetail: (id) => {
+    // navIds: the list the word was opened from, so the detail view can step Back / Next through it.
+    openVocabDetail: (id, navIds = null) => {
       const item = getAllVocab().find(v => v.id === id);
-      if (item) openModal(buildVocabDetailModal(item, makeCtx()));
+      if (item) openModal(buildVocabDetailModal(item, { ...makeCtx(), navIds }));
     },
     openAddCustomModal: () => openModal(buildAddCustomModal(makeCtx()))
   };
@@ -125,11 +130,13 @@ function makeCtx() {
 // ---- routing: #/view, so the Android back button and reload work ---------------------------
 function viewFromHash() {
   const m = /^#\/([a-z]+)/.exec(location.hash || '');
-  return m && VIEWS.includes(m[1]) ? m[1] : 'dashboard';
+  if (!m) return { view: 'dashboard' };
+  if (PRACTICE_TABS.includes(m[1])) return { view: 'practice', tab: m[1] };
+  return { view: VIEWS.includes(m[1]) ? m[1] : 'dashboard' };
 }
 
 function navigate(view, params = null) {
-  if (!VIEWS.includes(view)) view = 'dashboard';
+  if (!VIEWS.includes(view) && !PRACTICE_TABS.includes(view)) view = 'dashboard';
   pendingParams = params;
   const target = `#/${view}`;
   if (location.hash === target) route();
@@ -137,12 +144,15 @@ function navigate(view, params = null) {
 }
 
 function route() {
-  const view = viewFromHash();
+  const { view, tab } = viewFromHash();
   const prev = state.view;
-  if (prev === 'speaking' && view !== 'speaking') cleanupSpeaking();
+  if (tab) state.practiceTab = tab;
+  if (prev === 'practice' && (view !== 'practice' || (tab && tab !== state.lastPracticeTab))) cleanupPractice();
+  if (prev === 'daily' && view !== 'daily') cleanupDaily();
   if (prev === 'train' && view !== 'train') leaveTrain();
   closeModal();
   state.view = view;
+  state.lastPracticeTab = state.practiceTab;
   if (view === 'train' && prev !== 'train') enterTrain();
   if (view === 'train' && pendingParams) setTrainParams(pendingParams);
   pendingParams = null;
@@ -164,10 +174,9 @@ function renderCurrentView() {
   const v = state.view;
   if (v === 'dashboard') renderDashboard(main, ctx);
   else if (v === 'vocab') renderVocab(main, ctx);
+  else if (v === 'daily') renderDaily(main, ctx);
   else if (v === 'train') renderTrain(main, ctx);
-  else if (v === 'dialogues') renderDialogues(main, ctx);
-  else if (v === 'speaking') renderSpeaking(main, ctx);
-  else if (v === 'roleplay') renderRoleplay(main, ctx);
+  else if (v === 'practice') renderPractice(main, ctx, state.practiceTab);
   else if (v === 'settings') renderSettings(main, ctx);
   if (lastSaveFailed()) {
     const warn = document.createElement('div');
@@ -191,6 +200,10 @@ async function loadData() {
   state.dialogues = dlgBatches.flat();
   state.speaking = await fetchJSON(manifest.speaking_file);
   state.roleplays = await fetchJSON(manifest.roleplays_file);
+  // The Daily 30 list is optional: a missing or broken file must not stop the rest of the app.
+  if (manifest.daily_file) {
+    try { state.daily = await fetchJSON(manifest.daily_file); } catch (e) { console.warn('Daily list not loaded:', e); }
+  }
 }
 
 async function init() {
@@ -214,9 +227,16 @@ async function init() {
   });
   window.addEventListener('hashchange', route);
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !document.getElementById('modal-root').classList.contains('hidden')) {
+    const modalOpen = !document.getElementById('modal-root').classList.contains('hidden');
+    if (e.key === 'Escape' && modalOpen) {
       const card = document.querySelector('#modal-root .modal-card');
       if (card && card._cancel) card._cancel(); else closeModal();
+    } else if (modalOpen && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+      // Word detail: arrow keys step Back / Next (not while typing a note).
+      const card = document.querySelector('#modal-root .modal-card');
+      if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target && e.target.tagName) || '')) return;
+      const step = card && (e.key === 'ArrowLeft' ? card._prev : card._next);
+      if (step) step();
     }
   });
 
