@@ -2,7 +2,18 @@ import { esc, saveProgress } from './store.js';
 import { computeCardStatus } from './srs.js';
 import { speakGerman } from './speech.js';
 
-const filters = { q: '', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all', tier: 'all', sort: 'default' };
+const filters = { q: '', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all', tier: 'all', basis: 'all', sort: 'default' };
+
+// Tier comes either from the frequency list or from the AI's judgement; say which, everywhere.
+export function tierLabel(v) {
+  const tier = v.tier || 'common';
+  return v.tier_basis === 'frequency'
+    ? { text: tier + ' · frequency', title: 'Tier set from the subtitle frequency list (rank ≈ ' + v.freq_rank + ')', cls: '' }
+    : { text: tier + ' · AI estimate', title: 'Tier is the AI\'s judgement, not a measurement', cls: 'badge-est' };
+}
+
+const PAGE_SIZE = 80;
+let visibleLimit = PAGE_SIZE;
 
 function getFilteredVocab(allVocab, progress) {
   const out = allVocab.filter(v => {
@@ -24,6 +35,7 @@ function getFilteredVocab(allVocab, progress) {
       if (!hay.includes(filters.q.toLowerCase())) return false;
     }
     if (filters.tier !== 'all' && (v.tier || 'common') !== filters.tier) return false;
+    if (filters.basis !== 'all' && (v.tier_basis || 'ai_estimate') !== filters.basis) return false;
     return true;
   });
   if (filters.sort === 'freq') out.sort((a, b) => (a.study_order ?? 99999) - (b.study_order ?? 99999));
@@ -34,16 +46,21 @@ function getFilteredVocab(allVocab, progress) {
 function renderVocabCards(container, ctx) {
   const { allVocab, progress, openVocabDetail } = ctx;
   const filtered = getFilteredVocab(allVocab, progress);
+  const shown = filtered.slice(0, visibleLimit);
 
   const countEl = container.querySelector('#vocab-count');
-  if (countEl) countEl.innerHTML = `Showing <strong>${filtered.length}</strong> of ${allVocab.length} chunks &amp; entries.`;
+  if (countEl) {
+    countEl.innerHTML = filtered.length > shown.length
+      ? `Showing <strong>${shown.length}</strong> of <strong>${filtered.length}</strong> matching entries (${allVocab.length} total).`
+      : `Showing <strong>${filtered.length}</strong> of ${allVocab.length} chunks &amp; entries.`;
+  }
 
   const listEl = container.querySelector('#vocab-list-root');
   if (!listEl) return;
 
   listEl.innerHTML = filtered.length === 0
     ? `<div class="card">No entries match your current filter. Try clearing search or filters.</div>`
-    : filtered.map(v => {
+    : shown.map(v => {
         const st = computeCardStatus(progress, v.id);
         const isFav = progress.favorites.includes(v.id);
         const headDe = v.type === 'noun' && v.article ? `${v.article} ${v.de}` : v.de;
@@ -64,12 +81,25 @@ function renderVocabCards(container, ctx) {
               <span class="badge badge-cefr">${esc(v.cefr)}</span>
               <span class="badge">${esc(v.domain)}</span>
               <span class="badge">${esc(v.register)}</span>
+              ${(() => { const t = tierLabel(v); return `<span class="badge ${t.cls}" title="${esc(t.title)}">${esc(t.text)}</span>`; })()}
               <span class="badge ${st==='mastered'?'badge-ok':st==='weak'?'badge-danger':''}">${esc(st)}</span>
               ${v.check && !progress.reviewedLocal[v.id] ? '<span class="badge badge-warn" title="A specific doubt is noted on this entry">check</span>' : ''}
             </div>
           </article>
         `;
-      }).join('');
+      }).join('') + (filtered.length > shown.length
+        ? `<div style="grid-column:1/-1;text-align:center;margin:0.75rem 0;">
+             <button class="btn btn-primary" id="btn-load-more">Load ${Math.min(PAGE_SIZE, filtered.length - shown.length)} more (${filtered.length - shown.length} remaining)</button>
+           </div>`
+        : '');
+
+  const moreBtn = listEl.querySelector('#btn-load-more');
+  if (moreBtn) {
+    moreBtn.onclick = () => {
+      visibleLimit += PAGE_SIZE;
+      renderVocabCards(container, ctx);
+    };
+  }
 
   listEl.querySelectorAll('.vocab-item').forEach(el => {
     el.onclick = (e) => {
@@ -98,7 +128,22 @@ function renderVocabCards(container, ctx) {
 
 export function renderVocab(container, ctx) {
   const { allVocab, openAddCustomModal } = ctx;
-  const topics = Array.from(new Set(allVocab.map(v => v.topic))).sort();
+  const DOMAIN_LABEL = { everyday: 'Everyday', work: 'Workplace', medical: 'Surgical Nursing' };
+  // Topic list follows the Domain filter and shows how many entries each topic has.
+  const topicOptionsHtml = () => {
+    const counts = new Map();
+    allVocab.forEach(v => {
+      if (filters.domain !== 'all' && v.domain !== filters.domain) return;
+      const k = v.domain + '\u0000' + v.topic;
+      counts.set(k, (counts.get(k) || 0) + 1);
+    });
+    const groups = {};
+    counts.forEach((n, k) => { const [d, t] = k.split('\u0000'); (groups[d] = groups[d] || new Map()).set(t, (groups[d].get(t) || 0) + n); });
+    const opt = (t, n) => `<option value="${esc(t)}" ${filters.topic===t?'selected':''}>${esc(t)} (${n})</option>`;
+    return '<option value="all">All Topics</option>' + ['everyday', 'work', 'medical'].filter(d => groups[d]).map(d =>
+      `<optgroup label="${DOMAIN_LABEL[d]}">${[...groups[d].entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([t, n]) => opt(t, n)).join('')}</optgroup>`).join('');
+  };
+  visibleLimit = PAGE_SIZE;
 
   container.innerHTML = `
     <div class="section-head">
@@ -123,10 +168,7 @@ export function renderVocab(container, ctx) {
         <option value="B2" ${filters.cefr==='B2'?'selected':''}>B2</option>
         <option value="C1" ${filters.cefr==='C1'?'selected':''}>C1</option>
       </select>
-      <select id="f-topic">
-        <option value="all">All Topics</option>
-        ${topics.map(t => `<option value="${esc(t)}" ${filters.topic===t?'selected':''}>${esc(t)}</option>`).join('')}
-      </select>
+      <select id="f-topic">${topicOptionsHtml()}</select>
       <select id="f-register">
         <option value="all">All Registers</option>
         <option value="formal" ${filters.register==='formal'?'selected':''}>Formal</option>
@@ -147,6 +189,11 @@ export function renderVocab(container, ctx) {
         <option value="common" ${filters.tier==='common'?'selected':''}>Common</option>
         <option value="specialist" ${filters.tier==='specialist'?'selected':''}>Specialist</option>
       </select>
+      <select id="f-basis" aria-label="Where the tier comes from">
+        <option value="all">Tier: any basis</option>
+        <option value="frequency" ${filters.basis==='frequency'?'selected':''}>Tier from frequency list</option>
+        <option value="ai_estimate" ${filters.basis==='ai_estimate'?'selected':''}>Tier is an AI estimate</option>
+      </select>
       <select id="f-sort" aria-label="Sort">
         <option value="default" ${filters.sort==='default'?'selected':''}>Sort: topic order</option>
         <option value="freq" ${filters.sort==='freq'?'selected':''}>Sort: most useful first</option>
@@ -158,23 +205,44 @@ export function renderVocab(container, ctx) {
   `;
 
   // Update only the cards grid so search input keeps focus on every keystroke!
+  let searchTimer = null;
   const bind = (sel, key) => {
     const el = container.querySelector(sel);
-    // Text input: react to typing only. A 'change' event on blur would re-render the list between
-    // mousedown and mouseup and swallow the first tap on a card.
+    // Text input: debounce typing so 6,000+ entries stay instant on mobile.
     const handler = () => {
       filters[key] = el.value;
+      visibleLimit = PAGE_SIZE;
       renderVocabCards(container, ctx);
     };
-    if (el.tagName === 'INPUT') el.oninput = handler; else el.onchange = handler;
+    if (el.tagName === 'INPUT') {
+      el.oninput = () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(handler, 140);
+      };
+    } else {
+      el.onchange = handler;
+    }
   };
   bind('#f-q', 'q');
   bind('#f-domain', 'domain');
+  const domSel = container.querySelector('#f-domain');
+  if (domSel) {
+    const prev = domSel.onchange;
+    domSel.onchange = (ev) => {
+      filters.domain = domSel.value;
+      const topicSel = container.querySelector('#f-topic');
+      topicSel.innerHTML = topicOptionsHtml();
+      if (!Array.from(topicSel.options).some(o => o.value === filters.topic)) filters.topic = 'all';
+      topicSel.value = filters.topic;
+      prev(ev);
+    };
+  }
   bind('#f-cefr', 'cefr');
   bind('#f-topic', 'topic');
   bind('#f-register', 'register');
   bind('#f-status', 'status');
   bind('#f-tier', 'tier');
+  bind('#f-basis', 'basis');
   bind('#f-sort', 'sort');
 
   container.querySelector('#btn-add-custom').onclick = openAddCustomModal;
@@ -191,7 +259,7 @@ export function buildVocabDetailModal(item, ctx) {
 
   let grammarHtml = '';
   if (item.type === 'noun') {
-    grammarHtml = `<strong>Noun:</strong> ${esc(item.article)} ${esc(item.de)} · <strong>Plural:</strong> ${esc(item.plural)}`;
+    grammarHtml = `<strong>Noun:</strong> ${esc(item.article)} ${esc(item.de)} · <strong>Plural:</strong> ${item.plural === '–' ? 'no plural' : esc(item.plural) + (item.plural_note === 'plural only' ? ' (plural only)' : '')}`;
   } else if (item.type === 'verb') {
     grammarHtml = `<strong>Verb:</strong> ${esc(item.praeteritum)} · ${esc(item.auxiliary)} ${esc(item.partizip2)} · ${item.separable ? 'separable' : 'inseparable'}${item.reflexive ? ' · reflexive' : ''}<br/><strong>Valency:</strong> ${esc(item.valency)}`;
   } else if (item.type === 'adj') {
@@ -209,6 +277,7 @@ export function buildVocabDetailModal(item, ctx) {
           <span class="badge badge-cefr">${esc(item.cefr)}</span>
           <span class="badge">${esc(item.domain)} · ${esc(item.topic)}</span>
           <span class="badge">${esc(item.register)}</span>
+          ${(() => { const t = tierLabel(item); return `<span class="badge ${t.cls}" title="${esc(t.title)}">${esc(t.text)}</span>`; })()}
           <span class="badge">${esc(st)}</span>
         </div>
         <h2 style="margin:0;font-size:1.35rem;">${esc(headDe)}</h2>
@@ -268,8 +337,12 @@ export function buildVocabDetailModal(item, ctx) {
         </div>`).join('')}` : ''}
 
     ${item.freq_rank ? `<p class="small muted" style="margin:0.5rem 0 0;">Frequency: rank ≈ ${esc(item.freq_rank)} in a German film-subtitle word list (spoken language). Rank 1 is the most frequent word. Forms of one word are counted separately, so the true rank is a bit better.</p>` : ''}
-    ${item.notes ? `<div class="callout"><strong>Usage note:</strong> ${esc(item.notes)}</div>` : ''}
-    ${item.common_mistake ? `<div class="callout warn"><strong>Common mistake:</strong> ${esc(item.common_mistake)}</div>` : ''}
+    <p class="small muted" style="margin:0.35rem 0 0;">${item.tier_basis === 'frequency'
+      ? `Tier “${esc(item.tier)}” comes from that frequency rank (core ≤ 5,000, common ≤ 15,000, specialist above).`
+      : `Tier “${esc(item.tier || 'common')}” is an AI estimate, not a measurement.${item.freq_rank ? ' For ward words the subtitle list is only allowed to raise a tier, never lower it.' : ''}`}</p>
+    ${item.notes ? `<div class="callout"${item.notes_lang === 'de' ? ' lang="de"' : ''}><strong>${item.notes_lang === 'de' ? 'Hinweis (Deutsch):' : 'Usage note:'}</strong> ${esc(item.notes)}</div>` : ''}
+    ${item.common_mistake ? `<div class="callout warn"${item.common_mistake_lang === 'de' ? ' lang="de"' : ''}><strong>${item.common_mistake_lang === 'de' ? 'Typischer Fehler:' : 'Common mistake:'}</strong> ${esc(item.common_mistake)}</div>` : ''}
+    ${item.clinical_note ? `<p class="small muted callout-clinical">The note above contains clinical advice. It was drafted by AI and has not been checked; it is there for the language only. Your ward's procedures and the doctor's order always come first.</p>` : ''}
 
     ${item.check && !progress.reviewedLocal[item.id] ? `
       <div class="callout warn"><strong>Noted doubt:</strong> ${esc(item.check)}</div>` : ''}
