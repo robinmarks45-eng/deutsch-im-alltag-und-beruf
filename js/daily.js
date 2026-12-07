@@ -2,7 +2,7 @@
 //
 // data/daily.json holds ordered batches of word ids. progress.daily.days maps a calendar date
 // (yyyy-mm-dd) to the batch shown that day. The next batch is handed out only on a day the
-// learner actually opens the Daily page, so skipped days never use up batches.
+// learner presses "Get today's words" on the Daily page, so skipped days (and merely opening the page) never use up batches.
 
 export const DEFAULT_BATCH_SIZE = 30;
 
@@ -34,6 +34,20 @@ export function ensureToday(progress, batchCount, today) {
   if (next >= batchCount) return { state: 'finished', index: null };
   days[today] = next;
   return { state: 'new', index: next };
+}
+
+/**
+ * Look at today WITHOUT handing out a batch (opening the page must not use one up).
+ *  'empty' | 'ok' (today already has a batch) | 'ready' (a batch is waiting, learner must press the button) | 'finished'
+ * ensureToday() is what the button calls to actually hand the batch out.
+ */
+export function peekToday(progress, batchCount, today) {
+  const days = (progress && progress.daily && progress.daily.days) || {};
+  if (batchCount === 0) return { state: 'empty', index: null };
+  if (today in days) return { state: 'ok', index: days[today] };
+  const used = Object.values(days).filter((i) => Number.isInteger(i));
+  const next = used.length ? Math.max(...used) + 1 : 0;
+  return next >= batchCount ? { state: 'finished', index: null } : { state: 'ready', index: next };
 }
 
 /** Batches seen on earlier days, oldest first, one entry per batch: [{date, index}]. */

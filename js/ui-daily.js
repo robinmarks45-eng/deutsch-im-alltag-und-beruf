@@ -3,7 +3,7 @@
 import { esc, saveProgress, todayKey } from './store.js';
 import { headword } from './text.js';
 import { speakGerman, stopSpeaking } from './speech.js';
-import { resolveBatches, ensureToday, studiedBatches } from './daily.js';
+import { resolveBatches, ensureToday, peekToday, studiedBatches } from './daily.js';
 
 const D = { tab: 'today', selected: 'all', pos: 0, revealed: false, card: false, key: '' };
 let keyHandler = null;
@@ -125,8 +125,7 @@ export function renderDaily(container, ctx) {
   const { allVocab, progress } = ctx;
   const today = todayKey();
   const batches = resolveBatches(ctx.daily, allVocab);
-  const res = ensureToday(progress, batches.length, today);
-  if (res.state === 'new') saveProgress(progress);
+  const res = peekToday(progress, batches.length, today);   // looking only: a batch is handed out when the button is pressed
   const studied = studiedBatches(progress, today);
   const size = (ctx.daily && ctx.daily.batch_size) || 30;
   if (D.tab === 'studied' && studied.length === 0) D.tab = 'today';
@@ -136,7 +135,7 @@ export function renderDaily(container, ctx) {
     <div class="section-head">
       <div>
         <h2>Daily ${size}</h2>
-        <p class="muted small" style="margin:0.15rem 0 0;">A new set of ${size} words each day you open this page. Earlier sets stay under “Previous days” for review.</p>
+        <p class="muted small" style="margin:0.15rem 0 0;">Press the button once a day to get a new set of ${size} words. Earlier sets stay under “Previous days” for review.</p>
       </div>
     </div>
     <div class="tabs" role="tablist">
@@ -151,9 +150,21 @@ export function renderDaily(container, ctx) {
 
   if (D.tab === 'today') {
     if (res.state === 'empty') {
-      body.innerHTML = `<div class="card"><h3>No daily words yet</h3><p class="small muted" style="margin:0;">Today’s words have not been chosen yet. Once they are added, a new set of ${size} appears here every day you open this page.</p></div>`;
+      body.innerHTML = `<div class="card"><h3>No daily words yet</h3><p class="small muted" style="margin:0;">Today’s words have not been chosen yet. Once they are added, you can get a new set of ${size} here once a day.</p></div>`;
     } else if (res.state === 'finished') {
       body.innerHTML = `<div class="callout ok"><strong>All ${batches.length} batches are done.</strong> Open the “Previous days” tab to review any of them. New batches appear here when they are added.</div>`;
+    } else if (res.state === 'ready') {
+      body.innerHTML = `
+        <div class="card cta-card">
+          <div><h3 style="margin:0;">Ready for today’s ${size} words?</h3>
+          <p class="small muted" style="margin:0.15rem 0 0;">${esc(fmtDate(today))} · Batch ${res.index + 1} of ${batches.length}. Nothing is used up until you press the button.</p></div>
+          <button class="btn btn-primary" id="dl-get">Get today’s words</button>
+        </div>`;
+      body.querySelector('#dl-get').onclick = () => {
+        const got = ensureToday(progress, batches.length, today);
+        if (got.state === 'new') saveProgress(progress);
+        renderDaily(container, ctx);
+      };
     } else {
       const b = batches[res.index];
       body.innerHTML = `
