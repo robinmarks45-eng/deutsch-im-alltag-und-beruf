@@ -88,6 +88,7 @@ const CORE_ASSETS = [
   './data/vocab/medical-19.json',
   './data/vocab/medical-20.json',
   './data/vocab/medical-21.json',
+  './data/vocab/medical-22.json',
   './data/vocab/c1-1.json',
   './data/vocab/c1-2.json',
   './data/dialogues.json',

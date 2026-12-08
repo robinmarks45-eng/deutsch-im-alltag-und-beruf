@@ -37,7 +37,7 @@
     "plural": "Wunden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 424,
+    "study_order": 432,
     "zipf": 4.28,
     "textbooks": [
       "fokus",
@@ -82,7 +82,7 @@
     "plural": "Verletzungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 199,
+    "study_order": 201,
     "zipf": 4.57,
     "textbooks": [
       "fokus",
@@ -127,7 +127,7 @@
     "plural": "Notfälle",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 544,
+    "study_order": 550,
     "zipf": 4.16,
     "textbooks": [
       "fokus",
@@ -172,7 +172,7 @@
     "plural": "Infektionen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 515,
+    "study_order": 521,
     "zipf": 4.19,
     "textbooks": [
       "linie1",
@@ -217,7 +217,7 @@
     "plural": "Flüssigkeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 602,
+    "study_order": 608,
     "zipf": 4.1,
     "textbooks": [
       "linie1"
@@ -261,7 +261,7 @@
     "plural": "Untersuchungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 73,
+    "study_order": 70,
     "zipf": 4.82,
     "textbooks": [
       "fokus"
@@ -305,7 +305,7 @@
     "plural": "Entlassungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 729,
+    "study_order": 742,
     "zipf": 4.0,
     "textbooks": [
       "linie1"
@@ -345,7 +345,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 632,
+    "study_order": 641,
     "zipf": 4.08,
     "textbooks": [
       "mib"
@@ -393,7 +393,7 @@
     "valency": "etwas (Akk) reinigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 605,
+    "study_order": 612,
     "zipf": 4.1,
     "textbooks": [
       "fokus",
@@ -438,7 +438,7 @@
     "valency": "etwas (Akk) verharmlosen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 1771,
+    "study_order": 1790,
     "zipf": 3.45
   }
 ]
