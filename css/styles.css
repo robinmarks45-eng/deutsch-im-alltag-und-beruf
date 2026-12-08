@@ -425,3 +425,12 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 .opt-title { font-size: 0.78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.3rem; }
 .opt-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .modal-small .dialog-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+/* Mistake report box in the word detail */
+.report-box { margin-top: 0.8rem; border: 1px solid var(--border, #ccc); border-radius: 10px; padding: 0.5rem 0.75rem; }
+.report-box summary { cursor: pointer; font-weight: 600; font-size: 0.92rem; }
+.report-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.35rem; margin-bottom: 0.6rem; }
+.report-field { display: flex; gap: 0.45rem; align-items: flex-start; font-size: 0.88rem; cursor: pointer; }
+.report-field input { margin-top: 0.2rem; }
+.report-item { border-top: 1px solid var(--border, #ccc); padding: 0.5rem 0; }
+.report-item:first-child { border-top: none; }

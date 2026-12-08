@@ -53,6 +53,24 @@ export function genusPool(allVocab, progress, dailyData, filter = {}) {
     .map((x) => x.v);
 }
 
+/** For the Dashboard: {mistakes, fresh}. mistakes = drilled nouns with more wrong than right answers;
+ *  fresh = nouns from the learner's Daily words / Train that were never drilled. */
+export function genusTodo(allVocab, progress, dailyData) {
+  const st = (progress && progress.genus) || {};
+  const seen = seenIds(progress, dailyData);
+  let mistakes = 0, fresh = 0;
+  for (const v of allVocab || []) {
+    if (!isDrillable(v)) continue;
+    const s = st[v.id];
+    if (s) {
+      const wrong = ((s.a && s.a[1]) || 0) + ((s.p && s.p[1]) || 0);
+      const right = ((s.a && s.a[0]) || 0) + ((s.p && s.p[0]) || 0);
+      if (wrong > right) mistakes++;
+    } else if (seen.has(v.id)) fresh++;
+  }
+  return { mistakes, fresh };
+}
+
 /** Record one answer. part: 'a' (article) or 'p' (plural). */
 export function recordGenus(progress, id, part, correct, now = Date.now()) {
   if (!progress.genus || typeof progress.genus !== 'object') progress.genus = {};
@@ -92,24 +110,77 @@ export function umlaut(word) {
   return word.slice(0, m.index) + head + word.slice(m.index + m[1].length);
 }
 
+// Words (or last parts of compounds) with more than one accepted plural: these forms are never offered as "wrong".
+const VARIANTS = {
+  konto: ['konten', 'kontos', 'konti'], risiko: ['risiken', 'risikos'], porto: ['portos', 'porti'],
+  klima: ['klimas', 'klimate', 'klimata'], visum: ['visa', 'visen'], skala: ['skalen', 'skalas'],
+  pizza: ['pizzas', 'pizzen'], thema: ['themen', 'themata'], komma: ['kommas', 'kommata'], mensa: ['mensen', 'mensas'],
+  dekubitus: ['dekubitus', 'dekubiti'], bolus: ['boli', 'bolusse'], fokus: ['fokusse', 'foki'], tubus: ['tuben', 'tubusse'],
+  status: ['status'], modus: ['modi'], spektrum: ['spektren', 'spektra'], forum: ['foren', 'fora', 'forums'],
+  bau: ['bauten', 'baue'], wagen: ['wagen', 'wägen'], bogen: ['bogen', 'bögen'], kragen: ['kragen', 'krägen'],
+  magen: ['magen', 'mägen'], laden: ['läden', 'laden'], kasten: ['kästen', 'kasten'], schal: ['schals', 'schale'],
+  park: ['parks', 'parke'], saal: ['säle'], stau: ['staus', 'staue'], lexikon: ['lexika', 'lexiken'], album: ['alben']
+};
+function acceptedAlternatives(sg) {
+  const low = sg.toLowerCase();
+  const key = Object.keys(VARIANTS).filter((k) => low.endsWith(k)).sort((x, y) => y.length - x.length)[0];
+  if (!key) return [];
+  const head = low.slice(0, low.length - key.length);
+  return VARIANTS[key].map((t) => head + t);
+}
+
 /**
- * Four plural choices: the correct one plus three plausible wrong ones from common plural patterns.
+ * Plural choices: the correct one plus up to three plausible wrong ones from common plural patterns,
+ * chosen by the word's ending (so no "Kissenen", "Kontoe" or "Prozesss"). Usually four options; a few
+ * nouns (Kissen, Zimmer-type words) only have two believable wrong forms, then three are shown.
  * `rand` returns [0,1) so tests can be deterministic.
  */
 export function pluralChoices(v, rand = Math.random) {
   const sg = v.de.trim();
   const correct = hasPlural(v) ? String(v.plural).trim() : NO_PLURAL;
-  const ends = (...xs) => xs.some((x) => sg.endsWith(x));
-  const soft = ends('e', 'el', 'er', 'en');
-  const u = umlaut(sg);
-  const cands = [sg, sg + 's', NO_PLURAL];
-  if (ends('e', 'el', 'er')) cands.push(sg + 'n');                 // Lampe → Lampen, Regel → Regeln
-  if (ends('in')) cands.push(sg + 'nen', sg + 'en');               // Ärztin → Ärztinnen
-  else if (!soft) cands.push(sg + 'e', sg + 'en', sg + 'er');
-  if (u !== sg) cands.push(u, soft ? u + 'n' : u + 'e', soft ? u : u + 'er');
-  let wrong = [...new Set(cands)].filter((c) => c !== correct && c.length > 1);
-  if (wrong.length < 3) wrong = [...new Set([...wrong, sg + 'e', sg + 'en'])].filter((c) => c !== correct); // always enough choices
+  const low = sg.toLowerCase();
+  const ends = (...xs) => xs.some((x) => low.endsWith(x));
+  const u = /[aiouy]$/.test(low) ? sg : umlaut(sg);          // no umlaut on a final vowel (Konto, not Kontö)
+  const cands = [sg, NO_PLURAL];
+  const push = (...xs) => cands.push(...xs);
+  if (!ends('s', 'ß', 'x', 'z')) push(sg + 's');
+  if (ends('en', 'ern', 'eln', 'chen', 'lein')) {
+    // Kissen, Wagen, Zeichen: the plural is the same word or gets an umlaut, never -en on top.
+    if (u !== sg) push(u);
+  } else if (ends('el', 'er')) {
+    push(sg + 'n');                                                // Regel → Regeln, Zimmer → Zimmer
+    if (u !== sg) push(u, u + 'n');                                // Mantel → Mäntel
+  } else if (ends('in')) {
+    push(sg + 'nen', sg + 'en');                                   // Ärztin → Ärztinnen
+  } else if (ends('nis')) {
+    push(sg + 'se', sg + 'sen', sg + 'e');                         // Ergebnis → Ergebnisse
+  } else if (ends('e')) {
+    push(sg + 'n');                                                // Lampe → Lampen
+    if (u !== sg) push(u + 'n');
+  } else if (ends('tum') && !ends('datum')) {
+    push(sg + 'e', sg + 'er', u + 'e', u);                          // Irrtum → Irrtümer, Reichtum → Reichtümer
+  } else if (/[^aeiouäöü]um$/.test(low) || ends('eum', 'ium')) {
+    const stem = sg.slice(0, -2);                                  // Kriterium → Kriterien, Antibiotikum → Antibiotika
+    push(stem + 'en', stem + 'a');
+  } else if (/[^aeiouäöü]us$/.test(low) && low.length > 4 && !ends('haus', 'bus', 'laus')) {
+    const stem = sg.slice(0, -2);                                  // Virus → Viren, Thrombus → Thromben
+    push(stem + 'en', stem + 'i', sg + 'se');
+  } else if (/[aiouy]$/.test(sg)) {
+    const stem = sg.slice(0, -1);                                  // Konto → Konten, Firma → Firmen, Hobby → Hobbys
+    if (!/[aeiouäöü]$/.test(stem)) push(stem + 'en');
+  } else if (ends('s', 'ß', 'x', 'z')) {
+    push(sg + 'e', sg + 'en');                                     // Beweis → Beweise
+    if (ends('ss')) push(sg + 'en');
+    if (u !== sg) push(u + 'e', u + 'er');                         // Anschluss → Anschlüsse
+    if (ends('s') && !ends('ss')) push(sg + 'se');                 // Bus → Busse
+  } else {
+    push(sg + 'e', sg + 'en', sg + 'er');                          // Tag → Tage, Frau → Frauen, Kind → Kinder
+    if (u !== sg) push(u, u + 'e', u + 'er');                      // Arzt → Ärzte, Haus → Häuser
+  }
+  const avoid = new Set([correct, ...acceptedAlternatives(sg)].map((x) => x.toLowerCase()));
+  let wrong = [...new Set(cands)].filter((c) => c.length > 1 && !avoid.has(c.toLowerCase()) && !(/(.)\1\1/.test(c) && !/(.)\1\1/.test(sg)));
   for (let i = wrong.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [wrong[i], wrong[j]] = [wrong[j], wrong[i]]; }
+  // Keep "kein Plural" and the unchanged word in the mix often: both are common real answers.
   const opts = [correct, ...wrong.slice(0, 3)];
   for (let i = opts.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [opts[i], opts[j]] = [opts[j], opts[i]]; }
   return { correct, options: opts };

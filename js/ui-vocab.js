@@ -2,6 +2,7 @@ import { esc, saveProgress } from './store.js';
 import { computeCardStatus } from './srs.js';
 import { speakGerman } from './speech.js';
 import { headwordHtml, formsLineHtml, essentialForms } from './text.js';
+import { REPORT_FIELDS, saveReport, removeReport } from './reports.js';
 
 const filters = { q: '', type: 'all', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all', tier: 'all', basis: 'all', sort: 'default' };
 
@@ -33,6 +34,7 @@ function getFilteredVocab(allVocab, progress) {
     if (filters.status === 'weak' && st !== 'weak') return false;
     if (filters.status === 'mastered' && st !== 'mastered') return false;
     if (filters.status === 'doubt' && !(v.check && !progress.reviewedLocal[v.id])) return false;
+    if (filters.status === 'reported' && !(progress.reports && progress.reports[v.id])) return false;
     if (filters.status === 'custom' && !String(v.id).startsWith('custom-')) return false;
     if (filters.q) {
       const hay = [
@@ -91,6 +93,7 @@ function renderVocabCards(container, ctx) {
               ${v.tier === 'core' ? '<span class="badge" title="Needed often (core tier)">core</span>' : ''}
               ${st !== 'new' ? `<span class="badge ${st==='mastered'?'badge-ok':st==='weak'?'badge-danger':''}">${esc(st)}</span>` : ''}
               ${v.check && !progress.reviewedLocal[v.id] ? '<span class="badge badge-warn" title="A specific doubt is noted on this entry">check</span>' : ''}
+              ${progress.reports && progress.reports[v.id] ? '<span class="badge badge-danger" title="You reported a mistake here">reported</span>' : ''}
             </div>
           </article>
         `;
@@ -194,6 +197,7 @@ export function renderVocab(container, ctx) {
         <option value="weak" ${filters.status==='weak'?'selected':''}>Weak</option>
         <option value="mastered" ${filters.status==='mastered'?'selected':''}>Mastered</option>
         <option value="doubt" ${filters.status==='doubt'?'selected':''}>With a noted doubt (check)</option>
+        <option value="reported" ${filters.status==='reported'?'selected':''}>Reported by me</option>
         <option value="custom" ${filters.status==='custom'?'selected':''}>My Custom Entries</option>
       </select>
       <select id="f-tier" aria-label="Usefulness">
@@ -288,6 +292,7 @@ export function buildVocabDetailModal(item, ctx) {
   const st = computeCardStatus(progress, item.id);
   const headDe = item.type === 'noun' && item.article ? `${item.article} ${item.de}` : item.de;
   const noteVal = progress.notes[item.id] || '';
+  const rep = (progress.reports && progress.reports[item.id]) || null;
   const forms = essentialForms(item);
 
   // The forms (plural, Präteritum, Perfekt, comparison) are shown as tap-to-hear chips under the headword;
@@ -391,6 +396,21 @@ export function buildVocabDetailModal(item, ctx) {
       </p>` : `<p class="small muted">${esc(item.source_note || '')}</p>`}
     <p class="small muted" style="margin:0;">ID: ${esc(item.id)}</p>
 
+    ${isCustom ? '' : `<details class="report-box" ${rep ? 'open' : ''}>
+      <summary>${rep ? '⚑ Reported mistake (saved)' : '⚑ Report a mistake'} <span class="my-text small">· အမှားတွေ့ရင် ပြပါ</span></summary>
+      <p class="small muted" style="margin:0.4rem 0;">What looks wrong? <span class="my-text">ဘယ်အပိုင်း မှားနေလဲ။</span></p>
+      <div class="report-fields">${REPORT_FIELDS.map(([k, en, my]) => `<label class="report-field"><input type="checkbox" value="${k}" ${rep && rep.fields.includes(k) ? 'checked' : ''} /> <span>${esc(en)}<br /><span class="small muted my-text">${esc(my)}</span></span></label>`).join('')}</div>
+      <div class="form-row"><label for="det-rep-fix">Better version (optional) <span class="my-text">· မှန်တဲ့ပုံစံ</span></label>
+        <textarea id="det-rep-fix" rows="2" placeholder="e.g. the correct Burmese meaning">${esc(rep ? rep.fix : '')}</textarea></div>
+      <div class="form-row"><label for="det-rep-note">Note (optional) <span class="my-text">· မှတ်ချက်</span></label>
+        <textarea id="det-rep-note" rows="1" placeholder="Why, or where you heard it">${esc(rep ? rep.note : '')}</textarea></div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <button class="btn btn-sm btn-primary" id="det-rep-save">${rep ? 'Update report' : 'Save report'}</button>
+        ${rep ? '<button class="btn btn-sm btn-ghost" id="det-rep-del">Remove report</button>' : ''}
+      </div>
+      <p class="small muted" style="margin:0.4rem 0 0;">Reports stay on this phone until you send them from Settings → Reported mistakes.</p>
+    </details>`}
+
     <div class="form-row" style="margin-top:0.8rem;">
       <label for="det-note">Personal Note (saved automatically to your browser)</label>
       <textarea id="det-note" rows="2" placeholder="Add your own ward phrase or memory cue…">${esc(noteVal)}</textarea>
@@ -464,6 +484,23 @@ export function buildVocabDetailModal(item, ctx) {
     if (progress.reviewedLocal[item.id]) delete progress.reviewedLocal[item.id]; else progress.reviewedLocal[item.id] = true;
     saveProgress(progress);
     closeModal();
+    ctx.openVocabDetail(item.id, ctx.navIds);
+    refresh();
+  };
+
+  const repSave = wrap.querySelector('#det-rep-save');
+  if (repSave) repSave.onclick = () => {
+    const fields = [...wrap.querySelectorAll('.report-field input:checked')].map((x) => x.value);
+    const saved = saveReport(progress, item.id, { fields, fix: wrap.querySelector('#det-rep-fix').value, note: wrap.querySelector('#det-rep-note').value });
+    saveProgress(progress);
+    toast(saved ? 'Report saved. Send it from Settings → Reported mistakes.' : 'Tick what is wrong, or write a better version.');
+    if (saved) { ctx.openVocabDetail(item.id, ctx.navIds); refresh(); }
+  };
+  const repDel = wrap.querySelector('#det-rep-del');
+  if (repDel) repDel.onclick = () => {
+    removeReport(progress, item.id);
+    saveProgress(progress);
+    toast('Report removed.');
     ctx.openVocabDetail(item.id, ctx.navIds);
     refresh();
   };
