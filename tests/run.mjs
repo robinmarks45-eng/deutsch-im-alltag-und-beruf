@@ -525,5 +525,11 @@ t('data: outside-practice list and OR dialogues', () => {
   ['dlg-015', 'dlg-016', 'dlg-017', 'dlg-018', 'dlg-019', 'dlg-020', 'dlg-021', 'dlg-022', 'dlg-023'].forEach((id) => ok(dlg.some((d) => d.id === id && d.domain === 'medical'), id));
 });
 
+t('vocab: textbook tags well-formed, textbook additions present', () => {
+  vocab.forEach((v) => { if (v.textbooks !== undefined) ok(Array.isArray(v.textbooks) && v.textbooks.length && v.textbooks.every((b) => ['fokus', 'mib'].includes(b)), v.id + ' textbooks'); });
+  ok(vocab.filter((v) => (v.textbooks || []).length).length >= 900, 'textbook-tagged entries');
+  ok(manifest.vocab_files.includes('./data/vocab/medical-20.json'), 'medical-20 in manifest');
+});
+
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
