@@ -1622,5 +1622,507 @@
     ],
     "common_mistakes": "Promising a fixed time ('um 13 Uhr') instead of 'voraussichtlich', or deciding about drinking yourself. Give an estimate, say who decides, and close the loop by calling back.",
     "reviewed": false
+  },
+  {
+    "id": "dlg-025",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Calling the On-Call Doctor at Night (SBAR)",
+    "title_de": "Nachts den Dienstarzt anrufen (SBAR)",
+    "situation": "Night shift on a surgical ward. Fictional patient Herr Brandt (68, day 1 after a bowel operation) has a falling blood pressure and a fast pulse. You call the on-call doctor using the SBAR structure.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich rufe an wegen",
+      "Seit etwa",
+      "Ich mache mir Sorgen",
+      "Können Sie bitte vorbeikommen"
+    ],
+    "lines": [
+      {
+        "speaker": "Dienstarzt",
+        "de": "Dr. Weiß, Bereitschaft.",
+        "en": "Dr Weiß, on call.",
+        "my": "ဒေါက်တာ ဗိုက်စ်၊ ညတာဝန်ဆရာဝန်ပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Abend, hier ist Yamin von der Chirurgie 3. Ich rufe an wegen Herrn Brandt, Zimmer 7.",
+        "en": "Good evening, this is Yamin from Surgery 3. I'm calling about Mr Brandt, room 7.",
+        "my": "မင်္ဂလာညနေခင်းပါ၊ Chirurgie 3 က ယမင်းပါ။ အခန်း ၇ က Herr Brandt အကြောင်း ဖုန်းဆက်တာပါ။"
+      },
+      {
+        "speaker": "Dienstarzt",
+        "de": "Ja, was ist los?",
+        "en": "Yes, what's wrong?",
+        "my": "ဟုတ်ကဲ့၊ ဘာဖြစ်လဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Seit etwa einer Stunde fällt sein Blutdruck, jetzt 90 zu 55, Puls 118. Er ist blass und etwas unruhig.",
+        "en": "For about an hour his blood pressure has been falling, now 90 over 55, pulse 118. He is pale and a little restless.",
+        "my": "လွန်ခဲ့တဲ့ တစ်နာရီလောက်ကစပြီး သွေးပေါင် ကျနေတယ်၊ အခု 90/55၊ သွေးခုန် 118။ ဖြူဖျော့ပြီး နည်းနည်း ဂနာမငြိမ်ဖြစ်နေတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Er ist am ersten Tag nach einer Darmresektion. Die Drainage hat in zwei Stunden 300 Milliliter gefördert, blutig.",
+        "en": "He is on day one after a bowel resection. The drain produced 300 ml in two hours, bloody.",
+        "my": "အူဖြတ်ခွဲစိတ်ပြီး ပထမနေ့ ဖြစ်တယ်။ Drainage က နှစ်နာရီအတွင်း သွေးရောင် 300 ml ထွက်တယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich mache mir Sorgen, dass er nachblutet. Können Sie bitte vorbeikommen?",
+        "en": "I'm worried that he is bleeding again. Could you please come by?",
+        "my": "သွေးပြန်ထွက်နေမလားလို့ စိုးရိမ်တယ်။ လာကြည့်ပေးနိုင်မလား။"
+      },
+      {
+        "speaker": "Dienstarzt",
+        "de": "Ich komme in zehn Minuten. Nehmen Sie bitte ein Blutbild und Gerinnung ab und hängen Sie 500 Milliliter Ringer an.",
+        "en": "I'll be there in ten minutes. Please take a blood count and clotting and hang 500 ml Ringer's.",
+        "my": "၁၀ မိနစ်နဲ့ ရောက်မယ်။ Blutbild နဲ့ Gerinnung ဖောက်ပြီး Ringer 500 ml ချိတ်ထားပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Gut, ich wiederhole: Blutbild, Gerinnung, 500 Milliliter Ringer. Ich messe alle fünf Minuten Blutdruck.",
+        "en": "Okay, I'll repeat: blood count, clotting, 500 ml Ringer's. I'll take the blood pressure every five minutes.",
+        "my": "ကောင်းပါပြီ၊ ပြန်ပြောပါ့မယ်၊ Blutbild၊ Gerinnung၊ Ringer 500 ml။ ငါးမိနစ်တိုင်း သွေးပေါင် တိုင်းနေမယ်။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-026",
+    "domain": "medical",
+    "cefr": "B1",
+    "title": "A Relative Calls for Information",
+    "title_de": "Eine Angehörige ruft an",
+    "situation": "A woman calls the ward and asks how her father is. You do not know her and the patient has not named her as a contact person. You stay friendly but protect his data.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Am Telefon darf ich leider",
+      "Schweigepflicht",
+      "Ich gebe Ihnen",
+      "zurückrufen"
+    ],
+    "lines": [
+      {
+        "speaker": "Anruferin",
+        "de": "Guten Tag, ich bin die Tochter von Herrn Albers. Wie geht es meinem Vater?",
+        "en": "Hello, I'm Mr Albers's daughter. How is my father?",
+        "my": "မင်္ဂလာပါ၊ Herr Albers ရဲ့ သမီးပါ။ အဖေ ဘယ်လိုနေလဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Tag. Ich verstehe, dass Sie sich Sorgen machen. Am Telefon darf ich leider keine Auskunft geben.",
+        "en": "Hello. I understand that you're worried. Unfortunately I'm not allowed to give information over the phone.",
+        "my": "မင်္ဂလာပါ။ စိုးရိမ်နေတာ နားလည်ပါတယ်။ ဒါပေမဲ့ ဖုန်းထဲမှာ သတင်းအချက်အလက် ပေးခွင့် မရှိပါဘူး။"
+      },
+      {
+        "speaker": "Anruferin",
+        "de": "Aber ich bin doch seine Tochter!",
+        "en": "But I'm his daughter!",
+        "my": "ကျွန်မက သူ့သမီးပဲလေ!"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Das glaube ich Ihnen. Aber wir haben Schweigepflicht und ich kann am Telefon nicht prüfen, wer anruft.",
+        "en": "I believe you. But we are bound by confidentiality and I can't check on the phone who is calling.",
+        "my": "ယုံပါတယ်။ ဒါပေမဲ့ ကျွန်မတို့မှာ လျှို့ဝှက်ထားရမယ့်တာဝန် ရှိပြီး ဖုန်းထဲမှာ ဘယ်သူ ခေါ်နေလဲ မစစ်နိုင်ဘူး။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich gebe Ihnen gern das Telefon von Ihrem Vater, er kann selbst erzählen. Oder Sie kommen in der Besuchszeit vorbei.",
+        "en": "I'm happy to put you through to your father's phone; he can tell you himself. Or you can come by during visiting hours.",
+        "my": "အဖေ့ဖုန်းကို လွှဲပေးမယ်၊ ကိုယ်တိုင် ပြောပြနိုင်တယ်။ ဒါမှမဟုတ် ဧည့်ချိန်မှာ လာခဲ့ပါ။"
+      },
+      {
+        "speaker": "Anruferin",
+        "de": "Er hört am Telefon sehr schlecht.",
+        "en": "He hears very badly on the phone.",
+        "my": "သူ ဖုန်းထဲမှာ အရမ်း နားမကြားဘူး။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Dann frage ich ihn, ob wir Ihnen Auskunft geben dürfen, und trage Sie als Ansprechpartnerin ein. Ich kann Sie danach zurückrufen.",
+        "en": "Then I'll ask him whether we may give you information and enter you as contact person. I can call you back afterwards.",
+        "my": "ဒါဆို သမီးကို သတင်းပေးခွင့်ရှိမရှိ သူ့ကို မေးပြီး ဆက်သွယ်ရမယ့်သူအဖြစ် ထည့်ပေးမယ်။ ပြီးရင် ပြန်ဖုန်းဆက်ပေးနိုင်တယ်။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-027",
+    "domain": "medical",
+    "cefr": "B1",
+    "title": "Calling the Lab About a Result",
+    "title_de": "Im Labor nach einem Befund fragen",
+    "situation": "The doctor needs the potassium value of a fictional patient before giving a drug. The result is not yet in the system. You call the lab.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich bräuchte",
+      "Ist der Wert schon",
+      "Können Sie mir den Wert",
+      "Ich notiere"
+    ],
+    "lines": [
+      {
+        "speaker": "Labor",
+        "de": "Zentrallabor, Schulz.",
+        "en": "Central lab, Schulz.",
+        "my": "ဓာတ်ခွဲခန်းချုပ်၊ Schulz ပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Hallo, hier ist Yamin von Station 5. Ich bräuchte einen Kaliumwert, Patient Peter Kraus, geboren am 3. Mai 1951.",
+        "en": "Hello, this is Yamin from ward 5. I need a potassium value, patient Peter Kraus, born 3 May 1951.",
+        "my": "မင်္ဂလာပါ၊ ဆောင် ၅ က ယမင်းပါ။ လူနာ Peter Kraus၊ ၁၉၅၁ မေ ၃ ရက်မွေး ရဲ့ ပိုတက်စီယမ်တန်ဖိုး လိုချင်လို့ပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Die Probe ist um halb acht gekommen. Ist der Wert schon fertig?",
+        "en": "The sample arrived at half past seven. Is the value ready yet?",
+        "my": "နမူနာက ခုနစ်နာရီခွဲမှာ ရောက်တယ်။ တန်ဖိုး ရပြီလား။"
+      },
+      {
+        "speaker": "Labor",
+        "de": "Moment … Ja, der Wert ist gerade gekommen, aber noch nicht freigegeben.",
+        "en": "One moment … Yes, the value has just come in but hasn't been released yet.",
+        "my": "ခဏ … ဟုတ်ကဲ့၊ တန်ဖိုး ခုလေးတင် ရလာပေမဲ့ မထုတ်ပြန်ရသေးဘူး။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Der Arzt wartet darauf. Können Sie mir den Wert vorab sagen?",
+        "en": "The doctor is waiting for it. Could you tell me the value in advance?",
+        "my": "ဆရာဝန်က စောင့်နေတယ်။ တန်ဖိုးကို ကြိုပြောပြနိုင်မလား။"
+      },
+      {
+        "speaker": "Labor",
+        "de": "Kalium 5,9. Das ist ein kritischer Wert, ich hätte Sie sowieso angerufen.",
+        "en": "Potassium 5.9. That is a critical value; I would have called you anyway.",
+        "my": "Kalium 5.9 ပါ။ ဒါ အန္တရာယ်ရှိတဲ့ တန်ဖိုးမို့ ဘာဖြစ်ဖြစ် ဖုန်းဆက်မှာပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich notiere: Kalium 5,9, um 8:10 Uhr, Frau Schulz. Ich gebe es sofort an den Arzt weiter. Danke!",
+        "en": "I'll note: potassium 5.9, at 8:10, Ms Schulz. I'll pass it on to the doctor right away. Thanks!",
+        "my": "မှတ်ထားမယ်၊ Kalium 5.9၊ ၈:၁၀၊ Frau Schulz။ ဆရာဝန်ကို ချက်ချင်း ပြောလိုက်မယ်။ ကျေးဇူးပါ!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-028",
+    "domain": "medical",
+    "cefr": "B1",
+    "title": "Ordering Patient Transport",
+    "title_de": "Einen Krankentransport bestellen",
+    "situation": "A fictional patient, Frau Roth (82), is being discharged to a care home and cannot walk far. You call the patient transport service.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich möchte einen Transport bestellen",
+      "im Rollstuhl",
+      "Wann können Sie",
+      "Die Adresse ist"
+    ],
+    "lines": [
+      {
+        "speaker": "Transportdienst",
+        "de": "Krankentransport, guten Tag.",
+        "en": "Patient transport, good afternoon.",
+        "my": "လူနာပို့ဆောင်ရေး၊ မင်္ဂလာပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Tag, Station 2 im Klinikum. Ich möchte einen Transport bestellen für Frau Roth, 82 Jahre.",
+        "en": "Hello, ward 2 at the hospital. I'd like to book transport for Mrs Roth, 82.",
+        "my": "မင်္ဂလာပါ၊ ဆေးရုံ ဆောင် ၂ ပါ။ Frau Roth (၈၂ နှစ်) အတွက် ကား မှာချင်လို့ပါ။"
+      },
+      {
+        "speaker": "Transportdienst",
+        "de": "Sitzend, im Rollstuhl oder liegend?",
+        "en": "Sitting, in a wheelchair or lying?",
+        "my": "ထိုင်ပြီးလား၊ ဘီးတပ်ကုလားထိုင်နဲ့လား၊ လှဲပြီးလား။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Im Rollstuhl, sie kann nur ein paar Schritte gehen. Sauerstoff braucht sie nicht.",
+        "en": "In a wheelchair; she can only walk a few steps. She doesn't need oxygen.",
+        "my": "ဘီးတပ်ကုလားထိုင်နဲ့ပါ၊ ခြေလှမ်း အနည်းငယ်ပဲ လျှောက်နိုင်တယ်။ အောက်ဆီဂျင် မလိုဘူး။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Sie geht ins Seniorenzentrum Lahnblick. Die Adresse ist Am Hang 4 in Wetzlar.",
+        "en": "She is going to the Lahnblick senior centre. The address is Am Hang 4 in Wetzlar.",
+        "my": "သူမ Lahnblick သက်ကြီးဂေဟာကို သွားမှာပါ။ လိပ်စာက Wetzlar၊ Am Hang 4 ပါ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Wann können Sie kommen? Am liebsten nach dem Mittagessen.",
+        "en": "When can you come? Preferably after lunch.",
+        "my": "ဘယ်တော့ လာနိုင်မလဲ။ နေ့လယ်စာပြီးရင် အကောင်းဆုံးပါ။"
+      },
+      {
+        "speaker": "Transportdienst",
+        "de": "Wir sind gegen 13:30 Uhr da. Bitte halten Sie den Überleitungsbogen und die Medikamente bereit.",
+        "en": "We'll be there around 1:30 pm. Please have the transfer form and medication ready.",
+        "my": "၁:၃၀ လောက် ရောက်မယ်။ လွှဲပြောင်းစာနဲ့ ဆေးတွေ အသင့်ထားပါ။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-029",
+    "domain": "medical",
+    "cefr": "B1",
+    "title": "Morning Care with a Resident with Dementia",
+    "title_de": "Morgenpflege bei einer Bewohnerin mit Demenz",
+    "situation": "Care home, early shift. Fictional resident Frau Hartmann (87) has dementia and does not want to get washed. You stay calm, give choices and use her life story.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Guten Morgen",
+      "Was möchten Sie zuerst",
+      "Ich zeige Ihnen",
+      "Wir machen das zusammen"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Morgen, Frau Hartmann. Ich bin Yamin. Haben Sie gut geschlafen?",
+        "en": "Good morning, Mrs Hartmann. I'm Yamin. Did you sleep well?",
+        "my": "မင်္ဂလာနံနက်ခင်းပါ Frau Hartmann၊ ယမင်းပါ။ ကောင်းကောင်း အိပ်ပျော်ခဲ့လား။"
+      },
+      {
+        "speaker": "Bewohnerin",
+        "de": "Wer sind Sie? Ich will nicht gewaschen werden!",
+        "en": "Who are you? I don't want to be washed!",
+        "my": "ဘယ်သူလဲ။ ရေမချိုးချင်ဘူး!"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich bin Ihre Pflegerin heute. Sie müssen nicht gleich aufstehen. Ich setze mich kurz zu Ihnen.",
+        "en": "I'm your carer today. You don't have to get up right away. I'll sit with you for a moment.",
+        "my": "ဒီနေ့ ပြုစုမယ့်သူပါ။ ချက်ချင်း ထစရာ မလိုပါဘူး။ ခဏ ဘေးမှာ ထိုင်နေမယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ihre Tochter hat erzählt, dass Sie früher immer schick angezogen waren. Ich zeige Ihnen zwei Blusen.",
+        "en": "Your daughter told us you always used to dress smartly. I'll show you two blouses.",
+        "my": "သမီးက အရင်က အမြဲ သပ်သပ်ရပ်ရပ် ဝတ်တတ်တယ်လို့ ပြောတယ်။ အင်္ကျီ နှစ်ထည် ပြမယ်။"
+      },
+      {
+        "speaker": "Bewohnerin",
+        "de": "Die blaue ist schön.",
+        "en": "The blue one is nice.",
+        "my": "အပြာရောင်က လှတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Die blaue, gut. Was möchten Sie zuerst machen, das Gesicht waschen oder die Zähne putzen?",
+        "en": "The blue one, good. What would you like to do first, wash your face or brush your teeth?",
+        "my": "အပြာ၊ ကောင်းပြီ။ ဘာအရင်လုပ်ချင်လဲ၊ မျက်နှာသစ်မလား သွားတိုက်မလား။"
+      },
+      {
+        "speaker": "Bewohnerin",
+        "de": "Das Gesicht. Aber das Wasser ist sicher kalt.",
+        "en": "My face. But the water is surely cold.",
+        "my": "မျက်နှာ။ ဒါပေမဲ့ ရေက အေးနေမှာပဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Fühlen Sie mal, es ist schön warm. Wir machen das zusammen, ganz in Ruhe.",
+        "en": "Feel it, it's nice and warm. We'll do it together, nice and calmly.",
+        "my": "စမ်းကြည့်ပါ၊ နွေးနေတယ်။ အတူတူ အေးအေးဆေးဆေး လုပ်ကြမယ်။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-030",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Talking with a Son at the Care Home",
+    "title_de": "Gespräch mit einem Sohn im Pflegeheim",
+    "situation": "Care home. The son of fictional resident Herr Vogel says his father has lost weight and is often alone. You listen, explain what the team does and agree on next steps.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Danke, dass Sie das ansprechen",
+      "Uns ist auch aufgefallen",
+      "Wir haben schon",
+      "Was halten Sie davon"
+    ],
+    "lines": [
+      {
+        "speaker": "Sohn",
+        "de": "Mein Vater sieht schlecht aus. Er hat abgenommen und sitzt den ganzen Tag allein im Zimmer.",
+        "en": "My father looks bad. He has lost weight and sits alone in his room all day.",
+        "my": "အဖေ နေမကောင်းသလို ဖြစ်နေတယ်။ ပိန်သွားပြီး တစ်နေကုန် အခန်းထဲ တစ်ယောက်တည်း ထိုင်နေတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Danke, dass Sie das ansprechen. Uns ist auch aufgefallen, dass er in drei Wochen zwei Kilo verloren hat.",
+        "en": "Thank you for raising this. We have also noticed that he lost two kilos in three weeks.",
+        "my": "ပြောပြတဲ့အတွက် ကျေးဇူးပါ။ သုံးပတ်အတွင်း နှစ်ကီလို ကျသွားတာ ကျွန်မတို့လည်း သတိထားမိတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Wir haben schon ein Ernährungsprotokoll angefangen und geben ihm zweimal am Tag Trinknahrung.",
+        "en": "We have already started a food chart and give him a nutritional drink twice a day.",
+        "my": "အစားမှတ်တမ်း စထားပြီး တစ်နေ့နှစ်ကြိမ် အာဟာရသောက်ဆေး ပေးနေပြီ။"
+      },
+      {
+        "speaker": "Sohn",
+        "de": "Und warum ist er nie beim Essen im Speisesaal?",
+        "en": "And why is he never in the dining room for meals?",
+        "my": "ဘာလို့ ထမင်းစားခန်းမမှာ မစားတာလဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Er sagt oft, dass er niemanden kennt. Was halten Sie davon, wenn wir ihn an den Tisch von Herrn Kuhn setzen? Die beiden waren beide Lokführer.",
+        "en": "He often says he doesn't know anyone. What do you think about seating him at Mr Kuhn's table? They were both train drivers.",
+        "my": "သူ ဘယ်သူ့မှ မသိဘူးလို့ ခဏခဏ ပြောတယ်။ Herr Kuhn ရဲ့ စားပွဲမှာ ထိုင်ခိုင်းရင် ဘယ်လိုလဲ၊ နှစ်ယောက်လုံး ရထားမောင်းသမား ဖြစ်ခဲ့ကြတယ်။"
+      },
+      {
+        "speaker": "Sohn",
+        "de": "Das ist eine gute Idee. Er erzählt gern von der Bahn.",
+        "en": "That's a good idea. He likes to talk about the railway.",
+        "my": "ကောင်းတဲ့အကြံပဲ။ အဖေ ရထားအကြောင်း ပြောရတာ ကြိုက်တယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Dann versuchen wir das ab morgen. Ich sage der Betreuungskraft Bescheid, und wir sprechen in zwei Wochen wieder über das Gewicht.",
+        "en": "Then we'll try it from tomorrow. I'll tell the activity assistant, and we'll talk about his weight again in two weeks.",
+        "my": "ဒါဆို မနက်ဖြန်ကစပြီး စမ်းကြည့်မယ်။ စောင့်ရှောက်ရေးဝန်ထမ်းကို ပြောထားမယ်၊ နှစ်ပတ်ကြာရင် ကိုယ်အလေးချိန်အကြောင်း ပြန်ပြောကြမယ်။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-031",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Handover in the Care Home",
+    "title_de": "Übergabe im Wohnbereich",
+    "situation": "Care home, change from early to late shift. You hand over three residents briefly and clearly.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Bei Frau",
+      "war heute",
+      "bitte im Blick behalten",
+      "Sonst gab es nichts Besonderes"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Bei Frau Lenz in Zimmer 3 war heute der Hausarzt. Sie bekommt ab heute Abend ein Antibiotikum wegen eines Harnwegsinfekts.",
+        "en": "Mrs Lenz in room 3 saw her GP today. From this evening she is getting an antibiotic for a urinary tract infection.",
+        "my": "အခန်း ၃ က Frau Lenz ဆီ ဒီနေ့ မိသားစုဆရာဝန် လာတယ်။ ဆီးလမ်းကြောင်းရောင်လို့ ဒီညကစပြီး ပဋိဇီဝဆေး ရမယ်။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Trinkt sie genug?",
+        "en": "Is she drinking enough?",
+        "my": "ရေ လုံလောက်အောင် သောက်လား။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Bis jetzt 900 Milliliter. Bitte im Blick behalten, das Ziel sind 1,5 Liter.",
+        "en": "900 ml so far. Please keep an eye on it; the target is 1.5 litres.",
+        "my": "အခုထိ 900 ml။ ဆက်စောင့်ကြည့်ပေးပါ၊ ပန်းတိုင်က 1.5 လီတာ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Herr Kuhn war heute Morgen sehr unruhig und wollte nach Hause. Nach dem Spaziergang im Garten war es besser.",
+        "en": "Mr Kuhn was very restless this morning and wanted to go home. After a walk in the garden it was better.",
+        "my": "Herr Kuhn ဒီမနက် အရမ်းဂနာမငြိမ်ဖြစ်ပြီး အိမ်ပြန်ချင်တယ်။ ဥယျာဉ်ထဲ လမ်းလျှောက်ပြီးတော့ ပိုကောင်းသွားတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Frau Sommer hatte einen Sturz ohne Verletzung, das Sturzprotokoll ist geschrieben und die Tochter ist informiert.",
+        "en": "Mrs Sommer had a fall without injury; the fall report is written and her daughter has been informed.",
+        "my": "Frau Sommer လဲတယ်၊ ဒဏ်ရာ မရှိဘူး။ လဲကျမှုမှတ်တမ်း ရေးပြီးပြီ၊ သမီးကိုလည်း အသိပေးပြီးပြီ။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Danke. Und die anderen?",
+        "en": "Thanks. And the others?",
+        "my": "ကျေးဇူး။ ကျန်တဲ့သူတွေကော။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Sonst gab es nichts Besonderes. Alle haben gegessen, die Medikamente für den Abend sind gestellt.",
+        "en": "Otherwise nothing special. Everyone has eaten; the evening medication is set out.",
+        "my": "ကျန်တာ ထူးခြားတာ မရှိဘူး။ အားလုံး စားပြီးပြီ၊ ညနေဆေးတွေ ပြင်ထားပြီ။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-032",
+    "domain": "medical",
+    "cefr": "B1",
+    "title": "Admission Talk on the Ward",
+    "title_de": "Aufnahmegespräch auf Station",
+    "situation": "A fictional patient, Herr Yilmaz (59), is admitted for a hernia operation tomorrow. You do the nursing admission: allergies, medication, aids, contact person.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Haben Sie Allergien",
+      "Welche Medikamente nehmen Sie",
+      "Wen dürfen wir",
+      "Haben Sie noch Fragen"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Tag, Herr Yilmaz. Ich nehme Sie jetzt auf, das dauert etwa zwanzig Minuten.",
+        "en": "Hello, Mr Yilmaz. I'm going to admit you now; it takes about twenty minutes.",
+        "my": "မင်္ဂလာပါ Herr Yilmaz။ အခု လက်ခံမှတ်တမ်း လုပ်မယ်၊ မိနစ် ၂၀ လောက် ကြာမယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Haben Sie Allergien, zum Beispiel gegen Medikamente, Pflaster oder Latex?",
+        "en": "Do you have any allergies, for example to medicines, plasters or latex?",
+        "my": "ဓာတ်မတည့်တာ ရှိလား၊ ဥပမာ ဆေး၊ ပလာစတာ ဒါမှမဟုတ် latex။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Gegen Penicillin, da bekomme ich Ausschlag.",
+        "en": "To penicillin; I get a rash.",
+        "my": "Penicillin နဲ့ မတည့်ဘူး၊ အဖုအပိမ့် ထွက်တယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Gut, das trage ich ein und Sie bekommen ein rotes Armband. Welche Medikamente nehmen Sie regelmäßig?",
+        "en": "Good, I'll note that and you'll get a red wristband. What medicines do you take regularly?",
+        "my": "ကောင်းပြီ၊ မှတ်ထားပြီး လက်ပတ်အနီ ပေးမယ်။ ပုံမှန် ဘာဆေးတွေ သောက်လဲ။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Eine Tablette für den Blutdruck und Aspirin.",
+        "en": "A tablet for blood pressure and aspirin.",
+        "my": "သွေးပေါင်ဆေး တစ်ပြားနဲ့ Aspirin။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Das Aspirin muss der Arzt vor der OP prüfen. Tragen Sie eine Brille oder ein Hörgerät, haben Sie Zahnersatz?",
+        "en": "The doctor needs to check the aspirin before the operation. Do you wear glasses or a hearing aid, do you have dentures?",
+        "my": "Aspirin ကို ခွဲစိတ်မခင် ဆရာဝန်က စစ်ရမယ်။ မျက်မှန်၊ နားကြားကိရိယာ ဝတ်လား၊ သွားတု ရှိလား။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Nur eine Lesebrille.",
+        "en": "Only reading glasses.",
+        "my": "စာဖတ်မျက်မှန်ပဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Wen dürfen wir anrufen, wenn etwas ist? Und haben Sie noch Fragen zu morgen?",
+        "en": "Whom may we call if something happens? And do you have any questions about tomorrow?",
+        "my": "တစ်ခုခုဖြစ်ရင် ဘယ်သူ့ကို ဖုန်းဆက်ရမလဲ။ မနက်ဖြန်အကြောင်း မေးစရာ ရှိသေးလား။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Meine Frau. Und: Ab wann darf ich nichts mehr essen?",
+        "en": "My wife. And: from when may I not eat anything any more?",
+        "my": "ဇနီးကို။ ပြီးတော့ ဘယ်အချိန်ကစပြီး မစားရတော့ဘူးလဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ab Mitternacht nichts mehr essen, klares Wasser bis sechs Uhr morgens.",
+        "en": "Nothing to eat from midnight; clear water until 6 a.m.",
+        "my": "သန်းခေါင်ကစပြီး ဘာမှမစားရ၊ ရေကြည်ကို မနက် ၆ နာရီအထိ သောက်လို့ရတယ်။"
+      }
+    ]
   }
 ]

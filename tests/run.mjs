@@ -9,7 +9,7 @@ import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articl
 import { makeCloze } from '../js/cloze.js';
 import { isDrillable, hasPlural, genusPool, recordGenus, mergeGenus, pluralChoices, genderHint, umlaut, seenIds, genusTodo, NO_PLURAL } from '../js/genus.js';
 import { saveReport, removeReport, mergeReports, reportList, reportsText } from '../js/reports.js';
-import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel, migrateDaily, needsDailyMigration, legacyLayoutsNeeded, layoutOf, handedIds } from '../js/daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel, migrateDaily, needsDailyMigration, legacyLayoutsNeeded, layoutOf, handedIds, inArea, SET_DOMAINS } from '../js/daily.js';
 import { validateAndImportProgress, defaultProgress } from '../js/store.js';
 import { buildLookup, lookupWord, splitSentences, wordCount, chunkHits, recordQuiz, saveDraft, mergeTexts } from '../js/texts.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
@@ -535,10 +535,21 @@ t('data: outside-practice list and OR dialogues', () => {
 });
 
 t('vocab: textbook tags well-formed, textbook additions present', () => {
-  vocab.forEach((v) => { if (v.textbooks !== undefined) ok(Array.isArray(v.textbooks) && v.textbooks.length && v.textbooks.every((b) => ['fokus', 'mib', 'linie1', 'fwt', 'kik', 'b1b2'].includes(b)), v.id + ' textbooks'); });
+  vocab.forEach((v) => { if (v.textbooks !== undefined) ok(Array.isArray(v.textbooks) && v.textbooks.length && v.textbooks.every((b) => ['fokus', 'mib', 'linie1', 'fwt', 'kik', 'b1b2', 'mibpf', 'mibmed', 'tel', 'alten', 'dik', 'train'].includes(b)), v.id + ' textbooks'); });
   ok(vocab.filter((v) => (v.textbooks || []).length).length >= 900, 'textbook-tagged entries');
   ok(manifest.vocab_files.includes('./data/vocab/medical-20.json'), 'medical-20 in manifest');
 });
 
+t('level sets: Grundpflege and Care home areas pick the right medical topics', () => {
+  const g = { domain: 'medical', topic: 'Grundpflege: Eating & Drinking' }, c = { domain: 'medical', topic: 'Care Home: Dementia Care' }, w = { domain: 'work', topic: 'Grundpflege' };
+  ok(inArea(g, 'grundpflege') && !inArea(c, 'grundpflege') && !inArea(w, 'grundpflege'), 'grundpflege');
+  ok(inArea(c, 'carehome') && !inArea(g, 'carehome'), 'carehome');
+  ok(inArea(g, 'medical') && inArea(c, 'all') && inArea(w, undefined), 'medical/all');
+  ok(SET_DOMAINS.some(([k]) => k === 'carehome'), 'Care home offered as a set area');
+  const n = vocab.filter((v) => inArea(v, 'carehome')).length;
+  ok(n >= 60, 'at least 60 care-home words in the data, got ' + n);
+  ok(vocab.filter((v) => inArea(v, 'grundpflege')).length >= 300, 'Grundpflege words');
+});
+t('level sets: label names the area', () => { eq(setLabel({ level: 'B1', domain: 'carehome', type: 'noun' }), 'B1 care-home nouns'); eq(setLabel({ level: 'all', domain: 'grundpflege', type: 'all' }), 'Grundpflege set'); });
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

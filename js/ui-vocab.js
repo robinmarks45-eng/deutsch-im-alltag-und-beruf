@@ -4,7 +4,7 @@ import { speakGerman } from './speech.js';
 import { headwordHtml, formsLineHtml, essentialForms } from './text.js';
 import { REPORT_FIELDS, saveReport, removeReport } from './reports.js';
 
-const filters = { q: '', type: 'all', cefr: 'all', domain: 'all', topic: 'all', register: 'all', status: 'all', tier: 'all', basis: 'all', sort: 'default' };
+const filters = { q: '', type: 'all', cefr: 'all', domain: 'all', topic: 'all', book: 'all', register: 'all', status: 'all', tier: 'all', basis: 'all', sort: 'default' };
 
 // Tier comes either from the frequency list or from the AI's judgement; say which, everywhere.
 export function tierLabel(v) {
@@ -17,8 +17,9 @@ export function tierLabel(v) {
 const PAGE_SIZE = 80;
 const DOMAIN_SHORT = { everyday: 'everyday', work: 'workplace', medical: 'nursing' };
 const TYPE_CHIPS = [['all', 'All'], ['noun', 'Nouns'], ['verb', 'Verbs'], ['adj', 'Adjectives'], ['phrase', 'Phrases']];
+const BOOK_NAMES = { fokus: 'Fokus Deutsch Pflege', mib: 'Menschen im Beruf Pflege B1/B2', linie1: 'Linie 1 Pflege', fwt: 'Im Beruf NEU Fachwortschatztrainer Pflege', kik: 'Kommunikation im Krankenhaus', b1b2: 'Deutsch B1/B2 in der Pflege', mibpf: 'Menschen im Beruf Pflege (A2 / Kursbuch)', mibmed: 'Menschen im Beruf Medizin', tel: 'Menschen im Beruf Telefontraining', alten: 'Deutsch für die Altenpflege', dik: 'Deutsch im Krankenhaus NEU', train: 'Trainingseinheiten Deutsch Pflege B1–B2' };
 let filtersOpen = false;
-const ADV_KEYS = ['domain', 'cefr', 'topic', 'register', 'status', 'tier', 'basis'];
+const ADV_KEYS = ['domain', 'cefr', 'topic', 'book', 'register', 'status', 'tier', 'basis'];
 const activeAdv = () => ADV_KEYS.filter((k) => filters[k] !== 'all').length + (filters.sort !== 'default' ? 1 : 0);
 let visibleLimit = PAGE_SIZE;
 
@@ -29,6 +30,8 @@ function getFilteredVocab(allVocab, progress) {
     if (filters.cefr !== 'all' && v.cefr !== filters.cefr) return false;
     if (filters.domain !== 'all' && v.domain !== filters.domain) return false;
     if (filters.topic !== 'all' && v.topic !== filters.topic) return false;
+    if (filters.book === 'any' && !(v.textbooks || []).length) return false;
+    if (filters.book !== 'all' && filters.book !== 'any' && !(v.textbooks || []).includes(filters.book)) return false;
     if (filters.register !== 'all' && v.register !== filters.register) return false;
     if (filters.status === 'fav' && !progress.favorites.includes(v.id)) return false;
     if (filters.status === 'weak' && st !== 'weak') return false;
@@ -176,7 +179,7 @@ export function renderVocab(container, ctx) {
         <option value="all" ${filters.domain==='all'?'selected':''}>All Domains</option>
         <option value="everyday" ${filters.domain==='everyday'?'selected':''}>Everyday</option>
         <option value="work" ${filters.domain==='work'?'selected':''}>Workplace</option>
-        <option value="medical" ${filters.domain==='medical'?'selected':''}>Surgical Nursing</option>
+        <option value="medical" ${filters.domain==='medical'?'selected':''}>Nursing</option>
       </select>
       <select id="f-cefr" aria-label="Level">
         <option value="all" ${filters.cefr==='all'?'selected':''}>All CEFR</option>
@@ -185,6 +188,11 @@ export function renderVocab(container, ctx) {
         <option value="C1" ${filters.cefr==='C1'?'selected':''}>C1</option>
       </select>
       <select id="f-topic" aria-label="Topic">${topicOptionsHtml()}</select>
+      <select id="f-book" aria-label="Textbook">
+        <option value="all" ${filters.book==='all'?'selected':''}>All words (any source)</option>
+        <option value="any" ${filters.book==='any'?'selected':''}>📘 In any nursing textbook</option>
+        ${Object.entries(BOOK_NAMES).map(([k, n]) => `<option value="${k}" ${filters.book===k?'selected':''}>📘 ${esc(n)}</option>`).join('')}
+      </select>
       <select id="f-register" aria-label="Register">
         <option value="all">All Registers</option>
         <option value="formal" ${filters.register==='formal'?'selected':''}>Formal</option>
@@ -259,6 +267,7 @@ export function renderVocab(container, ctx) {
   }
   bind('#f-cefr', 'cefr');
   bind('#f-topic', 'topic');
+  bind('#f-book', 'book');
   bind('#f-register', 'register');
   bind('#f-status', 'status');
   bind('#f-tier', 'tier');
@@ -380,7 +389,7 @@ export function buildVocabDetailModal(item, ctx) {
         </div>`).join('')}` : ''}
 
     ${item.freq_rank ? `<p class="small muted" style="margin:0.5rem 0 0;">Frequency: rank ≈ ${esc(item.freq_rank)} in a German film-subtitle word list (spoken language). Rank 1 is the most frequent word. Forms of one word are counted separately, so the true rank is a bit better.</p>` : ''}
-    ${(item.textbooks || []).length ? `<p class="small muted" style="margin:0.35rem 0 0;">📘 In nursing textbook word lists: ${item.textbooks.map((b) => ({ fokus: 'Fokus Deutsch Pflege', mib: 'Menschen im Beruf Pflege B1/B2', linie1: 'Linie 1 Pflege', fwt: 'Im Beruf NEU Fachwortschatztrainer Pflege', kik: 'Kommunikation im Krankenhaus', b1b2: 'Deutsch B1/B2 in der Pflege' })[b] || esc(b)).join(', ')}</p>` : ''}
+    ${(item.textbooks || []).length ? `<p class="small muted" style="margin:0.35rem 0 0;">📘 In nursing textbook word lists: ${item.textbooks.map((b) => BOOK_NAMES[b] || esc(b)).join(', ')}</p>` : ''}
     ${typeof item.zipf === 'number' ? `<p class="small muted" style="margin:0.35rem 0 0;">How common: ${'●'.repeat(Math.max(0, Math.min(5, Math.round(item.zipf - 1))))}${'○'.repeat(5 - Math.max(0, Math.min(5, Math.round(item.zipf - 1))))} (Zipf ${esc(item.zipf.toFixed(1))} in the <em>wordfreq</em> mix of German texts; 6 = very common, 3 = rare in general text${item.type === 'phrase' ? ', for a phrase its rarest word counts' : ''}; ward words are often rarer in general text than on the ward). Daily batches follow this order.</p>` : ''}
     <p class="small muted" style="margin:0.35rem 0 0;">${item.tier_basis === 'frequency'
       ? `Tier “${esc(item.tier)}” comes from that frequency rank (core ≤ 5,000, common ≤ 15,000, specialist above).`

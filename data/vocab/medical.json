@@ -34,16 +34,22 @@
     "plural": "Übergaben",
     "tier": "common",
     "freq_rank": 9251,
-    "study_order": 1243,
+    "study_order": 1257,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 3.94,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -91,7 +97,7 @@
       }
     ],
     "tier": "common",
-    "study_order": 5141,
+    "study_order": 5294,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "zipf": 3.33
@@ -131,17 +137,20 @@
     "plural": "Anordnungen",
     "tier": "common",
     "freq_rank": 9342,
-    "study_order": 967,
+    "study_order": 959,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 4.14,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -176,16 +185,20 @@
     "opposite": "nicht nüchtern",
     "tier": "common",
     "freq_rank": 5559,
-    "study_order": 882,
+    "study_order": 917,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 4.06,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -233,7 +246,7 @@
       }
     ],
     "tier": "common",
-    "study_order": 6236,
+    "study_order": 6410,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -271,13 +284,15 @@
     "opposite": "unauffällig",
     "tier": "common",
     "freq_rank": 11454,
-    "study_order": 652,
+    "study_order": 692,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 4.28,
     "textbooks": [
-      "mib"
+      "mib",
+      "mibmed",
+      "train"
     ]
   },
   {
@@ -315,16 +330,19 @@
     "valency": "in etwas (Akk) ausstrahlen",
     "tier": "common",
     "freq_rank": 38259,
-    "study_order": 3850,
+    "study_order": 3986,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 3.82,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -362,14 +380,18 @@
     "valency": "etwas (Akk) lindern",
     "tier": "common",
     "freq_rank": 12267,
-    "study_order": 5001,
+    "study_order": 5164,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 3.52,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -406,16 +428,20 @@
     "article": "der",
     "plural": "Verbandswechsel",
     "tier": "common",
-    "study_order": 4672,
+    "study_order": 4814,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 2.05,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -448,7 +474,7 @@
     "article": "die",
     "plural": "Wundheilungsstörungen",
     "tier": "specialist",
-    "study_order": 6251,
+    "study_order": 6425,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -456,7 +482,8 @@
     "textbooks": [
       "fwt",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -493,7 +520,7 @@
     "article": "die",
     "plural": "Fördermengen",
     "tier": "specialist",
-    "study_order": 5235,
+    "study_order": 5388,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -538,16 +565,20 @@
     "valency": "jemanden (Akk) an die Bettkante / in den Stand mobilisieren",
     "tier": "common",
     "freq_rank": 25832,
-    "study_order": 809,
+    "study_order": 758,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 3.74,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -584,13 +615,14 @@
     "article": "die",
     "plural": "Flüssigkeitsbilanzen",
     "tier": "specialist",
-    "study_order": 4832,
+    "study_order": 4982,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 2.96,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "train"
     ]
   },
   {
@@ -627,17 +659,21 @@
     "article": "die",
     "plural": "Ausscheidungen",
     "tier": "common",
-    "study_order": 2616,
+    "study_order": 2674,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 3.16,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -674,15 +710,19 @@
     "article": "die",
     "plural": "Händedesinfektionen",
     "tier": "common",
-    "study_order": 4651,
+    "study_order": 4788,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 2.06,
     "textbooks": [
+      "alten",
       "b1b2",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -734,7 +774,7 @@
       }
     ],
     "tier": "common",
-    "study_order": 2826,
+    "study_order": 2930,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -775,15 +815,21 @@
     "valency": "etwas (Akk) dokumentieren",
     "tier": "common",
     "freq_rank": 22666,
-    "study_order": 676,
+    "study_order": 717,
     "tier_basis": "ai_estimate",
     "common_mistake_lang": "en",
     "zipf": 4.26,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -821,17 +867,22 @@
     "plural": "Aufnahmen",
     "tier": "core",
     "freq_rank": 3422,
-    "study_order": 281,
+    "study_order": 292,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 4.8,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -864,7 +915,7 @@
     "article": "der",
     "plural": "Entlassungsbriefe",
     "tier": "common",
-    "study_order": 3389,
+    "study_order": 3523,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -908,16 +959,22 @@
     "plural": "Angehörigen",
     "tier": "common",
     "freq_rank": 14403,
-    "study_order": 564,
+    "study_order": 557,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 4.51,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   }
 ]

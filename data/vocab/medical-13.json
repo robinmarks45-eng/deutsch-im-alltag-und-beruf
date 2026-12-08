@@ -37,7 +37,7 @@
     "notes": "Clinical term: der Pulmo. In German, singular die Lunge is commonly used to refer to both lungs together.",
     "common_mistake": "Overusing the plural die Lungen where German prefers singular die Lunge.",
     "tier": "common",
-    "study_order": 558,
+    "study_order": 554,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2522",
@@ -46,10 +46,15 @@
     "common_mistake_lang": "de",
     "zipf": 4.02,
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -86,7 +91,7 @@
     "notes": "Clinical term: die Pleura. Strictly parietal pleura, while Lungenfell is visceral pleura.",
     "common_mistake": "Confusing Rippenfell (pleura) with Zwerchfell (diaphragm) or Bauchfell (peritoneum).",
     "tier": "specialist",
-    "study_order": 5561,
+    "study_order": 5730,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2523",
@@ -95,6 +100,7 @@
     "common_mistake_lang": "en",
     "zipf": 1.44,
     "textbooks": [
+      "dik",
       "kik"
     ]
   },
@@ -132,7 +138,7 @@
     "notes": "Clinical term: das Peritoneum. Key structure in abdominal surgery.",
     "common_mistake": "Using feminine article; all -fell anatomical terms are neuter (das Fell).",
     "tier": "specialist",
-    "study_order": 4419,
+    "study_order": 4557,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2524",
@@ -175,7 +181,7 @@
     "notes": "Four heart valves: Aorten-, Mitral-, Trikuspidal-, and Pulmonalklappe.",
     "common_mistake": "Confusing Herzklappe (valve) with Herzkammer (ventricle).",
     "tier": "specialist",
-    "study_order": 3687,
+    "study_order": 3816,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2525",
@@ -184,7 +190,8 @@
     "common_mistake_lang": "en",
     "zipf": 2.62,
     "textbooks": [
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -221,7 +228,7 @@
     "notes": "Clinical term: der Ventrikel. Important in cardiothoracic surgery and ICU monitoring.",
     "common_mistake": "Confusing Herzkammer (ventricle) with Vorhof (atrium).",
     "tier": "specialist",
-    "study_order": 3709,
+    "study_order": 3839,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2526",
@@ -230,8 +237,10 @@
     "common_mistake_lang": "en",
     "zipf": 2.61,
     "textbooks": [
+      "dik",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -268,7 +277,7 @@
     "notes": "Clinical term: das Atrium. Very common in peri-operative ECG monitoring (e.g., Vorhofflimmern).",
     "common_mistake": "Forgetting the umlaut in the plural: die Vorhöfe.",
     "tier": "specialist",
-    "study_order": 3063,
+    "study_order": 3140,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2527",
@@ -277,8 +286,11 @@
     "common_mistake_lang": "en",
     "zipf": 2.91,
     "textbooks": [
+      "dik",
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -315,7 +327,7 @@
     "notes": "Clinical term: der Thorax. Literally 'chest basket'.",
     "common_mistake": "Confusing Brustkorb (rib cage/thorax) with Brust (breast).",
     "tier": "common",
-    "study_order": 1743,
+    "study_order": 1755,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2528",
@@ -325,10 +337,13 @@
     "zipf": 3.12,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed"
     ]
   },
   {
@@ -365,7 +380,7 @@
     "notes": "Clinical term: das Diaphragma. Very common when explaining post-laparoscopic shoulder pain to patients.",
     "common_mistake": "Misspelling as 'Zwergfell' instead of Zwerchfell.",
     "tier": "specialist",
-    "study_order": 3388,
+    "study_order": 3503,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2529",
@@ -374,6 +389,7 @@
     "common_mistake_lang": "en",
     "zipf": 2.75,
     "textbooks": [
+      "dik",
       "kik"
     ]
   },
@@ -411,7 +427,7 @@
     "notes": "German lay synonym: die Vorsteherdrüse, though Prostata is universally used by both staff and patients.",
     "common_mistake": "Pronouncing it with stress on the second syllable; stress is on the first syllable (PRÓ-sta-ta).",
     "tier": "specialist",
-    "study_order": 2479,
+    "study_order": 2523,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2530",
@@ -423,7 +439,9 @@
     "textbooks": [
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -460,7 +478,7 @@
     "notes": "Clinical term: der Uterus. Very common on gynecological-surgical wards.",
     "common_mistake": "Confusing Gebärmutter (uterus) with Eierstock (ovary).",
     "tier": "specialist",
-    "study_order": 2377,
+    "study_order": 2406,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2531",
@@ -471,7 +489,9 @@
     "textbooks": [
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -508,7 +528,7 @@
     "notes": "Clinical term: das Ovar (plural: Ovarien). Notice the masculine article der Eierstock.",
     "common_mistake": "Using feminine article because it is a female organ; it is masculine (der Stock).",
     "tier": "specialist",
-    "study_order": 2938,
+    "study_order": 3013,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2532",
@@ -551,7 +571,7 @@
     "notes": "Clinical term: die Glandula suprarenalis. Produces stress hormones (cortisol, adrenaline).",
     "common_mistake": "Assuming it is part of the urinary tract; it is an endocrine gland.",
     "tier": "specialist",
-    "study_order": 5548,
+    "study_order": 5719,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2533",
@@ -601,7 +621,7 @@
     "notes": "Crucial in oncological surgery; removal increases the risk of postoperative lymphedema.",
     "common_mistake": "Confusing singular and plural; both are Lymphknoten (der / die).",
     "tier": "specialist",
-    "study_order": 2911,
+    "study_order": 2987,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2534",
@@ -613,7 +633,9 @@
       "b1b2",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -650,7 +672,7 @@
     "notes": "Often used alongside die Bauchdecke (abdominal wall/covering) in visceral surgery.",
     "common_mistake": "Forgetting the umlaut in plural: die Bauchwände.",
     "tier": "specialist",
-    "study_order": 4761,
+    "study_order": 4912,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2535",
@@ -696,7 +718,7 @@
     "notes": "Clinical term: das Kranium. Essential in trauma surgery (Unfallchirurgie) and neurosurgery.",
     "common_mistake": "Confusing Schädel (skull) with Gehirn (brain).",
     "tier": "common",
-    "study_order": 469,
+    "study_order": 493,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2536",
@@ -708,7 +730,8 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed"
     ]
   },
   {
@@ -745,7 +768,7 @@
     "notes": "Divided into HWS (cervical), BWS (thoracic), and LWS (lumbar) plus Kreuzbein and Steißbein.",
     "common_mistake": "Using Wirbelsäule when referring to a single vertebra (a single vertebra is der Wirbel).",
     "tier": "common",
-    "study_order": 815,
+    "study_order": 856,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2537",
@@ -754,11 +777,17 @@
     "common_mistake_lang": "en",
     "zipf": 3.62,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -795,7 +824,7 @@
     "notes": "Standard hospital abbreviation: HWS (C1–C7). Used constantly in trauma handovers.",
     "common_mistake": "Confusing HWS (Halswirbelsäule) with BWS or LWS.",
     "tier": "common",
-    "study_order": 4417,
+    "study_order": 4562,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2538",
@@ -804,9 +833,13 @@
     "common_mistake_lang": "en",
     "zipf": 2.66,
     "textbooks": [
+      "alten",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -843,7 +876,7 @@
     "notes": "Standard hospital abbreviation: BWS (Th1–Th12).",
     "common_mistake": "Mixing up Brustwirbelsäule (thoracic spine) and Brustbein (sternum).",
     "tier": "common",
-    "study_order": 6532,
+    "study_order": 6729,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2539",
@@ -851,9 +884,12 @@
     "common_mistake_lang": "en",
     "zipf": 2.13,
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -890,7 +926,7 @@
     "notes": "Standard hospital abbreviation: LWS (L1–L5). Most common site for degenerative spine surgery.",
     "common_mistake": "Confusing Lende (lumbar region/loin) with Leiste (groin).",
     "tier": "common",
-    "study_order": 5356,
+    "study_order": 5535,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2540",
@@ -900,8 +936,11 @@
     "zipf": 2.43,
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -938,7 +977,7 @@
     "notes": "Clinical term: der Discus intervertebralis. Very common in orthopedic and neurosurgical nursing.",
     "common_mistake": "Confusing Bandscheibe (spinal disc) with Kniescheibe (patella/kneecap).",
     "tier": "common",
-    "study_order": 3879,
+    "study_order": 4016,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2541",
@@ -947,8 +986,10 @@
     "common_mistake_lang": "en",
     "zipf": 2.81,
     "textbooks": [
+      "alten",
       "fokus",
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -985,7 +1026,7 @@
     "notes": "Clinical term: die Klavikula. Notice -bein in German bone names means 'bone', not 'leg' (all are das).",
     "common_mistake": "Thinking Schlüsselbein is in the leg because of -bein.",
     "tier": "common",
-    "study_order": 3690,
+    "study_order": 3827,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2542",
@@ -994,9 +1035,11 @@
     "common_mistake_lang": "en",
     "zipf": 2.85,
     "textbooks": [
+      "alten",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed"
     ]
   },
   {
@@ -1033,7 +1076,7 @@
     "notes": "Clinical term: die Skapula. Plural has umlaut and -er: die Schulterblätter.",
     "common_mistake": "Forgetting the umlaut in the plural form.",
     "tier": "common",
-    "study_order": 3905,
+    "study_order": 4041,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2543",
@@ -1042,11 +1085,14 @@
     "common_mistake_lang": "en",
     "zipf": 2.8,
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1083,7 +1129,7 @@
     "notes": "Clinical term: das Sternum (Sternotomie = surgical opening of the sternum).",
     "common_mistake": "Confusing Brustbein (sternum) with Schlüsselbein (clavicle).",
     "tier": "common",
-    "study_order": 4488,
+    "study_order": 4635,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2544",
@@ -1094,7 +1140,9 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1131,7 +1179,7 @@
     "notes": "Clinical term: die Costa (pl. Costae). Adequate analgesia is vital to prevent pneumonia.",
     "common_mistake": "Forgetting that Rippe is feminine (die Rippe).",
     "tier": "common",
-    "study_order": 711,
+    "study_order": 753,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2545",
@@ -1140,9 +1188,12 @@
     "common_mistake_lang": "en",
     "zipf": 3.74,
     "textbooks": [
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1179,7 +1230,7 @@
     "notes": "Clinical term: der Humerus. Very common fracture in elderly trauma patients.",
     "common_mistake": "Confusing Oberarmknochen (humerus) with Oberschenkelknochen (femur).",
     "tier": "common",
-    "study_order": 7030,
+    "study_order": 7235,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2546",
@@ -1189,7 +1240,8 @@
     "zipf": 1.96,
     "textbooks": [
       "fokus",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -1226,7 +1278,7 @@
     "notes": "Clinical term: die Ulna. Often paired with Speiche (radius) in trauma surgery.",
     "common_mistake": "Confusing Elle (ulna) with Speiche (radius); tip: Elle = Ellenbogen/little-finger side.",
     "tier": "common",
-    "study_order": 970,
+    "study_order": 1005,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2547",
@@ -1235,8 +1287,10 @@
     "common_mistake_lang": "en",
     "zipf": 3.99,
     "textbooks": [
+      "alten",
       "fokus",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -1273,7 +1327,7 @@
     "notes": "Clinical term: der Radius. Runs on the thumb side of the forearm.",
     "common_mistake": "Confusing Speiche (radius) with Speiseröhre (esophagus) due to similar spelling.",
     "tier": "common",
-    "study_order": 3008,
+    "study_order": 3141,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2548",
@@ -1283,7 +1337,9 @@
     "zipf": 3.03,
     "textbooks": [
       "fokus",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1320,7 +1376,7 @@
     "notes": "All -gelenk compounds are neuter (das Gelenk).",
     "common_mistake": "Using masculine or feminine article instead of das Handgelenk.",
     "tier": "common",
-    "study_order": 763,
+    "study_order": 804,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2549",
@@ -1329,9 +1385,13 @@
     "common_mistake_lang": "en",
     "zipf": 3.67,
     "textbooks": [
+      "alten",
       "b1b2",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1372,7 +1432,7 @@
     "notes": "Clinical term: die Pelvis. Also means 'basin' in general German (e.g., Waschbecken).",
     "common_mistake": "Confusing Becken (pelvis) with Hüfte (hip).",
     "tier": "common",
-    "study_order": 401,
+    "study_order": 421,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2550",
@@ -1381,11 +1441,15 @@
     "common_mistake_lang": "en",
     "zipf": 4.08,
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1422,7 +1486,7 @@
     "notes": "Hüft-TEP (Totalendoprothese) is one of the most frequent procedures on German orthopedic wards.",
     "common_mistake": "Forgetting the -s in genitive: des Hüftgelenks.",
     "tier": "common",
-    "study_order": 2279,
+    "study_order": 2385,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2551",
@@ -1433,7 +1497,10 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1470,7 +1537,7 @@
     "notes": "Clinical term: das Femur. Femoral neck fractures (Schenkelhalsfraktur) are daily routine in Unfallchirurgie.",
     "common_mistake": "Confusing Oberschenkelknochen (femur) with Unterschenkel (lower leg).",
     "tier": "common",
-    "study_order": 5814,
+    "study_order": 5994,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2552",
@@ -1482,7 +1549,9 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1519,7 +1588,7 @@
     "notes": "Clinical term: die Patella. Literally 'knee disc'.",
     "common_mistake": "Confusing Kniescheibe (patella) with Bandscheibe (intervertebral disc).",
     "tier": "common",
-    "study_order": 3775,
+    "study_order": 3915,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2553",
@@ -1529,7 +1598,9 @@
     "zipf": 2.84,
     "textbooks": [
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1566,7 +1637,7 @@
     "notes": "Clinical term: die Tibia. Larger weight-bearing bone of the lower leg.",
     "common_mistake": "Confusing Schienbein (tibia) with Wadenbein (fibula).",
     "tier": "common",
-    "study_order": 3199,
+    "study_order": 3333,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2554",
@@ -1575,9 +1646,12 @@
     "common_mistake_lang": "en",
     "zipf": 2.98,
     "textbooks": [
+      "alten",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1614,7 +1688,7 @@
     "notes": "Clinical term: die Fibula. Lies laterally alongside the tibia.",
     "common_mistake": "Confusing Wadenbein (fibula) with Schienbein (tibia).",
     "tier": "common",
-    "study_order": 6162,
+    "study_order": 6349,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2555",
@@ -1623,9 +1697,12 @@
     "common_mistake_lang": "en",
     "zipf": 2.22,
     "textbooks": [
+      "alten",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1662,7 +1739,7 @@
     "notes": "Abbreviated OSG (oberes Sprunggelenk) and USG (unteres Sprunggelenk) in German hospitals.",
     "common_mistake": "Translating 'ankle' only as Knöchel; Knöchel is the malleolus, while Sprunggelenk is the joint.",
     "tier": "common",
-    "study_order": 3543,
+    "study_order": 3681,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2556",
@@ -1671,7 +1748,8 @@
     "common_mistake_lang": "en",
     "zipf": 2.91,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibmed"
     ]
   },
   {
@@ -1708,7 +1786,7 @@
     "notes": "Heels are one of the highest-risk pressure points for bedridden surgical patients.",
     "common_mistake": "Confusing Ferse (heel) with Wade (calf).",
     "tier": "common",
-    "study_order": 849,
+    "study_order": 893,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2557",
@@ -1718,11 +1796,15 @@
     "zipf": 3.59,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1759,7 +1841,7 @@
     "notes": "Clinical prefix: Chondro- (e.g., Chondromalazie). Masculine noun (der Knorpel).",
     "common_mistake": "Confusing Knorpel (cartilage) with Knochen (bone).",
     "tier": "common",
-    "study_order": 3518,
+    "study_order": 3654,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2558",
@@ -1805,7 +1887,7 @@
     "notes": "Clinical term: die Tendo. Very common in hand surgery and trauma surgery.",
     "common_mistake": "Confusing Sehne (tendon: muscle to bone) with Band (ligament: bone to bone).",
     "tier": "common",
-    "study_order": 1236,
+    "study_order": 1282,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2559",
@@ -1817,7 +1899,8 @@
       "b1b2",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -1854,7 +1937,7 @@
     "notes": "Clinical term: das Ligament. Note article/plural: das Band, die Bänder (ligament/ribbon) vs. der Band (volume).",
     "common_mistake": "Using plural 'Bande' instead of die Bänder.",
     "tier": "common",
-    "study_order": 857,
+    "study_order": 901,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2560",
@@ -1866,7 +1949,9 @@
       "b1b2",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibpf",
+      "tel"
     ]
   },
   {
@@ -1907,7 +1992,7 @@
     "notes": "Usually used in the singular as a collective noun for a muscle group or the whole muscle system.",
     "common_mistake": "Confusing der Muskel (single muscle) with die Muskulatur (muscle group/system).",
     "tier": "common",
-    "study_order": 1761,
+    "study_order": 1847,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2561",
@@ -1917,7 +2002,9 @@
     "zipf": 3.5,
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1954,7 +2041,7 @@
     "notes": "All -gewebe compounds are neuter (das Gewebe).",
     "common_mistake": "Using plural when German prefers singular uncountable das Bindegewebe.",
     "tier": "common",
-    "study_order": 3018,
+    "study_order": 3149,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2562",
@@ -2004,7 +2091,7 @@
     "notes": "Clinical term: die Mukosa. Crucial hygiene distinction: never use alcohol-based skin disinfectant on mucosa!",
     "common_mistake": "Forgetting the umlaut in plural: die Schleimhäute.",
     "tier": "specialist",
-    "study_order": 2431,
+    "study_order": 2479,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2563",
@@ -2016,7 +2103,11 @@
       "b1b2",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2053,7 +2144,7 @@
     "notes": "Clinical term: die Subkutis (Subcutis). Daily term for heparin/insulin injections and wound depth assessment.",
     "common_mistake": "Injecting into muscle instead of Subkutis/Unterhautfettgewebe during s.c. injections.",
     "tier": "specialist",
-    "study_order": 6332,
+    "study_order": 6517,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2564",
@@ -2063,7 +2154,8 @@
     "common_mistake_lang": "en",
     "zipf": 1.72,
     "textbooks": [
-      "linie1"
+      "linie1",
+      "train"
     ]
   },
   {
@@ -2100,7 +2192,7 @@
     "notes": "Clinical term: die Medulla ossium. Always singular (uncountable).",
     "common_mistake": "Confusing Knochenmark (bone marrow) with Rückenmark (spinal cord).",
     "tier": "common",
-    "study_order": 3095,
+    "study_order": 3229,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2565",
@@ -2108,7 +2200,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "en",
-    "zipf": 3.01
+    "zipf": 3.01,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -2144,7 +2239,7 @@
     "notes": "Clinical term: die Capsula articularis. Frequently mentioned in orthopedic operative reports.",
     "common_mistake": "Using masculine article; Kapsel is feminine (die Kapsel).",
     "tier": "specialist",
-    "study_order": 9087,
+    "study_order": 9307,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2566",
@@ -2187,14 +2282,18 @@
     "notes": "Clinical synonym: die Arterie. Literally 'pulsating/beating vessel'.",
     "common_mistake": "Confusing Schlagader (artery) with Vene (vein).",
     "tier": "common",
-    "study_order": 4154,
+    "study_order": 4281,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2567",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "en",
-    "zipf": 2.33
+    "zipf": 2.33,
+    "textbooks": [
+      "mib",
+      "mibpf"
+    ]
   },
   {
     "type": "noun",
@@ -2230,7 +2329,7 @@
     "notes": "Clinical term: die Aorta. Central topic in vascular surgery (Gefäßchirurgie).",
     "common_mistake": "Confusing Hauptschlagader (aorta) with Halsschlagader (carotid artery).",
     "tier": "common",
-    "study_order": 4071,
+    "study_order": 4202,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2568",
@@ -2277,7 +2376,7 @@
     "notes": "Clinical term: die Arteria carotis (Karotis). Never palpate both sides simultaneously!",
     "common_mistake": "Confusing Halsschlagader (carotid artery) with Hauptschlagader (aorta).",
     "tier": "common",
-    "study_order": 3830,
+    "study_order": 3952,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2569",
@@ -2287,7 +2386,8 @@
     "zipf": 2.55,
     "textbooks": [
       "fwt",
-      "kik"
+      "kik",
+      "mibmed"
     ]
   },
   {
@@ -2328,7 +2428,7 @@
     "notes": "Carries blood back toward the heart. Everyday term for peripheral IV access (pVK).",
     "common_mistake": "Pronouncing the V like English 'f'; in Vene it is pronounced like English 'v'.",
     "tier": "common",
-    "study_order": 1123,
+    "study_order": 1116,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2570",
@@ -2338,8 +2438,13 @@
     "zipf": 3.54,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2376,7 +2481,7 @@
     "notes": "Clinical term: die Vena cava (superior / inferior). Crucial for understanding ZVK X-ray checks.",
     "common_mistake": "Confusing Hohlvene (vena cava) with Hauptschlagader (aorta).",
     "tier": "specialist",
-    "study_order": 6158,
+    "study_order": 6330,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2571",
@@ -2419,14 +2524,17 @@
     "notes": "Also used in capillarized blood glucose testing (Kapillarblut).",
     "common_mistake": "Using masculine article; it is feminine (die Kapillare).",
     "tier": "common",
-    "study_order": 3786,
+    "study_order": 3913,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2572",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.57
+    "zipf": 2.57,
+    "textbooks": [
+      "dik"
+    ]
   },
   {
     "type": "noun",
@@ -2462,7 +2570,7 @@
     "notes": "Three layers: Intima, Media, Adventitia. Frequent in vascular surgery reports.",
     "common_mistake": "Forgetting the umlaut in plural: die Gefäßwände.",
     "tier": "specialist",
-    "study_order": 5746,
+    "study_order": 5920,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2573",
@@ -2512,7 +2620,7 @@
     "notes": "Weak/mixed declension: Genitive des Nervs (or Nerven), plural die Nerven.",
     "common_mistake": "Confusing Nerv (nerve) with Sehne (tendon).",
     "tier": "common",
-    "study_order": 177,
+    "study_order": 173,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2574",
@@ -2521,7 +2629,10 @@
     "common_mistake_lang": "en",
     "zipf": 4.57,
     "textbooks": [
-      "kik"
+      "alten",
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -2558,7 +2669,7 @@
     "notes": "Clinical term: die Medulla spinalis. Always singular.",
     "common_mistake": "Confusing Rückenmark (spinal cord) with Knochenmark (bone marrow).",
     "tier": "common",
-    "study_order": 3003,
+    "study_order": 3074,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2575",
@@ -2602,7 +2713,7 @@
     "notes": "Clinical term: die Meningen (plural). Three layers: Dura mater, Arachnoidea, Pia mater.",
     "common_mistake": "Forgetting the umlaut in plural: die Hirnhäute.",
     "tier": "common",
-    "study_order": 4231,
+    "study_order": 4367,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2576",
@@ -2645,7 +2756,7 @@
     "notes": "Used in neurosurgery, spine surgery, and neurological assessments.",
     "common_mistake": "Confusing Nervenbahn (neural pathway) with Blutbahn (bloodstream).",
     "tier": "specialist",
-    "study_order": 6609,
+    "study_order": 6800,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2577",
@@ -2688,7 +2799,7 @@
     "notes": "Umbrella term covering Arterien, Venen, and Kapillaren. Neuter: das Gefäß.",
     "common_mistake": "Misspelling with ss instead of ß (Blutgefäß).",
     "tier": "common",
-    "study_order": 1703,
+    "study_order": 1715,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2578",
@@ -2699,7 +2810,10 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2741,7 +2855,7 @@
     "notes": "Clinical term: superfiziell. Used for wounds, vessels, and shallow breathing.",
     "common_mistake": "Confusing oberflächlich (superficial) with tiefgehend (deep-seated).",
     "tier": "core",
-    "study_order": 613,
+    "study_order": 605,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2579",
@@ -2788,7 +2902,7 @@
     "notes": "Clinical synonym: profund. Common in wound documentation and operative descriptions.",
     "common_mistake": "Using tiefgehend when simple tief is more natural for measurements (e.g., 3 cm tief).",
     "tier": "common",
-    "study_order": 3006,
+    "study_order": 3079,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "tiefgehenden",
@@ -2831,7 +2945,7 @@
     "notes": "Clinical term: unilateral. Not graded (no comparative/superlative in medical use).",
     "common_mistake": "Confusing einseitig (unilateral) with beidseitig (bilateral).",
     "tier": "core",
-    "study_order": 868,
+    "study_order": 853,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "einseitige",
@@ -2840,6 +2954,7 @@
     "common_mistake_lang": "en",
     "zipf": 4.21,
     "textbooks": [
+      "alten",
       "b1b2"
     ]
   },
@@ -2876,7 +2991,7 @@
     "notes": "Clinical term: bilateral (often abbreviated 'bds.' for beidseits in German charts).",
     "common_mistake": "Confusing beidseitig (adjective/adverb) with beidseits (adverb only).",
     "tier": "core",
-    "study_order": 1836,
+    "study_order": 1852,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2582",
@@ -2917,7 +3032,7 @@
     "notes": "Patient-safety critical! Always verify side marking (Seitenmarkierung) from the patient's perspective.",
     "common_mistake": "Mixing up the patient's right side with the examiner's right side.",
     "tier": "core",
-    "study_order": 3449,
+    "study_order": 3563,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "rechtsseitigen",
@@ -2925,7 +3040,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.73
+    "zipf": 2.73,
+    "textbooks": [
+      "alten"
+    ]
   },
   {
     "type": "adj",
@@ -2960,7 +3078,7 @@
     "notes": "Often abbreviated 'li.' in nursing documentation (e.g., Hüft-TEP li.).",
     "common_mistake": "Forgetting adjective endings when used before a noun (ein linksseitiger Befund).",
     "tier": "core",
-    "study_order": 3295,
+    "study_order": 3415,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "linksseitiges",
@@ -3005,7 +3123,7 @@
     "notes": "Clinical term: ossär. Very frequent in radiology and trauma discharge summaries.",
     "common_mistake": "Writing 'knochig' (bony/skinny in appearance) instead of knöchern (anatomically bony).",
     "tier": "specialist",
-    "study_order": 7544,
+    "study_order": 7741,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "knöcherne",
@@ -3047,7 +3165,7 @@
     "notes": "Derived from der Muskel. Often contrasted with knöchern (bony) or nerval (neural).",
     "common_mistake": "Confusing muskulär (relating to muscle) with muskulös (muscular/well-built physique).",
     "tier": "common",
-    "study_order": 3208,
+    "study_order": 3343,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2586",
@@ -3088,7 +3206,7 @@
     "notes": "Often paired with kardiovaskulär (cardiovascular) or zerebrovaskulär (cerebrovascular).",
     "common_mistake": "Pronouncing the v like 'f'; it is pronounced like English 'v'.",
     "tier": "specialist",
-    "study_order": 5497,
+    "study_order": 5671,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "vaskulären",
@@ -3130,7 +3248,7 @@
     "notes": "Key nursing precaution after axillary or inguinal lymph node dissection.",
     "common_mistake": "Omitting the 'h' in spelling (lymphatisch, not lympatisch).",
     "tier": "specialist",
-    "study_order": 5524,
+    "study_order": 5695,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "lymphatischen",
@@ -3172,7 +3290,7 @@
     "notes": "Used in clinical reports alongside neurologisch (neurological).",
     "common_mistake": "Confusing nerval (anatomically neural) with nervös (anxious/nervous).",
     "tier": "specialist",
-    "study_order": 6213,
+    "study_order": 6387,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "nervalen",
@@ -3217,7 +3335,7 @@
     "notes": "Standard term in postoperative motor checks (Motorik).",
     "common_mistake": "Confusing beweglich (joint/limb mobility) with mobil (patient's overall mobility).",
     "tier": "core",
-    "study_order": 719,
+    "study_order": 706,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2590",
@@ -3226,6 +3344,7 @@
     "common_mistake_lang": "en",
     "zipf": 3.84,
     "textbooks": [
+      "alten",
       "fwt"
     ]
   },
@@ -3262,7 +3381,7 @@
     "notes": "Participle adjective from versteifen. Used for both pathological stiffness and surgical fusion.",
     "common_mistake": "Confusing versteift (fused/stiff joint) with verspannt (tense muscle).",
     "tier": "common",
-    "study_order": 3967,
+    "study_order": 4105,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2591",
@@ -3305,7 +3424,7 @@
     "notes": "Clinical synonym: induriert. Important warning sign for infection, hematoma, or compartment syndrome.",
     "common_mistake": "Using hart instead of verhärtet when describing pathological tissue change.",
     "tier": "core",
-    "study_order": 2759,
+    "study_order": 2838,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2592",
@@ -3347,7 +3466,7 @@
     "notes": "Almost always combined with an adverb like gut, schlecht, stark, or regelrecht.",
     "common_mistake": "Confusing durchblutet (perfused with blood) with blutend (bleeding).",
     "tier": "core",
-    "study_order": 3910,
+    "study_order": 4044,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2593",
@@ -3356,10 +3475,14 @@
     "common_mistake_lang": "en",
     "zipf": 2.49,
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -3395,7 +3518,7 @@
     "notes": "Clinical synonym: ischämisch. Emergency sign after vascular or orthopedic surgery!",
     "common_mistake": "Splitting it into two words; minderdurchblutet is written as one compound adjective.",
     "tier": "specialist",
-    "study_order": 6567,
+    "study_order": 6756,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2594",
@@ -3446,7 +3569,7 @@
     "notes": "High-frequency dual-use verb in hospitals: anatomical supply AND clinical care/treatment.",
     "common_mistake": "Treating ver- as a separable prefix; versorgen is inseparable (versorgt, not 'vergesorgt').",
     "tier": "core",
-    "study_order": 252,
+    "study_order": 245,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2595",
@@ -3455,10 +3578,15 @@
     "common_mistake_lang": "en",
     "zipf": 4.47,
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -3499,14 +3627,20 @@
     "notes": "Inseparable with stress on -blu- when meaning 'to perfuse'. (Note: separable dúrchbluten means 'to bleed through a bandage'!).",
     "common_mistake": "Confusing inseparable durchblúten (perfuse) with separable dúrchbluten (blood soaking through a dressing).",
     "tier": "common",
-    "study_order": 3954,
+    "study_order": 4084,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2596",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.46
+    "zipf": 2.46,
+    "textbooks": [
+      "alten",
+      "mibmed",
+      "mibpf",
+      "train"
+    ]
   },
   {
     "type": "verb",
@@ -3546,7 +3680,7 @@
     "notes": "Takes accusative (etwas schädigen), unlike schaden which takes dative (etwas/jemandem schaden).",
     "common_mistake": "Using dative after schädigen instead of accusative (die Niere schädigen, not 'der Niere schädigen').",
     "tier": "common",
-    "study_order": 1515,
+    "study_order": 1528,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2597",
@@ -3555,7 +3689,10 @@
     "common_mistake_lang": "en",
     "zipf": 3.76,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -3596,7 +3733,7 @@
     "notes": "Used both transitively (einen Nerv verletzen) and reflexively (sich verletzen).",
     "common_mistake": "Adding ge- to the participle; verletzen is inseparable (verletzt, not 'geverletzt').",
     "tier": "core",
-    "study_order": 57,
+    "study_order": 55,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2598",
@@ -3605,8 +3742,12 @@
     "common_mistake_lang": "en",
     "zipf": 4.97,
     "textbooks": [
+      "alten",
       "b1b2",
-      "fokus"
+      "dik",
+      "fokus",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -3647,7 +3788,7 @@
     "notes": "Clinical term for incarcerated hernia: inkarzeriert. Separable prefix ein-.",
     "common_mistake": "Forgetting to separate ein- in main clauses (Der Nerv klemmt ein).",
     "tier": "specialist",
-    "study_order": 2194,
+    "study_order": 2217,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "einklemmt",
@@ -3655,7 +3796,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.38
+    "zipf": 3.38,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -3695,7 +3839,7 @@
     "notes": "Essential daily nursing action after drawing blood, removing IVs/arterial lines, or managing acute bleeding.",
     "common_mistake": "Confusing abdrücken (compress to stop bleeding) with ausdrücken (squeeze out fluid/pus).",
     "tier": "common",
-    "study_order": 2455,
+    "study_order": 2503,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "drücke",
@@ -3743,7 +3887,7 @@
     "notes": "Standard surgical verb in OP-Berichte. Note Partizip II has no ge- because of -ieren (freipräpariert).",
     "common_mistake": "Adding ge- in Partizip II ('freigepräpariert' is incorrect; use freipräpariert).",
     "tier": "specialist",
-    "study_order": 6898,
+    "study_order": 7095,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "präpariert",
@@ -3791,7 +3935,7 @@
     "notes": "Used both anatomically (organ displacement) and in nursing mobilization (Gewicht verlagern).",
     "common_mistake": "Confusing verlagern (shift/displace) with umlagern (reposition a patient in bed).",
     "tier": "specialist",
-    "study_order": 1471,
+    "study_order": 1488,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2602",
@@ -3840,7 +3984,7 @@
     "notes": "First part of the classic German pDMS check (periphere Durchblutung, Motorik, Sensibilität).",
     "common_mistake": "Using 'das Blut prüfen' (testing blood) instead of die Durchblutung prüfen (checking perfusion).",
     "tier": "core",
-    "study_order": 2927,
+    "study_order": 3035,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2603",
@@ -3886,7 +4030,7 @@
     "notes": "Ask the patient: 'Spüren Sie meine Berührung auf beiden Seiten gleich?' (Do you feel my touch equally on both sides?).",
     "common_mistake": "Confusing Sensibilität (physical sensation) with Empfindlichkeit (emotional sensitivity or pain tenderness).",
     "tier": "core",
-    "study_order": 3283,
+    "study_order": 3400,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "die Sensibilität zu überprüfen",
@@ -3933,7 +4077,7 @@
     "notes": "Crucial after nerve blocks (Plexusanästhesie), spinal anesthesia, and orthopedic/spine surgery.",
     "common_mistake": "Forgetting to check both active movement and strength against gentle resistance.",
     "tier": "core",
-    "study_order": 4135,
+    "study_order": 4270,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2605",
@@ -3979,7 +4123,7 @@
     "notes": "Der Ausfall here means 'functional loss/deficit' (not 'cancellation' or 'hair loss').",
     "common_mistake": "Misunderstanding Ausfälle as 'absences' in a neurological handover.",
     "tier": "core",
-    "study_order": 2684,
+    "study_order": 2787,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2606",
@@ -4025,7 +4169,7 @@
     "notes": "pDMS = periphere Durchblutung, Motorik, Sensibilität. One of the most used abbreviations on German surgical wards!",
     "common_mistake": "Documenting 'pDMS intakt' without actually checking all three components (blood flow, movement, sensation).",
     "tier": "common",
-    "study_order": 4970,
+    "study_order": 5123,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Anatomy Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2607",
@@ -4071,7 +4215,7 @@
     "notes": "Crucial on German wards because hospital pharmacies frequently switch generic brands; always verify the Wirkstoff (INN) rather than relying on trade names.",
     "common_mistake": "Confusing 'Wirkstoff' (active substance) with 'Medikament' (the finished drug product).",
     "tier": "common",
-    "study_order": 1661,
+    "study_order": 1676,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2608",
@@ -4080,8 +4224,13 @@
     "common_mistake_lang": "en",
     "zipf": 3.67,
     "textbooks": [
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4122,7 +4271,7 @@
     "notes": "Refers to the overall dosing scheme (amount + frequency), whereas 'Dosis' refers to a single measured quantity.",
     "common_mistake": "Using 'Dosis' when talking about the entire dosing schedule over time.",
     "tier": "common",
-    "study_order": 1308,
+    "study_order": 1318,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2609",
@@ -4131,9 +4280,15 @@
     "common_mistake_lang": "en",
     "zipf": 3.42,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4170,7 +4325,7 @@
     "notes": "Plural is 'Einzeldosen' (same irregular plural pattern as Dosis -> Dosen). Often abbreviated 'ED' on German charts.",
     "common_mistake": "Forming the plural as 'Einzeldosisse' instead of 'Einzeldosen'.",
     "tier": "common",
-    "study_order": 4441,
+    "study_order": 4582,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2610",
@@ -4179,7 +4334,10 @@
     "common_mistake_lang": "en",
     "zipf": 2.17,
     "textbooks": [
-      "kik"
+      "dik",
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -4220,7 +4378,7 @@
     "notes": "Often abbreviated 'THD' in German hospital documentation. Critical when combining fixed-schedule and PRN analgesics.",
     "common_mistake": "Forgetting to count PRN ('Bedarfsmedikation') doses toward the Tageshöchstdosis.",
     "tier": "common",
-    "study_order": 6032,
+    "study_order": 6210,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2611",
@@ -4270,7 +4428,7 @@
     "notes": "In pharmacovigilance, the formal technical term is 'unerwünschte Arzneimittelwirkung' (UAW).",
     "common_mistake": "Confusing 'Nebenwirkung' (side effect of one drug) with 'Wechselwirkung' (interaction between drugs).",
     "tier": "common",
-    "study_order": 646,
+    "study_order": 636,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Nebenwirkungen",
@@ -4280,9 +4438,14 @@
     "common_mistake_lang": "en",
     "zipf": 3.94,
     "textbooks": [
+      "alten",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4319,7 +4482,7 @@
     "notes": "Also covers drug-food interactions (e.g. grapefruit juice, dairy with certain antibiotics).",
     "common_mistake": "Using 'Wirkung' instead of 'Wechselwirkung' when two drugs affect each other.",
     "tier": "common",
-    "study_order": 1711,
+    "study_order": 1723,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2613",
@@ -4327,8 +4490,13 @@
     "common_mistake_lang": "en",
     "zipf": 3.64,
     "textbooks": [
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4365,14 +4533,17 @@
     "notes": "German equivalent of 'Kontraindikation'; both are widely used in clinical documentation and package inserts.",
     "common_mistake": "Confusing 'Gegenanzeige' (reason NOT to give a drug) with 'Anzeige' (report/display).",
     "tier": "common",
-    "study_order": 4029,
+    "study_order": 4155,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2614",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.42
+    "zipf": 2.42,
+    "textbooks": [
+      "dik"
+    ]
   },
   {
     "type": "noun",
@@ -4412,7 +4583,7 @@
     "notes": "In German nursing, you may only administer PRN medication if the physician has documented both the drug/dose AND the exact Indikation.",
     "common_mistake": "Omitting the Indikation when asking a doctor to order PRN medication.",
     "tier": "common",
-    "study_order": 2163,
+    "study_order": 2179,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2615",
@@ -4421,9 +4592,14 @@
     "common_mistake_lang": "en",
     "zipf": 3.4,
     "textbooks": [
+      "alten",
+      "dik",
       "fokus",
       "kik",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4460,14 +4636,17 @@
     "notes": "In surgical nursing, watch especially for respiratory depression (Atemdepression) as a key sign of opioid Überdosierung.",
     "common_mistake": "Confusing 'Überdosierung' with 'Überdosis' (both are correct, though 'Überdosierung' is more standard in clinical charts).",
     "tier": "common",
-    "study_order": 3586,
+    "study_order": 3717,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2616",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.66
+    "zipf": 2.66,
+    "textbooks": [
+      "train"
+    ]
   },
   {
     "type": "noun",
@@ -4503,7 +4682,7 @@
     "notes": "Often occurs when body weight changes significantly or when a patient spits out or vomits oral medication.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5834,
+    "study_order": 6012,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2617",
@@ -4545,7 +4724,7 @@
     "notes": "Often shortened to 'Wirkdauer' in everyday clinical German; both forms are standard.",
     "common_mistake": "Confusing 'Wirkungsdauer' (how long it lasts) with 'Wirkungseintritt' (how fast it starts).",
     "tier": "common",
-    "study_order": 4499,
+    "study_order": 4646,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2618",
@@ -4588,7 +4767,7 @@
     "notes": "Also commonly shortened to 'Wirkeintritt'. Essential when timing pre-mobilization analgesia on a surgical ward.",
     "common_mistake": "Using feminine 'die' instead of masculine 'der' (follows 'der Eintritt').",
     "tier": "common",
-    "study_order": 5090,
+    "study_order": 5234,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2619",
@@ -4631,7 +4810,7 @@
     "notes": "Usually used in the plural ('Absetzerscheinungen'). Neutral clinical term compared to 'Entzugserscheinungen' (which implies addiction).",
     "common_mistake": "Using 'Entzugserscheinungen' for non-addictive drugs like beta-blockers or steroids where 'Absetzerscheinungen' is more accurate.",
     "tier": "specialist",
-    "study_order": 7031,
+    "study_order": 7218,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Absetzerscheinungen",
@@ -4675,7 +4854,7 @@
     "notes": "In medical contexts, prefer 'Abhängigkeit' over 'Sucht' as it is more objective and less stigmatizing.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1017,
+    "study_order": 1012,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2621",
@@ -4683,7 +4862,8 @@
     "notes_lang": "en",
     "zipf": 4.1,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed"
     ]
   },
   {
@@ -4724,14 +4904,17 @@
     "notes": "Always paired with the preposition 'gegen' + accusative ('Resistenz gegen Penicillin').",
     "common_mistake": "Using 'für' instead of 'gegen' after 'Resistenz'.",
     "tier": "common",
-    "study_order": 2534,
+    "study_order": 2588,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2622",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.19
+    "zipf": 3.19,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -4767,7 +4950,7 @@
     "notes": "The formal regulatory synonym is 'Packungsbeilage'; healthcare professionals also consult the 'Fachinformation' (SmPC).",
     "common_mistake": "Adding '-s' or '-n' to form the plural; 'Beipackzettel' stays unchanged in the plural.",
     "tier": "common",
-    "study_order": 2667,
+    "study_order": 2734,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2623",
@@ -4777,9 +4960,13 @@
     "zipf": 2.62,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4816,7 +5003,7 @@
     "notes": "Many Hessian hospitals now use electronic equivalents (e.g. digitale Kurve / Meona), but 'Verordnungsblatt' remains standard in handovers.",
     "common_mistake": "Using masculine 'der' instead of neuter 'das' (follows 'das Blatt').",
     "tier": "common",
-    "study_order": 4450,
+    "study_order": 4589,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2624",
@@ -4859,7 +5046,7 @@
     "notes": "German hospitals use CIRS (Critical Incident Reporting System) to learn from near-misses and Medikationsfehler without blame.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4770,
+    "study_order": 4919,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2625",
@@ -4901,7 +5088,7 @@
     "notes": "Core safety standard taught in all German nursing programs (also written '6-R-Regel'). Often tested in the Kenntnisprüfung.",
     "common_mistake": "Forgetting the 6th 'R' (richtige Dokumentation) compared to the older 5-R-Regel.",
     "tier": "common",
-    "study_order": 471,
+    "study_order": 458,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2626",
@@ -4945,7 +5132,7 @@
     "notes": "Abbreviated 'BtM'. Regulated strictly under the German Betäubungsmittelgesetz (BtMG), e.g., Morphin, Fentanyl, Oxycodon, Piritramid.",
     "common_mistake": "Thinking 'Betäubungsmittel' only means surgical anesthesia; in hospital law it specifically means controlled narcotics.",
     "tier": "common",
-    "study_order": 2814,
+    "study_order": 2890,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2627",
@@ -4955,7 +5142,10 @@
     "zipf": 3.05,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -4992,7 +5182,7 @@
     "notes": "Entries in the BtM-Buch must be written in ink, never Tipp-Exed (mistakes are crossed out cleanly with signature and date), and archived for years.",
     "common_mistake": "Using correction fluid in the BtM-Buch—strictly forbidden under German law.",
     "tier": "common",
-    "study_order": 3263,
+    "study_order": 3374,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2628",
@@ -5035,7 +5225,7 @@
     "notes": "When pharmacy deliveries arrive on the ward, always unpack Kühlschrankware first so the cold chain (Kühlkette) is never broken.",
     "common_mistake": "Storing in-use insulin pens in the fridge when they should stay at room temperature after opening.",
     "tier": "common",
-    "study_order": 2496,
+    "study_order": 2545,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2629",
@@ -5078,7 +5268,7 @@
     "notes": "Watch for 'Schmuckkerbe' (decorative score line) vs. real 'Bruchkerbe'—check the Beipackzettel before splitting.",
     "common_mistake": "Calling capsules ('Kapseln') 'Tabletten'—different galenic forms have different swallowing/splitting rules.",
     "tier": "common",
-    "study_order": 573,
+    "study_order": 567,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2630",
@@ -5086,11 +5276,17 @@
     "notes_lang": "en",
     "zipf": 3.99,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -5127,7 +5323,7 @@
     "notes": "Abbreviated 'FTA' or 'Filmtabl.' on German medication charts. Never crush without checking a Sondengängigkeitsliste (tube-administration list).",
     "common_mistake": "Crushing a magensaftresistente Filmtablette for a patient with dysphagia.",
     "tier": "common",
-    "study_order": 4242,
+    "study_order": 4382,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2631",
@@ -5136,9 +5332,11 @@
     "common_mistake_lang": "en",
     "zipf": 2.26,
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ]
   },
   {
@@ -5175,7 +5373,7 @@
     "notes": "Often contains high sodium (Natrium) — relevant for surgical patients with hypertension or heart/renal failure.",
     "common_mistake": "Letting confused patients swallow a Brausetablette dry.",
     "tier": "common",
-    "study_order": 3187,
+    "study_order": 3284,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2632",
@@ -5184,8 +5382,11 @@
     "common_mistake_lang": "en",
     "zipf": 2.34,
     "textbooks": [
+      "dik",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -5222,7 +5423,7 @@
     "notes": "Patients with dysphagia often tilt their head slightly forward (chin down) when swallowing floating capsules.",
     "common_mistake": "Confusing 'Kapsel' (medication capsule) with 'Gelenkkapsel' (joint capsule) in surgical contexts.",
     "tier": "common",
-    "study_order": 723,
+    "study_order": 711,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2633",
@@ -5232,10 +5433,14 @@
     "zipf": 3.84,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -5276,7 +5481,7 @@
     "notes": "Abbreviated 'Tr.', 'Trpf.', or 'gtt.' (from Latin guttae) on German medication sheets. Holding the dropper at an angle changes drop size!",
     "common_mistake": "Misreading '20 gtt.' on a German Verordnungsblatt (gtt. = Tropfen).",
     "tier": "common",
-    "study_order": 461,
+    "study_order": 449,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2634",
@@ -5286,10 +5491,15 @@
     "zipf": 4.15,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -5326,7 +5536,7 @@
     "notes": "Medical synonym is 'Suppositorium' (abbreviated 'Supp.' on charts). Also beware: 'Gaumenzäpfchen' means uvula!",
     "common_mistake": "Confusing 'Zäpfchen' (suppository) with 'Stäbchen' (swab/rod).",
     "tier": "common",
-    "study_order": 2561,
+    "study_order": 2616,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2635",
@@ -5335,11 +5545,14 @@
     "common_mistake_lang": "en",
     "zipf": 2.69,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ]
   },
   {
@@ -5376,7 +5589,7 @@
     "notes": "In surgical wound care, never apply Salbe directly into deep open wounds unless explicitly ordered by the surgeon.",
     "common_mistake": "Using 'Salbe' and 'Creme' interchangeably; Salbe is oil-rich/occlusive, whereas Creme is a water-oil emulsion.",
     "tier": "common",
-    "study_order": 1156,
+    "study_order": 1155,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2636",
@@ -5386,10 +5599,13 @@
     "zipf": 3.5,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -5426,7 +5642,7 @@
     "notes": "Pronounced with a hard 'g' in German ([geːl]), not like English 'jell'. Also used for 'Ultraschallgel' and 'Gleitgel'.",
     "common_mistake": "Pronouncing 'Gel' like English 'gel' instead of German [geːl].",
     "tier": "common",
-    "study_order": 1003,
+    "study_order": 993,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2637",
@@ -5435,7 +5651,10 @@
     "common_mistake_lang": "en",
     "zipf": 3.6,
     "textbooks": [
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "tel"
     ]
   },
   {
@@ -5472,7 +5691,7 @@
     "notes": "Usually changed every 72 hours (Fentanyl) or 72–96 hours (Buprenorphin). Always wear gloves and fold used patches sticky-side inward before BtM disposal.",
     "common_mistake": "Forgetting to remove the old Schmerzpflaster before sticking on a new one (major overdose hazard!).",
     "tier": "common",
-    "study_order": 6079,
+    "study_order": 6255,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2638",
@@ -5515,7 +5734,7 @@
     "notes": "Standard on German surgical wards for low-molecular-weight heparins (NMH) like Clexane or Innohep.",
     "common_mistake": "Expelling the protective air bubble from a pre-filled LMWH syringe before injecting (causes bruising and dose loss).",
     "tier": "common",
-    "study_order": 3764,
+    "study_order": 3890,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2639",
@@ -5558,7 +5777,7 @@
     "notes": "Distinguish 'Brechampulle' (snap-open glass ampoule, single use) from 'Stechampulle' (rubber-stoppered vial).",
     "common_mistake": "Forgetting to check the concentration per milliliter vs. total content of the Ampulle.",
     "tier": "common",
-    "study_order": 2735,
+    "study_order": 2812,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2640",
@@ -5568,8 +5787,12 @@
     "zipf": 3.09,
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -5606,7 +5829,7 @@
     "notes": "Also called 'Durchstechflasche'. Many IV antibiotics on surgical wards come as dry powder in a Stechampulle.",
     "common_mistake": "Assuming the rubber stopper under the flip-off plastic cap is sterile (German hygiene guidelines require disinfecting it!).",
     "tier": "common",
-    "study_order": 5270,
+    "study_order": 5436,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2641",
@@ -5653,7 +5876,7 @@
     "notes": "Abbreviated 'KI' on German ward charts. Usually 50–100 ml carrier solution running over 15–60 minutes.",
     "common_mistake": "Running a Kurzinfusion too fast (e.g. Vancomycin must run slowly to avoid Red-Man-Syndrom).",
     "tier": "common",
-    "study_order": 4676,
+    "study_order": 4819,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2642",
@@ -5662,7 +5885,9 @@
     "common_mistake_lang": "en",
     "zipf": 2.05,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "dik",
+      "mibmed"
     ]
   },
   {
@@ -5699,7 +5924,7 @@
     "notes": "In PCA (patient-controlled analgesia) pumps on surgical wards, patients press a button to request a programmed 'Bolus'.",
     "common_mistake": "Using 'Bolusse' as the plural instead of 'Boli'.",
     "tier": "specialist",
-    "study_order": 5649,
+    "study_order": 5822,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2643",
@@ -5745,7 +5970,7 @@
     "notes": "Often called 'Dauertropfinfusion' (DTI) in formal nursing documentation.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4628,
+    "study_order": 4768,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2644",
@@ -5787,7 +6012,7 @@
     "notes": "Abbreviated 'b. B.' (bei Bedarf) on German charts. Requires clear trigger criteria (e.g. NRS >= 4, RR > 160 mmHg) and maximum daily dose.",
     "common_mistake": "Giving Bedarfsmedikation without checking when the last dose was given.",
     "tier": "common",
-    "study_order": 6053,
+    "study_order": 6230,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2645",
@@ -5797,7 +6022,9 @@
     "zipf": 1.05,
     "textbooks": [
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -5834,7 +6061,7 @@
     "notes": "Contrasts with 'Bedarfsmedikation' (PRN) and 'Einmalgabe' (single dose).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5642,
+    "study_order": 5812,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2646",
@@ -5880,7 +6107,7 @@
     "notes": "Patients in Germany often bring a 'Bundeseinheitlicher Medikationsplan' (BMP) with a QR code listing their Hausmedikation.",
     "common_mistake": "Confusing 'Hausmedikation' (patient's own home meds) with 'Hausliste' (the hospital's internal drug formulary).",
     "tier": "common",
-    "study_order": 4773,
+    "study_order": 4923,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2647",
@@ -5923,7 +6150,7 @@
     "notes": "Often called 'Single-Shot' in German surgical wards (especially for perioperative antibiotic prophylaxis).",
     "common_mistake": "Confusing 'Einmalgabe' (given once only) with 'Einzeldosis' (size of each individual dose in a repeated schedule).",
     "tier": "common",
-    "study_order": 5930,
+    "study_order": 6108,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2648",
@@ -5966,7 +6193,7 @@
     "notes": "Often blunt ('stumpf', red hub) to prevent needlestick injuries (Nadelstichverletzungen); NEVER used to inject a patient!",
     "common_mistake": "Using the same needle for drawing up from a rubber vial and injecting the patient.",
     "tier": "common",
-    "study_order": 6711,
+    "study_order": 6910,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2649",
@@ -6016,7 +6243,7 @@
     "notes": "In nursing documentation, distinguish 'Spritze' (the syringe) from 'Injektion' (the act of injecting).",
     "common_mistake": "Saying 'die Nadel' when you mean the entire 'Spritze'.",
     "tier": "common",
-    "study_order": 551,
+    "study_order": 537,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2650",
@@ -6029,7 +6256,11 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -6066,7 +6297,7 @@
     "notes": "Includes Messbecher (measuring cup), Dosierlöffel (dosing spoon), and orale Applikationsspritzen (ENFit/oral syringes).",
     "common_mistake": "Using IV Luer-Lock syringes for oral liquids—always use dedicated oral Dosierhilfen to prevent wrong-route errors.",
     "tier": "common",
-    "study_order": 6715,
+    "study_order": 6915,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2651",
@@ -6109,7 +6340,7 @@
     "notes": "Common types in German hospitals: Dosieraerosol (MDI), Pulverinhalator (DPI), and Vernebler (nebulizer). Rinsing after steroid inhalers prevents oral thrush (Soor).",
     "common_mistake": "Stressing the wrong syllable in plural: In-ha-la-TO-ren.",
     "tier": "common",
-    "study_order": 4139,
+    "study_order": 4266,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2652",
@@ -6155,7 +6386,7 @@
     "notes": "Everyday patient-friendly term for 'Analgetikum'. Use 'Schmerzmittel' when speaking with patients.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1265,
+    "study_order": 1278,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2653",
@@ -6164,10 +6395,14 @@
     "zipf": 3.44,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -6204,14 +6439,17 @@
     "notes": "Patient-friendly term for 'Antiphlogistikum'. On surgical wards, watch kidney function and gastric bleeding risk with NSAR.",
     "common_mistake": "Confusing 'Entzündungshemmer' (reduces inflammation) with 'Antibiotikum' (fights bacteria).",
     "tier": "common",
-    "study_order": 4883,
+    "study_order": 5030,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2654",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.95
+    "zipf": 1.95,
+    "textbooks": [
+      "dik"
+    ]
   },
   {
     "type": "noun",
@@ -6247,7 +6485,7 @@
     "notes": "Irregular Latin plural: 'das Antibiotikum' -> 'die Antibiotika'. Always check for penicillin/drug allergies before the first dose!",
     "common_mistake": "Saying 'Antibiotikums' instead of 'Antibiotika' in the plural.",
     "tier": "common",
-    "study_order": 765,
+    "study_order": 756,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2655",
@@ -6258,10 +6496,15 @@
     "zipf": 3.81,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -6298,7 +6541,7 @@
     "notes": "Everyday ward word for Protonenpumpenhemmer (PPI) such as Pantoprazol or Omeprazol.",
     "common_mistake": "Giving Pantoprazol together with breakfast instead of 30–60 minutes before eating.",
     "tier": "common",
-    "study_order": 5884,
+    "study_order": 6063,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2656",
@@ -6342,7 +6585,7 @@
     "notes": "Formal medical term is 'Laxans' (pl. Laxanzien). Common ward examples: Macrogol (Movicol), Lactulose, Natriumpicosulfat.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2414,
+    "study_order": 2444,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2657",
@@ -6352,7 +6595,11 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -6389,7 +6636,7 @@
     "notes": "Medical term is 'Hypnotikum'. On surgical wards, check if poor sleep is actually caused by pain before requesting a Schlafmittel.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2387,
+    "study_order": 2414,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2658",
@@ -6436,7 +6683,7 @@
     "notes": "Medical term is 'Sedativum' (pl. Sedativa). Watch for paradoxical agitation (paradoxe Reaktion) in elderly patients after benzodiazepines.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3269,
+    "study_order": 3380,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2659",
@@ -6444,9 +6691,12 @@
     "notes_lang": "en",
     "zipf": 2.79,
     "textbooks": [
+      "alten",
+      "dik",
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ]
   },
   {
@@ -6483,7 +6733,7 @@
     "notes": "Patient-friendly term for 'Antihypertensivum'. On surgical wards, ACE inhibitors/sartans are often held on the morning of surgery to avoid intraoperative hypotension.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4976,
+    "study_order": 5117,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2660",
@@ -6525,7 +6775,7 @@
     "notes": "Patient-friendly term for 'Diuretikum' (also called 'Wassertablette' colloquially by patients).",
     "common_mistake": "Confusing 'Entwässerungsmittel' (diuretic) with 'Abführmittel' (laxative).",
     "tier": "common",
-    "study_order": 4586,
+    "study_order": 4728,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2661",
@@ -6568,7 +6818,7 @@
     "notes": "Patients almost always say 'Blutverdünner'; in medical handovers, specify whether it is an Antikoagulans (e.g. DOAK/VKA) or Thrombozytenaggregationshemmer (e.g. ASS/Clopidogrel).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3553,
+    "study_order": 3671,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2662",
@@ -6610,7 +6860,7 @@
     "notes": "Patient-friendly term for 'Antidiabetikum'. Crucial on surgical wards because Metformin (lactic acidosis risk) and SGLT2 inhibitors (ketoacidosis risk) are typically held perioperatively.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6045,
+    "study_order": 6222,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2663",
@@ -6652,7 +6902,7 @@
     "notes": "Always dosed in 'Einheiten' (IE / I.E.), NEVER in milliliters! Use dedicated U-100 insulin pens or U-100 syringes only.",
     "common_mistake": "Confusing 'Einheiten' (IU) with milliliters (ml)—a dangerous high-alert medication error.",
     "tier": "common",
-    "study_order": 1385,
+    "study_order": 1401,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2664",
@@ -6662,10 +6912,13 @@
     "zipf": 3.34,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -6702,7 +6955,7 @@
     "notes": "In everyday German hospitals, 'Cortison' (or 'Kortison') is used loosely for all glucocorticoids (Prednisolon, Dexamethason, Hydrocortison).",
     "common_mistake": "Forgetting to check blood glucose in non-diabetic surgical patients receiving systemic steroids.",
     "tier": "common",
-    "study_order": 3672,
+    "study_order": 3804,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2665",
@@ -6746,14 +6999,17 @@
     "notes": "Very common on visceral/endocrine surgical wards (Strumektomie / Thyreoidektomie). Coffee, milk, and calcium block absorption!",
     "common_mistake": "Giving L-Thyroxin together with coffee, milk, or calcium tablets.",
     "tier": "common",
-    "study_order": 4389,
+    "study_order": 4526,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2666",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.2
+    "zipf": 2.2,
+    "textbooks": [
+      "train"
+    ]
   },
   {
     "type": "noun",
@@ -6789,7 +7045,7 @@
     "notes": "In Germany, vaccine batch numbers (Chargennummer) must be documented in the yellow Impfpass and the patient record.",
     "common_mistake": "Confusing 'Impfstoff' (the vaccine substance) with 'Impfung' (the act of vaccination).",
     "tier": "common",
-    "study_order": 1008,
+    "study_order": 999,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2667",
@@ -6798,7 +7054,8 @@
     "common_mistake_lang": "en",
     "zipf": 3.6,
     "textbooks": [
-      "kik"
+      "kik",
+      "mibmed"
     ]
   },
   {
@@ -6835,7 +7092,7 @@
     "notes": "Daily routine in Unfallchirurgie (trauma surgery). STIKO recommends boosters every 10 years (or after 5 years for dirty/deep wounds).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5615,
+    "study_order": 5790,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2668",
@@ -6877,7 +7134,7 @@
     "notes": "Standard IV fluids on German surgical wards are balanced solutions like Jonosteril, Ringer-Acetat, or Sterofundin.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5051,
+    "study_order": 5193,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2669",
@@ -6919,7 +7176,7 @@
     "notes": "Irregular plural: 'Lokalanästhetika'. Common examples: Lidocain (Xylocain), Ropivacain (Naropin), Bupivacain.",
     "common_mistake": "Confusing 'Lokalanästhetikum' (numbs a local region) with 'Narkosemittel' (general anesthesia).",
     "tier": "specialist",
-    "study_order": 5973,
+    "study_order": 6155,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2670",
@@ -6961,14 +7218,17 @@
     "notes": "Includes weak opioids (Tramadol, Tilidin) and strong BtM opioids (Morphin, Oxycodon, Hydromorphon, Piritramid/Dipidolor).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3522,
+    "study_order": 3633,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Opioide",
     "id": "md-2671",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.71
+    "zipf": 2.71,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -7004,7 +7264,7 @@
     "notes": "Patient-friendly word for oral muscle relaxants (e.g. Methocarbamol, Orphenadrin) used on orthopedic/trauma wards.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6718,
+    "study_order": 6918,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2672",
@@ -7050,7 +7310,7 @@
     "notes": "In German hospitals, nurses have 'Durchführungsverantwortung' (execution responsibility) and doctors have 'Anordnungsverantwortung' (prescribing responsibility).",
     "common_mistake": "Treating 'verordnen' as separable; the prefix 'ver-' is ALWAYS inseparable ('hat verordnet').",
     "tier": "core",
-    "study_order": 1583,
+    "study_order": 1598,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "verordnet",
@@ -7061,8 +7321,12 @@
     "zipf": 3.71,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -7103,7 +7367,7 @@
     "notes": "In Hessen and southern/western Germany, both 'Medikamente richten' and 'Medikamente stellen' are used daily for setting up pill dispensers.",
     "common_mistake": "Confusing 'Medikamente richten' (to prepare meds) with 'sich richten nach' (to follow/comply with).",
     "tier": "core",
-    "study_order": 430,
+    "study_order": 418,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2674",
@@ -7112,9 +7376,15 @@
     "common_mistake_lang": "en",
     "zipf": 4.7,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ]
   },
   {
@@ -7155,7 +7425,7 @@
     "notes": "Separable verb! In main clauses: 'Ich ziehe ... auf.' Never leave an unlabeled drawn-up syringe lying around (major safety rule).",
     "common_mistake": "Forgetting to separate the prefix 'auf-' in present/past tense ('ich ziehe auf', not 'ich aufziehe').",
     "tier": "core",
-    "study_order": 1487,
+    "study_order": 1501,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "aufgezogen",
@@ -7166,9 +7436,12 @@
     "clinical_note": true,
     "zipf": 3.79,
     "textbooks": [
+      "alten",
       "b1b2",
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -7209,7 +7482,7 @@
     "notes": "Always check the Fachinformation for the right diluent—some drugs precipitate in NaCl and require Glucose 5% or Aqua ad iniectabilia!",
     "common_mistake": "Confusing 'verdünnen' (to dilute a liquid) with 'auflösen' (to dissolve a powder/tablet).",
     "tier": "core",
-    "study_order": 2318,
+    "study_order": 2344,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "verdünnt",
@@ -7221,7 +7494,9 @@
     "zipf": 3.31,
     "textbooks": [
       "b1b2",
-      "fokus"
+      "fokus",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -7262,7 +7537,7 @@
     "notes": "Gentle swirling ('schwenken') prevents foaming when reconstituting antibiotics or protein-based drugs.",
     "common_mistake": "Forgetting to check that the solution is clear and particle-free after dissolving.",
     "tier": "core",
-    "study_order": 328,
+    "study_order": 316,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2677",
@@ -7271,9 +7546,11 @@
     "common_mistake_lang": "en",
     "zipf": 4.3,
     "textbooks": [
+      "alten",
       "b1b2",
       "fwt",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -7314,7 +7591,7 @@
     "notes": "Standard clinical hygiene and pharmacology verb. For BtM leftovers, discarding must be witnessed and co-signed in the BtM-Buch.",
     "common_mistake": "Using casual 'wegschmeißen' in formal nursing documentation instead of 'verwerfen' or 'entsorgen'.",
     "tier": "common",
-    "study_order": 3347,
+    "study_order": 3464,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "verworfen",
@@ -7325,7 +7602,9 @@
     "zipf": 3.76,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -7366,7 +7645,7 @@
     "notes": "Medical transitive usage takes 'haben' ('Wir haben das Medikament eingeschlichen'). Opposite of 'ausschleichen'.",
     "common_mistake": "Using 'sein' as auxiliary in transitive medical usage—use 'haben' when there is an accusative object ('hat eingeschlichen').",
     "tier": "specialist",
-    "study_order": 4294,
+    "study_order": 4429,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2679",
@@ -7375,7 +7654,9 @@
     "common_mistake_lang": "en",
     "zipf": 3.23,
     "textbooks": [
-      "b1b2"
+      "alten",
+      "b1b2",
+      "tel"
     ]
   },
   {
@@ -7416,7 +7697,7 @@
     "notes": "Very important clinical verb for steroids, opioids, beta-blockers, and benzodiazepines. Opposite: 'einschleichen'.",
     "common_mistake": "Using 'absetzen' when gradual tapering ('ausschleichen') is clinically required.",
     "tier": "specialist",
-    "study_order": 6293,
+    "study_order": 6477,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ausgeschlichen",
@@ -7464,7 +7745,7 @@
     "notes": "Separable verb ('spritzt ... nach'). Common in surgical outpatient clinics (Ambulanz) and recovery rooms (Aufwachraum).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6702,
+    "study_order": 6901,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2681",
@@ -7510,7 +7791,7 @@
     "notes": "Always wear disposable gloves when applying medicated ointments/gels to protect yourself from absorbing active substances.",
     "common_mistake": "Using 'anwenden' instead of 'auftragen' when specifically describing spreading an ointment or gel.",
     "tier": "core",
-    "study_order": 816,
+    "study_order": 802,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "aufgetragen",
@@ -7520,9 +7801,11 @@
     "common_mistake_lang": "en",
     "zipf": 3.77,
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -7563,7 +7846,7 @@
     "notes": "Verbs ending in '-ieren' never take 'ge-' in Partizip II ('hat inhaliert'). Standard postoperative respiratory care on surgical wards.",
     "common_mistake": "Saying 'geinhaliert' instead of 'inhaliert'.",
     "tier": "core",
-    "study_order": 1863,
+    "study_order": 1881,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "inhaliert",
@@ -7573,10 +7856,14 @@
     "common_mistake_lang": "en",
     "zipf": 3.05,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -7617,7 +7904,7 @@
     "notes": "Broader than 'mörsern' (covers cutting, splitting, or crushing). Inseparable prefix 'zer-'.",
     "common_mistake": "Crushing Retard- or magensaftresistente tablets without checking first.",
     "tier": "common",
-    "study_order": 2588,
+    "study_order": 2642,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zerkleinert",
@@ -7625,7 +7912,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.17
+    "zipf": 3.17,
+    "textbooks": [
+      "mibpf",
+      "train"
+    ]
   },
   {
     "type": "verb",
@@ -7665,7 +7956,7 @@
     "notes": "Derived from 'der Mörser' (mortar). Never crush cytotoxic/teratogenic drugs or mix different crushed drugs together in one mortar!",
     "common_mistake": "Crushing multiple different drugs together in the same mortar (risk of chemical incompatibility and tube clogging).",
     "tier": "specialist",
-    "study_order": 5779,
+    "study_order": 5957,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2685",
@@ -7674,7 +7965,8 @@
     "common_mistake_lang": "en",
     "zipf": 2.26,
     "textbooks": [
-      "kik"
+      "kik",
+      "train"
     ]
   },
   {
@@ -7715,7 +8007,7 @@
     "notes": "In German, medications 'wirken' (NEVER 'arbeiten' or 'funktionieren'!).",
     "common_mistake": "Saying 'Das Medikament arbeitet' instead of 'Das Medikament wirkt'.",
     "tier": "core",
-    "study_order": 72,
+    "study_order": 68,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2686",
@@ -7723,10 +8015,16 @@
     "common_mistake_lang": "en",
     "zipf": 4.9,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "tel",
+      "train"
     ]
   },
   {
@@ -7767,7 +8065,7 @@
     "notes": "Equally natural for symptoms easing ('der Schmerz lässt nach') and drug effects fading ('die Wirkung lässt nach').",
     "common_mistake": "Forgetting the vowel change in 3rd person singular: 'lässt nach' (not 'lasst nach').",
     "tier": "core",
-    "study_order": 1812,
+    "study_order": 1826,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "nachgelassen",
@@ -7775,7 +8073,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.58
+    "zipf": 3.58,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "verb",
@@ -7815,7 +8116,7 @@
     "notes": "Takes 'sein' in the perfect tense ('ist abgeklungen') because it expresses a change of state.",
     "common_mistake": "Using 'haben' instead of 'sein' ('hat abgeklungen' is incorrect; use 'ist abgeklungen').",
     "tier": "specialist",
-    "study_order": 4785,
+    "study_order": 4934,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "abgeklungen",
@@ -7823,7 +8124,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.99
+    "zipf": 2.99,
+    "textbooks": [
+      "dik"
+    ]
   },
   {
     "type": "adj",
@@ -7857,7 +8161,7 @@
     "notes": "Abbreviated 's. c.' on German charts. Typical sites: abdomen (around navel, >2 cm distance) or outer thigh.",
     "common_mistake": "Forgetting to pinch a skin fold or injecting too close to surgical incisions/hematomas.",
     "tier": "core",
-    "study_order": 3633,
+    "study_order": 3760,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2689",
@@ -7866,7 +8170,9 @@
     "common_mistake_lang": "en",
     "zipf": 2.63,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -7901,7 +8207,7 @@
     "notes": "Abbreviated 'i. v.' on charts. Fastest onset of action, but also highest risk for adverse reactions or paravasation.",
     "common_mistake": "Confusing 'intravenös' (into a vein) with 'intraarteriell' (into an artery).",
     "tier": "common",
-    "study_order": 2788,
+    "study_order": 2865,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2690",
@@ -7911,9 +8217,12 @@
     "zipf": 3.06,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -7948,7 +8257,7 @@
     "notes": "Abbreviated 'i. m.' on charts. Rarely used for routine analgesia in modern German hospitals due to abscess/nerve injury risks.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4247,
+    "study_order": 4386,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2691",
@@ -7957,8 +8266,10 @@
     "zipf": 2.26,
     "textbooks": [
       "b1b2",
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed"
     ]
   },
   {
@@ -7993,7 +8304,7 @@
     "notes": "Abbreviated 'p. o.' (per os) on German Verordnungsblätter.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1574,
+    "study_order": 1589,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2692",
@@ -8002,9 +8313,13 @@
     "zipf": 3.73,
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "tel",
+      "train"
     ]
   },
   {
@@ -8039,7 +8354,7 @@
     "notes": "Always check surgical contraindications (e.g., proctological surgery, neutropenia, severe hemorrhoids) before rectal administration.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3678,
+    "study_order": 3808,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2693",
@@ -8050,7 +8365,8 @@
       "b1b2",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -8086,7 +8402,7 @@
     "notes": "Contrast with 'systemisch' (acting throughout the whole body via the bloodstream).",
     "common_mistake": "Confusing 'topisch' (local/surface) with 'typisch' (typical).",
     "tier": "specialist",
-    "study_order": 5602,
+    "study_order": 5778,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Topische",
@@ -8130,7 +8446,7 @@
     "notes": "Useful when discussing analgesic choices with surgical patients who have gastritis or ulcer history.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4684,
+    "study_order": 4827,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "magenverträglicher",
@@ -8172,7 +8488,7 @@
     "notes": "Formal legal term is 'verschreibungspflichtig'. Germany uses electronic prescriptions (E-Rezept) via the Gesundheitskarte.",
     "common_mistake": "Confusing 'rezeptpflichtig' (needs doctor's prescription) with 'apothekenpflichtig' (pharmacy-only, no prescription needed).",
     "tier": "common",
-    "study_order": 2846,
+    "study_order": 2922,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2696",
@@ -8182,7 +8498,9 @@
     "zipf": 2.53,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -8218,7 +8536,7 @@
     "notes": "Germany has 3 tiers: freiverkäuflich (drugstore/supermarket), apothekenpflichtig (Apotheke only, no Rx), and rezeptpflichtig (Rx required).",
     "common_mistake": "Expecting to buy standard painkillers like Paracetamol or Ibuprofen in a German supermarket or Drogerie.",
     "tier": "common",
-    "study_order": 5093,
+    "study_order": 5237,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2697",
@@ -8228,7 +8546,9 @@
     "zipf": 1.81,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -8263,7 +8583,7 @@
     "notes": "Uses the German 'sein + zu + Infinitiv' passive-modal construction ('ist einzunehmen' = must be taken).",
     "common_mistake": "Confusing 'nüchtern' in medication timing (30–60 min before food) with 'nüchtern' before surgery (no food/drink for hours).",
     "tier": "common",
-    "study_order": 3042,
+    "study_order": 3152,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Giving a formal medication timing instruction on charts or in patient education",
@@ -8309,7 +8629,7 @@
     "notes": "One of the most frequent daily ward expressions across Germany. Many hospitals have a 'Nicht stören – Medikamente werden gestellt' sign or vest.",
     "common_mistake": "Translating literally as 'put/place medications' instead of 'prepare/dispense into pill cups'.",
     "tier": "core",
-    "study_order": 1303,
+    "study_order": 1367,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Describing the core nursing routine of sorting and preparing patient medications",
@@ -8355,7 +8675,7 @@
     "notes": "Standard phrase used in both everyday handovers and practical nursing exams.",
     "common_mistake": "Using 'füllen' ('eine Spritze füllen') instead of idiomatic 'eine Spritze aufziehen'.",
     "tier": "common",
-    "study_order": 3426,
+    "study_order": 3544,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Describing the aseptic preparation of an injectable medication",
@@ -8401,7 +8721,7 @@
     "notes": "Patient education ('Anleitung zum selbstständigen subkutanen Spritzen') is a key nursing task before discharge after orthopedic/trauma surgery.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5336,
+    "study_order": 5494,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Describing or instructing subcutaneous injection technique",
@@ -8446,7 +8766,7 @@
     "notes": "Very natural phrase for shift handovers (Übergabe) and pain reassessment documentation.",
     "common_mistake": "Saying 'die Wirkung geht weg' instead of the natural clinical expression 'die Wirkung lässt nach'.",
     "tier": "common",
-    "study_order": 592,
+    "study_order": 637,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Reporting that a medication's therapeutic effect is diminishing",
@@ -8492,7 +8812,7 @@
     "notes": "Nurses observe and report clinical changes (pain, lab values, side effects) so physicians can adjust the dose.",
     "common_mistake": "Using 'wechseln' ('die Dosis wechseln') instead of 'die Dosis anpassen' or 'ändern'.",
     "tier": "common",
-    "study_order": 2343,
+    "study_order": 2434,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Discussing modification of medication strength or frequency with physicians",
@@ -8538,7 +8858,7 @@
     "notes": "Essential on surgical wards both for anesthesia safety (aspiration prevention) and for absorption of fasting-dependent drugs.",
     "common_mistake": "Forgetting to remove water carafes or snacks from the bedside table when a patient must stay fasting.",
     "tier": "common",
-    "study_order": 4527,
+    "study_order": 4670,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pharmacology & Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Emphasizing fasting requirements for surgery or medication absorption",
@@ -8590,7 +8910,7 @@
     "notes": "Covers surgery of abdominal organs (stomach, intestines, liver, gallbladder, pancreas, thyroid). Often abbreviated as 'VCH' on German ward boards.",
     "common_mistake": "Spelling it with 'z' instead of 'sz' (*Vizeralschirurgie) or pronouncing 'sz' like 'sch'; it is pronounced [vɪstseˈʁaːl...].",
     "tier": "specialist",
-    "study_order": 6264,
+    "study_order": 6451,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2705",
@@ -8638,7 +8958,7 @@
     "notes": "In German hospitals, Unfallchirurgie is usually combined with Orthopädie (O&U / UCH) and handles fractures, soft-tissue injuries, and polytrauma.",
     "common_mistake": "Confusing Unfallchirurgie (surgical trauma care) with Notfallmedizin (emergency medicine in general).",
     "tier": "specialist",
-    "study_order": 3405,
+    "study_order": 3540,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2706",
@@ -8648,7 +8968,9 @@
     "common_mistake_lang": "en",
     "zipf": 2.94,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -8689,7 +9011,7 @@
     "notes": "Focuses on the musculoskeletal system (bones, joints, ligaments, spine). Often paired with Unfallchirurgie.",
     "common_mistake": "Omitting the umlaut (*Orthopadie) or misspelling the 'th' (*Ortopädie).",
     "tier": "common",
-    "study_order": 1383,
+    "study_order": 1439,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2707",
@@ -8701,7 +9023,9 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -8742,7 +9066,7 @@
     "notes": "Treats arterial and venous diseases (e.g., pAVK, aneurysms, dialysis shunts). Post-op nursing emphasizes DMS checks (Durchblutung, Motorik, Sensibilität).",
     "common_mistake": "Using 'ss' instead of 'ß' after the long vowel 'ä' (*Gefässchirurgie is Swiss standard, not German standard).",
     "tier": "specialist",
-    "study_order": 4868,
+    "study_order": 5029,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2708",
@@ -8794,7 +9118,7 @@
     "notes": "Handles surgical treatment of the brain, spinal cord, and peripheral nerves. Often abbreviated 'NCH'.",
     "common_mistake": "Confusing Neurochirurgie (surgical) with Neurologie (non-surgical/conservative neurology).",
     "tier": "specialist",
-    "study_order": 4569,
+    "study_order": 4720,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2709",
@@ -8842,7 +9166,7 @@
     "notes": "Covers non-cardiac chest surgery (lungs, pleura, mediastinum, chest wall). Post-op nursing focuses heavily on breathing exercises and chest drain monitoring.",
     "common_mistake": "Pronouncing 'Th' like English 'th'; in German 'Thorax' is pronounced with a hard [t] ('Torax').",
     "tier": "specialist",
-    "study_order": 6959,
+    "study_order": 7164,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2710",
@@ -8890,7 +9214,7 @@
     "notes": "Handles bypass surgery, heart valve replacements, and heart transplants. Smaller regional hospitals transfer these patients to specialized heart centers.",
     "common_mistake": "Confusing Herzchirurgie (open/surgical heart operations) with Kardiologie (internal medicine/catheter-based heart care).",
     "tier": "specialist",
-    "study_order": 5926,
+    "study_order": 6105,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2711",
@@ -8938,7 +9262,7 @@
     "notes": "Treats diseases of the urinary tract (kidneys, bladder, ureters) and male reproductive organs. Common procedures include TUR-P and kidney stone removal.",
     "common_mistake": "Confusing Urologie (urinary tract surgery/medicine) with Nephrologie (internal medicine for kidney function and dialysis).",
     "tier": "common",
-    "study_order": 2080,
+    "study_order": 2177,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2712",
@@ -8949,7 +9273,9 @@
     "zipf": 2.87,
     "textbooks": [
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "train"
     ]
   },
   {
@@ -8990,7 +9316,7 @@
     "notes": "Often shortened colloquially among hospital staff to 'die Gyn'. Combined with Geburtshilfe (obstetrics) in most German clinics.",
     "common_mistake": "Mispronouncing 'y' as [i] instead of [y] or forgetting the umlaut in 'ä'.",
     "tier": "common",
-    "study_order": 1579,
+    "study_order": 1648,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary. Plural added from the nursing textbook word list (December 2026).",
     "id": "md-2713",
@@ -9002,7 +9328,10 @@
     "textbooks": [
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -9043,7 +9372,7 @@
     "notes": "In German hospitals, this specialty focuses heavily on reconstruction after burns, trauma, chronic wounds, or tumor resections—not just cosmetic surgery.",
     "common_mistake": "Forgetting to decline the adjective 'Plastische' after prepositions (e.g., 'in der Plastischen Chirurgie', not *'in der Plastische Chirurgie').",
     "tier": "specialist",
-    "study_order": 2563,
+    "study_order": 2679,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2714",
@@ -9091,7 +9420,7 @@
     "notes": "Specialized surgical care for infants, children, and adolescents, including congenital malformations and pediatric trauma.",
     "common_mistake": "Saying *Kindchirurgie instead of Kinderchirurgie (always uses plural 'Kinder-').",
     "tier": "specialist",
-    "study_order": 5949,
+    "study_order": 6127,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2715",
@@ -9099,7 +9428,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.28
+    "zipf": 2.28,
+    "textbooks": [
+      "mibpf"
+    ]
   },
   {
     "type": "noun",
@@ -9139,7 +9471,7 @@
     "notes": "In everyday German hospital speech, staff often just say 'die Innere'. Encompasses cardiology, gastroenterology, pneumology, nephrology, and oncology.",
     "common_mistake": "Forgetting adjective declension: 'in der Inneren Medizin' (dative), 'auf der Inneren Medizin'.",
     "tier": "common",
-    "study_order": 438,
+    "study_order": 426,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Inneren Medizin",
@@ -9187,7 +9519,7 @@
     "notes": "Subspecialty of internal medicine dealing with heart diseases. Surgical nurses frequently coordinate preoperative cardiac clearance ('kardiologische Freigabe') with this department.",
     "common_mistake": "Spelling with 'c' (*Cardiologie) instead of German 'K' (Kardiologie).",
     "tier": "common",
-    "study_order": 1894,
+    "study_order": 1913,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2717",
@@ -9198,7 +9530,9 @@
     "zipf": 3.04,
     "textbooks": [
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -9239,7 +9573,7 @@
     "notes": "In Germany, 'Pneumologie' is much more common than 'Pulmologie' (which is also sometimes heard). Remember to pronounce the initial 'P' in German: [pnɔɪ̯moloˈɡiː].",
     "common_mistake": "Dropping the 'p' sound like in English 'pneumonia'; in German, both 'p' and 'n' are clearly pronounced.",
     "tier": "common",
-    "study_order": 3974,
+    "study_order": 4103,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2718",
@@ -9287,7 +9621,7 @@
     "notes": "Deals with the digestive tract, liver, gallbladder, and pancreas. Performs gastroscopies, colonoscopies, and ERCPs.",
     "common_mistake": "Shortening the spelling to *Gastrologie; the full root 'entero' (intestine) must be included.",
     "tier": "common",
-    "study_order": 3801,
+    "study_order": 3927,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2719",
@@ -9295,7 +9629,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.56
+    "zipf": 2.56,
+    "textbooks": [
+      "mibmed",
+      "mibpf"
+    ]
   },
   {
     "type": "noun",
@@ -9335,7 +9673,7 @@
     "notes": "Focuses on the diagnosis and medical treatment of cancer. Closely linked to surgical wards via weekly Tumorboards.",
     "common_mistake": "Spelling with 'c' (*Oncologie) instead of German 'k'.",
     "tier": "common",
-    "study_order": 2681,
+    "study_order": 2750,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2720",
@@ -9346,7 +9684,8 @@
     "zipf": 3.11,
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "mibmed"
     ]
   },
   {
@@ -9387,7 +9726,7 @@
     "notes": "Handles X-rays (Röntgen), CT, MRI (MRT), and interventional procedures like CT-guided punctures or drainages.",
     "common_mistake": "Confusing Radiologie (diagnostic/interventional imaging) with Strahlentherapie (radiation therapy for cancer).",
     "tier": "common",
-    "study_order": 1964,
+    "study_order": 1983,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2721",
@@ -9398,7 +9737,8 @@
     "zipf": 2.99,
     "textbooks": [
       "kik",
-      "linie1"
+      "linie1",
+      "mibmed"
     ]
   },
   {
@@ -9439,7 +9779,7 @@
     "notes": "Aims to relieve pain, nausea, dyspnea, and psychological distress in patients with incurable, life-limiting illnesses.",
     "common_mistake": "Assuming Palliativmedizin only begins in the final hours of life; it can start months or years earlier alongside other treatments.",
     "tier": "common",
-    "study_order": 3410,
+    "study_order": 3528,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2722",
@@ -9449,7 +9789,9 @@
     "common_mistake_lang": "en",
     "zipf": 2.74,
     "textbooks": [
-      "linie1"
+      "linie1",
+      "mibmed",
+      "train"
     ]
   },
   {
@@ -9490,14 +9832,17 @@
     "notes": "The clinical Latin/Greek term is 'Cholezystektomie' (abbreviated 'CHE'). Use 'Gallenblasenentfernung' when speaking clearly with patients.",
     "common_mistake": "Saying *Gallenentfernung instead of Gallenblasenentfernung (the gallbladder is removed, not bile itself).",
     "tier": "specialist",
-    "study_order": 8772,
+    "study_order": 8992,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2723",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.18
+    "zipf": 1.18,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -9537,7 +9882,7 @@
     "notes": "Medical term: 'Appendektomie'. Although anatomically it is the Wurmfortsatz (appendix) that is removed, 'Blinddarmentfernung' is universally used with patients.",
     "common_mistake": "Forgetting that nouns ending in '-ung' are always feminine ('die Blinddarmentfernung').",
     "tier": "common",
-    "study_order": 5576,
+    "study_order": 5748,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2724",
@@ -9584,7 +9929,7 @@
     "notes": "Common in visceral surgery for tumors, diverticulitis, or Crohn's disease. Key post-op monitoring includes bowel sounds (Darmgeräusche), abdominal tension, and drain output.",
     "common_mistake": "Confusing it with a complete colectomy; 'Teil-' specifically indicates only a segment of the intestine is removed.",
     "tier": "specialist",
-    "study_order": 10411,
+    "study_order": 10620,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2725",
@@ -9631,7 +9976,7 @@
     "notes": "Clinical term: 'Thyreoidektomie' or 'Hemithyreoidektomie'. Post-op nursing priorities: neck swelling (stridor/bleeding risk), voice quality, and signs of low calcium (tingling around mouth/fingers).",
     "common_mistake": "Confusing 'Schilddrüse' (thyroid gland) with 'Bauchspeicheldrüse' (pancreas).",
     "tier": "specialist",
-    "study_order": 8307,
+    "study_order": 8508,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2726",
@@ -9678,7 +10023,7 @@
     "notes": "Medical term: 'Leistenhernien-OP' (often TAPP, TEP, or Lichtenstein technique). Frequently done on visceral surgery wards or as an outpatient procedure.",
     "common_mistake": "Translating 'Bruch' literally as bone fracture; in 'Leistenbruch' / 'Nabelbruch' it means hernia.",
     "tier": "specialist",
-    "study_order": 8907,
+    "study_order": 9126,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2727",
@@ -9725,7 +10070,7 @@
     "notes": "Clinical term: 'Arthroskopie' (abbreviated 'ASK'). Common in orthopedics and trauma surgery for knee, shoulder, and ankle joints.",
     "common_mistake": "Using 'Gelenksspiegelung' (with linking -s-); in Germany 'Gelenkspiegelung' without -s- is standard.",
     "tier": "specialist",
-    "study_order": 9004,
+    "study_order": 9222,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2728",
@@ -9772,7 +10117,7 @@
     "notes": "Medical term: 'Gastroskopie' or 'ÖGD' (Ösophagogastroduodenoskopie). Always check the swallow reflex / NPO window after local throat spray (Aspirationsgefahr).",
     "common_mistake": "Forgetting to remind patients about the aspiration risk (not drinking immediately after throat spray).",
     "tier": "common",
-    "study_order": 4884,
+    "study_order": 5044,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2729",
@@ -9782,7 +10127,10 @@
     "clinical_note": true,
     "zipf": 2.06,
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -9823,7 +10171,7 @@
     "notes": "Medical term: 'Koloskopie'. Nurses play a key role in guiding patients through bowel preparation (Abführen) and observing for post-procedure abdominal pain or bleeding.",
     "common_mistake": "Confusing 'Darmspiegelung' (colonoscopy) with 'Magenspiegelung' (gastroscopy).",
     "tier": "common",
-    "study_order": 2587,
+    "study_order": 2706,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2730",
@@ -9832,7 +10180,9 @@
     "common_mistake_lang": "en",
     "zipf": 2.69,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -9873,7 +10223,7 @@
     "notes": "Used to inspect the airways, clear secretions, or take tissue/lavage samples. As with gastroscopy, patients must remain NPO for ~2 hours after local airway anesthesia.",
     "common_mistake": "Spelling with 'c' (*Bronchoscopie) instead of German 'k'.",
     "tier": "specialist",
-    "study_order": 7181,
+    "study_order": 7380,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2731",
@@ -9882,7 +10232,8 @@
     "common_mistake_lang": "en",
     "zipf": 1.92,
     "textbooks": [
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -9923,7 +10274,7 @@
     "notes": "Here, '-plastik' does NOT mean plastic material—it means surgical reconstruction/grafting (from Greek 'plassein').",
     "common_mistake": "Thinking 'Plastik' means synthetic plastic; in surgical terms (like Kreuzbandplastik, Hautplastik), it means reconstructive surgery.",
     "tier": "specialist",
-    "study_order": 10042,
+    "study_order": 10256,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2732",
@@ -9970,14 +10321,17 @@
     "notes": "Umbrella term in trauma surgery for joining fractured bones using plates, screws, nails, or wires. Often followed months later by 'Materialentfernung' (ME).",
     "common_mistake": "Forgetting the feminine article 'die' (all '-synthese' nouns are feminine).",
     "tier": "specialist",
-    "study_order": 9336,
+    "study_order": 9558,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2733",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.87
+    "zipf": 1.87,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -10017,7 +10371,7 @@
     "notes": "Inserted into the medullary cavity ('Markhöhle') of long bones like the femur or tibia. Common in Unfallchirurgie.",
     "common_mistake": "Forming the plural without umlaut (*Marknagel); the plural is 'Marknägel'.",
     "tier": "specialist",
-    "study_order": 6669,
+    "study_order": 6861,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2734",
@@ -10064,14 +10418,17 @@
     "notes": "Very frequent in trauma surgery for wrist (distal radius), ankle, clavicle, and forearm fractures.",
     "common_mistake": "Confusing 'Plattenosteosynthese' (internal plate fixed to bone) with 'Fixateur externe' (external frame).",
     "tier": "specialist",
-    "study_order": 10034,
+    "study_order": 10248,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2735",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.08
+    "zipf": 1.08,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -10111,7 +10468,7 @@
     "notes": "French loanword pronounced [fiksaˈtøːɐ̯ ɛksˈtɛʁn]. Critical nursing task: inspecting pin entry sites ('Eintrittsstellen') daily for redness, pus, or loosening.",
     "common_mistake": "Mispronouncing 'Fixateur' like German 'Fixatur'; keep the French '-tör' ending.",
     "tier": "specialist",
-    "study_order": 6474,
+    "study_order": 6663,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2736",
@@ -10158,7 +10515,7 @@
     "notes": "Common in vascular surgery (diabetic foot, severe pAVK) and trauma surgery. Key nursing issues: stump care (Stumpfpflege), contracture prophylaxis, and phantom pain.",
     "common_mistake": "Forgetting that '-tion' nouns are always feminine ('die Amputation').",
     "tier": "specialist",
-    "study_order": 3363,
+    "study_order": 3498,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2737",
@@ -10205,7 +10562,7 @@
     "notes": "Nursing care covers BOTH the recipient site (Empfängerstelle—avoid shearing forces!) and the donor site (Entnahmestelle—often more painful than the graft site).",
     "common_mistake": "Removing the graft dressing too early; always check the surgeon's exact order for the first dressing change.",
     "tier": "specialist",
-    "study_order": 7338,
+    "study_order": 7540,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2738",
@@ -10253,14 +10610,17 @@
     "notes": "Used for both coronary bypass (ACVB) and peripheral leg bypasses (e.g., femoropopliteal bypass). Pronounced with English 'Bypass' [ˈbaɪ̯pas...].",
     "common_mistake": "Assuming Bypassoperation only refers to the heart; it is also very common in vascular surgery for leg arteries.",
     "tier": "specialist",
-    "study_order": 8442,
+    "study_order": 8647,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2739",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.35
+    "zipf": 1.35,
+    "textbooks": [
+      "train"
+    ]
   },
   {
     "type": "noun",
@@ -10300,14 +10660,17 @@
     "notes": "Post-procedure nursing focuses on checking the arterial access site (radial or femoral) for bleeding/hematoma and ensuring antiplatelet therapy is not missed.",
     "common_mistake": "Confusing 'Stent' (mesh tube keeping a vessel/duct open) with 'Shunt' (surgical connection between vessels).",
     "tier": "specialist",
-    "study_order": 10010,
+    "study_order": 10225,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2740",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.11
+    "zipf": 1.11,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -10347,7 +10710,7 @@
     "notes": "Often abbreviated 'HSM' or 'SM' in German charts. After implantation, the patient should avoid lifting the ipsilateral arm above shoulder level for several weeks to prevent lead dislodgement.",
     "common_mistake": "Adding '-s' or '-n' in the plural nominative (*Herzschrittmachers); singular and plural are identical ('die Herzschrittmacher').",
     "tier": "specialist",
-    "study_order": 3456,
+    "study_order": 3572,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2741",
@@ -10357,7 +10720,9 @@
     "zipf": 2.73,
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -10398,7 +10763,7 @@
     "notes": "German lay term: 'Luftröhrenschnitt'. Note the distinction: 'Tracheotomie' is the surgical incision, while 'Tracheostoma' is the resulting permanent/temporary opening.",
     "common_mistake": "Confusing 'Tracheotomie' (the incision/procedure) with 'Tracheostoma' (the opening itself).",
     "tier": "specialist",
-    "study_order": 9471,
+    "study_order": 9690,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2742",
@@ -10445,7 +10810,7 @@
     "notes": "Always keep a spare tracheostomy tube ('Ersatzkanüle') of the same size and one size smaller at the patient's bedside for emergencies.",
     "common_mistake": "Forgetting to check cuff pressure ('Cuffdruck') on cuffed tubes to prevent tracheal mucosal injury.",
     "tier": "specialist",
-    "study_order": 5696,
+    "study_order": 5869,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2743",
@@ -10455,7 +10820,9 @@
     "zipf": 1.32,
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -10496,14 +10863,18 @@
     "notes": "Used for pneumothorax, pleural effusion, or hemothorax (often called 'Bülau-Drainage'). Pronounced [ˈtoːʁaksdʁɛˈnaːʒə].",
     "common_mistake": "Lifting the drainage chamber above chest level during patient transport, which risks backflow into the pleural space.",
     "tier": "specialist",
-    "study_order": 5409,
+    "study_order": 5576,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2744",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.56
+    "zipf": 1.56,
+    "textbooks": [
+      "dik",
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -10543,7 +10914,7 @@
     "notes": "Performed to drain a pleural effusion (Pleuraerguss) or obtain fluid for diagnostics. Watch for sudden dyspnea, chest pain, or coughing during and after the procedure.",
     "common_mistake": "Confusing Pleurapunktion (chest/pleural space) with Aszitespunktion (abdomen/peritoneal cavity).",
     "tier": "specialist",
-    "study_order": 9853,
+    "study_order": 10069,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2745",
@@ -10590,7 +10961,7 @@
     "notes": "Also called 'Parazentese'. Before the procedure, ensure the patient has emptied their bladder so the bladder is not injured.",
     "common_mistake": "Spelling with 'c' (*Ascitespunktion); standard German medical spelling is 'Aszitespunktion'.",
     "tier": "specialist",
-    "study_order": 10190,
+    "study_order": 10406,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2746",
@@ -10637,7 +11008,7 @@
     "notes": "Abbreviated 'LP'. Patient positioning (Katzenbuckel / arched back) is a core nursing skill to widen the lumbar intervertebral spaces.",
     "common_mistake": "Confusing 'Lumbalpunktion' (diagnostic CSF tap) with 'Periduralanästhesie' (epidural pain catheter).",
     "tier": "specialist",
-    "study_order": 8805,
+    "study_order": 9024,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2747",
@@ -10646,7 +11017,8 @@
     "common_mistake_lang": "en",
     "zipf": 2.16,
     "textbooks": [
-      "kik"
+      "kik",
+      "train"
     ]
   },
   {
@@ -10687,7 +11059,7 @@
     "notes": "Crucial for surgical nurses: coordinate medication timing (some drugs are dialyzed out) and strictly protect the shunt arm.",
     "common_mistake": "Measuring blood pressure or drawing blood on the dialysis patient's shunt arm—strictly contraindicated!",
     "tier": "common",
-    "study_order": 1693,
+    "study_order": 1778,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2748",
@@ -10698,7 +11070,8 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -10739,7 +11112,7 @@
     "notes": "Created in vascular surgery (usually Cimino shunt on the forearm). Absence of the palpable 'Schwirren' (thrill) is an urgent sign of shunt thrombosis.",
     "common_mistake": "Taking blood or placing a peripheral IV on the shunt arm.",
     "tier": "specialist",
-    "study_order": 6073,
+    "study_order": 6250,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2749",
@@ -10786,7 +11159,7 @@
     "notes": "Colloquially shortened to 'die Chemo'. In Hessen/Standard German, 'Ch-' is pronounced [ç] ('Çemotherapie'), though southern speakers sometimes use [k].",
     "common_mistake": "Confusing 'neoadjuvant' (before surgery) and 'adjuvant' (after surgery) chemotherapy.",
     "tier": "common",
-    "study_order": 1168,
+    "study_order": 1212,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2750",
@@ -10797,7 +11170,10 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -10838,7 +11214,7 @@
     "notes": "Also called 'Radiotherapie' or 'Bestrahlung'. Nursing care focuses on gentle skin care and preserving the radiotherapy target markings.",
     "common_mistake": "Washing off the skin markings ('Anzeichnungen') applied by the radiation department.",
     "tier": "specialist",
-    "study_order": 3276,
+    "study_order": 3411,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2751",
@@ -10848,7 +11224,8 @@
     "zipf": 2.97,
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -10889,7 +11266,7 @@
     "notes": "In everyday German wards, usually called 'VAC-Therapie' or 'Unterdruck-Wundtherapie'. Always check the seal, canister fill level, and alarm status.",
     "common_mistake": "Leaving a VAC pump switched off for hours without removing the foam; if suction fails for >2 hours, notify the physician immediately.",
     "tier": "specialist",
-    "study_order": 10414,
+    "study_order": 10624,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2752",
@@ -10937,7 +11314,7 @@
     "notes": "French loanword pronounced [debʁidəˈmɑ̃ː]. Also frequently written without accent as 'Debridement'.",
     "common_mistake": "Using the wrong gender (*die Débridement); French '-ment' nouns in German are neuter ('das Débridement').",
     "tier": "specialist",
-    "study_order": 9777,
+    "study_order": 9994,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2753",
@@ -10984,14 +11361,17 @@
     "notes": "Patient-friendly German equivalent for taking a tissue sample. Use this when explaining procedures to patients who might be anxious about technical Latin/Greek terms.",
     "common_mistake": "Dropping one 'e' at the compound boundary (*Gewebentnahme); keep both 'e's: 'Gewebeentnahme'.",
     "tier": "specialist",
-    "study_order": 7986,
+    "study_order": 8194,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2754",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.55
+    "zipf": 1.55,
+    "textbooks": [
+      "mibpf"
+    ]
   },
   {
     "type": "noun",
@@ -11031,14 +11411,17 @@
     "notes": "Medical term: 'Sectio caesarea' (often shortened to 'Sectio' among staff). Post-op nursing monitors uterine involution, lochia, and the abdominal wound.",
     "common_mistake": "Using feminine gender (*die Kaiserschnitt); '-schnitt' compounds are masculine ('der Kaiserschnitt').",
     "tier": "common",
-    "study_order": 1624,
+    "study_order": 1691,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2755",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.1
+    "zipf": 3.1,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -11078,7 +11461,7 @@
     "notes": "Focuses on comfort (pain control, mouth care, positioning, anxiety relief) rather than curative or invasive interventions.",
     "common_mistake": "Equating Palliativpflege with giving up on the patient; it is active, holistic comfort-focused nursing.",
     "tier": "specialist",
-    "study_order": 7700,
+    "study_order": 7901,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2756",
@@ -11088,7 +11471,8 @@
     "common_mistake_lang": "en",
     "zipf": 1.71,
     "textbooks": [
-      "linie1"
+      "linie1",
+      "train"
     ]
   },
   {
@@ -11129,7 +11513,7 @@
     "notes": "Distinguish clearly from 'Sterbehilfe' (assisted dying/euthanasia). 'Sterbebegleitung' means compassionate human, medical, and spiritual accompaniment during dying.",
     "common_mistake": "Confusing 'Sterbebegleitung' (palliative accompaniment) with 'Sterbehilfe' (euthanasia/assisted dying)—very important legal and ethical distinction in Germany!",
     "tier": "specialist",
-    "study_order": 5144,
+    "study_order": 5305,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary. Plural added from the nursing textbook word list (December 2026).",
     "id": "md-2757",
@@ -11140,7 +11524,8 @@
     "zipf": 2.49,
     "textbooks": [
       "fokus",
-      "mib"
+      "mib",
+      "train"
     ]
   },
   {
@@ -11181,7 +11566,7 @@
     "notes": "Often shortened to 'die Verlegung' in daily ward speech. Always include a nursing transfer report ('Pflegeüberleitungsbogen') for external transfers.",
     "common_mistake": "Confusing 'Verlegung' (transfer to another ward/facility) with 'Entlassung' (discharge home).",
     "tier": "specialist",
-    "study_order": 3975,
+    "study_order": 4113,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2758",
@@ -11231,7 +11616,7 @@
     "notes": "Refers to continuous high-acuity monitoring (monitors, arterial lines, vasopressors) on ICU or IMC, distinct from routine vital sign checks on a general ward.",
     "common_mistake": "Confusing 'Intensivüberwachung' (the clinical monitoring process) with 'Intensivstation' (the physical unit).",
     "tier": "specialist",
-    "study_order": 2348,
+    "study_order": 2463,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2759",
@@ -11279,7 +11664,7 @@
     "notes": "In German hospitals, staff almost always say 'die IMC' (Intermediate Care) or 'Überwachungsstation'; 'Zwischenüberwachung' is the clear German descriptive term.",
     "common_mistake": "Assuming IMC patients are mechanically ventilated; invasive ventilation is normally handled on the ICU, while IMC handles non-invasive monitoring and telemetry.",
     "tier": "specialist",
-    "study_order": 2355,
+    "study_order": 2472,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2760",
@@ -11327,14 +11712,17 @@
     "notes": "Very common in German hospitals (especially 'geriatrische frührehabilitative Komplexbehandlung') for elderly surgical patients after fractures.",
     "common_mistake": "Confusing Frührehabilitation (begins while the patient is still acutely hospitalized) with AHB (Anschlussheilbehandlung, post-discharge rehab clinic).",
     "tier": "specialist",
-    "study_order": 7608,
+    "study_order": 7806,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2761",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.75
+    "zipf": 1.75,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "type": "noun",
@@ -11374,7 +11762,7 @@
     "notes": "Helps patients regain independence in daily tasks (eating, washing, dressing, fine hand movements, cognitive training). Often shortened to 'die Ergo'.",
     "common_mistake": "Confusing Ergotherapie (daily activities, hand/fine motor skills) with Physiotherapie (walking, strength, mobility).",
     "tier": "specialist",
-    "study_order": 4140,
+    "study_order": 4278,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary. Plural added from the nursing textbook word list (December 2026).",
     "id": "md-2762",
@@ -11386,7 +11774,8 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "train"
     ]
   },
   {
@@ -11427,7 +11816,7 @@
     "notes": "In surgical wards, Logopädie is crucial not just for speech, but for dysphagia (Schluckstörung) after thyroid, neck, neurosurgical, or tracheostomy procedures.",
     "common_mistake": "Thinking Logopädie only treats speech problems; swallowing safety (Aspirationsprophylaxe) is a huge part of their hospital work.",
     "tier": "specialist",
-    "study_order": 5444,
+    "study_order": 5621,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2763",
@@ -11475,7 +11864,7 @@
     "notes": "Essential on visceral surgery wards for patients after bowel/stomach/pancreas surgery, ostomy placement, or with malnutrition (Mangelernährung).",
     "common_mistake": "Confusing 'Ernährungsberatung' (counseling service) with 'Ernährungssonde' (feeding tube).",
     "tier": "common",
-    "study_order": 3336,
+    "study_order": 3470,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2764",
@@ -11484,8 +11873,13 @@
     "common_mistake_lang": "en",
     "zipf": 2.46,
     "textbooks": [
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -11526,7 +11920,7 @@
     "notes": "Male form: 'der Wundmanager'. Also called 'Wundexpertin (ICW)'. A great career specialization path for surgical nurses in Germany!",
     "common_mistake": "Forgetting the feminine plural '-innen' ('die Wundmanagerinnen').",
     "tier": "specialist",
-    "study_order": 6123,
+    "study_order": 6310,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2765",
@@ -11536,6 +11930,7 @@
     "zipf": 2.23,
     "textbooks": [
       "b1b2",
+      "dik",
       "kik"
     ]
   },
@@ -11577,7 +11972,7 @@
     "notes": "Male form: 'der Stomatherapeut'. Key partner on visceral surgery and urology wards for ileostomies, colostomies, and urostomies.",
     "common_mistake": "Waiting until discharge day to call the Stomatherapeutin; contact them early (ideally pre-op) so the patient has time to practice.",
     "tier": "specialist",
-    "study_order": 9092,
+    "study_order": 9312,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2766",
@@ -11586,7 +11981,9 @@
     "common_mistake_lang": "en",
     "zipf": 1.04,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -11627,7 +12024,7 @@
     "notes": "Usually run by anesthesiology and specialized Pain Nurses. Manages epidural catheters (PDK), peripheral nerve blocks, and PCA pumps on surgical wards.",
     "common_mistake": "Using feminine gender (*die Schmerzdienst); compounds ending in '-dienst' are always masculine ('der Schmerzdienst').",
     "tier": "specialist",
-    "study_order": 2036,
+    "study_order": 2134,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2767",
@@ -11674,7 +12071,7 @@
     "notes": "Female form: 'die Konsiliarärztin'. Called in via a 'Konsil' when a patient on a surgical ward has an issue belonging to another medical specialty.",
     "common_mistake": "Confusing 'Konsiliararzt' (specialist called in from another department) with 'Stationsarzt' (ward physician).",
     "tier": "specialist",
-    "study_order": 9990,
+    "study_order": 10204,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2768",
@@ -11721,7 +12118,7 @@
     "notes": "Also called 'die Tumorkonferenz'. Standard in certified German cancer centers ('zertifizierte Krebszentren') before and after oncologic surgery.",
     "common_mistake": "Using masculine gender (*der Tumorboard); 'das Board' makes the compound neuter ('das Tumorboard').",
     "tier": "specialist",
-    "study_order": 7802,
+    "study_order": 8003,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2769",
@@ -11768,7 +12165,7 @@
     "notes": "Contrast with 'Vorsorge' (preventive screening/care before illness). 'Nachsorge' tracks recovery and watches for recurrence after treatment.",
     "common_mistake": "Confusing 'Nachsorge' (aftercare/follow-up) with 'Vorsorge' (prevention/screening).",
     "tier": "specialist",
-    "study_order": 3674,
+    "study_order": 3811,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2770",
@@ -11816,7 +12213,7 @@
     "notes": "Used in oncology (tumor recurrence) and general surgery (e.g., 'Rezidivhernie' = recurrent hernia). Pronounced [ʁetsiˈdiːf].",
     "common_mistake": "Using feminine gender (*die Rezidiv); it is neuter ('das Rezidiv').",
     "tier": "specialist",
-    "study_order": 5535,
+    "study_order": 5705,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2771",
@@ -11826,7 +12223,8 @@
     "zipf": 2.45,
     "textbooks": [
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ]
   }
 ]

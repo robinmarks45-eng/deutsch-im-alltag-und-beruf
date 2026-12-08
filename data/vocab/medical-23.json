@@ -24,15 +24,21 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Kopf",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 16,
+    "study_order": 15,
     "zipf": 5.33
   },
   {
@@ -60,15 +66,19 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Gesicht",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 29,
+    "study_order": 28,
     "zipf": 5.1
   },
   {
@@ -96,14 +106,17 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mibpf",
+      "train"
     ],
     "cloze": "Stirn",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 541,
+    "study_order": 527,
     "zipf": 4.06
   },
   {
@@ -131,8 +144,15 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Augen",
     "tier": "common",
@@ -166,13 +186,20 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "alten",
+      "dik",
+      "fokus",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Ohren",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 136,
+    "study_order": 129,
     "zipf": 4.72
   },
   {
@@ -203,11 +230,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2452,
+    "study_order": 2497,
     "zipf": 2.74,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -236,14 +265,19 @@
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Mund",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 132,
+    "study_order": 125,
     "zipf": 4.76
   },
   {
@@ -274,11 +308,15 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3547,
+    "study_order": 3668,
     "zipf": 2.68,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -309,11 +347,15 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 333,
+    "study_order": 322,
     "zipf": 4.3,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -344,10 +386,13 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1084,
+    "study_order": 1024,
     "zipf": 3.46,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -375,13 +420,17 @@
     "reviewed": false,
     "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "alten",
+      "dik",
+      "fokus",
+      "mibpf",
+      "train"
     ],
     "cloze": "Zähne",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 246,
+    "study_order": 238,
     "zipf": 4.48
   },
   {
@@ -409,6 +458,7 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fokus",
       "kik"
     ],
@@ -416,7 +466,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3080,
+    "study_order": 3166,
     "zipf": 2.9
   },
   {
@@ -447,11 +497,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1320,
+    "study_order": 1331,
     "zipf": 3.41,
     "plural_note": "plural only",
     "textbooks": [
-      "kik"
+      "kik",
+      "train"
     ]
   },
   {
@@ -479,15 +530,21 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Hals",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 255,
+    "study_order": 247,
     "zipf": 4.47
   },
   {
@@ -518,11 +575,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2103,
+    "study_order": 2121,
     "zipf": 2.93,
     "plural_note": "plural only",
     "textbooks": [
-      "kik"
+      "dik",
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -550,13 +610,19 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "alten",
+      "dik",
+      "fokus",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Arm",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 49,
+    "study_order": 46,
     "zipf": 5.03
   },
   {
@@ -590,8 +656,15 @@
     "study_order": 8,
     "zipf": 5.41,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ]
   },
   {
@@ -619,13 +692,16 @@
     "reviewed": false,
     "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Fingernägel",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1357,
+    "study_order": 1371,
     "zipf": 3.37
   },
   {
@@ -656,7 +732,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 899,
+    "study_order": 842,
     "zipf": 3.16,
     "textbooks": [
       "b1b2",
@@ -691,10 +767,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3282,
+    "study_order": 3392,
     "zipf": 2.79,
     "textbooks": [
-      "b1b2"
+      "alten",
+      "b1b2",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -725,11 +804,17 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 303,
+    "study_order": 295,
     "zipf": 4.38,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -757,14 +842,16 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Bauchnabel",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2006,
+    "study_order": 2022,
     "zipf": 2.97
   },
   {
@@ -795,11 +882,14 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 963,
+    "study_order": 956,
     "zipf": 3.64,
     "textbooks": [
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "mibmed",
+      "train"
     ]
   },
   {
@@ -830,7 +920,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3167,
+    "study_order": 3266,
     "zipf": 2.85,
     "textbooks": [
       "kik"
@@ -864,7 +954,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4554,
+    "study_order": 4694,
     "zipf": 2.11,
     "textbooks": [
       "b1b2"
@@ -898,8 +988,16 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 62,
-    "zipf": 4.96
+    "study_order": 59,
+    "zipf": 4.96,
+    "textbooks": [
+      "alten",
+      "dik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
+    ]
   },
   {
     "id": "md-4070",
@@ -929,10 +1027,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2631,
+    "study_order": 2687,
     "zipf": 2.66,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -963,10 +1062,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3125,
+    "study_order": 3219,
     "zipf": 2.88,
     "textbooks": [
-      "kik"
+      "kik",
+      "mibmed"
     ]
   },
   {
@@ -997,7 +1097,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3428,
+    "study_order": 3545,
     "zipf": 2.74,
     "textbooks": [
       "kik"
@@ -1031,7 +1131,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 936,
+    "study_order": 930,
     "zipf": 3.67,
     "textbooks": [
       "kik"
@@ -1065,11 +1165,17 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 96,
+    "study_order": 89,
     "zipf": 4.82,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1100,7 +1206,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4891,
+    "study_order": 5038,
     "zipf": 1.95,
     "textbooks": [
       "kik"
@@ -1137,7 +1243,10 @@
     "study_order": 1845,
     "zipf": 2.73,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1165,15 +1274,19 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Wäsche",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 243,
+    "study_order": 224,
     "zipf": 4.04
   },
   {
@@ -1201,15 +1314,20 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Kleidung",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 73,
+    "study_order": 66,
     "zipf": 4.46
   },
   {
@@ -1239,13 +1357,15 @@
     "textbooks": [
       "b1b2",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "tel"
     ],
     "cloze": "Nachthemd",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1150,
+    "study_order": 1084,
     "zipf": 2.92
   },
   {
@@ -1276,7 +1396,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1122,
+    "study_order": 1058,
     "zipf": 3.44,
     "textbooks": [
       "b1b2",
@@ -1315,7 +1435,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2959,
+    "study_order": 3007,
     "zipf": 1.78
   },
   {
@@ -1346,10 +1466,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2434,
+    "study_order": 2452,
     "zipf": 2.3,
     "textbooks": [
       "b1b2",
+      "dik",
       "kik"
     ]
   },
@@ -1381,7 +1502,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2553,
+    "study_order": 2583,
     "zipf": 2.19,
     "textbooks": [
       "b1b2"
@@ -1415,11 +1536,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1439,
+    "study_order": 1374,
     "zipf": 2.61,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -1447,14 +1569,16 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Kissenbezug",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1779,
+    "study_order": 1748,
     "zipf": 2.28
   },
   {
@@ -1485,7 +1609,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1097,
+    "study_order": 1035,
     "zipf": 2.95,
     "textbooks": [
       "b1b2",
@@ -1518,14 +1642,16 @@
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Wäschewagen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3143,
+    "study_order": 3189,
     "zipf": 1.09
   },
   {
@@ -1556,7 +1682,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1976,
+    "study_order": 1968,
     "zipf": 2.68,
     "textbooks": [
       "b1b2"
@@ -1587,6 +1713,7 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fokus",
       "kik"
     ],
@@ -1594,7 +1721,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1016,
+    "study_order": 963,
     "zipf": 3.01
   },
   {
@@ -1622,14 +1749,17 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Creme",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 374,
+    "study_order": 347,
     "zipf": 3.77
   },
   {
@@ -1660,10 +1790,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3211,
+    "study_order": 3250,
     "zipf": 1.48,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1694,11 +1827,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2344,
+    "study_order": 2368,
     "zipf": 2.39,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -1729,10 +1864,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3288,
+    "study_order": 3323,
     "zipf": 1.33,
     "textbooks": [
-      "b1b2"
+      "alten",
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -1763,10 +1900,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 952,
+    "study_order": 891,
     "zipf": 3.59,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "dik",
+      "train"
     ]
   },
   {
@@ -1797,10 +1936,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1215,
+    "study_order": 1144,
     "zipf": 3.29,
     "textbooks": [
-      "b1b2"
+      "alten",
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -1831,10 +1972,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3550,
+    "study_order": 3650,
     "zipf": 1.62,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1865,7 +2009,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8096,
+    "study_order": 8300,
     "zipf": 2.5,
     "textbooks": [
       "b1b2"
@@ -1899,10 +2043,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4428,
+    "study_order": 4564,
     "zipf": 2.18,
     "textbooks": [
-      "b1b2"
+      "alten",
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -1933,7 +2079,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4736,
+    "study_order": 4883,
     "zipf": 2.03,
     "textbooks": [
       "b1b2"
@@ -1967,7 +2113,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3525,
+    "study_order": 3589,
     "zipf": 0.8,
     "textbooks": [
       "b1b2"
@@ -1999,13 +2145,14 @@
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Taschenlampe",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 929,
+    "study_order": 960,
     "zipf": 3.54
   },
   {
@@ -2036,10 +2183,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 873,
+    "study_order": 818,
     "zipf": 3.19,
     "textbooks": [
-      "b1b2"
+      "alten",
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -2068,13 +2217,16 @@
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "mib"
+      "dik",
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Durst",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 414,
+    "study_order": 382,
     "zipf": 3.75
   },
   {
@@ -2111,7 +2263,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 427,
+    "study_order": 394,
     "zipf": 3.7
   },
   {
@@ -2142,11 +2294,13 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 845,
+    "study_order": 792,
     "zipf": 3.21,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "kik",
+      "train"
     ]
   },
   {
@@ -2177,11 +2331,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6402,
+    "study_order": 6589,
     "zipf": 1.62,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -2212,13 +2368,14 @@
       "fokus",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Müdigkeit",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 982,
+    "study_order": 971,
     "zipf": 3.63
   },
   {
@@ -2249,10 +2406,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 985,
+    "study_order": 977,
     "zipf": 3.63,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed"
     ]
   },
   {
@@ -2280,14 +2438,17 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf"
     ],
     "cloze": "Krämpfe",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1041,
+    "study_order": 1034,
     "zipf": 3.59
   },
   {
@@ -2318,7 +2479,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3433,
+    "study_order": 3493,
     "zipf": 1.03,
     "textbooks": [
       "b1b2"
@@ -2352,7 +2513,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2081,
+    "study_order": 2076,
     "zipf": 2.13,
     "textbooks": [
       "b1b2"
@@ -2383,15 +2544,18 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Wärmflasche",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1280,
+    "study_order": 1205,
     "zipf": 2.71
   },
   {
@@ -2422,11 +2586,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2607,
+    "study_order": 2633,
     "zipf": 2.15,
     "plural_note": "plural only",
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2454,14 +2620,17 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Beaufsichtigung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2094,
+    "study_order": 2088,
     "zipf": 2.61
   },
   {
@@ -2489,14 +2658,18 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Pflegebedürftige",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1201,
+    "study_order": 1131,
     "zipf": 3.3
   },
   {
@@ -2527,7 +2700,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1686,
+    "study_order": 1639,
     "zipf": 2.82,
     "textbooks": [
       "b1b2"
@@ -2561,7 +2734,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6390,
+    "study_order": 6579,
     "zipf": 2.18,
     "textbooks": [
       "kik"
@@ -2592,16 +2765,21 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Sturz",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 230,
+    "study_order": 212,
     "zipf": 4.07
   },
   {
@@ -2632,10 +2810,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2698,
+    "study_order": 2769,
     "zipf": 3.11,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2666,7 +2847,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1947,
+    "study_order": 1964,
     "zipf": 3.49,
     "textbooks": [
       "b1b2"
@@ -2700,10 +2881,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6778,
+    "study_order": 6975,
     "zipf": 0.0,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -2734,7 +2917,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2602,
+    "study_order": 2654,
     "zipf": 3.17,
     "textbooks": [
       "kik"
@@ -2768,10 +2951,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6481,
+    "study_order": 6671,
     "zipf": 0.51,
     "textbooks": [
-      "kik"
+      "kik",
+      "train"
     ]
   },
   {
@@ -2802,10 +2986,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6049,
+    "study_order": 6227,
     "zipf": 1.06,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -2836,10 +3021,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5379,
+    "study_order": 5547,
     "zipf": 1.08,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "dik",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2870,10 +3059,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2974,
+    "study_order": 3033,
     "zipf": 1.77,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -2904,7 +3094,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6781,
+    "study_order": 6978,
     "zipf": 0.0,
     "plural_note": "plural only",
     "textbooks": [
@@ -2939,7 +3129,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6335,
+    "study_order": 6521,
     "zipf": 1.72,
     "textbooks": [
       "b1b2"
@@ -2972,13 +3162,14 @@
     "textbooks": [
       "b1b2",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Blasendauerkatheter",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6786,
+    "study_order": 6983,
     "zipf": 0.0
   },
   {
@@ -3009,7 +3200,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6789,
+    "study_order": 6986,
     "zipf": 0.0,
     "textbooks": [
       "b1b2",
@@ -3044,7 +3235,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6551,
+    "study_order": 6739,
     "zipf": 1.4,
     "textbooks": [
       "b1b2"
@@ -3078,7 +3269,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3315,
+    "study_order": 3433,
     "zipf": 2.78,
     "textbooks": [
       "b1b2"
@@ -3112,7 +3303,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10239,
+    "study_order": 10453,
     "zipf": 0.62,
     "textbooks": [
       "b1b2"
@@ -3146,7 +3337,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9102,
+    "study_order": 9323,
     "zipf": 1.04,
     "textbooks": [
       "b1b2"
@@ -3180,10 +3371,15 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9954,
+    "study_order": 10169,
     "zipf": 1.17,
     "textbooks": [
-      "kik"
+      "dik",
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -3214,10 +3410,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8479,
+    "study_order": 8683,
     "zipf": 1.33,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed"
     ]
   },
   {
@@ -3248,7 +3445,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4696,
+    "study_order": 4840,
     "zipf": 2.05,
     "textbooks": [
       "b1b2"
@@ -3287,7 +3484,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1776,
+    "study_order": 1789,
     "zipf": 3.1
   },
   {
@@ -3317,13 +3514,14 @@
     "textbooks": [
       "b1b2",
       "kik",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Ringerlösung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5543,
+    "study_order": 5714,
     "zipf": 1.45
   },
   {
@@ -3354,7 +3552,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6191,
+    "study_order": 6363,
     "zipf": 1.96,
     "textbooks": [
       "b1b2"
@@ -3388,7 +3586,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6515,
+    "study_order": 6703,
     "zipf": 1.48,
     "textbooks": [
       "b1b2"
@@ -3422,10 +3620,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5509,
+    "study_order": 5683,
     "zipf": 1.48,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed"
     ]
   },
   {
@@ -3456,7 +3655,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5515,
+    "study_order": 5686,
     "zipf": 1.48,
     "textbooks": [
       "b1b2"
@@ -3490,7 +3689,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2755,
+    "study_order": 2831,
     "zipf": 2.58
   },
   {
@@ -3521,7 +3720,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5008,
+    "study_order": 5153,
     "zipf": 1.86,
     "textbooks": [
       "b1b2"
@@ -3555,7 +3754,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3039,
+    "study_order": 3119,
     "zipf": 2.93,
     "textbooks": [
       "b1b2",
@@ -3587,14 +3786,16 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Dosieraerosol",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6109,
+    "study_order": 6283,
     "zipf": 1.04
   },
   {
@@ -3625,10 +3826,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4285,
+    "study_order": 4422,
     "zipf": 2.24,
     "textbooks": [
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -3659,10 +3861,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2971,
+    "study_order": 3045,
     "zipf": 2.97,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -3691,13 +3895,14 @@
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Teststreifen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3751,
+    "study_order": 3889,
     "zipf": 2.35
   },
   {
@@ -3727,13 +3932,14 @@
     "textbooks": [
       "b1b2",
       "kik",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Lanzette",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7251,
+    "study_order": 7455,
     "zipf": 1.9
   },
   {
@@ -3764,7 +3970,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5531,
+    "study_order": 5702,
     "zipf": 1.46,
     "textbooks": [
       "b1b2"
@@ -3798,13 +4004,15 @@
       "b1b2",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Wundverband",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4289,
+    "study_order": 4425,
     "zipf": 1.74
   },
   {
@@ -3835,10 +4043,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4950,
+    "study_order": 5093,
     "zipf": 1.91,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -3867,13 +4078,16 @@
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Hygienemaßnahmen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3204,
+    "study_order": 3314,
     "zipf": 2.83
   },
   {
@@ -3904,7 +4118,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4895,
+    "study_order": 5042,
     "zipf": 1.95,
     "textbooks": [
       "b1b2",
@@ -3939,7 +4153,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5960,
+    "study_order": 6135,
     "zipf": 1.15,
     "textbooks": [
       "b1b2"
@@ -3973,8 +4187,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4959,
-    "zipf": 1.9
+    "study_order": 5102,
+    "zipf": 1.9,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "id": "md-4159",
@@ -4002,13 +4219,14 @@
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Ansteckung",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1655,
+    "study_order": 1671,
     "zipf": 3.18
   },
   {
@@ -4043,7 +4261,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3044,
+    "study_order": 3123,
     "zipf": 2.93,
     "plural_note": "plural only"
   },
@@ -4075,7 +4293,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5186,
+    "study_order": 5337,
     "zipf": 1.73,
     "plural_note": "plural only",
     "textbooks": [
@@ -4111,10 +4329,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2245,
+    "study_order": 2271,
     "zipf": 2.86,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4145,7 +4366,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1610,
+    "study_order": 1624,
     "zipf": 3.21,
     "textbooks": [
       "kik"
@@ -4177,6 +4398,7 @@
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "kik",
       "linie1"
@@ -4185,7 +4407,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 656,
+    "study_order": 645,
     "zipf": 3.93
   },
   {
@@ -4213,15 +4435,18 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Geräteraum",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3779,
+    "study_order": 3904,
     "zipf": 2.08
   },
   {
@@ -4252,7 +4477,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1482,
+    "study_order": 1497,
     "zipf": 3.3,
     "textbooks": [
       "b1b2",
@@ -4287,11 +4512,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4509,
+    "study_order": 4652,
     "zipf": 1.64,
     "textbooks": [
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "mibmed"
     ]
   },
   {
@@ -4322,11 +4549,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2542,
+    "study_order": 2598,
     "zipf": 3.19,
     "textbooks": [
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "mibmed",
+      "train"
     ]
   },
   {
@@ -4358,13 +4588,15 @@
       "fokus",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Biografiebericht",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4235,
+    "study_order": 4380,
     "zipf": 2.7
   },
   {
@@ -4395,7 +4627,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3983,
+    "study_order": 4120,
     "zipf": 2.79,
     "textbooks": [
       "kik"
@@ -4429,7 +4661,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5342,
+    "study_order": 5507,
     "zipf": 1.6,
     "textbooks": [
       "kik"
@@ -4460,14 +4692,19 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
-      "fokus"
+      "fokus",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Übergabegespräch",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3103,
+    "study_order": 3198,
     "zipf": 2.89
   },
   {
@@ -4498,10 +4735,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3107,
+    "study_order": 3201,
     "zipf": 2.89,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed"
     ]
   },
   {
@@ -4532,10 +4770,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5935,
+    "study_order": 6112,
     "zipf": 2.16,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibmed"
     ]
   },
   {
@@ -4564,13 +4803,14 @@
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "fokus"
+      "fokus",
+      "mib"
     ],
     "cloze": "Pflegehilfskraft",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5419,
+    "study_order": 5583,
     "zipf": 1.56
   },
   {
@@ -4599,13 +4839,14 @@
     "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "fokus"
+      "fokus",
+      "mibmed"
     ],
     "cloze": "Betreuungsverfügung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9244,
+    "study_order": 9461,
     "zipf": 1.98
   },
   {
@@ -4636,8 +4877,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7376,
-    "zipf": 1.84
+    "study_order": 7577,
+    "zipf": 1.84,
+    "textbooks": [
+      "mibmed"
+    ]
   },
   {
     "id": "md-4178",
@@ -4667,7 +4911,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4615,
+    "study_order": 4769,
     "zipf": 2.63,
     "textbooks": [
       "b1b2"
@@ -4701,7 +4945,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2097,
+    "study_order": 2194,
     "zipf": 3.36,
     "textbooks": [
       "b1b2"
@@ -4735,10 +4979,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1068,
+    "study_order": 1065,
     "zipf": 3.57,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -4769,10 +5015,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1633,
+    "study_order": 1709,
     "zipf": 3.59,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -4803,13 +5050,17 @@
       "b1b2",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Behinderung",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 411,
+    "study_order": 398,
     "zipf": 4.22
   },
   {
@@ -4840,7 +5091,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 854,
+    "study_order": 837,
     "zipf": 3.73,
     "textbooks": [
       "kik"
@@ -4871,6 +5122,7 @@
     "reviewed": false,
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fokus",
       "kik"
     ],
@@ -4878,7 +5130,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2520,
+    "study_order": 2567,
     "zipf": 2.71
   },
   {
@@ -4909,7 +5161,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5106,
+    "study_order": 5249,
     "zipf": 1.8,
     "textbooks": [
       "kik"
@@ -4943,13 +5195,14 @@
       "b1b2",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Apoplex",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9680,
+    "study_order": 9900,
     "zipf": 1.47
   },
   {
@@ -4980,7 +5233,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5759,
+    "study_order": 5939,
     "zipf": 2.35,
     "textbooks": [
       "kik"
@@ -5014,7 +5267,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6683,
+    "study_order": 6881,
     "zipf": 2.08,
     "textbooks": [
       "kik"
@@ -5048,9 +5301,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7705,
+    "study_order": 7906,
     "zipf": 1.71,
     "textbooks": [
+      "dik",
       "kik"
     ]
   },
@@ -5082,7 +5336,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5332,
+    "study_order": 5511,
     "zipf": 1.94,
     "textbooks": [
       "b1b2",
@@ -5117,7 +5371,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1038,
+    "study_order": 1082,
     "zipf": 3.43
   },
   {
@@ -5148,7 +5402,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4875,
+    "study_order": 5036,
     "zipf": 2.56,
     "textbooks": [
       "kik"
@@ -5180,13 +5434,14 @@
     "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "kik"
+      "kik",
+      "mibpf"
     ],
     "cloze": "Endoskop",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5885,
+    "study_order": 6064,
     "zipf": 2.3
   },
   {
@@ -5217,7 +5472,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1805,
+    "study_order": 1900,
     "zipf": 3.47,
     "textbooks": [
       "kik"
@@ -5251,7 +5506,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9107,
+    "study_order": 9327,
     "zipf": 1.04,
     "textbooks": [
       "kik"
@@ -5285,10 +5540,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2779,
+    "study_order": 2896,
     "zipf": 2.62,
     "textbooks": [
-      "kik"
+      "dik",
+      "kik",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -5319,7 +5577,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2867,
+    "study_order": 2923,
     "zipf": 1.89,
     "textbooks": [
       "b1b2"
@@ -5353,7 +5611,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7076,
+    "study_order": 7260,
     "zipf": 0.0,
     "textbooks": [
       "b1b2"
@@ -5387,10 +5645,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3375,
+    "study_order": 3489,
     "zipf": 2.76,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -5421,7 +5680,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2236,
+    "study_order": 2258,
     "zipf": 3.37,
     "textbooks": [
       "b1b2"
@@ -5452,16 +5711,22 @@
     "reviewed": false,
     "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Pflege",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 60,
+    "study_order": 54,
     "zipf": 4.49
   },
   {
@@ -5492,11 +5757,15 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 45,
+    "study_order": 43,
     "zipf": 4.51,
     "textbooks": [
+      "alten",
       "b1b2",
-      "kik"
+      "dik",
+      "kik",
+      "tel",
+      "train"
     ]
   },
   {
@@ -5524,15 +5793,18 @@
     "reviewed": false,
     "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "train"
     ],
     "cloze": "Mittagessen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 190,
+    "study_order": 175,
     "zipf": 4.14
   },
   {
@@ -5560,15 +5832,19 @@
     "reviewed": false,
     "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mibpf",
+      "train"
     ],
     "cloze": "Abendessen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 203,
+    "study_order": 188,
     "zipf": 4.14
   },
   {
@@ -5599,7 +5875,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3787,
+    "study_order": 3903,
     "zipf": 0.0
   },
   {
@@ -5630,10 +5906,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1912,
+    "study_order": 1906,
     "zipf": 2.22,
     "textbooks": [
-      "kik"
+      "kik",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -5664,7 +5942,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8134,
+    "study_order": 8338,
     "zipf": 1.49,
     "textbooks": [
       "b1b2"
@@ -5695,15 +5973,18 @@
     "reviewed": false,
     "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Physiotherapeut",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1513,
+    "study_order": 1577,
     "zipf": 3.17
   }
 ]
