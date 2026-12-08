@@ -40,13 +40,14 @@
     "notes": "In German clinics, electronic timekeeping ('Zeiterfassung') tracks exact overtime and shift surcharges; always report missed clock-ins/outs ('einstempeln'/'ausstempeln') promptly.",
     "common_mistake": "Saying 'meine Zeit in dem System' instead of 'meine eingetragene Arbeitszeit im Zeiterfassungssystem'.",
     "tier": "common",
-    "study_order": 3148,
+    "study_order": 9390,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-903",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.1
   },
   {
     "type": "phrase",
@@ -89,13 +90,14 @@
     "notes": "In practice, replace 'Stationsleitung' with her actual surname (e.g., 'Sehr geehrte Frau Meier,'). Remember the lowercase letter after the comma in German emails!",
     "common_mistake": "Capitalizing 'Ich' after the salutation comma ('Sehr geehrte Frau..., Ich hätte...' is wrong in German; use lowercase 'ich').",
     "tier": "common",
-    "study_order": 3152,
+    "study_order": 8151,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-904",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.79
   },
   {
     "type": "phrase",
@@ -138,13 +140,14 @@
     "notes": "Adding 'und bitte um Freistellung' asks for the training day to count as paid working time ('Dienstbefreiung zur Fortbildung').",
     "common_mistake": "Saying 'sich zu einer Fortbildung anmelden' instead of 'sich für eine Fortbildung anmelden'.",
     "tier": "common",
-    "study_order": 3155,
+    "study_order": 9115,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-905",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.35
   },
   {
     "type": "phrase",
@@ -187,13 +190,14 @@
     "notes": "In Germany, a 'qualifiziertes Zwischenzeugnis' evaluates both your tasks and performance and is especially useful when your supervisor changes or before applying for promotions/training.",
     "common_mistake": "Saying 'einen Termin machen' in formal HR/leadership emails instead of 'einen Termin vereinbaren'.",
     "tier": "common",
-    "study_order": 3159,
+    "study_order": 7082,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-906",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.24
   },
   {
     "type": "phrase",
@@ -236,13 +240,14 @@
     "notes": "Always attach screenshots or copies of your signed roster/time-tracking log when emailing HR ('Personalabteilung' / 'Entgeltabrechnung') about pay or hours.",
     "common_mistake": "Saying 'Ich bitte für Prüfung' instead of 'Ich bitte um Prüfung'.",
     "tier": "common",
-    "study_order": 3162,
+    "study_order": 6000,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-907",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.67
   },
   {
     "type": "phrase",
@@ -285,13 +290,14 @@
     "notes": "In German hospitals, annual 'Pflichtfortbildungen' / 'Pflichtunterweisungen' typically include Hygiene, Brandschutz (fire safety), Datenschutz (data privacy), and Reanimation (BLS).",
     "common_mistake": "Forgetting to actually attach the PDF when writing 'Anbei übersende ich Ihnen...'!",
     "tier": "common",
-    "study_order": 5527,
+    "study_order": 8784,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-908",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.54
   },
   {
     "type": "phrase",
@@ -334,13 +340,14 @@
     "notes": "Public hospitals in Hessen follow TVöD-K or TV-H (Tarifvertrag Hessen for university hospitals like UKGM or Frankfurt). Prior nursing experience ('einschlägige Berufserfahrung') determines your 'Entgeltstufe' (step 1–6).",
     "common_mistake": "Saying 'Lohnstufe' instead of 'Entgeltgruppe' and 'Erfahrungsstufe' / 'Einstufung'.",
     "tier": "common",
-    "study_order": 5530,
+    "study_order": 5023,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-909",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.99
   },
   {
     "type": "phrase",
@@ -383,13 +390,14 @@
     "notes": "In Hessen (e.g., Frankfurt, Wiesbaden, Gießen), Ausländerbehörden routinely require a fresh 'Arbeitgeberbescheinigung' (less than 14 days old) confirming active, non-terminated employment.",
     "common_mistake": "Saying 'eine Bescheinigung machen' instead of 'eine Bescheinigung ausstellen'.",
     "tier": "common",
-    "study_order": 3166,
+    "study_order": 7175,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-910",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.2
   },
   {
     "type": "phrase",
@@ -432,13 +440,14 @@
     "notes": "In Hessen, the state-recognized 'Fachweiterbildung für den Operationsdienst' (DKG-empfohlen / WPO-Pflege Hessen) is a 2-year part-time qualification that raises your salary grade.",
     "common_mistake": "Confusing 'Fortbildung' (short workshop/refresher) with 'Fachweiterbildung' (2-year specialist qualification).",
     "tier": "common",
-    "study_order": 3169,
+    "study_order": 8982,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-911",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.45
   },
   {
     "type": "phrase",
@@ -481,13 +490,14 @@
     "notes": "A versatile, polished closing line for emails to Stationsleitung, PDL, or HR.",
     "common_mistake": "Forgetting to capitalize formal 'Ihr' in 'Ihr Verständnis'.",
     "tier": "common",
-    "study_order": 3173,
+    "study_order": 3637,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-912",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "phrase",
@@ -530,13 +540,14 @@
     "notes": "In German public hospitals (TVöD/TV-H), variable shift surcharges ('Zuschläge') are often paid with a 1-to-2-month delay ('Zeitversatz'), so HR will clarify whether it's a delay or an omission.",
     "common_mistake": "Saying 'in meiner Gehaltsabrechnung' instead of 'auf meiner Gehaltsabrechnung'.",
     "tier": "common",
-    "study_order": 3176,
+    "study_order": 9142,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-913",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.34
   },
   {
     "type": "phrase",
@@ -579,13 +590,14 @@
     "notes": "'PDL' (Pflegedienstleitung) is the standard abbreviation for Nursing Management/Director of Nursing. Using 'vertraulich' signals that the topic should stay private.",
     "common_mistake": "Saying 'ein geheimes Gespräch' (secret/suspicious) instead of 'ein vertrauliches Gespräch' (confidential/professional).",
     "tier": "common",
-    "study_order": 5534,
+    "study_order": 7373,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-914",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.14
   },
   {
     "type": "phrase",
@@ -628,13 +640,14 @@
     "notes": "Under Germany's Teilzeit- und Befristungsgesetz (TzBfG), employees must generally submit a part-time request at least 3 months in advance.",
     "common_mistake": "Saying 'zu achtzig Prozent' instead of 'auf achtzig Prozent' when changing a level/percentage.",
     "tier": "common",
-    "study_order": 5537,
+    "study_order": 6184,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-915",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.6
   },
   {
     "type": "phrase",
@@ -677,13 +690,14 @@
     "notes": "After moving in Germany ('Ummeldung'), update both your employer's HR portal and your Krankenkasse so payslips and tax documents reach you.",
     "common_mistake": "Saying 'neu gemacht' instead of 'aktualisiert' for updating digital data.",
     "tier": "common",
-    "study_order": 1452,
+    "study_order": 6779,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-916",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.36
   },
   {
     "type": "phrase",
@@ -726,13 +740,14 @@
     "notes": "German hospitals usually collect 'Jahresurlaubsplanung' in October or November for the entire following calendar year.",
     "common_mistake": "Putting the conjugated verb before 'abgegeben werden' instead of at the very end of the indirect question ('...abgegeben werden muss').",
     "tier": "common",
-    "study_order": 3180,
+    "study_order": 6765,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-917",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.36
   },
   {
     "type": "phrase",
@@ -775,13 +790,14 @@
     "notes": "Sending a short positive reflection at the end of 'Probezeit' (probation) or 'Einarbeitung' builds strong rapport with nursing leadership.",
     "common_mistake": "Forgetting the reflexive pronoun 'mich' in 'sich bedanken für'.",
     "tier": "common",
-    "study_order": 3183,
+    "study_order": 5985,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-918",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.67
   },
   {
     "type": "phrase",
@@ -824,13 +840,14 @@
     "notes": "Typical HR documents for nurses in Germany include Masernschutz-Nachweis (measles immunity), Führungszeugnis (police clearance), Urkunde, and Betriebsärztliche Bescheinigung.",
     "common_mistake": "Saying 'welche Papiere' instead of the formal 'welche Unterlagen'.",
     "tier": "common",
-    "study_order": 3187,
+    "study_order": 4799,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-919",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.07
   },
   {
     "type": "phrase",
@@ -873,13 +890,14 @@
     "notes": "In Hessen, the Regierungspräsidium Darmstadt (or Hessisches Landesamt für Gesundheit und Pflege — HLfGP) handles nurse recognition ('Berufsanerkennung zur Pflegefachfrau').",
     "common_mistake": "Saying 'Arbeitspapier' instead of 'Tätigkeitsbestätigung' or 'Tätigkeitsnachweis'.",
     "tier": "common",
-    "study_order": 5541,
+    "study_order": 8124,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-920",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.8
   },
   {
     "type": "phrase",
@@ -922,13 +940,14 @@
     "notes": "In German hospitals, the 'Mitarbeitergespräch' (or 'Jahresgespräch') counts as paid working time, so scheduling it right after Frühdienst or before Spätdienst is standard.",
     "common_mistake": "Saying 'Ich bin frei für das Gespräch' instead of the professional 'Ich stehe Ihnen ... zur Verfügung'.",
     "tier": "common",
-    "study_order": 3190,
+    "study_order": 8257,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-921",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.75
   },
   {
     "type": "phrase",
@@ -971,13 +990,14 @@
     "notes": "Never document under a colleague's login in German hospitals — it violates Datenschutz (DSGVO) and legal documentation accountability.",
     "common_mistake": "Saying 'meinen Zugang öffnen' instead of the IT term 'meinen Zugang freischalten'.",
     "tier": "common",
-    "study_order": 5544,
+    "study_order": 6567,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-922",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.41
   },
   {
     "type": "phrase",
@@ -1020,13 +1040,14 @@
     "notes": "For everyday emails to your Stationsleitung, a crisp 'Vielen Dank im Voraus. Mit freundlichen Grüßen' (without a comma after Grüßen) is even more modern; 'verbleibe ich' fits very formal HR/official letters.",
     "common_mistake": "Putting a comma after 'Mit freundlichen Grüßen' (unlike English 'Best regards,', standard German omits the comma).",
     "tier": "common",
-    "study_order": 3194,
+    "study_order": 7650,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-923",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.01
   },
   {
     "type": "phrase",
@@ -1069,13 +1090,14 @@
     "notes": "On German hospital wards, nurses almost always use 'du' with fellow nurses regardless of age, while using 'Sie' with patients and often with senior doctors.",
     "common_mistake": "Saying 'die Klingel nehmen' instead of 'die Klingel übernehmen' or 'an die Klingel gehen'.",
     "tier": "core",
-    "study_order": 198,
+    "study_order": 3941,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-924",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.31
   },
   {
     "type": "phrase",
@@ -1118,13 +1140,14 @@
     "notes": "In German surgical wards, both 'Verbandwechsel' and 'Verbandswechsel' (with Fugen-s) are widely used in daily speech.",
     "common_mistake": "Saying 'den Verband wechseln' without plural when referring to multiple patients' dressing rounds ('die Verbandswechsel').",
     "tier": "core",
-    "study_order": 201,
+    "study_order": 7848,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-925",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.9
   },
   {
     "type": "phrase",
@@ -1167,13 +1190,14 @@
     "notes": "Under the German Betäubungsmittelgesetz (BtMG), every narcotic ('BTM') dose removed from the locked safe must be documented in the BTM-Buch and verified under the dual-control principle.",
     "common_mistake": "Saying 'unterschrieben' instead of 'gegengezeichnet' when specifically asking for a witness co-signature.",
     "tier": "common",
-    "study_order": 3197,
+    "study_order": 8059,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-926",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.81
   },
   {
     "type": "phrase",
@@ -1216,13 +1240,14 @@
     "notes": "Taking your statutory 30-minute break (mandatory after 6 hours under Arbeitszeitgesetz) in staggered shifts ('versetzt') is standard German ward teamwork.",
     "common_mistake": "Saying 'die Station voll bleibt' instead of 'die Station besetzt bleibt'.",
     "tier": "common",
-    "study_order": 3201,
+    "study_order": 4071,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-927",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.29
   },
   {
     "type": "phrase",
@@ -1265,13 +1290,14 @@
     "notes": "'Etwas im Blick behalten' is a super natural workplace idiom meaning 'to keep an eye on something' (phone, monitor, infusion, corridor).",
     "common_mistake": "Saying 'auf das Telefon schauen' literally instead of 'das Telefon im Blick behalten' or 'ans Telefon gehen'.",
     "tier": "core",
-    "study_order": 205,
+    "study_order": 4956,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-928",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.01
   },
   {
     "type": "phrase",
@@ -1314,13 +1340,14 @@
     "notes": "In German nursing, 'umlagern' (repositioning to prevent pressure ulcers / Dekubitusprophylaxe) is always a team task for heavy or freshly operated patients.",
     "common_mistake": "Saying 'beim Bewegen helfen' instead of the specific nursing verb 'beim Umlagern helfen'.",
     "tier": "core",
-    "study_order": 208,
+    "study_order": 7702,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-929",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.99
   },
   {
     "type": "phrase",
@@ -1363,13 +1390,14 @@
     "notes": "Shift handover ('Übergabe') uses the preposition 'an + Akkusativ' for the receiving shift ('Übergabe an den Spätdienst / Nachtdienst').",
     "common_mistake": "Saying 'Übergabe zu dem Spätdienst' instead of 'Übergabe an den Spätdienst'.",
     "tier": "core",
-    "study_order": 212,
+    "study_order": 7345,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-930",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.14
   },
   {
     "type": "phrase",
@@ -1412,12 +1440,13 @@
     "notes": "In clinical German, IV fluids 'laufen' ('die Infusion läuft' / 'ist durchgelaufen' = finished running).",
     "common_mistake": "Saying 'die Infusion geht noch' instead of 'die Infusion läuft noch'.",
     "tier": "core",
-    "study_order": 215,
+    "study_order": 8838,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-931",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.52
   },
   {
     "type": "phrase",
@@ -1460,13 +1489,14 @@
     "notes": "The 'Vier-Augen-Prinzip' (dual-control check) is mandatory in German hospitals for high-alert medications like KCl, insulin, heparin, and BTM.",
     "common_mistake": "Skipping the hyphens when writing 'Vier-Augen-Prinzip'.",
     "tier": "common",
-    "study_order": 3204,
+    "study_order": 8164,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-932",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.79
   },
   {
     "type": "phrase",
@@ -1509,13 +1539,14 @@
     "notes": "'Verbrauchsmaterial' covers single-use items like sterile gauze ('Kompressen'), gloves, syringes, and wound dressings.",
     "common_mistake": "Saying 'Materialien benutzen' instead of 'Verbrauchsmaterial' (consumables).",
     "tier": "common",
-    "study_order": 3208,
+    "study_order": 6739,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-933",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.37
   },
   {
     "type": "phrase",
@@ -1558,13 +1589,14 @@
     "notes": "'Sobald' introduces a subordinate clause, so the separable verb 'zurückkommt' stays together at the end of the clause.",
     "common_mistake": "Separating 'zurückkommt' in a 'sobald'-clause ('sobald der Patient kommt zurück' is incorrect).",
     "tier": "core",
-    "study_order": 219,
+    "study_order": 4758,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-934",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.08
   },
   {
     "type": "phrase",
@@ -1607,13 +1639,14 @@
     "notes": "Under Germany's Pflegeberufegesetz, practical instruction ('Praxisanleitung') on the ward is a structured part of nursing training; 'anleiten' is the exact verb for clinical mentoring.",
     "common_mistake": "Saying 'lernen' instead of 'anleiten' (students 'lernen', experienced nurses 'leiten an').",
     "tier": "common",
-    "study_order": 3211,
+    "study_order": 7967,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-935",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.87
   },
   {
     "type": "phrase",
@@ -1656,13 +1689,14 @@
     "notes": "Surgical discharge papers ('Entlasspapiere') typically include the vorläufiger Arztbrief (discharge summary), Medikationsplan, Wundpass/Implantatausweis, and sick note if needed.",
     "common_mistake": "Using 'sich kümmern für' instead of 'sich kümmern um + Akkusativ'.",
     "tier": "common",
-    "study_order": 3215,
+    "study_order": 9668,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-936",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.75
   },
   {
     "type": "phrase",
@@ -1705,13 +1739,14 @@
     "notes": "'Die Kurve' (Fieberkurve / Patientenkurve) is universal German hospital slang for the patient's daily clinical chart (paper or electronic).",
     "common_mistake": "Saying 'in dem Papier' instead of the standard clinical term 'in der Kurve'.",
     "tier": "common",
-    "study_order": 3218,
+    "study_order": 5471,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-937",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.83
   },
   {
     "type": "phrase",
@@ -1754,13 +1789,14 @@
     "notes": "'Perfusor' (originally a brand name, now generic in German hospitals) is the standard term for an IV syringe pump.",
     "common_mistake": "Pronouncing or spelling it as English 'infusion pump' when German surgical teams specifically distinguish 'Perfusor' (syringe pump) from 'Infusomat' (volumetric pump).",
     "tier": "common",
-    "study_order": 3222,
+    "study_order": 2383,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-938",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.72
   },
   {
     "type": "phrase",
@@ -1803,13 +1839,14 @@
     "notes": "In spoken German ward coordination, 'BZ' (pronounced Beh-Zett) is very commonly used as shorthand for 'Blutzucker'.",
     "common_mistake": "Saying 'an der rechten Seite' instead of 'auf der rechten Seite'.",
     "tier": "core",
-    "study_order": 222,
+    "study_order": 9365,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-939",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.12
   },
   {
     "type": "phrase",
@@ -1852,13 +1889,14 @@
     "notes": "Hospital staff also colloquially call the pager 'der Pieper' or the mobile handset 'das DECT-Telefon'.",
     "common_mistake": "Leaving the ward phone unattended on the desk instead of explicitly handing it over to a colleague.",
     "tier": "common",
-    "study_order": 3225,
+    "study_order": 1062,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-940",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "phrase",
@@ -1901,13 +1939,14 @@
     "notes": "'Herrichten' (or 'richten') is the classic German clinical verb for laying out sterile instruments, medications, or procedure trays.",
     "common_mistake": "Saying 'fertig gemacht' instead of the idiomatic clinical verb 'hergerichtet' or 'vorbereitet'.",
     "tier": "common",
-    "study_order": 3229,
+    "study_order": 7676,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-941",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.0
   },
   {
     "type": "phrase",
@@ -1950,13 +1989,14 @@
     "notes": "A 2-minute huddle ('kurze Absprache') right after morning handover prevents duplicated work and missed pre-op deadlines.",
     "common_mistake": "Saying 'welche Zimmer sind Priorität' instead of 'welche Zimmer Priorität haben'.",
     "tier": "common",
-    "study_order": 3232,
+    "study_order": 4216,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-942",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.25
   },
   {
     "type": "phrase",
@@ -1999,13 +2039,14 @@
     "notes": "'Jemandem den Rücken freihalten' (literally: keep someone's back free) is a beloved, idiomatic German expression for shielding a colleague from interruptions during a stressful task.",
     "common_mistake": "Using Akkusativ 'mich' instead of Dativ 'mir' in 'du hast mir den Rücken freigehalten'.",
     "tier": "common",
-    "study_order": 5548,
+    "study_order": 6223,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-943",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.59
   },
   {
     "type": "phrase",
@@ -2048,13 +2089,14 @@
     "notes": "In German nursing law, nurses have a duty of care ('Remonstrationspflicht' / 'Übernahmeverschulden' protection): stating clearly when safe care is compromised protects both patients and your license.",
     "common_mistake": "Saying 'sicher machen' instead of the formal legal-clinical verb 'gewährleisten'.",
     "tier": "common",
-    "study_order": 5551,
+    "study_order": 6554,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-944",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.44
   },
   {
     "type": "phrase",
@@ -2097,13 +2139,14 @@
     "notes": "An 'Überlastungsanzeige' (or 'Gefährdungsanzeige') under German labor law (§§ 15, 16 ArbSchG) formally notifies management and Betriebsrat/Personalrat of dangerous workload and protects nurses from liability.",
     "common_mistake": "Saying 'eine Überlastungsanzeige machen' instead of 'eine Überlastungsanzeige stellen' or 'einreichen'.",
     "tier": "common",
-    "study_order": 3236,
+    "study_order": 9511,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-945",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.06
   },
   {
     "type": "phrase",
@@ -2146,13 +2189,14 @@
     "notes": "German hospitals foster an open 'Fehlerkultur' (safety/error culture): immediate transparent reporting is far safer and more respected than hiding an error.",
     "common_mistake": "Saying 'Ich bin ein Fehler unterlaufen' instead of Dativ 'Mir ist ein Fehler unterlaufen'.",
     "tier": "common",
-    "study_order": 5555,
+    "study_order": 4389,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-946",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.2
   },
   {
     "type": "phrase",
@@ -2195,13 +2239,14 @@
     "notes": "Opening with appreciation ('Ich schätze...') before setting a calm boundary is a proven communication technique on high-pressure surgical wards.",
     "common_mistake": "Saying 'ruhig besprechen' instead of the natural idiom 'in Ruhe besprechen' (calmly/without rushing).",
     "tier": "common",
-    "study_order": 3239,
+    "study_order": 2290,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-947",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "phrase",
@@ -2244,13 +2289,14 @@
     "notes": "In Germany, certain tasks ('nicht delegierbare ärztliche Leistungen' such as surgical informed consent or initial blood transfusion) cannot legally be delegated to nurses.",
     "common_mistake": "Saying 'Das ist nicht mein Job' (which sounds rude) instead of the professional 'Das liegt außerhalb meiner fachlichen Zuständigkeit'.",
     "tier": "common",
-    "study_order": 5558,
+    "study_order": 4310,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-948",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.22
   },
   {
     "type": "phrase",
@@ -2293,13 +2339,14 @@
     "notes": "In German nursing law, 'Durchführungsverantwortung' means the nurse is legally liable for administering an undocumented medication unless it is a documented life-threatening emergency.",
     "common_mistake": "Saying 'geben' in formal legal pushback instead of the precise clinical verb 'verabreichen'.",
     "tier": "common",
-    "study_order": 3243,
+    "study_order": 5486,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-949",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.83
   },
   {
     "type": "phrase",
@@ -2342,13 +2389,14 @@
     "notes": "In Germany, 'Frei ist Frei': you are not legally required to step in on your scheduled day off, and citing 'Ruhezeit' is respected and professional.",
     "common_mistake": "Over-apologizing or inventing detailed excuses when a calm, firm boundary is completely acceptable in German workplace culture.",
     "tier": "common",
-    "study_order": 3246,
+    "study_order": 6131,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-950",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.63
   },
   {
     "type": "phrase",
@@ -2391,13 +2439,14 @@
     "notes": "'Sachlich' (objective, matter-of-fact) is a high-value German workplace keyword for handling conflict professionally.",
     "common_mistake": "Saying 'ohne Schuld' instead of 'ohne Vorwürfe' (without blame/accusations).",
     "tier": "common",
-    "study_order": 3250,
+    "study_order": 2804,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-951",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.59
   },
   {
     "type": "phrase",
@@ -2440,13 +2489,14 @@
     "notes": "Using 'Ich-Botschaften' (I-messages like 'Ich habe den Eindruck...') softens criticism and invites team improvement rather than defensiveness.",
     "common_mistake": "Saying 'Die Übergaben gehen unstrukturiert' instead of 'ablaufen' (how processes/meetings run).",
     "tier": "common",
-    "study_order": 5560,
+    "study_order": 7596,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-952",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.06
   },
   {
     "type": "phrase",
@@ -2489,13 +2539,14 @@
     "notes": "'Sein + zu + Infinitiv' ('ist nicht zu schaffen') is a compact B2/C1 passive substitute meaning 'cannot be managed/accomplished'.",
     "common_mistake": "Saying 'nicht schaffen kann' with an inanimate subject ('die Arbeit') instead of 'die Arbeit ist nicht zu schaffen'.",
     "tier": "common",
-    "study_order": 3253,
+    "study_order": 6646,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-953",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.39
   },
   {
     "type": "phrase",
@@ -2538,13 +2589,14 @@
     "notes": "In Germany, active medical devices (like defibrillators, Perfusors, VAC pumps) require documented 'Geräteeinweisung' (MPBetreibV) logged in your personal Gerätepass before you may legally operate them.",
     "common_mistake": "Confusing 'Einweisung' (device instruction / hospital admission) with 'Anweisung' (command/order).",
     "tier": "common",
-    "study_order": 5562,
+    "study_order": 6237,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-954",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.58
   },
   {
     "type": "phrase",
@@ -2587,13 +2639,14 @@
     "notes": "Calmly naming your standard ('Mir ist wichtig, dass...') works far better in German workplaces than reacting emotionally.",
     "common_mistake": "Saying 'respektvoll zusammen arbeiten' when specifically addressing interpersonal tone ('respektvoll miteinander umgehen').",
     "tier": "common",
-    "study_order": 3257,
+    "study_order": 4772,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-955",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.08
   },
   {
     "type": "phrase",
@@ -2636,13 +2689,14 @@
     "notes": "'Unter vier Augen' means privately between two people (not to be confused with 'Vier-Augen-Prinzip', which means dual-control verification!).",
     "common_mistake": "Confusing 'unter vier Augen' (private 1-on-1 talk) with 'das Vier-Augen-Prinzip' (double-checking medication).",
     "tier": "common",
-    "study_order": 5564,
+    "study_order": 2923,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-956",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.57
   },
   {
     "type": "phrase",
@@ -2685,13 +2739,14 @@
     "notes": "CIRS (Critical Incident Reporting System) is legally mandated in German hospitals for anonymous, blame-free reporting of near-misses ('Beinahe-Fehler') to improve patient safety.",
     "common_mistake": "Treating CIRS as a tool to blame colleagues — CIRS is strictly anonymous and system-focused.",
     "tier": "common",
-    "study_order": 5566,
+    "study_order": 8600,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-957",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.62
   },
   {
     "type": "phrase",
@@ -2734,13 +2789,14 @@
     "notes": "Asking for help early is viewed as clinical maturity and patient-safety awareness in Germany, not weakness.",
     "common_mistake": "Staying silent until a mistake happens instead of clearly voicing 'Ich habe meine Kapazitätsgrenze erreicht'.",
     "tier": "common",
-    "study_order": 3260,
+    "study_order": 7094,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-958",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.24
   },
   {
     "type": "phrase",
@@ -2783,13 +2839,14 @@
     "notes": "German workplace feedback tends to be direct; responding calmly with 'Danke für dein offenes Feedback' shows confidence and professionalism.",
     "common_mistake": "Saying 'auf das achten' instead of the pronominal adverb 'darauf achten'.",
     "tier": "common",
-    "study_order": 3264,
+    "study_order": 2950,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-959",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.56
   },
   {
     "type": "phrase",
@@ -2832,13 +2889,14 @@
     "notes": "Using passive voice ('dokumentiert werden') keeps the focus on the process rather than blaming an individual doctor.",
     "common_mistake": "Omitting 'darum' in 'Ich bitte darum, dass...' (the verb 'bitten' requires the correlate 'darum' before a dass-clause).",
     "tier": "common",
-    "study_order": 5568,
+    "study_order": 5286,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-960",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.9
   },
   {
     "type": "phrase",
@@ -2881,13 +2939,14 @@
     "notes": "In Germany, once a duty roster is published and approved by the Betriebsrat/Personalrat, employers generally cannot unilaterally alter your shifts without your consent except in genuine emergencies.",
     "common_mistake": "Saying 'ohne Gespräch' instead of the workplace term 'ohne Absprache' (without prior agreement/consultation).",
     "tier": "common",
-    "study_order": 3267,
+    "study_order": 7992,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-961",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.84
   },
   {
     "type": "phrase",
@@ -2930,13 +2989,14 @@
     "notes": "In German nursing leadership, proposing prioritization ('Priorisierung') shows clinical judgment rather than just complaining.",
     "common_mistake": "Saying 'Unterpersonal' instead of the standard German term 'Unterbesetzung'.",
     "tier": "common",
-    "study_order": 5570,
+    "study_order": 8877,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-962",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.51
   },
   {
     "type": "phrase",
@@ -2979,13 +3039,14 @@
     "notes": "Ending a boundary or escalation discussion with a constructive, team-oriented statement leaves a strong leadership impression.",
     "common_mistake": "Saying 'mit einer Lösung arbeiten' instead of 'an einer Lösung mitarbeiten'.",
     "tier": "common",
-    "study_order": 5572,
+    "study_order": 5037,
     "reviewed": false,
     "source_note": "Original hospital workplace communication phrase for surgical nursing in Hessen, Germany (Batch 53).",
     "id": "wk-963",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.99
   },
   {
     "type": "noun",
@@ -3021,13 +3082,14 @@
     "notes": "Im Klinikalltag oft kurz 'PDL' genannt; sie steht hierarchisch über der Stationsleitung.",
     "common_mistake": "Nicht mit 'Stationsleitung' verwechseln: Die PDL leitet den gesamten Pflegebereich oder mehrere Abteilungen.",
     "tier": "core",
-    "study_order": 1316,
+    "study_order": 6683,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-964",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.42
   },
   {
     "type": "noun",
@@ -3063,12 +3125,13 @@
     "notes": "Die Schichtleitung koordiniert den Ablauf innerhalb einer einzelnen Schicht, besonders abends, nachts und am Wochenende.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 1319,
+    "study_order": 9433,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-965",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.05
   },
   {
     "type": "noun",
@@ -3108,13 +3171,14 @@
     "notes": "Weibliche Form: die Oberärztin (Plural: Oberärztinnen). Im OP ist der Oberarzt oft der Hauptoperateur.",
     "common_mistake": "Plural mit Umlaut: 'Oberärzte', nicht 'Oberarzte'.",
     "tier": "core",
-    "study_order": 558,
+    "study_order": 3495,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-966",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.41
   },
   {
     "type": "noun",
@@ -3150,13 +3214,14 @@
     "notes": "Ein Assistenzarzt ist bereits approbierter Arzt und absolviert die Facharztausbildung. Weiblich: die Assistenzärztin.",
     "common_mistake": "Nicht mit Medizinstudierenden (Famulanten/PJler) verwechseln; Assistenzärzte dürfen ärztliche Anordnungen treffen.",
     "tier": "core",
-    "study_order": 562,
+    "study_order": 4339,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-967",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.16
   },
   {
     "type": "noun",
@@ -3192,13 +3257,14 @@
     "notes": "Der Chefarzt (weiblich: die Chefärztin) trägt die oberste medizinische Verantwortung einer Fachabteilung.",
     "common_mistake": "Plural ist 'Chefärzte' (mit Umlaut).",
     "tier": "core",
-    "study_order": 565,
+    "study_order": 3404,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-968",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -3234,13 +3300,14 @@
     "notes": "In Hessen gibt es die Ausbildung zur Krankenpflegehelferin (KPH). Pflegehelfer arbeiten unter Anleitung von Pflegefachkräften.",
     "common_mistake": "Nicht mit 'Pflegefachkraft' verwechseln: Pflegehelfer haben eine kürzere Ausbildung (meist 1 Jahr).",
     "tier": "core",
-    "study_order": 569,
+    "study_order": 6142,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-969",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.62
   },
   {
     "type": "noun",
@@ -3276,13 +3343,14 @@
     "notes": "Nominalisiertes Adjektiv: die Auszubildende / der Auszubildende (umgangssprachlich kurz: Azubi). Wird wie ein Adjektiv dekliniert.",
     "common_mistake": "Deklination beachten: 'mit der Auszubildenden', 'ein Auszubildender', 'die Auszubildenden'.",
     "tier": "core",
-    "study_order": 572,
+    "study_order": 2368,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Auszubildenden",
     "id": "wk-970",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.78
   },
   {
     "type": "noun",
@@ -3318,13 +3386,14 @@
     "notes": "Eine Fachpflegekraft hat zusätzlich zur Pflegeausbildung eine zweijährige staatlich anerkannte Fachweiterbildung (z. B. OP, Intensiv, Onkologie).",
     "common_mistake": "Nicht mit 'Pflegefachkraft' verwechseln: Pflegefachkraft = reguläre examinierte Pflegekraft; Fachpflegekraft = mit Spezialweiterbildung.",
     "tier": "common",
-    "study_order": 4198,
+    "study_order": 8175,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-971",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.85
   },
   {
     "type": "noun",
@@ -3360,13 +3429,14 @@
     "notes": "Zentrale Ansprechperson zwischen Chirurgie, Anästhesie, OP-Pflege und Stationen. Weiblich: die OP-Koordinatorin.",
     "common_mistake": "Plural ist 'OP-Koordinatoren' (nicht 'OP-Koordinators').",
     "tier": "specialist",
-    "study_order": 6557,
+    "study_order": 4035,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-972",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.25
   },
   {
     "type": "noun",
@@ -3402,13 +3472,14 @@
     "notes": "In deutschen Kliniken hat jede Station eine hygienebeauftragte Pflegekraft als Bindeglied zur zentralen Krankenhaushygiene.",
     "common_mistake": "Wird wie ein Adjektiv dekliniert: 'die Hygienebeauftragte', 'mit der Hygienebeauftragten'.",
     "tier": "common",
-    "study_order": 4202,
+    "study_order": 8790,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-973",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.55
   },
   {
     "type": "noun",
@@ -3444,12 +3515,13 @@
     "notes": "Im Krankenhaus oft als 'ZNA' (Zentrale Notaufnahme) oder 'INA' (Interdisziplinäre Notaufnahme) abgekürzt.",
     "common_mistake": "Präposition: 'in der Notaufnahme' (Wo?), 'in die Notaufnahme' (Wohin?).",
     "tier": "core",
-    "study_order": 576,
+    "study_order": 2936,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-974",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.58
   },
   {
     "type": "noun",
@@ -3485,13 +3557,14 @@
     "notes": "Oft kurz 'ITS' oder 'Intensiv' genannt. Zwischenstufe zur Normalstation ist häufig die IMC (Intermediate Care).",
     "common_mistake": "Im Deutschen sagt man 'auf der Intensivstation', nicht 'in der Intensivstation'.",
     "tier": "core",
-    "study_order": 579,
+    "study_order": 3540,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-975",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.39
   },
   {
     "type": "noun",
@@ -3527,13 +3600,14 @@
     "notes": "Gegensatz zur Intensivstation (ITS) oder Überwachungsstation (IMC).",
     "common_mistake": "Präposition ist 'auf' ('auf der Normalstation').",
     "tier": "core",
-    "study_order": 1321,
+    "study_order": 8680,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-976",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.62
   },
   {
     "type": "noun",
@@ -3569,13 +3643,14 @@
     "notes": "Achtung falscher Freund! Auf Deutsch bedeutet 'Ambulanz' im Krankenhaus fast immer die Poliklinik/Outpatient-Abteilung, NICHT den Rettungswagen (RTW).",
     "common_mistake": "Falscher Freund zu Englisch 'ambulance': Ein Krankenwagen heißt auf Deutsch 'Rettungswagen' (RTW) oder 'Krankentransportwagen' (KTW).",
     "tier": "core",
-    "study_order": 583,
+    "study_order": 3971,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-977",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.27
   },
   {
     "type": "noun",
@@ -3611,12 +3686,13 @@
     "notes": "Die Krankenhausapotheke beliefert die Stationen mit Arzneimitteln, Infusionen und Betäubungsmitteln (BtM).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4205,
+    "study_order": 8232,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-978",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.83
   },
   {
     "type": "noun",
@@ -3652,12 +3728,13 @@
     "notes": "Im OP-Alltag oft kurz 'ZSVA' oder 'Steri' genannt. Für OP- und chirurgische Pflegekräfte ein sehr wichtiger Schnittstellenbereich.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7962,
+    "study_order": 9249,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-979",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.16
   },
   {
     "type": "noun",
@@ -3693,12 +3770,13 @@
     "notes": "Der Sozialdienst ist im deutschen Entlassmanagement unverzichtbar (Reha, Kurzzeitpflege, Pflegedienst, Hilfsmittel).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4209,
+    "study_order": 5594,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-980",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.82
   },
   {
     "type": "noun",
@@ -3734,14 +3812,15 @@
     "notes": "Auf chirurgischen Stationen arbeitet die Pflege eng mit der Physiotherapie (oft kurz 'Physio') zusammen, z. B. bei Atemtraining und Mobilisation.",
     "common_mistake": "Kein Plural üblich; für einzelne Termine sagt man 'Physiotherapie-Einheiten'.",
     "tier": "core",
-    "study_order": 586,
+    "study_order": 4393,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-981",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.15
   },
   {
     "type": "noun",
@@ -3777,13 +3856,14 @@
     "notes": "In vielen Kliniken kurz 'HBD' oder 'Patiententransportdienst' (PTD) genannt.",
     "common_mistake": "Bindestrich nach 'Hol-' nicht vergessen (Ergänzungsbindestrich).",
     "tier": "common",
-    "study_order": 4212,
+    "study_order": 9613,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-982",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -3819,13 +3899,14 @@
     "notes": "Die Hauswirtschaft kümmert sich im Krankenhaus um Reinigung, Bettenaufbereitung, Wäsche und teils Essensversorgung.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4216,
+    "study_order": 4979,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-983",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.99
   },
   {
     "type": "noun",
@@ -3861,12 +3942,13 @@
     "notes": "Männliche Form: der Praxisanleiter. Besonders wichtig für internationale Pflegekräfte im Anerkennungsverfahren und für Azubis.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4219,
+    "study_order": 9257,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-984",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.12
   },
   {
     "type": "noun",
@@ -3902,12 +3984,13 @@
     "notes": "In deutschen Stellenanzeigen und Tarifverträgen (TVöD/TV-H) bezeichnet 'Funktionsdienst' Bereiche wie OP, Anästhesie, Endoskopie und ZNA.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7965,
+    "study_order": 2506,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-985",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.76
   },
   {
     "type": "noun",
@@ -3943,12 +4026,13 @@
     "notes": "Oft kurz 'NSV'. Zählt als Arbeitsunfall! Sofortmaßnahmen: Blutung nicht stoppen/anregen nach Hausstandard, desinfizieren, D-Arzt aufsuchen, Serologie prüfen.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6561,
+    "study_order": 9348,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-986",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.09
   },
   {
     "type": "noun",
@@ -3984,13 +4068,14 @@
     "notes": "Kurz 'D-Arzt'. In Kliniken ist meist die chirurgische Notaufnahme als D-Arzt-Stelle zugelassen. Wichtig für den Versicherungsschutz über die BG!",
     "common_mistake": "Bei einem Arbeitsunfall nicht nur zum normalen Hausarzt gehen, sondern zum D-Arzt.",
     "tier": "specialist",
-    "study_order": 7969,
+    "study_order": 8965,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-987",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.39
   },
   {
     "type": "noun",
@@ -4026,13 +4111,14 @@
     "notes": "Auch Unfälle auf dem direkten Arbeitsweg (Wegeunfall) sind über die gesetzliche Unfallversicherung (BG) abgesichert.",
     "common_mistake": "Plural mit Umlaut: 'Arbeitsunfälle'.",
     "tier": "common",
-    "study_order": 1921,
+    "study_order": 4723,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-988",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.06
   },
   {
     "type": "noun",
@@ -4068,13 +4154,14 @@
     "notes": "Der Betriebsarzt unterliegt der ärztlichen Schweigepflicht — er gibt dem Arbeitgeber keine Diagnosen weiter, sondern nur die Eignung.",
     "common_mistake": "Nicht mit dem 'Durchgangsarzt' (für akute Unfälle) verwechseln.",
     "tier": "specialist",
-    "study_order": 6564,
+    "study_order": 6801,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-989",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.38
   },
   {
     "type": "noun",
@@ -4114,13 +4201,14 @@
     "notes": "In Deutschland gilt das Masernschutzgesetz für alle Klinikbeschäftigten (nach 1970 geboren). Auch Hepatitis-B-Titer wird im OP geprüft.",
     "common_mistake": "Nur Singular (kein Plural).",
     "tier": "specialist",
-    "study_order": 6568,
+    "study_order": 6226,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-990",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.59
   },
   {
     "type": "noun",
@@ -4156,14 +4244,15 @@
     "notes": "Umfasst im Krankenhaus u. a. Schutz vor Infektionen, Rückenbelastung, Gefahrstoffen (Desinfektionsmittel, Zytostatika) und Strahlung im OP.",
     "common_mistake": "Nur Singular.",
     "tier": "specialist",
-    "study_order": 6571,
+    "study_order": 4274,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-991",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.18
   },
   {
     "type": "noun",
@@ -4199,12 +4288,13 @@
     "notes": "Gesetzliche Pflicht nach dem Arbeitsschutzgesetz (ArbSchG) und Mutterschutzgesetz (MuSchG).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7972,
+    "study_order": 7104,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-992",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.27
   },
   {
     "type": "noun",
@@ -4244,14 +4334,15 @@
     "notes": "Im Krankenhaus besonders streng wegen Sauerstoffleitungen und nicht gehfähiger Patienten. Brandschutztüren dürfen niemals verkeilt werden!",
     "common_mistake": "Nur Singular.",
     "tier": "specialist",
-    "study_order": 6575,
+    "study_order": 3249,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-993",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.51
   },
   {
     "type": "noun",
@@ -4287,12 +4378,13 @@
     "notes": "Grüne Piktogramme markieren Fluchtwege. Blockierte Fluchtwege werden bei Begehungen sofort beanstandet.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6578,
+    "study_order": 4283,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-994",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.18
   },
   {
     "type": "noun",
@@ -4328,13 +4420,14 @@
     "notes": "Patientendaten sind nach DSGVO besonders geschützt. Weibliche Form: die Datenschutzbeauftragte. Deklination wie ein Adjektiv.",
     "common_mistake": "Akkusativ maskulin: 'den Datenschutzbeauftragten' (nicht 'Datenschutzbeauftragte').",
     "tier": "specialist",
-    "study_order": 7976,
+    "study_order": 4704,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Datenschutzbeauftragten",
     "id": "wk-995",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.07
   },
   {
     "type": "noun",
@@ -4370,12 +4463,13 @@
     "notes": "Nach § 203 StGB ist die Verletzung von Privatgeheimnissen strafbar und gilt für alle Pflegekräfte — auch gegenüber eigenen Familienmitgliedern!",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7979,
+    "study_order": 7324,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-996",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.19
   },
   {
     "type": "noun",
@@ -4411,7 +4505,7 @@
     "notes": "Gilt 6 Wochen vor und 8 Wochen nach der Geburt (bei Früh-/Mehrlingsgeburten 12 Wochen) bei vollem Lohnausgleich.",
     "common_mistake": "Nicht mit 'Elternzeit' verwechseln: Mutterschutz ist verpflichtender Gesundheitsschutz rund um die Geburt, Elternzeit ist freiwillig danach.",
     "tier": "specialist",
-    "study_order": 6582,
+    "study_order": 5557,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Mutterschutzes",
@@ -4419,7 +4513,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.84
   },
   {
     "type": "noun",
@@ -4455,13 +4550,14 @@
     "notes": "In der Pflege und im OP sehr häufig bei Schwangerschaft, wenn kein sicherer Ersatzarbeitsplatz vorhanden ist. Gehalt läuft voll weiter (Mutterschutzlohn).",
     "common_mistake": "Klingt negativ, ist aber eine Schutzmaßnahme mit voller Bezahlung.",
     "tier": "specialist",
-    "study_order": 7983,
+    "study_order": 7672,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-998",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.01
   },
   {
     "type": "noun",
@@ -4497,13 +4593,14 @@
     "notes": "Im Krankenhaus oft 'PSA' abgekürzt. Der Arbeitgeber muss die gesamte PSA kostenlos zur Verfügung stellen.",
     "common_mistake": "Fachverb ist 'anlegen' und 'ablegen' (statt nur 'anziehen/ausziehen').",
     "tier": "specialist",
-    "study_order": 6585,
+    "study_order": 5713,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-999",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.81
   },
   {
     "type": "noun",
@@ -4539,12 +4636,13 @@
     "notes": "Jede Klinik in Deutschland ist nach dem Infektionsschutzgesetz (IfSG) verpflichtet, verbindliche Hygienepläne und -konzepte vorzuhalten.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6589,
+    "study_order": 9029,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1000",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.36
   },
   {
     "type": "noun",
@@ -4580,12 +4678,13 @@
     "notes": "Kurz 'BG' (im Gesundheitswesen meist BGW, im öffentlichen Dienst die Unfallkasse Hessen). Beiträge zahlt allein der Arbeitgeber.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7986,
+    "study_order": 4475,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1001",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.14
   },
   {
     "type": "noun",
@@ -4621,12 +4720,13 @@
     "notes": "Gilt sowohl im Infektionsschutzgesetz (IfSG) als auch im Arbeitsrecht (unverzügliche Krankmeldung beim Arbeitgeber).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6592,
+    "study_order": 5015,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1002",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.98
   },
   {
     "type": "noun",
@@ -4662,13 +4762,14 @@
     "notes": "In Hessen ist das Regierungspräsidium Darmstadt (HLPUG / zuständige Stelle) für die Anerkennung ausländischer Pflegeabschlüsse zuständig.",
     "common_mistake": "Artikel ist 'das' (wegen -verfahren); Plural ist identisch.",
     "tier": "specialist",
-    "study_order": 6596,
+    "study_order": 7947,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1003",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.92
   },
   {
     "type": "noun",
@@ -4704,12 +4805,13 @@
     "notes": "Die Berufsurkunde ist das offizielle Dokument nach erfolgreicher Kenntnisprüfung oder Anpassungslehrgang. Original immer sicher aufbewahren!",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6599,
+    "study_order": 4632,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1004",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.08
   },
   {
     "type": "noun",
@@ -4749,13 +4851,14 @@
     "notes": "Eine der beiden Ausgleichsmaßnahmen im Anerkennungsverfahren (neben dem Anpassungslehrgang). Besteht aus einem praktischen und einem mündlichen Teil.",
     "common_mistake": "Heißt 'Kenntnisprüfung' (mit einem s in der Mitte), nicht 'Kenntnisseprüfung'.",
     "tier": "specialist",
-    "study_order": 6603,
+    "study_order": 9468,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1005",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.02
   },
   {
     "type": "noun",
@@ -4791,13 +4894,14 @@
     "notes": "Alternative zur Kenntnisprüfung im Anerkennungsverfahren; dauert je nach Defizitbescheid meist 6 bis 12 Monate.",
     "common_mistake": "Plural mit Umlaut: 'Anpassungslehrgänge'.",
     "tier": "specialist",
-    "study_order": 6606,
+    "study_order": 6298,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1006",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.56
   },
   {
     "type": "noun",
@@ -4833,12 +4937,13 @@
     "notes": "Wichtig im Tarifvertrag (z. B. TVöD Pflege P7/P8/P9 oder TV-H in Hessen). Der Personalrat muss der Eingruppierung zustimmen.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7990,
+    "study_order": 6619,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1007",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.48
   },
   {
     "type": "noun",
@@ -4874,12 +4979,13 @@
     "notes": "In der P-Tabelle (Pflege) des TVöD starten Pflegefachkräfte meist in P7 (Normalstation) oder P8/P9 (OP/Intensiv).",
     "common_mistake": "Ausgesprochen 'Ent-gelt-gruppe' (nicht 'Endgeld').",
     "tier": "specialist",
-    "study_order": 6610,
+    "study_order": 6894,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1008",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.35
   },
   {
     "type": "noun",
@@ -4915,14 +5021,15 @@
     "notes": "Nach dem Teilzeit- und Befristungsgesetz (TzBfG) besteht nach 6 Monaten Betriebszugehörigkeit meist ein Rechtsanspruch auf Teilzeit.",
     "common_mistake": "Ohne Artikel nach 'in': 'in Teilzeit arbeiten'.",
     "tier": "common",
-    "study_order": 1924,
+    "study_order": 2295,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1009",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.81
   },
   {
     "type": "noun",
@@ -4958,14 +5065,15 @@
     "notes": "In deutschen Krankenhäusern entspricht Vollzeit meist 38,5 bis 40 Stunden pro Woche (im TV-H in Hessen oft 40 Std., im TVöD 38,5 Std.).",
     "common_mistake": "Ohne Artikel nach 'in': 'in Vollzeit arbeiten'.",
     "tier": "common",
-    "study_order": 1928,
+    "study_order": 2038,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1010",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.91
   },
   {
     "type": "noun",
@@ -5001,13 +5109,14 @@
     "notes": "In Deutschland können Eltern bis zu drei Jahre Elternzeit pro Kind nehmen; währenddessen besteht besonderer Kündigungsschutz.",
     "common_mistake": "Ohne Artikel nach 'in': 'in Elternzeit sein'.",
     "tier": "common",
-    "study_order": 1931,
+    "study_order": 3715,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1011",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.33
   },
   {
     "type": "noun",
@@ -5043,12 +5152,13 @@
     "notes": "Wichtig: Auch bei einem freiwilligen Diensttausch müssen die gesetzlichen Ruhezeiten (meist mindestens 11 Stunden) eingehalten werden.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 1324,
+    "study_order": 5721,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1012",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.8
   },
   {
     "type": "noun",
@@ -5084,12 +5194,13 @@
     "notes": "Im Dienstplan meist mit 'S' abgekürzt; typischerweise ca. 13:30 bis 21:45 Uhr.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 590,
+    "study_order": 7361,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1013",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.15
   },
   {
     "type": "noun",
@@ -5125,12 +5236,13 @@
     "notes": "Im Dienstplan häufig 'Z' oder 'T' (Tagdienst). Besonders im OP, in Ambulanzen und bei Teilzeitkräften verbreitet.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4223,
+    "study_order": 2488,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1014",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.76
   },
   {
     "type": "noun",
@@ -5166,13 +5278,14 @@
     "notes": "Unterschied zum Bereitschaftsdienst: Bei Rufbereitschaft wartet man zu Hause; beim Bereitschaftsdienst muss man sich in der Klinik aufhalten. Sehr typisch für OP-Pflege!",
     "common_mistake": "Nicht mit 'Bereitschaftsdienst' verwechseln.",
     "tier": "core",
-    "study_order": 1326,
+    "study_order": 6810,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1015",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.37
   },
   {
     "type": "noun",
@@ -5208,13 +5321,14 @@
     "notes": "Auch 'Arbeitszeitkonto' genannt. Überstunden werden in deutschen Kliniken meist durch Freizeitausgleich (FZA) abgebaut oder ausbezahlt.",
     "common_mistake": "Plural ist 'Überstundenkonten' (nicht 'Überstundenkontos').",
     "tier": "common",
-    "study_order": 4226,
+    "study_order": 6051,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1016",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.68
   },
   {
     "type": "noun",
@@ -5250,12 +5364,13 @@
     "notes": "Im öffentlichen Dienst (z. B. Unikliniken in Hessen) heißt es 'Dienstvereinbarung' (mit dem Personalrat), in privaten Kliniken 'Betriebsvereinbarung' (mit dem Betriebsrat).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7993,
+    "study_order": 7755,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1017",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.97
   },
   {
     "type": "noun",
@@ -5291,12 +5406,13 @@
     "notes": "Eine Abmahnung wird in die Personalakte aufgenommen und ist im deutschen Arbeitsrecht oft die rechtliche Vorstufe vor einer verhaltensbedingten Kündigung.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6613,
+    "study_order": 2854,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1018",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.61
   },
   {
     "type": "noun",
@@ -5332,13 +5448,14 @@
     "notes": "Geregelt im Kündigungsschutzgesetz (KSchG); gilt in Betrieben mit mehr als 10 Vollzeitbeschäftigten nach 6 Monaten.",
     "common_mistake": "Nur Singular.",
     "tier": "specialist",
-    "study_order": 6617,
+    "study_order": 5254,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1019",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.91
   },
   {
     "type": "noun",
@@ -5374,13 +5491,14 @@
     "notes": "Im Alltag kurz 'AU' oder 'Krankschreibung'. Seit 2023 erfolgt die Übermittlung an den Arbeitgeber in Deutschland digital als 'eAU'.",
     "common_mistake": "Auch mit eAU muss man sich am ersten Krankheitstag selbst aktiv bei der Station krankmelden!",
     "tier": "specialist",
-    "study_order": 6620,
+    "study_order": 8185,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1020",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.85
   },
   {
     "type": "noun",
@@ -5416,12 +5534,13 @@
     "notes": "Im öffentlichen Dienst heißt die Vertretung 'Personalrat', in privaten Kliniken 'Betriebsrat', in kirchlichen Kliniken 'Mitarbeitervertretung (MAV)'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6624,
+    "study_order": 5529,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1021",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.85
   },
   {
     "type": "verb",
@@ -5461,13 +5580,14 @@
     "notes": "Sehr wichtiges Wort im Krankenhaus: gute Absprachen verhindern Fehler bei Medikamenten, OP-Vorbereitung und Entlassung.",
     "common_mistake": "Trennbares Verb: 'ich spreche ... ab' (nicht 'ich abspreche').",
     "tier": "common",
-    "study_order": 3799,
+    "study_order": 2396,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "spreche",
     "id": "wk-1022",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.78
   },
   {
     "type": "verb",
@@ -5507,14 +5627,15 @@
     "notes": "Verben auf '-ieren' bilden das Partizip II immer ohne 'ge-': 'koordiniert'.",
     "common_mistake": "Partizip II ist 'koordiniert' (nicht 'gekoordiniert').",
     "tier": "common",
-    "study_order": 3803,
+    "study_order": 2158,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "koordiniere",
     "id": "wk-1023",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.86
   },
   {
     "type": "verb",
@@ -5554,13 +5675,14 @@
     "notes": "Im Krankenhausalltag Standard für 'Closed-Loop-Kommunikation' zwischen Pflege und Ärzten. Nomen: die Rückmeldung.",
     "common_mistake": "Trennbar: 'ich melde ... rück', Partizip II: 'rückgemeldet'.",
     "tier": "common",
-    "study_order": 3806,
+    "study_order": 8653,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "melden",
     "id": "wk-1024",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.63
   },
   {
     "type": "verb",
@@ -5600,12 +5722,13 @@
     "notes": "In Deutschland gesetzlich Pflicht nach Medizinprodukte-Betreiberverordnung (MPBetreibV): Ohne dokumentierte Einweisung im Gerätepass darf man aktive Medizinprodukte (z. B. Perfusor, Defibrillator) nicht bedienen!",
     "common_mistake": "Unregelmäßig: 'wies ein', 'eingewiesen' (nicht 'einweiste').",
     "tier": "specialist",
-    "study_order": 6018,
+    "study_order": 3449,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1025",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.42
   },
   {
     "type": "verb",
@@ -5645,13 +5768,14 @@
     "notes": "Nicht trennbar ('unter-'): 'sie unterweist', 'hat unterwiesen'. Nomen: die Unterweisung (wird mit Unterschrift dokumentiert).",
     "common_mistake": "Nicht trennbar! Nicht 'sie weist unter', sondern 'sie unterweist'.",
     "tier": "specialist",
-    "study_order": 7531,
+    "study_order": 5795,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "unterweist",
     "id": "wk-1026",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.79
   },
   {
     "type": "verb",
@@ -5691,14 +5815,15 @@
     "notes": "Häufig bei Audits, MD-Prüfungen (Medizinischer Dienst) oder Hygiene- und Brandschutzbegehungen. Nomen: die Beanstandung.",
     "common_mistake": "Untrennbar (Präfix 'be-'), Partizip II ohne 'ge-': 'beanstandet'.",
     "tier": "specialist",
-    "study_order": 7535,
+    "study_order": 3431,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "beanstandet",
     "id": "wk-1027",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.43
   },
   {
     "type": "verb",
@@ -5738,12 +5863,13 @@
     "notes": "Sehr gebräuchlich im professionellen Arbeitsalltag ('sich abstimmen' = sich genau koordinieren). Nomen: die Abstimmung.",
     "common_mistake": "Trennbar: 'ich stimme mich ab'.",
     "tier": "common",
-    "study_order": 3810,
+    "study_order": 1232,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1028",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 4.28
   },
   {
     "type": "adj",
@@ -5780,13 +5906,14 @@
     "notes": "Achtung bei der Deklination vor Nomen: das 'e' vor 'l' fällt weg -> 'flexible Arbeitszeiten', 'ein flexibler Einsatz'.",
     "common_mistake": "Komparativ ist 'flexibler' (nicht 'flexibeler').",
     "tier": "core",
-    "study_order": 604,
+    "study_order": 2378,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1029",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.78
   },
   {
     "type": "adj",
@@ -5822,12 +5949,13 @@
     "notes": "Geht über 'selbstständig' hinaus: betont zusätzlich die fachliche und rechtliche Verantwortung (z. B. Vorbehaltsaufgaben nach dem Pflegeberufegesetz).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4324,
+    "study_order": 4421,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1030",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.15
   },
   {
     "type": "adj",
@@ -5862,12 +5990,13 @@
     "notes": "Wird meist nicht gesteigert (absolutes Adjektiv).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4328,
+    "study_order": 6601,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "wk-1031",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.48
   },
   {
     "type": "adj",
@@ -5902,12 +6031,13 @@
     "notes": "Gegenteil: 'ordentliche / fristgerechte Kündigung' (unter Einhaltung der Kündigungsfrist).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8133,
+    "study_order": 3623,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fristlose",
     "id": "wk-1032",
-    "tier_basis": "ai_estimate"
+    "tier_basis": "ai_estimate",
+    "zipf": 3.36
   },
   {
     "type": "adj",
@@ -5942,13 +6072,14 @@
     "notes": "Sehr wichtig für internationale Pflegekräfte in Deutschland (Visum, Aufenthaltstitel, Kredit, Wohnung).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6806,
+    "study_order": 3275,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "unbefristeten",
     "id": "wk-1033",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.5
   },
   {
     "type": "adj",
@@ -5985,13 +6116,14 @@
     "notes": "Klassisches Schlüsselwort in deutschen Stellenanzeigen und Bewerbungsgesprächen. Nomen: die Teamfähigkeit.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2005,
+    "study_order": 7050,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "teamfähige",
     "id": "wk-1034",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.29
   },
   {
     "type": "phrase",
@@ -6030,13 +6162,14 @@
     "notes": "Sehr häufig in der Pflegedokumentation ('i. R. mit Dr. ...' oder 'nach ärztlicher Rücksprache'). Steht mit dem Dativ.",
     "common_mistake": "Nach 'mit' immer Dativ: 'in Rücksprache mit dem Arzt / der Stationsleitung'.",
     "tier": "common",
-    "study_order": 3271,
+    "study_order": 3781,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "In Rücksprache mit",
     "id": "wk-1035",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.33
   },
   {
     "type": "phrase",
@@ -6075,13 +6208,14 @@
     "notes": "Einer der wichtigsten täglichen Abläufe im Krankenhaus. Das SBAR-Schema (Situation, Background, Assessment, Recommendation) wird in vielen Kliniken genutzt.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1455,
+    "study_order": 1895,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "machen wir eine strukturierte Übergabe",
     "id": "wk-1036",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.89
   },
   {
     "type": "phrase",
@@ -6121,14 +6255,15 @@
     "notes": "Sehr natürlich und freundlich im deutschen Klinikalltag — sowohl unter Kolleginnen als auch gegenüber Angehörigen.",
     "common_mistake": "Steht mit Dativ ('jemandem Bescheid geben'), 'Bescheid' wird großgeschrieben.",
     "tier": "common",
-    "study_order": 1459,
+    "study_order": 654,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gebe Ihnen sofort Bescheid",
     "id": "wk-1037",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.42
   },
   {
     "type": "phrase",
@@ -6167,14 +6302,15 @@
     "notes": "Funktionsverbgefüge mit 'auf' + Akkusativ ('einen Antrag auf Elternzeit / Anerkennung stellen').",
     "common_mistake": "Verb ist 'stellen' (nicht 'machen'!). Präposition ist 'auf' + Akkusativ.",
     "tier": "common",
-    "study_order": 1462,
+    "study_order": 495,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "einen Antrag auf Teilnahme an der Fachweiterbildung stellen",
     "id": "wk-1038",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.55
   },
   {
     "type": "phrase",
@@ -6213,14 +6349,15 @@
     "notes": "Wird sowohl für Personal (Rufbereitschaft) als auch für OP-Patienten verwendet ('Patient steht auf Abruf').",
     "common_mistake": "'bereitstehen' ist trennbar: 'ich stehe auf Abruf bereit'.",
     "tier": "specialist",
-    "study_order": 7234,
+    "study_order": 5921,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "stehe ich das ganze Wochenende für Notfalloperationen auf Abruf bereit",
     "id": "wk-1039",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.7
   },
   {
     "type": "phrase",
@@ -6259,12 +6396,13 @@
     "notes": "Sehr typische Wendung in der Stationsorganisation. Wird auch bei Beschäftigungsverbot oder Fortbildung genutzt.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3274,
+    "study_order": 5933,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Hospital Workplace Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "aus dem Dienstplan genommen",
     "id": "wk-1040",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.69
   }
 ]

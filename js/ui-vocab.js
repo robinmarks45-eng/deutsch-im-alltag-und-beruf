@@ -380,6 +380,7 @@ export function buildVocabDetailModal(item, ctx) {
         </div>`).join('')}` : ''}
 
     ${item.freq_rank ? `<p class="small muted" style="margin:0.5rem 0 0;">Frequency: rank ≈ ${esc(item.freq_rank)} in a German film-subtitle word list (spoken language). Rank 1 is the most frequent word. Forms of one word are counted separately, so the true rank is a bit better.</p>` : ''}
+    ${typeof item.zipf === 'number' ? `<p class="small muted" style="margin:0.35rem 0 0;">How common: ${'●'.repeat(Math.max(0, Math.min(5, Math.round(item.zipf - 1))))}${'○'.repeat(5 - Math.max(0, Math.min(5, Math.round(item.zipf - 1))))} (Zipf ${esc(item.zipf.toFixed(1))} in the <em>wordfreq</em> mix of German texts; 6 = very common, 3 = rare in general text${item.type === 'phrase' ? ', for a phrase its rarest word counts' : ''}; ward words are often rarer in general text than on the ward). Daily batches follow this order.</p>` : ''}
     <p class="small muted" style="margin:0.35rem 0 0;">${item.tier_basis === 'frequency'
       ? `Tier “${esc(item.tier)}” comes from that frequency rank (core ≤ 5,000, common ≤ 15,000, specialist above).`
       : `Tier “${esc(item.tier || 'common')}” is an AI estimate, not a measurement.${item.freq_rank ? ' For ward words the subtitle list is only allowed to raise a tier, never lower it.' : ''}`}</p>

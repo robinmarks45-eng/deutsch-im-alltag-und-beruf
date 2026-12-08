@@ -1,7 +1,7 @@
 // Service worker: network-first for everything on this origin, cache as the offline fallback.
 // With network-first there is no need to bump a version for every content change: online users
 // always get the newest files, offline users get the last copy they saw.
-const CACHE_NAME = 'dab-cache-v10';
+const CACHE_NAME = 'dab-cache-v11';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -84,10 +84,12 @@ const CORE_ASSETS = [
   './data/vocab/medical-17.json',
   './data/vocab/medical-18.json',
   './data/vocab/medical-19.json',
+  './data/vocab/c1-1.json',
   './data/dialogues.json',
   './data/speaking.json',
   './data/roleplays.json',
-  './data/daily.json'
+  './data/daily.json',
+  './data/daily-legacy-1.json'
 ];
 const NETWORK_TIMEOUT_MS = 4000;
 

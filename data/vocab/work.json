@@ -34,10 +34,11 @@
     "valency": "für jemanden (Akk) einspringen",
     "tier": "common",
     "freq_rank": 13412,
-    "study_order": 2858,
+    "study_order": 3651,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.35
   },
   {
     "id": "wk-002",
@@ -84,9 +85,10 @@
       }
     ],
     "tier": "core",
-    "study_order": 23,
+    "study_order": 1445,
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.0
   },
   {
     "id": "wk-003",
@@ -119,9 +121,10 @@
     "plural": "Dienstpläne",
     "tier": "core",
     "freq_rank": 24569,
-    "study_order": 16,
+    "study_order": 5621,
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.81
   },
   {
     "id": "wk-004",
@@ -168,10 +171,11 @@
       }
     ],
     "tier": "common",
-    "study_order": 2896,
+    "study_order": 3887,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.32
   },
   {
     "id": "wk-005",
@@ -211,10 +215,11 @@
     "reflexive": true,
     "valency": "sich bei jemandem (Dat) krankmelden",
     "tier": "common",
-    "study_order": 1627,
+    "study_order": 7233,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.21
   },
   {
     "id": "wk-006",
@@ -255,10 +260,11 @@
     "valency": "etwas (Akk) mit jemandem (Dat) besprechen",
     "tier": "core",
     "freq_rank": 1905,
-    "study_order": 949,
+    "study_order": 1068,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.34
   },
   {
     "id": "wk-007",
@@ -305,9 +311,10 @@
       }
     ],
     "tier": "common",
-    "study_order": 5425,
+    "study_order": 1340,
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.07
   },
   {
     "id": "wk-008",
@@ -354,10 +361,11 @@
       }
     ],
     "tier": "common",
-    "study_order": 2900,
+    "study_order": 60,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.11
   },
   {
     "id": "wk-009",
@@ -404,10 +412,11 @@
       }
     ],
     "tier": "common",
-    "study_order": 2903,
+    "study_order": 4706,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.12
   },
   {
     "id": "wk-010",
@@ -444,10 +453,11 @@
     "valency": "etwas (Akk) klarstellen",
     "tier": "common",
     "freq_rank": 6473,
-    "study_order": 5345,
+    "study_order": 3119,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.54
   },
   {
     "id": "wk-011",
@@ -484,10 +494,11 @@
     "valency": "jemanden/etwas (Akk) entlasten",
     "tier": "common",
     "freq_rank": 14921,
-    "study_order": 5415,
+    "study_order": 1901,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.96
   },
   {
     "id": "wk-012",
@@ -521,10 +532,11 @@
     "opposite": "ausgeglichen / entlastet",
     "tier": "common",
     "freq_rank": 15522,
-    "study_order": 2865,
+    "study_order": 3202,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "id": "wk-013",
@@ -560,10 +572,11 @@
     "reflexive": false,
     "valency": "etwas (Akk) priorisieren",
     "tier": "common",
-    "study_order": 5580,
+    "study_order": 5923,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.75
   },
   {
     "id": "wk-014",
@@ -604,10 +617,11 @@
     "valency": "etwas (Akk) ansprechen / jemanden (Akk) auf etwas (Akk) ansprechen",
     "tier": "common",
     "freq_rank": 8531,
-    "study_order": 2802,
+    "study_order": 673,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "id": "wk-015",
@@ -644,10 +658,11 @@
     "plural": "Rückmeldungen",
     "tier": "common",
     "freq_rank": 36765,
-    "study_order": 2879,
+    "study_order": 2579,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.73
   },
   {
     "id": "wk-016",
@@ -683,10 +698,11 @@
     "reflexive": true,
     "valency": "sich mit jemandem (Dat) auf etwas (Akk) einigen",
     "tier": "common",
-    "study_order": 3736,
+    "study_order": 51,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.12
   },
   {
     "id": "wk-017",
@@ -723,10 +739,11 @@
     "valency": "jemandem (Dat) etwas (Akk) vorschlagen",
     "tier": "common",
     "freq_rank": 5078,
-    "study_order": 1382,
+    "study_order": 1159,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.32
   },
   {
     "id": "wk-018",
@@ -763,10 +780,11 @@
     "valency": "etwas (Akk) an jemanden (Akk) weiterleiten",
     "tier": "common",
     "freq_rank": 19453,
-    "study_order": 2872,
+    "study_order": 2304,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.81
   },
   {
     "id": "wk-019",
@@ -800,10 +818,11 @@
     "opposite": "unzuständig",
     "tier": "core",
     "freq_rank": 4704,
-    "study_order": 970,
+    "study_order": 343,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.73
   },
   {
     "id": "wk-020",
@@ -850,8 +869,9 @@
       }
     ],
     "tier": "common",
-    "study_order": 2907,
+    "study_order": 112,
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.94
   }
 ]

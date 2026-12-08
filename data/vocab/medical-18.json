@@ -37,7 +37,8 @@
     "plural": "Wunden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 8592
+    "study_order": 410,
+    "zipf": 4.28
   },
   {
     "id": "md-3428",
@@ -77,7 +78,8 @@
     "plural": "Verletzungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 8536
+    "study_order": 208,
+    "zipf": 4.57
   },
   {
     "id": "md-3429",
@@ -117,7 +119,8 @@
     "plural": "Notfälle",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 8593
+    "study_order": 523,
+    "zipf": 4.16
   },
   {
     "id": "md-3430",
@@ -157,7 +160,8 @@
     "plural": "Infektionen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 8594
+    "study_order": 492,
+    "zipf": 4.19
   },
   {
     "id": "md-3431",
@@ -197,7 +201,8 @@
     "plural": "Flüssigkeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 8595
+    "study_order": 577,
+    "zipf": 4.1
   },
   {
     "id": "md-3432",
@@ -237,7 +242,8 @@
     "plural": "Untersuchungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 8537
+    "study_order": 76,
+    "zipf": 4.82
   },
   {
     "id": "md-3433",
@@ -277,7 +283,8 @@
     "plural": "Entlassungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 8596
+    "study_order": 696,
+    "zipf": 4.0
   },
   {
     "id": "md-3434",
@@ -313,7 +320,8 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 8597
+    "study_order": 604,
+    "zipf": 4.08
   },
   {
     "id": "md-3435",
@@ -357,7 +365,8 @@
     "valency": "etwas (Akk) reinigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 8616
+    "study_order": 579,
+    "zipf": 4.1
   },
   {
     "id": "md-3436",
@@ -397,6 +406,7 @@
     "valency": "etwas (Akk) verharmlosen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8721
+    "study_order": 1620,
+    "zipf": 3.45
   }
 ]

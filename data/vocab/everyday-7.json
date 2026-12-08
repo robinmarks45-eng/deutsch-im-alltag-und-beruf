@@ -37,13 +37,14 @@
     "notes": "Formal administrative equivalent of 'weiterleiten' or 'schicken'. Very common in letters from German authorities (Behörden) and clinics.",
     "common_mistake": "Using 'an + Akk' instead of Dative: 'zuleiten' normally takes a Dative recipient ('der Abteilung zuleiten').",
     "tier": "common",
-    "study_order": 5598,
+    "study_order": 9135,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-999",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.53
   },
   {
     "type": "verb",
@@ -83,13 +84,14 @@
     "notes": "Governs Dative (like 'zuhören' and 'zusehen'). Slightly warmer and more southern/everyday than 'zusehen'.",
     "common_mistake": "Using Accusative: say 'Ich schaue dir (Dat) zu', not 'dich'.",
     "tier": "core",
-    "study_order": 649,
+    "study_order": 5571,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1000",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "verb",
@@ -133,13 +135,14 @@
     "notes": "Stronger and more binding than 'versprechen'. Common in contracts, tenancy law, and workplace agreements.",
     "common_mistake": "Confusing 'zusichern' (guarantee to someone) with 'versichern' (insure / assure someone of a fact).",
     "tier": "common",
-    "study_order": 5599,
+    "study_order": 7507,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1001",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.34
   },
   {
     "type": "verb",
@@ -183,13 +186,14 @@
     "notes": "Present tense: er/sie bricht zusammen. Takes 'sein'. Very relevant in medical contexts (Kreislaufzusammenbruch).",
     "common_mistake": "Using 'haben' in Perfekt: say 'Sie ist zusammengebrochen', not 'hat'.",
     "tier": "common",
-    "study_order": 4551,
+    "study_order": 6630,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1002",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.61
   },
   {
     "type": "verb",
@@ -229,13 +233,14 @@
     "notes": "Strong conjugation (hing zusammen, zusammengehangen)! Always used with 'mit + Dat'. Related noun: 'der Zusammenhang'.",
     "common_mistake": "Using weak forms ('hängte zusammen') instead of strong forms ('hing zusammen, zusammengehangen').",
     "tier": "common",
-    "study_order": 4553,
+    "study_order": 6487,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1003",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "verb",
@@ -275,13 +280,14 @@
     "notes": "Broader than 'zusammenwohnen': covers both sharing a home and coexisting in society (Noun: 'das Zusammenleben').",
     "common_mistake": "Confusing 'zusammenleben' (cohabit / coexist) with 'zusammenziehen' (the act of moving in together).",
     "tier": "core",
-    "study_order": 652,
+    "study_order": 5870,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1004",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "verb",
@@ -321,13 +327,14 @@
     "notes": "Used for people (couples/teams), colors/clothes, puzzle pieces, and also facts or stories that do/don't add up.",
     "common_mistake": "Using 'mit' after 'zusammenpassen': say 'Sie passen gut zusammen' (plural subject), or 'Das passt gut zu mir' (without 'zusammen-').",
     "tier": "core",
-    "study_order": 654,
+    "study_order": 8183,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1005",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.07
   },
   {
     "type": "verb",
@@ -371,13 +378,14 @@
     "notes": "Very important C1 structure: 'sich zusammensetzen aus + Dat' (= bestehen aus). Note also the adjective 'zusammengesetzt' (compound, e.g., zusammengesetzte Nomen).",
     "common_mistake": "Forgetting 'sich' in the 'consist of' meaning: say 'Die Gruppe setzt sich aus zehn Personen zusammen', not 'setzt aus'.",
     "tier": "common",
-    "study_order": 4556,
+    "study_order": 5720,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1006",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.83
   },
   {
     "type": "verb",
@@ -421,13 +429,14 @@
     "notes": "Focuses on thoughtfully selecting and organizing separate elements into a cohesive set (lists, dossiers, teams, menus).",
     "common_mistake": "Confusing 'zusammenstellen' (compile/curate) with 'zusammensetzen' (physically assemble parts into one object).",
     "tier": "common",
-    "study_order": 4558,
+    "study_order": 4570,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1007",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.1
   },
   {
     "type": "verb",
@@ -471,13 +480,14 @@
     "notes": "Emphasizes active contribution as part of a team or class (Noun: 'die Mitarbeit', 'die Mitarbeiterin').",
     "common_mistake": "Using 'mit + Dat' redundantly ('mit dem Projekt mitarbeiten'); use 'an einem Projekt' or 'in einem Team mitarbeiten'.",
     "tier": "core",
-    "study_order": 657,
+    "study_order": 7212,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1008",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.43
   },
   {
     "type": "verb",
@@ -521,13 +531,14 @@
     "notes": "In German job postings (Stellenanzeigen), 'Was Sie mitbringen:' is the standard heading for 'Requirements / What you bring to the role'.",
     "common_mistake": "Confusing 'mitbringen' (bring TO the destination) with 'mitnehmen' (take away FROM here).",
     "tier": "core",
-    "study_order": 659,
+    "study_order": 3444,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1009",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.33
   },
   {
     "type": "verb",
@@ -567,13 +578,14 @@
     "notes": "No '-ge-' in Partizip II because 'erleben' has an inseparable prefix: 'miterlebt'.",
     "common_mistake": "Writing 'mitgeerlebt' instead of 'miterlebt'.",
     "tier": "common",
-    "study_order": 4561,
+    "study_order": 6440,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1010",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.66
   },
   {
     "type": "verb",
@@ -613,13 +625,14 @@
     "notes": "Present tense: du fährst mit, er/sie fährt mit. Takes 'sein'. Related noun: 'die Mitfahrgelegenheit' (carpool).",
     "common_mistake": "Saying 'mit dir mitfahren' (double 'mit'); more natural is 'bei dir mitfahren'.",
     "tier": "core",
-    "study_order": 662,
+    "study_order": 7019,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1011",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.49
   },
   {
     "type": "verb",
@@ -659,13 +672,14 @@
     "notes": "Note the colloquial idiom 'etwas mitgehen lassen' (= to steal/swipe something casually).",
     "common_mistake": "Confusing 'mitgehen' (go along away from here) with 'mitkommen' (come along toward the speaker's destination).",
     "tier": "core",
-    "study_order": 664,
+    "study_order": 7110,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1012",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.46
   },
   {
     "type": "verb",
@@ -705,13 +719,14 @@
     "notes": "Present tense: du hältst mit, er/sie hält mit. Very often paired with the modal verb 'können'.",
     "common_mistake": "Using 'mitkommen' when you mean matching someone's competitive level or quality; use 'mithalten'.",
     "tier": "common",
-    "study_order": 4563,
+    "study_order": 5949,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1013",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "verb",
@@ -751,13 +766,14 @@
     "notes": "Present tense: du hilfst mit, er/sie hilft mit. Emphasizes pitching in alongside others, whereas 'helfen' can be solo.",
     "common_mistake": "Using Accusative instead of Dative for the person helped: 'Ich helfe ihr (Dat) mit'.",
     "tier": "core",
-    "study_order": 667,
+    "study_order": 7112,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1014",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.46
   },
   {
     "type": "verb",
@@ -797,13 +813,14 @@
     "notes": "Takes 'sein'. Very common figuratively in classes and meetings: 'Kommen Sie noch mit?' (= Are you still following?).",
     "common_mistake": "Using 'haben' in Perfekt: say 'Ich bin nicht mitgekommen', not 'habe'.",
     "tier": "core",
-    "study_order": 669,
+    "study_order": 7297,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1015",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.41
   },
   {
     "type": "verb",
@@ -847,13 +864,14 @@
     "notes": "Two very useful meanings: 'bei etw. mitmachen' (join in) and 'etw. (Akk) mitmachen' (endure/put up with). 'Ich mache das nicht mehr mit!' = I'm not putting up with this anymore!",
     "common_mistake": "Missing the 'endure/put up with' nuance when reading C1 texts or hearing emotional conversations.",
     "tier": "core",
-    "study_order": 672,
+    "study_order": 3205,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1016",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.38
   },
   {
     "type": "verb",
@@ -897,13 +915,14 @@
     "notes": "Present tense: du nimmst mit, er/sie nimmt mit. Notice the emotional B2/C1 meaning: 'etw. nimmt jdn. mit' (= affects deeply/exhausts).",
     "common_mistake": "Confusing 'mitnehmen' (take away from here) with 'mitbringen' (bring to the destination).",
     "tier": "common",
-    "study_order": 2271,
+    "study_order": 2531,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1017",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.52
   },
   {
     "type": "verb",
@@ -947,13 +966,14 @@
     "notes": "More formal than 'mitmachen' or 'mitarbeiten'. In German bureaucracy (Jobcenter, Ausländerbehörde), you'll often see the noun 'Mitwirkungspflicht'.",
     "common_mistake": "Confusing 'mitwirken' (cooperate/participate) with 'auswirken' (have an effect/impact).",
     "tier": "common",
-    "study_order": 5600,
+    "study_order": 5901,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1018",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "verb",
@@ -993,13 +1013,14 @@
     "notes": "Highly praised workplace quality in Germany ('Sie denkt immer mit'). Irregular past from 'denken': dachte mit, mitgedacht.",
     "common_mistake": "Confusing 'mitdenken' (think proactively with the team) with 'nachdenken' (reflect/ponder).",
     "tier": "common",
-    "study_order": 4566,
+    "study_order": 8081,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1019",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.11
   },
   {
     "type": "verb",
@@ -1043,13 +1064,14 @@
     "notes": "Takes 'sein' and governs Dative! Very common in formal C1 language ('einer Tätigkeit nachgehen', 'einer Ursache nachgehen').",
     "common_mistake": "Using Accusative instead of Dative: say 'Ich gehe der Sache (Dat) nach', not 'die Sache'.",
     "tier": "common",
-    "study_order": 4568,
+    "study_order": 5684,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1020",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.84
   },
   {
     "type": "verb",
@@ -1089,13 +1111,14 @@
     "notes": "Present tense: du liest nach, er/sie liest nach. Specifically implies reading a longer passage or rule to verify details (compare 'nachschlagen' for dictionaries/reference works).",
     "common_mistake": "Confusing 'nachlesen' (look up by reading) with 'vorlesen' (read aloud).",
     "tier": "common",
-    "study_order": 4571,
+    "study_order": 5415,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1021",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.9
   },
   {
     "type": "verb",
@@ -1135,13 +1158,14 @@
     "notes": "Close synonym of 'überprüfen'; 'nachprüfen' specifically emphasizes checking something AFTER it has already been stated, done, or calculated.",
     "common_mistake": "Forgetting that 'nachprüfen' is separable ('Ich prüfe das nach'), whereas 'überprüfen' is inseparable ('Ich überprüfe das').",
     "tier": "common",
-    "study_order": 4573,
+    "study_order": 8191,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1022",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.07
   },
   {
     "type": "verb",
@@ -1181,13 +1205,14 @@
     "notes": "Very practical for payslips (Gehaltsabrechnung), utility bills (Nebenkosten), and drug dosage calculations.",
     "common_mistake": "Confusing 'nachrechnen' (recalculate to verify) with 'abrechnen' (settle an account / bill).",
     "tier": "common",
-    "study_order": 4576,
+    "study_order": 8598,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1023",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.87
   },
   {
     "type": "verb",
@@ -1227,13 +1252,14 @@
     "notes": "Very common everyday synonym of 'nachsehen', especially frequent in southern Germany and Austria.",
     "common_mistake": "Forgetting to put the indirect question verb at the end: 'Ich schaue nach, ob das Paket da ist.'",
     "tier": "core",
-    "study_order": 674,
+    "study_order": 6467,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1024",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "verb",
@@ -1273,13 +1299,14 @@
     "notes": "Present tense: du schlägst nach, er/sie schlägt nach. Originally refers to flipping pages in a reference book ('das Nachschlagewerk').",
     "common_mistake": "Using 'suchen' instead of 'nachschlagen' for looking up a word in a dictionary ('nachschlagen' is much more idiomatic).",
     "tier": "core",
-    "study_order": 677,
+    "study_order": 7761,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1025",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.25
   },
   {
     "type": "verb",
@@ -1319,13 +1346,14 @@
     "notes": "Present tense: du siehst nach, er/sie sieht nach. The C1 polite email phrase 'Bitte sehen Sie es mir nach, dass ...' is very elegant!",
     "common_mistake": "Not recognizing the 'forgive/excuse' meaning of 'jdm. etw. nachsehen' in formal letters.",
     "tier": "core",
-    "study_order": 679,
+    "study_order": 6129,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1026",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.73
   },
   {
     "type": "verb",
@@ -1369,13 +1397,14 @@
     "notes": "Can be neutral (learning by imitation, recreating a recipe) or slightly negative (copying someone blindly). Formal synonym: 'nachahmen'.",
     "common_mistake": "Using Accusative for the person imitated: say 'Mach mir (Dat) das nach', not 'mich'.",
     "tier": "core",
-    "study_order": 682,
+    "study_order": 7256,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1027",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.42
   },
   {
     "type": "verb",
@@ -1419,13 +1448,14 @@
     "notes": "Present tense: du läufst nach, er/sie läuft nach. Takes 'sein' and governs Dative.",
     "common_mistake": "Using Accusative instead of Dative: say 'Sie läuft dem Bus (Dat) nach', not 'den Bus'.",
     "tier": "common",
-    "study_order": 4578,
+    "study_order": 8846,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1028",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.74
   },
   {
     "type": "verb",
@@ -1469,12 +1499,13 @@
     "notes": "Separable verb ('um-' is stressed, indicating change/transformation). Noun: 'der Umbau'.",
     "common_mistake": "Treating 'umbauen' as inseparable ('hat umbaut'); in the remodel sense it is ALWAYS separable ('hat umgebaut').",
     "tier": "common",
-    "study_order": 4581,
+    "study_order": 5098,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1029",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -1518,12 +1549,13 @@
     "notes": "Separable verb. Reflexive 'sich umdrehen' = turn around. Also idiomatic: 'jdm. das Wort im Mund umdrehen' (twist someone's words).",
     "common_mistake": "Using 'sein' with 'sich umdrehen': reflexive verbs ALWAYS take 'haben' ('Ich habe mich umgedreht').",
     "tier": "core",
-    "study_order": 684,
+    "study_order": 5677,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1030",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.84
   },
   {
     "type": "verb",
@@ -1563,13 +1595,14 @@
     "notes": "Present tense: du fällst um, er/sie fällt um. Takes 'sein'. In everyday speech, patients often say 'Mir wurde schwarz vor Augen und ich bin umgefallen'.",
     "common_mistake": "Confusing 'umfallen' (topple over from upright) with 'hinfallen' (trip and fall down while walking).",
     "tier": "common",
-    "study_order": 2272,
+    "study_order": 6896,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1031",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.53
   },
   {
     "type": "verb",
@@ -1613,13 +1646,14 @@
     "notes": "Takes 'sein' when moving/turning back, and 'haben' when transitive ('einen Prozess umkehren'). Also remember the super useful participle 'umgekehrt' (= vice versa / the other way around).",
     "common_mistake": "Confusing 'umkehren' (turn back to where you came from) with 'umdrehen' (turn your body/head around in place).",
     "tier": "common",
-    "study_order": 4583,
+    "study_order": 3090,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1032",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.41
   },
   {
     "type": "verb",
@@ -1659,13 +1693,14 @@
     "notes": "Used specifically for unnatural/tragic deaths (accidents, fires, wars), NOT peaceful natural death (use 'sterben' or 'versterben' for that). Takes 'sein'.",
     "common_mistake": "Using 'umkommen' for someone dying peacefully of old age or illness in a hospital—use 'versterben' or 'sterben' instead.",
     "tier": "common",
-    "study_order": 4586,
+    "study_order": 7647,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1033",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.29
   },
   {
     "type": "verb",
@@ -1705,13 +1740,14 @@
     "notes": "Always reflexive ('sich umsehen'). Present tense: du siehst dich um, er/sie sieht sich um. Synonym: 'sich umschauen'.",
     "common_mistake": "Forgetting the reflexive pronoun 'sich': say 'Ich sehe mich nach einem Kurs um', not 'Ich sehe nach einem Kurs um'.",
     "tier": "common",
-    "study_order": 4588,
+    "study_order": 6993,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1034",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.5
   },
   {
     "type": "verb",
@@ -1755,13 +1791,14 @@
     "notes": "Takes 'sein'. Notice the B2/C1 figurative use 'auf etw. (Akk) umsteigen' (= switch to a new technology, diet, or transport mode).",
     "common_mistake": "Using 'haben' in Perfekt: say 'Ich bin umgestiegen', not 'Ich habe umgestiegen'.",
     "tier": "core",
-    "study_order": 687,
+    "study_order": 6198,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1035",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.71
   },
   {
     "type": "verb",
@@ -1801,13 +1838,14 @@
     "notes": "Inseparable! The stress is on '-arm-' (umÁRmen), so NO '-ge-' in Partizip II: 'umarmt' (never 'umgearmt').",
     "common_mistake": "Separating the prefix ('Ich arme dich um')—it is inseparable: 'Ich umarme dich'.",
     "tier": "core",
-    "study_order": 689,
+    "study_order": 5574,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1036",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "verb",
@@ -1847,13 +1885,14 @@
     "notes": "Inseparable! Past forms: überdachte, überdacht. Much more reflective and formal than 'überlegen', implying re-evaluating an existing plan.",
     "common_mistake": "Confusing 'überdacht' (Partizip II of 'überdenken') with the adjective 'überdacht' (covered/roofed, e.g., ein überdachter Balkon).",
     "tier": "common",
-    "study_order": 5601,
+    "study_order": 5461,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1037",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.89
   },
   {
     "type": "verb",
@@ -1897,14 +1936,15 @@
     "notes": "Separable verb ('überein-' is stressed)! Always used with 'mit + Dat'. Noun: 'die Übereinstimmung'.",
     "common_mistake": "Forgetting to separate 'überein-': say 'Die Zahlen stimmen überein', NOT 'Die Zahlen übereinstimmen'.",
     "tier": "common",
-    "study_order": 4591,
+    "study_order": 7087,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Versichertenkarte",
     "id": "ev-1038",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.47
   },
   {
     "type": "verb",
@@ -1948,13 +1988,14 @@
     "notes": "Inseparable ('überfährt, überfuhr, hat überfahren') for running over / running a red light. (Separable 'überfahren' = ferry across, rarely used.)",
     "common_mistake": "Using 'sein' in Perfekt: inseparable 'überfahren' is transitive and takes 'haben' ('Er hat die rote Ampel überfahren').",
     "tier": "common",
-    "study_order": 4593,
+    "study_order": 6094,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1039",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "verb",
@@ -1998,14 +2039,15 @@
     "notes": "Key C1 dual verb! Separable ('ging über, ist übergegangen') = transition/move on. Inseparable ('überging, hat übergangen') = pass over/ignore.",
     "common_mistake": "Confusing the two forms: 'Ich gehe zum nächsten Thema über' (move on) vs. 'Ich übergehe das Thema' (skip/ignore it).",
     "tier": "common",
-    "study_order": 5602,
+    "study_order": 6003,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "praktischen",
     "id": "ev-1040",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.77
   },
   {
     "type": "verb",
@@ -2049,13 +2091,14 @@
     "notes": "Inseparable! Notice the super frequent C1 adjective 'überholt' (= outdated/obsolete, e.g., 'überholte Vorstellungen').",
     "common_mistake": "Separating the prefix ('Er holt den Bus über')—it is inseparable: 'Er überholt den Bus'.",
     "tier": "core",
-    "study_order": 692,
+    "study_order": 4235,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1041",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.17
   },
   {
     "type": "verb",
@@ -2099,12 +2142,13 @@
     "notes": "Inseparable! Present tense: du überlässt, er/sie überlässt. Takes Dative (person) + Accusative (thing).",
     "common_mistake": "Confusing 'überlassen' (leave up to / hand over) with 'verlassen' (leave a place / abandon).",
     "tier": "common",
-    "study_order": 4596,
+    "study_order": 2960,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1042",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "verb",
@@ -2148,13 +2192,14 @@
     "notes": "Inseparable! Always takes 'haben' and direct Accusative (no preposition).",
     "common_mistake": "Using 'von' or 'nach' after 'überleben'—say 'Er hat die OP überlebt' (direct Accusative).",
     "tier": "core",
-    "study_order": 694,
+    "study_order": 2165,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1043",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "verb",
@@ -2198,13 +2243,14 @@
     "notes": "Inseparable! Often used with Dative reflexive 'sich (Dat)': 'Ich überlege mir das noch.' Note the idiom 'es sich anders überlegen' (change one's mind).",
     "common_mistake": "Using Accusative 'mich' instead of Dative 'mir': say 'Ich muss mir das überlegen', NOT 'Ich muss mich das überlegen'.",
     "tier": "core",
-    "study_order": 697,
+    "study_order": 1427,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1044",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.77
   },
   {
     "type": "verb",
@@ -2244,13 +2290,14 @@
     "notes": "Inseparable! Contrast with 'überzeugen' (convince with solid arguments/facts): 'überreden' means talking someone into something even if they were hesitant.",
     "common_mistake": "Confusing 'überreden' (talk into, zu + Dat) with 'überzeugen' (convince genuinely, von + Dat).",
     "tier": "common",
-    "study_order": 4598,
+    "study_order": 5686,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1045",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.84
   },
   {
     "type": "verb",
@@ -2294,12 +2341,13 @@
     "notes": "Inseparable! Present tense: du übersiehst, er/sie übersieht. Very useful phrase: 'Das ist nicht zu übersehen' (= You can't miss it / It's obvious).",
     "common_mistake": "Assuming 'übersehen' means 'to supervise' (like English 'oversee')—that's a false friend! 'Supervise' is 'beaufsichtigen' or 'überwachen'.",
     "tier": "common",
-    "study_order": 4601,
+    "study_order": 3884,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1046",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "verb",
@@ -2343,13 +2391,14 @@
     "notes": "Inseparable ('übersetzt') for translating languages. (Rare separable form 'übersetzen / setzte über / übergesetzt' = ferry across a river.)",
     "common_mistake": "Saying 'auf Deutsch übersetzen' instead of 'ins Deutsche übersetzen' (Accusative!).",
     "tier": "core",
-    "study_order": 699,
+    "study_order": 2398,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1047",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "verb",
@@ -2393,13 +2442,14 @@
     "notes": "Inseparable! Opposite is 'untertreiben' (understate). Idiomatic: 'es (nicht) übertreiben' (= don't overdo it).",
     "common_mistake": "Using 'übertreiben' as separable ('Er treibt über')—it is inseparable: 'Er übertreibt'.",
     "tier": "common",
-    "study_order": 4603,
+    "study_order": 4067,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1048",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.21
   },
   {
     "type": "verb",
@@ -2443,12 +2493,13 @@
     "notes": "Inseparable! Strong past forms: überwand, überwunden. Noun: 'die Überwindung' ('Es kostet mich Überwindung' = it takes effort/courage for me).",
     "common_mistake": "Confusing 'überwinden' (overcome) with 'überzeugen' (convince) or forming a regular past ('überwindete').",
     "tier": "common",
-    "study_order": 4606,
+    "study_order": 3724,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1049",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "verb",
@@ -2492,13 +2543,14 @@
     "notes": "SEPARABLE! Unlike most 'unter-' verbs in this list, 'unterbringen' is separable ('brachte unter, untergebracht'). Related noun: 'die Unterkunft' / 'die Unterbringung'.",
     "common_mistake": "Treating 'unterbringen' as inseparable ('Sie hat mich unterbracht')—it MUST be separated: 'Sie hat mich untergebracht'.",
     "tier": "common",
-    "study_order": 4608,
+    "study_order": 3727,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1050",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "verb",
@@ -2542,12 +2594,13 @@
     "notes": "Inseparable! Noun: 'die Unterschrift'. Formal legal synonym: 'unterzeichnen'.",
     "common_mistake": "Writing 'untergeschrieben' instead of 'unterschrieben' (no '-ge-' because it is inseparable!).",
     "tier": "core",
-    "study_order": 702,
+    "study_order": 2888,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1051",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.44
   },
   {
     "type": "verb",
@@ -2591,13 +2644,14 @@
     "notes": "Inseparable! No '-ge-' in Partizip II: 'untersucht'. Noun: 'die Untersuchung'.",
     "common_mistake": "Using 'untergesucht' instead of 'untersucht', or using 'für' instead of 'auf + Akk' ('auf Bakterien untersuchen').",
     "tier": "core",
-    "study_order": 704,
+    "study_order": 1732,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Prefix Verbs Part 3 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1052",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.7
   },
   {
     "type": "adj",
@@ -2638,13 +2692,14 @@
     "notes": "Commonly used as an adverb and in grammar terms (indirekte Rede, indirekte Frage).",
     "common_mistake": "Using 'un-direkt' instead of 'indirekt'—the Latin negation prefix in- is required.",
     "tier": "core",
-    "study_order": 891,
+    "study_order": 3869,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1053",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "adj",
@@ -2685,13 +2740,14 @@
     "notes": "Often contrasted with 'formal' or 'sprachlich' in exams (B2/C1) and workplace feedback.",
     "common_mistake": "Confusing 'inhaltlich' (regarding content) with 'enthalten' (contained).",
     "tier": "common",
-    "study_order": 5183,
+    "study_order": 3147,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1054",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.4
   },
   {
     "type": "adj",
@@ -2732,13 +2788,14 @@
     "notes": "Refers to emotional or mental states, whereas 'inner-' (innere Organe) refers to physical interior.",
     "common_mistake": "Using 'innerlich' for internal organs—use 'innere Organe' or 'Innere Medizin' instead.",
     "tier": "common",
-    "study_order": 5184,
+    "study_order": 5596,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1055",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "adj",
@@ -2779,13 +2836,14 @@
     "notes": "Also forms key medical compounds like 'Intensivstation' (ICU) and 'Intensivpflege'.",
     "common_mistake": "Confusing 'intensiv' with 'stark'—use 'intensiv' for sustained depth, focus, smell, or color.",
     "tier": "core",
-    "study_order": 892,
+    "study_order": 1850,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1056",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.67
   },
   {
     "type": "adj",
@@ -2826,13 +2884,14 @@
     "notes": "Usually non-gradable in formal usage, though 'internationaler' is used when comparing diversity.",
     "common_mistake": "Pronouncing it like English—stress falls on the final syllable: inter-na-tio-NAL.",
     "tier": "core",
-    "study_order": 893,
+    "study_order": 174,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1057",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.28
   },
   {
     "type": "adj",
@@ -2873,13 +2932,14 @@
     "notes": "Derived from 'der Irrtum' (error). Very useful in formal letters and complaints (Reklamation).",
     "common_mistake": "Using 'falsch' in formal correspondence where 'irrtümlich' sounds much more polite and precise.",
     "tier": "common",
-    "study_order": 5683,
+    "study_order": 7738,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1058",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.26
   },
   {
     "type": "adj",
@@ -2920,13 +2980,14 @@
     "notes": "Formed from 'Jahr' + '-lich' with umlaut. Non-gradable.",
     "common_mistake": "Forgetting the umlaut ('jahrlich' is wrong; always 'jährlich').",
     "tier": "core",
-    "study_order": 894,
+    "study_order": 1394,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1059",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.78
   },
   {
     "type": "adj",
@@ -2967,13 +3028,14 @@
     "notes": "Used ONLY attributively (before a noun, never after 'sein'). The adverbial counterpart is 'jeweils'.",
     "common_mistake": "Using 'jeweilig' predicatively (wrong: 'Das ist jeweilig'). Use 'jeweils' as an adverb instead.",
     "tier": "common",
-    "study_order": 5684,
+    "study_order": 1537,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1060",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.75
   },
   {
     "type": "adj",
@@ -3014,13 +3076,14 @@
     "notes": "Nominalized as 'der/die Jugendliche' (teenager, ages ~14–18), which declines like an adjective.",
     "common_mistake": "Declining 'der Jugendliche' like a regular noun—remember it takes adjective endings ('ein Jugendlicher', 'zwei Jugendliche').",
     "tier": "common",
-    "study_order": 5185,
+    "study_order": 885,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1061",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.92
   },
   {
     "type": "adj",
@@ -3061,13 +3124,14 @@
     "notes": "Refers to the field of law and legal analysis, whereas 'gesetzlich' means 'mandated by law'.",
     "common_mistake": "Confusing 'juristisch' (relating to jurisprudence/lawyers) with 'legal' (permitted by law).",
     "tier": "common",
-    "study_order": 5186,
+    "study_order": 3025,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1062",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "adj",
@@ -3108,13 +3172,14 @@
     "notes": "Used both for classical art/music and in everyday/medical speech meaning 'typical/textbook'.",
     "common_mistake": "Using 'klassisch' when you mean 'traditional' in a cultural sense—'traditionell' is often more accurate for customs.",
     "tier": "core",
-    "study_order": 895,
+    "study_order": 1014,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1063",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.88
   },
   {
     "type": "adj",
@@ -3155,13 +3220,14 @@
     "notes": "Takes an umlaut in comparative/superlative: klug -> klüger -> am klügsten.",
     "common_mistake": "Forgetting the umlaut in 'klüger' and 'am klügsten'.",
     "tier": "core",
-    "study_order": 896,
+    "study_order": 2948,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1064",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "adj",
@@ -3202,13 +3268,14 @@
     "notes": "In everyday German, 'komisch' almost always means 'weird/odd' rather than 'funny' (use 'lustig' for funny).",
     "common_mistake": "Assuming 'komisch' means 'funny'—saying 'Du bist komisch' usually sounds like 'You are weird'.",
     "tier": "core",
-    "study_order": 897,
+    "study_order": 1244,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1065",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.82
   },
   {
     "type": "adj",
@@ -3249,13 +3316,14 @@
     "notes": "Very frequent as an intensifier adverb (= völlig / ganz). Technically non-gradable.",
     "common_mistake": "Overusing 'komplett' in formal essays where 'vollständig' or 'völlig' sounds more elevated.",
     "tier": "core",
-    "study_order": 898,
+    "study_order": 368,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1066",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.14
   },
   {
     "type": "adj",
@@ -3296,13 +3364,14 @@
     "notes": "Superlative takes '-est-' because the stem ends in '-t': am kompliziertesten.",
     "common_mistake": "Writing 'am kompliziertsten' without the 'e' before 'sten'.",
     "tier": "core",
-    "study_order": 899,
+    "study_order": 2680,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1067",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.49
   },
   {
     "type": "adj",
@@ -3343,13 +3412,14 @@
     "notes": "Key C1 exam word for structuring arguments and asking for specifics.",
     "common_mistake": "Using 'konkret' to mean the building material concrete—the material is 'der Beton'.",
     "tier": "common",
-    "study_order": 5187,
+    "study_order": 1225,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1068",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.83
   },
   {
     "type": "adj",
@@ -3390,13 +3460,14 @@
     "notes": "Very positive trait in German work culture; means following through without making sloppy exceptions.",
     "common_mistake": "Confusing 'konsequent' (consistent) with English 'consequent' (resulting/subsequent).",
     "tier": "common",
-    "study_order": 5188,
+    "study_order": 3352,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1069",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "adj",
@@ -3437,13 +3508,14 @@
     "notes": "Frequent in clinical monitoring (vital signs) and chart descriptions (B2/C1 Grafikbeschreibung).",
     "common_mistake": "Using 'konstant' to mean 'all the time / repeatedly annoying'—use 'ständig' for that.",
     "tier": "common",
-    "study_order": 5189,
+    "study_order": 3432,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1070",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.34
   },
   {
     "type": "adj",
@@ -3484,13 +3556,14 @@
     "notes": "Also used for colors (kräftiges Rot), wind (kräftiger Wind), and food/broth (hearty).",
     "common_mistake": "Using 'kräftig' for strong coffee—Germans usually say 'starker Kaffee'.",
     "tier": "core",
-    "study_order": 900,
+    "study_order": 2575,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1071",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.51
   },
   {
     "type": "adj",
@@ -3531,13 +3604,14 @@
     "notes": "Stress on the final syllable: kre-a-TIV.",
     "common_mistake": "Spelling it with 'c' ('creativ')—in German it is always spelled with 'k'.",
     "tier": "core",
-    "study_order": 901,
+    "study_order": 2818,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1072",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "adj",
@@ -3578,13 +3652,14 @@
     "notes": "Also appears in the common idiom 'jemandem etwas krumm nehmen' (to take offense at something).",
     "common_mistake": "Confusing 'krumm' (bent/crooked) with 'schief' (slanted/tilted); though overlapping, 'krumm' emphasizes curvature.",
     "tier": "common",
-    "study_order": 5190,
+    "study_order": 6399,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1073",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.67
   },
   {
     "type": "adj",
@@ -3625,13 +3700,14 @@
     "notes": "In figurative use, 'einen kühlen Kopf bewahren' (stay calm in an emergency) is essential for nurses.",
     "common_mistake": "Using 'kühl' to mean 'awesome/trendy'—Germans use the English loanword 'cool' for that.",
     "tier": "core",
-    "study_order": 902,
+    "study_order": 3054,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1074",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.41
   },
   {
     "type": "adj",
@@ -3672,13 +3748,14 @@
     "notes": "Shorter, slightly crisper synonym of 'zukünftig'; very common in official notices and news.",
     "common_mistake": "Using 'künftig' with past tense—it always points forward from now or a reference point.",
     "tier": "common",
-    "study_order": 5685,
+    "study_order": 2019,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1075",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.63
   },
   {
     "type": "adj",
@@ -3719,13 +3796,14 @@
     "notes": "Extremely high-frequency in medicine (künstliche Beatmung, künstliches Gelenk, künstliches Koma).",
     "common_mistake": "Confusing 'künstlich' (artificial) with 'künstlerisch' (artistic).",
     "tier": "core",
-    "study_order": 903,
+    "study_order": 2768,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1076",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "adj",
@@ -3766,13 +3844,14 @@
     "notes": "Derived from 'lachen' (to laugh), but always carries a negative/dismissive nuance.",
     "common_mistake": "Using 'lächerlich' when you mean 'funny/amusing'—use 'lustig' or 'witzig' instead.",
     "tier": "common",
-    "study_order": 5191,
+    "study_order": 2640,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1077",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "adj",
@@ -3813,13 +3892,14 @@
     "notes": "Standard B2/C1 topic word for 'Stadt vs. Land' essays and healthcare distribution debates.",
     "common_mistake": "Confusing 'ländlich' (rural) with 'national' (relating to a country as a nation).",
     "tier": "common",
-    "study_order": 5192,
+    "study_order": 3736,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1078",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "adj",
@@ -3860,13 +3940,14 @@
     "notes": "Forms a key triad with 'kurzfristig' (short-term) and 'mittelfristig' (medium-term).",
     "common_mistake": "Using 'langzeitig' instead of 'langfristig' for plans and goals ('Langzeit-' is mainly for medical/technical duration like Langzeit-EKG).",
     "tier": "common",
-    "study_order": 5193,
+    "study_order": 2592,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1079",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.51
   },
   {
     "type": "adj",
@@ -3907,13 +3988,14 @@
     "notes": "To say 'I am bored', use Dative: 'Mir ist langweilig' (NOT 'Ich bin langweilig', which means 'I am a boring person').",
     "common_mistake": "Saying 'Ich bin langweilig' instead of 'Mir ist langweilig' or 'Ich langweile mich'.",
     "tier": "core",
-    "study_order": 904,
+    "study_order": 2476,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1080",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.53
   },
   {
     "type": "adj",
@@ -3954,13 +4036,14 @@
     "notes": "Stress is on the SECOND syllable: le-BEN-dig (not LE-bendig!).",
     "common_mistake": "Stressing the first syllable—unlike 'leben', 'lebendig' always stresses '-ben-'.",
     "tier": "common",
-    "study_order": 5194,
+    "study_order": 2970,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1081",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "adj",
@@ -4001,13 +4084,14 @@
     "notes": "Describes energetic activity, speech, or personality (whereas 'lebendig' also means 'biologically alive').",
     "common_mistake": "Using 'lebhaft' to mean 'alive'—use 'lebendig' or 'am Leben' for being alive.",
     "tier": "common",
-    "study_order": 5195,
+    "study_order": 5759,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1082",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.82
   },
   {
     "type": "adj",
@@ -4048,13 +4132,14 @@
     "notes": "Everyday standard for tasty food; in formal restaurant reviews, 'köstlich' or 'schmackhaft' is preferred.",
     "common_mistake": "Using 'gut' exclusively when 'lecker' sounds much more natural in everyday German conversation.",
     "tier": "core",
-    "study_order": 905,
+    "study_order": 2340,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1083",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.55
   },
   {
     "type": "adj",
@@ -4095,13 +4180,14 @@
     "notes": "Means 'permitted by law'. Distinct from 'juristisch' (relating to legal science/lawyers).",
     "common_mistake": "Saying 'legale Beratung' for 'legal advice'—in German it must be 'juristische Beratung' or 'Rechtsberatung'.",
     "tier": "common",
-    "study_order": 5196,
+    "study_order": 3905,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1084",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "adj",
@@ -4142,13 +4228,14 @@
     "notes": "Derived from 'die Leidenschaft' (passion). Used for hobbies, professions, debates, and romance.",
     "common_mistake": "Confusing 'Leidenschaft' (passion) with 'Leiden' (suffering)—though historically related, 'leidenschaftlich' is positive/intense.",
     "tier": "common",
-    "study_order": 5197,
+    "study_order": 4803,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1085",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.05
   },
   {
     "type": "adj",
@@ -4189,13 +4276,14 @@
     "notes": "Notice the idiom 'nicht die leiseste Ahnung haben' (to not have the slightest clue).",
     "common_mistake": "Confusing 'leise' (low volume) with 'ruhig' (calm/peaceful/no commotion).",
     "tier": "core",
-    "study_order": 906,
+    "study_order": 2169,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1086",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "adj",
@@ -4236,13 +4324,14 @@
     "notes": "Used almost exclusively as an adverb in C1 essays and discussions to introduce a concluding judgment.",
     "common_mistake": "Confusing 'letztlich' (ultimately/in the end) with 'kürzlich' (recently).",
     "tier": "common",
-    "study_order": 5686,
+    "study_order": 2510,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1087",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.53
   },
   {
     "type": "adj",
@@ -4283,12 +4372,13 @@
     "notes": "In casual speech, 'Logisch!' is also used as an interjection meaning 'Of course! / Obviously!'.",
     "common_mistake": "Using 'logisch' where 'vernünftig' (reasonable/sensible in behavior) fits better.",
     "tier": "core",
-    "study_order": 907,
+    "study_order": 3169,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1088",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.39
   },
   {
     "type": "adj",
@@ -4329,13 +4419,14 @@
     "notes": "Important in both healthcare (lokale Betäubung, lokale Entzündung) and everyday/news German.",
     "common_mistake": "Confusing 'lokal' (adjective) with 'das Lokal' (noun: restaurant/pub).",
     "tier": "common",
-    "study_order": 5198,
+    "study_order": 1292,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1089",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.81
   },
   {
     "type": "adj",
@@ -4376,13 +4467,14 @@
     "notes": "Remember the reflexive idiom 'sich über + Akk. lustig machen' (to mock/make fun of).",
     "common_mistake": "Using 'komisch' instead of 'lustig' when complimenting someone's humor.",
     "tier": "core",
-    "study_order": 908,
+    "study_order": 669,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1090",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.99
   },
   {
     "type": "adj",
@@ -4423,13 +4515,14 @@
     "notes": "With Genitive in C1 formal style: 'der deutschen Sprache mächtig sein' (to be proficient in German).",
     "common_mistake": "Using 'mächtig' for physical muscle strength—use 'stark' or 'kräftig' for physical strength.",
     "tier": "common",
-    "study_order": 5199,
+    "study_order": 2318,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1091",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.56
   },
   {
     "type": "adj",
@@ -4470,13 +4563,14 @@
     "notes": "In German supermarkets, 'mager' is everywhere on dairy and meat labels (Magerquark, Magermilch).",
     "common_mistake": "Using 'mager' as a compliment for a slim person—'schlank' is positive, while 'mager' sounds unhealthily thin.",
     "tier": "common",
-    "study_order": 5200,
+    "study_order": 6110,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1092",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "adj",
@@ -4517,13 +4611,14 @@
     "notes": "In Germany's 1–6 grading scale, 5 = mangelhaft (fail, but with basic grasp) and 6 = ungenügend.",
     "common_mistake": "Confusing 'mangelhaft' (deficient/flawed) with 'mangelnd' (lacking, e.g., mangelnde Erfahrung).",
     "tier": "common",
-    "study_order": 5201,
+    "study_order": 5726,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1093",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.83
   },
   {
     "type": "adj",
@@ -4564,13 +4659,14 @@
     "notes": "Used on German forms (m/w/d = männlich/weiblich/divers) and in grammar.",
     "common_mistake": "Using 'männlich' to mean 'manly/macho' in every context—for gender on forms, it is strictly neutral.",
     "tier": "core",
-    "study_order": 909,
+    "study_order": 1852,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1094",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.67
   },
   {
     "type": "adj",
@@ -4611,13 +4707,14 @@
     "notes": "Very common in journalism and clinical language to describe severe symptoms, problems, or criticism.",
     "common_mistake": "Pronouncing it with stress on the first syllable—stress is on '-siv': mas-SIV.",
     "tier": "common",
-    "study_order": 5202,
+    "study_order": 1704,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1095",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.71
   },
   {
     "type": "adj",
@@ -4658,13 +4755,14 @@
     "notes": "Extremely useful both as an adjective (maximale Belastung) and as an adverb (= höchstens).",
     "common_mistake": "Using 'maximal' with a comparative ('maximaler' is wrong; it is non-gradable).",
     "tier": "core",
-    "study_order": 910,
+    "study_order": 1885,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1096",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.66
   },
   {
     "type": "adj",
@@ -4705,13 +4803,14 @@
     "notes": "Core word for healthcare professionals; note that 'Medizin' can mean both 'medicine (field)' and 'medication'.",
     "common_mistake": "Confusing 'medizinisch' (medical) with 'medikamentös' (relating to drug/medication therapy).",
     "tier": "core",
-    "study_order": 911,
+    "study_order": 1759,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1097",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.69
   },
   {
     "type": "adj",
@@ -4752,13 +4851,14 @@
     "notes": "Slightly more formal and precise than 'mehrmals' when used as an adjective before a noun.",
     "common_mistake": "Using 'mehrmals' before a noun—'mehrmals' is only an adverb; before a noun you must use 'mehrfach'.",
     "tier": "common",
-    "study_order": 5203,
+    "study_order": 1742,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1098",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.7
   },
   {
     "type": "adj",
@@ -4799,13 +4899,14 @@
     "notes": "Formed from 'mehr' + 'Sprache' + '-ig' (parallel to einsprachig, zweisprachig, fremdsprachig).",
     "common_mistake": "Writing 'mehrsprachlich' when talking about a person—use 'mehrsprachig' for speakers and documents.",
     "tier": "core",
-    "study_order": 912,
+    "study_order": 8264,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1099",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.04
   },
   {
     "type": "adj",
@@ -4846,13 +4947,14 @@
     "notes": "Covers both biological/general 'human' (menschlicher Körper) and ethical 'humane' (menschlicher Umgang).",
     "common_mistake": "Confusing 'menschlich' (human/humane) with 'männlich' (male) because of the similar sound.",
     "tier": "core",
-    "study_order": 913,
+    "study_order": 1247,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1100",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.82
   },
   {
     "type": "adj",
@@ -4893,13 +4995,14 @@
     "notes": "More refined and standard in writing than colloquial 'komisch'. Literally 'worthy of noticing'.",
     "common_mistake": "Assuming 'merkwürdig' means 'memorable/positive'—in modern German it almost always means 'odd/peculiar'.",
     "tier": "common",
-    "study_order": 5204,
+    "study_order": 3384,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1101",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.35
   },
   {
     "type": "adj",
@@ -4940,13 +5043,14 @@
     "notes": "Notice the superlative adds '-e-': mild -> milder -> am mildesten.",
     "common_mistake": "Writing 'am mildsten' instead of 'am mildesten'.",
     "tier": "common",
-    "study_order": 5205,
+    "study_order": 4131,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1102",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "adj",
@@ -4987,13 +5091,14 @@
     "notes": "Also forms the important medical adjective 'minimalinvasiv' (minimally invasive).",
     "common_mistake": "Using 'minimal' with comparative endings ('minimaler' is generally avoided in formal German).",
     "tier": "common",
-    "study_order": 5206,
+    "study_order": 4572,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1103",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.1
   },
   {
     "type": "adj",
@@ -5034,13 +5139,14 @@
     "notes": "Used with 'gegenüber + Dativ' when specifying who or what you distrust.",
     "common_mistake": "Using 'misstrauisch' to mean 'suspicious-looking' (e.g., a suspicious bag)—that is 'verdächtig', not 'misstrauisch'.",
     "tier": "common",
-    "study_order": 5207,
+    "study_order": 6680,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1104",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.6
   },
   {
     "type": "adj",
@@ -5081,13 +5187,14 @@
     "notes": "Almost always used in the comparative-looking stem 'mittler-' before nouns (mittlerer, mittlere, mittleres), never predicatively.",
     "common_mistake": "Saying 'Das ist mittel' in formal German—use 'mittelgroß', 'mittelmäßig', or 'durchschnittlich' predicatively.",
     "tier": "core",
-    "study_order": 914,
+    "study_order": 1161,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1105",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "adj",
@@ -5128,13 +5235,14 @@
     "notes": "Typically refers to a timeframe of roughly 1 to 5 years, sitting between 'kurzfristig' and 'langfristig'.",
     "common_mistake": "Writing 'mittel-fristig' with a hyphen—it is always written as a single compound word.",
     "tier": "common",
-    "study_order": 5687,
+    "study_order": 6151,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1106",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.73
   },
   {
     "type": "adj",
@@ -5175,13 +5283,14 @@
     "notes": "Stress is on the second syllable: mo-DERN (do not confuse with the verb 'modern', to rot, stressed on MO-dern).",
     "common_mistake": "Stressing the first syllable like English—in German it is always mo-DERN.",
     "tier": "core",
-    "study_order": 915,
+    "study_order": 470,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1107",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.09
   },
   {
     "type": "adj",
@@ -5222,13 +5331,14 @@
     "notes": "Also forms the very common adverb 'möglichst' (as ... as possible: möglichst früh, möglichst genau).",
     "common_mistake": "Using 'möglich' with a comparative ('möglicher')—instead use 'eher möglich' or 'wahrscheinlicher'.",
     "tier": "core",
-    "study_order": 916,
+    "study_order": 43,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1108",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.53
   },
   {
     "type": "adj",
@@ -5269,13 +5379,14 @@
     "notes": "Unlike 'jährlich' and 'täglich', 'monatlich' does NOT take an umlaut.",
     "common_mistake": "Adding an umlaut ('mönatlich' is incorrect; always 'monatlich').",
     "tier": "core",
-    "study_order": 917,
+    "study_order": 3171,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1109",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.39
   },
   {
     "type": "adj",
@@ -5316,13 +5427,14 @@
     "notes": "Emphasizes slow, tiring effort (from 'die Mühe'). Stronger and more nuanced than 'schwer'.",
     "common_mistake": "Confusing 'mühsam' (requiring tedious effort) with 'müde' (sleepy/tired).",
     "tier": "common",
-    "study_order": 5208,
+    "study_order": 5315,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1110",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.93
   },
   {
     "type": "adj",
@@ -5363,13 +5475,14 @@
     "notes": "Derived from 'der Mund' (mouth) + '-lich'. Standard opposite of 'schriftlich' (written).",
     "common_mistake": "Forgetting the umlaut ('mundlich' is wrong; always 'mündlich').",
     "tier": "core",
-    "study_order": 918,
+    "study_order": 4779,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1111",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.05
   },
   {
     "type": "adj",
@@ -5410,13 +5523,14 @@
     "notes": "Derived from 'der Mut' (courage). Also used in 'ermutigen' (to encourage) and 'entmutigen' (to discourage).",
     "common_mistake": "Confusing 'mutig' (brave) with 'wütend' (angry).",
     "tier": "core",
-    "study_order": 919,
+    "study_order": 3712,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1112",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "adj",
@@ -5457,12 +5571,13 @@
     "notes": "Means 'deep in thought / reflective', NOT 'considerate/attentive to others' (which is 'aufmerksam' or 'rücksichtsvoll').",
     "common_mistake": "Translating English 'thoughtful' (= kind/considerate) as 'nachdenklich'—use 'aufmerksam' for a thoughtful gift.",
     "tier": "common",
-    "study_order": 5209,
+    "study_order": 5992,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1113",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.77
   },
   {
     "type": "adj",
@@ -5503,13 +5618,14 @@
     "notes": "Related to 'vernachlässigen' (to neglect). In legal contexts, negligence is 'fahrlässig'.",
     "common_mistake": "Confusing 'nachlässig' (careless/sloppy) with 'zuverlässig' (reliable).",
     "tier": "common",
-    "study_order": 5688,
+    "study_order": 7951,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1114",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.17
   },
   {
     "type": "adj",
@@ -5550,13 +5666,14 @@
     "notes": "Extremely useful both socially (belated birthday wishes) and administratively (submitting missing documents later).",
     "common_mistake": "Using 'später' when you specifically mean 'retroactively / after the fact'—'nachträglich' is much more exact.",
     "tier": "common",
-    "study_order": 5210,
+    "study_order": 4034,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1115",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "adj",
@@ -5597,13 +5714,14 @@
     "notes": "Pronounced in two syllables: na-IV (stress on the second syllable).",
     "common_mistake": "Pronouncing 'ai' as a diphthong like 'nein'—it is pronounced separately as na-eef.",
     "tier": "common",
-    "study_order": 5211,
+    "study_order": 4385,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1116",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "adj",
@@ -5644,13 +5762,14 @@
     "notes": "Doubles as one of the most frequent spoken discourse adverbs ('Natürlich!' = Of course!).",
     "common_mistake": "Overusing 'natürlich' in formal writing where 'selbstverständlich' fits better.",
     "tier": "core",
-    "study_order": 920,
+    "study_order": 19,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1117",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.67
   },
   {
     "type": "adj",
@@ -5691,13 +5810,14 @@
     "notes": "In medicine, a 'negativer Befund' is good news (no disease/pathogen detected).",
     "common_mistake": "Misunderstanding 'negativer Befund' as bad news—in lab/medical German, negative means nothing abnormal was found.",
     "tier": "core",
-    "study_order": 921,
+    "study_order": 1162,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1118",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "adj",
@@ -5738,13 +5858,14 @@
     "notes": "Always takes the preposition 'auf + Akkusativ'. Distinct from 'eifersüchtig' (romantic/relational jealousy).",
     "common_mistake": "Confusing 'neidisch' (wanting what someone else has) with 'eifersüchtig' (fear of losing a partner/affection).",
     "tier": "common",
-    "study_order": 5212,
+    "study_order": 5835,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1119",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.8
   },
   {
     "type": "adj",
@@ -5785,13 +5906,14 @@
     "notes": "Superlative takes '-est-' because the stem ends in '-s': nervös -> nervöser -> am nervösesten.",
     "common_mistake": "Writing 'am nervösten' instead of 'am nervösesten'.",
     "tier": "core",
-    "study_order": 922,
+    "study_order": 4368,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1120",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "adj",
@@ -5832,13 +5954,14 @@
     "notes": "Takes 'auf + Akkusativ' (neugierig auf das Ergebnis). Can be positive (eager to learn) or negative (nosy).",
     "common_mistake": "Using 'über' instead of 'auf' ('neugierig über' is wrong; always 'neugierig auf').",
     "tier": "core",
-    "study_order": 923,
+    "study_order": 3873,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1121",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "adj",
@@ -5879,13 +6002,14 @@
     "notes": "Very productive in modern German compounds: klimaneutral, geschlechtsneutral, kostenneutral, pH-neutral.",
     "common_mistake": "Pronouncing 'eu' as English 'oo'—in German 'eu' is pronounced 'oy': noy-TRAL.",
     "tier": "common",
-    "study_order": 5213,
+    "study_order": 3674,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1122",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "adj",
@@ -5926,13 +6050,14 @@
     "notes": "Standard opposite of 'hoch' for numbers, prices, blood pressure, ceilings, and temperatures.",
     "common_mistake": "Using 'klein' or 'tief' for blood pressure or prices—in German always say 'niedriger Blutdruck' and 'niedrige Preise'.",
     "tier": "core",
-    "study_order": 924,
+    "study_order": 1396,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1123",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.78
   },
   {
     "type": "adj",
@@ -5973,13 +6098,14 @@
     "notes": "The adverbial form 'normalerweise' (normally/usually) is one of the most useful everyday German words.",
     "common_mistake": "Using 'normal' as a sentence adverb instead of 'normalerweise' ('Normalerweise arbeite ich früh', not 'Normal arbeite ich früh' in standard written German).",
     "tier": "core",
-    "study_order": 925,
+    "study_order": 305,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1124",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.17
   },
   {
     "type": "adj",
@@ -6020,13 +6146,14 @@
     "notes": "Used with 'von + Dativ' (nördlich von Berlin) or with Genitive in formal style (nördlich der Alpen).",
     "common_mistake": "Forgetting the umlaut ('nordlich' is wrong; always 'nördlich').",
     "tier": "core",
-    "study_order": 926,
+    "study_order": 2770,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1125",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "adj",
@@ -6067,13 +6194,14 @@
     "notes": "Takes 'für + Akkusativ' or Dative (das ist mir sehr nützlich).",
     "common_mistake": "Confusing 'nützlich' (useful—for objects/tips) with 'hilfreich' (helpful—for people/advice/support).",
     "tier": "core",
-    "study_order": 927,
+    "study_order": 3237,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1126",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.37
   },
   {
     "type": "adj",
@@ -6114,13 +6242,14 @@
     "notes": "Essential in C1 essays and medical documentation (e.g., objective findings vs. subjective complaints).",
     "common_mistake": "Confusing the adjective 'objektiv' with the noun 'das Objektiv' (camera lens).",
     "tier": "common",
-    "study_order": 5214,
+    "study_order": 3388,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1127",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.35
   },
   {
     "type": "adj",
@@ -6161,13 +6290,14 @@
     "notes": "In formal writing for store hours, 'geöffnet' is preferred over 'offen', while 'offen' shines for honesty and unresolved matters.",
     "common_mistake": "Saying 'eine offene Tür' when talking about store hours—use 'geöffnet' for shops in formal notices.",
     "tier": "core",
-    "study_order": 928,
+    "study_order": 177,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1128",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.28
   },
   {
     "type": "adj",
@@ -6208,13 +6338,14 @@
     "notes": "Spelled with double 'f' and double 'l': offiziell.",
     "common_mistake": "Spelling it like English ('offizial' or 'officiel')—German uses '-ziell'.",
     "tier": "core",
-    "study_order": 929,
+    "study_order": 578,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1129",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.04
   },
   {
     "type": "adj",
@@ -6255,13 +6386,14 @@
     "notes": "Core B2/C1 exam topic vocabulary (Umwelt & Nachhaltigkeit). Often paired with 'ökonomisch' (economic).",
     "common_mistake": "Confusing 'ökologisch' (ecological/environmental) with 'ökonomisch' (economic/financial).",
     "tier": "common",
-    "study_order": 5215,
+    "study_order": 3951,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1130",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.24
   },
   {
     "type": "adj",
@@ -6302,13 +6434,14 @@
     "notes": "Covers both English 'economic' (= wirtschaftlich) and 'economical' (= sparsam/effizient).",
     "common_mistake": "Confusing 'ökonomisch' with 'ökologisch'—remember 'Ökonomie' = economy, 'Ökologie' = ecology.",
     "tier": "common",
-    "study_order": 5216,
+    "study_order": 3738,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1131",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "adj",
@@ -6349,13 +6482,14 @@
     "notes": "Very common in clinical German (optimal versorgt, optimal eingestellt) and everyday planning.",
     "common_mistake": "Adding comparative endings ('optimaler') in formal writing—because it already means 'best possible', keep it ungraded.",
     "tier": "common",
-    "study_order": 5217,
+    "study_order": 3473,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1132",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.33
   },
   {
     "type": "adj",
@@ -6396,13 +6530,14 @@
     "notes": "Pure German synonym of 'lokal' (derived from 'der Ort'). Very common in official notices and patient-friendly medical German.",
     "common_mistake": "Forgetting the umlaut ('ortlich' is incorrect; always 'örtlich').",
     "tier": "common",
-    "study_order": 5218,
+    "study_order": 2874,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1133",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.45
   },
   {
     "type": "adj",
@@ -6443,13 +6578,14 @@
     "notes": "Forms the compass set with nördlich, südlich, westlich. Always takes an umlaut (Ost -> östlich).",
     "common_mistake": "Omitting the umlaut ('ostlich' is wrong; always 'östlich').",
     "tier": "core",
-    "study_order": 930,
+    "study_order": 3314,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1134",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "adj",
@@ -6490,13 +6626,14 @@
     "notes": "Very relevant in Germany for nursing instructors (Praxisanleiter), kindergartens, and B2/C1 education essays.",
     "common_mistake": "Spelling it without 'ä' ('pedagogisch')—German always uses 'pä-'.",
     "tier": "common",
-    "study_order": 5219,
+    "study_order": 3955,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1135",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.24
   },
   {
     "type": "adj",
@@ -6537,12 +6674,13 @@
     "notes": "Always takes 'zu + Dativ' (parallel zum Studium, parallel zur Arbeit).",
     "common_mistake": "Using 'mit' instead of 'zu' ('parallel mit der Arbeit' is wrong; use 'parallel zur Arbeit').",
     "tier": "common",
-    "study_order": 5220,
+    "study_order": 2236,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1136",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.58
   },
   {
     "type": "adj",
@@ -6583,13 +6721,14 @@
     "notes": "Notice the very useful everyday German phrase 'passend zahlen / passend haben' (to pay with exact change)!",
     "common_mistake": "Not knowing 'passend' at the checkout—when a cashier asks 'Haben Sie es passend?', they mean exact change.",
     "tier": "core",
-    "study_order": 931,
+    "study_order": 1682,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1137",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.71
   },
   {
     "type": "adj",
@@ -6630,13 +6769,14 @@
     "notes": "Also key in grammar ('das Passiv', passive voice) and language learning ('passiver Wortschatz').",
     "common_mistake": "Stressing the first syllable—in German the adjective is stressed on the second syllable: pas-SIV.",
     "tier": "common",
-    "study_order": 5221,
+    "study_order": 4335,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1138",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.15
   },
   {
     "type": "adj",
@@ -6677,13 +6817,14 @@
     "notes": "In strict formal style, 'perfekt' is treated as absolute/non-gradable, though 'perfekter' occurs in speech.",
     "common_mistake": "Confusing the adjective 'perfekt' with the grammar tense 'das Perfekt' (present perfect tense).",
     "tier": "core",
-    "study_order": 932,
+    "study_order": 533,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1139",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.06
   },
   {
     "type": "adj",
@@ -6724,13 +6865,14 @@
     "notes": "Often means 'non-stop / continuous' (= dauernd/ständig), not only 'forever'.",
     "common_mistake": "Translating 'permanent residence permit' as 'permanente Aufenthaltserlaubnis'—the official German term is 'Niederlassungserlaubnis' or 'Daueraufenthalt'.",
     "tier": "common",
-    "study_order": 5222,
+    "study_order": 3908,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1140",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "adj",
@@ -6771,13 +6913,14 @@
     "notes": "Covers both 'private/personal' and 'in person / face-to-face'.",
     "common_mistake": "Forgetting the umlaut ('personlich' is wrong; always 'persönlich').",
     "tier": "core",
-    "study_order": 933,
+    "study_order": 249,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1141",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.23
   },
   {
     "type": "adj",
@@ -6818,13 +6961,14 @@
     "notes": "Direct antonym of 'optimistisch'; derived from 'der Pessimismus'.",
     "common_mistake": "Misspelling with one 's' ('pesimistisch')—always double 's': pessimistisch.",
     "tier": "common",
-    "study_order": 5223,
+    "study_order": 7566,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1142",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.32
   },
   {
     "type": "adj",
@@ -6865,13 +7009,14 @@
     "notes": "In spoken German, 'praktisch' as an adverb can also mean 'virtually / practically' (praktisch fertig).",
     "common_mistake": "Spelling it with 'c' ('practisch')—German always uses 'k': praktisch.",
     "tier": "core",
-    "study_order": 934,
+    "study_order": 946,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1143",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.9
   },
   {
     "type": "adj",
@@ -6912,13 +7057,14 @@
     "notes": "Elevated C1 synonym for 'genau'; very valued in medical reporting and academic writing.",
     "common_mistake": "Forgetting the final '-e' ('präzis' is rare/dated; standard German is 'präzise').",
     "tier": "common",
-    "study_order": 5224,
+    "study_order": 4935,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1144",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.02
   },
   {
     "type": "adj",
@@ -6959,12 +7105,13 @@
     "notes": "Bonus medical meaning: 'produktiver Husten' = wet/productive cough (with sputum), vs. 'unproduktiver/trockener Husten'.",
     "common_mistake": "Spelling it with 'c' ('productiv')—in German it is always spelled with 'k': produktiv.",
     "tier": "common",
-    "study_order": 5225,
+    "study_order": 5390,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1145",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.91
   },
   {
     "type": "adj",
@@ -7005,13 +7152,14 @@
     "notes": "Nominalized as 'der/die Prominente' (celebrity), colloquial short form 'der Promi'.",
     "common_mistake": "Using 'prominent' to mean 'protruding/sticking out' in everyday German—use 'auffällig' or 'hervorstehend' instead (except in anatomy).",
     "tier": "common",
-    "study_order": 5226,
+    "study_order": 4261,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1146",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.17
   },
   {
     "type": "adj",
@@ -7052,13 +7200,14 @@
     "notes": "Distinguish 'psychologisch' (relating to psychology/counseling) from 'psychisch' (mental/psychiatric, e.g., psychische Erkrankung).",
     "common_mistake": "Saying 'psychologische Krankheit' instead of 'psychische Krankheit'—illnesses are 'psychisch', while therapy/counseling is 'psychologisch'.",
     "tier": "common",
-    "study_order": 5227,
+    "study_order": 3958,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1147",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.24
   },
   {
     "type": "adj",
@@ -7099,13 +7248,14 @@
     "notes": "Frequently paired with 'hochwertig' (qualitativ hochwertig = high-quality) and contrasted with 'quantitativ'.",
     "common_mistake": "Using 'qualitativ' alone to mean 'high-quality' ('Das Produkt ist qualitativ' is incomplete—say 'qualitativ hochwertig' or 'qualitativ gut').",
     "tier": "common",
-    "study_order": 5689,
+    "study_order": 4387,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Adjectives Part 2 Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1148",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "noun",
@@ -7145,13 +7295,14 @@
     "notes": "Means both the people living together (e.g., Einpersonenhaushalt) and domestic chores (den Haushalt machen). In politics, it also means 'public budget'.",
     "common_mistake": "Confusing 'Haushalt' (household/chores) with 'Haus' (house/building).",
     "tier": "core",
-    "study_order": 804,
+    "study_order": 2402,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1149",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "noun",
@@ -7191,13 +7342,14 @@
     "notes": "When meaning 'furnishings/decor', it is usually singular; when meaning 'institution/facility', the plural 'Einrichtungen' is very common.",
     "common_mistake": "Using 'Einrichtung' only for furniture and forgetting it also means 'institution' (e.g., medizinische Einrichtung).",
     "tier": "core",
-    "study_order": 805,
+    "study_order": 1087,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1150",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.86
   },
   {
     "type": "noun",
@@ -7237,13 +7389,14 @@
     "notes": "Because 'Möbel' is almost always used in the plural (die Möbel), German uses 'das Möbelstück' to refer to one individual item of furniture.",
     "common_mistake": "Saying 'ein Möbel' instead of 'ein Möbelstück' when referring to a single item.",
     "tier": "core",
-    "study_order": 806,
+    "study_order": 8463,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1151",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.95
   },
   {
     "type": "noun",
@@ -7283,13 +7436,14 @@
     "notes": "In everyday speech, people often just say 'die Heizung', while 'der Heizkörper' specifically refers to the physical radiator unit on the wall.",
     "common_mistake": "Confusing 'der Heizkörper' (the physical radiator) with 'die Heizung' (the whole heating system).",
     "tier": "common",
-    "study_order": 4915,
+    "study_order": 8449,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1152",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.96
   },
   {
     "type": "noun",
@@ -7329,13 +7483,14 @@
     "notes": "In German apartments, the Sicherungskasten is usually mounted near the front door in the hallway (Flur) with labeled switches for each room.",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Sicherungskästen' (not 'Sicherungskasten').",
     "tier": "common",
-    "study_order": 4916,
+    "study_order": 9197,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1153",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -7375,13 +7530,14 @@
     "notes": "All 16 German federal states enforce a Rauchmelderpflicht. Landlords are usually responsible for installation, and annual checks are often done by a service company.",
     "common_mistake": "Using 'Rauchdetektor' (anglicism) instead of the standard German 'Rauchmelder'.",
     "tier": "common",
-    "study_order": 4917,
+    "study_order": 7673,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1154",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.28
   },
   {
     "type": "noun",
@@ -7421,13 +7577,14 @@
     "notes": "Tap water (Leitungswasser) in Germany is strictly tested and safe to drink directly from the Wasserhahn.",
     "common_mistake": "Using 'anmachen/ausmachen' instead of the more idiomatic 'aufdrehen/zudrehen' for turning a faucet on/off.",
     "tier": "core",
-    "study_order": 807,
+    "study_order": 7613,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1155",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.3
   },
   {
     "type": "noun",
@@ -7467,13 +7624,14 @@
     "notes": "Derived from 'abfließen' (to flow away). A drain plunger is called a 'Pömpel' or 'Saugglocke' in everyday German.",
     "common_mistake": "Confusing 'der Abfluss' (drain) with 'der Einfluss' (influence).",
     "tier": "common",
-    "study_order": 4918,
+    "study_order": 6970,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1156",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "noun",
@@ -7513,13 +7671,14 @@
     "notes": "Germany uses Type F (Schuko) outlets at 230V / 50Hz. Notice the pair: 'der Stecker' (plug) goes into 'die Steckdose' (socket).",
     "common_mistake": "Confusing 'die Steckdose' (wall socket) with 'der Stecker' (plug).",
     "tier": "core",
-    "study_order": 808,
+    "study_order": 6469,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1157",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "noun",
@@ -7559,13 +7718,14 @@
     "notes": "Compound of 'Verlängerung' (extension) + 'Kabel' (cable). Its gender comes from the final component: 'das Kabel'.",
     "common_mistake": "Adding '-s' to the plural: the plural is 'die Verlängerungskabel' (unchanged), not 'Verlängerungskabels'.",
     "tier": "common",
-    "study_order": 4919,
+    "study_order": 9344,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1158",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.33
   },
   {
     "type": "noun",
@@ -7605,13 +7765,14 @@
     "notes": "In many German apartment buildings, quiet hours (Ruhezeiten) discourage running the washing machine late at night or on Sundays if it vibrates loudly.",
     "common_mistake": "Forgetting that 'die Maschine' is feminine, or using 'die Wäsche' (laundry) when you mean the machine.",
     "tier": "core",
-    "study_order": 809,
+    "study_order": 5579,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1159",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "noun",
@@ -7651,13 +7812,14 @@
     "notes": "Short for 'der Wäschetrockner'. Many Germans air-dry clothes on a drying rack (Wäscheständer) to save electricity.",
     "common_mistake": "Using 'Trockner' for a hair dryer—in German, a hair dryer is 'der Föhn' (or 'Haartrockner').",
     "tier": "common",
-    "study_order": 2535,
+    "study_order": 7692,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1160",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.27
   },
   {
     "type": "noun",
@@ -7697,13 +7859,14 @@
     "notes": "Synonym: 'die Spülmaschine' (very common in everyday speech). Notice the gender difference: 'der Geschirrspüler' vs. 'die Spülmaschine'.",
     "common_mistake": "Mixing up the genders of 'der Geschirrspüler' (masculine) and 'die Spülmaschine' (feminine).",
     "tier": "core",
-    "study_order": 810,
+    "study_order": 8228,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1161",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.05
   },
   {
     "type": "noun",
@@ -7743,13 +7906,14 @@
     "notes": "The corresponding verb is 'staubsaugen' (Ich sauge Staub / Ich habe staubgesaugt or gestaubsaugt).",
     "common_mistake": "Confusing 'der Staubsauger' (the machine) with 'das Staubsaugen' (the activity of vacuuming).",
     "tier": "core",
-    "study_order": 811,
+    "study_order": 6759,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1162",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.57
   },
   {
     "type": "noun",
@@ -7789,13 +7953,14 @@
     "notes": "Often used in the plural (die Putzmittel). More formal synonym: 'das Reinigungsmittel'.",
     "common_mistake": "Using 'Waschmittel' (laundry detergent) when you mean general household 'Putzmittel'.",
     "tier": "core",
-    "study_order": 812,
+    "study_order": 8960,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1163",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.66
   },
   {
     "type": "noun",
@@ -7835,13 +8000,14 @@
     "notes": "Often used collectively in the singular ('das Werkzeug') to mean 'tools in general', though the plural 'Werkzeuge' is used when counting distinct tools.",
     "common_mistake": "Translating 'tools' always as plural 'Werkzeuge' when collective singular 'Werkzeug' sounds more natural in German.",
     "tier": "core",
-    "study_order": 813,
+    "study_order": 3654,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1164",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "noun",
@@ -7881,13 +8047,14 @@
     "notes": "Both 'der Schlüsselbund' (plural: Schlüsselbunde) and 'das Schlüsselbund' (plural: Schlüsselbünde) are accepted in standard German; 'der Schlüsselbund' is more frequent in everyday speech.",
     "common_mistake": "Using 'Schlüsselkette' instead of 'Schlüsselbund' (a keychain charm/ring alone is 'der Schlüsselanhänger').",
     "tier": "common",
-    "study_order": 4920,
+    "study_order": 8621,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1165",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.86
   },
   {
     "type": "noun",
@@ -7927,13 +8094,14 @@
     "notes": "German apartment buildings usually identify flats by the resident's surname on the Klingelschild rather than by apartment numbers.",
     "common_mistake": "Using 'der Schild' (shield) instead of 'das Schild' (sign/plate) for compound words like 'das Klingelschild'.",
     "tier": "common",
-    "study_order": 4921,
+    "study_order": 9074,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1166",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.58
   },
   {
     "type": "noun",
@@ -7973,13 +8141,14 @@
     "notes": "In Germany, keeping the Treppenhaus clear is a strict fire-code rule (Fluchtweg). Rotating stairwell cleaning is known as 'Kehrwoche' in southern Germany.",
     "common_mistake": "Confusing 'die Treppe' (the stairs themselves) with 'das Treppenhaus' (the entire enclosed stairwell area).",
     "tier": "core",
-    "study_order": 814,
+    "study_order": 6168,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1167",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.72
   },
   {
     "type": "noun",
@@ -8019,13 +8188,14 @@
     "notes": "Very common in German rental listings (Mietanzeigen). Often separated by wooden slats (Lattenverschlag) and secured with your own padlock (Vorhängeschloss).",
     "common_mistake": "Using 'der Kellerabteil'—even though 'der Keller' is masculine, the compound takes the gender of 'das Abteil' (neuter).",
     "tier": "common",
-    "study_order": 4922,
+    "study_order": 9478,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1168",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.1
   },
   {
     "type": "noun",
@@ -8065,13 +8235,14 @@
     "notes": "Notice the preposition: 'auf dem Dachboden' (on/in the attic), whereas for basement it is 'im Keller'. Regional synonym in southern Germany: 'der Speicher'.",
     "common_mistake": "Saying 'in dem Dachboden' instead of 'auf dem Dachboden'.",
     "tier": "common",
-    "study_order": 4923,
+    "study_order": 6910,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1169",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.53
   },
   {
     "type": "noun",
@@ -8111,13 +8282,14 @@
     "notes": "In German rental ads, a 'Südbalkon' (south-facing balcony) is especially prized for sunlight. Both 'Balkone' and 'Balkons' are used as plurals, with 'Balkone' more standard.",
     "common_mistake": "Using 'im Balkon' instead of 'auf dem Balkon'.",
     "tier": "core",
-    "study_order": 815,
+    "study_order": 4016,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1170",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "noun",
@@ -8157,13 +8329,14 @@
     "notes": "Synonym: 'die Fensterbank' (plural: Fensterbänke), which is equally common across Germany.",
     "common_mistake": "Confusing 'das Fensterbrett' (indoor sill) with 'der Fensterrahmen' (the frame around the glass).",
     "tier": "common",
-    "study_order": 4924,
+    "study_order": 8767,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1171",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.79
   },
   {
     "type": "noun",
@@ -8203,13 +8376,14 @@
     "notes": "Notice the triple 'l' in 'Rollladen' (from 'rollen' + 'Laden'). Exterior Rollläden are very typical in Germany for darkening rooms, thermal insulation, and security.",
     "common_mistake": "Spelling it with only two 'l's ('Rolladen') instead of three ('Rollladen').",
     "tier": "common",
-    "study_order": 4925,
+    "study_order": 8240,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1172",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.05
   },
   {
     "type": "noun",
@@ -8249,13 +8423,14 @@
     "notes": "Synonym: 'die Einkaufsliste'. 'Zettel' refers to a small slip of paper, though people also use 'Einkaufszettel' for digital lists.",
     "common_mistake": "Confusing the gender of 'der Einkaufszettel' (masculine) with 'die Einkaufsliste' (feminine).",
     "tier": "core",
-    "study_order": 816,
+    "study_order": 9092,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1173",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.56
   },
   {
     "type": "noun",
@@ -8295,13 +8470,14 @@
     "notes": "The phrase 'solange der Vorrat reicht' appears on almost every German supermarket flyer for special offers.",
     "common_mistake": "Confusing 'der Vorrat' (supply/stock) with 'der Verrat' (betrayal).",
     "tier": "common",
-    "study_order": 4926,
+    "study_order": 5533,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1174",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "noun",
@@ -8341,14 +8517,15 @@
     "notes": "Closely tied to 'das Mindesthaltbarkeitsdatum' (MHD, best-before date), which in Germany does not mean a product is immediately inedible after that date—unlike 'das Verbrauchsdatum' (use-by date).",
     "common_mistake": "Treating 'Haltbarkeit' as a countable noun in everyday German—it is normally used in the singular.",
     "tier": "common",
-    "study_order": 4927,
+    "study_order": 7533,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1175",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.33
   },
   {
     "type": "noun",
@@ -8388,13 +8565,14 @@
     "notes": "Usually used in the plural 'die Zutaten'. On German food packaging, the heading is 'Zutaten:' with allergens printed in bold.",
     "common_mistake": "Confusing 'die Zutat' (culinary ingredient) with 'der Bestandteil' (general component).",
     "tier": "core",
-    "study_order": 817,
+    "study_order": 5119,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1176",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.97
   },
   {
     "type": "noun",
@@ -8434,13 +8612,14 @@
     "notes": "Related verb: 'würzen' (to season). Note the difference between 'Gewürze' (spices like pepper, cumin, cinnamon) and 'Kräuter' (herbs like basil, parsley).",
     "common_mistake": "Using 'das Gewürz' when specifically referring to fresh leafy herbs ('die Kräuter').",
     "tier": "core",
-    "study_order": 818,
+    "study_order": 6662,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1177",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.6
   },
   {
     "type": "noun",
@@ -8480,13 +8659,14 @@
     "notes": "Used to distinguish a culinary recipe from a medical prescription, since 'das Rezept' alone can mean both!",
     "common_mistake": "Confusing 'das Rezept' (recipe OR medical prescription) with English 'receipt' (German: 'die Quittung' or 'der Kassenbon').",
     "tier": "core",
-    "study_order": 819,
+    "study_order": 9107,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1178",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.55
   },
   {
     "type": "noun",
@@ -8526,14 +8706,15 @@
     "notes": "In German, 'Ernährung' is the normal word for your overall diet/nutrition, whereas 'Diät' usually specifically means a weight-loss or medically restricted diet.",
     "common_mistake": "Using 'Diät' instead of 'Ernährung' when talking about everyday eating habits.",
     "tier": "core",
-    "study_order": 820,
+    "study_order": 3128,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1179",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.4
   },
   {
     "type": "noun",
@@ -8573,14 +8754,15 @@
     "notes": "In Germany, 'Vollkornbrot' is legally regulated: it must contain at least 90% whole-grain flour or meal—dark color alone doesn't guarantee whole grain.",
     "common_mistake": "Assuming any dark brown bread in Germany is 'Vollkorn'—some dark breads are just colored with malt extract.",
     "tier": "common",
-    "study_order": 4928,
+    "study_order": 8820,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1180",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.76
   },
   {
     "type": "noun",
@@ -8620,13 +8802,14 @@
     "notes": "Related term on food labels: 'Nährwerte' (nutritional values, e.g., kcal, fat, carbs, protein).",
     "common_mistake": "Confusing 'Nährstoffe' (nutrients themselves) with 'Nährwerte' (numerical nutritional values on a label).",
     "tier": "common",
-    "study_order": 4929,
+    "study_order": 7165,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1181",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -8666,13 +8849,14 @@
     "notes": "Almost always used in the plural ('die Lebensmittel'). Literally 'means of life'.",
     "common_mistake": "Using 'das Essen' (prepared meal/dish) when you mean raw groceries ('die Lebensmittel').",
     "tier": "core",
-    "study_order": 821,
+    "study_order": 3420,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1182",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.34
   },
   {
     "type": "noun",
@@ -8712,13 +8896,14 @@
     "notes": "Most German towns and city neighborhoods hold a Wochenmarkt once or twice a week in the morning, usually until around 13:00 or 14:00. Bring cash (Bargeld), as not all stalls take cards.",
     "common_mistake": "Using 'in den Wochenmarkt' instead of 'auf den Wochenmarkt' (open-air spaces take 'auf').",
     "tier": "core",
-    "study_order": 822,
+    "study_order": 7688,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1183",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.27
   },
   {
     "type": "noun",
@@ -8758,13 +8943,14 @@
     "notes": "In everyday speech, Germans often say 'zum Bäcker gehen' (to go to the baker's) as well as 'in die Bäckerei gehen'.",
     "common_mistake": "Saying 'zu der Bäckerei' when 'in die Bäckerei' (entering the shop) or 'zum Bäcker' is more idiomatic.",
     "tier": "core",
-    "study_order": 823,
+    "study_order": 5514,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1184",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "noun",
@@ -8804,13 +8990,14 @@
     "notes": "Regional variation: 'Metzgerei' is standard in southern and western Germany, while 'Fleischerei' or 'Schlachterei' is common in northern and eastern Germany.",
     "common_mistake": "Confusing 'die Metzgerei' (the shop) with 'der Metzger' (the butcher, person).",
     "tier": "common",
-    "study_order": 2536,
+    "study_order": 7922,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1185",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.18
   },
   {
     "type": "noun",
@@ -8850,13 +9037,14 @@
     "notes": "Major German Drogerie chains like dm, Rossmann, and Müller sell toiletries, cosmetics, baby food, cleaning supplies, and photo printing—NOT prescription drugs (those are only at an Apotheke).",
     "common_mistake": "Confusing 'die Drogerie' (toiletries/household store) with 'die Apotheke' (pharmacy for medicines).",
     "tier": "core",
-    "study_order": 824,
+    "study_order": 7546,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1186",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.32
   },
   {
     "type": "noun",
@@ -8896,13 +9084,14 @@
     "notes": "Large German Baumärkte (like OBI, Bauhaus, Hornbach, Toom) sell tools, paint, plants, lighting, and home-improvement supplies.",
     "common_mistake": "Translating 'Baumarkt' literally as 'construction market' instead of 'hardware / DIY store'.",
     "tier": "common",
-    "study_order": 2537,
+    "study_order": 6339,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1187",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "noun",
@@ -8942,13 +9131,14 @@
     "notes": "In Germany, almost all supermarket shopping carts require a 1-euro or 50-cent coin (or a plastic Einkaufschip) to unlock, which you get back when you return the cart.",
     "common_mistake": "Adding an umlaut in the plural in standard northern/central German: 'die Einkaufswagen' is standard (though 'Einkaufswägen' is heard in southern regions).",
     "tier": "core",
-    "study_order": 825,
+    "study_order": 7431,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1188",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "noun",
@@ -8988,13 +9178,14 @@
     "notes": "German supermarket checkouts are famously fast—cashiers scan items rapidly without bagging them for you, so keep your reusable bags ready. 'Kasse' is also short for 'Krankenkasse' (health insurance).",
     "common_mistake": "Saying 'bei der Kasse' instead of 'an der Kasse' when waiting or paying at the checkout.",
     "tier": "core",
-    "study_order": 826,
+    "study_order": 3052,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1189",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.41
   },
   {
     "type": "noun",
@@ -9034,13 +9225,14 @@
     "notes": "Literally 'waiting snake'. Often shortened to 'die Schlange' in everyday speech (e.g., 'Schlange stehen').",
     "common_mistake": "Confusing 'die Warteschlange' (physical queue) with 'die Warteschleife' (being on hold on the telephone).",
     "tier": "common",
-    "study_order": 4930,
+    "study_order": 7830,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1190",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.22
   },
   {
     "type": "noun",
@@ -9080,13 +9272,14 @@
     "notes": "Germany has a growing number of 'Unverpackt-Läden' (zero-waste stores) where you bring your own containers to avoid Verpackung.",
     "common_mistake": "Confusing 'die Verpackung' (packaging material) with 'die Packung' (a packet/pack of something, e.g., eine Packung Milch).",
     "tier": "core",
-    "study_order": 827,
+    "study_order": 5253,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1191",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.94
   },
   {
     "type": "noun",
@@ -9126,13 +9319,14 @@
     "notes": "In Germany, 'Bio' (biologisch) is the legally protected term for 'organic'—never say 'organisches Essen' for organic food!",
     "common_mistake": "Translating English 'organic product' as 'organisches Produkt' instead of 'Bio-Produkt'.",
     "tier": "common",
-    "study_order": 4931,
+    "study_order": 2753,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1192",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "noun",
@@ -9172,13 +9366,14 @@
     "notes": "Compound of 'Reise' (trip/journey) + 'Ziel' (goal/destination). For a single train or bus stop, use 'das Ziel' or 'der Zielbahnhof'.",
     "common_mistake": "Confusing 'das Reiseziel' (destination) with 'der Reisezweck' (purpose of travel, e.g., tourism or business).",
     "tier": "core",
-    "study_order": 828,
+    "study_order": 7084,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1193",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.47
   },
   {
     "type": "noun",
@@ -9218,13 +9413,14 @@
     "notes": "Umbrella term covering hotels, guesthouses (Pensionen), hostels (Jugendherbergen), and vacation rentals.",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Unterkünfte'.",
     "tier": "core",
-    "study_order": 829,
+    "study_order": 4103,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1194",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "noun",
@@ -9264,13 +9460,14 @@
     "notes": "Frequently abbreviated as 'FeWo' on signs and German travel websites. Often includes a separate 'Endreinigung' (final cleaning fee).",
     "common_mistake": "Using 'Ferienhaus' (entire standalone holiday house) when you only rented a flat ('Ferienwohnung').",
     "tier": "core",
-    "study_order": 830,
+    "study_order": 6133,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1195",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.73
   },
   {
     "type": "noun",
@@ -9310,13 +9507,14 @@
     "notes": "Used for flights, hotels, trains, and tours; for restaurant tables, Germans usually say 'Reservierung' rather than 'Buchung'.",
     "common_mistake": "Saying 'Buchung' for a restaurant table—use 'die Reservierung' for restaurants.",
     "tier": "core",
-    "study_order": 831,
+    "study_order": 6926,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1196",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.52
   },
   {
     "type": "noun",
@@ -9356,13 +9554,14 @@
     "notes": "Verb: 'stornieren' (to cancel a booking/order). Contrast with 'Kündigung' (terminating an ongoing contract like rent or a gym membership) and 'Absage' (canceling a meeting or event).",
     "common_mistake": "Using 'Kündigung' instead of 'Stornierung' when canceling a hotel or flight booking.",
     "tier": "common",
-    "study_order": 4932,
+    "study_order": 9079,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1197",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.58
   },
   {
     "type": "noun",
@@ -9402,14 +9601,15 @@
     "notes": "Collective noun with no plural—to count individual bags, use 'das Gepäckstück' (plural: die Gepäckstücke).",
     "common_mistake": "Using 'Gepäck' in the plural ('die Gepäcke') instead of singular 'das Gepäck' or 'die Gepäckstücke'.",
     "tier": "core",
-    "study_order": 832,
+    "study_order": 4686,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1198",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.07
   },
   {
     "type": "noun",
@@ -9449,14 +9649,15 @@
     "notes": "Like 'Gepäck', 'Handgepäck' is uncountable. Important medications and valuables should always go in the Handgepäck.",
     "common_mistake": "Saying 'die Handtasche' (handbag/purse) when referring to airline carry-on luggage ('das Handgepäck').",
     "tier": "core",
-    "study_order": 833,
+    "study_order": 8119,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1199",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.09
   },
   {
     "type": "noun",
@@ -9496,13 +9697,14 @@
     "notes": "Often shortened to 'der Pass'. Contrast with 'der Personalausweis' (national ID card) and 'der Aufenthaltstitel' (residence permit in Germany).",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Reisepässe'.",
     "tier": "core",
-    "study_order": 834,
+    "study_order": 7022,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1200",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.49
   },
   {
     "type": "noun",
@@ -9542,13 +9744,14 @@
     "notes": "Latin plural: 'die Visa' (also 'Visen' in formal legal texts, though 'Visa' is standard). Notice that in English 'visa' is singular, while in German 'Visum' is singular and 'Visa' is plural!",
     "common_mistake": "Saying 'ein Visa' instead of 'ein Visum' in the singular.",
     "tier": "core",
-    "study_order": 835,
+    "study_order": 5177,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1201",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.96
   },
   {
     "type": "noun",
@@ -9588,13 +9791,14 @@
     "notes": "Singular only when referring to the customs authority ('der Zoll'); plural 'Zölle' means tariffs/duties. Also means 'inch' in measurements (e.g., ein 14-Zoll-Laptop).",
     "common_mistake": "Forgetting that 'Zoll' is masculine ('der Zoll', 'beim Zoll') and never plural when referring to the airport customs checkpoint.",
     "tier": "common",
-    "study_order": 4933,
+    "study_order": 3189,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1202",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.39
   },
   {
     "type": "noun",
@@ -9634,13 +9838,14 @@
     "notes": "Even when traveling by train or bus to neighboring countries like Austria, France, or the Netherlands, non-EU residents in Germany must carry both their passport and Aufenthaltstitel.",
     "common_mistake": "Confusing 'Grenzkontrolle' (immigration/ID check at the border) with 'Sicherheitskontrolle' (airport security screening).",
     "tier": "common",
-    "study_order": 4934,
+    "study_order": 7820,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1203",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.23
   },
   {
     "type": "noun",
@@ -9680,13 +9885,14 @@
     "notes": "Notice the standard verb for buying insurance in German: 'eine Versicherung abschließen' (not 'machen').",
     "common_mistake": "Saying 'eine Reiseversicherung machen' instead of 'eine Reiseversicherung abschließen'.",
     "tier": "common",
-    "study_order": 4935,
+    "study_order": 9449,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1204",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.15
   },
   {
     "type": "noun",
@@ -9726,13 +9932,14 @@
     "notes": "Literally 'something worthy of being seen' (sehen + würdig + -keit). Every noun ending in '-keit' is feminine ('die').",
     "common_mistake": "Using the verb 'besuchen' instead of 'besichtigen' for sightseeing landmarks—'besichtigen' is much more idiomatic.",
     "tier": "core",
-    "study_order": 836,
+    "study_order": 4689,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1205",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.07
   },
   {
     "type": "noun",
@@ -9772,13 +9979,14 @@
     "notes": "Contrast 'die Stadtführung' (walking tour with a guide) with 'die Stadtrundfahrt' (sightseeing bus or boat tour).",
     "common_mistake": "Confusing 'Stadtführung' (guided tour) with 'Stadtführer' (a tour guide person OR a printed guidebook).",
     "tier": "common",
-    "study_order": 2538,
+    "study_order": 8020,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1206",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.14
   },
   {
     "type": "noun",
@@ -9818,13 +10026,14 @@
     "notes": "Hiking ('Wandern') is one of Germany's most popular weekend activities, and trails are color-coded and maintained by local hiking clubs (Wandervereine).",
     "common_mistake": "Confusing 'wandern' (to hike in nature) with English 'to wander' (aimless strolling = 'umherirren' or 'schlendern').",
     "tier": "common",
-    "study_order": 2539,
+    "study_order": 6558,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1207",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.63
   },
   {
     "type": "noun",
@@ -9864,13 +10073,14 @@
     "notes": "Synonym: 'die Wettervorhersage'. In Germany, official warnings come from the Deutscher Wetterdienst (DWD).",
     "common_mistake": "Saying 'das Wetterbericht'—the gender follows 'der Bericht' (masculine), not 'das Wetter'.",
     "tier": "core",
-    "study_order": 837,
+    "study_order": 7790,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1208",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.24
   },
   {
     "type": "noun",
@@ -9910,13 +10120,14 @@
     "notes": "Stronger than 'schlechtes Wetter'—'Unwetter' implies hazardous weather such as gale-force winds, hail, or torrential rain.",
     "common_mistake": "Using 'Unwetter' for ordinary rainy or cloudy weather instead of genuinely severe storms.",
     "tier": "common",
-    "study_order": 4936,
+    "study_order": 6174,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1209",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.72
   },
   {
     "type": "noun",
@@ -9956,13 +10167,14 @@
     "notes": "Always implies lightning (Blitz) and thunder (Donner). Related impersonal verb: 'es gewittert' (there's a thunderstorm).",
     "common_mistake": "Confusing 'das Gewitter' (thunderstorm) with 'der Sturm' (windstorm/gale).",
     "tier": "core",
-    "study_order": 838,
+    "study_order": 5618,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1210",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "noun",
@@ -10002,14 +10214,15 @@
     "notes": "Frequently heard in German weather forecasts and news reports. Colloquial equivalent for a sudden downpour: 'der Wolkenbruch'.",
     "common_mistake": "Translating 'heavy rain' as 'schwerer Regen'—in German it is 'starker Regen' or the compound 'Starkregen'.",
     "tier": "common",
-    "study_order": 4937,
+    "study_order": 7730,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1211",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.26
   },
   {
     "type": "noun",
@@ -10049,14 +10262,15 @@
     "notes": "In Germany, homeowners and sometimes tenants have a legal 'Räum- und Streupflicht' (duty to clear snow and grit sidewalks against Glatteis in winter).",
     "common_mistake": "Confusing 'Glatteis' (dangerous ice on roads/paths) with 'Eis' (ice cream or ordinary ice cubes).",
     "tier": "common",
-    "study_order": 4938,
+    "study_order": 8566,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1212",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.89
   },
   {
     "type": "noun",
@@ -10096,13 +10310,14 @@
     "notes": "Because many German homes and older trains lack air conditioning (Klimaanlage), summer Hitzewellen are a frequent topic in daily conversation.",
     "common_mistake": "Using 'Wärmewelle' instead of the idiomatic 'Hitzewelle'.",
     "tier": "common",
-    "study_order": 4939,
+    "study_order": 8060,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1213",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.12
   },
   {
     "type": "noun",
@@ -10142,14 +10357,15 @@
     "notes": "Also used in everyday and medical contexts (e.g., 'Trockenheit der Haut' = dryness of the skin). For a severe agricultural drought, 'die Dürre' is also used.",
     "common_mistake": "Confusing 'die Trockenheit' (state of being dry) with 'die Dürre' (severe, prolonged drought).",
     "tier": "common",
-    "study_order": 4940,
+    "study_order": 7167,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1214",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -10189,13 +10405,14 @@
     "notes": "The four seasons in German are all masculine: der Frühling, der Sommer, der Herbst, der Winter—while 'die Jahreszeit' itself is feminine.",
     "common_mistake": "Using 'die Saison' for meteorological seasons—'Saison' is mainly for tourism, sports, or produce (e.g., Spargelsaison, Hauptsaison).",
     "tier": "core",
-    "study_order": 839,
+    "study_order": 4364,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1215",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "noun",
@@ -10235,13 +10452,14 @@
     "notes": "All German nouns ending in '-schaft' are feminine ('die'). Also used metaphorically in compounds like 'Medienlandschaft' (media landscape).",
     "common_mistake": "Confusing 'die Landschaft' (natural scenery/terrain) with 'die Landwirtschaft' (agriculture/farming).",
     "tier": "core",
-    "study_order": 840,
+    "study_order": 2269,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1216",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.57
   },
   {
     "type": "noun",
@@ -10281,13 +10499,14 @@
     "notes": "In Germany, Naturschutzgebiete are marked with distinctive triangular signs showing a black eagle (or owl in eastern states) on a yellow or green background.",
     "common_mistake": "Using 'Naturpark' (a larger recreational landscape park with looser rules) when strict legal protection ('Naturschutzgebiet') is meant.",
     "tier": "common",
-    "study_order": 5643,
+    "study_order": 7072,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1217",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.48
   },
   {
     "type": "noun",
@@ -10327,13 +10546,14 @@
     "notes": "In German culture, 'Freundschaft' tends to imply a deeper, more lasting bond than casual English 'friendship' (casual acquaintances are 'Bekanntschaften').",
     "common_mistake": "Saying 'Freundschaft machen' instead of the idiomatic 'Freundschaft schließen'.",
     "tier": "core",
-    "study_order": 841,
+    "study_order": 2573,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1218",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.51
   },
   {
     "type": "noun",
@@ -10373,13 +10593,14 @@
     "notes": "Germans clearly distinguish between 'Bekannte' (acquaintances) and 'Freunde' (true friends). Notice that 'Bekanntschaft' takes 'machen', whereas 'Freundschaft' takes 'schließen'.",
     "common_mistake": "Using 'Bekanntschaft' for close friends, which can sound unexpectedly distant.",
     "tier": "common",
-    "study_order": 4941,
+    "study_order": 5535,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1219",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "noun",
@@ -10419,13 +10640,14 @@
     "notes": "Used for both romantic life partnerships (Lebenspartnerschaft) and institutional/business partnerships.",
     "common_mistake": "Thinking 'Partnerschaft' only refers to business—in everyday German it very frequently means a romantic relationship.",
     "tier": "common",
-    "study_order": 4942,
+    "study_order": 4180,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1220",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.19
   },
   {
     "type": "noun",
@@ -10465,13 +10687,14 @@
     "notes": "Contrast 'die Ehe' (the state of marriage) with 'die Hochzeit' (the wedding celebration/day).",
     "common_mistake": "Confusing 'die Ehe' (marriage) with 'die Hochzeit' (wedding ceremony/party).",
     "tier": "core",
-    "study_order": 842,
+    "study_order": 863,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1221",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.92
   },
   {
     "type": "noun",
@@ -10511,13 +10734,14 @@
     "notes": "Related phrase: 'geschieden sein' (to be divorced). Note that 'die Trennung' means separation (both married and unmarried couples).",
     "common_mistake": "Using 'Scheidung' for breaking up with a boyfriend/girlfriend—for unmarried couples, use 'die Trennung'.",
     "tier": "common",
-    "study_order": 4943,
+    "study_order": 4797,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1222",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.05
   },
   {
     "type": "noun",
@@ -10557,14 +10781,15 @@
     "notes": "Contrast 'die Erziehung' (upbringing/parenting) with 'die Bildung' (academic/general education) and 'die Ausbildung' (vocational training).",
     "common_mistake": "Translating 'education' in a school/university sense as 'Erziehung' instead of 'Bildung' or 'Ausbildung'.",
     "tier": "common",
-    "study_order": 4944,
+    "study_order": 3900,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1223",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "noun",
@@ -10604,13 +10829,14 @@
     "notes": "All nouns ending in '-tion' are feminine ('die') and form their plural with '-en'.",
     "common_mistake": "Pronouncing '-tion' like English '-shun' instead of German '-tsiohn' (Ge-ne-ra-tsi-OHN).",
     "tier": "common",
-    "study_order": 4945,
+    "study_order": 1259,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1224",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.82
   },
   {
     "type": "noun",
@@ -10650,14 +10876,15 @@
     "notes": "Collective singular noun ('die Verwandtschaft'). For individual relatives, use 'der/die Verwandte' (plural: die Verwandten).",
     "common_mistake": "Confusing 'die Verwandtschaft' (collective relatives) with 'die Verwandten' (plural individual relatives).",
     "tier": "common",
-    "study_order": 4946,
+    "study_order": 6177,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1225",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.72
   },
   {
     "type": "noun",
@@ -10697,13 +10924,14 @@
     "notes": "In Germany, if someone says 'Ich lade dich ein' at a restaurant or café, it usually means they are offering to pay for you!",
     "common_mistake": "Saying 'eine Einladung absagen' when you mean declining an invitation from the start ('ablehnen' is declining; 'absagen' is canceling after accepting).",
     "tier": "core",
-    "study_order": 843,
+    "study_order": 2891,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1226",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.44
   },
   {
     "type": "noun",
@@ -10743,14 +10971,15 @@
     "notes": "When invited to a German home for dinner, it is customary to bring a small host gift ('ein Mitbringsel') such as flowers, chocolates, or wine.",
     "common_mistake": "Using 'Hospitalität' (rare/archaic) instead of 'Gastfreundschaft'.",
     "tier": "common",
-    "study_order": 4947,
+    "study_order": 7031,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1227",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.49
   },
   {
     "type": "noun",
@@ -10790,13 +11019,14 @@
     "notes": "More versatile and slightly warmer than 'Party'—works for birthdays, graduations, office events, and formal ceremonies (Abschlussfeier, Trauerfeier).",
     "common_mistake": "Forgetting the plural ending '-n' ('die Feiern', not 'die Feiere').",
     "tier": "core",
-    "study_order": 844,
+    "study_order": 901,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1228",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.91
   },
   {
     "type": "noun",
@@ -10836,13 +11066,14 @@
     "notes": "Two classic German cultural norms: never congratulate someone early ('nicht vorgratulieren'), and the birthday person typically treats colleagues or guests to cake/drinks.",
     "common_mistake": "Saying 'Ich gratuliere dir für deinen Geburtstag' instead of 'zum Geburtstag' (dative).",
     "tier": "core",
-    "study_order": 845,
+    "study_order": 1338,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1229",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "noun",
@@ -10882,13 +11113,14 @@
     "notes": "Pronunciation note: stressed on the first syllable with a short 'o' ('HOCH-zeit' = wedding). With a long 'o' ('Hoch-ZEIT'), it means 'heyday/peak period'.",
     "common_mistake": "Confusing 'die Hochzeit' (wedding) with 'die Ehe' (marriage).",
     "tier": "core",
-    "study_order": 846,
+    "study_order": 2405,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1230",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "noun",
@@ -10928,13 +11160,14 @@
     "notes": "Polite phrase to express condolences in Germany: 'Mein herzliches Beileid' (My sincere condolences).",
     "common_mistake": "Using 'Beerdigung' when speaking very formally in writing—'die Trauerfeier' (memorial service) or 'die Beisetzung' (interment) is often used on condolence cards.",
     "tier": "common",
-    "study_order": 4948,
+    "study_order": 5800,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1231",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.81
   },
   {
     "type": "noun",
@@ -10974,13 +11207,14 @@
     "notes": "Often refers to specific cultural or seasonal folk rituals (like setting up a Maibaum or Polterabend before a wedding), while 'Tradition' is broader.",
     "common_mistake": "Confusing 'der Brauch' (custom) with 'der Gebrauch' (use/usage, e.g., Gebrauchsanweisung).",
     "tier": "common",
-    "study_order": 4949,
+    "study_order": 2637,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1232",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "noun",
@@ -11020,13 +11254,14 @@
     "notes": "Adjective: 'traditionell' (traditional). Very common in both cultural and family contexts.",
     "common_mistake": "Forgetting the plural '-en' ('die Traditionen').",
     "tier": "core",
-    "study_order": 847,
+    "study_order": 1678,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1233",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.71
   },
   {
     "type": "noun",
@@ -11066,13 +11301,14 @@
     "notes": "Always check upcoming Feiertage in your specific Bundesland (e.g., Bavaria has more public holidays than Berlin) so you buy groceries the day before!",
     "common_mistake": "Confusing 'Feiertag' (single public holiday) with 'Ferien' (school holidays) or 'Urlaub' (personal vacation days).",
     "tier": "core",
-    "study_order": 848,
+    "study_order": 4420,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1234",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.13
   },
   {
     "type": "noun",
@@ -11112,13 +11348,14 @@
     "notes": "Very typical German workplace concept! By spending 1 vacation day on a Friday after a Thursday holiday (or Monday before a Tuesday holiday), you get a 4-day weekend.",
     "common_mistake": "Assuming a 'Brückentag' is automatically a paid holiday—you normally have to spend one of your own vacation days (Urlaubstag) or overtime hours.",
     "tier": "common",
-    "study_order": 4950,
+    "study_order": 9153,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1235",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.52
   },
   {
     "type": "noun",
@@ -11158,13 +11395,14 @@
     "notes": "Applies both to planning a personal trip and to coordinating annual leave with your employer and colleagues.",
     "common_mistake": "Confusing 'Urlaubsplanung' (planning/scheduling leave) with 'Urlaubsantrag' (formal leave request form).",
     "tier": "common",
-    "study_order": 4951,
+    "study_order": 9290,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1236",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.38
   },
   {
     "type": "noun",
@@ -11204,13 +11442,14 @@
     "notes": "Notice the German plural spelling: 'die Hobbys' (with '-ys', NOT English '-ies').",
     "common_mistake": "Writing the plural as 'Hobbies' instead of the correct German spelling 'Hobbys'.",
     "tier": "core",
-    "study_order": 849,
+    "study_order": 3423,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1237",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.34
   },
   {
     "type": "noun",
@@ -11250,13 +11489,14 @@
     "notes": "Unlike commercial gyms, German Sportvereine are mostly non-profit community clubs (e.V.) offering football, badminton, swimming, yoga, and more at low annual dues.",
     "common_mistake": "Using 'in einem Sportverein beitreten' instead of dative without preposition: 'einem Sportverein beitreten'.",
     "tier": "core",
-    "study_order": 850,
+    "study_order": 6072,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1238",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "noun",
@@ -11296,13 +11536,14 @@
     "notes": "In German, 'das Gymnasium' is a secondary school (high school)—NEVER use 'Gymnasium' to mean a fitness gym!",
     "common_mistake": "False friend alert: saying 'das Gymnasium' (academic high school) instead of 'das Fitnessstudio' (gym).",
     "tier": "core",
-    "study_order": 851,
+    "study_order": 6471,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1239",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "noun",
@@ -11342,14 +11583,15 @@
     "notes": "Umbrella term for both 'das Hallenbad' (indoor pool) and 'das Freibad' (outdoor pool). Most German towns have affordable municipal Schwimmbäder.",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Schwimmbäder'.",
     "tier": "core",
-    "study_order": 852,
+    "study_order": 5472,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "regelmäßig",
     "id": "ev-1240",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.88
   },
   {
     "type": "noun",
@@ -11389,13 +11631,14 @@
     "notes": "Everyday German word for a public lending library; 'die Bibliothek' is used for both public and academic/university libraries. Never confuse with 'die Buchhandlung' (bookstore)!",
     "common_mistake": "Confusing 'die Bücherei' (library, for borrowing) with 'die Buchhandlung' (bookstore, for buying).",
     "tier": "common",
-    "study_order": 2540,
+    "study_order": 6232,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1241",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.7
   },
   {
     "type": "noun",
@@ -11435,13 +11678,14 @@
     "notes": "Almost universally abbreviated 'VHS'. Despite containing 'Hochschule', it is NOT a degree-granting university—it is a public lifelong-learning center present in almost every German city.",
     "common_mistake": "Mistaking 'Volkshochschule' for a university ('Universität' / 'Fachhochschule') because of the word 'Hochschule'.",
     "tier": "common",
-    "study_order": 4952,
+    "study_order": 6873,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1242",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.54
   },
   {
     "type": "noun",
@@ -11481,13 +11725,14 @@
     "notes": "Standard German equivalent of 'event'—covers concerts, lectures, festivals, workshops, and university courses (Lehrveranstaltungen).",
     "common_mistake": "Confusing 'die Veranstaltung' (planned event) with 'das Ereignis' (a notable happening or occurrence, planned or unplanned).",
     "tier": "core",
-    "study_order": 853,
+    "study_order": 700,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1243",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.98
   },
   {
     "type": "noun",
@@ -11527,13 +11772,14 @@
     "notes": "Also means 'issuance' in bureaucratic contexts (e.g., 'die Ausstellung eines Passes' = issuance of a passport).",
     "common_mistake": "Confusing 'die Ausstellung' (art/museum exhibition) with 'die Vorstellung' (theater performance, introduction, or idea).",
     "tier": "core",
-    "study_order": 854,
+    "study_order": 1429,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1244",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.77
   },
   {
     "type": "noun",
@@ -11573,13 +11819,14 @@
     "notes": "Both 'auf ein Konzert gehen' (especially pop/rock) and 'in ein Konzert gehen' (especially classical) are used in German.",
     "common_mistake": "Using 'der Konzert'—'Konzert' is neuter ('das Konzert').",
     "tier": "core",
-    "study_order": 855,
+    "study_order": 1521,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1245",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.75
   },
   {
     "type": "noun",
@@ -11619,13 +11866,14 @@
     "notes": "Unlike English 'movie theater', German 'das Theater' only means live stage theater; a movie theater is always 'das Kino'.",
     "common_mistake": "Using 'das Theater' to mean a cinema—always use 'das Kino' for movies.",
     "tier": "core",
-    "study_order": 856,
+    "study_order": 1648,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1246",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.72
   },
   {
     "type": "noun",
@@ -11665,13 +11913,14 @@
     "notes": "Usually refers to a short trip lasting a few hours or one day (unlike 'die Reise' or 'der Urlaub', which are longer).",
     "common_mistake": "Translating 'Ausflug' as 'flight' because of 'Flug'—it means a day trip/outing, regardless of how you travel (train, car, bike, or on foot).",
     "tier": "core",
-    "study_order": 857,
+    "study_order": 4161,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Everyday Home & Travel Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "ev-1247",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.19
   },
   {
     "type": "verb",
@@ -11715,13 +11964,14 @@
     "notes": "Often used with 'nichts' or a 'dass'-clause to express intuition rather than firm proof.",
     "common_mistake": "Confusing 'ahnen' (intuit/suspect) with 'wissen' (know for sure).",
     "tier": "common",
-    "study_order": 4611,
+    "study_order": 4492,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ahnte",
     "id": "ev-1248",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.12
   }
 ]

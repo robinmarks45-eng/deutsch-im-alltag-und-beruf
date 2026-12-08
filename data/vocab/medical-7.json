@@ -38,13 +38,14 @@
     "notes": "Great reassuring word when communicating doctor-approved normal findings or safe diagnostic methods to patients.",
     "common_mistake": "Confusing 'unbedenklich' (harmless/safe) with 'bedenklich' (concerning/worrisome).",
     "tier": "common",
-    "study_order": 4507,
+    "study_order": 1694,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1022",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.42
   },
   {
     "type": "adj",
@@ -85,13 +86,14 @@
     "notes": "Frequently appears in radiology and lab reports as 'eingeschränkt aussagekräftig' (limited diagnostic value due to artifacts, hemolysis, or motion).",
     "common_mistake": "Translating 'conclusive' as 'konklusiv' instead of the natural German 'aussagekräftig'.",
     "tier": "specialist",
-    "study_order": 8478,
+    "study_order": 1478,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1023",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.52
   },
   {
     "type": "adj",
@@ -130,13 +132,14 @@
     "notes": "Used both for lab/diagnostic reliability and for physical exam findings (e.g., reproducible tenderness on palpation).",
     "common_mistake": "Misspelling the 'z' as 'c' ('reproducierbar' is wrong; German uses 'z').",
     "tier": "specialist",
-    "study_order": 8479,
+    "study_order": 3305,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1024",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.81
   },
   {
     "type": "adj",
@@ -174,13 +177,14 @@
     "notes": "Very frequent lab callback on German wards! Common pre-analytical causes: vigorous shaking, pulling too hard on a Monovette plunger, or drawing through a tiny IV cannula.",
     "common_mistake": "Accepting a potassium of 6.5 mmol/l from a hemolyzed sample as real without repeating the draw.",
     "tier": "common",
-    "study_order": 5489,
+    "study_order": 5785,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1025",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.11
   },
   {
     "type": "adj",
@@ -219,13 +223,14 @@
     "notes": "Participle adjective from the verb 'gerinnen' (to clot/coagulate). Happens in EDTA or citrate tubes if not inverted right after filling.",
     "common_mistake": "Forgetting to gently invert EDTA/citrate tubes immediately, leading to micro-clots and a rejected sample.",
     "tier": "common",
-    "study_order": 4509,
+    "study_order": 4599,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1026",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.46
   },
   {
     "type": "adj",
@@ -265,13 +270,14 @@
     "notes": "Relevant in surgical oncology for sentinel lymph node scintigraphy ('Wächterlymphknoten-Markierung') before breast or melanoma surgery.",
     "common_mistake": "Confusing CT contrast dye (iodine-based, NOT radioactive) with nuclear medicine tracers (weakly radioactive).",
     "tier": "specialist",
-    "study_order": 7174,
+    "study_order": 1039,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1027",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "adj",
@@ -310,13 +316,14 @@
     "notes": "Very helpful word for reassuring anxious patients before ultrasound or MRI.",
     "common_mistake": "Using 'strahlenfrei' for CT scans — CT uses significant ionizing X-ray radiation!",
     "tier": "specialist",
-    "study_order": 7175,
+    "study_order": 3032,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1028",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.9
   },
   {
     "type": "adj",
@@ -355,13 +362,14 @@
     "notes": "Can be written with or without a hyphen ('nicht-invasiv' or 'nichtinvasiv'). Very frequent in ICU, IMC, and cardiology.",
     "common_mistake": "Forgetting that 'nicht-invasiv' does NOT require piercing the skin or entering a body cavity.",
     "tier": "specialist",
-    "study_order": 7176,
+    "study_order": 2147,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1029",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.22
   },
   {
     "type": "adj",
@@ -401,13 +409,14 @@
     "notes": "Also used in oncology ('invasives Karzinom' = cancer growing into surrounding tissue) and surgery ('minimalinvasiv' = laparoscopic/keyhole).",
     "common_mistake": "Forgetting that invasive procedures always require a signed informed consent ('Aufklärungsbogen') and coagulation check beforehand.",
     "tier": "specialist",
-    "study_order": 7177,
+    "study_order": 2150,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1030",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.22
   },
   {
     "type": "phrase",
@@ -446,13 +455,14 @@
     "notes": "Polite, natural way to narrate your steps to the patient during blood draws (patient communication is graded in the German Kenntnisprüfung / Fachsprachprüfung).",
     "common_mistake": "Telling the patient 'Machen Sie eine Faust und pumpen Sie' — pumping the fist raises potassium falsely; just ask for a gentle closed hand if needed.",
     "tier": "common",
-    "study_order": 1465,
+    "study_order": 6450,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1031",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.47
   },
   {
     "type": "phrase",
@@ -491,13 +501,14 @@
     "notes": "Notice the Dative pronoun for the patient: 'ich nehme Ihnen Blut ab' (NEVER Accusative 'Sie').",
     "common_mistake": "Using Accusative ('ich nehme Sie Blut ab') instead of Dative ('ich nehme Ihnen Blut ab').",
     "tier": "common",
-    "study_order": 1467,
+    "study_order": 2028,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1032",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "phrase",
@@ -536,13 +547,14 @@
     "notes": "'Abwarten' takes a direct Accusative object ('den Befund abwarten'), whereas 'warten' takes 'auf' ('auf den Befund warten').",
     "common_mistake": "Saying 'auf den Befund abwarten' — never combine 'abwarten' with 'auf'!",
     "tier": "core",
-    "study_order": 48,
+    "study_order": 3252,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1033",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.42
   },
   {
     "type": "phrase",
@@ -582,13 +594,14 @@
     "notes": "German prefers the positional verb 'liegen' (not 'sein') when stating where a numerical lab value falls.",
     "common_mistake": "Using 'im Referenzbereich stehen' instead of 'im Referenzbereich liegen'.",
     "tier": "common",
-    "study_order": 2985,
+    "study_order": 8938,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1034",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.44
   },
   {
     "type": "phrase",
@@ -627,13 +640,14 @@
     "notes": "Note the medical meaning of 'nüchtern' (= fasting, empty stomach), which differs from everyday German ('sober'). Usually plain water is still allowed for lab draws unless surgery/endoscopy is planned.",
     "common_mistake": "Not clarifying with the patient whether they may still take their morning blood pressure medication with a sip of water.",
     "tier": "common",
-    "study_order": 1470,
+    "study_order": 2495,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1035",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "phrase",
@@ -672,13 +686,14 @@
     "notes": "In written documentation use 'eine Blutgasanalyse durchführen'; in spoken ward teamwork 'eine BGA machen / abnehmen' is standard.",
     "common_mistake": "Forgetting to warm/hyperemize the earlobe (e.g., with Finalgon) before a capillary BGA, which makes the values inaccurate.",
     "tier": "common",
-    "study_order": 2988,
+    "study_order": 8218,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1036",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.71
   },
   {
     "type": "phrase",
@@ -717,12 +732,13 @@
     "notes": "Remember that CRP physiologically rises for 2–3 days after major surgery; what matters clinically is whether it keeps climbing after day 3–4.",
     "common_mistake": "Using wrong adjective ending: 'ein erhöhter CRP-Wert' (masculine nominative), 'bei einem erhöhten CRP-Wert' (dative).",
     "tier": "core",
-    "study_order": 980,
+    "study_order": 7143,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1037",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.18
   },
   {
     "type": "phrase",
@@ -761,13 +777,14 @@
     "notes": "Asking newly admitted patients for old ECGs, lab printouts, or imaging CDs ('Vorbefunde') saves huge diagnostic time on German wards.",
     "common_mistake": "Forgetting the dative plural '-n' on 'Vorbefunden' after 'mit'.",
     "tier": "common",
-    "study_order": 2990,
+    "study_order": 5312,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1038",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.81
   },
   {
     "type": "noun",
@@ -807,12 +824,13 @@
     "notes": "In Germany (ICW standard), a wound is classified as chronic if it does not heal within 8 weeks, or from the start in cases like Ulcus cruris, Dekubitus, or DFS.",
     "common_mistake": "Forgetting adjective declension: 'eine chronische Wunde', 'bei einer chronischen Wunde'.",
     "tier": "specialist",
-    "study_order": 6457,
+    "study_order": 1705,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1039",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.42
   },
   {
     "type": "noun",
@@ -848,13 +866,14 @@
     "notes": "Includes traumatic injuries (cuts, abrasions, burns) and fresh surgical incisions.",
     "common_mistake": "Confusing 'akut' (recent/sudden) with 'schwer' (severe).",
     "tier": "specialist",
-    "study_order": 6460,
+    "study_order": 1647,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1040",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.44
   },
   {
     "type": "noun",
@@ -894,13 +913,14 @@
     "notes": "Often abbreviated in nursing documentation as 'OP-Wunde'.",
     "common_mistake": "Omitting the linking '-s-' in 'Operationswunde' (not 'Operationwunde').",
     "tier": "common",
-    "study_order": 1899,
+    "study_order": 7339,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1041",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.63
   },
   {
     "type": "noun",
@@ -936,13 +956,14 @@
     "notes": "In German surgical charts, often documented with the Latin abbreviation 'p. s.' (per secundam intentionem).",
     "common_mistake": "Confusing 'Sekundärheilung' (open wound filling with granulation tissue) with 'Primärheilung' (sutured wound).",
     "tier": "specialist",
-    "study_order": 6462,
+    "study_order": 5414,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1042",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.22
   },
   {
     "type": "noun",
@@ -978,13 +999,14 @@
     "notes": "Abbreviated in German medical reports as 'p. p.' (per primam intentionem).",
     "common_mistake": "Using 'erste Heilung' instead of the standard term 'Primärheilung'.",
     "tier": "specialist",
-    "study_order": 6464,
+    "study_order": 3074,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1043",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.88
   },
   {
     "type": "noun",
@@ -1024,13 +1046,14 @@
     "notes": "Key parameter in structured German wound assessment alongside wound edges and surrounding skin.",
     "common_mistake": "Confusing 'der Grund' (reason) with 'der Wundgrund' (base/floor of the wound).",
     "tier": "specialist",
-    "study_order": 6467,
+    "study_order": 5333,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1044",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1066,13 +1089,14 @@
     "notes": "Location of wound pockets is documented using the clock-face method (e.g., 'bei 12 Uhr' = towards the patient's head).",
     "common_mistake": "Packing a 'Wundtasche' too tightly, which impairs microcirculation.",
     "tier": "specialist",
-    "study_order": 7823,
+    "study_order": 5365,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1045",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1108,13 +1132,14 @@
     "notes": "Common after abscess drainage, pilonidal sinus surgery, or stage 3–4 pressure ulcers.",
     "common_mistake": "Spelling 'Wundhöhle' without the 'h' ('Wundhöle' is incorrect).",
     "tier": "specialist",
-    "study_order": 7826,
+    "study_order": 5369,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1046",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1150,13 +1175,14 @@
     "notes": "Distinguish between loose/moist slough ('schmieriger Belag') and firmly adherent fibrin ('festsitzender Fibrinbelag').",
     "common_mistake": "Using plural 'Wundbelage' instead of 'Wundbeläge' (with umlaut).",
     "tier": "specialist",
-    "study_order": 6469,
+    "study_order": 5335,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1047",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1192,13 +1218,14 @@
     "notes": "Fibrin coatings are yellow-white protein deposits; autolytic softening with hydrogel is a frequent nursing measure.",
     "common_mistake": "Mistaking fibrin coating for pus ('Eiter'); fibrin is adherent whereas pus wipes away easily.",
     "tier": "specialist",
-    "study_order": 7828,
+    "study_order": 9123,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1048",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.78
   },
   {
     "type": "noun",
@@ -1234,13 +1261,14 @@
     "notes": "In modern moist wound care for chronic wounds, dry scab formation is usually avoided, whereas in minor acute abrasions it acts as natural protection.",
     "common_mistake": "Confusing 'Schorf' (superficial dried blood crust) with black necrotic tissue.",
     "tier": "specialist",
-    "study_order": 6471,
+    "study_order": 5056,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1049",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.32
   },
   {
     "type": "noun",
@@ -1276,13 +1304,14 @@
     "notes": "The third and final phase of wound healing; new epithelium looks pale pink and is very fragile.",
     "common_mistake": "Misspelling with '-t-' instead of '-th-' ('Epithelisierung').",
     "tier": "specialist",
-    "study_order": 7830,
+    "study_order": 8974,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1050",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.03
   },
   {
     "type": "noun",
@@ -1322,13 +1351,14 @@
     "notes": "Preferred professional term in German wound standards; documented as gering, mäßig, or stark.",
     "common_mistake": "Using 'der Exsudat' instead of neuter 'das Exsudat'.",
     "tier": "specialist",
-    "study_order": 7833,
+    "study_order": 6925,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1051",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.78
   },
   {
     "type": "noun",
@@ -1364,14 +1394,15 @@
     "notes": "Core principle of modern moist wound therapy: neither too wet (maceration) nor too dry (desiccation).",
     "common_mistake": "Forgetting that loanwords ending in '-management' take the neuter article 'das'.",
     "tier": "specialist",
-    "study_order": 7835,
+    "study_order": 9155,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1052",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.69
   },
   {
     "type": "noun",
@@ -1407,13 +1438,14 @@
     "notes": "Macerated skin appears pale/white and wrinkled, increasing the risk of wound enlargement and fungal infection.",
     "common_mistake": "Confusing 'Mazeration' (moisture damage) with 'Infektion'.",
     "tier": "specialist",
-    "study_order": 7837,
+    "study_order": 6874,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1053",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.79
   },
   {
     "type": "noun",
@@ -1449,13 +1481,14 @@
     "notes": "Often also called 'Wundumgebungshaut' in German nursing assessment forms.",
     "common_mistake": "Forgetting to inspect the surrounding skin for erythema, edema, or adhesive allergies.",
     "tier": "specialist",
-    "study_order": 6474,
+    "study_order": 5340,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1054",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1491,12 +1524,13 @@
     "notes": "Always assess odor after cleaning the wound, not immediately upon removing an occlusive dressing (e.g. hydrocolloids have their own smell).",
     "common_mistake": "Evaluating wound odor before rinsing off old dressing gel.",
     "tier": "specialist",
-    "study_order": 6476,
+    "study_order": 5343,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1055",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1532,13 +1566,14 @@
     "notes": "Measured at the deepest point of the wound in centimeters or millimeters.",
     "common_mistake": "Using sharp instruments instead of sterile blunt probes or cotton swabs to measure depth.",
     "tier": "specialist",
-    "study_order": 6478,
+    "study_order": 5346,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1056",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1574,13 +1609,14 @@
     "notes": "Standard documentation in Germany records length (head-to-toe) × width (left-to-right) × depth.",
     "common_mistake": "Estimating wound size by eye ('geschätzt') instead of measuring with a disposable paper ruler.",
     "tier": "specialist",
-    "study_order": 6481,
+    "study_order": 5351,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1057",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1616,13 +1652,14 @@
     "notes": "Always take a wound swab BEFORE applying antiseptics (only rinse with NaCl 0.9% first to remove surface flora).",
     "common_mistake": "Swabbing after disinfecting the wound, which causes false-negative microbiology results.",
     "tier": "specialist",
-    "study_order": 7840,
+    "study_order": 9505,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1058",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -1658,13 +1695,14 @@
     "notes": "Cold irrigation solution cools the wound bed and slows cell division for hours; always note the opening date on multi-dose bottles.",
     "common_mistake": "Forgetting to check the shelf life after opening ('Anbruchdatum').",
     "tier": "specialist",
-    "study_order": 6483,
+    "study_order": 9321,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1059",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -1700,13 +1738,14 @@
     "notes": "Do not smear wound gel over healthy surrounding skin, as it can cause maceration.",
     "common_mistake": "Applying too much gel onto the surrounding skin instead of only the wound bed.",
     "tier": "specialist",
-    "study_order": 6485,
+    "study_order": 8444,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1060",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.22
   },
   {
     "type": "noun",
@@ -1742,14 +1781,15 @@
     "notes": "Important discharge teaching point ('Entlassungsberatung') on surgical wards in Germany.",
     "common_mistake": "Starting scar massage too early while the wound is still open or crusted.",
     "tier": "specialist",
-    "study_order": 6488,
+    "study_order": 3864,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1061",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.66
   },
   {
     "type": "noun",
@@ -1785,13 +1825,14 @@
     "notes": "Only apply to completely closed, healed skin—never onto open surgical wounds.",
     "common_mistake": "Confusing 'Salbe' (fat-rich ointment) with 'Gel' (water-based gel).",
     "tier": "specialist",
-    "study_order": 6490,
+    "study_order": 4967,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1062",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.35
   },
   {
     "type": "noun",
@@ -1827,13 +1868,14 @@
     "notes": "Used for prophylaxis and treatment of hypertrophic scars and keloids, typically worn 12–24 hours daily.",
     "common_mistake": "Applying a silicone scar sheet onto an unhealed wound.",
     "tier": "specialist",
-    "study_order": 7842,
+    "study_order": 5371,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1063",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -1869,13 +1911,14 @@
     "notes": "Often treated with silicone sheets, pressure therapy, or intralesional corticosteroid injections.",
     "common_mistake": "Using 'der Keloid' instead of neuter 'das Keloid'.",
     "tier": "specialist",
-    "study_order": 7844,
+    "study_order": 7268,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1064",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.66
   },
   {
     "type": "noun",
@@ -1911,13 +1954,14 @@
     "notes": "Forms a gel upon contact with exudate; change when the whitish gel bubble approaches the dressing edge.",
     "common_mistake": "Mistaking the normal yellowish hydrocolloid gel and odor for pus.",
     "tier": "specialist",
-    "study_order": 7847,
+    "study_order": 9509,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1065",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -1953,13 +1997,14 @@
     "notes": "Standard dressing on German surgical wards for moderate to heavily exuding wounds.",
     "common_mistake": "Forgetting that 'Verband' forms the plural 'Verbände' with an umlaut.",
     "tier": "common",
-    "study_order": 3898,
+    "study_order": 4257,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1066",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.55
   },
   {
     "type": "noun",
@@ -1995,13 +2040,14 @@
     "notes": "Made from brown algae; also has a mild hemostatic effect and always requires a secondary dressing.",
     "common_mistake": "Using alginate on dry wounds (it needs exudate to gel and will otherwise stick).",
     "tier": "specialist",
-    "study_order": 7849,
+    "study_order": 9205,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1067",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.55
   },
   {
     "type": "noun",
@@ -2037,13 +2083,14 @@
     "notes": "Never use long-term without re-evaluation (usually max 14 days) and remove before MRI or radiotherapy.",
     "common_mistake": "Leaving a silver dressing on during an MRI scan, which can cause burns.",
     "tier": "specialist",
-    "study_order": 7851,
+    "study_order": 1612,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1068",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -2079,12 +2126,13 @@
     "notes": "Semi-permeable (blocks water and bacteria, allows water vapor to escape); has zero absorbency.",
     "common_mistake": "Pulling a film dressing straight off instead of stretching it parallel to the skin to protect fragile skin.",
     "tier": "common",
-    "study_order": 3900,
+    "study_order": 3977,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1069",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.63
   },
   {
     "type": "noun",
@@ -2120,13 +2168,14 @@
     "notes": "Often refers to non-woven wide retention tape (e.g., Fixomull) or narrow medical tape.",
     "common_mistake": "Applying fixation tape under tension, which causes tension blisters ('Spannungsblasen').",
     "tier": "common",
-    "study_order": 3902,
+    "study_order": 9240,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1070",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -2162,13 +2211,14 @@
     "notes": "Protects fragile skin from adhesive trauma and serves as an under-layer for compression or cast bandages.",
     "common_mistake": "Choosing a size that is too tight and restricts venous return.",
     "tier": "common",
-    "study_order": 3905,
+    "study_order": 3668,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1071",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.71
   },
   {
     "type": "noun",
@@ -2204,13 +2254,14 @@
     "notes": "Everyday staple on surgical wards; distinct from compression bandages ('Kurzzugbinden').",
     "common_mistake": "Pronouncing 'Mull' like 'Müll' (trash); 'Mull' has a short 'u' without umlaut.",
     "tier": "common",
-    "study_order": 3907,
+    "study_order": 5945,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1072",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.06
   },
   {
     "type": "noun",
@@ -2246,7 +2297,7 @@
     "notes": "Used for gentle support, swelling reduction, or securing splints; always check distal perfusion (DMS).",
     "common_mistake": "Wrapping from proximal to distal instead of distal to proximal.",
     "tier": "common",
-    "study_order": 1901,
+    "study_order": 2759,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "elastischen Binde",
@@ -2254,7 +2305,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.98
   },
   {
     "type": "noun",
@@ -2290,13 +2342,14 @@
     "notes": "Essential for Ulcus cruris venosum and post-thrombotic syndrome; contraindicated in severe pAVK (PAD).",
     "common_mistake": "Applying a compression bandage without checking the ankle-brachial index (ABI) or peripheral pulses.",
     "tier": "common",
-    "study_order": 3909,
+    "study_order": 7844,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1074",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.44
   },
   {
     "type": "noun",
@@ -2332,13 +2385,14 @@
     "notes": "Common German techniques: Pütter-Technik (counter-directional) and Kornährentechnik (spica / figure-of-eight).",
     "common_mistake": "Pulling the bandage tight at the calf instead of keeping the highest pressure at the ankle.",
     "tier": "common",
-    "study_order": 3912,
+    "study_order": 8171,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1075",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.32
   },
   {
     "type": "noun",
@@ -2374,13 +2428,14 @@
     "notes": "Must be cut and overlapped without creases ('absetzen und neu ansetzen') because it shrinks slightly as it dries.",
     "common_mistake": "Wrapping a Zinkleimverband in continuous spiral turns without cutting, causing constricting ridges.",
     "tier": "specialist",
-    "study_order": 7854,
+    "study_order": 9512,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1076",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -2416,14 +2471,15 @@
     "notes": "Crucial over bony prominences (malleoli, fibular head, tibia) under casts and compression bandages.",
     "common_mistake": "Using cotton balls instead of rolled orthopedic 'Polsterwatte'.",
     "tier": "common",
-    "study_order": 3914,
+    "study_order": 6136,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1077",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.01
   },
   {
     "type": "noun",
@@ -2459,13 +2515,14 @@
     "notes": "Standard Lister scissors have a blunt lower blade to slide under bandages without injuring the patient's skin.",
     "common_mistake": "Using unsterile pocket bandage scissors to cut sterile primary wound dressings.",
     "tier": "common",
-    "study_order": 1904,
+    "study_order": 3421,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1078",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.78
   },
   {
     "type": "noun",
@@ -2501,13 +2558,14 @@
     "notes": "Also spelled 'Verbandwagen' without '-s-'; both are common in German hospitals.",
     "common_mistake": "Rolling the entire ward dressing cart into an MRSA/MRGN isolation room.",
     "tier": "common",
-    "study_order": 3916,
+    "study_order": 1606,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1079",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -2543,13 +2601,14 @@
     "notes": "Disposable sterile plastic or metal forceps are standard in German wound-care sets ('Verbandset').",
     "common_mistake": "Using the same forceps to remove the contaminated old dressing and apply the new sterile one.",
     "tier": "common",
-    "study_order": 3919,
+    "study_order": 6705,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1080",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.85
   },
   {
     "type": "noun",
@@ -2585,13 +2644,14 @@
     "notes": "Has a white absorbent side (towards the wound) and a colored/blue hydrophobic backing (facing outward).",
     "common_mistake": "Placing the blue waterproof side facing the wound by accident.",
     "tier": "common",
-    "study_order": 3921,
+    "study_order": 8681,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1081",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.14
   },
   {
     "type": "noun",
@@ -2627,13 +2687,14 @@
     "notes": "In Germany, 'Mulltupfer' (gauze swabs) are used for wound care; 'Zellstofftupfer' (cellulose swabs) are for skin disinfection before injections.",
     "common_mistake": "Reusing the same swab for a second wipe across the wound.",
     "tier": "common",
-    "study_order": 1906,
+    "study_order": 4575,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1082",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.46
   },
   {
     "type": "noun",
@@ -2669,13 +2730,14 @@
     "notes": "Also called 'Bauchbinde'; reduces pain when coughing/mobilizing and helps prevent incisional hernias ('Narbenhernie').",
     "common_mistake": "Closing the abdominal binder too tightly so that deep breathing is restricted (pneumonia risk).",
     "tier": "common",
-    "study_order": 3923,
+    "study_order": 7602,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1083",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.53
   },
   {
     "type": "noun",
@@ -2711,13 +2773,14 @@
     "notes": "Usually located in the right lower abdomen; high risk of fluid and electrolyte loss ('High-Output-Stoma').",
     "common_mistake": "Using a closed pouch instead of a drainable pouch ('Ausstreifbeutel') for an ileostomy.",
     "tier": "specialist",
-    "study_order": 7856,
+    "study_order": 9515,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1084",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -2753,13 +2816,14 @@
     "notes": "Plural in German medical usage is 'Kolostomata' or 'Kolostomas'; also spelled 'Colostoma'.",
     "common_mistake": "Confusing 'Ileostoma' (small bowel, liquid output) with 'Kolostoma' (large bowel, thicker output).",
     "tier": "specialist",
-    "study_order": 7858,
+    "study_order": 8517,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1085",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.2
   },
   {
     "type": "noun",
@@ -2795,13 +2859,14 @@
     "notes": "Commonly constructed as an Ileum-Conduit after radical cystectomy; urine drains continuously.",
     "common_mistake": "Forgetting to check that the drainage tap is closed after emptying the pouch.",
     "tier": "specialist",
-    "study_order": 7861,
+    "study_order": 8522,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1086",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.2
   },
   {
     "type": "noun",
@@ -2837,13 +2902,14 @@
     "notes": "Cut the opening only 1–2 mm larger than the stoma to prevent skin irritation from leakage.",
     "common_mistake": "Cutting the hole too wide, leaving peristomal skin exposed to stool or urine.",
     "tier": "specialist",
-    "study_order": 6492,
+    "study_order": 8924,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1087",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.04
   },
   {
     "type": "noun",
@@ -2883,13 +2949,14 @@
     "notes": "Refers both to the nursing procedure and to the physical pouching system attached to the patient.",
     "common_mistake": "Patching a leaking stoma appliance with tape instead of replacing it completely.",
     "tier": "specialist",
-    "study_order": 6495,
+    "study_order": 8929,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1088",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.04
   },
   {
     "type": "noun",
@@ -2925,13 +2992,14 @@
     "notes": "Immediate reporting to the surgeon is required if the stoma turns dark/black (ischemia/necrosis).",
     "common_mistake": "Ignoring persistent burning under the wafer, which signals leakage and peristomal skin damage.",
     "tier": "specialist",
-    "study_order": 7863,
+    "study_order": 8953,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1089",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.04
   },
   {
     "type": "noun",
@@ -2967,13 +3035,14 @@
     "notes": "Barrier paste acts like caulking to level uneven skin contours—it is NOT glue.",
     "common_mistake": "Applying barrier paste as an adhesive across the entire wafer instead of only into creases/gaps.",
     "tier": "specialist",
-    "study_order": 6497,
+    "study_order": 9324,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1090",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -3009,13 +3078,14 @@
     "notes": "Standard for ileostomies and transverse colostomies; empty when about one-third to half full.",
     "common_mistake": "Waiting until the pouch is completely full, which pulls the wafer off the skin.",
     "tier": "specialist",
-    "study_order": 7865,
+    "study_order": 9520,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1091",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -3051,14 +3121,15 @@
     "notes": "Equipped with an integrated gas filter so flatulence escapes odor-free without ballooning the pouch.",
     "common_mistake": "Trying to flush a closed ostomy pouch down the toilet (causes blockages).",
     "tier": "specialist",
-    "study_order": 6499,
+    "study_order": 1984,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "geschlossenen Beutel",
     "id": "md-1092",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.28
   },
   {
     "type": "noun",
@@ -3094,13 +3165,14 @@
     "notes": "Use a stoma measuring guide ('Stomaschablone') at every wafer change during the first 6–8 postoperative weeks.",
     "common_mistake": "Using the same cutout diameter for months even after postoperative edema has resolved.",
     "tier": "specialist",
-    "study_order": 6502,
+    "study_order": 8932,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1093",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.04
   },
   {
     "type": "noun",
@@ -3136,13 +3208,14 @@
     "notes": "Also called 'parastomale Hernie'; presents as a soft bulge around the stoma, especially when standing or coughing.",
     "common_mistake": "Advocating abdominal crunches too soon after stoma surgery, which increases intra-abdominal pressure.",
     "tier": "specialist",
-    "study_order": 7868,
+    "study_order": 8957,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1094",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.04
   },
   {
     "type": "noun",
@@ -3178,13 +3251,14 @@
     "notes": "In general hospital contexts, 'Rückverlegung' can also mean transfer back to a peripheral ward from ICU; context clarifies it.",
     "common_mistake": "Confusing 'Rückverlegung' (stoma reversal or ward transfer-back) with 'Entlassung' (discharge).",
     "tier": "specialist",
-    "study_order": 7870,
+    "study_order": 6656,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1095",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.87
   },
   {
     "type": "noun",
@@ -3220,13 +3294,14 @@
     "notes": "Essential for diabetic foot ulcers and postoperative foot care; patients must also wear it for short trips to the bathroom.",
     "common_mistake": "Letting patients walk barefoot just 'a few steps' to the toilet, which undoes pressure offloading.",
     "tier": "specialist",
-    "study_order": 6504,
+    "study_order": 3507,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1096",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.76
   },
   {
     "type": "noun",
@@ -3262,13 +3337,14 @@
     "notes": "Shifts weight onto the heel while keeping the forefoot suspended and pressure-free.",
     "common_mistake": "Forgetting to check fall risk due to the leg-length discrepancy caused by the elevated sole.",
     "tier": "specialist",
-    "study_order": 7872,
+    "study_order": 9522,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1097",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -3304,13 +3380,14 @@
     "notes": "Always check circulation, motor function, and sensation ('DMS-Kontrolle') after cast application.",
     "common_mistake": "Allowing weight bearing before plaster has fully cured.",
     "tier": "specialist",
-    "study_order": 6506,
+    "study_order": 4539,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1098",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -3346,13 +3423,14 @@
     "notes": "Requires daily thrombosis prophylaxis (e.g., LMWH injections) and regular DMS checks.",
     "common_mistake": "Forgetting thrombosis prophylaxis in patients immobilized with a lower-limb cast.",
     "tier": "specialist",
-    "study_order": 7875,
+    "study_order": 4562,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1099",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -3388,13 +3466,14 @@
     "notes": "Preferred over a circular cast in the acute phase to prevent compartment syndrome.",
     "common_mistake": "Confusing 'Gipsschiene' (open half-shell splint) with a circular cast.",
     "tier": "specialist",
-    "study_order": 6509,
+    "study_order": 7903,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1100",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.42
   },
   {
     "type": "noun",
@@ -3430,13 +3509,14 @@
     "notes": "A cast must be changed if it becomes loose, cracked, wet, foul-smelling, or causes localized pressure pain.",
     "common_mistake": "Using 'Gipswechseln' as a noun instead of 'der Gipswechsel'.",
     "tier": "specialist",
-    "study_order": 6511,
+    "study_order": 4544,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1101",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -3472,14 +3552,15 @@
     "notes": "Has two clinical meanings in orthopedics: (1) skeletal/skin traction to align fractures, and (2) straightening a joint (opposite of Flexion).",
     "common_mistake": "Accidentally bumping or lifting traction weights during bed-making, which causes severe pain.",
     "tier": "specialist",
-    "study_order": 7877,
+    "study_order": 2399,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Drahtextension",
     "id": "md-1102",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.12
   },
   {
     "type": "noun",
@@ -3515,13 +3596,14 @@
     "notes": "German equivalent of 'Extensionsverband'; used to relieve muscle spasm and maintain fracture alignment.",
     "common_mistake": "Omitting heel offloading ('Fersenfreilagerung') while a patient is in a traction bandage.",
     "tier": "specialist",
-    "study_order": 7879,
+    "study_order": 8546,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1103",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.19
   },
   {
     "type": "noun",
@@ -3557,14 +3639,15 @@
     "notes": "Very common on German orthopedic wards; always give the patient the hand-held stop switch ('Handschalter').",
     "common_mistake": "Forgetting to align the patient's knee joint axis with the hinge axis of the CPM machine.",
     "tier": "specialist",
-    "study_order": 6513,
+    "study_order": 3340,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1104",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.8
   },
   {
     "type": "noun",
@@ -3600,13 +3683,14 @@
     "notes": "Formal synonym for 'Motorschiene' (often written as 'CPM-Bewegungsschiene' in medical orders).",
     "common_mistake": "Leaving out the linking '-s-' ('Bewegungschiene' is incorrect).",
     "tier": "specialist",
-    "study_order": 6516,
+    "study_order": 3343,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1105",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.8
   },
   {
     "type": "noun",
@@ -3642,13 +3726,14 @@
     "notes": "Abbreviated 'MLD' in Germany; contraindicated in acute erysipelas, acute DVT, or decompensated heart failure.",
     "common_mistake": "Confusing gentle lymphatic drainage with deep-tissue massage.",
     "tier": "specialist",
-    "study_order": 6518,
+    "study_order": 5268,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1106",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.25
   },
   {
     "type": "noun",
@@ -3684,13 +3769,14 @@
     "notes": "Always verify the exact weight-bearing limit in the surgical discharge note ('Nachbehandlungsschema') before mobilizing.",
     "common_mistake": "Mobilizing an orthopedic patient without checking whether partial or full weight bearing is allowed.",
     "tier": "specialist",
-    "study_order": 6520,
+    "study_order": 8964,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1107",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.03
   },
   {
     "type": "noun",
@@ -3726,13 +3812,14 @@
     "notes": "Often abbreviated 'VB' in German orthopedic and trauma surgery charts.",
     "common_mistake": "Assuming 'Vollbelastung' means the patient does not need crutches for balance or safety.",
     "tier": "specialist",
-    "study_order": 6523,
+    "study_order": 8479,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1108",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.21
   },
   {
     "type": "noun",
@@ -3768,13 +3855,14 @@
     "notes": "Corresponds roughly to the weight of the leg itself (~10–15 kg) and preserves a natural gait pattern.",
     "common_mistake": "Confusing 'Abrollbelastung' with complete non-weight-bearing ('Nullbelastung' / 'Entlastung').",
     "tier": "specialist",
-    "study_order": 7882,
+    "study_order": 9526,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1109",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -3810,14 +3898,15 @@
     "notes": "Helps elderly patients keep their balance better than holding the leg in the air, while still protecting the fracture.",
     "common_mistake": "Letting the patient push off with the foot instead of merely touching the floor.",
     "tier": "specialist",
-    "study_order": 7884,
+    "study_order": 4369,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1110",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.52
   },
   {
     "type": "noun",
@@ -3853,14 +3942,15 @@
     "notes": "Measured in Germany using the Neutral-Null-Methode (e.g., Extension/Flexion 0-0-90°).",
     "common_mistake": "Forcing passive joint movement past the patient's pain threshold.",
     "tier": "specialist",
-    "study_order": 6525,
+    "study_order": 8210,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1111",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.3
   },
   {
     "type": "noun",
@@ -3896,14 +3986,15 @@
     "notes": "Crucial to prevent postoperative falls and stabilize newly implanted joints (Hüft-TEP / Knie-TEP).",
     "common_mistake": "Confusing 'Muskelaufbau' (building muscle) with 'Muskelabbau' (muscle atrophy).",
     "tier": "specialist",
-    "study_order": 6527,
+    "study_order": 3117,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1112",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.87
   },
   {
     "type": "noun",
@@ -3939,13 +4030,14 @@
     "notes": "Isometric exercises (tensing muscles without moving the joint) are safe even with a cast or strict joint immobilization.",
     "common_mistake": "Omitting the umlaut in 'Kräftigungsübung' ('Kraftigungsübung' is incorrect).",
     "tier": "specialist",
-    "study_order": 6530,
+    "study_order": 7626,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1113",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.52
   },
   {
     "type": "verb",
@@ -3986,13 +4078,14 @@
     "notes": "In 1st person singular present, the '-e-' before '-l-' is usually dropped: 'ich wickle' (standard) or 'ich wickele'.",
     "common_mistake": "Confusing 'wickeln' (wrapping a leg or changing a diaper) with 'verbinden' (dressing a wound).",
     "tier": "common",
-    "study_order": 1603,
+    "study_order": 1258,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1114",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.64
   },
   {
     "type": "verb",
@@ -4033,13 +4126,14 @@
     "notes": "Essential in cast care, compression therapy, and positioning to prevent pressure injuries.",
     "common_mistake": "Using 'polstern' without specifying enough padding over the fibular head (peroneal nerve risk).",
     "tier": "common",
-    "study_order": 3422,
+    "study_order": 3127,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1115",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.86
   },
   {
     "type": "verb",
@@ -4080,13 +4174,14 @@
     "notes": "Past participle has no 'ge-' because the verb ends in '-ieren' ('fixiert'). Note: 'einen Patienten fixieren' means physical restraint.",
     "common_mistake": "Saying 'gefixiert' instead of 'fixiert'.",
     "tier": "common",
-    "study_order": 3424,
+    "study_order": 770,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1116",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.95
   },
   {
     "type": "verb",
@@ -4127,13 +4222,14 @@
     "notes": "Separable verb ('polstere ... ab'); standard nursing term for targeted pressure relief under casts, splints, and compression wraps.",
     "common_mistake": "Forgetting to separate the prefix 'ab-' in main clauses.",
     "tier": "common",
-    "study_order": 5456,
+    "study_order": 9269,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1117",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "verb",
@@ -4174,13 +4270,14 @@
     "notes": "Irregular separable verb: er/sie misst aus, maß aus, hat ausgemessen.",
     "common_mistake": "Using 'er messt aus' instead of the vowel-changed form 'er misst aus'.",
     "tier": "specialist",
-    "study_order": 5977,
+    "study_order": 3555,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1118",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.74
   },
   {
     "type": "verb",
@@ -4221,13 +4318,14 @@
     "notes": "Very frequently used as a past participle adjective ('mazeriert') in German wound documentation.",
     "common_mistake": "Confusing 'mazeriert' (softened by moisture) with 'nekrotisch' (dead tissue).",
     "tier": "specialist",
-    "study_order": 7429,
+    "study_order": 8012,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1119",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.39
   },
   {
     "type": "verb",
@@ -4268,13 +4366,14 @@
     "notes": "Also used reflexively ('sich ablösen'): 'Der Verband löst sich am Rand ab' (The dressing is peeling off at the edge).",
     "common_mistake": "Confusing 'ablösen' (peel off / relieve a colleague on shift) with 'auflösen' (dissolve).",
     "tier": "common",
-    "study_order": 3426,
+    "study_order": 795,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1120",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.94
   },
   {
     "type": "verb",
@@ -4315,13 +4414,14 @@
     "notes": "Separable verb ('ich klebe ... auf'); never apply adhesives onto wet skin disinfectant—wait for full drying.",
     "common_mistake": "Sticking a dressing on before skin disinfectant has dried, causing poor adhesion and chemical irritation.",
     "tier": "common",
-    "study_order": 1605,
+    "study_order": 2828,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1121",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.96
   },
   {
     "type": "verb",
@@ -4362,14 +4462,15 @@
     "notes": "Irregular separable verb: schnitt zu, hat zugeschnitten. Always check manufacturer instructions before cutting wound dressings.",
     "common_mistake": "Saying 'zugeschneidet' instead of the irregular participle 'zugeschnitten'.",
     "tier": "specialist",
-    "study_order": 5979,
+    "study_order": 1471,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1122",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.52
   },
   {
     "type": "adj",
@@ -4407,13 +4508,14 @@
     "notes": "Key property when selecting wound dressings according to exudate volume.",
     "common_mistake": "Confusing 'saugfähig' (absorbent) with 'wasserdicht' (waterproof).",
     "tier": "common",
-    "study_order": 4510,
+    "study_order": 5672,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1123",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.15
   },
   {
     "type": "adj",
@@ -4449,13 +4551,14 @@
     "notes": "For cohesive bandages that stick only to themselves (like Peha-haft), 'selbsthaftend' is also commonly used.",
     "common_mistake": "Using strong self-adhesive borders on fragile geriatric skin ('Pergamenthaut').",
     "tier": "common",
-    "study_order": 2211,
+    "study_order": 4652,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1124",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.44
   },
   {
     "type": "adj",
@@ -4490,13 +4593,14 @@
     "notes": "Distinct from 'wasserabweisend' (water-repellent, splash-proof only).",
     "common_mistake": "Allowing a patient to soak in a bathtub with a waterproof shower dressing (it is only meant for brief showering).",
     "tier": "common",
-    "study_order": 2213,
+    "study_order": 1638,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1125",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.44
   },
   {
     "type": "adj",
@@ -4534,13 +4638,14 @@
     "notes": "Also commonly described as 'atmungsaktiv' (breathable) in patient-facing language.",
     "common_mistake": "Confusing 'luftdurchlässig' (breathable) with 'durchlässig für Keime' (modern semi-permeable dressings still block bacteria).",
     "tier": "common",
-    "study_order": 4512,
+    "study_order": 7354,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1126",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.63
   },
   {
     "type": "adj",
@@ -4578,13 +4683,14 @@
     "notes": "Also used for skin turgor assessment ('elastische Haut') and dressing flexibility over joints.",
     "common_mistake": "Stretching an elastic fixation tape fully while sticking it down, which causes skin shear and blisters.",
     "tier": "common",
-    "study_order": 2215,
+    "study_order": 1191,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1127",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "adj",
@@ -4621,13 +4727,14 @@
     "notes": "In surgical nursing, 'straff' describes both desired firm bandaging and pathological tension (e.g., tense edema or hematoma).",
     "common_mistake": "Confusing 'straff' (firm/taut) with 'zu eng' (too tight/constricting).",
     "tier": "common",
-    "study_order": 4514,
+    "study_order": 1309,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1128",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.61
   },
   {
     "type": "adj",
@@ -4664,13 +4771,14 @@
     "notes": "Crucial instruction in wound packing ('locker austamponieren') and when a cast loosens after detumescence.",
     "common_mistake": "Packing a deep wound tightly instead of 'locker', which causes ischemia at the wound base.",
     "tier": "common",
-    "study_order": 2216,
+    "study_order": 200,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1129",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.58
   },
   {
     "type": "adj",
@@ -4705,13 +4813,14 @@
     "notes": "Standard positive finding in German wound documentation (also 'geruchlos').",
     "common_mistake": "Documenting 'kein Geruch' informally instead of 'geruchsneutral' or 'geruchlos' in nursing charts.",
     "tier": "specialist",
-    "study_order": 7178,
+    "study_order": 6515,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1130",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.92
   },
   {
     "type": "adj",
@@ -4746,13 +4855,14 @@
     "notes": "Shorthand clinical adjective for 'mit Fibrin belegt'; widely used in German surgical wound documentation.",
     "common_mistake": "Writing 'fibrinbelagt' instead of 'fibrinbelegt'.",
     "tier": "specialist",
-    "study_order": 8480,
+    "study_order": 9131,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1131",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.78
   },
   {
     "type": "adj",
@@ -4788,13 +4898,14 @@
     "notes": "Clinical rule in Germany: dry heel necrosis in pAVK (PAD) is kept dry until arterial perfusion is confirmed.",
     "common_mistake": "Applying hydrogel to a dry black heel necrosis before ruling out critical limb ischemia.",
     "tier": "specialist",
-    "study_order": 8481,
+    "study_order": 6175,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1132",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.01
   },
   {
     "type": "adj",
@@ -4830,13 +4941,14 @@
     "notes": "Present participle of 'granulieren'; indicates positive healing progress in the proliferation phase.",
     "common_mistake": "Using abrasive dry gauze on granulating tissue, which tears off new capillaries.",
     "tier": "specialist",
-    "study_order": 8482,
+    "study_order": 9677,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1133",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "phrase",
@@ -4875,14 +4987,15 @@
     "notes": "Used daily in vascular compression therapy and trauma cast rooms.",
     "common_mistake": "Forgetting to pad the Achilles tendon and malleoli before wrapping a compression bandage.",
     "tier": "common",
-    "study_order": 2992,
+    "study_order": 524,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "den Verband sorgfältig abpolstern",
     "id": "md-1134",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.45
   },
   {
     "type": "phrase",
@@ -4921,13 +5034,14 @@
     "notes": "Smooth the cut inner edge gently with a finger before sticking the wafer onto the peristomal skin.",
     "common_mistake": "Cutting the hole oval when the stoma is round, or leaving more than 2 mm of exposed skin.",
     "tier": "specialist",
-    "study_order": 5774,
+    "study_order": 9594,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1135",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.03
   },
   {
     "type": "phrase",
@@ -4967,13 +5081,14 @@
     "notes": "Always verify the physician's ordered range of motion (e.g., 'Extension/Flexion 0-0-70°') before starting the machine.",
     "common_mistake": "Increasing the flexion angle without checking the surgeon's postoperative limit.",
     "tier": "specialist",
-    "study_order": 5776,
+    "study_order": 5375,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1136",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.79
   },
   {
     "type": "phrase",
@@ -5012,13 +5127,14 @@
     "notes": "Always measure in the same patient position (e.g., lying flat) so weekly measurements remain comparable.",
     "common_mistake": "Reusing a non-sterile measuring tape on multiple patients instead of a disposable paper wound ruler.",
     "tier": "specialist",
-    "study_order": 5778,
+    "study_order": 6664,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Wound, Stoma & Ortho Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1137",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.4
   },
   {
     "type": "noun",
@@ -5058,13 +5174,14 @@
     "notes": "In German ICUs, staff often refer to the device by brand (e.g., Dräger Evita, Hamilton) or simply 'die Maschine', but 'das Beatmungsgerät' is standard in documentation.",
     "common_mistake": "Confusing 'Beatmungsgerät' (ventilator) with 'Beatmungsbeutel' (manual resuscitation bag / Ambu bag).",
     "tier": "specialist",
-    "study_order": 6532,
+    "study_order": 4472,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1138",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.49
   },
   {
     "type": "noun",
@@ -5100,13 +5217,14 @@
     "notes": "Common modes in German ICUs include BIPAP, PCV, CPAP/ASB, and SIMV. Note the Latin plural 'Beatmungsmodi'.",
     "common_mistake": "Using 'Beatmungsmodusse' instead of the correct plural 'Beatmungsmodi'.",
     "tier": "specialist",
-    "study_order": 6534,
+    "study_order": 6206,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1139",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.0
   },
   {
     "type": "noun",
@@ -5142,13 +5260,14 @@
     "notes": "Measured in mbar or cmH2O. High peak pressures (Spitzendruck) warrant checking for kinks, biting on the tube, secretions, or bronchospasm.",
     "common_mistake": "Using plural 'Beatmungsdrucke' (used for printing) instead of 'Beatmungsdrücke' (physical pressure).",
     "tier": "specialist",
-    "study_order": 6537,
+    "study_order": 6210,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1140",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.0
   },
   {
     "type": "noun",
@@ -5184,13 +5303,14 @@
     "notes": "Abbreviated AZV or Vt on German ICU monitors and documentation sheets.",
     "common_mistake": "Confusing 'Atemzugvolumen' (single breath, ~400-500 ml) with 'Atemminutenvolumen' (per minute, ~6-8 L/min).",
     "tier": "specialist",
-    "study_order": 6539,
+    "study_order": 4431,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1141",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.5
   },
   {
     "type": "noun",
@@ -5226,13 +5346,14 @@
     "notes": "Usually consists of an inspiratory and expiratory limb (Inspirations- und Exspirationsschenkel) connected via a Y-piece (Y-Stück).",
     "common_mistake": "Using 'Beatmungsschlauch' when referring to the endotracheal tube inside the trachea ('Endotrachealtubus').",
     "tier": "specialist",
-    "study_order": 6541,
+    "study_order": 8143,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1142",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.34
   },
   {
     "type": "noun",
@@ -5268,13 +5389,14 @@
     "notes": "Standard abbreviation in German charts is 'ETT' or 'ITN-Tubus'. Depth is documented as 'cm ab Zahnreihe' (cm ZR) or 'ab Mundwinkel'.",
     "common_mistake": "Forgetting to check both tube depth and bilateral breath sounds after patient turns.",
     "tier": "specialist",
-    "study_order": 6544,
+    "study_order": 8100,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1143",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.35
   },
   {
     "type": "noun",
@@ -5314,13 +5436,14 @@
     "notes": "Pronounced like English 'kaff'. Sometimes called 'Blockermanschette' in formal German textbooks, though 'Cuff' dominates clinical practice.",
     "common_mistake": "Confusing 'der Cuff' (tube cuff) with 'die Blutdruckmanschette' (blood pressure cuff).",
     "tier": "specialist",
-    "study_order": 6546,
+    "study_order": 6242,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1144",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -5356,13 +5479,14 @@
     "notes": "Standard ICU target range in Germany is usually 20–30 cmH2O (approx. 15–22 mmHg) to prevent both microaspiration and mucosal ischemia.",
     "common_mistake": "Leaving the cuff pressure above 30 cmH2O, which risks tracheal necrosis or stenosis.",
     "tier": "specialist",
-    "study_order": 6548,
+    "study_order": 9091,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1145",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.86
   },
   {
     "type": "noun",
@@ -5398,13 +5522,14 @@
     "notes": "Distinguish between 'dilatatives Tracheostoma' (percutaneous, can close rapidly if decannulated) and 'chirurgisches Tracheostoma' (sutured to skin).",
     "common_mistake": "Using feminine 'die Tracheostoma' instead of neuter 'das Tracheostoma'.",
     "tier": "specialist",
-    "study_order": 6551,
+    "study_order": 7632,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1146",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.52
   },
   {
     "type": "noun",
@@ -5440,13 +5565,14 @@
     "notes": "Safety rule: NEVER place a speaking valve (Sprechventil) on a blocked cuff—the patient would be unable to exhale!",
     "common_mistake": "Forgetting to deflate the cuff before using a speaking valve, which causes acute airway obstruction.",
     "tier": "specialist",
-    "study_order": 6553,
+    "study_order": 7753,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1147",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.48
   },
   {
     "type": "noun",
@@ -5482,13 +5608,14 @@
     "notes": "Active humidification warms and humidifies inspired gas to ~37°C; when active humidification is used, remove the HME filter to avoid waterlogging.",
     "common_mistake": "Leaving an HME filter in the circuit together with an active humidifier, which can block the filter.",
     "tier": "specialist",
-    "study_order": 6555,
+    "study_order": 9327,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1148",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -5524,13 +5651,14 @@
     "notes": "Measured in Charrière (Ch), e.g., Ch 12 or Ch 14 for adult ETTs. Single-use only for open suctioning.",
     "common_mistake": "Applying suction while advancing the catheter instead of only while withdrawing it.",
     "tier": "specialist",
-    "study_order": 6558,
+    "study_order": 9333,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1149",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -5566,13 +5694,14 @@
     "notes": "Prevents derecruitment (PEEP loss) and reduces aerosol exposure for staff, especially in ARDS or infectious patients.",
     "common_mistake": "Forgetting to pull the catheter tip completely back into the sleeve after suctioning, which obstructs the tube.",
     "tier": "specialist",
-    "study_order": 6560,
+    "study_order": 9335,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1150",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -5608,13 +5737,14 @@
     "notes": "In German clinical usage, 'Toilette' in compounds like 'Bronchialtoilette' or 'Wundtoilette' means thorough cleaning/clearance, not restroom.",
     "common_mistake": "Misinterpreting 'Toilette' literally as bathroom instead of clinical cleansing.",
     "tier": "specialist",
-    "study_order": 7886,
+    "study_order": 9208,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1151",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.53
   },
   {
     "type": "noun",
@@ -5650,13 +5780,14 @@
     "notes": "Improves dorsal alveolar recruitment and ventilation-perfusion matching. Requires careful protection of eyes, ETT, central lines, and pressure points.",
     "common_mistake": "Forgetting to check ocular protection and ear/nose pressure points during prolonged prone positioning.",
     "tier": "specialist",
-    "study_order": 6562,
+    "study_order": 3640,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1152",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.72
   },
   {
     "type": "noun",
@@ -5692,14 +5823,15 @@
     "notes": "English loanword universally used in German ICUs alongside 'Entwöhnung'. Germany even has specialized 'Weaning-Zentren' (weaning centers).",
     "common_mistake": "Using masculine or feminine articles instead of neuter 'das Weaning'.",
     "tier": "specialist",
-    "study_order": 6565,
+    "study_order": 7638,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1153",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.52
   },
   {
     "type": "noun",
@@ -5735,13 +5867,14 @@
     "notes": "The German equivalent of 'Weaning'; particularly helpful when speaking with patients' families who may not understand English medical jargon.",
     "common_mistake": "Confusing 'Entwöhnung' (gradual clinical weaning) with 'Entzug' (acute withdrawal syndrome).",
     "tier": "specialist",
-    "study_order": 6567,
+    "study_order": 5204,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1154",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.27
   },
   {
     "type": "noun",
@@ -5777,14 +5910,15 @@
     "notes": "Commonly abbreviated 'NIV' in German hospitals. Used frequently for COPD exacerbation and cardiogenic pulmonary edema.",
     "common_mistake": "Declining the adjective incorrectly: 'bei der nichtinvasiven Beatmung' (dative), 'mit nichtinvasiver Beatmung'.",
     "tier": "specialist",
-    "study_order": 6569,
+    "study_order": 7009,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1155",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.75
   },
   {
     "type": "noun",
@@ -5820,14 +5954,15 @@
     "notes": "Available as full-face (Mund-Nasen-Maske) or total-face masks. Always check skin integrity on the nasal bridge and forehead.",
     "common_mistake": "Tightening the straps too much to stop leaks, which quickly causes pressure necrosis on the nose.",
     "tier": "specialist",
-    "study_order": 6572,
+    "study_order": 5711,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1156",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.14
   },
   {
     "type": "noun",
@@ -5863,13 +5998,14 @@
     "notes": "Often shortened to 'High-Flow' or 'HFNC' (High-Flow Nasal Cannula). Delivers heated, humidified oxygen up to 60 L/min with a mild PEEP effect.",
     "common_mistake": "Running high-flow oxygen without active humidification, which severely dries out nasal mucosa.",
     "tier": "specialist",
-    "study_order": 6574,
+    "study_order": 1171,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1157",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.7
   },
   {
     "type": "noun",
@@ -5905,14 +6041,15 @@
     "notes": "Early return to spontaneous breathing helps prevent diaphragm atrophy (Zwerchfellatrophie) during ICU ventilation.",
     "common_mistake": "Confusing 'Spontanatmung' (patient-initiated breathing) with 'Schnappatmung' (agonal gasping).",
     "tier": "specialist",
-    "study_order": 6576,
+    "study_order": 7965,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1158",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.4
   },
   {
     "type": "noun",
@@ -5948,14 +6085,15 @@
     "notes": "Controlled by chemoreceptors responding primarily to CO2 (and to O2 in chronic hypercapnic COPD patients).",
     "common_mistake": "Confusing 'Atemantrieb' (neurological drive to breathe) with 'Atemarbeit' (mechanical effort of breathing).",
     "tier": "specialist",
-    "study_order": 6579,
+    "study_order": 8885,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1159",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.06
   },
   {
     "type": "noun",
@@ -5991,14 +6129,15 @@
     "notes": "Excessive work of breathing leads to respiratory muscle fatigue (Erschöpfung der Atemmuskulatur) and hypercapnic failure.",
     "common_mistake": "Using 'Atemarbeit' as a countable plural; it is always singular.",
     "tier": "specialist",
-    "study_order": 6581,
+    "study_order": 7786,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1160",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.47
   },
   {
     "type": "noun",
@@ -6034,13 +6173,14 @@
     "notes": "Core part of ICU pneumonia prophylaxis (Pneumonieprophylaxe), combining hydration, nebulization, positioning, and vibration.",
     "common_mistake": "Confusing 'Sekretmobilisation' (loosening secretions) with 'Sekretverhalt' (retention of secretions).",
     "tier": "specialist",
-    "study_order": 7889,
+    "study_order": 8352,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1161",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.26
   },
   {
     "type": "noun",
@@ -6076,13 +6216,14 @@
     "notes": "Compare with 'Harnverhalt' (urinary retention). Both use '-verhalt' (masculine) for pathological retention.",
     "common_mistake": "Using 'Sekretverhalten' (which sounds like 'behavior') instead of 'Sekretverhalt'.",
     "tier": "specialist",
-    "study_order": 7891,
+    "study_order": 8301,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1162",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.27
   },
   {
     "type": "noun",
@@ -6118,14 +6259,15 @@
     "notes": "Often used interchangeably with 'respiratorische Insuffizienz' or as the German term for ARDS ('akutes Lungenversagen').",
     "common_mistake": "Using feminine 'die Lungenversagen' instead of neuter 'das Lungenversagen'.",
     "tier": "specialist",
-    "study_order": 6583,
+    "study_order": 7102,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1163",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.72
   },
   {
     "type": "noun",
@@ -6161,14 +6303,15 @@
     "notes": "Pronounced letter-by-letter in German: 'A-R-D-S'. Classified by the Berlin Definition into mild, moderate, and severe.",
     "common_mistake": "Forgetting the neuter article 'das ARDS' (from 'das Syndrom').",
     "tier": "specialist",
-    "study_order": 7893,
+    "study_order": 6745,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1164",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.84
   },
   {
     "type": "noun",
@@ -6204,14 +6347,15 @@
     "notes": "Keeps alveoli open at the end of expiration to prevent collapse (Atelektasen). Pronounced 'Piep' in German ICUs.",
     "common_mistake": "Using 'das PEEP' instead of masculine 'der PEEP' (from 'der Druck').",
     "tier": "specialist",
-    "study_order": 6586,
+    "study_order": 3708,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1165",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.7
   },
   {
     "type": "noun",
@@ -6247,13 +6391,14 @@
     "notes": "Also called 'künstliche Nase' (artificial nose). Provides passive humidification and bacterial/viral filtration.",
     "common_mistake": "Using an HME filter simultaneously with an active heated humidifier.",
     "tier": "specialist",
-    "study_order": 6588,
+    "study_order": 7906,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1166",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.42
   },
   {
     "type": "noun",
@@ -6289,13 +6434,14 @@
     "notes": "Includes Noradrenalin, Adrenalin, Dobutamin. Always dedicate a labeled ZVK lumen ('Katecholaminschenkel') and never flush it abruptly!",
     "common_mistake": "Flushing a catecholamine lumen with a bolus, causing a dangerous hypertensive crisis and arrhythmia.",
     "tier": "specialist",
-    "study_order": 6590,
+    "study_order": 5853,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1167",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.09
   },
   {
     "type": "noun",
@@ -6331,7 +6477,7 @@
     "notes": "Commonly called 'Arterenol' (brand name) in German hospitals. Always check the concentration on the syringe label with a second person (Vier-Augen-Prinzip).",
     "common_mistake": "Confusing standard and concentrated Noradrenalin dilutions during syringe preparation.",
     "tier": "specialist",
-    "study_order": 6593,
+    "study_order": 4476,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1168",
@@ -6339,7 +6485,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.49
   },
   {
     "type": "noun",
@@ -6375,13 +6522,14 @@
     "notes": "Umbrella term covering fluids, vasopressors/inotropes, and mechanical devices like IABP, Impella, or VA-ECMO.",
     "common_mistake": "Using 'Kreislaufhilfe' instead of the standard clinical term 'Kreislaufunterstützung'.",
     "tier": "specialist",
-    "study_order": 6595,
+    "study_order": 3132,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1169",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.86
   },
   {
     "type": "noun",
@@ -6417,13 +6565,14 @@
     "notes": "Medical synonym: 'Hypotonie'. Always verify whether a sudden drop on the monitor is real or a technical artifact (e.g., damped line).",
     "common_mistake": "Forgetting the umlaut in the plural: 'Blutdruckabfälle' (not 'Blutdruckabfalle').",
     "tier": "specialist",
-    "study_order": 6597,
+    "study_order": 5817,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1170",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.1
   },
   {
     "type": "noun",
@@ -6459,13 +6608,14 @@
     "notes": "Especially critical in surgical ICUs after neurosurgery, aortic surgery, or carotid endarterectomy. Treated per order with e.g. Urapidil (Ebrantil).",
     "common_mistake": "Confusing 'Blutdruckspitze' (sudden peak) with chronic 'Hypertonie'.",
     "tier": "specialist",
-    "study_order": 6600,
+    "study_order": 3457,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1171",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.77
   },
   {
     "type": "noun",
@@ -6501,13 +6651,14 @@
     "notes": "Abbreviated 'HZV' in German (English: CO). Calculated as stroke volume × heart rate (normal ~4–6 L/min in adults).",
     "common_mistake": "Confusing 'HZV' (Herzzeitvolumen) with 'AZV' (Atemzugvolumen) in ICU charts.",
     "tier": "specialist",
-    "study_order": 7896,
+    "study_order": 7502,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1172",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.57
   },
   {
     "type": "noun",
@@ -6544,14 +6695,15 @@
     "notes": "Abbreviated 'ZVD' in German ICUs. Normal reference is roughly 2–8 mmHg (or ~3–12 cmH2O), always interpreted in clinical context.",
     "common_mistake": "Confusing mmHg and cmH2O scales when reading or documenting ZVD values.",
     "tier": "specialist",
-    "study_order": 6602,
+    "study_order": 8372,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1173",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.25
   },
   {
     "type": "noun",
@@ -6587,13 +6739,14 @@
     "notes": "Often abbreviated 'IBP' (invasive blood pressure) or 'Art.' on German monitors. Also allows painless serial ABG sampling.",
     "common_mistake": "Relying on an over-damped arterial line reading without checking the waveform or flushing the system.",
     "tier": "specialist",
-    "study_order": 6604,
+    "study_order": 7049,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1174",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.74
   },
   {
     "type": "noun",
@@ -6629,13 +6782,14 @@
     "notes": "Also called 'Druckwandler' or 'Transducer'. Positioned at the phlebostatic axis (4th intercostal space, mid-axillary line / Herzhöhe).",
     "common_mistake": "Leaving the transducer too low (falsely high BP reading) or too high (falsely low BP reading).",
     "tier": "specialist",
-    "study_order": 6607,
+    "study_order": 4602,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1175",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.46
   },
   {
     "type": "noun",
@@ -6671,13 +6825,14 @@
     "notes": "Essential ICU routine for arterial lines, CVP, and ICP/EVD systems (note: EVD zero point is the external acoustic meatus / äußerer Gehörgang).",
     "common_mistake": "Forgetting to remove the sterile cap or open the transducer to room air during the zeroing process.",
     "tier": "specialist",
-    "study_order": 6609,
+    "study_order": 6501,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1176",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.92
   },
   {
     "type": "noun",
@@ -6713,13 +6868,14 @@
     "notes": "Never inject medications into an arterial cannula! Clearly labeled in red in German ICUs to prevent accidental intra-arterial injection.",
     "common_mistake": "Applying insufficient compression time (usually 5–10+ minutes) after pulling an arterial cannula, leading to a large hematoma.",
     "tier": "specialist",
-    "study_order": 6611,
+    "study_order": 7757,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1177",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.48
   },
   {
     "type": "noun",
@@ -6755,13 +6911,14 @@
     "notes": "Often shortened to 'die Schleuse' on surgical and cardiac ICUs (e.g., 8.5 Fr sheath in the internal jugular or subclavian vein).",
     "common_mistake": "Forgetting to check coagulation labs (INR, PTT, platelets) before removing a large-bore sheath.",
     "tier": "specialist",
-    "study_order": 7898,
+    "study_order": 6461,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1178",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.93
   },
   {
     "type": "noun",
@@ -6797,14 +6954,15 @@
     "notes": "Also called 'Rechtsherzkatheter' or 'Swan-Ganz-Katheter'. Balloon must NEVER remain continuously inflated (risk of pulmonary infarction).",
     "common_mistake": "Leaving the balloon inflated after measuring PCWP (Wedge-Druck).",
     "tier": "specialist",
-    "study_order": 7900,
+    "study_order": 9179,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1179",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 0.6
   },
   {
     "type": "noun",
@@ -6840,13 +6998,14 @@
     "notes": "Also known as 'Druckmanschette' (for infusion bags). Used both for arterial flush bags and rapid volume/blood resuscitation.",
     "common_mistake": "Forgetting to check the pressure gauge during a shift, allowing the arterial catheter to clot off.",
     "tier": "specialist",
-    "study_order": 6614,
+    "study_order": 3435,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1180",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.78
   },
   {
     "type": "noun",
@@ -6882,13 +7041,14 @@
     "notes": "Today most German ICUs use plain 0.9% NaCl in the flush bag (heparinized flush is largely abandoned due to HIT risk).",
     "common_mistake": "Flushing too vigorously for too long in a radial arterial line, which can cause retrograde embolization.",
     "tier": "specialist",
-    "study_order": 6616,
+    "study_order": 7870,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1181",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.43
   },
   {
     "type": "noun",
@@ -6924,12 +7084,13 @@
     "notes": "German ICUs follow DIVI color-coded syringe labeling standards (e.g., violet/purple for vasopressors, yellow for induction agents, blue for opioids).",
     "common_mistake": "Forgetting to select the exact syringe brand/size in the pump menu, which alters delivery accuracy.",
     "tier": "specialist",
-    "study_order": 6618,
+    "study_order": 9339,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1182",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -6965,13 +7126,14 @@
     "notes": "Narrow-bore low-dead-space tubing (geringes Totraumvolumen) designed for high-precision micro-infusions.",
     "common_mistake": "Confusing a high-volume IV tubing ('Infusionsleitung') with a low-dead-space 'Perfusorleitung'.",
     "tier": "specialist",
-    "study_order": 6621,
+    "study_order": 9343,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1183",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7007,13 +7169,14 @@
     "notes": "In German ICUs, standard IV lines are typically changed every 72–96 hours (lipids/propofol/blood products much sooner per KRINKO guidelines).",
     "common_mistake": "Running incompatible drugs (e.g., Furosemide and Midazolam) through the same IV line without checking a compatibility chart.",
     "tier": "common",
-    "study_order": 1908,
+    "study_order": 5991,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1184",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.05
   },
   {
     "type": "noun",
@@ -7049,13 +7212,14 @@
     "notes": "Also used for oxygen supply lines ('Sauerstoffzuleitung') or carrier infusions ('Trägerlösung / Zuleitung').",
     "common_mistake": "Confusing 'Zuleitung' (inflow/supply line) with 'Ableitung' (drainage or ECG lead).",
     "tier": "specialist",
-    "study_order": 6623,
+    "study_order": 3559,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1185",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.74
   },
   {
     "type": "noun",
@@ -7091,13 +7255,14 @@
     "notes": "In everyday German, 'Schenkel' means thigh, but in German ICU nursing it is the standard word for a ZVK or dialysis catheter lumen ('ZVK-Schenkel').",
     "common_mistake": "Only knowing the anatomical meaning 'thigh' and being confused during ICU handover when a colleague says 'der braune Schenkel ist zu'.",
     "tier": "specialist",
-    "study_order": 6625,
+    "study_order": 1722,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1186",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.41
   },
   {
     "type": "noun",
@@ -7134,12 +7299,13 @@
     "notes": "Commonly 3-lumen, 4-lumen, or 5-lumen central venous catheters in German surgical ICUs. More lumens slightly increase infection risk, so choose only as many as needed.",
     "common_mistake": "Forgetting adjective declension: 'ein mehrlumiger Katheter' (nom.) vs. 'einen mehrlumigen Katheter' (acc.).",
     "tier": "specialist",
-    "study_order": 6628,
+    "study_order": 9345,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1187",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7175,13 +7341,14 @@
     "notes": "Examples include Noradrenalin (norepinephrine) and Vasopressin (Argipressin). Note plural: 'Vasopressoren'.",
     "common_mistake": "Confusing 'Vasopressor' (constricts vessels to raise BP) with 'Inotropikum' (increases cardiac contractility, e.g., Dobutamin).",
     "tier": "specialist",
-    "study_order": 7903,
+    "study_order": 9529,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1188",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7218,13 +7385,14 @@
     "notes": "Commonly abbreviated 'SPK' (suprapubischer Blasenkatheter) or 'Zystofix' (brand name) in German hospitals.",
     "common_mistake": "Confusing 'SPK' (suprapubic catheter) with 'DK' (Dauerkatheter / transurethral Foley catheter).",
     "tier": "specialist",
-    "study_order": 6630,
+    "study_order": 9350,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1189",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7260,13 +7428,14 @@
     "notes": "Acute ICU dialysis catheters are usually called 'Shaldon-Katheter'; tunneled long-term catheters are called 'Demers-Katheter'.",
     "common_mistake": "Flushing the locking solution (Heparin or Citrate) into the patient instead of aspirating and discarding it first!",
     "tier": "specialist",
-    "study_order": 6632,
+    "study_order": 6441,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1190",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.93
   },
   {
     "type": "noun",
@@ -7302,13 +7471,14 @@
     "notes": "Often combined with hemodialysis as CVVHDF (kontinuierliche venovenöse Hämodiafiltration). Gentler on blood pressure than intermittent dialysis.",
     "common_mistake": "Forgetting to monitor post-filter and systemic ionized calcium during regional citrate anticoagulation.",
     "tier": "specialist",
-    "study_order": 7905,
+    "study_order": 8588,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1191",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.18
   },
   {
     "type": "noun",
@@ -7344,13 +7514,14 @@
     "notes": "Umbrella term covering intermittent hemodialysis (iHD), CVVH, CVVHD, CVVHDF, and peritoneal dialysis.",
     "common_mistake": "Using feminine 'die Nierenersatzverfahren' instead of neuter 'das Nierenersatzverfahren'.",
     "tier": "specialist",
-    "study_order": 7907,
+    "study_order": 8821,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1192",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.09
   },
   {
     "type": "noun",
@@ -7386,13 +7557,14 @@
     "notes": "Abbreviated 'HLM' in German operating rooms and cardiac ICUs; operated by a perfusionist ('Kardiotechniker/in').",
     "common_mistake": "Equating the intraoperative 'Herz-Lungen-Maschine' with long-term ICU 'ECMO' (though related, ECMO is a closed miniaturized circuit).",
     "tier": "specialist",
-    "study_order": 6635,
+    "study_order": 959,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1193",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.81
   },
   {
     "type": "noun",
@@ -7428,13 +7600,14 @@
     "notes": "Feminine 'die ECMO' (from 'die Oxygenierung'). Requires intensive anticoagulation monitoring (e.g., aPTT / Anti-Xa) and strict cannula fixation.",
     "common_mistake": "Confusing VV-ECMO (respiratory support only) with VA-ECMO (cardiopulmonary support).",
     "tier": "specialist",
-    "study_order": 7910,
+    "study_order": 7484,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1194",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.58
   },
   {
     "type": "noun",
@@ -7470,13 +7643,14 @@
     "notes": "Often called 'ICP-Sonde' or 'Parenchymsonde'. Allows calculation of cerebral perfusion pressure (CPP = MAP − ICP).",
     "common_mistake": "Forgetting to keep the head of bed elevated 30° and the neck in neutral midline alignment when ICP rises.",
     "tier": "specialist",
-    "study_order": 7912,
+    "study_order": 8889,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1195",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.06
   },
   {
     "type": "noun",
@@ -7512,13 +7686,14 @@
     "notes": "Critical safety rule: clamp during transport/repositioning, re-level to the external auditory meatus (äußerer Gehörgang / Foramen Monroi), and UNCLAMP afterward!",
     "common_mistake": "Forgetting to reopen the CSF drain after repositioning, which can cause life-threatening ICP elevation.",
     "tier": "specialist",
-    "study_order": 7914,
+    "study_order": 7289,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1196",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.65
   },
   {
     "type": "noun",
@@ -7554,13 +7729,14 @@
     "notes": "Modern guidelines refer to this as 'Targeted Temperature Management (TTM)' — preventing fever (<=37.5°C) or cooling to 33–36°C depending on protocol.",
     "common_mistake": "Rewarming too rapidly after cooling therapy, which can cause rebound intracranial hypertension and electrolyte shifts.",
     "tier": "specialist",
-    "study_order": 6637,
+    "study_order": 2926,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1197",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.93
   },
   {
     "type": "noun",
@@ -7596,14 +7772,15 @@
     "notes": "Hypothermia (<36°C) impairs coagulation, increases surgical site infections, and prolongs drug metabolism.",
     "common_mistake": "Using plural 'Wärmemanagements'; it is used in the singular.",
     "tier": "specialist",
-    "study_order": 6639,
+    "study_order": 8794,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1198",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.1
   },
   {
     "type": "noun",
@@ -7639,13 +7816,14 @@
     "notes": "Standard tools in German ICUs are CAM-ICU and ICDSC, mandated by the German S3-Leitlinie Analgesie, Sedierung und Delirmanagement (DAS-Leitlinie).",
     "common_mistake": "Only screening agitated patients and overlooking hypoactive delirium (quiet, withdrawn patients).",
     "tier": "specialist",
-    "study_order": 6642,
+    "study_order": 9161,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1199",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.66
   },
   {
     "type": "noun",
@@ -7681,13 +7859,14 @@
     "notes": "German DAS guidelines favor an awake, cooperative, pain-free ICU patient (target RASS 0 to -1) whenever clinically safe.",
     "common_mistake": "Confusing analgesia (pain control) with sedation; always treat pain first before deepening sedation.",
     "tier": "specialist",
-    "study_order": 6644,
+    "study_order": 7612,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1200",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.53
   },
   {
     "type": "noun",
@@ -7723,13 +7902,14 @@
     "notes": "Ranges from +4 (streitlustig/combative) through 0 (aufmerksam und ruhig/alert & calm) down to -5 (nicht erweckbar/unarousable).",
     "common_mistake": "Mixing up positive scores (+1 to +4 = agitation) and negative scores (-1 to -5 = sedation).",
     "tier": "specialist",
-    "study_order": 6646,
+    "study_order": 4546,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1201",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -7765,13 +7945,14 @@
     "notes": "Widely adopted across German ICUs (recommended by DIVI). Entries are written in warm, everyday language—not medical jargon—and belong to the patient.",
     "common_mistake": "Writing clinical abbreviations or confidential medical details into the ICU diary instead of empathetic, accessible notes.",
     "tier": "specialist",
-    "study_order": 6649,
+    "study_order": 2424,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1202",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.11
   },
   {
     "type": "noun",
@@ -7807,12 +7988,13 @@
     "notes": "Strictly regulated under German law (§ 1831 BGB / Landespsychisch-Kranken-Gesetze, e.g., Hessisches PsychKHG). Always last resort after de-escalation.",
     "common_mistake": "Applying wrist restraints or raised full-length bed rails without an explicit physician order and continuous monitoring.",
     "tier": "specialist",
-    "study_order": 7917,
+    "study_order": 5184,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1203",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.28
   },
   {
     "type": "noun",
@@ -7848,14 +8030,15 @@
     "notes": "Abbreviated 'MOV' in German medical documentation (English: MOF or MODS). Monitored daily using the SOFA score.",
     "common_mistake": "Using feminine article 'die' instead of neuter 'das Multiorganversagen'.",
     "tier": "specialist",
-    "study_order": 7919,
+    "study_order": 7066,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1204",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.74
   },
   {
     "type": "noun",
@@ -7891,14 +8074,15 @@
     "notes": "Often paired as 'Herz-Kreislauf-Versagen'. Distinguish from benign vasovagal syncope ('Kreislaufkollaps').",
     "common_mistake": "Downplaying 'Kreislaufversagen' as a simple fainting spell ('Ohnmacht').",
     "tier": "specialist",
-    "study_order": 6651,
+    "study_order": 6504,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1205",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.92
   },
   {
     "type": "noun",
@@ -7934,13 +8118,14 @@
     "notes": "In Germany, ICU bed capacity is tracked centrally via the DIVI-Intensivregister. Always know where the mechanical CPR release lever is on your unit's beds.",
     "common_mistake": "Forgetting to zero (tarieren) the bed scale with fresh linens before admitting the patient.",
     "tier": "specialist",
-    "study_order": 6653,
+    "study_order": 1913,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1206",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.32
   },
   {
     "type": "noun",
@@ -7976,12 +8161,13 @@
     "notes": "Under German medical device law (MPBetreibV), active medical devices like kinetic specialty beds require documented user instruction ('Geräteeinweisung').",
     "common_mistake": "Operating a rented specialty bed without checking its emergency deflation/CPR function first.",
     "tier": "specialist",
-    "study_order": 6656,
+    "study_order": 3541,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1207",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.75
   },
   {
     "type": "noun",
@@ -8017,13 +8203,14 @@
     "notes": "Remember to avoid multiple thick layers of sheets/incontinence pads between the patient and the mattress, as they negate the pressure-relieving effect.",
     "common_mistake": "Assuming an anti-decubitus mattress replaces manual repositioning and heel offloading.",
     "tier": "specialist",
-    "study_order": 6658,
+    "study_order": 9353,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1208",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -8059,13 +8246,14 @@
     "notes": "Never turn off critical alarms permanently; use temporary silence ('Alarmpause') only while actively standing at the bedside.",
     "common_mistake": "Leaving default alarm settings unchanged for a patient with chronic hypercapnia (COPD) or bradycardia.",
     "tier": "specialist",
-    "study_order": 6660,
+    "study_order": 2462,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1209",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.1
   },
   {
     "type": "noun",
@@ -8101,13 +8289,14 @@
     "notes": "Always assess the waveform shape—not just the digital number—to distinguish true clinical deterioration from artifacts.",
     "common_mistake": "Trusting the numeric value on the monitor when the underlying waveform is flat or noisy.",
     "tier": "specialist",
-    "study_order": 6663,
+    "study_order": 2518,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1210",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.08
   },
   {
     "type": "noun",
@@ -8143,13 +8332,14 @@
     "notes": "Also called 'Übergabeprotokoll' or 'Schichtzettel'. Note: discard personal paper handover notes in the confidential shredder (Datenschutztonne) after your shift!",
     "common_mistake": "Taking paper handover sheets containing patient names home—a serious German data protection (DSGVO) violation.",
     "tier": "common",
-    "study_order": 1911,
+    "study_order": 3039,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1211",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.89
   },
   {
     "type": "noun",
@@ -8185,13 +8375,14 @@
     "notes": "Many German ICUs now promote 'angehörigenfreundliche Intensivstation' (family-friendly ICU) with flexible visiting hours, usually 2 visitors at a time.",
     "common_mistake": "Using 'Besuchsregel' less idiomatically when referring to the hospital's official policy ('Besuchsregelung').",
     "tier": "common",
-    "study_order": 1913,
+    "study_order": 1758,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1212",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.39
   },
   {
     "type": "verb",
@@ -8231,13 +8422,14 @@
     "notes": "Inseparable prefix 'ent-' (no 'ge-' in Partizip II: 'entwöhnt'). Pairs with 'von + Dativ'.",
     "common_mistake": "Confusing 'entwöhnen' (to wean off) with 'gewöhnen' (to get used to).",
     "tier": "specialist",
-    "study_order": 5981,
+    "study_order": 4288,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1213",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.54
   },
   {
     "type": "verb",
@@ -8278,13 +8470,14 @@
     "notes": "Used across three everyday ICU tasks: inflating ETT/trach cuffs, inflating Foley catheter balloons, and instilling lock solution into dialysis catheters.",
     "common_mistake": "Confusing 'blocken' (intentionally inflating/locking) with 'blockieren' (an unintended blockage/obstruction).",
     "tier": "specialist",
-    "study_order": 5984,
+    "study_order": 1293,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1214",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.62
   },
   {
     "type": "verb",
@@ -8324,13 +8517,14 @@
     "notes": "Inseparable verb (Partizip II: 'entblockt', NOT 'geentblockt'). Always suction subglottically/oropharyngeally before deflating an airway cuff.",
     "common_mistake": "Saying 'aufblocken' or 'abblocken' instead of the standard German medical verb 'entblocken'.",
     "tier": "specialist",
-    "study_order": 5986,
+    "study_order": 7364,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1215",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.62
   },
   {
     "type": "verb",
@@ -8371,13 +8565,14 @@
     "notes": "Widely used anglicism in German ICUs alongside the standard German verb 'spülen' / 'durchspülen' (prefer 'spülen' in formal written documentation).",
     "common_mistake": "Flushing a line against high resistance—if blocked, never force it, as you could dislodge a thrombus or rupture the catheter.",
     "tier": "specialist",
-    "study_order": 5988,
+    "study_order": 9304,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1216",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "verb",
@@ -8418,13 +8613,14 @@
     "notes": "Verbs ending in '-ieren' never take 'ge-' in Partizip II ('justiert'). More precise than everyday 'einstellen'.",
     "common_mistake": "Adding 'ge-' to make 'gejustiert' (incorrect; always 'justiert').",
     "tier": "specialist",
-    "study_order": 7431,
+    "study_order": 3060,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1217",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.89
   },
   {
     "type": "verb",
@@ -8464,13 +8660,14 @@
     "notes": "In German ICUs, vasoactive drugs are often calculated in µg/kg/min or mg/h; always verify whether the pump is set to ml/h or weight-based units.",
     "common_mistake": "Confusing ml/h with mg/h when programming a syringe pump.",
     "tier": "specialist",
-    "study_order": 5991,
+    "study_order": 2342,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1218",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.14
   },
   {
     "type": "verb",
@@ -8511,13 +8708,14 @@
     "notes": "Separable verb ('nach|regeln'). Very idiomatic in German ICU shift reports when adjusting parameters within ordered target ranges.",
     "common_mistake": "Forgetting to separate 'nach' in main clauses ('Ich regle die Rate nach').",
     "tier": "specialist",
-    "study_order": 5993,
+    "study_order": 8005,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1219",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.39
   },
   {
     "type": "verb",
@@ -8557,13 +8755,14 @@
     "notes": "Often also used as an adjective in Partizip II: 'hochdosiertes Noradrenalin' (high-dose norepinephrine).",
     "common_mistake": "Confusing 'hochdosieren' (to increase dosage) with 'überdosieren' (to overdose).",
     "tier": "specialist",
-    "study_order": 5995,
+    "study_order": 6083,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1220",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.03
   },
   {
     "type": "verb",
@@ -8603,13 +8802,14 @@
     "notes": "Standard clinical verb for stepping down vasopressors, sedation, FiO2, or ventilator support. Partizip II has no 'ge-': 'reduziert'.",
     "common_mistake": "Reducing catecholamines too rapidly in large steps, causing rebound hypotension.",
     "tier": "common",
-    "study_order": 1607,
+    "study_order": 129,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1221",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.67
   },
   {
     "type": "adj",
@@ -8644,13 +8844,14 @@
     "notes": "The suffix '-pflichtig' in German medicine means 'clinically requiring' (not legally obligated). Very common in ICU handovers and discharge summaries.",
     "common_mistake": "Translating '-pflichtig' literally as 'mandatory/compulsory' instead of 'medically requiring'.",
     "tier": "specialist",
-    "study_order": 7179,
+    "study_order": 8386,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1222",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.24
   },
   {
     "type": "adj",
@@ -8685,13 +8886,14 @@
     "notes": "Standard term in every German ICU shift handover and transfer letter ('Verlegungsbericht'). Opposite: 'katecholaminfrei'.",
     "common_mistake": "Forgetting to specify which catecholamine and at what dosage/concentration during handover.",
     "tier": "specialist",
-    "study_order": 7180,
+    "study_order": 9392,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1223",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -8726,13 +8928,14 @@
     "notes": "Distinguish between 'chronisch dialysepflichtig' (pre-existing CKD stage 5D) and 'akut dialysepflichtig' (acute ICU AKI).",
     "common_mistake": "Measuring blood pressure or placing IVs on the shunt arm of a chronically dialysis-dependent patient.",
     "tier": "specialist",
-    "study_order": 7181,
+    "study_order": 8842,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1224",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.08
   },
   {
     "type": "adj",
@@ -8767,13 +8970,14 @@
     "notes": "Also used as 'überwachungspflichtig' when Intermediate Care (IMC) suffices rather than full ICU.",
     "common_mistake": "Confusing 'intensivpflichtig' (needs ICU) with 'isolationspflichtig' (needs isolation precautions).",
     "tier": "specialist",
-    "study_order": 7182,
+    "study_order": 8391,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1225",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.24
   },
   {
     "type": "adj",
@@ -8808,13 +9012,14 @@
     "notes": "Deep sedation (RASS -4 / -5) is reserved for specific indications like severe ARDS with prone positioning, refractory ICP elevation, or neuromuscular blockade.",
     "common_mistake": "Assuming deeply sedated patients cannot feel pain or hear conversations at the bedside.",
     "tier": "specialist",
-    "study_order": 7183,
+    "study_order": 5544,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1226",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.19
   },
   {
     "type": "adj",
@@ -8849,13 +9054,14 @@
     "notes": "Often paired in documentation as 'wach, ansprechbar, spontan atmend' (awake, responsive, breathing spontaneously).",
     "common_mistake": "Forgetting adjective ending when used attributively: 'ein spontan atmender Patient'.",
     "tier": "specialist",
-    "study_order": 7184,
+    "study_order": 4918,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1227",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.37
   },
   {
     "type": "adj",
@@ -8890,13 +9096,14 @@
     "notes": "In clinical German, 'durchgängig' is also used for IV catheters/lines ('der ZVK ist durchgängig' = the central line is patent).",
     "common_mistake": "Confusing 'luftdurchgängig' (patent airway/tube) with 'luftdurchlässig' (breathable fabric/dressing).",
     "tier": "specialist",
-    "study_order": 7185,
+    "study_order": 4043,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1228",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.62
   },
   {
     "type": "phrase",
@@ -8935,13 +9142,14 @@
     "notes": "Performed at least once per shift (every 8 hours) and after any major patient repositioning or suspicion of an air leak.",
     "common_mistake": "Checking cuff tightness only by squeezing the pilot balloon with fingers instead of using a calibrated manometer.",
     "tier": "specialist",
-    "study_order": 5781,
+    "study_order": 9658,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1229",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.86
   },
   {
     "type": "phrase",
@@ -8980,13 +9188,14 @@
     "notes": "In informal ICU slang, colleagues also say 'die Arterie nullen', while 'den Nullpunkt abgleichen' is standard professional German.",
     "common_mistake": "Adjusting vasopressor doses based on a falsely low arterial BP caused by a misplaced transducer.",
     "tier": "specialist",
-    "study_order": 5783,
+    "study_order": 6183,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1230",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.55
   },
   {
     "type": "phrase",
@@ -9025,13 +9234,14 @@
     "notes": "Always use a clear leader at the head of the bed who guards the ETT/tracheostomy tube and gives the countdown ('Auf drei...').",
     "common_mistake": "Attempting a prone turn without enough staff or without pre-oxygenating and securing all central/arterial lines.",
     "tier": "specialist",
-    "study_order": 5785,
+    "study_order": 6980,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1231",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.25
   },
   {
     "type": "phrase",
@@ -9070,13 +9280,14 @@
     "notes": "Keep analgesia (pain relief) adequate while lightening sedatives like Propofol or Midazolam to prevent delirium and stress.",
     "common_mistake": "Stopping both analgesia and sedation abruptly at once, causing acute severe pain and agitation.",
     "tier": "specialist",
-    "study_order": 5788,
+    "study_order": 6285,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1232",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.52
   },
   {
     "type": "phrase",
@@ -9115,13 +9326,14 @@
     "notes": "Almost always abbreviated 'eine BGA abnehmen' in spoken German ICU workflow. Always expel air bubbles from the heparinized BGA syringe immediately and analyze promptly.",
     "common_mistake": "Forgetting to discard the flush dead-space volume first when drawing from an arterial line, diluting the sample.",
     "tier": "specialist",
-    "study_order": 5790,
+    "study_order": 8230,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1233",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.71
   },
   {
     "type": "phrase",
@@ -9160,13 +9372,14 @@
     "notes": "In German ICUs, 'überlappender Perfusorwechsel' (running the new pump in parallel until MAP stabilizes, then stopping the old one) is best practice for high-dose catecholamines.",
     "common_mistake": "Waiting until the syringe is completely empty before drawing up the replacement.",
     "tier": "specialist",
-    "study_order": 5792,
+    "study_order": 9380,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1234",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.2
   },
   {
     "type": "phrase",
@@ -9205,13 +9418,14 @@
     "notes": "Key parameters documented: Modus, FiO2, PEEP, Pinsp/Pmax, Atemzugvolumen (Vt), Atemfrequenz (AF), Minutenvolumen (AMV), and etCO2.",
     "common_mistake": "Documenting only the set parameters without recording the actual measured patient values (e.g., measured tidal volume and total respiratory rate).",
     "tier": "specialist",
-    "study_order": 5795,
+    "study_order": 7624,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 ICU & Ventilation Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1235",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -9251,13 +9465,14 @@
     "notes": "Standard term in anaesthesia and intensive care; often abbreviated as ITN (Intubationsnarkose) in OR schedules.",
     "common_mistake": "Writing 'der Intubation' — all nouns ending in -tion are feminine (die).",
     "tier": "common",
-    "study_order": 3926,
+    "study_order": 5074,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1236",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.3
   },
   {
     "type": "noun",
@@ -9297,13 +9512,14 @@
     "notes": "Requires checking protective reflexes (Schutzreflexe) and adequate muscle strength before removing the tube.",
     "common_mistake": "Confusing Extubation with Intubation during quick handover reports.",
     "tier": "common",
-    "study_order": 3928,
+    "study_order": 8659,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1237",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.15
   },
   {
     "type": "noun",
@@ -9343,13 +9559,14 @@
     "notes": "Distinguish from 'Atmung' (natural breathing). 'Beatmung' always implies assisted or artificial ventilation.",
     "common_mistake": "Using 'Atmung' when referring to ventilator support.",
     "tier": "common",
-    "study_order": 3930,
+    "study_order": 2685,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1238",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.01
   },
   {
     "type": "noun",
@@ -9389,13 +9606,14 @@
     "notes": "Use the verb 'aufsetzen' (put on) and 'abnehmen' (take off) for masks.",
     "common_mistake": "Using 'anziehen' instead of 'aufsetzen' for a mask.",
     "tier": "common",
-    "study_order": 1915,
+    "study_order": 5661,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1239",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.15
   },
   {
     "type": "noun",
@@ -9435,13 +9653,14 @@
     "notes": "Literally 'nose glasses' — universally used in German hospitals for low-flow oxygen (typically 1–4 L/min).",
     "common_mistake": "Translating literally as 'Nasenkanüle' in spoken ward German when 'Nasenbrille' is standard.",
     "tier": "common",
-    "study_order": 1918,
+    "study_order": 2097,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1240",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.23
   },
   {
     "type": "noun",
@@ -9481,13 +9700,14 @@
     "notes": "In spoken clinical German, often shortened to 'die Sättigung' (e.g., 'Die Sättigung ist gut').",
     "common_mistake": "Saying 'Sauerstofflevel' instead of 'Sauerstoffsättigung'.",
     "tier": "common",
-    "study_order": 3933,
+    "study_order": 4932,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1241",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.36
   },
   {
     "type": "noun",
@@ -9527,13 +9747,14 @@
     "notes": "Often called 'Pulsoxy' in informal ward speech. Can also be spelled 'Pulsoximeter'.",
     "common_mistake": "Forgetting that dark nail polish or cold peripheries can distort the reading.",
     "tier": "common",
-    "study_order": 3935,
+    "study_order": 8663,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1242",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.15
   },
   {
     "type": "noun",
@@ -9573,13 +9794,14 @@
     "notes": "Abbreviated as 'AF' on German nursing charts and monitors.",
     "common_mistake": "Confusing Atemfrequenz (AF) with Herzfrequenz (HF) when reading monitor abbreviations.",
     "tier": "common",
-    "study_order": 3937,
+    "study_order": 5520,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1243",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.19
   },
   {
     "type": "noun",
@@ -9619,13 +9841,14 @@
     "notes": "Very frequently used in the plural ('die Atemwege'), especially in airway management.",
     "common_mistake": "Using 'die Atemweg' instead of masculine 'der Atemweg'.",
     "tier": "common",
-    "study_order": 1920,
+    "study_order": 7152,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1244",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.7
   },
   {
     "type": "noun",
@@ -9665,13 +9888,14 @@
     "notes": "Refers both to the procedure (suctioning secretions) and the wall-mounted suction device itself.",
     "common_mistake": "Forgetting to check suction pressure before induction — a classic clinical safety check.",
     "tier": "common",
-    "study_order": 3940,
+    "study_order": 5488,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1245",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.2
   },
   {
     "type": "noun",
@@ -9711,13 +9935,14 @@
     "notes": "Abbreviated as 'LaMa' or 'LMA' in German operating rooms. Does not offer complete protection against aspiration.",
     "common_mistake": "Assuming a Larynxmaske protects the airway as securely against aspiration as a cuffed endotracheal tube.",
     "tier": "specialist",
-    "study_order": 7921,
+    "study_order": 8550,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1246",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.19
   },
   {
     "type": "noun",
@@ -9757,13 +9982,14 @@
     "notes": "Plural is 'die Tuben' (also occasionally 'Tubusse', though 'Tuben' is standard in clinics). Inflating the cuff is called 'blocken'.",
     "common_mistake": "Confusing 'der Tubus' (medical tube) with 'die Tube' (tube of ointment/toothpaste).",
     "tier": "common",
-    "study_order": 3942,
+    "study_order": 3042,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1247",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.89
   },
   {
     "type": "noun",
@@ -9803,13 +10029,14 @@
     "notes": "Key concept for rapid sequence induction (RSI / Blitzintubation) and postoperative oral intake.",
     "common_mistake": "Confusing 'Aspiration' (inhaling fluid into lungs) with 'Atmung' (normal breathing).",
     "tier": "specialist",
-    "study_order": 7924,
+    "study_order": 8489,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1248",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.21
   },
   {
     "type": "noun",
@@ -9849,13 +10076,14 @@
     "notes": "Never place on an arm with a dialysis shunt (Dialyseshunt) or after axillary lymph node dissection.",
     "common_mistake": "Saying 'Blutdruckband' instead of 'Blutdruckmanschette'.",
     "tier": "common",
-    "study_order": 1922,
+    "study_order": 8189,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1249",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.31
   },
   {
     "type": "noun",
@@ -9895,12 +10123,13 @@
     "notes": "Standard German 3-lead colour code (Ampelschema): Rot (right shoulder), Gelb (left shoulder), Grün (left lower ribcage).",
     "common_mistake": "Forgetting to remove all adhesive electrodes before transferring a patient out of monitoring.",
     "tier": "common",
-    "study_order": 3944,
+    "study_order": 2452,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1250",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.1
   },
   {
     "type": "noun",
@@ -9940,12 +10169,13 @@
     "notes": "In everyday ward speech, simply called 'der Monitor'.",
     "common_mistake": "Saying 'das Monitor' instead of masculine 'der Monitor'.",
     "tier": "common",
-    "study_order": 3947,
+    "study_order": 8192,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1251",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.31
   },
   {
     "type": "noun",
@@ -9985,13 +10215,14 @@
     "notes": "Checking Alarmgrenzen is a mandatory nursing standard in German ICU and recovery rooms.",
     "common_mistake": "Silencing alarms repeatedly without checking the patient first.",
     "tier": "common",
-    "study_order": 3949,
+    "study_order": 2454,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1252",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.1
   },
   {
     "type": "noun",
@@ -10031,13 +10262,14 @@
     "notes": "Originally a B. Braun trademark, now the universal clinical term in Germany for 'Spritzenpumpe'.",
     "common_mistake": "Confusing a Perfusor (50 ml syringe for potent drugs like vasopressors/sedatives) with an Infusionspumpe/Infusomat (large fluid bags).",
     "tier": "core",
-    "study_order": 1297,
+    "study_order": 8506,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1253",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.2
   },
   {
     "type": "noun",
@@ -10077,13 +10309,14 @@
     "notes": "Often called 'Infusomat' in German clinics (another common brand name used generically).",
     "common_mistake": "Forgetting to open the roller clamp (Rollenklemme) before starting the pump, causing an immediate occlusion alarm.",
     "tier": "core",
-    "study_order": 1298,
+    "study_order": 6029,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1254",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.05
   },
   {
     "type": "noun",
@@ -10123,13 +10356,14 @@
     "notes": "Remember the German rule: the arm without an arrow (or marked 'OFF') points to the closed port.",
     "common_mistake": "Reusing an old cap instead of a fresh sterile Kombistopfen (hygiene violation).",
     "tier": "core",
-    "study_order": 1300,
+    "study_order": 9218,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1255",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -10169,13 +10403,14 @@
     "notes": "Universally abbreviated as 'der ZVK'. Remember adjective declension: 'ein zentraler Venenkatheter', 'mit einem zentralen Venenkatheter'.",
     "common_mistake": "Forgetting to decline 'zentraler' after definite/indefinite articles (e.g., 'der zentrale Venenkatheter').",
     "tier": "specialist",
-    "study_order": 7926,
+    "study_order": 7423,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1256",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.6
   },
   {
     "type": "noun",
@@ -10215,13 +10450,14 @@
     "notes": "Often shortened to 'die Arterie' in ICU/OR slang ('Die Arterie ist gedämpft'). Never inject medications into an arterial line!",
     "common_mistake": "Forgetting to compress the radial artery for at least 5–10 minutes after removing the arterial cannula.",
     "tier": "specialist",
-    "study_order": 7928,
+    "study_order": 5796,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1257",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.11
   },
   {
     "type": "noun",
@@ -10261,13 +10497,14 @@
     "notes": "Standard German gravity infusion sets deliver 20 drops = 1 ml. 'Tropfkammer' is also widely used.",
     "common_mistake": "Filling the drip chamber completely to the top so you can no longer see the drops falling.",
     "tier": "common",
-    "study_order": 3951,
+    "study_order": 4356,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1258",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.52
   },
   {
     "type": "noun",
@@ -10307,13 +10544,14 @@
     "notes": "Also called 'Infusionsgalgen' when mounted directly onto a hospital bed.",
     "common_mistake": "Hanging a gravity infusion too low so blood backs up into the tubing.",
     "tier": "core",
-    "study_order": 691,
+    "study_order": 8327,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1259",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.26
   },
   {
     "type": "noun",
@@ -10353,13 +10591,14 @@
     "notes": "Crucial safety distinction in surgical nursing: never confuse large bottles of Spüllösung with IV infusions.",
     "common_mistake": "Confusing 'Spüllösung' (for wounds/catheters) with 'Infusionslösung' (strictly for IV use).",
     "tier": "common",
-    "study_order": 3954,
+    "study_order": 8536,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1260",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.19
   },
   {
     "type": "noun",
@@ -10399,13 +10638,14 @@
     "notes": "In spoken hospital German, almost everyone says 'NaCl' (pronounced En-Ah-Zeh-Ell) or 'Kochsalz'.",
     "common_mistake": "Using distilled water (Aqua ad iniectabilia) instead of isotonic NaCl 0.9% to flush an IV line.",
     "tier": "core",
-    "study_order": 693,
+    "study_order": 3719,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1261",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.69
   },
   {
     "type": "noun",
@@ -10445,13 +10685,14 @@
     "notes": "The formal medical synonym is 'die Allgemeinanästhesie', while 'Vollnarkose' is used with both patients and colleagues.",
     "common_mistake": "Saying 'unter Vollnarkose' works, but 'in Vollnarkose' is the most idiomatic German phrasing.",
     "tier": "common",
-    "study_order": 1925,
+    "study_order": 3658,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1262",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.71
   },
   {
     "type": "noun",
@@ -10491,13 +10732,14 @@
     "notes": "Umbrella term covering neuraxial blocks (Spinal, PDA) and peripheral nerve blocks (Plexusanästhesie).",
     "common_mistake": "Confusing Regionalanästhesie (larger body region/nerve plexus) with örtliche Betäubung (small local infiltration).",
     "tier": "common",
-    "study_order": 3956,
+    "study_order": 7341,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1263",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.63
   },
   {
     "type": "noun",
@@ -10537,13 +10779,14 @@
     "notes": "Commonly shortened to 'die Spinale' in German ORs. Watch for hypotension and urinary retention post-op.",
     "common_mistake": "Mobilising a patient too early before full motor function has returned (fall risk).",
     "tier": "common",
-    "study_order": 3958,
+    "study_order": 6795,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1264",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.82
   },
   {
     "type": "noun",
@@ -10583,13 +10826,14 @@
     "notes": "Abbreviated 'PDK' (Periduralkatheter) or 'PDA' (Periduralanästhesie). Must check coagulation/anticoagulant timing before removal!",
     "common_mistake": "Removing a PDK without checking the last Heparin/anticoagulant dose (risk of epidural hematoma).",
     "tier": "specialist",
-    "study_order": 7931,
+    "study_order": 9534,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1265",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -10629,12 +10873,13 @@
     "notes": "Patient-friendly everyday equivalent of 'die Lokalanästhesie'.",
     "common_mistake": "Forgetting adjective endings: 'mit örtlicher Betäubung' (dative without article) vs. 'die örtliche Betäubung'.",
     "tier": "common",
-    "study_order": 1927,
+    "study_order": 2355,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1266",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.13
   },
   {
     "type": "noun",
@@ -10674,13 +10919,14 @@
     "notes": "Colloquially explained to patients as 'Schlafspritze' or 'Dämmerschlaf'.",
     "common_mistake": "Assuming a sedated patient needs no oxygen monitoring — respiratory depression is a major risk.",
     "tier": "common",
-    "study_order": 3961,
+    "study_order": 4317,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1267",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.53
   },
   {
     "type": "noun",
@@ -10720,13 +10966,14 @@
     "notes": "Clinically called 'PCA-Pumpe' (Patientenkontrollierte Analgesie). Only the patient themselves may press the button!",
     "common_mistake": "Allowing family members to press the PCA button for a sleeping patient (danger of opioid overdose).",
     "tier": "common",
-    "study_order": 3963,
+    "study_order": 3980,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1268",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.63
   },
   {
     "type": "noun",
@@ -10766,13 +11013,14 @@
     "notes": "Patient-friendly equivalent is 'das Schmerzmittel'. Note the Latin plural: 'die Analgetika'.",
     "common_mistake": "Saying 'Analgetikums' for the plural instead of 'Analgetika'.",
     "tier": "common",
-    "study_order": 3965,
+    "study_order": 4936,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1269",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.36
   },
   {
     "type": "noun",
@@ -10812,13 +11060,14 @@
     "notes": "Used heavily in the Aufwachraum to treat PONV (postoperative nausea and vomiting). Plural: 'Antiemetika'.",
     "common_mistake": "Using 'der Antiemetikum' — nouns ending in -um are neuter (das).",
     "tier": "specialist",
-    "study_order": 7933,
+    "study_order": 7077,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1270",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.73
   },
   {
     "type": "noun",
@@ -10858,12 +11107,13 @@
     "notes": "Note the irregular Latin plural 'die Muskelrelaxanzien'. Residual blockade ('Relaxansüberhang') is a critical recovery room emergency.",
     "common_mistake": "Pluralizing as 'Muskelrelaxanse' instead of 'Muskelrelaxanzien'.",
     "tier": "specialist",
-    "study_order": 7935,
+    "study_order": 6748,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1271",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.84
   }
 ]

@@ -35,7 +35,7 @@
     "notes": "Mild postoperative subfebrile temperatures in the first 24–48 hours are often resorptive (Resorptionsfieber), but still require observation.",
     "common_mistake": "Calling 38.5 °C 'subfebril'—anything >= 38.0 °C is 'febril'.",
     "tier": "common",
-    "study_order": 5505,
+    "study_order": 9271,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "afebril",
@@ -43,7 +43,8 @@
     "id": "md-2022",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -81,7 +82,7 @@
     "notes": "Postoperative tachycardia + hypotension is a classic warning sign of hypovolemic/hemorrhagic shock.",
     "common_mistake": "Confusing 'tachykard' (fast heart rate) with 'tachypnoisch' (fast breathing rate).",
     "tier": "common",
-    "study_order": 5507,
+    "study_order": 9017,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "bradykard",
@@ -89,7 +90,8 @@
     "id": "md-2023",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.01
   },
   {
     "type": "adj",
@@ -127,7 +129,7 @@
     "notes": "Always check pulse before administering beta-blockers or digitalis; report symptomatic bradycardia immediately.",
     "common_mistake": "Forgetting that trained athletes can be physiologically bradycardic at rest without symptoms.",
     "tier": "common",
-    "study_order": 5510,
+    "study_order": 9275,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "tachykard",
@@ -136,7 +138,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -174,7 +177,7 @@
     "notes": "Very common shorthand in nursing handovers and medical charts ('Pat. wach, orientiert, normoton, normokard, afebril').",
     "common_mistake": "Confusing 'normokard' (normal heart rate) with 'normoton' (normal blood pressure).",
     "tier": "common",
-    "study_order": 5512,
+    "study_order": 9279,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "tachykard / bradykard",
@@ -182,7 +185,8 @@
     "id": "md-2025",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -220,7 +224,7 @@
     "notes": "In surgical patients, severe postoperative hypertension increases the risk of secondary bleeding (Nachblutung) and must be reported.",
     "common_mistake": "Confusing 'hyperton' (high blood pressure) with 'hypoton' (low blood pressure).",
     "tier": "common",
-    "study_order": 5514,
+    "study_order": 7798,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "hypoton",
@@ -228,7 +232,8 @@
     "id": "md-2026",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.46
   },
   {
     "type": "adj",
@@ -266,7 +271,7 @@
     "notes": "Check for orthostatic symptoms, bleeding, dehydration, or medication effects (epidural/PDA, antihypertensives).",
     "common_mistake": "Mixing up 'hypo-' (below/low) and 'hyper-' (above/high) under stress.",
     "tier": "common",
-    "study_order": 5517,
+    "study_order": 7654,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "hyperton",
@@ -274,7 +279,8 @@
     "id": "md-2027",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.51
   },
   {
     "type": "adj",
@@ -312,7 +318,7 @@
     "notes": "Standard documentation term in German hospitals for normal blood pressure.",
     "common_mistake": "Writing 'normalton' instead of 'normoton'.",
     "tier": "common",
-    "study_order": 5519,
+    "study_order": 9098,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "hyperton / hypoton",
@@ -320,7 +326,8 @@
     "id": "md-2028",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.85
   },
   {
     "type": "adj",
@@ -358,7 +365,7 @@
     "notes": "Pronounced [dʏsˈpnoːɪʃ]. Related noun: 'die Dyspnoe' (shortness of breath). Think of pulmonary embolism (Lungenembolie) in postoperative surgical patients!",
     "common_mistake": "Misspelling it as 'dyspnöisch'—in German it is spelled 'dyspnoisch' (no umlaut).",
     "tier": "common",
-    "study_order": 5521,
+    "study_order": 9282,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "eupnoisch",
@@ -366,7 +373,8 @@
     "id": "md-2029",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -404,7 +412,7 @@
     "notes": "Very common on visceral surgery wards (gallstones, pancreatic head tumor, biliary obstruction). Related noun: 'der Ikterus' (Gelbsucht).",
     "common_mistake": "Checking only skin color in dim light—always inspect the sclerae (eyes) in daylight for early icterus.",
     "tier": "common",
-    "study_order": 5524,
+    "study_order": 7492,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "anikterisch",
@@ -412,7 +420,8 @@
     "id": "md-2030",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.57
   },
   {
     "type": "adj",
@@ -450,14 +459,15 @@
     "notes": "Related noun: 'die Anämie' (Blutarmut). Check Hb/Hkt lab values and monitor for orthostatic hypotension during mobilization.",
     "common_mistake": "Pronouncing 'ä' like English 'a'—pronounce it [aˈnɛːmɪʃ].",
     "tier": "common",
-    "study_order": 5526,
+    "study_order": 6284,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "anämisch",
     "id": "md-2031",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.98
   },
   {
     "type": "adj",
@@ -495,7 +505,7 @@
     "notes": "Common in visceral/oncologic surgery admissions. Cachectic patients have elevated risk of wound healing disorders (Wundheilungsstörung) and decubitus.",
     "common_mistake": "Using 'kachektisch' for someone who is simply slim ('schlank')—it specifically denotes pathological wasting.",
     "tier": "specialist",
-    "study_order": 8502,
+    "study_order": 6413,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "adipös",
@@ -503,7 +513,8 @@
     "id": "md-2032",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.94
   },
   {
     "type": "adj",
@@ -541,7 +552,7 @@
     "notes": "Neutral, professional medical term (never say 'fett' in charts or patient discussions). Related noun: 'die Adipositas'.",
     "common_mistake": "Using 'dick' or 'fett' in clinical documentation instead of the objective term 'adipös'.",
     "tier": "common",
-    "study_order": 5528,
+    "study_order": 3680,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "adipöser",
@@ -550,7 +561,8 @@
     "cloze": "adipösen",
     "id": "md-2033",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.71
   },
   {
     "type": "adj",
@@ -588,7 +600,7 @@
     "notes": "Very frequent in German hospitals (noun: 'die Exsikkose'). Synonym: 'dehydriert'. Classic signs: trockene Zunge, stehende Hautfalten, konzentrierter Urin.",
     "common_mistake": "Spelling it with one 'k' ('exikiert')—always spell 'exsikkiert' (xs + kk).",
     "tier": "common",
-    "study_order": 5531,
+    "study_order": 9286,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "überwässert",
@@ -596,7 +608,8 @@
     "id": "md-2034",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -634,13 +647,14 @@
     "notes": "Related noun: 'das Ödem' (Wassereinlagerung). Check whether the edema is 'eindrückbar' (pitting) and note if it is unilateral (DVT risk!).",
     "common_mistake": "Ignoring unilateral leg edema—one-sided swelling requires ruling out deep vein thrombosis (TVT).",
     "tier": "common",
-    "study_order": 5533,
+    "study_order": 9289,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ödematös",
     "id": "md-2035",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -678,7 +692,7 @@
     "notes": "A 'prall gespannte' limb with severe pain after trauma/surgery is a critical red flag for compartment syndrome (Kompartmentsyndrom) or major hematoma!",
     "common_mistake": "Confusing 'prall' (tense/tightly filled) with 'teigig' (doughy/pitting).",
     "tier": "common",
-    "study_order": 4537,
+    "study_order": 1033,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "praller",
@@ -688,7 +702,8 @@
     "id": "md-2036",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "adj",
@@ -726,7 +741,7 @@
     "notes": "Classic German palpation adjective (from 'der Teig' = dough). Used to describe soft, fluid-filled tissue as opposed to 'derb' (firm/indurated).",
     "common_mistake": "Confusing 'teigig' (doughy) with 'täglich' (daily).",
     "tier": "specialist",
-    "study_order": 8503,
+    "study_order": 7085,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "derb",
@@ -734,7 +749,8 @@
     "id": "md-2037",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.73
   },
   {
     "type": "adj",
@@ -772,7 +788,7 @@
     "notes": "In palpation findings: 'weich' (soft) < 'prall-elastisch' (tense-elastic) < 'derb' (firm/indurated) < 'steinhart' (rock-hard).",
     "common_mistake": "Using everyday 'derb' (crude/coarse) meaning instead of its exact medical palpation meaning 'firm/indurated'.",
     "tier": "specialist",
-    "study_order": 8504,
+    "study_order": 1180,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "derber",
@@ -781,7 +797,8 @@
     "cloze": "derben",
     "id": "md-2038",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "adj",
@@ -819,7 +836,7 @@
     "notes": "Important palpation criterion in surgery: 'gut verschieblich' often suggests a benign lesion (like a lipoma), whereas 'nicht verschieblich / verbacken' raises suspicion of infiltration.",
     "common_mistake": "Confusing 'verschieblich' (anatomically movable on palpation) with 'verschiebbar' (postponable, e.g., an appointment).",
     "tier": "specialist",
-    "study_order": 8505,
+    "study_order": 8416,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "verbacken / unverschieblich",
@@ -827,7 +844,8 @@
     "id": "md-2039",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.23
   },
   {
     "type": "adj",
@@ -865,7 +883,7 @@
     "notes": "Major visceral surgery red flag ('akutes Abdomen' / Peritonitis). Often paired with 'weich' as the normal opposite ('Abdomen weich, keine Abwehrspannung').",
     "common_mistake": "Confusing involuntary peritoneal guarding ('Abwehrspannung') with voluntary tensing from cold hands or anxiety.",
     "tier": "common",
-    "study_order": 5535,
+    "study_order": 2550,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "weich",
@@ -873,7 +891,8 @@
     "id": "md-2040",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.07
   },
   {
     "type": "adj",
@@ -911,14 +930,15 @@
     "notes": "Formal synonym: 'sanguinolent' or 'hämorrhagisch'. Distinguish 'frisch blutig' (active bleeding) from 'altblutig' (dark/old blood).",
     "common_mistake": "Failing to distinguish 'frisch blutig' from 'altblutig' when reporting drain output to a surgeon.",
     "tier": "common",
-    "study_order": 2231,
+    "study_order": 547,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "blutiges",
     "id": "md-2041",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.11
   },
   {
     "type": "adj",
@@ -956,7 +976,7 @@
     "notes": "High-register medical equivalent of 'übelriechend' (also spelled 'fötid' predicatively). Often seen in wound care and surgical reports.",
     "common_mistake": "Confusing 'fötide' (foul-smelling) with 'fetal' (relating to a fetus).",
     "tier": "specialist",
-    "study_order": 8506,
+    "study_order": 9692,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "geruchlos",
@@ -964,7 +984,8 @@
     "id": "md-2042",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -1002,14 +1023,15 @@
     "notes": "Classic pain description for inguinal hernias, postoperative suture tension, muscle strains, and gynecological pain.",
     "common_mistake": "Forgetting to ask patients to specify the pain quality—offering examples ('stechend, dumpf, ziehend, pochend?') helps them describe it.",
     "tier": "common",
-    "study_order": 4539,
+    "study_order": 2597,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ziehendes",
     "id": "md-2043",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.05
   },
   {
     "type": "adj",
@@ -1047,14 +1069,15 @@
     "notes": "Very close synonym to 'pulsierend', but 'pochend' is even more natural in everyday German patient descriptions.",
     "common_mistake": "Confusing 'pochend' (throbbing) with 'kochend' (boiling).",
     "tier": "common",
-    "study_order": 4540,
+    "study_order": 4359,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "pochende",
     "id": "md-2044",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.52
   },
   {
     "type": "adj",
@@ -1092,7 +1115,7 @@
     "notes": "Classic visceral surgery pain pattern: caused by smooth muscle contraction against an obstruction (gallstones, kidney stones, mechanical ileus).",
     "common_mistake": "Using 'kolikartig' for constant unchanging pain—colicky pain specifically comes in waves (wellenförmig an- und abschwellend).",
     "tier": "common",
-    "study_order": 5538,
+    "study_order": 8748,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "anhaltend / konstant",
@@ -1100,7 +1123,8 @@
     "id": "md-2045",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.11
   },
   {
     "type": "adj",
@@ -1138,14 +1162,15 @@
     "notes": "Broader and more patient-friendly than 'kolikartig'; used for GI cramps, menstrual pain, or muscle spasms.",
     "common_mistake": "Confusing 'krampfartig' (cramp-like pain) with 'epileptisch' (epileptic seizure).",
     "tier": "common",
-    "study_order": 4542,
+    "study_order": 5595,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "krampfartigen",
     "id": "md-2046",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.17
   },
   {
     "type": "adj",
@@ -1183,7 +1208,7 @@
     "notes": "Very useful in orthopedics, trauma surgery, and cardiology (e.g., stable angina pectoris or pAVK claudication). Opposite: 'ruheabhängig' / 'in Ruhe'.",
     "common_mistake": "Forgetting to ask whether pain occurs only during movement ('belastungsabhängig') or also at rest ('Ruheschmerz').",
     "tier": "common",
-    "study_order": 4544,
+    "study_order": 2056,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "ruheabhängig",
@@ -1191,7 +1216,8 @@
     "id": "md-2047",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.25
   },
   {
     "type": "adj",
@@ -1229,7 +1255,7 @@
     "notes": "In vascular surgery, rest pain ('Ruheschmerz') marks Fontaine Stage III of peripheral arterial disease (pAVK), indicating critical limb ischemia.",
     "common_mistake": "Confusing 'ruheabhängig' (pain occurring at rest) with 'belastungsabhängig' (pain occurring during exertion).",
     "tier": "specialist",
-    "study_order": 8507,
+    "study_order": 1501,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "belastungsabhängig",
@@ -1237,7 +1263,8 @@
     "id": "md-2048",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "adj",
@@ -1275,7 +1302,7 @@
     "notes": "Partizip I of 'ausstrahlen'. Always ask during pain assessment: 'Strahlen die Schmerzen irgendwohin aus?'",
     "common_mistake": "Using 'ausstrahlend' without specifying the direction ('in + Akkusativ', e.g., 'in den Rücken / in die Leiste ausstrahlend').",
     "tier": "common",
-    "study_order": 4545,
+    "study_order": 4827,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "lokal begrenzt",
@@ -1283,7 +1310,8 @@
     "id": "md-2049",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.4
   },
   {
     "type": "adj",
@@ -1321,7 +1349,7 @@
     "notes": "Standard clinical trend word in German charts and radiology reports. Opposite: 'regredient' (improving/receding).",
     "common_mistake": "Thinking 'progredient' means 'making good progress'—in medicine, 'progredient' means the disease or symptom is getting WORSE!",
     "tier": "common",
-    "study_order": 5540,
+    "study_order": 6139,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "regredient",
@@ -1329,7 +1357,8 @@
     "id": "md-2050",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.01
   },
   {
     "type": "adj",
@@ -1367,7 +1396,7 @@
     "notes": "Positive trend word in German hospital documentation, radiology reports, and discharge letters! Opposite: 'progredient'.",
     "common_mistake": "Confusing 'regredient' (improving/shrinking symptom) with 'progredient' (worsening/growing symptom).",
     "tier": "common",
-    "study_order": 5542,
+    "study_order": 9292,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "progredient",
@@ -1375,7 +1404,8 @@
     "id": "md-2051",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -1415,14 +1445,15 @@
     "notes": "Nominalized adjective (declines like an adjective: 'das Frühgeborene', 'ein Frühgeborenes', 'bei Frühgeborenen'). Colloquially often called 'Frühchen' (das).",
     "common_mistake": "Writing 'das Frühgeborenes' with the definite article; after 'das' it must be 'das Frühgeborene' (weak declension).",
     "tier": "specialist",
-    "study_order": 6969,
+    "study_order": 8393,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Frühgeborene",
     "id": "md-2052",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.23
   },
   {
     "type": "noun",
@@ -1462,7 +1493,7 @@
     "notes": "Uncountable noun in German (no plural). On neonatal wards in Germany, strict hygiene rules apply for labeling expressed milk with child's name, date, and time.",
     "common_mistake": "Adding an '-s' or plural ending; 'Milch' has no plural in medical usage.",
     "tier": "common",
-    "study_order": 2050,
+    "study_order": 2406,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Muttermilch",
@@ -1470,7 +1501,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.11
   },
   {
     "type": "noun",
@@ -1510,14 +1542,15 @@
     "notes": "In surgical/OB documentation, 'Sectio' or 'Sectionarbe' is also frequently used alongside 'Kaiserschnittnarbe'.",
     "common_mistake": "Using 'der Narbe' instead of feminine 'die Narbe' ('die Kaiserschnittnarbe').",
     "tier": "specialist",
-    "study_order": 6970,
+    "study_order": 9027,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kaiserschnittnarbe",
     "id": "md-2054",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.01
   },
   {
     "type": "noun",
@@ -1557,14 +1590,15 @@
     "notes": "Medical term: 'die Episiotomie'. Compare with 'der Dammriss' (perineal tear, spontaneous).",
     "common_mistake": "Confusing 'Dammschnitt' (surgical incision) with 'Dammriss' (spontaneous tear).",
     "tier": "specialist",
-    "study_order": 6971,
+    "study_order": 7476,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Dammschnitt",
     "id": "md-2055",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.58
   },
   {
     "type": "noun",
@@ -1604,14 +1638,15 @@
     "notes": "Anatomically divided into 'knöcherner Geburtskanal' (bony pelvis) and 'weicher Geburtskanal' (cervix, vagina, pelvic floor).",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Geburtskanäle' (not 'Geburtskanale').",
     "tier": "specialist",
-    "study_order": 6972,
+    "study_order": 5737,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Geburtskanal",
     "id": "md-2056",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.13
   },
   {
     "type": "noun",
@@ -1651,14 +1686,15 @@
     "notes": "Standard clinical noun in CTG reports and obstetrical handovers. Almost always used in the singular.",
     "common_mistake": "Saying 'Wehenaktivität' instead of the standard German clinical compound 'Wehentätigkeit'.",
     "tier": "specialist",
-    "study_order": 6973,
+    "study_order": 7814,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wehentätigkeit",
     "id": "md-2057",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.46
   },
   {
     "type": "noun",
@@ -1698,14 +1734,15 @@
     "notes": "Full dilation in Germany is documented as 'Muttermund vollständig eröffnet' (10 cm). Medical term for cervix: 'die Zervix'.",
     "common_mistake": "Using 'die Muttermund' because of 'Mutter'; compound nouns take the gender of the last element ('der Mund' → 'der Muttermund').",
     "tier": "specialist",
-    "study_order": 6974,
+    "study_order": 4713,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Muttermund",
     "id": "md-2058",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.43
   },
   {
     "type": "noun",
@@ -1745,14 +1782,15 @@
     "notes": "Often used interchangeably with the formal term 'die Beckenendlage (BEL)' in German maternity records (Mutterpass).",
     "common_mistake": "Pronouncing 'Steiß' like 'Steis' without the sharp 'ß' or confusing it with 'Schädellage' (cephalic/head-first presentation).",
     "tier": "specialist",
-    "study_order": 6975,
+    "study_order": 7186,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Steißlage",
     "id": "md-2059",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.69
   },
   {
     "type": "noun",
@@ -1792,7 +1830,7 @@
     "notes": "Medical term: 'der Ikterus neonatorum'. Very common (affects ~60% of term newborns) and treated with Fototherapie when above threshold.",
     "common_mistake": "Confusing physiological neonatal jaundice with infectious hepatitis when reassuring parents.",
     "tier": "specialist",
-    "study_order": 6976,
+    "study_order": 7792,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Neugeborenengelbsucht",
@@ -1800,7 +1838,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.47
   },
   {
     "type": "noun",
@@ -1840,14 +1879,15 @@
     "notes": "Also spelled 'Phototherapie' in medical German. Blue light (460–490 nm) converts unconjugated bilirubin into water-soluble isomers.",
     "common_mistake": "Forgetting to check eye protection and increased fluid loss during nursing care under phototherapy.",
     "tier": "specialist",
-    "study_order": 6977,
+    "study_order": 1609,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Fototherapie",
     "id": "md-2061",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -1887,13 +1927,14 @@
     "notes": "Colloquial German synonym: 'der Brutkasten' (often used by parents, while staff prefer 'Inkubator').",
     "common_mistake": "Shifting stress incorrectly in the plural: singular 'InkuBA-tor', plural 'Inku-ba-TO-ren'.",
     "tier": "specialist",
-    "study_order": 6978,
+    "study_order": 3924,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Inkubator",
     "id": "md-2062",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.65
   },
   {
     "type": "noun",
@@ -1933,14 +1974,15 @@
     "notes": "Diminutive of 'Wärmebett'; all German '-chen' nouns are neuter ('das') and have identical singular and plural forms.",
     "common_mistake": "Adding an '-s' for the plural ('Wärmebettchens' is wrong; plural is 'die Wärmebettchen').",
     "tier": "common",
-    "study_order": 2051,
+    "study_order": 6306,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wärmebettchen",
     "id": "md-2063",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.97
   },
   {
     "type": "noun",
@@ -1980,14 +2022,15 @@
     "notes": "German mnemonic for APGAR: Atmung, Puls, Grundtonus, Aussehen, Reflexe (0–2 points each, max 10). Documented in the yellow 'U-Heft'.",
     "common_mistake": "Forgetting the hyphen in German spelling ('Apgar-Score') or using 'die' instead of masculine 'der'.",
     "tier": "specialist",
-    "study_order": 8298,
+    "study_order": 6122,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Apgar-Score",
     "id": "md-2064",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.02
   },
   {
     "type": "noun",
@@ -2027,14 +2070,15 @@
     "notes": "Medical synonym: 'das Seromukotympanon' or 'der Paukenerguss'. Very common indication for outpatient pediatric ENT surgery.",
     "common_mistake": "Confusing 'Mittelohrerguss' (fluid behind the eardrum, often painless) with 'Mittelohrentzündung' (acute painful otitis media).",
     "tier": "specialist",
-    "study_order": 8300,
+    "study_order": 8312,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Mittelohrerguss",
     "id": "md-2065",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.27
   },
   {
     "type": "noun",
@@ -2074,14 +2118,15 @@
     "notes": "Medical terms: 'der Maldescensus testis' or 'der Kryptorchismus'. One of the most common pediatric surgical procedures in Germany.",
     "common_mistake": "Confusing 'Hodenhochstand' (undescended testicle) with 'Hodentorsion' (testicular torsion, a surgical emergency).",
     "tier": "specialist",
-    "study_order": 8301,
+    "study_order": 7857,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hodenhochstand",
     "id": "md-2066",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.44
   },
   {
     "type": "noun",
@@ -2121,14 +2166,15 @@
     "notes": "Colloquial German equivalent: 'die Vorhautverengung'. Very common routine procedure in pediatric surgery and pediatric urology.",
     "common_mistake": "Confusing 'Phimose' with 'Paraphimose' (paraphimosis, an acute urological emergency where retracted foreskin traps the glans).",
     "tier": "specialist",
-    "study_order": 8303,
+    "study_order": 5103,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Phimose",
     "id": "md-2067",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.3
   },
   {
     "type": "noun",
@@ -2168,14 +2214,15 @@
     "notes": "German lay term: 'die Magenpförtnerverengung'. Surgical repair (Weber-Ramstedt operation) is a classic pediatric surgery procedure.",
     "common_mistake": "Treating pyloric stenosis as an immediate emergency surgery before stabilizing dehydration and metabolic alkalosis.",
     "tier": "specialist",
-    "study_order": 8305,
+    "study_order": 8610,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Pylorusstenose",
     "id": "md-2068",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.17
   },
   {
     "type": "noun",
@@ -2215,14 +2262,15 @@
     "notes": "Abbreviated 'LKG-Spalte' in clinical charts. Avoid outdated lay terms like 'Hasenscharte' or 'Wolfsrachen', which are considered stigmatizing.",
     "common_mistake": "Using the outdated, offensive term 'Hasenscharte' when speaking with parents; always use 'Lippen-Kiefer-Gaumen-Spalte' or 'LKG-Spalte'.",
     "tier": "specialist",
-    "study_order": 8306,
+    "study_order": 1858,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Lippen-Kiefer-Gaumen-Spalte",
     "id": "md-2069",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.35
   },
   {
     "type": "noun",
@@ -2262,14 +2310,15 @@
     "notes": "In Germany, universal hip ultrasound screening at U3 (weeks 4–5) is standard of care; high-risk newborns (breech / family history) get screened at U2.",
     "common_mistake": "Mispronouncing the ending '-dysplasie' (stress is on the final syllable: 'Hüft-dys-pla-SIE').",
     "tier": "specialist",
-    "study_order": 8308,
+    "study_order": 6960,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hüftdysplasie",
     "id": "md-2070",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.77
   },
   {
     "type": "noun",
@@ -2309,14 +2358,15 @@
     "notes": "Derived from 'spreizen' (to spread apart) + 'Hose' (pants). Often used by parents as a general term for Pavlik-Bandage or Tübinger Schiene.",
     "common_mistake": "Confusing 'Spreizhose' (orthopedic device) with regular 'Windel' (diaper).",
     "tier": "specialist",
-    "study_order": 6979,
+    "study_order": 9049,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Spreizhose",
     "id": "md-2071",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.99
   },
   {
     "type": "noun",
@@ -2356,14 +2406,15 @@
     "notes": "Often abbreviated 'KIPS' or 'PICU' in German hospitals (while neonatal ICU is 'NICU' or 'Neo-ITS').",
     "common_mistake": "Using 'in' instead of 'auf' ('auf der Kinderintensivstation').",
     "tier": "specialist",
-    "study_order": 6980,
+    "study_order": 7931,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kinderintensivstation",
     "id": "md-2072",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.41
   },
   {
     "type": "noun",
@@ -2403,14 +2454,15 @@
     "notes": "In German hospitals, co-admission of a parent ('Mitaufnahme einer Begleitperson') for children under 6–9 years is normally covered by statutory health insurance (GKV).",
     "common_mistake": "Omitting the hyphens in compound words with three components; 'Eltern-Kind-Zimmer' requires hyphens.",
     "tier": "common",
-    "study_order": 2053,
+    "study_order": 133,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Eltern-Kind-Zimmer",
     "id": "md-2073",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.67
   },
   {
     "type": "noun",
@@ -2450,14 +2502,15 @@
     "notes": "Key clinical red flag in neonatology and pediatrics (signals possible sepsis, hypoglycemia, congenital heart defect, or dehydration).",
     "common_mistake": "Using 'Durstschwäche' instead of the standard German medical term 'Trinkschwäche'.",
     "tier": "specialist",
-    "study_order": 6981,
+    "study_order": 3439,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Trinkschwäche",
     "id": "md-2074",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.78
   },
   {
     "type": "noun",
@@ -2497,14 +2550,15 @@
     "notes": "One of the essential primitive reflexes ('frühkindliche Reflexe') alongside Suchreflex (rooting), Greifreflex (grasping), and Moro-Reflex.",
     "common_mistake": "Confusing 'Saugreflex' (sucking) with 'Schluckreflex' (swallowing reflex).",
     "tier": "specialist",
-    "study_order": 6982,
+    "study_order": 8631,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Saugreflex",
     "id": "md-2075",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.16
   },
   {
     "type": "noun",
@@ -2544,14 +2598,15 @@
     "notes": "Asymmetry of the grasp reflex in a newborn can indicate a brachial plexus injury (Armplexusparese) or clavicle fracture.",
     "common_mistake": "Forgetting that 'Reflex' is always masculine ('der Greifreflex', plural 'die Greifreflexe').",
     "tier": "specialist",
-    "study_order": 6983,
+    "study_order": 5005,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Greifreflex",
     "id": "md-2076",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.34
   },
   {
     "type": "noun",
@@ -2591,13 +2646,14 @@
     "notes": "Vital pediatric nursing assessment: 'im Niveau' (normal/level), 'eingesunken' (dehydration), 'vorgewölbt' (increased intracranial pressure).",
     "common_mistake": "Confusing 'eingesunken' (sunken = dehydration) with 'vorgewölbt' (bulging = raised intracranial pressure).",
     "tier": "specialist",
-    "study_order": 8310,
+    "study_order": 6167,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Fontanelle",
     "id": "md-2077",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.01
   },
   {
     "type": "noun",
@@ -2637,14 +2693,15 @@
     "notes": "Measured around the largest fronto-occipital circumference (frontookzipitaler Kopfumfang, FOKU) using a flexible measuring tape.",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Kopfumfänge'.",
     "tier": "specialist",
-    "study_order": 6984,
+    "study_order": 6507,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kopfumfang",
     "id": "md-2078",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.92
   },
   {
     "type": "noun",
@@ -2684,7 +2741,7 @@
     "notes": "Standard term in pediatric handovers and U-Heft documentation. Values between the 3rd and 97th percentile are generally considered within the normal range.",
     "common_mistake": "Confusing 'Perzentile' (statistical rank relative to peers) with 'Prozent' (simple percentage).",
     "tier": "specialist",
-    "study_order": 8311,
+    "study_order": 6858,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Perzentile",
@@ -2692,7 +2749,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.8
   },
   {
     "type": "noun",
@@ -2732,7 +2790,7 @@
     "notes": "Crucial OR collaboration area for surgical nurses: pediatric airways, heat loss prevention, and shorter clear-fluid fasting times (often 1 hour for clear liquids per current guidelines).",
     "common_mistake": "Forgetting the umlaut 'ä' in 'Anästhesie' ('Kinderanästhesie').",
     "tier": "specialist",
-    "study_order": 8313,
+    "study_order": 5625,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kinderanästhesie",
@@ -2740,7 +2798,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.17
   },
   {
     "type": "noun",
@@ -2780,14 +2839,15 @@
     "notes": "Child-friendly German hospital term (often called 'Schlummer-Saft' or 'Egal-Saft' when talking to kids) for oral premedication such as Midazolam.",
     "common_mistake": "Using 'Saft' without clarifying to parents that it is a prescription premedication and the child must stay in bed afterward.",
     "tier": "specialist",
-    "study_order": 6985,
+    "study_order": 4858,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beruhigungssaft",
     "id": "md-2081",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.39
   },
   {
     "type": "noun",
@@ -2827,14 +2887,15 @@
     "notes": "Standard pediatric ward term in Germany for EMLA® (lidocaine/prilocaine) topical anesthetic patches used to reduce procedural pain and fear.",
     "common_mistake": "Applying the patch only 10 minutes before IV cannulation; it needs 45–60 minutes to numb the skin properly.",
     "tier": "common",
-    "study_order": 2055,
+    "study_order": 3549,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Zauberpflaster",
     "id": "md-2082",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.74
   },
   {
     "type": "noun",
@@ -2874,14 +2935,15 @@
     "notes": "Physiological weight loss of 7–10% in the first 3–5 days is normal; birth weight should typically be regained by day 10–14.",
     "common_mistake": "Forgetting the linking '-s-' in 'Geburtsgewicht' (not 'Geburtgewicht').",
     "tier": "common",
-    "study_order": 2056,
+    "study_order": 5238,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Geburtsgewicht",
     "id": "md-2083",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.26
   },
   {
     "type": "noun",
@@ -2921,14 +2983,15 @@
     "notes": "Can refer to maternal injuries (Dammriss, Labienriss, Zervixriss) or neonatal injuries (Klavikulafraktur, Kephalhämatom).",
     "common_mistake": "Assuming 'Geburtsverletzung' only refers to the baby; on OB wards it most frequently refers to maternal perineal/vaginal tears.",
     "tier": "specialist",
-    "study_order": 6986,
+    "study_order": 1906,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Geburtsverletzungen",
     "id": "md-2084",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.32
   },
   {
     "type": "noun",
@@ -2968,14 +3031,15 @@
     "notes": "Encompasses the placenta, amniotic membranes ('Eihäute'), and remainder of the umbilical cord.",
     "common_mistake": "Confusing 'Nachgeburt' (afterbirth) with 'Nachwehen' (postpartum uterine cramps/afterpains).",
     "tier": "specialist",
-    "study_order": 6987,
+    "study_order": 5460,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Nachgeburt",
     "id": "md-2085",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.21
   },
   {
     "type": "noun",
@@ -3015,14 +3079,15 @@
     "notes": "German lay synonym: 'der Mutterkuchen'. Plural is usually 'die Plazenten' (sometimes 'die Plazentas').",
     "common_mistake": "Forgetting that 'Mutterkuchen' is masculine ('der') while 'Plazenta' is feminine ('die').",
     "tier": "specialist",
-    "study_order": 6988,
+    "study_order": 3167,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Plazenta",
     "id": "md-2086",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.85
   },
   {
     "type": "noun",
@@ -3062,7 +3127,7 @@
     "notes": "Uncountable neuter noun ('das Fruchtwasser'). Always assess color and odor after rupture of membranes.",
     "common_mistake": "Translating 'Fruchtwasser' literally as 'fruit water'; in obstetrics 'Frucht' means fetus ('Leibesfrucht').",
     "tier": "specialist",
-    "study_order": 6989,
+    "study_order": 4716,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Fruchtwasser",
@@ -3070,7 +3135,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.43
   },
   {
     "type": "noun",
@@ -3110,7 +3176,7 @@
     "notes": "Medical synonym: 'der Gestationsdiabetes'. Neonates of diabetic mothers are at high risk for postnatal hypoglycemia and macrosomia.",
     "common_mistake": "Using 'die Diabetes' instead of masculine 'der Diabetes' ('der Schwangerschaftsdiabetes').",
     "tier": "specialist",
-    "study_order": 6990,
+    "study_order": 6451,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Schwangerschaftsdiabetes",
@@ -3118,7 +3184,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.93
   },
   {
     "type": "noun",
@@ -3158,14 +3225,15 @@
     "notes": "Common lay term used by patients; in clinical documentation and handovers, always use 'Präeklampsie', 'Eklampsie', or 'HELLP-Syndrom'.",
     "common_mistake": "Thinking it is literally a poisoning from food or toxins; it is a hypertensive disorder of pregnancy.",
     "tier": "specialist",
-    "study_order": 6991,
+    "study_order": 8996,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Schwangerschaftsvergiftung",
     "id": "md-2089",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.02
   },
   {
     "type": "noun",
@@ -3205,14 +3273,15 @@
     "notes": "Defined by BP ≥ 140/90 mmHg after 20 weeks of gestation plus proteinuria or maternal organ dysfunction (e.g., HELLP syndrome).",
     "common_mistake": "Confusing 'Präeklampsie' (without seizures) with 'Eklampsie' (with tonic-clonic seizures).",
     "tier": "specialist",
-    "study_order": 8315,
+    "study_order": 6407,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Präeklampsie",
     "id": "md-2090",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.94
   },
   {
     "type": "noun",
@@ -3252,14 +3321,15 @@
     "notes": "Commonly performed with oral/vaginal prostaglandins, a Foley balloon catheter, or IV oxytocin ('Wehentropf').",
     "common_mistake": "Forgetting the linking '-s-' in 'Geburtseinleitung' (not 'Geburteinleitung').",
     "tier": "specialist",
-    "study_order": 6992,
+    "study_order": 7576,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Geburtseinleitung",
     "id": "md-2091",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.54
   },
   {
     "type": "noun",
@@ -3299,14 +3369,15 @@
     "notes": "Medical term: 'die Vakuumextraktion (VE)'. Much more frequently used in modern German obstetrics than forceps ('Geburtszange').",
     "common_mistake": "Confusing obstetric 'Saugglocke' with a household drain plunger (which shares the same everyday German word).",
     "tier": "specialist",
-    "study_order": 6993,
+    "study_order": 6844,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Saugglocke",
     "id": "md-2092",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.8
   },
   {
     "type": "noun",
@@ -3346,14 +3417,15 @@
     "notes": "Medical term: 'der Forzeps'. Requires experienced obstetricians and careful postpartum inspection of both mother and infant.",
     "common_mistake": "Confusing 'Geburtszange' (obstetric forceps) with surgical 'Pinzette' (tweezers/tissue forceps).",
     "tier": "specialist",
-    "study_order": 6994,
+    "study_order": 8029,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Geburtszange",
     "id": "md-2093",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.38
   },
   {
     "type": "noun",
@@ -3393,13 +3465,14 @@
     "notes": "Common German holds: 'Wiegehaltung' (cradle), 'Rückenhalt / Footballhaltung' (football hold), 'Seitenlage' (side-lying).",
     "common_mistake": "Forgetting that nouns ending in '-tion' are always feminine ('die Stillposition').",
     "tier": "specialist",
-    "study_order": 6995,
+    "study_order": 1652,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Stillposition",
     "id": "md-2094",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.44
   },
   {
     "type": "noun",
@@ -3439,14 +3512,15 @@
     "notes": "Very frequent postpartum nursing topic in Germany. 'Quarkwickel' (chilled quark cheese wrap) is a widely used German maternity-ward cooling remedy.",
     "common_mistake": "Advising mothers to stop breastfeeding during Milchstau; frequent emptying of the breast is actually essential.",
     "tier": "specialist",
-    "study_order": 6996,
+    "study_order": 8967,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Milchstau",
     "id": "md-2095",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.03
   },
   {
     "type": "noun",
@@ -3486,14 +3560,15 @@
     "notes": "Medical term: 'die Mastitis' (specifically 'Mastitis puerperalis' during breastfeeding). Red flag if an abscess ('Brustabszess') forms requiring surgical drainage.",
     "common_mistake": "Confusing 'Brustentzündung' (mastitis) with 'Lungenentzündung' (pneumonia) because 'Brust' can mean chest or breast.",
     "tier": "specialist",
-    "study_order": 6997,
+    "study_order": 8248,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Brustentzündung",
     "id": "md-2096",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.29
   },
   {
     "type": "noun",
@@ -3533,14 +3608,15 @@
     "notes": "Medical term: 'die Windeldermatitis'. Distinguish irritant rash from fungal 'Windelsoor' (requires antimycotic cream like Nystatin).",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Windelausschläge'.",
     "tier": "common",
-    "study_order": 2058,
+    "study_order": 5584,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Windelausschlag",
     "id": "md-2097",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.17
   },
   {
     "type": "noun",
@@ -3580,7 +3656,7 @@
     "notes": "Modern German neonatal guidelines recommend dry cord care ('trockene Nabelpflege') rather than routine alcohol or powder application.",
     "common_mistake": "Applying baby powder or routine alcohol to a healthy umbilical stump (no longer recommended in Germany).",
     "tier": "specialist",
-    "study_order": 6998,
+    "study_order": 6111,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Nabelpflege",
@@ -3588,7 +3664,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.02
   },
   {
     "type": "noun",
@@ -3628,14 +3705,15 @@
     "notes": "Oral sucrose/glucose + non-nutritive sucking on a Schnuller is standard evidence-based procedural analgesia for neonates during blood draws.",
     "common_mistake": "Using 'Nuckel' in formal nursing documentation ('Schnuller' is the standard neutral term; 'Nuckel' is colloquial).",
     "tier": "common",
-    "study_order": 2060,
+    "study_order": 3124,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Schnuller",
     "id": "md-2099",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.86
   },
   {
     "type": "noun",
@@ -3675,14 +3753,15 @@
     "notes": "In Germany, 'Pre-Nahrung' is the standard newborn formula and can be fed on demand like breast milk; 'Säuglingsanfangsnahrung' is the formal label.",
     "common_mistake": "Reheating leftover formula; in German hospital hygiene, prepared Flaschennahrung must be discarded after feeding.",
     "tier": "specialist",
-    "study_order": 6999,
+    "study_order": 8252,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Flaschennahrung",
     "id": "md-2100",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.29
   },
   {
     "type": "noun",
@@ -3722,7 +3801,7 @@
     "notes": "Uncountable feminine noun ('die Beikost'). Literally 'side food' ('bei-' + 'Kost'), as milk remains an important component during the first year.",
     "common_mistake": "Using 'Beiessen' instead of the standard German nutritional term 'Beikost'.",
     "tier": "specialist",
-    "study_order": 7000,
+    "study_order": 6549,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beikost",
@@ -3730,7 +3809,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.91
   },
   {
     "type": "noun",
@@ -3770,14 +3850,15 @@
     "notes": "Important clinical teaching point for parents: teething may cause mild subfebrile temperature, never high fever or severe diarrhea.",
     "common_mistake": "Attributing high fever (> 38.5 °C) solely to 'Zahnung' and missing an underlying infection.",
     "tier": "specialist",
-    "study_order": 7001,
+    "study_order": 7190,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Zahnung",
     "id": "md-2102",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.69
   },
   {
     "type": "noun",
@@ -3817,14 +3898,15 @@
     "notes": "Crucial pre-anesthesia safety check in pediatric surgery: a loose Milchzahn poses an aspiration risk during laryngoscopy/intubation.",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Milchzähne' (not 'Milchzahne').",
     "tier": "common",
-    "study_order": 2061,
+    "study_order": 4386,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Milchzahn",
     "id": "md-2103",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.51
   },
   {
     "type": "noun",
@@ -3864,14 +3946,15 @@
     "notes": "Almost always used in the plural ('Wachstumsschmerzen'). Clinically an Ausschlussdiagnose (diagnosis of exclusion) — never miss septic arthritis, osteomyelitis, or leukemia.",
     "common_mistake": "Forgetting the linking '-s-' in 'Wachstumsschmerz' (two 's' letters: Wachstum + s + Schmerz).",
     "tier": "specialist",
-    "study_order": 7002,
+    "study_order": 1832,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wachstumsschmerz",
     "id": "md-2104",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "noun",
@@ -3911,14 +3994,15 @@
     "notes": "Also commonly called 'die Wochenstation' or 'die Geburtshilfe' in German hospitals. Always use 'auf der Entbindungsstation'.",
     "common_mistake": "Using 'in der Entbindungsstation' instead of 'auf der Entbindungsstation'.",
     "tier": "common",
-    "study_order": 2063,
+    "study_order": 5836,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Entbindungsstation",
     "id": "md-2105",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.09
   },
   {
     "type": "noun",
@@ -3958,14 +4042,15 @@
     "notes": "In German obstetrics, 'Rückbildung' refers both to physiological uterine involution (checked daily via Fundusstand) and to insurance-covered postnatal pelvic floor classes ('Rückbildungskurs').",
     "common_mistake": "Confusing 'Rückbildung' (normal postpartum regression/recovery) with 'Fehlbildung' (malformation).",
     "tier": "specialist",
-    "study_order": 7003,
+    "study_order": 4224,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Rückbildung",
     "id": "md-2106",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.56
   },
   {
     "type": "noun",
@@ -4005,14 +4090,15 @@
     "notes": "Guaranteed by § 7 MuSchG in Germany during the child's first 12 months (at least twice 30 minutes or once 60 minutes per workday, paid).",
     "common_mistake": "Thinking 'Stillpause' means a silent break ('still' = quiet); it comes from 'stillen' (to breastfeed).",
     "tier": "specialist",
-    "study_order": 7004,
+    "study_order": 1655,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Stillpausen",
     "id": "md-2107",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.44
   },
   {
     "type": "noun",
@@ -4052,14 +4138,15 @@
     "notes": "STIKO switched the 6-in-1 infant vaccine ('Sechsfachimpfung') to the 2+1 schedule (2, 4, and 11 months) for full-term infants.",
     "common_mistake": "Confusing 'Grundimmunisierung' (initial series building immunity) with 'Auffrischungsimpfung' (later booster dose).",
     "tier": "specialist",
-    "study_order": 8316,
+    "study_order": 7176,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Grundimmunisierung",
     "id": "md-2108",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.7
   },
   {
     "type": "noun",
@@ -4099,14 +4186,15 @@
     "notes": "Both 'Auffrischungsimpfung' and 'Auffrischimpfung' are standard in German clinical practice.",
     "common_mistake": "Forgetting the linking '-s-' after '-ung' ('Auffrischungsimpfung', not 'Auffrischungimpfung').",
     "tier": "specialist",
-    "study_order": 7005,
+    "study_order": 7933,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Auffrischungsimpfung",
     "id": "md-2109",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.41
   },
   {
     "type": "verb",
@@ -4150,14 +4238,15 @@
     "notes": "Always takes the preposition 'gegen' + Akkusativ ('gegen Keuchhusten impfen'). In Germany, vaccination administration is primarily a physician's task (delegable under strict rules).",
     "common_mistake": "Using 'für' instead of 'gegen' ('gegen Masern impfen', never 'für Masern impfen').",
     "tier": "common",
-    "study_order": 1638,
+    "study_order": 972,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "impft",
     "id": "md-2110",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.8
   },
   {
     "type": "verb",
@@ -4201,14 +4290,15 @@
     "notes": "Regular intransitive verb ('zahnen, zahnte, hat gezahnt'). Also frequently used as a nominalized infinitive ('beim Zahnen').",
     "common_mistake": "Confusing 'zahnen' (to teethe) with 'Zähne putzen' (to brush teeth).",
     "tier": "specialist",
-    "study_order": 6044,
+    "study_order": 4939,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zahnt",
     "id": "md-2111",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.36
   },
   {
     "type": "adj",
@@ -4247,14 +4337,15 @@
     "notes": "Non-gradable adjective (no comparative/superlative). In pediatric anesthesia/surgery charts, 'ehem. Frühgeborenes' flags increased risk of postoperative apnea.",
     "common_mistake": "Writing 'früh geboren' as two words in medical compound usage; the attributive medical adjective is written as one word ('ein frühgeborener Säugling').",
     "tier": "specialist",
-    "study_order": 7193,
+    "study_order": 4295,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Frühgeborene",
     "id": "md-2112",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.54
   },
   {
     "type": "adj",
@@ -4293,14 +4384,15 @@
     "notes": "Non-gradable clinical adjective. Direct counterpart to 'frühgeboren' (preterm) and 'übertragen' (post-term, ≥ 42+0 weeks).",
     "common_mistake": "Using 'vollgeboren' (non-existent in German) instead of 'reifgeboren' or 'termingerecht geboren'.",
     "tier": "specialist",
-    "study_order": 7194,
+    "study_order": 2902,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "reifgeborenes",
     "id": "md-2113",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.94
   },
   {
     "type": "adj",
@@ -4338,14 +4430,15 @@
     "notes": "Present participle used as an adjective (from 'die Geburt vorbereiten'). Often paired with 'Kurs' (also as noun: 'der Geburtsvorbereitungskurs').",
     "common_mistake": "Forgetting the linking '-s-' in 'geburtsvorbereitend' (not 'geburtvorbereitend').",
     "tier": "specialist",
-    "study_order": 7195,
+    "study_order": 9034,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Pediatrics & OB Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "geburtsvorbereitende",
     "id": "md-2114",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.01
   },
   {
     "type": "verb",
@@ -4383,7 +4476,7 @@
     "notes": "Very frequent in SBAR handovers and doctor calls when asking whether a symptom needs further diagnostics.",
     "common_mistake": "Do not confuse with 'aufklären' (to inform/consent a patient).",
     "tier": "core",
-    "study_order": 1210,
+    "study_order": 1845,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "klärte ab",
@@ -4396,7 +4489,8 @@
     "id": "md-2115",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.35
   },
   {
     "type": "verb",
@@ -4434,7 +4528,7 @@
     "notes": "Core verb for the 'Assessment' (A) step in SBAR handovers.",
     "common_mistake": "Often requires 'als + Adj.' when stating the result (e.g., 'als kritisch einschätzen').",
     "tier": "core",
-    "study_order": 1212,
+    "study_order": 813,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "schätzte ein",
@@ -4447,7 +4541,8 @@
     "id": "md-2116",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.92
   },
   {
     "type": "verb",
@@ -4485,7 +4580,7 @@
     "notes": "Preferred over 'erzählen' in medical reports, nursing notes, and doctor handovers.",
     "common_mistake": "Do not use 'schildern über' — it takes a direct accusative object.",
     "tier": "core",
-    "study_order": 1213,
+    "study_order": 647,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "schilderte",
@@ -4497,7 +4592,8 @@
     "id": "md-2117",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.04
   },
   {
     "type": "verb",
@@ -4535,7 +4631,7 @@
     "notes": "Standard objective verb in Pflegedokumentation to document subjective patient statements without judging them.",
     "common_mistake": "Reflexive 'sich äußern zu' means 'to comment on'; non-reflexive 'etw. äußern' means 'to express something'.",
     "tier": "common",
-    "study_order": 3485,
+    "study_order": 176,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "äußerte",
@@ -4548,7 +4644,8 @@
     "id": "md-2118",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.61
   },
   {
     "type": "verb",
@@ -4586,7 +4683,7 @@
     "notes": "One of the most common verbs in German nursing documentation and admission interviews.",
     "common_mistake": "In casual speech 'angeben' can mean 'to brag', but in clinical German it always means 'to state/report'.",
     "tier": "common",
-    "study_order": 3487,
+    "study_order": 193,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "gab an",
@@ -4599,7 +4696,8 @@
     "id": "md-2119",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "verb",
@@ -4637,7 +4735,7 @@
     "notes": "Used in objective documentation when important red-flag symptoms were asked about and ruled out verbally.",
     "common_mistake": "Never use 'verweigern' (to refuse treatment) when you mean 'verneinen' (to answer no).",
     "tier": "common",
-    "study_order": 3489,
+    "study_order": 1263,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "verneinte",
@@ -4650,7 +4748,8 @@
     "id": "md-2120",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.64
   },
   {
     "type": "verb",
@@ -4688,7 +4787,7 @@
     "notes": "Direct opposite of 'verneinen'; common in structured admission histories and FSP clinical reporting.",
     "common_mistake": "Remember 'bejahen' is inseparable (participle: 'bejaht', not 'gebejaht').",
     "tier": "common",
-    "study_order": 3492,
+    "study_order": 1878,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "bejahte",
@@ -4701,7 +4800,8 @@
     "id": "md-2121",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.34
   },
   {
     "type": "verb",
@@ -4739,7 +4839,7 @@
     "notes": "Standard clinical expression; does NOT carry the negative tone of 'sich beschweren' (to complain about service).",
     "common_mistake": "Always use 'über + Akkusativ' (not 'wegen' or Dativ).",
     "tier": "core",
-    "study_order": 596,
+    "study_order": 416,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "klagte über",
@@ -4752,7 +4852,8 @@
     "id": "md-2122",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.27
   },
   {
     "type": "verb",
@@ -4790,7 +4891,7 @@
     "notes": "Used both for clinical signs ('weist auf X hin') and for documenting nursing instructions given to patients.",
     "common_mistake": "Do not forget the separable prefix 'hin' at the end of the main clause.",
     "tier": "core",
-    "study_order": 1215,
+    "study_order": 494,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "wies auf ... hin",
@@ -4803,7 +4904,8 @@
     "id": "md-2123",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.18
   },
   {
     "type": "verb",
@@ -4841,7 +4943,7 @@
     "notes": "Key nursing verb for both active surveillance and documenting objective findings.",
     "common_mistake": "Inseparable verb — past participle is 'beobachtet' (never 'gebeobachtet').",
     "tier": "common",
-    "study_order": 1640,
+    "study_order": 63,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "beobachtete",
@@ -4853,7 +4955,8 @@
     "id": "md-2124",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "verb",
@@ -4891,7 +4994,7 @@
     "notes": "More precise and clinical than 'sehen' or 'finden' when reporting vital sign or wound changes.",
     "common_mistake": "Remember 'feststellen' is separable ('Ich stelle fest', 'festgestellt').",
     "tier": "core",
-    "study_order": 1217,
+    "study_order": 119,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "stellte fest",
@@ -4904,7 +5007,8 @@
     "id": "md-2125",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.72
   },
   {
     "type": "verb",
@@ -4942,7 +5046,7 @@
     "notes": "Essential verb in surgical ward rounds, radiology requests, and FSP doctor-nurse discussions.",
     "common_mistake": "With 'zu', the infinitive is 'auszuschließen' (one word, 'zu' between prefix and stem).",
     "tier": "core",
-    "study_order": 1218,
+    "study_order": 168,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "schloss aus",
@@ -4955,7 +5059,8 @@
     "id": "md-2126",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.62
   },
   {
     "type": "verb",
@@ -4993,7 +5098,7 @@
     "notes": "Legal-clinical term in German hospitals: nurses execute what doctors 'anordnen' (Durchführungsverantwortung vs. Anordnungsverantwortung).",
     "common_mistake": "Do not confuse with 'einordnen' (to classify/categorize).",
     "tier": "core",
-    "study_order": 1220,
+    "study_order": 515,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "ordnete an",
@@ -5006,7 +5111,8 @@
     "id": "md-2127",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.16
   },
   {
     "type": "verb",
@@ -5044,7 +5150,7 @@
     "notes": "Standard clinical term for stopping a drug permanently; use 'pausieren' when stopping only temporarily (e.g., pre-op).",
     "common_mistake": "Avoid saying 'ein Medikament stoppen' — native clinicians always say 'absetzen' or 'pausieren'.",
     "tier": "common",
-    "study_order": 3494,
+    "study_order": 474,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "setzte ab",
@@ -5057,7 +5163,8 @@
     "id": "md-2128",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.21
   },
   {
     "type": "verb",
@@ -5095,7 +5202,7 @@
     "notes": "Used daily on surgical wards when stepping down from IV to oral medications.",
     "common_mistake": "Always pairs with 'auf + Akkusativ' for the new regimen.",
     "tier": "common",
-    "study_order": 3496,
+    "study_order": 713,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "stellte um",
@@ -5107,7 +5214,8 @@
     "id": "md-2129",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -5145,7 +5253,7 @@
     "notes": "Standard documentation verb in ward rounds and discharge summaries.",
     "common_mistake": "Separable verb: 'führen ... fort', past participle 'fortgeführt'.",
     "tier": "common",
-    "study_order": 3499,
+    "study_order": 1114,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "führte fort",
@@ -5157,7 +5265,8 @@
     "cloze": "fortgeführt",
     "id": "md-2130",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.73
   },
   {
     "type": "verb",
@@ -5195,7 +5304,7 @@
     "notes": "Crucial surgical-ward verb for perioperative medication management (anticoagulants, metformin, antihypertensives).",
     "common_mistake": "Verbs ending in '-ieren' never take 'ge-' in Partizip II ('pausiert', not 'gepausiert').",
     "tier": "common",
-    "study_order": 3501,
+    "study_order": 1528,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "pausierte",
@@ -5208,7 +5317,8 @@
     "id": "md-2131",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.49
   },
   {
     "type": "verb",
@@ -5246,7 +5356,7 @@
     "notes": "Professional clinical alternative to 'geben' in documentation and handovers.",
     "common_mistake": "Inseparable verb ('verabreicht', not 'geverabreicht'); person receiving takes Dativ.",
     "tier": "common",
-    "study_order": 3503,
+    "study_order": 1273,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "verabreichte",
@@ -5258,7 +5368,8 @@
     "cloze": "verabreicht",
     "id": "md-2132",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.63
   },
   {
     "type": "verb",
@@ -5296,7 +5407,7 @@
     "notes": "Always used for oral medications (tablets, capsules, drops); do not use 'trinken' for tablets.",
     "common_mistake": "Many learners translate 'take medicine' as 'Medikamente nehmen' — 'einnehmen' is the standard clinical verb.",
     "tier": "common",
-    "study_order": 1642,
+    "study_order": 378,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "nahm ein",
@@ -5309,7 +5420,8 @@
     "id": "md-2133",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.31
   },
   {
     "type": "verb",
@@ -5347,7 +5459,7 @@
     "notes": "Important after anesthesia/intubation or neck/thyroid surgery to check for dysphagia or aspiration risk.",
     "common_mistake": "Do not confuse with 'sich verschlucken' (to choke/aspirate while swallowing).",
     "tier": "core",
-    "study_order": 598,
+    "study_order": 710,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "schluckte",
@@ -5359,7 +5471,8 @@
     "id": "md-2134",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -5397,7 +5510,7 @@
     "notes": "Used both for allergy history and neurological/consciousness checks.",
     "common_mistake": "Always uses 'auf + Akkusativ' (not 'zu' or 'mit').",
     "tier": "core",
-    "study_order": 601,
+    "study_order": 306,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "reagierte auf",
@@ -5409,7 +5522,8 @@
     "cloze": "reagiert",
     "id": "md-2135",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "verb",
@@ -5447,7 +5561,7 @@
     "notes": "Very idiomatic and natural in German clinical handovers for describing treatment effectiveness.",
     "common_mistake": "Stem vowel changes in 3rd person singular: 'es schlägt an' (not 'schlagt').",
     "tier": "common",
-    "study_order": 3506,
+    "study_order": 1357,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "schlug an",
@@ -5460,7 +5574,8 @@
     "id": "md-2136",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.59
   },
   {
     "type": "adj",
@@ -5498,14 +5613,15 @@
     "notes": "Standard neurological status documentation; the four German orientation spheres are Zeit, Ort, Situation, Person.",
     "common_mistake": "Do not write 'orientiert in Zeit' — use 'zeitlich orientiert' or 'zur Zeit orientiert'.",
     "tier": "common",
-    "study_order": 4547,
+    "study_order": 395,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "desorientiert",
     "id": "md-2137",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.3
   },
   {
     "type": "adj",
@@ -5543,14 +5659,15 @@
     "notes": "First stage of quantitative consciousness impairment (wach -> somnolent -> soporös -> komatös). Important post-op opioid warning sign.",
     "common_mistake": "Do not use 'müde' when documenting a pathological opioid-induced drowsiness — use 'somnolent'.",
     "tier": "specialist",
-    "study_order": 8508,
+    "study_order": 9696,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "wach",
     "id": "md-2138",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -5588,7 +5705,7 @@
     "notes": "Objective behavioral descriptor in nursing notes; avoid subjective labels like 'nett' or 'brav'.",
     "common_mistake": "Keep documentation objective: use 'wenig kooperativ' or 'abwehrend' rather than 'schwierig'.",
     "tier": "common",
-    "study_order": 4549,
+    "study_order": 1240,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "kooperativer",
@@ -5597,7 +5714,8 @@
     "id": "md-2139",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "adj",
@@ -5635,14 +5753,15 @@
     "notes": "Neutral, non-judgmental nursing documentation term for patients resisting care due to pain, fear, or delirium.",
     "common_mistake": "In abdominal exams, muscular guarding is 'Abwehrspannung', whereas behavioral resistance is 'abwehrend'.",
     "tier": "common",
-    "study_order": 4550,
+    "study_order": 4207,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "kooperativ",
     "id": "md-2140",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.56
   },
   {
     "type": "adj",
@@ -5680,7 +5799,7 @@
     "notes": "Commonly used in German nursing documentation to describe emotional state objectively.",
     "common_mistake": "In everyday German it can sound slightly dismissive, but in Pflegedokumentation it is a standard descriptive term.",
     "tier": "common",
-    "study_order": 4552,
+    "study_order": 2774,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "weinerlicher",
@@ -5688,7 +5807,8 @@
     "id": "md-2141",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.98
   },
   {
     "type": "adj",
@@ -5726,7 +5846,7 @@
     "notes": "Useful for both emotional assessment and physical exam documentation (e.g., pain-related muscle tension).",
     "common_mistake": "Do not confuse with 'gespannt' (curious/eager).",
     "tier": "common",
-    "study_order": 4554,
+    "study_order": 1053,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "angespannter",
@@ -5735,7 +5855,8 @@
     "id": "md-2142",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.77
   },
   {
     "type": "adj",
@@ -5773,7 +5894,7 @@
     "notes": "Helpful for documenting positive treatment outcomes after analgesia or reassuring conversations.",
     "common_mistake": "Use 'entspannt' for a calm clinical state, not 'locker' (too informal).",
     "tier": "common",
-    "study_order": 2233,
+    "study_order": 264,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "entspannter",
@@ -5782,7 +5903,8 @@
     "id": "md-2143",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "adj",
@@ -5820,14 +5942,15 @@
     "notes": "Standard positive perfusion descriptor in German nursing and surgical handovers.",
     "common_mistake": "Do not use 'rosa' for healthy skin color — clinicians always write 'rosig'.",
     "tier": "common",
-    "study_order": 4555,
+    "study_order": 1807,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "blass",
     "id": "md-2144",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "adj",
@@ -5865,13 +5988,14 @@
     "notes": "High-priority red flag for shock, hypoglycemia, acute coronary syndrome, or vasovagal syncope.",
     "common_mistake": "Always spelled as one compound word: 'kaltschweißig'.",
     "tier": "common",
-    "study_order": 5545,
+    "study_order": 9296,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2145",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -5909,13 +6033,14 @@
     "notes": "Common postoperatively (hypothermia/shivering) or in hypoglycemia, fever chills, or anxiety.",
     "common_mistake": "For severe rigors with high fever, German clinicians also use the noun 'Schüttelfrost'.",
     "tier": "common",
-    "study_order": 4557,
+    "study_order": 2325,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2146",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.15
   },
   {
     "type": "adj",
@@ -5953,14 +6078,15 @@
     "notes": "Expressive yet clinical adjective for documenting nonverbal pain cues, especially in patients who cannot state an NRS score.",
     "common_mistake": "Always pair with an objective score (NRS/BESD) when possible.",
     "tier": "common",
-    "study_order": 5547,
+    "study_order": 5403,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "schmerzfrei",
     "id": "md-2147",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.22
   },
   {
     "type": "adj",
@@ -5998,14 +6124,15 @@
     "notes": "Key term in German Pflegeplanung and discharge planning (Entlassmanagement).",
     "common_mistake": "Both 'selbstständig' and 'selbständig' exist, but 'selbstständig' is the standard modern spelling.",
     "tier": "common",
-    "study_order": 2235,
+    "study_order": 367,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "hilfebedürftig",
     "id": "md-2148",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.34
   },
   {
     "type": "adj",
@@ -6043,7 +6170,7 @@
     "notes": "Frequently used in Barthel-Index assessments and Sozialdienst referrals.",
     "common_mistake": "Do not confuse with 'hilflos' (helpless, which sounds overly emotional for documentation).",
     "tier": "common",
-    "study_order": 4559,
+    "study_order": 4625,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "hilfebedürftiger",
@@ -6052,7 +6179,8 @@
     "id": "md-2149",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.45
   },
   {
     "type": "adj",
@@ -6090,14 +6218,15 @@
     "notes": "One of the most frequent medical documentation words in Germany; preferred over casual 'normal' or 'gut'.",
     "common_mistake": "In everyday German 'regelrecht' can mean 'downright', but in medicine it always means 'clinically normal'.",
     "tier": "common",
-    "study_order": 5549,
+    "study_order": 728,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "pathologisch",
     "id": "md-2150",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.97
   },
   {
     "type": "adj",
@@ -6135,14 +6264,15 @@
     "notes": "Often paired with 'regelrecht' in surgical progress notes and discharge letters.",
     "common_mistake": "Do not confuse with 'rechtzeitig' (in time / before a deadline).",
     "tier": "common",
-    "study_order": 5552,
+    "study_order": 4214,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "verzögert",
     "id": "md-2151",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.56
   },
   {
     "type": "adj",
@@ -6180,13 +6310,14 @@
     "notes": "Classic phrase in German admission notes and geriatric-surgical handovers.",
     "common_mistake": "Always written as one word: 'altersentsprechend'.",
     "tier": "common",
-    "study_order": 4560,
+    "study_order": 6762,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2152",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.83
   },
   {
     "type": "adj",
@@ -6224,14 +6355,15 @@
     "notes": "Perhaps the single most used adjective in German medical documentation for normal results.",
     "common_mistake": "In medicine 'unauffällig' is POSITIVE (normal), whereas 'auffällig' means abnormal/concerning!",
     "tier": "common",
-    "study_order": 4562,
+    "study_order": 898,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "auffällig",
     "id": "md-2153",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.84
   },
   {
     "type": "adj",
@@ -6269,14 +6401,15 @@
     "notes": "German equivalent of English 'PRN'; often shortened in charts to 'b. B.' (bei Bedarf).",
     "common_mistake": "Mainly used adverbially ('bedarfsweise geben'); as an adjective before a noun, 'bei Bedarf' is also common.",
     "tier": "common",
-    "study_order": 4564,
+    "study_order": 7095,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "regelmäßig",
     "id": "md-2154",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.72
   },
   {
     "type": "adj",
@@ -6314,14 +6447,15 @@
     "notes": "A hallmark B2–C1 clinical documentation word that instantly makes reports sound professional.",
     "common_mistake": "Used for symptoms/values getting smaller or better — opposite of 'zunehmend' or 'progredient'.",
     "tier": "common",
-    "study_order": 5554,
+    "study_order": 1365,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "zunehmend",
     "id": "md-2155",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.59
   },
   {
     "type": "adj",
@@ -6359,14 +6493,15 @@
     "notes": "Crucial trend word in SBAR calls to doctors to signal clinical deterioration.",
     "common_mistake": "Do not confuse with the verb 'zunehmen' (to gain weight) when used as an adjective for symptoms.",
     "tier": "core",
-    "study_order": 1346,
+    "study_order": 127,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "rückläufig",
     "id": "md-2156",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.7
   },
   {
     "type": "adj",
@@ -6404,14 +6539,15 @@
     "notes": "Describes symptoms that do not resolve over time, triggering physician notification.",
     "common_mistake": "Do not confuse with 'anhalten' (to stop a vehicle / hold breath).",
     "tier": "common",
-    "study_order": 4565,
+    "study_order": 653,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "vorübergehend",
     "id": "md-2157",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.04
   },
   {
     "type": "adj",
@@ -6449,14 +6585,15 @@
     "notes": "Key delirium screening observation on surgical wards (postoperatives Delir).",
     "common_mistake": "Always specify which sphere (zeitlich, örtlich, situativ, zur Person) is affected.",
     "tier": "common",
-    "study_order": 4567,
+    "study_order": 4066,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "orientiert",
     "id": "md-2158",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.61
   },
   {
     "type": "adj",
@@ -6494,7 +6631,7 @@
     "notes": "Core SBAR handover adjective for reassuring the receiving nurse or physician.",
     "common_mistake": "Stress is on the second syllable: sta-BIL.",
     "tier": "core",
-    "study_order": 765,
+    "study_order": 240,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "comparative": "stabiler",
@@ -6503,7 +6640,8 @@
     "id": "md-2159",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "adj",
@@ -6541,13 +6679,14 @@
     "notes": "Polite yet clear way to communicate urgency to doctors without sounding panicked (between 'später' and 'sofort').",
     "common_mistake": "Do not confuse with 'zeitgerecht' (on schedule for a healing timeline).",
     "tier": "common",
-    "study_order": 5556,
+    "study_order": 1035,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2160",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "noun",
@@ -6585,14 +6724,15 @@
     "notes": "'Die Visite ausarbeiten' is everyday hospital jargon for executing and transcribing all orders made during rounds.",
     "common_mistake": "Always 'bei der Visite' (not 'in der Visite').",
     "tier": "core",
-    "study_order": 706,
+    "study_order": 2434,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
     "plural": "Visiten",
     "id": "md-2161",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.1
   },
   {
     "type": "noun",
@@ -6630,7 +6770,7 @@
     "notes": "One of the most frequent documentation phrases: 'n. R. m. Arzt' = nach Rücksprache mit dem Arzt.",
     "common_mistake": "The fixed verb is 'Rücksprache halten' (not 'Rücksprache machen').",
     "tier": "core",
-    "study_order": 1328,
+    "study_order": 1868,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
@@ -6638,7 +6778,8 @@
     "id": "md-2162",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.34
   },
   {
     "type": "noun",
@@ -6676,7 +6817,7 @@
     "notes": "In Germany, checking for both surgical and anesthesia 'Aufklärung' is mandatory on every pre-op checklist.",
     "common_mistake": "Distinguish 'Aufklärung' (informed consent) from 'Abklärung' (diagnostic workup).",
     "tier": "core",
-    "study_order": 1330,
+    "study_order": 278,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
@@ -6684,7 +6825,8 @@
     "id": "md-2163",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "noun",
@@ -6722,7 +6864,7 @@
     "notes": "Often shortened colloquially on wards to 'Doku' ('Hast du die Doku schon fertig?').",
     "common_mistake": "Avoid writing subjective judgments in Pflegedokumentation; document observable facts and direct quotes.",
     "tier": "common",
-    "study_order": 4166,
+    "study_order": 6798,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
@@ -6730,7 +6872,8 @@
     "id": "md-2164",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.82
   },
   {
     "type": "noun",
@@ -6768,14 +6911,15 @@
     "notes": "Core part of the electronic patient record (KIS) reviewed before every shift handover.",
     "common_mistake": "Always masculine: 'der Verlaufsbericht' (like 'der Bericht').",
     "tier": "common",
-    "study_order": 4168,
+    "study_order": 1361,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "der",
     "plural": "Verlaufsberichte",
     "id": "md-2165",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.59
   },
   {
     "type": "noun",
@@ -6813,7 +6957,7 @@
     "notes": "Abbreviated everywhere in German charts as 'V. a.' (e.g., 'V. a. TVT' = Verdacht auf tiefe Beinvenenthrombose).",
     "common_mistake": "Always takes 'auf + Akkusativ' ('Verdacht auf eine Infektion').",
     "tier": "core",
-    "study_order": 1332,
+    "study_order": 340,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "der",
@@ -6821,7 +6965,8 @@
     "id": "md-2166",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.37
   },
   {
     "type": "noun",
@@ -6859,7 +7004,7 @@
     "notes": "Standard phrasing on radiology and lab request forms ('z. A.' = zum Ausschluss).",
     "common_mistake": "Pair with 'zum Ausschluss + Genitiv' or 'zum Ausschluss von + Dativ'.",
     "tier": "common",
-    "study_order": 4171,
+    "study_order": 773,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "der",
@@ -6867,7 +7012,8 @@
     "id": "md-2167",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.95
   },
   {
     "type": "noun",
@@ -6905,7 +7051,7 @@
     "notes": "Very common in referral notes, handover summaries, and FSP doctor-nurse dialogues.",
     "common_mistake": "Do not confuse with 'Aufklärung' (patient informed consent).",
     "tier": "common",
-    "study_order": 4173,
+    "study_order": 2767,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
@@ -6913,7 +7059,8 @@
     "id": "md-2168",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.98
   },
   {
     "type": "noun",
@@ -6951,14 +7098,15 @@
     "notes": "Directly supports the 'A' (Assessment) part of SBAR when advocating for a patient.",
     "common_mistake": "Always feminine: 'die Einschätzung'.",
     "tier": "core",
-    "study_order": 1333,
+    "study_order": 398,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
     "plural": "Einschätzungen",
     "id": "md-2169",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "noun",
@@ -6996,7 +7144,7 @@
     "notes": "In Germany, a spouse is NOT automatically authorized for major surgical consent unless holding a Vorsorgevollmacht or emergency Ehegattennotvertretung.",
     "common_mistake": "Declines like an adjective ('der Bevollmächtigte', 'die Bevollmächtigte', 'die Bevollmächtigten').",
     "tier": "specialist",
-    "study_order": 8318,
+    "study_order": 2186,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
@@ -7004,7 +7152,8 @@
     "id": "md-2170",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.21
   },
   {
     "type": "noun",
@@ -7042,7 +7191,7 @@
     "notes": "Commonly documented in admission assessments (e.g., whether hearing aids, glasses, or an interpreter are needed).",
     "common_mistake": "Do not confuse with 'Verständnis' (empathy/comprehension).",
     "tier": "common",
-    "study_order": 4175,
+    "study_order": 1437,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
@@ -7050,7 +7199,8 @@
     "id": "md-2171",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.54
   },
   {
     "type": "noun",
@@ -7088,7 +7238,7 @@
     "notes": "Standard in German surgical nursing (DNQP Expertenstandard Schmerzmanagement).",
     "common_mistake": "Plural is 'Schmerzskalen' (not 'Schmerzskalas').",
     "tier": "core",
-    "study_order": 1334,
+    "study_order": 8871,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "article": "die",
@@ -7096,7 +7246,8 @@
     "id": "md-2172",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.06
   },
   {
     "type": "phrase",
@@ -7130,7 +7281,7 @@
     "notes": "Mandatory safety question on admission and before giving antibiotics, contrast media, or new analgesics.",
     "common_mistake": "Always use 'gegen + Akkusativ' ('Allergie gegen Penicillin', not 'auf').",
     "tier": "core",
-    "study_order": 57,
+    "study_order": 3645,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Taking allergy history / medication safety check",
@@ -7141,7 +7292,8 @@
     "id": "md-2173",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.29
   },
   {
     "type": "phrase",
@@ -7175,7 +7327,7 @@
     "notes": "Used every shift on surgical wards; always ask for both resting pain ('in Ruhe') and movement pain ('bei Bewegung').",
     "common_mistake": "Use 'auf einer Skala' (Dativ), not 'in einer Skala'.",
     "tier": "core",
-    "study_order": 59,
+    "study_order": 2117,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Assessing pain intensity (NRS)",
@@ -7186,7 +7338,8 @@
     "id": "md-2174",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.76
   },
   {
     "type": "phrase",
@@ -7220,7 +7373,7 @@
     "notes": "Reassuring, honest warning before injections, drain removal, or dressing changes reduces patient anxiety.",
     "common_mistake": "Avoid saying 'Es tut gar nicht weh' when a procedure might actually sting.",
     "tier": "core",
-    "study_order": 62,
+    "study_order": 1384,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Warning a patient gently before a procedure",
@@ -7231,7 +7384,8 @@
     "id": "md-2175",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.02
   },
   {
     "type": "phrase",
@@ -7265,7 +7419,7 @@
     "notes": "Used during painful procedures, drain removal, auscultation, and calming anxious or breathless patients.",
     "common_mistake": "Keep the formal 'Sie' imperative: 'Atmen Sie' (not 'Atme').",
     "tier": "core",
-    "study_order": 64,
+    "study_order": 1561,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Guiding breathing and calming a patient",
@@ -7276,7 +7430,8 @@
     "id": "md-2176",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.95
   },
   {
     "type": "phrase",
@@ -7310,7 +7465,7 @@
     "notes": "Use 'die Ärztin' (f.) or 'den Arzt' (m.) depending on who is on duty.",
     "common_mistake": "Accusative for male doctor is 'den Arzt' ('Ich hole sofort den Arzt').",
     "tier": "core",
-    "study_order": 66,
+    "study_order": 2696,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Reassuring a patient during escalation",
@@ -7321,7 +7476,8 @@
     "id": "md-2177",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.61
   },
   {
     "type": "phrase",
@@ -7355,7 +7511,7 @@
     "notes": "Crucial pre-op and pre-endoscopy/ultrasound fasting check, as well as checking intake in diabetics.",
     "common_mistake": "Remember to ask about drinks and chewing gum too when checking NPO status ('Nüchternheit').",
     "tier": "core",
-    "study_order": 69,
+    "study_order": 650,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Checking fasting status or oral intake",
@@ -7366,7 +7522,8 @@
     "id": "md-2178",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.39
   },
   {
     "type": "phrase",
@@ -7400,7 +7557,7 @@
     "notes": "Patients understand 'Blutverdünner' much better than 'Antikoagulanzien'; naming examples (ASS, Marcumar, Eliquis) helps.",
     "common_mistake": "Always ask when the last dose was taken if the patient says yes.",
     "tier": "common",
-    "study_order": 1537,
+    "study_order": 7156,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Pre-op bleeding risk screening",
@@ -7411,7 +7568,8 @@
     "id": "md-2179",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.18
   },
   {
     "type": "phrase",
@@ -7445,7 +7603,7 @@
     "notes": "Polite, professional way to handle non-urgent medical questions that require a physician's decision.",
     "common_mistake": "Remember 'weitergeben' is separable ('Ich gebe ... weiter').",
     "tier": "core",
-    "study_order": 985,
+    "study_order": 4591,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Acknowledging a patient request for the medical team",
@@ -7456,7 +7614,8 @@
     "id": "md-2180",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.03
   },
   {
     "type": "phrase",
@@ -7490,7 +7649,7 @@
     "notes": "Warm, reassuring German idiom used constantly with both patients and anxious relatives.",
     "common_mistake": "Always 'im Blick' (in dem Blick), not 'in den Blick'.",
     "tier": "core",
-    "study_order": 987,
+    "study_order": 461,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Reassuring patients and relatives about ongoing monitoring",
@@ -7501,7 +7660,8 @@
     "id": "md-2181",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "phrase",
@@ -7535,7 +7695,7 @@
     "notes": "Essential discharge and postoperative mobilization advice on orthopedic and general surgical wards.",
     "common_mistake": "'Schonen' takes Accusative ('die operierte Seite'), not Dativ.",
     "tier": "core",
-    "study_order": 989,
+    "study_order": 5438,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Giving postoperative self-care instructions",
@@ -7546,7 +7706,8 @@
     "id": "md-2182",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.77
   },
   {
     "type": "phrase",
@@ -7580,7 +7741,7 @@
     "notes": "Standard discharge instruction after laparotomy, laparoscopy, or hernia repair.",
     "common_mistake": "'Heben' is nominalized here, so it is capitalized ('schweres Heben').",
     "tier": "core",
-    "study_order": 992,
+    "study_order": 2862,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Postoperative discharge instruction",
@@ -7591,7 +7752,8 @@
     "id": "md-2183",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.57
   },
   {
     "type": "phrase",
@@ -7625,7 +7787,7 @@
     "notes": "Encourages timely pain reporting so analgesia works before pain spikes.",
     "common_mistake": "'sich melden' is reflexive — never omit 'sich'.",
     "tier": "core",
-    "study_order": 71,
+    "study_order": 1207,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Safety netting / encouraging early symptom reporting",
@@ -7635,7 +7797,8 @@
     ],
     "id": "md-2184",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.11
   },
   {
     "type": "phrase",
@@ -7669,7 +7832,7 @@
     "notes": "Daily routine question on visceral surgical wards to monitor for postoperative ileus or opioid-induced constipation.",
     "common_mistake": "Use 'Stuhlgang' (polite clinical term), never crude everyday words.",
     "tier": "core",
-    "study_order": 73,
+    "study_order": 4251,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Postoperative bowel function check",
@@ -7679,7 +7842,8 @@
     ],
     "id": "md-2185",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.11
   },
   {
     "type": "phrase",
@@ -7713,7 +7877,7 @@
     "notes": "Helps pinpoint whether pain is at the surgical wound or from a new complication (e.g., calf pain, chest pain).",
     "common_mistake": "Indirect question word order: verb 'wehtut' goes to the end of the 'wo'-clause.",
     "tier": "core",
-    "study_order": 76,
+    "study_order": 4365,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Localizing pain during assessment",
@@ -7724,7 +7888,8 @@
     "id": "md-2186",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.08
   },
   {
     "type": "phrase",
@@ -7758,7 +7923,7 @@
     "notes": "Gold-standard opening before any nursing procedure; builds trust and is heavily rewarded in practical exams.",
     "common_mistake": "Use Dativ 'Ihnen' ('erklären' takes Dativ for the person).",
     "tier": "core",
-    "study_order": 78,
+    "study_order": 285,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Introducing a nursing procedure transparently",
@@ -7768,7 +7933,8 @@
     ],
     "id": "md-2187",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.66
   },
   {
     "type": "phrase",
@@ -7802,7 +7968,7 @@
     "notes": "Polite closing question after admission, pre-op prep, or discharge teaching.",
     "common_mistake": "Use 'zum weiteren Ablauf' (zu + dem, Dativ).",
     "tier": "common",
-    "study_order": 3060,
+    "study_order": 1030,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Checking patient understanding at the end of a conversation",
@@ -7812,7 +7978,8 @@
     ],
     "id": "md-2188",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "phrase",
@@ -7846,7 +8013,7 @@
     "notes": "Classic SBAR 'Situation' opener when phoning the on-call surgical physician.",
     "common_mistake": "'wegen' takes Genitiv ('wegen eines Patienten', weak masculine noun adds '-en').",
     "tier": "core",
-    "study_order": 994,
+    "study_order": 1877,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Opening a structured SBAR phone call to a physician",
@@ -7856,7 +8023,8 @@
     ],
     "id": "md-2189",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.82
   },
   {
     "type": "phrase",
@@ -7890,7 +8058,7 @@
     "notes": "Polite yet assertive SBAR 'Recommendation' (R) phrasing when requesting physician bedside review.",
     "common_mistake": "Use reflexive Dativ 'sich' ('sich den Patienten ansehen').",
     "tier": "core",
-    "study_order": 996,
+    "study_order": 2786,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Making a clear SBAR recommendation to a doctor",
@@ -7900,7 +8068,8 @@
     ],
     "id": "md-2190",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.6
   },
   {
     "type": "phrase",
@@ -7934,7 +8103,7 @@
     "notes": "Ready-to-use sentence block for shift notes, post-op arrivals, and verbal handovers.",
     "common_mistake": "Do not confuse 'allseits orientiert' with 'alles orientiert' (incorrect).",
     "tier": "common",
-    "study_order": 3062,
+    "study_order": 5136,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Documenting normal neurological and mental status",
@@ -7945,7 +8114,8 @@
     "id": "md-2191",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.86
   },
   {
     "type": "phrase",
@@ -7979,7 +8149,7 @@
     "notes": "Quintessential C1 German clinical formula ('kein Anhalt für + Akkusativ') used in surgical reports and handovers.",
     "common_mistake": "Always 'Anhalt für + Akkusativ' (not 'Anhalt von').",
     "tier": "specialist",
-    "study_order": 7249,
+    "study_order": 8356,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "function": "Documenting absence of a key surgical complication",
@@ -7989,7 +8159,8 @@
     ],
     "id": "md-2192",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.67
   },
   {
     "type": "noun",
@@ -8030,14 +8201,15 @@
     "notes": "Im Klinikalltag fast immer mit MKG oder MKG-Chirurgie abgekürzt. In Deutschland erfordert der Facharzt ein Doppelstudium in Human- und Zahnmedizin.",
     "common_mistake": "Oft werden die Bindestriche weggelassen; korrekt ist die durchgekoppelt geschriebene Form mit zwei Bindestrichen.",
     "tier": "specialist",
-    "study_order": 7006,
+    "study_order": 5608,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2193",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.17
   },
   {
     "type": "noun",
@@ -8078,13 +8250,14 @@
     "notes": "Fachbegriff: Mandibulafraktur. Wichtig in der Pflege ist die Überwachung des N. alveolaris inferior (Sensibilität Kinn/Unterlippe).",
     "common_mistake": "Verwechslung von Unterkiefer (Mandibula) und Oberkiefer (Maxilla) bei der OP-Vorbereitung.",
     "tier": "specialist",
-    "study_order": 7007,
+    "study_order": 5612,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2194",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.17
   },
   {
     "type": "noun",
@@ -8125,13 +8298,14 @@
     "notes": "Fachbegriff: Maxillafraktur. Klassifikation erfolgt in der MKG standardmäßig nach Le Fort I, II und III.",
     "common_mistake": "Oft wird der Plural falsch mit '-s' gebildet; korrekt lautet er 'Oberkieferfrakturen'.",
     "tier": "specialist",
-    "study_order": 7008,
+    "study_order": 6578,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2195",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.9
   },
   {
     "type": "noun",
@@ -8172,13 +8346,14 @@
     "notes": "Auch 'Blow-out-Fraktur' genannt. Postoperativ sind engmaschige Visuskontrollen und strenges Schnäuzverbot (Emphysemgefahr) entscheidend.",
     "common_mistake": "Oft wird 'Orbita' mit 'Ohr' verwechselt; Orbita ist die knöcherne Augenhöhle.",
     "tier": "specialist",
-    "study_order": 8320,
+    "study_order": 9626,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2196",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -8219,13 +8394,14 @@
     "notes": "Die häufigste Fraktur im Gesichtsschädel; wird meist in der HNO oder MKG innerhalb von 7–10 Tagen reponiert.",
     "common_mistake": "Verwechslung von 'Nasenbeinfraktur' (Knochenbruch) und 'Septumdeviation' (Verkrümmung der Nasenscheidewand).",
     "tier": "specialist",
-    "study_order": 7009,
+    "study_order": 7973,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO/MKG-Praxis Hessen",
     "id": "md-2197",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.4
   },
   {
     "type": "noun",
@@ -8266,13 +8442,14 @@
     "notes": "Fachsprachlich: odontogener Abszess. Bei Atemnot, Schluckbeschwerden oder Kieferklemme besteht akute Notfallindikation.",
     "common_mistake": "Im Genitiv und Plural wird kein Doppel-s verschluckt: 'des Zahnabszesses', 'die Zahnabszesse'.",
     "tier": "specialist",
-    "study_order": 7010,
+    "study_order": 7700,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2198",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.49
   },
   {
     "type": "noun",
@@ -8313,13 +8490,14 @@
     "notes": "Häufig als WSR abgekürzt. Dient dem Zahnerhalt bei chronischer Entzündung an der Zahnwurzelspitze trotz Wurzelkanalbehandlung.",
     "common_mistake": "Verwechslung mit einer normalen Wurzelkanalbehandlung (Endodontie); die WSR ist ein chirurgischer Eingriff durch den Kieferknochen.",
     "tier": "specialist",
-    "study_order": 8321,
+    "study_order": 7859,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2199",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.44
   },
   {
     "type": "noun",
@@ -8360,13 +8538,14 @@
     "notes": "Fachsprachlich: Osteotomie retinierter/impaktierter Weisheitszähne (8er). Standard-Nachsorge: kühlen, nicht spülen am OP-Tag, kein Rauchen/Kaffee.",
     "common_mistake": "Im Deutschen heißt es 'Weisheitszahn' (mit -s-), nicht 'Weisheitzahn'.",
     "tier": "specialist",
-    "study_order": 7011,
+    "study_order": 8274,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2200",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.28
   },
   {
     "type": "noun",
@@ -8407,13 +8586,14 @@
     "notes": "Fachbegriff: Trismus. Wichtig für die Anästhesie-Übergabe (schwieriger Atemweg / fiberoptische Wachintubation).",
     "common_mistake": "Nicht verwechseln mit 'Kiefersperre' (Unfähigkeit, den Mund zu schließen, z. B. bei Kiefergelenkluxation) – bei der Kieferklemme lässt sich der Mund nicht öffnen.",
     "tier": "specialist",
-    "study_order": 7012,
+    "study_order": 5683,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2201",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.15
   },
   {
     "type": "noun",
@@ -8454,13 +8634,14 @@
     "notes": "Auf der Mundschleimhaut dürfen keine alkoholhaltigen Hautdesinfektionsmittel verwendet werden (Verätzungsgefahr), sondern spezielle Schleimhautantiseptika.",
     "common_mistake": "Der Plural lautet 'Mundschleimhäute' (mit Umlaut äu), nicht 'Mundschleimhaute'.",
     "tier": "specialist",
-    "study_order": 7013,
+    "study_order": 4889,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/OP-Praxis Hessen",
     "id": "md-2202",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.38
   },
   {
     "type": "noun",
@@ -8501,13 +8682,14 @@
     "notes": "Fachbegriff: Frenulum linguae; der kleine Eingriff heißt Frenulotomie oder Frenuloplastik.",
     "common_mistake": "Alle Nomen auf '-chen' sind immer Neutrum ('das Zungenbändchen'), auch wenn 'das Band' ebenfalls Neutrum ist.",
     "tier": "specialist",
-    "study_order": 7014,
+    "study_order": 8730,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/HNO-Praxis Hessen",
     "id": "md-2203",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.12
   },
   {
     "type": "noun",
@@ -8548,13 +8730,14 @@
     "notes": "Fachbegriff: Glandula parotis. Die chirurgische Teil- oder Komplettentfernung heißt Parotidektomie; Schutz des N. facialis hat höchste Priorität.",
     "common_mistake": "Häufig wird fälschlich 'Ohrenspeicheldrüse' gesagt; die korrekte anatomische Form lautet 'Ohrspeicheldrüse' (ohne -en-).",
     "tier": "specialist",
-    "study_order": 7015,
+    "study_order": 7166,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO/MKG-Praxis Hessen",
     "id": "md-2204",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.7
   },
   {
     "type": "noun",
@@ -8595,13 +8778,14 @@
     "notes": "Wichtigste gefürchtete Komplikation nach Parotis- und Ohr-OPs. Bei mangelndem Lidschluss droht eine Hornhautaustrocknung (Salbe + Uhrglasverband).",
     "common_mistake": "Aussprache: 'Fazialis-' wird mit [ts] gesprochen, nicht englisch [ʃ].",
     "tier": "specialist",
-    "study_order": 8323,
+    "study_order": 7725,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO/MKG-Praxis Hessen",
     "id": "md-2205",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.49
   },
   {
     "type": "noun",
@@ -8642,13 +8826,14 @@
     "notes": "Fachbegriff: Ductus nasolacrimalis / Tränenwege. Nach Sondierung oder Dakryozystorhinostomie (DCR) wird oft ein feiner Silikonschlauch eingelegt.",
     "common_mistake": "Plural mit Umlaut: 'die Tränenkanäle', nicht 'Tränenkanale'.",
     "tier": "specialist",
-    "study_order": 7016,
+    "study_order": 8347,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2206",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.26
   },
   {
     "type": "noun",
@@ -8689,13 +8874,14 @@
     "notes": "Fachbegriffe: Erosio corneae (oberflächlich) bzw. Hornhautperforation (tief). Bei Narkoseeinleitung kein Druck auf den Bulbus (Augapfel).",
     "common_mistake": "'Hornhaut' bedeutet am Auge 'Cornea', am Fuß jedoch 'Schwielen/Callus' – der Kontext entscheidet.",
     "tier": "specialist",
-    "study_order": 7017,
+    "study_order": 5857,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2207",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.09
   },
   {
     "type": "noun",
@@ -8736,13 +8922,14 @@
     "notes": "Fachbegriff: Bulbus oculi. Im Augen-OP spricht das Team häufig einfach vom 'Bulbus'.",
     "common_mistake": "Schreibweise ohne '-en-': 'Augapfel' (nicht 'Augenapfel'), Plural 'die Augäpfel'.",
     "tier": "specialist",
-    "study_order": 7018,
+    "study_order": 3134,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2208",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.86
   },
   {
     "type": "noun",
@@ -8783,13 +8970,14 @@
     "notes": "Fachbegriff: Intraokularlinse (IOL). Das Vier-Augen-Prinzip beim Abgleich von Patient, Auge (rechts/links) und Dioptrien ist im Augen-OP Pflicht.",
     "common_mistake": "Nicht mit 'Kontaktlinse' (contact lens) verwechseln; die Kunstlinse bleibt dauerhaft im Auge.",
     "tier": "specialist",
-    "study_order": 7019,
+    "study_order": 8733,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2209",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.12
   },
   {
     "type": "noun",
@@ -8830,13 +9018,14 @@
     "notes": "Umgangssprachlich: Operation des Grauen Stars. Eine der häufigsten Operationen in Deutschland; meist in Tropfanästhesie.",
     "common_mistake": "Verwechslung von 'Grauer Star' (Katarakt = Linsentrübung) und 'Grüner Star' (Glaukom = erhöhter Augeninnendruck).",
     "tier": "specialist",
-    "study_order": 7020,
+    "study_order": 8146,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2210",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.34
   },
   {
     "type": "noun",
@@ -8877,12 +9066,13 @@
     "notes": "Fachbegriff: Corpus vitreum. Die operative Entfernung heißt Vitrektomie (Pars-plana-Vitrektomie, PPV).",
     "common_mistake": "Im Plural bleibt das Wort unverändert ('die Glaskörper', ohne Umlaut oder Endung).",
     "tier": "specialist",
-    "study_order": 7021,
+    "study_order": 5462,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2211",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.21
   },
   {
     "type": "noun",
@@ -8923,13 +9113,14 @@
     "notes": "Fachbegriff: Retina. Eine Netzhautablösung (Amotio retinae) ist ein augenärztlicher Notfall mit drohender Erblindung.",
     "common_mistake": "Verwechslung von Netzhaut (Retina, innen), Hornhaut (Cornea, vorne) und Bindehaut (Konjunktiva).",
     "tier": "specialist",
-    "study_order": 7022,
+    "study_order": 2625,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2212",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.04
   },
   {
     "type": "noun",
@@ -8970,14 +9161,15 @@
     "notes": "Normwert: ca. 10–21 mmHg. Ein akuter Glaukomanfall mit extrem hohem Augeninnendruck (steinharter Bulbus) ist ein Notfall.",
     "common_mistake": "Oft wird fälschlich nur 'Augendruck' in formalen Befunden geschrieben; fachlich präzise ist 'Augeninnendruck' (oder IOD/Tension).",
     "tier": "specialist",
-    "study_order": 7023,
+    "study_order": 6736,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2213",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.84
   },
   {
     "type": "noun",
@@ -9018,13 +9210,14 @@
     "notes": "Fachbegriff: Mydriasis (Gegenteil: Miosis = Pupillenverengung). Achtung: Eine plötzliche einseitige Pupillenerweiterung nach Kopftrauma ist ein neurologisches Alarmzeichen.",
     "common_mistake": "Oft wird vergessen, dass Patienten nach medikamentöser Pupillenerweiterung stark blendempfindlich und fahruntüchtig sind – Aufklärung ist Pflicht.",
     "tier": "specialist",
-    "study_order": 7024,
+    "study_order": 7109,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2214",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.72
   },
   {
     "type": "noun",
@@ -9065,13 +9258,14 @@
     "notes": "Wenn sowohl Augentropfen als auch Augensalbe verordnet sind, immer zuerst die Tropfen und nach ca. 10–15 Minuten die Salbe anwenden.",
     "common_mistake": "Salbe darf nicht vor wässrigen Augentropfen gegeben werden, da der Fettfilm sonst die Aufnahme der Tropfen verhindert.",
     "tier": "common",
-    "study_order": 2065,
+    "study_order": 7842,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2215",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.44
   },
   {
     "type": "noun",
@@ -9112,14 +9306,15 @@
     "notes": "Wichtig: Pflasterstreifen schräg von der Stirn zur Wange kleben, niemals direkt über die Augenbraue ohne Schutz, und vor dem Verband das Auge sicher schließen lassen.",
     "common_mistake": "Plural lautet 'die Augenverbände' (mit Umlaut ä), nicht 'Augenverbande'.",
     "tier": "common",
-    "study_order": 2066,
+    "study_order": 1595,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2216",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -9160,13 +9355,14 @@
     "notes": "Wichtige Pflege-Kontraindikation: Keine unsterile Ohrspülung und keine ototoxischen Ohrentropfen bei perforiertem Trommelfell!",
     "common_mistake": "Verwechslung mit einem Paukenerguss (Flüssigkeit hinter intaktem Trommelfell).",
     "tier": "specialist",
-    "study_order": 8325,
+    "study_order": 7920,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2217",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.42
   },
   {
     "type": "noun",
@@ -9207,13 +9403,14 @@
     "notes": "Fachbegriffe: Hypakusis (Schwerhörigkeit), Surditas (Taubheit), Hörsturz (plötzlicher idiopathischer Hörverlust). Hörgeräte vor dem OP sicher verstauen!",
     "common_mistake": "Oft wird 'der Hörverlust' mit 'die Hörstörung' verwechselt – beide sind möglich, aber 'Hörverlust' beschreibt konkret die Abnahme der Hörleistung.",
     "tier": "specialist",
-    "study_order": 7025,
+    "study_order": 5884,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2218",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.08
   },
   {
     "type": "noun",
@@ -9254,14 +9451,15 @@
     "notes": "Voller Fachbegriff: Benigner paroxysmaler Lagerungsschwindel (BPLS). Verursacht durch abgelöste Ohrkristalle (Otolithen) in den Bogengängen. Sturzprophylaxe auf Station beachten!",
     "common_mistake": "Im Deutschen bedeutet 'Schwindel' in der Medizin 'dizziness/vertigo', im Alltag auch 'swindle/fraud' – hier natürlich nur medizinisch.",
     "tier": "specialist",
-    "study_order": 8326,
+    "study_order": 8139,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2219",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.35
   },
   {
     "type": "noun",
@@ -9302,13 +9500,14 @@
     "notes": "Fachbegriff: Septum nasi. Eine Verkrümmung heißt Septumdeviation, die Operation Septumplastik.",
     "common_mistake": "Das Genus folgt dem Grundwort 'die Wand' -> 'die Nasenscheidewand', Plural 'die Nasenscheidewände'.",
     "tier": "specialist",
-    "study_order": 7026,
+    "study_order": 5011,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2220",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.34
   },
   {
     "type": "noun",
@@ -9349,13 +9548,14 @@
     "notes": "Fachbegriff: Polyposis nasi. Gehört zur n-Deklination (schwaches Maskulinum): 'des Nasenpolypen', 'dem Nasenpolypen', 'den Nasenpolypen'.",
     "common_mistake": "Oft wird im Akkusativ/Dativ Singular das '-en' vergessen: korrekt 'Wir entfernen den Nasenpolypen' (nicht 'den Nasenpolyp').",
     "tier": "specialist",
-    "study_order": 7027,
+    "study_order": 8567,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2221",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.18
   },
   {
     "type": "noun",
@@ -9396,13 +9596,14 @@
     "notes": "Fachbegriff: Laryngoskopie (im OP meist Mikrolaryngoskopie, MLS). Zahnschutz ist Pflicht, um Frontzahnschäden durch das starre Rohr zu vermeiden.",
     "common_mistake": "Oft wird 'Kehlkopf' (Larynx) mit 'Rachen' (Pharynx) verwechselt.",
     "tier": "specialist",
-    "study_order": 7028,
+    "study_order": 6847,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2222",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.8
   },
   {
     "type": "noun",
@@ -9443,13 +9644,14 @@
     "notes": "Fachbegriff: Stimmlippe (Plica vocalis). Wichtig für die Patientenberatung: Flüstern belastet die Stimmbänder stärker als gedacht und ist bei Stimmruhe verboten.",
     "common_mistake": "Plural lautet 'die Stimmbänder' (mit Umlaut ä und -er), nicht 'Stimmbände'.",
     "tier": "specialist",
-    "study_order": 7029,
+    "study_order": 7331,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2223",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.63
   },
   {
     "type": "noun",
@@ -9490,14 +9692,15 @@
     "notes": "ABSOLUTE SICHERHEITSREGEL: Ein Sprechventil darf NIEMALS auf eine geblockte Trachealkanüle gesetzt werden – es besteht sofortige Erstickungsgefahr!",
     "common_mistake": "Vergessen des Entblockens vor dem Aufsetzen des Sprechventils ist ein lebensgefährlicher Pflegefehler.",
     "tier": "specialist",
-    "study_order": 8328,
+    "study_order": 5248,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2224",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.26
   },
   {
     "type": "noun",
@@ -9538,13 +9741,14 @@
     "notes": "Auch Basalzellkarzinom ('weißer Hautkrebs'). Metastasiert extrem selten, wächst aber lokal destruierend. Fadenmarkierung für die Pathologie ist im OP entscheidend!",
     "common_mistake": "Alle Tumorbezeichnungen auf '-om' sind im Deutschen Neutrum: 'das Basaliom', 'das Melanom', 'das Karzinom'.",
     "tier": "specialist",
-    "study_order": 8330,
+    "study_order": 7250,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2225",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.67
   },
   {
     "type": "noun",
@@ -9585,13 +9789,14 @@
     "notes": "Umgangssprachlich: schwarzer Hautkrebs. Sehr bösartig mit früher Metastasierungsneigung; Tumordicke nach Breslow bestimmt den Sicherheitsabstand (1–2 cm).",
     "common_mistake": "Genus ist Neutrum ('das Melanom'), nicht Maskulinum oder Femininum.",
     "tier": "specialist",
-    "study_order": 7030,
+    "study_order": 4143,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2226",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.58
   },
   {
     "type": "noun",
@@ -9632,13 +9837,14 @@
     "notes": "Fachbegriff: Nävusexzision. Ein klinisch auffälliges Muttermal wird immer komplett exzidiert (nicht gelasert), damit eine Histologie möglich ist.",
     "common_mistake": "'Das Muttermal' hat nichts mit der Mutter zu tun im medizinischen Sinn – fachsprachlich heißt es 'der Nävus' (Pl. Nävi).",
     "tier": "common",
-    "study_order": 2068,
+    "study_order": 8023,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2227",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.38
   },
   {
     "type": "noun",
@@ -9679,13 +9885,14 @@
     "notes": "Steriler Hautmarkierungsstift und steriles Einmallineal gehören bei jeder Hauttumor-OP auf den Instrumentiertisch.",
     "common_mistake": "Plural mit Umlaut: 'die Sicherheitsabstände', nicht 'Sicherheitsabstande'.",
     "tier": "specialist",
-    "study_order": 7031,
+    "study_order": 2784,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2228",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.98
   },
   {
     "type": "noun",
@@ -9726,13 +9933,14 @@
     "notes": "In der Dermatologie als Kältechirurgie (ca. -196 °C mit flüssigem Stickstoff) eingesetzt. Patienten darauf hinweisen, die Blase nicht selbst aufzustechen.",
     "common_mistake": "Nicht mit einfacher Eisbeutel-Kühlung nach einer OP verwechseln; in der Dermatochirurgie meint Kryotherapie gezielte Gewebevereisung.",
     "tier": "specialist",
-    "study_order": 8331,
+    "study_order": 7325,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2229",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.64
   },
   {
     "type": "noun",
@@ -9773,13 +9981,14 @@
     "notes": "Arbeitsschutz im OP/Eingriffsraum: Warnleuchte an der Tür einschalten, wellenlängenpassende Schutzbrillen und Rauchgasabsaugung nutzen.",
     "common_mistake": "Aussprache im Deutschen wie im Englischen [ˈleːzɐ], aber das Kompositum wird zusammengeschrieben ('Laserbehandlung').",
     "tier": "specialist",
-    "study_order": 7032,
+    "study_order": 6808,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie/Augen-Praxis Hessen",
     "id": "md-2230",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.82
   },
   {
     "type": "noun",
@@ -9820,13 +10029,14 @@
     "notes": "Fachbegriff: Verruca (meist durch HPV verursacht). Bei Rauchgasentwicklung durch Laser/Kauter ist eine FFP2-Maske und Absaugung wichtig (Viruspartikel im Rauch).",
     "common_mistake": "Nicht verwechseln mit 'Brustwarze' (nipple) – ohne Zusatz meint 'Warze' eine Hautwarze.",
     "tier": "common",
-    "study_order": 2070,
+    "study_order": 2292,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2231",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.16
   },
   {
     "type": "noun",
@@ -9867,13 +10077,14 @@
     "notes": "Chirurgischer Grundsatz: 'Ubi pus, ibi evacua' (Wo Eiter ist, entleere ihn). Abszesswunden werden sekundär heilend offen belassen, nicht primär zugenäht.",
     "common_mistake": "Rechtschreibung mit drei 's' hintereinander: 'Abszessspaltung' (Abszess + Spaltung).",
     "tier": "specialist",
-    "study_order": 7033,
+    "study_order": 7705,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie/Allgemeinchirurgie Hessen",
     "id": "md-2232",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.49
   },
   {
     "type": "noun",
@@ -9914,13 +10125,14 @@
     "notes": "Fachbegriff: Paronychie (Nagelwallentzündung) bzw. Panaritium (tiefe Fingerinfektion). Bei eingewachsenem Zehennagel (Unguis incarnatus) erfolgt oft eine Keilresektion nach Emmert in Oberst-Leitungsanästhesie.",
     "common_mistake": "Oft werden 'Nagelbettentzündung' und 'Nagelpilz' (Onychomykose) von Patienten verwechselt.",
     "tier": "specialist",
-    "study_order": 7034,
+    "study_order": 9094,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2233",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.86
   },
   {
     "type": "noun",
@@ -9961,13 +10173,14 @@
     "notes": "In der Fußpflege und Chirurgie besonders bei Diabetikern hochrelevant (diabetisches Fußsyndrom – keine Selbstbehandlung bei Neuropathie!).",
     "common_mistake": "Plural mit Umlaut: 'die Zehennägel', nicht 'Zehennagel' oder 'Zehennageln'.",
     "tier": "common",
-    "study_order": 2071,
+    "study_order": 3580,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2234",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.73
   },
   {
     "type": "noun",
@@ -10008,13 +10221,14 @@
     "notes": "Besteht meist aus Titan oder Keramik (Zirkonoxid) und ersetzt die natürliche Zahnwurzel. Eine Entzündung am Implantat heißt Periimplantitis.",
     "common_mistake": "Alle Wörter auf '-implantat' sind Neutrum ('das Zahnimplantat', 'das Cochlea-Implantat').",
     "tier": "specialist",
-    "study_order": 7035,
+    "study_order": 6454,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG-Praxis Hessen",
     "id": "md-2235",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.93
   },
   {
     "type": "noun",
@@ -10055,13 +10269,14 @@
     "notes": "Fachbegriff: Articulatio temporomandibularis. Funktionsstörungen werden als CMD (Craniomandibuläre Dysfunktion) bezeichnet.",
     "common_mistake": "Genus ist Neutrum ('das Kiefergelenk' wie 'das Gelenk'), nicht Maskulinum wie 'der Kiefer'.",
     "tier": "specialist",
-    "study_order": 7036,
+    "study_order": 5427,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG-Praxis Hessen",
     "id": "md-2236",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.22
   },
   {
     "type": "noun",
@@ -10102,13 +10317,14 @@
     "notes": "Man unterscheidet den harten Gaumen (Palatum durum, vorne) und den weichen Gaumen (Palatum molle / Gaumensegel, hinten).",
     "common_mistake": "Nicht verwechseln mit 'Daumen' (thumb)! Gaumen = palate, Daumen = thumb.",
     "tier": "specialist",
-    "study_order": 7037,
+    "study_order": 2020,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/HNO-Praxis Hessen",
     "id": "md-2237",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.27
   },
   {
     "type": "noun",
@@ -10149,13 +10365,14 @@
     "notes": "Wichtiger Kontrollpunkt nach Nasen- und Tonsillen-OPs: Eine Blutstraße an der Rachenhinterwand weist auf eine aktive Nachblutung hin!",
     "common_mistake": "Plural mit Umlaut: 'die Rachenwände' (nicht 'Rachenwande').",
     "tier": "specialist",
-    "study_order": 7038,
+    "study_order": 2491,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2238",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.09
   },
   {
     "type": "noun",
@@ -10196,13 +10413,14 @@
     "notes": "Fachbegriff: Concha nasalis (inferior, media, superior). Die operative Verkleinerung heißt Muschelkaustik oder Conchotomie.",
     "common_mistake": "'Muschel' bedeutet im Alltag 'shell/mussel', in der HNO bezeichnet 'Nasenmuschel' die muschelförmigen Strukturen in der Nasenhöhle.",
     "tier": "specialist",
-    "study_order": 8333,
+    "study_order": 6880,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2239",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.79
   },
   {
     "type": "noun",
@@ -10243,13 +10461,14 @@
     "notes": "Fachbegriff: Os ethmoidale (Siebbeinzellen = Cellulae ethmoidales). Sehr dünne Knochenwand zur Orbita (Lamina papyracea) -> postoperativ immer auf Lidhämatom und Visus achten!",
     "common_mistake": "Genus ist Neutrum ('das Siebbein'), da anatomische Knochen auf '-bein' immer Neutrum sind (das Jochbein, das Nasenbein).",
     "tier": "specialist",
-    "study_order": 8335,
+    "study_order": 8354,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2240",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.26
   },
   {
     "type": "noun",
@@ -10290,13 +10509,14 @@
     "notes": "Fachbegriff: Sinus frontalis. FESS steht für Functional Endoscopic Sinus Surgery (funktionelle endoskopische Nasennebenhöhlenchirurgie).",
     "common_mistake": "Nicht mit 'Kieferhöhle' (Sinus maxillaris, in der Wange) verwechseln.",
     "tier": "specialist",
-    "study_order": 7039,
+    "study_order": 6593,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2241",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.89
   },
   {
     "type": "noun",
@@ -10337,13 +10557,14 @@
     "notes": "Fachbegriff: Sinus maxillaris. Eine Eröffnung zur Mundhöhle heißt Mund-Antrum-Verbindung (MAV) – wichtiges Thema in MKG und HNO.",
     "common_mistake": "Oft wird der Artikel von 'der Kiefer' übernommen; korrekt ist 'die Kieferhöhle' (wegen 'die Höhle').",
     "tier": "specialist",
-    "study_order": 7040,
+    "study_order": 6292,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – MKG/HNO-Praxis Hessen",
     "id": "md-2242",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.98
   },
   {
     "type": "noun",
@@ -10384,12 +10605,13 @@
     "notes": "Das Mittelohr (Auris media) liegt hinter dem Trommelfell und enthält die drei Gehörknöchelchen (Hammer, Amboss, Steigbügel).",
     "common_mistake": "Plural lautet 'die Mittelohren' (wie 'das Ohr – die Ohren').",
     "tier": "specialist",
-    "study_order": 7041,
+    "study_order": 5216,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2243",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.27
   },
   {
     "type": "noun",
@@ -10430,13 +10652,14 @@
     "notes": "Fachbegriff: Auris interna. Besteht aus Hörschnecke (Cochlea) und Gleichgewichtsorgan (Vestibularorgan).",
     "common_mistake": "Verwechslung von Mittelohr (Schallleitung) und Innenohr (Schallempfindung + Gleichgewicht).",
     "tier": "specialist",
-    "study_order": 7042,
+    "study_order": 4720,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2244",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.43
   },
   {
     "type": "noun",
@@ -10477,13 +10700,14 @@
     "notes": "Fachbegriff: Vestibularorgan. Nach Ohr-OPs immer auf Nystagmus (Augenzittern), Schwindel und Übelkeit achten und Antiemetika nach Anordnung bereithalten.",
     "common_mistake": "Das Fugen-s nicht vergessen: 'Gleichgewichtsorgan' (nicht 'Gleichgewichtorgan').",
     "tier": "specialist",
-    "study_order": 7043,
+    "study_order": 6918,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2245",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.78
   },
   {
     "type": "noun",
@@ -10524,13 +10748,14 @@
     "notes": "Fachbegriff: Ossicula auditus (Malleus, Incus, Stapes). Im OP werden extrem feine Mikroinstrumente und Titanprothesen (PORP/TORP) genutzt.",
     "common_mistake": "Singular und Plural sind gleich ('das Gehörknöchelchen' / 'die Gehörknöchelchen'), und alle '-chen'-Wörter sind Neutrum.",
     "tier": "specialist",
-    "study_order": 8336,
+    "study_order": 6862,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2246",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.8
   },
   {
     "type": "noun",
@@ -10571,13 +10796,14 @@
     "notes": "Häufig als CI abgekürzt. WICHTIG für die OP-Pflege: Keine monopolare HF-Chirurgie am Kopf/Hals (nur bipolar!), und vor MRT immer den Implantatausweis prüfen.",
     "common_mistake": "Aussprache: 'Cochlea' mit [k] und [x] -> [ˈkɔxlea], nicht englisch [ˈkɒkliə].",
     "tier": "specialist",
-    "study_order": 8337,
+    "study_order": 4643,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2247",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.45
   },
   {
     "type": "noun",
@@ -10618,13 +10844,14 @@
     "notes": "Fachbegriff: Audiometrie (Tonaudiogramm / Sprachaudiogramm). Gehört zur obligaten präoperativen Diagnostik vor jeder Ohr-OP.",
     "common_mistake": "Im Plural meist 'die Hörtests' (umgangssprachlich und klinisch üblicher als 'Hörteste').",
     "tier": "common",
-    "study_order": 2073,
+    "study_order": 3524,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – HNO-Praxis Hessen",
     "id": "md-2248",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.75
   },
   {
     "type": "noun",
@@ -10665,13 +10892,14 @@
     "notes": "Fachbegriff: Visusprüfung. Im klinischen Befund wird das Ergebnis als Visus (z. B. Visus cc 0,8) festgehalten.",
     "common_mistake": "Nicht mit 'Sehkraft' verwechseln – der Sehtest ist die Untersuchung, die Sehkraft (der Visus) ist das Ergebnis.",
     "tier": "common",
-    "study_order": 2075,
+    "study_order": 4246,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2249",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.55
   },
   {
     "type": "noun",
@@ -10712,13 +10940,14 @@
     "notes": "Die Untersuchung des Gesichtsfelds heißt Perimetrie. Ein plötzlicher 'Vorhang' oder Schatten im Gesichtsfeld ist ein klassisches Notfallzeichen für eine Netzhautablösung.",
     "common_mistake": "'Gesicht' meint hier historisch das Sehen ('visual'), nicht das Antlitz ('face')! Deshalb bedeutet Gesichtsfeld 'visual field'.",
     "tier": "specialist",
-    "study_order": 7044,
+    "study_order": 4741,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2250",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.42
   },
   {
     "type": "noun",
@@ -10759,12 +10988,13 @@
     "notes": "Fachbegriff: Nervus opticus (II. Hirnnerv). Bei retrobulbärer Nachblutung nach Augen- oder MKG-OP droht Erblindung durch Druck auf den Sehnerv (sofortige Entlastung!).",
     "common_mistake": "Der Plural lautet 'die Sehnerven' (nicht 'die Sehnerve').",
     "tier": "specialist",
-    "study_order": 7045,
+    "study_order": 4440,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2251",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.5
   },
   {
     "type": "noun",
@@ -10805,13 +11035,14 @@
     "notes": "Fachbegriff: Konjunktiva. Eine Bindehautentzündung heißt Konjunktivitis, eine starke Schwellung Chemosis.",
     "common_mistake": "Verwechslung von Bindehaut (Konjunktiva) und Hornhaut (Cornea); die Bindehaut bedeckt das Weiße des Auges und die Lidinnenseite.",
     "tier": "specialist",
-    "study_order": 7046,
+    "study_order": 5570,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2252",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.18
   },
   {
     "type": "noun",
@@ -10852,13 +11083,14 @@
     "notes": "Doppelbedeutung in der Medizin: Im Augen-OP bedeutet Lederhaut 'Sklera' (weiße Augenhaut); in der Dermatologie bezeichnet es 'Dermis/Korium' (mittlere Hautschicht).",
     "common_mistake": "Im Befund immer aus dem Kontext (Auge vs. Haut) klären, ob Sklera oder Dermis gemeint ist.",
     "tier": "specialist",
-    "study_order": 8338,
+    "study_order": 5548,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie/Dermatochirurgie Hessen",
     "id": "md-2253",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.19
   },
   {
     "type": "noun",
@@ -10899,13 +11131,14 @@
     "notes": "Fachbegriff: Iris. Eine Entzündung heißt Iritis (Uveitis anterior). Bei perforierenden Augenverletzungen kann es zu einem Irisprolaps kommen.",
     "common_mistake": "Im Deutschen wörtlich 'rainbow skin' – nicht verwechseln mit der Pupille (das schwarze Sehloch in der Mitte der Regenbogenhaut).",
     "tier": "specialist",
-    "study_order": 7047,
+    "study_order": 6982,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2254",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.76
   },
   {
     "type": "noun",
@@ -10946,13 +11179,14 @@
     "notes": "Wischrichtung bei der Augenpflege: vom äußeren zum inneren Augenwinkel (um Sekret nicht in den Tränenkanal zu verschleppen, und bei Infektion immer frische Kompresse pro Auge!).",
     "common_mistake": "Plural mit Umlaut und -er: 'die Lidränder', nicht 'Lidrande'.",
     "tier": "specialist",
-    "study_order": 7048,
+    "study_order": 7552,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2255",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.55
   },
   {
     "type": "noun",
@@ -10993,13 +11227,14 @@
     "notes": "Fachbegriff: Chalazion. Im Gegensatz zum akuten Gerstenkorn ist das Hagelkorn eine chronische, meist schmerzlose granulomatöse Entzündung und wird oft von der Lidinnenseite eröffnet.",
     "common_mistake": "Häufige Verwechslung mit 'Gerstenkorn' (Hordeolum = akut, bakteriell, schmerzhaft).",
     "tier": "specialist",
-    "study_order": 7049,
+    "study_order": 5468,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2256",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.21
   },
   {
     "type": "noun",
@@ -11040,13 +11275,14 @@
     "notes": "Fachbegriff: Hordeolum (meist Staphylokokken). Merksatz: Gerstenkorn = akut, rot, schmerzhaft; Hagelkorn = chronisch, derb, schmerzlos.",
     "common_mistake": "Patienten wenden oft feuchte Kamillenumschläge an – am Auge kontraindiziert wegen Allergie- und Keimgefahr!",
     "tier": "specialist",
-    "study_order": 7050,
+    "study_order": 5537,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "id": "md-2257",
     "tier_basis": "ai_estimate",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.19
   },
   {
     "type": "noun",
@@ -11087,13 +11323,14 @@
     "notes": "Fachbegriff: Saccus lacrimalis (Entzündung: Dakryozystitis). Achtung: Umgangssprachlich meint der Plural 'Tränensäcke' meist geschwollene Unterlider (kosmetisch).",
     "common_mistake": "Verwechslung zwischen der anatomischen Struktur 'Tränensack' (am inneren Lidwinkel) und kosmetischen 'Tränensäcken' unter den Augen.",
     "tier": "specialist",
-    "study_order": 7051,
+    "study_order": 6062,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie/HNO-Praxis Hessen",
     "id": "md-2258",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.04
   },
   {
     "type": "noun",
@@ -11134,14 +11371,15 @@
     "notes": "Gängige Formen: Stanzbiopsie (Punch), Shave-Biopsie (oberflächlich) und Exzisionsbiopsie (vollständige Entfernung). Probenverwechslung unbedingt vermeiden!",
     "common_mistake": "Wichtig: Bei Verdacht auf bullöse Dermatosen (Immunfluoreszenz) darf die Probe oft NICHT in Formalin, sondern in NaCl/Spezialmedium – immer beim Arzt rückfragen!",
     "tier": "specialist",
-    "study_order": 7052,
+    "study_order": 8762,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2259",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.11
   },
   {
     "type": "noun",
@@ -11182,13 +11420,14 @@
     "notes": "Da tiefe Dornwarzen stark bluten können, nach der Abtragung einen gut gepolsterten Druckverband anlegen.",
     "common_mistake": "Schreibweise mit '-n-' als Fugenelement: 'Warzenentfernung' (nicht 'Warzeentfernung').",
     "tier": "specialist",
-    "study_order": 7053,
+    "study_order": 6245,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2260",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -11229,13 +11468,14 @@
     "notes": "Verbrennungsnarben neigen zu Kontrakturen (Narbensträngen), Juckreiz und hypertropher Verdickung; konsequente Hautpflege und UV-Schutz sind essenziell.",
     "common_mistake": "Kompositum mit Fugen-s: 'Verbrennungsnarbe' (nicht 'Verbrennungnarbe').",
     "tier": "specialist",
-    "study_order": 7054,
+    "study_order": 4409,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2261",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.51
   },
   {
     "type": "noun",
@@ -11276,13 +11516,14 @@
     "notes": "In der Dermatochirurgie wird bei zweizeitigem Vorgehen der Hautdefekt zunächst mit Epigard (Kunsthaut) abgedeckt, bis R0 (tumorfrei) bestätigt ist.",
     "common_mistake": "Das Genus ist Maskulinum ('der Hautdefekt' wegen 'der Defekt'), nicht Femininum wie 'die Haut'.",
     "tier": "specialist",
-    "study_order": 7055,
+    "study_order": 3079,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2262",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.88
   },
   {
     "type": "noun",
@@ -11323,13 +11564,14 @@
     "notes": "Sehr häufiger Fachbegriff auf OP-Plänen in der Dermatochirurgie, Plastischen Chirurgie und MKG.",
     "common_mistake": "Oft wird wörtlich 'Defektbedeckung' gesagt; im klinischen Deutsch ist der stehende Terminus immer 'Defektdeckung'.",
     "tier": "specialist",
-    "study_order": 8339,
+    "study_order": 3088,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie/MKG-Praxis Hessen",
     "id": "md-2263",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.88
   },
   {
     "type": "noun",
@@ -11370,13 +11612,14 @@
     "notes": "Synonym zu 'Entnahmestelle' bzw. 'Spenderstelle'; Gegenstück ist das 'Empfängerareal'.",
     "common_mistake": "Genus ist Neutrum ('das Spenderareal' wegen 'das Areal'), nicht Maskulinum wie 'der Spender'.",
     "tier": "specialist",
-    "study_order": 8340,
+    "study_order": 3825,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2264",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.67
   },
   {
     "type": "noun",
@@ -11417,12 +11660,13 @@
     "notes": "Auch 'Empfängerbett' genannt. Die drei häufigsten Gründe für Transplantatverlust im Empfängerareal sind Hämatom, Infektion und Scherkräfte.",
     "common_mistake": "Neutrum: 'das Empfängerareal', Plural 'die Empfängerareale'.",
     "tier": "specialist",
-    "study_order": 8341,
+    "study_order": 3091,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie-Praxis Hessen",
     "id": "md-2265",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.88
   },
   {
     "type": "verb",
@@ -11462,7 +11706,7 @@
     "notes": "Trennbares Verb mit Hilfsverb 'sein' (Zustandsveränderung): 'Das Transplantat ist reizlos eingeheilt.' Wichtig in MKG und Dermatochirurgie.",
     "common_mistake": "Oft wird fälschlich 'haben' statt 'sein' im Perfekt genutzt; korrekt: 'ist eingeheilt' (nicht 'hat eingeheilt').",
     "tier": "specialist",
-    "study_order": 6047,
+    "study_order": 8623,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie/MKG-Praxis Hessen",
     "reflexive": false,
@@ -11473,7 +11717,8 @@
     "case_gov": "intransitiv (in + Akk.)",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.16
   },
   {
     "type": "verb",
@@ -11513,7 +11758,7 @@
     "notes": "Trennbares starkes Verb mit Vokalwechsel (stößt ab – stieß ab – abgestoßen). Substantiv: die Abstoßung / Abstoßungsreaktion.",
     "common_mistake": "Oft wird der Vokalwechsel in der 3. Person Singular vergessen: korrekt 'der Körper stößt es ab' (nicht 'stoßt ab').",
     "tier": "specialist",
-    "study_order": 6049,
+    "study_order": 2080,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Dermatochirurgie/HNO-Praxis Hessen",
     "reflexive": false,
@@ -11524,7 +11769,8 @@
     "case_gov": "+ Akkusativ",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.24
   },
   {
     "type": "verb",
@@ -11564,7 +11810,7 @@
     "notes": "Im Augen-OP wird 'ein Auge tropfen' (transitiv) sehr häufig als Kurzform für 'Augentropfen verabreichen' verwendet.",
     "common_mistake": "Bei mehreren Augentropfen-Präparaten immer mindestens 5–10 Minuten Abstand zwischen den einzelnen Präparaten lassen, sonst wird der erste Tropfen ausgespült.",
     "tier": "common",
-    "study_order": 1645,
+    "study_order": 504,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie-Praxis Hessen",
     "reflexive": false,
@@ -11575,7 +11821,8 @@
     "case_gov": "+ Akkusativ (in + Akk.)",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.17
   },
   {
     "type": "verb",
@@ -11615,7 +11862,7 @@
     "notes": "Gehobener und sanfter als 'tropfen'; beschreibt das gezielte, vorsichtige Einbringen einzelner Tropfen (auch 'einträufeln').",
     "common_mistake": "In der 1. Person Singular fällt oft das 'e' vor dem 'l' weg: 'ich träufle' (üblicher als 'ich träufele').",
     "tier": "specialist",
-    "study_order": 7483,
+    "study_order": 5180,
     "reviewed": false,
     "source_note": "Klinische Fachsprache Chirurgie – Ophthalmologie/HNO-Praxis Hessen",
     "reflexive": false,
@@ -11627,7 +11874,8 @@
     "case_gov": "+ Akkusativ (in/auf + Akk.)",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.28
   },
   {
     "type": "noun",
@@ -11667,13 +11915,14 @@
     "notes": "In deutschen Kliniken oft als 'EZ' in der Kurve abgekürzt (z. B. 'guter EZ', 'reduzierter EZ'). Wichtig für das präoperative Risiko-Screening (NRS 2002).",
     "common_mistake": "Oft wird der Artikel falsch gewählt ('das Ernährungszustand') – korrekt ist 'der', da der Kopf des Kompositums 'der Zustand' ist.",
     "tier": "common",
-    "study_order": 4178,
+    "study_order": 6384,
     "reviewed": false,
     "source_note": "Klinischer Pflegewortschatz Chirurgie & Innere Medizin (Hessen)",
     "id": "md-2270",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.95
   },
   {
     "type": "noun",
@@ -11713,12 +11962,13 @@
     "notes": "Plural mit Umlaut: 'die Ernährungspläne'. Häufig bei Diabetes, Adipositas oder nach viszeralchirurgischen Eingriffen.",
     "common_mistake": "Häufiger Fehler bei der Präposition: 'sich an den Ernährungsplan halten' (Akkusativ), nicht 'in den Ernährungsplan'.",
     "tier": "common",
-    "study_order": 2076,
+    "study_order": 4582,
     "reviewed": false,
     "source_note": "Klinischer Pflegewortschatz Chirurgie & Innere Medizin (Hessen)",
     "id": "md-2271",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.46
   }
 ]

@@ -8,11 +8,28 @@ const spState = {
   activePromptId: null
 };
 
-export function cleanupSpeaking() {
+function clearTimer() {
   if (spState.timerId) {
     clearInterval(spState.timerId);
     spState.timerId = null;
   }
+}
+
+// Record yourself: the answer stays in memory on this device only (a blob URL), nothing is uploaded or saved.
+const rec = { mr: null, stream: null, url: null };
+export function canRecord() {
+  return !!(typeof navigator !== 'undefined' && navigator.mediaDevices && navigator.mediaDevices.getUserMedia && typeof window !== 'undefined' && window.MediaRecorder);
+}
+function stopRecording() {
+  try { if (rec.mr && rec.mr.state !== 'inactive') rec.mr.stop(); } catch (e) { /* already stopped */ }
+  if (rec.stream) rec.stream.getTracks().forEach((t) => t.stop());
+  rec.stream = null;
+  rec.mr = null;
+}
+
+export function cleanupSpeaking() {
+  clearTimer();
+  stopRecording();
 }
 
 export function renderSpeaking(container, ctx) {
@@ -109,6 +126,21 @@ export function renderSpeaking(container, ctx) {
           <strong id="sp-timer-display" style="font-size:1.2rem;">${prompt.seconds}s</strong>
           ${isSpeechRecognitionSupported() ? `<button class="btn" id="sp-dictate">🎤 Browser Transcript</button>` : ''}
         </div>
+        ${canRecord() ? `<div class="callout" style="margin:0 0 0.8rem;">
+          <strong>Record yourself and listen back</strong>
+          <p class="small muted" style="margin:0.2rem 0 0.5rem;">Stays on this phone only and is gone when you leave the page. Listen for: clear main point, pauses, endings (-en, -er), word stress. The app cannot grade pronunciation; a colleague or teacher can.</p>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;">
+            <button class="btn" id="sp-rec">🎙 Record</button>
+            <button class="btn" id="sp-rec-stop" disabled>■ Stop</button>
+            <audio id="sp-rec-audio" controls ${rec.url ? `src="${rec.url}"` : 'class="hidden"'} style="max-width:100%;"></audio>
+          </div>
+        </div>` : ''}
+        ${prompt.model_answer ? `<details class="callout" style="margin:0 0 0.8rem;">
+          <summary><strong>Model answer</strong> <span class="small muted">(open after you have tried it yourself)</span></summary>
+          <p style="margin:0.5rem 0;">${esc(prompt.model_answer)}</p>
+          <button class="btn btn-sm btn-ghost sp-say" data-text="${esc(prompt.model_answer)}">🔊 Listen</button>
+          <p class="small muted" style="margin:0.4rem 0 0;">One possible answer, AI-drafted and not checked by a native speaker.</p>
+        </details>` : ''}
         <div class="form-row">
           <label for="sp-notes">Draft / Speech Transcript (optional — browser speech recognition only transcribes, does not grade pronunciation)</label>
           <textarea id="sp-notes" rows="4" placeholder="Speak out loud first, or use browser transcription to review your phrasing…"></textarea>
@@ -129,17 +161,43 @@ export function renderSpeaking(container, ctx) {
     };
     const disp = body.querySelector('#sp-timer-display');
     body.querySelector('#sp-start-timer').onclick = () => {
-      cleanupSpeaking();
+      clearTimer();
       spState.remaining = prompt.seconds;
       disp.textContent = `${spState.remaining}s`;
       spState.timerId = setInterval(() => {
         if (!disp.isConnected) { cleanupSpeaking(); return; }
         spState.remaining -= 1;
         disp.textContent = spState.remaining > 0 ? `${spState.remaining}s` : 'Time up!';
-        if (spState.remaining <= 0) cleanupSpeaking();
+        if (spState.remaining <= 0) clearTimer();
       }, 1000);
     };
-    body.querySelector('#sp-stop-timer').onclick = () => cleanupSpeaking();
+    body.querySelector('#sp-stop-timer').onclick = () => clearTimer();
+    const recBtn = body.querySelector('#sp-rec');
+    if (recBtn) {
+      const stopBtn = body.querySelector('#sp-rec-stop');
+      const audio = body.querySelector('#sp-rec-audio');
+      recBtn.onclick = async () => {
+        stopRecording();
+        try {
+          rec.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        } catch (err) {
+          toast('Microphone not available: ' + (err && err.message ? err.message : err));
+          return;
+        }
+        const chunks = [];
+        rec.mr = new MediaRecorder(rec.stream);
+        rec.mr.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+        rec.mr.onstop = () => {
+          if (rec.url) URL.revokeObjectURL(rec.url);
+          rec.url = chunks.length ? URL.createObjectURL(new Blob(chunks, { type: chunks[0].type || 'audio/webm' })) : null;
+          if (audio.isConnected && rec.url) { audio.src = rec.url; audio.classList.remove('hidden'); }
+          recBtn.disabled = false; recBtn.textContent = '🎙 Record again'; stopBtn.disabled = true;
+        };
+        rec.mr.start();
+        recBtn.disabled = true; recBtn.textContent = '● Recording …'; stopBtn.disabled = false;
+      };
+      stopBtn.onclick = () => stopRecording();
+    }
     body.querySelector('#sp-log-done').onclick = () => {
       recordActivity(progress, 1);
       toast('Speaking drill logged toward today’s target.');

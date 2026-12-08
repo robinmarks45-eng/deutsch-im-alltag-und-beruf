@@ -3,12 +3,16 @@
 // progress.genus = { <vocab id>: { a: [right, wrong], p: [right, wrong], t: lastTimestamp } }
 //   a = article answers, p = plural answers. Nothing else in progress is touched.
 
+import { handedIds } from './daily.js';
+
 export const ARTICLES = ['der', 'die', 'das'];
 export const NO_PLURAL = 'kein Plural';
 
-/** Nouns that can be drilled: a plain der/die/das article (not "der/die") and a one-word headword. */
+/** Nouns that can be drilled: a plain der/die/das article (not "der/die"), a one-word headword, and not a
+ *  plural-only headword (die Leukozyten, die Eltern): their "die" is the plural article, not the gender. */
 export function isDrillable(v) {
-  return !!v && v.type === 'noun' && ARTICLES.includes(String(v.article || '').trim()) && !!v.de && !/\s/.test(v.de.trim());
+  return !!v && v.type === 'noun' && ARTICLES.includes(String(v.article || '').trim()) && !!v.de && !/\s/.test(v.de.trim())
+    && v.plural_note !== 'plural only';
 }
 
 /** Has a real plural form to ask for (not "–"). */
@@ -20,11 +24,7 @@ export function hasPlural(v) {
 /** Ids the learner has already met: practised in Train, or in a Daily batch / level set already handed out. */
 export function seenIds(progress, dailyData) {
   const out = new Set(Object.keys((progress && progress.srs) || {}));
-  const days = (progress && progress.daily && progress.daily.days) || {};
-  const handed = new Set(Object.values(days).flatMap((x) => (Array.isArray(x) ? x : [x])).filter(Number.isInteger));
-  ((dailyData && dailyData.batches) || []).forEach((b, i) => {
-    if (handed.has(i)) (Array.isArray(b) ? b : (b && b.ids) || []).forEach((id) => out.add(id));
-  });
+  handedIds(progress, dailyData).forEach((id) => out.add(id));
   ((progress && progress.daily && progress.daily.sets) || []).forEach((s) => (s.ids || []).forEach((id) => out.add(id)));
   return out;
 }
@@ -116,7 +116,7 @@ const VARIANTS = {
   klima: ['klimas', 'klimate', 'klimata'], visum: ['visa', 'visen'], skala: ['skalen', 'skalas'],
   pizza: ['pizzas', 'pizzen'], thema: ['themen', 'themata'], komma: ['kommas', 'kommata'], mensa: ['mensen', 'mensas'],
   dekubitus: ['dekubitus', 'dekubiti'], bolus: ['boli', 'bolusse'], fokus: ['fokusse', 'foki'], tubus: ['tuben', 'tubusse'],
-  status: ['status'], modus: ['modi'], spektrum: ['spektren', 'spektra'], forum: ['foren', 'fora', 'forums'],
+  status: ['status'], modus: ['modi'], delir: ['delire', 'delirien'], geschmack: ['geschmäcker', 'geschmäcke'], spektrum: ['spektren', 'spektra'], forum: ['foren', 'fora', 'forums'],
   bau: ['bauten', 'baue'], wagen: ['wagen', 'wägen'], bogen: ['bogen', 'bögen'], kragen: ['kragen', 'krägen'],
   magen: ['magen', 'mägen'], laden: ['läden', 'laden'], kasten: ['kästen', 'kasten'], schal: ['schals', 'schale'],
   park: ['parks', 'parke'], saal: ['säle'], stau: ['staus', 'staue'], lexikon: ['lexika', 'lexiken'], album: ['alben']

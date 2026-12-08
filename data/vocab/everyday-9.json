@@ -41,13 +41,14 @@
     "notes": "Almost always used reflexively ('sich lohnen') in modern everyday German. With 'für + Akk.': 'Es lohnt sich für mich.'",
     "common_mistake": "Omitting the reflexive pronoun 'sich' (wrong: 'Es lohnt' instead of 'Es lohnt sich').",
     "tier": "common",
-    "study_order": 2286,
+    "study_order": 4370,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1499",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "verb",
@@ -91,13 +92,14 @@
     "notes": "Transitive 'löschen' is always weak (löschte, gelöscht). Note the intransitive verb 'erlöschen' (to go out/expire) is strong.",
     "common_mistake": "Confusing 'löschen' (to delete/extinguish) with 'lösen' (to solve/loosen).",
     "tier": "common",
-    "study_order": 2287,
+    "study_order": 1656,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1500",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.72
   },
   {
     "type": "verb",
@@ -141,13 +143,14 @@
     "notes": "Intransitive verb. To say 'to lie to someone', you must use the separable verb 'jmdn. (Akk.) anlügen'.",
     "common_mistake": "Saying 'Ich lüge dich nicht' instead of 'Ich lüge dich nicht an' or using weak 'lügte' instead of 'log'.",
     "tier": "common",
-    "study_order": 2288,
+    "study_order": 2138,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1501",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.6
   },
   {
     "type": "verb",
@@ -191,13 +194,14 @@
     "notes": "Base verb of 'die Mahnung' (payment reminder / dunning letter) — a crucial everyday word in Germany.",
     "common_mistake": "Confusing 'mahnen' (to urge/send a reminder) with 'abmahnen' (to issue a formal employment/legal warning).",
     "tier": "common",
-    "study_order": 4662,
+    "study_order": 7027,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1502",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.49
   },
   {
     "type": "verb",
@@ -241,13 +245,14 @@
     "notes": "Use 'malen' for painting with colors/brushes and 'zeichnen' for drawing with pencils/pens. For painting walls, 'streichen' is more idiomatic.",
     "common_mistake": "Confusing 'malen' (to paint) with 'mahlen' (to grind, e.g., Kaffee mahlen).",
     "tier": "common",
-    "study_order": 2289,
+    "study_order": 2859,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1503",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.45
   },
   {
     "type": "verb",
@@ -291,13 +296,14 @@
     "notes": "Used impersonally with 'es' + 'an + Dativ'. Note: when 'an + Dativ' is placed at the start of the sentence, 'es' is still required ('An Zeit mangelt es uns').",
     "common_mistake": "Using a personal subject like 'Wir mangeln an Zeit' instead of impersonal 'Es mangelt uns an Zeit'.",
     "tier": "common",
-    "study_order": 4663,
+    "study_order": 7701,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1504",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.27
   },
   {
     "type": "verb",
@@ -341,13 +347,14 @@
     "notes": "Strong verb (mied, gemieden). Slightly more direct than 'vermeiden' — 'meiden' is especially common for places, people, foods, and sunlight.",
     "common_mistake": "Conjugating it as a weak verb ('meidete', 'gemeidet') instead of strong ('mied', 'gemieden').",
     "tier": "common",
-    "study_order": 4664,
+    "study_order": 5593,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1505",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "verb",
@@ -391,13 +398,14 @@
     "notes": "Used for both meaning/intent ('Was meinst du damit?') and opinion ('Ich meine, dass...'). 'Das meine ich auch' means 'I think so too'.",
     "common_mistake": "Confusing 'meinen' (person means/thinks) with 'bedeuten' (a word or sign means).",
     "tier": "common",
-    "study_order": 2290,
+    "study_order": 26,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1506",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.65
   },
   {
     "type": "verb",
@@ -441,12 +449,13 @@
     "notes": "Without reflexive pronoun = 'to notice'. With dative reflexive pronoun ('sich Dat. etw. merken') = 'to memorize/keep in mind'.",
     "common_mistake": "Using accusative 'mich' instead of dative 'mir' when meaning 'remember' (correct: Ich merke mir das).",
     "tier": "common",
-    "study_order": 2291,
+    "study_order": 1768,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1507",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.69
   },
   {
     "type": "verb",
@@ -490,13 +499,14 @@
     "notes": "With 'sich einmischen in + Akk.', it means 'to interfere/meddle in'. Participle 'gemischt' is also a common adjective (gemischte Gefühle).",
     "common_mistake": "Confusing 'mischen' (mix) with 'sich einmischen' (interfere).",
     "tier": "common",
-    "study_order": 2292,
+    "study_order": 3982,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1508",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.23
   },
   {
     "type": "verb",
@@ -540,13 +550,14 @@
     "notes": "Inseparable verb with prefix 'miss-' — therefore Partizip II has NO 'ge-' ('misstraut'). Always takes the dative case, just like 'vertrauen'.",
     "common_mistake": "Writing 'gemisstraut' or using accusative instead of dative (correct: Ich misstraue ihm).",
     "tier": "common",
-    "study_order": 4665,
+    "study_order": 5756,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1509",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.82
   },
   {
     "type": "verb",
@@ -590,13 +601,14 @@
     "notes": "Takes 'haben' as auxiliary and 'in + Akkusativ' (geographic or figurative) or sometimes 'in + Dativ' in figurative 'münden in einer Lösung'.",
     "common_mistake": "Using 'sein' instead of 'haben' in Perfekt (correct: Der Fluss hat ins Meer gemündet).",
     "tier": "common",
-    "study_order": 5608,
+    "study_order": 6403,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1510",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.67
   },
   {
     "type": "verb",
@@ -640,13 +652,14 @@
     "notes": "Very descriptive verb for quiet, indistinct speech — useful when documenting a drowsy or confused patient's speech.",
     "common_mistake": "Dropping the 'l' or misspelling 'ich murmele' (also accepted: 'ich murmle').",
     "tier": "common",
-    "study_order": 4666,
+    "study_order": 7589,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1511",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.31
   },
   {
     "type": "verb",
@@ -690,13 +703,14 @@
     "notes": "Often implies a critical, curious, or evaluating gaze. Note: the adjective 'gemustert' means 'patterned' (e.g., ein gemustertes Kleid).",
     "common_mistake": "Confusing the verb 'mustern' (to scrutinize) with the noun 'das Muster' (pattern/sample).",
     "tier": "common",
-    "study_order": 5609,
+    "study_order": 6785,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1512",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.57
   },
   {
     "type": "verb",
@@ -740,13 +754,14 @@
     "notes": "Reflexive verb with dative object (sich + Dat.). Note that despite expressing movement, it takes 'haben' because it is reflexive!",
     "common_mistake": "Using 'sein' instead of 'haben' (correct: Er hat sich dem Haus genähert, NOT ist sich genähert).",
     "tier": "common",
-    "study_order": 4667,
+    "study_order": 5106,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1513",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -790,13 +805,14 @@
     "notes": "In modern German, 'ernähren' is used for everyday nutrition/diet, while simple 'nähren' is very common figuratively with Hoffnung, Zweifel, Verdacht, or Gerüchte.",
     "common_mistake": "Using 'nähren' instead of 'sich ernähren' for everyday eating habits (correct: sich gesund ernähren).",
     "tier": "common",
-    "study_order": 5610,
+    "study_order": 7422,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1514",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.38
   },
   {
     "type": "verb",
@@ -840,13 +856,14 @@
     "notes": "Always lighthearted and affectionate (unlike 'ärgern' or 'mobben', which are negative/hurtful).",
     "common_mistake": "Using 'necken' for serious bullying or annoying (use 'ärgern' or 'mobben' instead).",
     "tier": "common",
-    "study_order": 5611,
+    "study_order": 8709,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1515",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.83
   },
   {
     "type": "verb",
@@ -890,13 +907,14 @@
     "notes": "Super useful in nursing: 'zu Thrombosen/Ödemen/Stürzen neigen' (to be prone to...). Also reflexive: 'Der Tag neigt sich dem Ende zu.'",
     "common_mistake": "Using 'für' instead of 'zu + Dat.' (correct: zu Kopfschmerzen neigen).",
     "tier": "common",
-    "study_order": 4668,
+    "study_order": 5308,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1516",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.93
   },
   {
     "type": "verb",
@@ -940,13 +958,14 @@
     "notes": "Mixed verb (vowel change + weak endings: nannte, genannt). Takes double accusative when meaning 'to call someone something'.",
     "common_mistake": "Writing 'nennte' or 'genennt' instead of 'nannte' and 'genannt'.",
     "tier": "common",
-    "study_order": 2293,
+    "study_order": 160,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1517",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.29
   },
   {
     "type": "verb",
@@ -990,13 +1009,14 @@
     "notes": "Very common in everyday spoken German. For formal writing or workplace reports, prefer 'stören' or 'belasten'.",
     "common_mistake": "Using dative 'mir' instead of accusative 'mich' (correct: Das nervt mich!).",
     "tier": "common",
-    "study_order": 2294,
+    "study_order": 2142,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1518",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.6
   },
   {
     "type": "verb",
@@ -1040,13 +1060,14 @@
     "notes": "Frequently paired with adverbs like 'zustimmend' (in agreement), 'kurz' (briefly), or 'stumm' (silently). Note: 'einnicken' means 'to doze off'.",
     "common_mistake": "Saying 'den Kopf nicken' (accusative) instead of 'nicken' or 'mit dem Kopf nicken'.",
     "tier": "common",
-    "study_order": 2295,
+    "study_order": 6584,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1519",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.62
   },
   {
     "type": "verb",
@@ -1090,13 +1111,14 @@
     "notes": "Weak verb (nieste, geniest). When someone sneezes in Germany, people politely say 'Gesundheit!'.",
     "common_mistake": "Confusing 'niesen' (to sneeze — nieste, geniest) with 'genießen' (to enjoy — genoss, genossen).",
     "tier": "common",
-    "study_order": 2296,
+    "study_order": 7668,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1520",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.28
   },
   {
     "type": "verb",
@@ -1140,13 +1162,14 @@
     "notes": "Transitive 'etw. nutzen' = to use/make good use of (especially time, opportunities, services). Intransitive 'jmdm. nutzen' (also 'nützen') = to benefit someone.",
     "common_mistake": "Using 'benutzen' for abstract opportunities like 'Chance' or 'Zeit' — always prefer 'nutzen' for those.",
     "tier": "common",
-    "study_order": 2297,
+    "study_order": 207,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1521",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.25
   },
   {
     "type": "verb",
@@ -1190,13 +1213,14 @@
     "notes": "More polished than 'aufmachen'. Note: for bank accounts or official ceremonies, use 'eröffnen' (ein Konto eröffnen).",
     "common_mistake": "Forgetting the extra '-e-' in conjugation: du öffnest, er öffnet, öffnete (because the stem ends in -fn).",
     "tier": "common",
-    "study_order": 2298,
+    "study_order": 917,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1522",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.91
   },
   {
     "type": "verb",
@@ -1240,13 +1264,14 @@
     "notes": "Everyday figurative use usually involves sacrificing time, sleep, money, or comfort for an important goal.",
     "common_mistake": "Confusing 'opfern' (to sacrifice) with the noun 'das Opfer' (victim / sacrifice).",
     "tier": "common",
-    "study_order": 4669,
+    "study_order": 3565,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1523",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.31
   },
   {
     "type": "verb",
@@ -1290,13 +1315,14 @@
     "notes": "Takes extra '-e-' in conjugation (er ordnet, ordnete, geordnet). Related to 'die Ordnung' and 'anordnen' (to prescribe/order medically).",
     "common_mistake": "Confusing 'ordnen' (to sort/organize) with 'anordnen' (doctor orders a medication/treatment).",
     "tier": "common",
-    "study_order": 2299,
+    "study_order": 4786,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1524",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.05
   },
   {
     "type": "verb",
@@ -1340,13 +1366,14 @@
     "notes": "In everyday German, 'Das packst du!' is a warm, encouraging way to say 'You've got this!'.",
     "common_mistake": "Confusing 'packen' (to pack/grab) with 'backen' (to bake).",
     "tier": "common",
-    "study_order": 2300,
+    "study_order": 2779,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1525",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "verb",
@@ -1390,13 +1417,14 @@
     "notes": "Always takes dative for the person ('Passt es Ihnen?'). Use 'zu + Dat.' for matching ('Die Schuhe passen zur Hose').",
     "common_mistake": "Using accusative instead of dative for the person (correct: Das passt mir gut, NOT mich).",
     "tier": "common",
-    "study_order": 2301,
+    "study_order": 1596,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1526",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.73
   },
   {
     "type": "verb",
@@ -1440,13 +1468,14 @@
     "notes": "Core verb of the nursing profession ('die Pflege', 'die Pflegefachkraft'). Also used for maintaining relationships (Freundschaften pflegen) and habits ('pflegen + zu + Infinitiv' in formal German).",
     "common_mistake": "Confusing 'pflegen' (to nurse/care for) with 'sich kümmern um' (more general: to look after/take care of).",
     "tier": "common",
-    "study_order": 2302,
+    "study_order": 3133,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1527",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.4
   },
   {
     "type": "verb",
@@ -1490,13 +1519,14 @@
     "notes": "Used specifically for picking fruit, berries, herbs, or flowers from plants/trees.",
     "common_mistake": "Using 'nehmen' or 'sammeln' instead of 'pflücken' when picking fruit directly off a bush or tree.",
     "tier": "common",
-    "study_order": 4670,
+    "study_order": 7417,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1528",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.38
   },
   {
     "type": "verb",
@@ -1540,13 +1570,14 @@
     "notes": "Very idiomatic for recurring symptoms (Kopfschmerzen, Husten, Übelkeit) or worries (Sorgen, Zweifel, Heimweh).",
     "common_mistake": "Using dative instead of accusative for the person affected (correct: Schmerzen plagen ihn, NOT ihm).",
     "tier": "common",
-    "study_order": 4671,
+    "study_order": 6675,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1529",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.6
   },
   {
     "type": "verb",
@@ -1590,13 +1621,14 @@
     "notes": "Frequently used in Zustandspassiv: 'Die Operation ist für Montag geplant.' Base verb of 'Pflegeplanung' (care planning).",
     "common_mistake": "Forgetting 'zu' in infinitive clauses (correct: Ich plane, im Herbst umzuziehen).",
     "tier": "common",
-    "study_order": 2303,
+    "study_order": 1019,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1530",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.88
   },
   {
     "type": "verb",
@@ -1640,13 +1672,14 @@
     "notes": "Always takes 'sein' as auxiliary (ist geplatzt) because it expresses a sudden change of state.",
     "common_mistake": "Using 'haben' instead of 'sein' in Perfekt (correct: Der Ballon ist geplatzt).",
     "tier": "common",
-    "study_order": 4672,
+    "study_order": 5016,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1531",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.0
   },
   {
     "type": "verb",
@@ -1690,13 +1723,14 @@
     "notes": "Sounds warmer and more relaxed than 'sprechen' or 'diskutieren', and slightly more refined than colloquial 'quatschen'.",
     "common_mistake": "Using 'von' instead of 'über + Akk.' when naming the topic (preferred: über etw. plaudern).",
     "tier": "common",
-    "study_order": 4673,
+    "study_order": 6809,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1532",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.56
   },
   {
     "type": "verb",
@@ -1740,13 +1774,14 @@
     "notes": "Takes 'mit + Dativ'. Everyday synonym: 'angeben' (colloquial). Always carries a negative/critical tone.",
     "common_mistake": "Confusing 'prahlen' (to boast) with 'prallen' (to crash/bounce against).",
     "tier": "common",
-    "study_order": 5612,
+    "study_order": 7823,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1533",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.23
   },
   {
     "type": "verb",
@@ -1790,13 +1825,14 @@
     "notes": "Always takes 'sein' as auxiliary (ist geprallt) and 'gegen + Akk.' or 'auf + Akk.'. Very common in accident and ER intake descriptions.",
     "common_mistake": "Using 'haben' instead of 'sein' (correct: Das Auto ist gegen einen Baum geprallt).",
     "tier": "common",
-    "study_order": 5613,
+    "study_order": 6641,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1534",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.61
   },
   {
     "type": "verb",
@@ -1840,13 +1876,14 @@
     "notes": "Strong verb (pries, gepriesen). More formal and emphatic than 'loben'; very common in journalism, reviews, and advertising.",
     "common_mistake": "Conjugating it weakly as 'preiste, gepreist' instead of strong 'pries, gepriesen'.",
     "tier": "common",
-    "study_order": 5614,
+    "study_order": 3911,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1535",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "verb",
@@ -1890,13 +1927,14 @@
     "notes": "Stronger force than 'drücken'. Also used in obstetrics ('pressen' = to push during childbirth) and cooking ('frisch gepresster Saft').",
     "common_mistake": "Confusing 'pressen' (firm pressure/squeezing juice) with 'drücken' (pushing a button or light pressure).",
     "tier": "common",
-    "study_order": 4674,
+    "study_order": 5784,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1536",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.81
   },
   {
     "type": "verb",
@@ -1940,13 +1978,14 @@
     "notes": "Most often used reciprocally ('sich prügeln' = to get into a fistfight). Related noun: 'die Prügelei' (brawl).",
     "common_mistake": "Confusing 'prügeln' (physical fight) with 'streiten' (verbal argument).",
     "tier": "common",
-    "study_order": 4675,
+    "study_order": 5984,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1537",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.77
   },
   {
     "type": "verb",
@@ -1990,13 +2029,14 @@
     "notes": "With body parts (Zähne, Nase), use a dative reflexive pronoun: 'Ich putze mir die Zähne' (never 'meine Zähne' without 'mir').",
     "common_mistake": "Saying 'Ich putze mich die Zähne' instead of dative 'Ich putze mir die Zähne'.",
     "tier": "common",
-    "study_order": 2304,
+    "study_order": 4527,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1538",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.11
   },
   {
     "type": "verb",
@@ -2040,13 +2080,14 @@
     "notes": "Stronger than 'plagen'. Very common for intense pain, insomnia, guilt, or forcing oneself up when exhausted ('sich aus dem Bett quälen').",
     "common_mistake": "Confusing 'quälen' (to torment) with 'quellen' (to swell/gush).",
     "tier": "common",
-    "study_order": 4676,
+    "study_order": 5487,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1539",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.88
   },
   {
     "type": "verb",
@@ -2090,13 +2131,14 @@
     "notes": "Strong intransitive verb with e→i vowel change in present (es quillt), Präteritum 'quoll', Partizip II 'ist gequollen'. Related noun: 'die Quelle' (source/spring).",
     "common_mistake": "Using weak forms ('quellte', 'gequellt') or 'haben' instead of 'sein' for the intransitive meaning.",
     "tier": "common",
-    "study_order": 5615,
+    "study_order": 1912,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1540",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.66
   },
   {
     "type": "verb",
@@ -2140,13 +2182,14 @@
     "notes": "Base verb of the medical term 'die Quetschung' (contusion/crush injury) and 'Quetschwunde' (lacerated/crush wound).",
     "common_mistake": "Using accusative 'mich' instead of dative 'mir' with a body part (correct: Ich habe mir den Finger gequetscht).",
     "tier": "common",
-    "study_order": 4677,
+    "study_order": 7651,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1541",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.29
   },
   {
     "type": "verb",
@@ -2190,13 +2233,14 @@
     "notes": "In everyday German, the figurative use 'Das rächt sich später' (That will come back to bite you later) is extremely frequent.",
     "common_mistake": "Using 'rechen' (to rake) or wrong prepositions — correct pattern: sich an + Dat. für + Akk. rächen.",
     "tier": "common",
-    "study_order": 4678,
+    "study_order": 6490,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1542",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.65
   },
   {
     "type": "verb",
@@ -2240,13 +2284,14 @@
     "notes": "Often paired with directional adverbs like 'hinaus', 'hervor', or 'empor'. Related to 'hervorragend' (outstanding).",
     "common_mistake": "Confusing 'ragen' (to protrude/tower) with 'tragen' (to carry/wear).",
     "tier": "common",
-    "study_order": 5616,
+    "study_order": 7070,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1543",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.48
   },
   {
     "type": "verb",
@@ -2290,13 +2335,14 @@
     "notes": "Strong verb with stem change in present: du rätst, er/sie rät. Takes dative for the person advised + 'zu + Dat.' or an infinitive clause.",
     "common_mistake": "Writing 'er ratet' instead of 'er rät', or confusing 'raten' (advise/guess) with 'beraten' (counsel, takes accusative).",
     "tier": "common",
-    "study_order": 2305,
+    "study_order": 1806,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1544",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.68
   },
   {
     "type": "verb",
@@ -2340,13 +2386,14 @@
     "notes": "Very common in figurative idioms with dative person + accusative thing: den Schlaf, die Kraft, die Zeit, den Atem rauben.",
     "common_mistake": "Confusing 'rauben' (rob/deprive, jmdm. etw. rauben) with 'ausrauben' (rob a bank/person, jmdn./etw. ausrauben).",
     "tier": "common",
-    "study_order": 4679,
+    "study_order": 5826,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1545",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.8
   },
   {
     "type": "verb",
@@ -2390,13 +2437,14 @@
     "notes": "Also used idiomatically: 'Nach dem Lernen raucht mir der Kopf' (My head is spinning from studying).",
     "common_mistake": "Confusing 'rauchen' (to smoke) with 'riechen' (to smell).",
     "tier": "common",
-    "study_order": 2306,
+    "study_order": 2683,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1546",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.49
   },
   {
     "type": "verb",
@@ -2440,13 +2488,14 @@
     "notes": "Simple 'räumen' means to clear away or vacate completely; for tidying up a messy room, use separable 'aufräumen'.",
     "common_mistake": "Saying 'Ich räume mein Zimmer' when you mean tidying up (correct: Ich räume mein Zimmer auf).",
     "tier": "common",
-    "study_order": 4680,
+    "study_order": 2903,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1547",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.44
   },
   {
     "type": "verb",
@@ -2490,13 +2539,14 @@
     "notes": "Takes extra '-e-' in conjugation (er rechnet, rechnete, gerechnet). 'rechnen mit + Dat.' is one of the highest-frequency B1/B2 verb-preposition pairs.",
     "common_mistake": "Forgetting 'mit' when meaning 'to expect' (correct: Ich rechne mit einer Verspätung).",
     "tier": "common",
-    "study_order": 2307,
+    "study_order": 1409,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1548",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.78
   },
   {
     "type": "verb",
@@ -2540,13 +2590,14 @@
     "notes": "Very frequently appears in the fixed pair 'sich recken und strecken' (to have a good stretch).",
     "common_mistake": "Confusing 'recken' (to stretch) with 'rechnen' (to calculate) or 'rächen' (to avenge).",
     "tier": "common",
-    "study_order": 5617,
+    "study_order": 8069,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1549",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.12
   },
   {
     "type": "verb",
@@ -2590,13 +2641,14 @@
     "notes": "Very versatile B2 verb: used for bureaucracy/laws ('gesetzlich geregelt'), technical controls ('Temperatur regeln'), and everyday problem-solving ('Ich regle das').",
     "common_mistake": "Confusing 'regeln' (to arrange/regulate) with 'regnen' (to rain).",
     "tier": "common",
-    "study_order": 4681,
+    "study_order": 826,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1550",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.94
   },
   {
     "type": "verb",
@@ -2640,13 +2692,14 @@
     "notes": "Impersonal weather verb used almost exclusively in 3rd person singular with 'es'. Auxiliary is always 'haben' ('Es hat geregnet').",
     "common_mistake": "Using 'sein' instead of 'haben' in Perfekt (correct: Es hat die ganze Nacht geregnet).",
     "tier": "common",
-    "study_order": 2308,
+    "study_order": 5475,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1551",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.88
   },
   {
     "type": "verb",
@@ -2690,13 +2743,14 @@
     "notes": "Strong verb (rieb, gerieben). In nursing hygiene, 'einreiben' is used for rubbing hand sanitizer into the skin (Hände gründlich einreiben).",
     "common_mistake": "Conjugating it weakly as 'reibte' instead of strong 'rieb, gerieben'.",
     "tier": "common",
-    "study_order": 4682,
+    "study_order": 5890,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1552",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "verb",
@@ -2740,13 +2794,14 @@
     "notes": "Two very common meanings: intransitive 'to be sufficient' ('Es reicht!') and transitive 'to pass/hand over' (more polite than 'geben').",
     "common_mistake": "Confusing 'reichen' (be enough/pass) with 'erreichen' (to reach a place/goal/person by phone).",
     "tier": "common",
-    "study_order": 2309,
+    "study_order": 960,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1553",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.9
   },
   {
     "type": "verb",
@@ -2790,13 +2845,14 @@
     "notes": "Takes 'sein' as auxiliary because it describes an internal change of state (ripening/maturing).",
     "common_mistake": "Using 'haben' instead of 'sein' (correct: Die Früchte sind gereift) or confusing it with 'der Reifen' (tire).",
     "tier": "common",
-    "study_order": 4683,
+    "study_order": 3347,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1554",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "verb",
@@ -2840,13 +2896,14 @@
     "notes": "Dual auxiliary: transitive (you tear something) takes 'haben'; intransitive (a rope/ligament snaps on its own) takes 'sein' (Das Band ist gerissen). Note short vowel 'ss' in 'riss, gerissen'.",
     "common_mistake": "Confusing 'reißen' (to tear — riss, gerissen) with 'reisen' (to travel — reiste, gereist).",
     "tier": "common",
-    "study_order": 4684,
+    "study_order": 2539,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1555",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.52
   },
   {
     "type": "verb",
@@ -2890,13 +2947,14 @@
     "notes": "Strong verb (ritt, geritten). Uses 'sein' for movement/intransitive use (Sie ist geritten); transitive 'ein Pferd reiten' takes 'haben'. Only for horses/animals — never for bikes (use 'Fahrrad fahren').",
     "common_mistake": "Saying 'Fahrrad reiten' instead of 'Fahrrad fahren'.",
     "tier": "common",
-    "study_order": 2310,
+    "study_order": 3601,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1556",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.3
   },
   {
     "type": "verb",
@@ -2940,13 +2998,14 @@
     "notes": "Crucial in nursing ('gereizte Haut', 'Reizhusten') and everyday speech ('Es reizt mich' = It tempts/appeals to me; 'gereizt sein' = to be irritable).",
     "common_mistake": "Confusing the positive meaning 'Es reizt mich' (it intrigues/appeals to me) with 'Er ist gereizt' (he is irritated/snappy).",
     "tier": "common",
-    "study_order": 4685,
+    "study_order": 5829,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1557",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.8
   },
   {
     "type": "verb",
@@ -2990,13 +3049,14 @@
     "notes": "Strong verb (roch, gerochen). Always uses 'nach + Dativ' to say what something smells like ('riechen nach').",
     "common_mistake": "Using 'wie' instead of 'nach + Dat.' (correct: Es riecht nach Rauch, NOT wie Rauch).",
     "tier": "common",
-    "study_order": 2311,
+    "study_order": 4728,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1558",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.06
   },
   {
     "type": "verb",
@@ -3040,13 +3100,14 @@
     "notes": "Strong verb (rang, gerungen). 'nach Luft ringen' (to gasp for air) and 'nach Worten ringen' (to struggle for words) are high-value C1 idioms.",
     "common_mistake": "Confusing 'ringen' (rang, gerungen — struggle) with 'klingeln' (to ring a bell).",
     "tier": "common",
-    "study_order": 5618,
+    "study_order": 1861,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1559",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.67
   },
   {
     "type": "verb",
@@ -3090,13 +3151,14 @@
     "notes": "Strong verb (rann, ist geronnen) with 'sein'. Describes a thin, steady stream of liquid. Note: 'gerinnen' (blood clotting) has the same stem!",
     "common_mistake": "Confusing 'rinnen' (to trickle) with 'rennen' (to run fast — rannte, ist gerannt).",
     "tier": "common",
-    "study_order": 5619,
+    "study_order": 8176,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1560",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.08
   },
   {
     "type": "verb",
@@ -3140,13 +3202,14 @@
     "notes": "Verbs ending in '-ieren' NEVER take 'ge-' in Partizip II ('riskiert'). Idiom: 'einen Blick riskieren' = to take a quick peek.",
     "common_mistake": "Writing 'geriskiert' instead of 'riskiert'.",
     "tier": "common",
-    "study_order": 4686,
+    "study_order": 4926,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1561",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.02
   },
   {
     "type": "verb",
@@ -3190,13 +3253,14 @@
     "notes": "Uses 'sein' when something rolls on its own (ist gerollt), and 'haben' when someone rolls something transitively (Ich habe das Bett in den Flur gerollt).",
     "common_mistake": "Using 'haben' for intransitive movement (correct: Der Ball ist über die Straße gerollt).",
     "tier": "common",
-    "study_order": 2312,
+    "study_order": 2353,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1562",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.55
   },
   {
     "type": "verb",
@@ -3240,13 +3304,14 @@
     "notes": "Dry heat without oil (nuts, seeds, coffee, bread). For frying in oil/butter, use 'braten'.",
     "common_mistake": "Confusing 'rösten' (to roast/toast) with 'rosten' (to rust, without umlaut).",
     "tier": "common",
-    "study_order": 4687,
+    "study_order": 7845,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1563",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.21
   },
   {
     "type": "verb",
@@ -3290,13 +3355,14 @@
     "notes": "Transitive (moving an object) takes 'haben'; intransitive (moving oneself/a date drawing closer) takes 'sein'. Do not confuse with 'der Rücken' (the back).",
     "common_mistake": "Confusing the verb 'rücken' (to shift/move) with the noun 'der Rücken' (back).",
     "tier": "common",
-    "study_order": 4688,
+    "study_order": 1063,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1564",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.87
   },
   {
     "type": "verb",
@@ -3340,13 +3406,14 @@
     "notes": "Takes 'haben' when focusing on the activity/sport ('Ich habe viel gerudert') and 'sein' when emphasizing movement toward a destination ('Wir sind ans Ufer gerudert'). Figurative 'zurückrudern' = to walk back a statement.",
     "common_mistake": "Forgetting that 'zurückrudern' is very common in German news for retracting a claim.",
     "tier": "common",
-    "study_order": 4689,
+    "study_order": 6965,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1565",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "verb",
@@ -3390,13 +3457,14 @@
     "notes": "Strong verb (rief, gerufen). Use 'rufen' for summoning someone nearby or emergency services ('den Arzt/ein Taxi rufen'), and 'anrufen' for making a phone call to a friend/colleague.",
     "common_mistake": "Saying 'Ich rufe dich morgen' when you mean by phone (correct: Ich rufe dich morgen an).",
     "tier": "common",
-    "study_order": 2313,
+    "study_order": 875,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1566",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.92
   },
   {
     "type": "verb",
@@ -3440,13 +3508,14 @@
     "notes": "Simple 'ruhen' is non-reflexive and slightly elevated. In everyday spoken German, 'sich ausruhen' (reflexive) is more common for taking a rest.",
     "common_mistake": "Using 'sich ruhen' — simple 'ruhen' is NOT reflexive (use either 'ruhen' or 'sich ausruhen').",
     "tier": "common",
-    "study_order": 4690,
+    "study_order": 5066,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1567",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.99
   },
   {
     "type": "verb",
@@ -3490,13 +3559,14 @@
     "notes": "Participle 'gerührt' is a very common adjective meaning 'emotionally moved/touched'. For stirring food, separable 'umrühren' is also very frequent.",
     "common_mistake": "Confusing 'rühren' (to stir/move emotionally) with 'berühren' (to touch physically).",
     "tier": "common",
-    "study_order": 4691,
+    "study_order": 4738,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1568",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.06
   },
   {
     "type": "verb",
@@ -3540,13 +3610,14 @@
     "notes": "In everyday and media German, 'gut gerüstet sein für + Akk.' (to be well prepared/equipped for) is extremely common and idiomatic.",
     "common_mistake": "Confusing 'rüsten' (prepare/equip) with 'rösten' (roast/toast) or 'rosten' (rust).",
     "tier": "common",
-    "study_order": 5620,
+    "study_order": 6314,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1569",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "verb",
@@ -3590,13 +3661,14 @@
     "notes": "Always takes 'sein' (ist gerutscht). For slipping and falling, 'ausrutschen' is also very common. Cultural note: 'Guten Rutsch ins neue Jahr!' is the standard German New Year's Eve wish.",
     "common_mistake": "Using 'haben' instead of 'sein' in Perfekt (correct: Ich bin auf dem Eis gerutscht).",
     "tier": "common",
-    "study_order": 2314,
+    "study_order": 5221,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1570",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.95
   },
   {
     "type": "verb",
@@ -3640,14 +3712,15 @@
     "notes": "Regular verb. Also very common in figurative expressions like 'Zweifel säen' or 'Zwietracht säen'.",
     "common_mistake": "Confusing 'säen' (to sow) with 'sehen' (to see); 'säen' is weak (säte, gesät).",
     "tier": "common",
-    "study_order": 4692,
+    "study_order": 7230,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "cloze": "Koriander",
     "id": "ev-1571",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.43
   },
   {
     "type": "verb",
@@ -3691,12 +3764,13 @@
     "notes": "Regular verb. Idiom: 'an dem Ast sägen, auf dem man sitzt' (to saw off the branch one is sitting on).",
     "common_mistake": "Pronouncing 'sägen' like 'sagen' (to say); keep the long 'ä' sound distinct.",
     "tier": "common",
-    "study_order": 4693,
+    "study_order": 7419,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1572",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.38
   },
   {
     "type": "verb",
@@ -3740,13 +3814,14 @@
     "notes": "With '-eln' verbs, drop the 'e' in 1st person singular present: 'ich sammle' (spoken also 'ich sammel').",
     "common_mistake": "Writing 'ich sammele' instead of the standard 'ich sammle'.",
     "tier": "common",
-    "study_order": 2315,
+    "study_order": 1347,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1573",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "verb",
@@ -3790,13 +3865,14 @@
     "notes": "Common in nutrition and hospital dietary advice; the participle 'gesättigt' is also used for 'gesättigte Fettsäuren' (saturated fats) and oxygen saturation ('Sauerstoffsättigung').",
     "common_mistake": "Saying 'ich sättige mich' in everyday speech; Germans prefer 'ich bin satt' or 'das Essen sättigt gut'.",
     "tier": "common",
-    "study_order": 4694,
+    "study_order": 8293,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1574",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.03
   },
   {
     "type": "verb",
@@ -3840,13 +3916,14 @@
     "notes": "Slightly more formal and thorough than 'putzen' or 'sauber machen'; very natural in hygiene and care documentation.",
     "common_mistake": "Forgetting the umlaut 'ä' and writing 'saubern'.",
     "tier": "common",
-    "study_order": 4695,
+    "study_order": 6771,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1575",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.57
   },
   {
     "type": "verb",
@@ -3890,13 +3967,14 @@
     "notes": "For vacuuming, the weak forms 'saugte / gesaugt' are standard. For technical/physical suction or absorbing, strong forms 'sog / gesogen' also occur.",
     "common_mistake": "Using 'gesogen' for vacuuming; always use 'ich habe gesaugt' for vacuuming.",
     "tier": "common",
-    "study_order": 2316,
+    "study_order": 5875,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1576",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "verb",
@@ -3940,13 +4018,14 @@
     "notes": "Strictly governs the dative case (wem schadet es?). Very frequent in medical advice and everyday idioms.",
     "common_mistake": "Using accusative ('das schadet mich') instead of dative ('das schadet mir').",
     "tier": "common",
-    "study_order": 2317,
+    "study_order": 1256,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1577",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.82
   },
   {
     "type": "verb",
@@ -3990,13 +4069,14 @@
     "notes": "Two distinct conjugations: weak ('schaffte, geschafft') = to manage/accomplish; strong ('schuf, geschaffen') = to create (e.g., 'Arbeitsplätze schaffen').",
     "common_mistake": "Mixing up 'geschafft' (managed/exhausted) and 'geschaffen' (created).",
     "tier": "common",
-    "study_order": 2318,
+    "study_order": 142,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1578",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.31
   },
   {
     "type": "verb",
@@ -4040,13 +4120,14 @@
     "notes": "Regular verb. Reflexive 'sich schälen' is useful in dermatology and everyday life when skin peels.",
     "common_mistake": "Forgetting the umlaut 'ä' and writing 'schalen'.",
     "tier": "common",
-    "study_order": 2319,
+    "study_order": 7400,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1579",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.38
   },
   {
     "type": "verb",
@@ -4090,13 +4171,14 @@
     "notes": "Stem ends in '-t', so add '-e-' before endings: 'er schaltet, schaltete, geschaltet'.",
     "common_mistake": "Using 'schalten' alone instead of 'einschalten' or 'ausschalten' when turning a device on/off.",
     "tier": "common",
-    "study_order": 2320,
+    "study_order": 4106,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1580",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "verb",
@@ -4140,13 +4222,14 @@
     "notes": "Obligatorily reflexive ('echtes reflexives Verb'). Takes 'für + Akk' or 'wegen + Gen'.",
     "common_mistake": "Omitting the reflexive pronoun 'sich' (wrong: 'ich schäme für den Fehler').",
     "tier": "common",
-    "study_order": 2321,
+    "study_order": 4876,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1581",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.03
   },
   {
     "type": "verb",
@@ -4190,13 +4273,14 @@
     "notes": "Very common in everyday German (especially Southern Germany and Austria, and universally in 'nach jdm. schauen' = to check on someone, and 'mal schauen' = let's see).",
     "common_mistake": "Confusing 'nach jdm. schauen' (to check on someone) with 'auf jdn. schauen' (to look at someone).",
     "tier": "common",
-    "study_order": 2322,
+    "study_order": 542,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1582",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.05
   },
   {
     "type": "verb",
@@ -4240,13 +4324,14 @@
     "notes": "Colloquial idiom: 'Wir schaukeln das schon' = We'll manage/pull it off.",
     "common_mistake": "Forgetting to drop the 'e' in 1st person singular: 'ich schaukle'.",
     "tier": "common",
-    "study_order": 4696,
+    "study_order": 7376,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1583",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.39
   },
   {
     "type": "verb",
@@ -4290,13 +4375,14 @@
     "notes": "From 'der Schaum' (foam). Figuratively used with 'vor Wut / vor Zorn schäumen'.",
     "common_mistake": "Confusing 'schäumen' (to foam) with 'schämen' (to be ashamed).",
     "tier": "common",
-    "study_order": 4697,
+    "study_order": 8750,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1584",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.8
   },
   {
     "type": "verb",
@@ -4340,13 +4426,14 @@
     "notes": "Strong verb (schied, geschieden). Uses 'haben' when transitive/reflexive, and 'sein' when intransitive meaning 'to depart/leave' (e.g., 'aus dem Beruf geschieden sein').",
     "common_mistake": "Saying 'ich scheide mich' instead of 'ich lasse mich scheiden' (for getting divorced).",
     "tier": "common",
-    "study_order": 4698,
+    "study_order": 4031,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1585",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "verb",
@@ -4390,12 +4477,13 @@
     "notes": "Strong verb (schien, geschienen). With another verb, 'scheinen' always takes 'zu + Infinitiv' (e.g., 'er scheint erschöpft zu sein').",
     "common_mistake": "Omitting 'zu' before the infinitive (wrong: 'er scheint schlafen'; right: 'er scheint zu schlafen').",
     "tier": "common",
-    "study_order": 2323,
+    "study_order": 1349,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1586",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "verb",
@@ -4439,13 +4527,14 @@
     "notes": "Always takes 'sein' in the Perfekt and the preposition 'an + Dativ' for the reason of failure.",
     "common_mistake": "Using 'haben' instead of 'sein' (wrong: 'der Plan hat gescheitert'; right: 'der Plan ist gescheitert').",
     "tier": "common",
-    "study_order": 4699,
+    "study_order": 2060,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1587",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.62
   },
   {
     "type": "verb",
@@ -4489,12 +4578,13 @@
     "notes": "In B2–C1, 'schenken' frequently forms formal Funktionsverbgefüge: 'Aufmerksamkeit schenken', 'Vertrauen schenken', 'Glauben schenken'.",
     "common_mistake": "Forgetting dative for the recipient (correct: 'ich schenke meiner Kollegin Blumen').",
     "tier": "common",
-    "study_order": 2324,
+    "study_order": 1982,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1588",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.64
   },
   {
     "type": "verb",
@@ -4538,13 +4628,14 @@
     "notes": "Slightly more polished than 'Witze machen' or 'spaßen'. Noun: 'der Scherz' (joke).",
     "common_mistake": "Confusing 'scherzen' (to joke) with 'schmerzen' (to hurt/ache) — one letter 'm' changes the entire meaning!",
     "tier": "common",
-    "study_order": 4700,
+    "study_order": 7531,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1589",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.33
   },
   {
     "type": "verb",
@@ -4588,13 +4679,14 @@
     "notes": "Very frequent in C1 written and spoken German in fixed expressions like 'keine Mühe/Kosten scheuen' and reflexive 'sich vor etw. scheuen'.",
     "common_mistake": "Confusing 'scheuen' (to shy away) with 'schauen' (to look).",
     "tier": "common",
-    "study_order": 5621,
+    "study_order": 6503,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1590",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "verb",
@@ -4638,13 +4730,14 @@
     "notes": "Everyday counterpart of the more formal 'senden'. Note that the adjective 'geschickt' means 'skillful/clever'.",
     "common_mistake": "Using 'zu + Person' instead of dative when sending an object directly to someone (prefer 'ich schicke dir das Foto' over 'zu dir').",
     "tier": "common",
-    "study_order": 2325,
+    "study_order": 648,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1591",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.01
   },
   {
     "type": "verb",
@@ -4688,12 +4781,13 @@
     "notes": "Strong verb (schob, geschoben). Idiom: 'etw. auf die lange Bank schieben' (to put something off indefinitely).",
     "common_mistake": "Using regular conjugation 'schiebte/geschiebt' instead of 'schob/geschoben'.",
     "tier": "common",
-    "study_order": 2326,
+    "study_order": 3066,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1592",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.41
   },
   {
     "type": "verb",
@@ -4737,13 +4831,14 @@
     "notes": "Strong verb (schoss, geschossen). Uses 'haben' for shooting/scoring/taking photos, and 'sein' for rapid movement (e.g., 'Tränen sind ihr in die Augen geschossen').",
     "common_mistake": "Spelling 'schießen' with 'ss' or 'schoss' with 'ß' (long vowel = ß, short vowel = ss).",
     "tier": "common",
-    "study_order": 2327,
+    "study_order": 1597,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1593",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.73
   },
   {
     "type": "verb",
@@ -4787,13 +4882,14 @@
     "notes": "Use 'mit + Dat' when scolding someone directly, and 'über/auf + Akk' when complaining about something or someone.",
     "common_mistake": "Confusing 'schimpfen' (to scold/complain) with 'schämen' (to be ashamed).",
     "tier": "common",
-    "study_order": 2328,
+    "study_order": 6334,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1594",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "verb",
@@ -4837,13 +4933,14 @@
     "notes": "Strong verb (schlich, geschlichen) with 'sein'. The participle 'schleichend' is very common in medicine: 'ein schleichender Verlauf' (insidious course).",
     "common_mistake": "Using 'haben' instead of 'sein' in the Perfekt.",
     "tier": "common",
-    "study_order": 4701,
+    "study_order": 6343,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1595",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "verb",
@@ -4887,13 +4984,14 @@
     "notes": "Strong ('schliff, geschliffen') means to sharpen/polish/sand. Weak ('schleifte, geschleift') means to drag along the ground.",
     "common_mistake": "Using 'geschleift' when talking about sharpening a knife (correct: 'geschliffen').",
     "tier": "common",
-    "study_order": 4702,
+    "study_order": 5787,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1596",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.81
   },
   {
     "type": "verb",
@@ -4937,13 +5035,14 @@
     "notes": "Expresses heavy effort—much stronger than 'tragen'. Adverb 'schleppend' means 'sluggishly/slowly'.",
     "common_mistake": "Using 'schleppen' for light everyday objects like a phone or a pen; use 'tragen' instead.",
     "tier": "common",
-    "study_order": 2329,
+    "study_order": 5744,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1597",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.82
   },
   {
     "type": "verb",
@@ -4987,13 +5086,14 @@
     "notes": "Very practical in Germany because every washing machine has a 'Schleudern' (spin) setting.",
     "common_mistake": "Not recognizing 'Schleudern' on German washing machine dials.",
     "tier": "common",
-    "study_order": 4703,
+    "study_order": 6213,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1598",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.71
   },
   {
     "type": "verb",
@@ -5037,13 +5137,14 @@
     "notes": "High-frequency C1 verb in German news, labor law ('Tarifschlichtung'), and workplace conflict management.",
     "common_mistake": "Confusing 'schlichten' (to mediate) with 'schließen' (to close).",
     "tier": "common",
-    "study_order": 5622,
+    "study_order": 6505,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1599",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "verb",
@@ -5087,13 +5188,14 @@
     "notes": "Strong verb (schloss, geschlossen). B2–C1 key pattern: 'aus + Dativ auf + Akkusativ schließen' = to deduce/infer.",
     "common_mistake": "Using 'machen' instead of 'schließen' for contracts/compromises (correct: 'einen Vertrag schließen').",
     "tier": "common",
-    "study_order": 2330,
+    "study_order": 227,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1600",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.24
   },
   {
     "type": "verb",
@@ -5137,13 +5239,14 @@
     "notes": "Strong verb (schlang, geschlungen). Do not confuse with 'schlucken' (normal swallowing).",
     "common_mistake": "Using 'schlingen' for normal medical swallowing; use 'schlucken' for swallowing pills or food.",
     "tier": "common",
-    "study_order": 5623,
+    "study_order": 8308,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1601",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.03
   },
   {
     "type": "verb",
@@ -5187,13 +5290,14 @@
     "notes": "Poetic/gentle synonym for 'leicht schlafen', and very common in C1 texts for dormant potential ('Potenzial schlummert in...').",
     "common_mistake": "Using 'schlummern' for deep medical sedation; use 'tief schlafen' or 'sediert sein' instead.",
     "tier": "common",
-    "study_order": 5624,
+    "study_order": 8214,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1602",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.06
   },
   {
     "type": "verb",
@@ -5237,13 +5341,14 @@
     "notes": "Intransitive (melting by itself): strong + 'sein' (schmilzt, schmolz, ist geschmolzen). Transitive (melting something): weak + 'haben' (schmelzte, hat geschmelzt), though 'hat geschmolzen' is also widespread.",
     "common_mistake": "Forgetting the vowel change 'e -> i' in 3rd person singular ('der Schnee schmilzt', not 'schmelzt').",
     "tier": "common",
-    "study_order": 2331,
+    "study_order": 5936,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1603",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "verb",
@@ -5287,13 +5392,14 @@
     "notes": "Slightly more formal/clinical synonym of 'weh tun'. Note the case difference: 'weh tun' takes Dativ ('mir tut der Kopf weh'), while 'schmerzen' takes Akkusativ ('mich schmerzt die Schulter').",
     "common_mistake": "Using dative with 'schmerzen' ('mir schmerzt der Rücken' instead of 'mein Rücken schmerzt' or 'mich schmerzt der Rücken').",
     "tier": "common",
-    "study_order": 2332,
+    "study_order": 2414,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1604",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "verb",
@@ -5337,13 +5443,14 @@
     "notes": "Very common idiom: 'Es läuft wie geschmiert' = Everything is running smoothly like clockwork. For medical ointment, prefer 'eincremen' or 'auftragen'.",
     "common_mistake": "Using 'schmieren' in formal medical documentation for applying ointment (use 'auftragen' instead).",
     "tier": "common",
-    "study_order": 2333,
+    "study_order": 6586,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1605",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.62
   },
   {
     "type": "verb",
@@ -5387,12 +5494,13 @@
     "notes": "Usually reflexive ('sich schminken'). Figurative adjective: 'die ungeschminkte Wahrheit' (the unvarnished truth).",
     "common_mistake": "Omitting 'sich' when talking about putting makeup on oneself (wrong: 'ich schminke jeden Morgen').",
     "tier": "common",
-    "study_order": 2334,
+    "study_order": 6952,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1606",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "verb",
@@ -5436,12 +5544,13 @@
     "notes": "Idiom: 'sich mit fremden Federn schmücken' (to take credit for someone else's work).",
     "common_mistake": "Confusing 'schmücken' (to decorate) with 'schmecken' (to taste).",
     "tier": "common",
-    "study_order": 2335,
+    "study_order": 5402,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1607",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.9
   },
   {
     "type": "verb",
@@ -5485,13 +5594,14 @@
     "notes": "Regular '-eln' verb: 'ich schmuggle'. Used both literally (customs/border) and playfully (sneaking snacks into a room).",
     "common_mistake": "Forgetting to drop the 'e' in 1st person singular ('ich schmuggle').",
     "tier": "common",
-    "study_order": 4704,
+    "study_order": 7378,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1608",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.39
   },
   {
     "type": "verb",
@@ -5535,13 +5645,14 @@
     "notes": "Two very useful patterns for nurses: 'nach Luft schnappen' (to gasp for air — clinical emergency sign) and 'frische Luft schnappen' (to get fresh air).",
     "common_mistake": "Using accusative instead of dative with 'nach' ('nach Luft' is dative feminine without article).",
     "tier": "common",
-    "study_order": 4705,
+    "study_order": 5645,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1609",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "verb",
@@ -5585,12 +5696,13 @@
     "notes": "Regular verb. Common patient complaint during night shifts ('Nachtdienst').",
     "common_mistake": "Mispronouncing 'ch' after 'r'; here 'ch' is the soft Ich-Laut [ç], not the hard Ach-Laut.",
     "tier": "common",
-    "study_order": 2336,
+    "study_order": 7151,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1610",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.45
   },
   {
     "type": "verb",
@@ -5634,12 +5746,13 @@
     "notes": "Strong verb (schnitt, geschnitten). Notice reflexive case: 'ich schneide mich in den Finger' (Akk) vs. 'ich schneide mir die Nägel' (Dat).",
     "common_mistake": "Using 'gescheidet' or 'geschneidet' instead of 'geschnitten'.",
     "tier": "common",
-    "study_order": 2337,
+    "study_order": 1279,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1611",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.81
   },
   {
     "type": "verb",
@@ -5683,13 +5796,14 @@
     "notes": "Impersonal weather verb used with 'es' and auxiliary 'haben'.",
     "common_mistake": "Using 'sein' in the Perfekt ('es ist geschneit' is wrong; always 'es hat geschneit').",
     "tier": "common",
-    "study_order": 2338,
+    "study_order": 7639,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1612",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.29
   },
   {
     "type": "verb",
@@ -5733,13 +5847,14 @@
     "notes": "When used about people, 'schnüffeln' carries a negative connotation of nosiness or violating privacy.",
     "common_mistake": "Using 'schnüffeln' neutrally for smelling food or flowers (use 'riechen' or 'schnuppern' instead).",
     "tier": "common",
-    "study_order": 5625,
+    "study_order": 8247,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1613",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.05
   },
   {
     "type": "verb",
@@ -5783,13 +5898,14 @@
     "notes": "From 'die Schnur' (cord/string). Very common in German news: 'ein Maßnahmenpaket schnüren' (to put together a package of measures).",
     "common_mistake": "Confusing 'schnüren' (to lace/tie) with 'spüren' (to feel/sense).",
     "tier": "common",
-    "study_order": 4706,
+    "study_order": 7618,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1614",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.3
   },
   {
     "type": "verb",
@@ -5833,12 +5949,13 @@
     "notes": "Key B2–C1 collocations: 'Kraft schöpfen', 'Mut schöpfen', 'Hoffnung schöpfen', 'Verdacht schöpfen', 'Atem schöpfen'.",
     "common_mistake": "Using 'nehmen' instead of 'schöpfen' in idioms like 'Hoffnung schöpfen' or 'Verdacht schöpfen'.",
     "tier": "common",
-    "study_order": 4707,
+    "study_order": 6493,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1615",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.65
   },
   {
     "type": "verb",
@@ -5882,13 +5999,14 @@
     "notes": "Transitive 'schrecken' is weak ('schreckte, geschreckt'). In everyday speech, prefixed forms like 'erschrecken' and 'abschrecken' are even more frequent.",
     "common_mistake": "Confusing transitive weak 'schrecken' with intransitive strong 'erschrecken' (erschrak, ist erschrocken).",
     "tier": "common",
-    "study_order": 5626,
+    "study_order": 4817,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1616",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.05
   },
   {
     "type": "verb",
@@ -5932,13 +6050,14 @@
     "notes": "Strong verb (schrie, geschrien). Pronounced with two syllables in 'geschrien' [ɡəˈʃʁiːən] or one [ɡəˈʃʁiːn].",
     "common_mistake": "Writing 'geschriehen' with an 'h' (correct: 'geschrien').",
     "tier": "common",
-    "study_order": 2339,
+    "study_order": 3250,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1617",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.37
   },
   {
     "type": "verb",
@@ -5982,13 +6101,14 @@
     "notes": "Strong verb (schritt, ist geschritten) with 'sein'. Idiom: 'zur Tat schreiten' = to get down to business / take action.",
     "common_mistake": "Using 'haben' instead of 'sein' in the Perfekt.",
     "tier": "common",
-    "study_order": 5627,
+    "study_order": 771,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1618",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.96
   },
   {
     "type": "verb",
@@ -6032,13 +6152,14 @@
     "notes": "Takes 'sein' in the Perfekt because it describes a change of state ('ist geschrumpft'). For clothes, 'einlaufen' is also very common.",
     "common_mistake": "Using 'haben' instead of 'sein' ('hat geschrumpft' is wrong; use 'ist geschrumpft').",
     "tier": "common",
-    "study_order": 4708,
+    "study_order": 6636,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1619",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.61
   },
   {
     "type": "verb",
@@ -6082,13 +6203,14 @@
     "notes": "Specifically for pushing/shoving a person (unlike 'schieben', which is steady pushing of an object or wheelchair).",
     "common_mistake": "Using 'schubsen' for pushing a door or wheelchair; use 'drücken' (door) or 'schieben' (wheelchair).",
     "tier": "common",
-    "study_order": 4709,
+    "study_order": 7125,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1620",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.46
   },
   {
     "type": "verb",
@@ -6132,13 +6254,14 @@
     "notes": "Takes dative for the person and accusative for what is owed. Also C1 expression: 'etw. (Dat) geschuldet sein' = to be due to something.",
     "common_mistake": "Saying 'ich bin dir 10 Euro schulden' instead of 'ich schulde dir 10 Euro' (or 'ich bin dir 10 Euro schuldig').",
     "tier": "common",
-    "study_order": 2340,
+    "study_order": 2686,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1621",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.49
   },
   {
     "type": "verb",
@@ -6182,13 +6305,14 @@
     "notes": "Very common in German hospitals ('die Schulung' = training session, 'geschultes Personal' = trained staff).",
     "common_mistake": "Confusing 'schulen' (to train) with 'schulden' (to owe).",
     "tier": "common",
-    "study_order": 4710,
+    "study_order": 1168,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1622",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "verb",
@@ -6232,12 +6356,13 @@
     "notes": "Classic C1 media/essay verb! Originally 'das Feuer schüren' (to stoke the fire), now predominantly figurative.",
     "common_mistake": "Confusing 'schüren' (to stoke/fuel) with 'schnüren' (to lace/tie) or 'spüren' (to feel).",
     "tier": "common",
-    "study_order": 5628,
+    "study_order": 6879,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1623",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.54
   },
   {
     "type": "verb",
@@ -6281,13 +6406,14 @@
     "notes": "Regular '-eln' verb ('ich schüttle'). Notice 'vor Gebrauch schütteln' on almost every liquid medicine bottle in Germany.",
     "common_mistake": "Confusing 'schütteln' (to shake) with 'schütten' (to pour).",
     "tier": "common",
-    "study_order": 2341,
+    "study_order": 4913,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1624",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.02
   },
   {
     "type": "verb",
@@ -6331,13 +6457,14 @@
     "notes": "More forceful/abrupt than 'gießen' (which is careful pouring). Idiom: 'es schüttet wie aus Eimern' (it's raining cats and dogs).",
     "common_mistake": "Confusing 'schütten' (to pour) with 'schütteln' (to shake).",
     "tier": "common",
-    "study_order": 4711,
+    "study_order": 7065,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1625",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.48
   },
   {
     "type": "verb",
@@ -6381,13 +6508,14 @@
     "notes": "Uses 'haben' for fluctuating/wavering/swaying in place; uses 'sein' only when moving somewhere staggeringly ('er ist ins Zimmer geschwankt').",
     "common_mistake": "Confusing 'schwanken' (to fluctuate/waver) with 'schwenken' (to wave/swirl/pan).",
     "tier": "common",
-    "study_order": 4712,
+    "study_order": 6677,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1626",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.6
   },
   {
     "type": "verb",
@@ -6431,13 +6559,14 @@
     "notes": "'von + Dat schwärmen' = to rave/talk enthusiastically about; 'für + Akk schwärmen' = to adore / have a crush on.",
     "common_mistake": "Mixing up the cases: 'von' takes Dativ, while 'für' takes Akkusativ.",
     "tier": "common",
-    "study_order": 4713,
+    "study_order": 6773,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1627",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.57
   },
   {
     "type": "verb",
@@ -6481,12 +6610,13 @@
     "notes": "Crucial medical/news collocation: 'in Lebensgefahr schweben' (to be in life-threatening danger). Uses 'haben' (or 'sein' when expressing directional movement).",
     "common_mistake": "Translating 'to be in danger' literally as 'in Lebensgefahr stehen' instead of the natural 'in Lebensgefahr schweben' or 'sein'.",
     "tier": "common",
-    "study_order": 4714,
+    "study_order": 6043,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1628",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.75
   },
   {
     "type": "verb",
@@ -6530,13 +6660,14 @@
     "notes": "Strong verb (schwieg, geschwiegen). Root of the vital nursing term 'die Schweigepflicht' (duty of medical confidentiality).",
     "common_mistake": "Conjugating it weakly ('schweigte/geschweigt') instead of 'schwieg/geschwiegen'.",
     "tier": "common",
-    "study_order": 2342,
+    "study_order": 2730,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1629",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "verb",
@@ -6580,13 +6711,14 @@
     "notes": "Regular verb. Do not confuse with 'schwitzen' (to sweat), even though 'der Schweiß' means sweat!",
     "common_mistake": "Using 'schweißen' to mean 'to sweat' (to sweat = 'schwitzen').",
     "tier": "common",
-    "study_order": 4715,
+    "study_order": 7726,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1630",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.26
   },
   {
     "type": "verb",
@@ -6630,13 +6762,14 @@
     "notes": "Super useful in nursing/lab work ('Blutröhrchen mehrmals vorsichtig schwenken' to prevent hemolysis) and cooking.",
     "common_mistake": "Confusing 'schwenken' (to swirl/wave) with 'schenken' (to gift) or 'schwanken' (to fluctuate).",
     "tier": "common",
-    "study_order": 4716,
+    "study_order": 7381,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1631",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.39
   },
   {
     "type": "verb",
@@ -6680,13 +6813,14 @@
     "notes": "Strong verb (schwamm, geschwommen). Uses 'sein' for movement/distance ('ich bin ans Ufer geschwommen'), and 'haben' is also possible when focusing purely on the activity without a destination.",
     "common_mistake": "Writing 'geschwimmt' instead of 'geschwommen'.",
     "tier": "common",
-    "study_order": 2343,
+    "study_order": 2823,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1632",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "verb",
@@ -6730,13 +6864,14 @@
     "notes": "Strong verb (schwand, ist geschwunden) with 'sein'. High-level C1 verb often used in medical and journalistic writing ('Muskelschwund' = muscle atrophy).",
     "common_mistake": "Using 'haben' instead of 'sein' in the Perfekt ('die Kraft ist geschwunden').",
     "tier": "common",
-    "study_order": 5629,
+    "study_order": 7437,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1633",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "verb",
@@ -6780,12 +6915,13 @@
     "notes": "Strong verb (schwang, geschwungen). Idiom: 'große Reden schwingen' (to make grand speeches).",
     "common_mistake": "Confusing 'schwingen' (schwang, geschwungen) with 'schwinden' (schwand, geschwunden).",
     "tier": "common",
-    "study_order": 4717,
+    "study_order": 5454,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1634",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.89
   },
   {
     "type": "verb",
@@ -6829,13 +6965,14 @@
     "notes": "Strong verb (schwor, geschworen). 'auf + Akk schwören' is a very natural everyday expression meaning to trust something completely.",
     "common_mistake": "Using 'über' instead of 'auf' for 'to swear by' (correct: 'ich schwöre auf Ingwertee').",
     "tier": "common",
-    "study_order": 4718,
+    "study_order": 5893,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1635",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "verb",
@@ -6879,13 +7016,14 @@
     "notes": "Regular '-eln' verb ('ich segle'). Uses 'sein' when expressing movement from A to B (and commonly in general Perfekt); 'haben' is also possible for the sport activity.",
     "common_mistake": "Confusing 'segeln' (to sail) with 'segnen' (to bless).",
     "tier": "common",
-    "study_order": 2344,
+    "study_order": 5372,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1636",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.91
   },
   {
     "type": "verb",
@@ -6929,13 +7067,14 @@
     "notes": "Useful in palliative care ('Krankenhausseelsorge') and the everyday idiom 'mit etw. gesegnet sein' (to be blessed with something). Euphemism: 'das Zeitliche segnen' = to pass away.",
     "common_mistake": "Confusing 'segnen' (to bless) with 'segeln' (to sail).",
     "tier": "common",
-    "study_order": 5630,
+    "study_order": 6318,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1637",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "verb",
@@ -6979,12 +7118,13 @@
     "notes": "Obligatorily reflexive ('sich nach + Dativ sehnen'). Related noun: 'die Sehnsucht' (longing/yearning).",
     "common_mistake": "Using 'für' instead of 'nach' (correct: 'ich sehne mich nach dir', never 'für dich').",
     "tier": "common",
-    "study_order": 4719,
+    "study_order": 6346,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1638",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "verb",
@@ -7028,12 +7168,13 @@
     "notes": "Regular verb. Noun: 'der Seufzer' (sigh).",
     "common_mistake": "Misspelling 'eu' as 'äu' (correct: 'seufzen').",
     "tier": "common",
-    "study_order": 4720,
+    "study_order": 7564,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1639",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.32
   },
   {
     "type": "verb",
@@ -7077,13 +7218,14 @@
     "notes": "Key C1 workplace verb! Also used in emergency medicine ('die Sichtung' = triage).",
     "common_mistake": "Confusing 'sichten' (to screen/review/spot) with 'sichern' (to secure).",
     "tier": "common",
-    "study_order": 5631,
+    "study_order": 5700,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1640",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.84
   },
   {
     "type": "verb",
@@ -7127,13 +7269,14 @@
     "notes": "More formal/elevated than 'gewinnen'. Unlike 'gewinnen', 'siegen' cannot take a direct accusative object (you cannot say 'ein Spiel siegen'; say 'ein Spiel gewinnen' or 'im Spiel siegen').",
     "common_mistake": "Using an accusative object with 'siegen' (wrong: 'wir haben das Spiel gesiegt'; right: 'wir haben im Spiel gesiegt' or 'das Spiel gewonnen').",
     "tier": "common",
-    "study_order": 4721,
+    "study_order": 2750,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1641",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "verb",
@@ -7177,13 +7320,14 @@
     "notes": "Intransitive strong verb (sank, ist gesunken) with 'sein'. Compare with transitive weak 'senken' (senkte, hat gesenkt).",
     "common_mistake": "Using 'haben' instead of 'sein' ('das Fieber hat gesunken' is wrong; always 'ist gesunken').",
     "tier": "common",
-    "study_order": 2345,
+    "study_order": 2783,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1642",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "verb",
@@ -7227,13 +7371,14 @@
     "notes": "Strong literary/C1 verb (sann, gesonnen). Most common in fixed phrases like 'auf Abhilfe sinnen' (to look for a remedy) or 'auf Rache sinnen'.",
     "common_mistake": "Confusing 'sinnen' (to ponder) with 'singen' (to sing) or 'sinken' (to sink).",
     "tier": "common",
-    "study_order": 5632,
+    "study_order": 6604,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1643",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.62
   },
   {
     "type": "verb",
@@ -7277,13 +7422,14 @@
     "notes": "Crucial preposition split: 'für + Akk sorgen' = to look after / ensure / cause; 'sich um + Akk sorgen' = to worry about.",
     "common_mistake": "Confusing 'für etw. sorgen' (to take care of) with 'sich um etw. sorgen' (to worry about).",
     "tier": "common",
-    "study_order": 2346,
+    "study_order": 344,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1644",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.15
   },
   {
     "type": "verb",
@@ -7327,13 +7473,14 @@
     "notes": "Weak Präteritum ('spaltete'), but strong Partizip II ('gespalten') is standard for adjectives/figurative use ('gespaltene Gesellschaft'); 'gespaltet' is also used for literal wood-splitting.",
     "common_mistake": "Using 'gespaltet' in figurative phrases like 'eine gespaltene Gesellschaft' (always 'gespalten').",
     "tier": "common",
-    "study_order": 4722,
+    "study_order": 4855,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1645",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.04
   },
   {
     "type": "verb",
@@ -7377,13 +7524,14 @@
     "notes": "Intransitive 'die Haut spannt' is a common patient symptom description. Participle 'gespannt sein auf + Akk' = to be eager/curious about.",
     "common_mistake": "Confusing 'spannen' (to stretch/feel tight) with 'sparen' (to save money).",
     "tier": "common",
-    "study_order": 4723,
+    "study_order": 2366,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1646",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.55
   },
   {
     "type": "verb",
@@ -7427,13 +7575,14 @@
     "notes": "Key B2–C1 idiom: 'Mit etw./jdm. ist nicht zu spaßen' = X is serious / not to be messed with. Spelled with 'ß' because the 'a' is long.",
     "common_mistake": "Spelling 'spaßen' with 'ss' instead of 'ß'.",
     "tier": "common",
-    "study_order": 4724,
+    "study_order": 8683,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1647",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.84
   },
   {
     "type": "verb",
@@ -7477,13 +7626,14 @@
     "notes": "Two distinct C1 uses: formal dining ('speisen' instead of 'essen') and technical/figurative supplying ('Strom/Daten speisen', 'sich aus etw. speisen').",
     "common_mistake": "Using 'speisen' for an everyday quick snack (sounds overly formal or humorous; use 'essen').",
     "tier": "common",
-    "study_order": 5633,
+    "study_order": 4861,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1648",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.04
   },
   {
     "type": "verb",
@@ -7527,12 +7677,13 @@
     "notes": "Important medical vocabulary: 'Blut spenden' (to donate blood), 'Organe spenden' (to donate organs), 'der Organspendeausweis' (organ donor card).",
     "common_mistake": "Confusing 'spenden' (to donate) with English 'to spend' (money = 'ausgeben', time = 'verbringen') — classic false friend!",
     "tier": "common",
-    "study_order": 2347,
+    "study_order": 2535,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1649",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.52
   },
   {
     "type": "verb",
@@ -7576,13 +7727,14 @@
     "notes": "Great nursing bonus: 'den Magen / den Darm spiegeln' = to perform a gastroscopy/colonoscopy ('Magenspiegelung / Darmspiegelung'). Also 'Gefühle spiegeln' in empathetic communication!",
     "common_mistake": "Forgetting the separable prefix 'wider-' in the common figurative synonym 'widerspiegeln'.",
     "tier": "common",
-    "study_order": 4725,
+    "study_order": 5791,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1650",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.81
   },
   {
     "type": "verb",
@@ -7626,13 +7778,14 @@
     "notes": "Strong verb (spann, gesponnen). In everyday German, 'das Handy/der Drucker spinnt' (is acting up) and 'spinnst du?' (are you nuts?) are extremely common.",
     "common_mistake": "Using 'du spinnst' with patients or supervisors—it is informal/colloquial and can sound rude!",
     "tier": "common",
-    "study_order": 4726,
+    "study_order": 5458,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1651",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.89
   },
   {
     "type": "verb",
@@ -7676,12 +7829,13 @@
     "notes": "Takes 'über + Akk'. C1 fixed idiom: 'jeder Beschreibung spotten' (to defy description — takes Genitiv).",
     "common_mistake": "Confusing 'spotten' (to mock) with English 'to spot' (to notice = 'entdecken' or 'sichten') — false friend!",
     "tier": "common",
-    "study_order": 5634,
+    "study_order": 8402,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1652",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.99
   },
   {
     "type": "verb",
@@ -7725,13 +7879,14 @@
     "notes": "Two ultra-useful B2–C1 figurative phrases: 'den Rahmen sprengen' (to go beyond the scope) and 'das Budget sprengen' (to blow the budget).",
     "common_mistake": "Confusing 'sprengen' (weak: sprengte, gesprengt) with 'springen' (strong: sprang, ist gesprungen).",
     "tier": "common",
-    "study_order": 4727,
+    "study_order": 5019,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1653",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.0
   },
   {
     "type": "verb",
@@ -7775,13 +7930,14 @@
     "notes": "Strong verb (sprang, ist gesprungen) with 'sein'. Great idiom: 'über seinen eigenen Schatten springen' (to overcome one's own pride/hesitation).",
     "common_mistake": "Using 'haben' instead of 'sein' in the Perfekt.",
     "tier": "common",
-    "study_order": 2348,
+    "study_order": 2615,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1654",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "verb",
@@ -7825,13 +7981,14 @@
     "notes": "Important in bedside care ('Mundpflege') and symptom reporting ('Blut spucken'). Idiom: 'in die Hände spucken' = to roll up one's sleeves and get to work.",
     "common_mistake": "Confusing 'spucken' (to spit) with 'spuken' (to haunt, like a ghost — long 'u', single 'k').",
     "tier": "common",
-    "study_order": 4728,
+    "study_order": 6735,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1655",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.58
   },
   {
     "type": "verb",
@@ -7875,13 +8032,14 @@
     "notes": "More specific than 'fühlen' for physical sensations (pain, tingling, cold, pressure) and intuitive sensing.",
     "common_mistake": "Using 'sich spüren' instead of 'sich fühlen' for 'I feel good/bad' (correct: 'ich fühle mich gut', but 'ich spüre einen Druck').",
     "tier": "common",
-    "study_order": 2349,
+    "study_order": 2618,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1656",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "verb",
@@ -7925,13 +8083,14 @@
     "notes": "Takes 'über + Akk'. Idiom: 'nicht schlecht staunen' = to be quite amazed.",
     "common_mistake": "Confusing 'staunen' (to be amazed) with 'stauen' (to back up / traffic jam).",
     "tier": "common",
-    "study_order": 2350,
+    "study_order": 5622,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1657",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "verb",
@@ -7975,13 +8134,14 @@
     "notes": "Both transitive (wohin? + Akk: 'ich stecke das Handy in die Tasche') and intransitive (wo? + Dat: 'das Handy steckt in der Tasche'). Standard modern past forms are weak ('steckte, gesteckt').",
     "common_mistake": "Confusing 'stecken' (to put/be inside) with 'stechen' (to sting/stab).",
     "tier": "common",
-    "study_order": 2351,
+    "study_order": 1557,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1658",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.74
   },
   {
     "type": "verb",
@@ -8025,13 +8185,14 @@
     "notes": "Strong verb with stem change 'e -> ie' in present tense: 'du stiehlst, er stiehlt' (stahl, gestohlen). Colloquial synonym: 'klauen'.",
     "common_mistake": "Forgetting the 'ie' vowel change in 2nd/3rd person singular ('er stehlt' is wrong; correct: 'er stiehlt').",
     "tier": "common",
-    "study_order": 2352,
+    "study_order": 1897,
     "reviewed": false,
     "source_note": "Curated B1–C1 German everyday vocabulary for Burmese healthcare professionals in Germany",
     "id": "ev-1659",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.66
   },
   {
     "type": "noun",
@@ -8071,13 +8232,14 @@
     "notes": "Two key B2–C1 meanings: emotional composure ('die Fassung bewahren/verlieren') and text/legal edition ('die neue Fassung eines Gesetzes').",
     "common_mistake": "Confusing 'Fassung' (version/composure) with 'Zusammenfassung' (summary).",
     "tier": "common",
-    "study_order": 5644,
+    "study_order": 3434,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1660",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.34
   },
   {
     "type": "noun",
@@ -8117,13 +8279,14 @@
     "notes": "Very common in German administrative and medical-legal contexts (e.g., 'Feststellungsbescheid' in the Anerkennung process). Derived from 'feststellen'.",
     "common_mistake": "Using 'machen' instead of 'treffen' in 'eine Feststellung treffen'.",
     "tier": "common",
-    "study_order": 4953,
+    "study_order": 4931,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1661",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.02
   },
   {
     "type": "noun",
@@ -8163,13 +8326,14 @@
     "notes": "Always paired with the preposition 'nach' + Dativ: 'die Forderung nach mehr Personal'. In finance/law, it also means a monetary claim.",
     "common_mistake": "Mixing up 'Forderung' (demand, no umlaut) with 'Förderung' (support/promotion, with ö).",
     "tier": "common",
-    "study_order": 4954,
+    "study_order": 1610,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1662",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.73
   },
   {
     "type": "noun",
@@ -8209,13 +8373,14 @@
     "notes": "Derived from 'fördern' (to support/promote). Very common in Germany for education grants, language courses (BAMF), and health promotion ('Gesundheitsförderung').",
     "common_mistake": "Forgetting the umlaut 'ö' and accidentally writing 'Forderung' (demand) instead of 'Förderung' (support/funding).",
     "tier": "common",
-    "study_order": 4955,
+    "study_order": 2014,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1663",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.63
   },
   {
     "type": "noun",
@@ -8255,13 +8420,14 @@
     "notes": "Often used in the singular ('die Forschung'); the plural 'die Forschungen' refers to specific research studies or investigations.",
     "common_mistake": "Saying 'Forschung machen' instead of the idiomatic 'Forschung betreiben' or 'forschen'.",
     "tier": "common",
-    "study_order": 4956,
+    "study_order": 1412,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1664",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.78
   },
   {
     "type": "noun",
@@ -8301,13 +8467,14 @@
     "notes": "More analytical and formal than 'Frage'; standard in academic writing, examinations, and medical diagnostic referrals (e.g., radiology requests).",
     "common_mistake": "Using 'Fragestellung' for simple everyday questions like asking for the time—use 'Frage' instead.",
     "tier": "common",
-    "study_order": 5645,
+    "study_order": 5425,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1665",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.9
   },
   {
     "type": "noun",
@@ -8347,13 +8514,14 @@
     "notes": "Abstract nouns ending in '-heit' are always feminine ('die'). 'sich die Freiheit nehmen' means 'to take the liberty of'.",
     "common_mistake": "Using the wrong gender—all '-heit' and '-keit' nouns are strictly 'die'.",
     "tier": "common",
-    "study_order": 4957,
+    "study_order": 880,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1666",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.92
   },
   {
     "type": "noun",
@@ -8393,13 +8561,14 @@
     "notes": "Covers technical operation, biological function ('Nierenfunktion'), and official role ('in meiner Funktion als...').",
     "common_mistake": "Writing 'Funktionalität' when the simpler and more natural 'Funktion' is meant.",
     "tier": "common",
-    "study_order": 4958,
+    "study_order": 829,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1667",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.94
   },
   {
     "type": "noun",
@@ -8439,13 +8608,14 @@
     "notes": "Opposite of 'das Verbot' (prohibition). Idiom: 'das Gebot der Stunde' = the urgent need of the moment.",
     "common_mistake": "Confusing 'Gebot' (rule/bid) with 'Angebot' (offer/deal) or 'Verbot' (ban).",
     "tier": "common",
-    "study_order": 5646,
+    "study_order": 7943,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1668",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.17
   },
   {
     "type": "noun",
@@ -8485,13 +8655,14 @@
     "notes": "Very common Funktionsverbgefüge: 'von etwas (Dat.) Gebrauch machen' (to make use of something). Also in compounds: 'Gebrauchsanweisung', 'Sprachgebrauch'.",
     "common_mistake": "Forgetting the preposition 'von' in 'von einem Recht Gebrauch machen'.",
     "tier": "common",
-    "study_order": 4959,
+    "study_order": 3262,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1669",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.37
   },
   {
     "type": "noun",
@@ -8531,12 +8702,13 @@
     "notes": "Mixed masculine noun (N-Deklination + -s in Genitive): 'des Gedankens', 'dem Gedanken', 'den Gedanken'.",
     "common_mistake": "Using 'den Gedanke' instead of 'den Gedanken' in the accusative singular.",
     "tier": "common",
-    "study_order": 4960,
+    "study_order": 412,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1670",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.12
   },
   {
     "type": "noun",
@@ -8576,14 +8748,15 @@
     "notes": "Uncountable singular noun. Related adjectives: 'geduldig' (patient) and 'ungeduldig' (impatient).",
     "common_mistake": "Misspelling the ending as '-t' (*Gedult) instead of '-d' ('Geduld').",
     "tier": "common",
-    "study_order": 4961,
+    "study_order": 3902,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1671",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "noun",
@@ -8623,12 +8796,13 @@
     "notes": "Very useful C1 idiom: 'Gefahr laufen, etwas zu tun' (to run the risk of doing something).",
     "common_mistake": "Confusing 'Gefahr' (concrete danger/risk) with 'Gefährdung' (endangerment/process of putting at risk).",
     "tier": "common",
-    "study_order": 4962,
+    "study_order": 330,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1672",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.16
   },
   {
     "type": "noun",
@@ -8668,13 +8842,14 @@
     "notes": "Used for emotional feelings, intuition ('Bauchgefühl'), and physical sensations ('Kältegefühl', 'Taubheitsgefühl').",
     "common_mistake": "Assigning masculine or feminine gender instead of neuter 'das Gefühl'.",
     "tier": "common",
-    "study_order": 4963,
+    "study_order": 313,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1673",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.17
   },
   {
     "type": "noun",
@@ -8714,12 +8889,13 @@
     "notes": "Key B2–C1 discourse connector: 'im Gegensatz zu + Dativ' (in contrast to / unlike).",
     "common_mistake": "Forgetting the preposition 'zu' or using the wrong case after 'im Gegensatz zu' (always Dativ).",
     "tier": "common",
-    "study_order": 4964,
+    "study_order": 1367,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1674",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "noun",
@@ -8759,13 +8935,14 @@
     "notes": "Has both a concrete meaning (physical item/object) and a C1 abstract meaning (subject matter of a debate, study, or contract).",
     "common_mistake": "Using 'Gegenstand' only for physical things and missing its formal meaning 'topic/subject matter' in contracts.",
     "tier": "common",
-    "study_order": 4965,
+    "study_order": 2757,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1675",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "noun",
@@ -8805,14 +8982,15 @@
     "notes": "Watch the two meanings: 'in der Gegenwart' = nowadays/in the present, while 'in Gegenwart von / in seiner Gegenwart' = in someone's presence.",
     "common_mistake": "Confusing 'Gegenwart' with 'Anwesenheit'—'Anwesenheit' is physical attendance (e.g., at work), while 'in Gegenwart von' focuses on being right there while something happens.",
     "tier": "common",
-    "study_order": 4966,
+    "study_order": 2964,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1676",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "noun",
@@ -8852,14 +9030,15 @@
     "notes": "Key C1 idioms: 'zur Geltung kommen' (to show to advantage / stand out) and 'sich Geltung verschaffen' (to assert oneself / make one's authority felt).",
     "common_mistake": "Confusing 'Geltung' (validity/prominence) with 'Vergütung' (remuneration/pay).",
     "tier": "common",
-    "study_order": 5647,
+    "study_order": 6112,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1677",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "noun",
@@ -8899,13 +9078,14 @@
     "notes": "Very productive in German compounds: 'Wohngemeinschaft' (WG), 'Hausgemeinschaft', 'Europäische Gemeinschaft'.",
     "common_mistake": "Confusing 'Gemeinschaft' (community/close-knit group) with 'Gesellschaft' (society at large or a business company).",
     "tier": "common",
-    "study_order": 4967,
+    "study_order": 2288,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1678",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.57
   },
   {
     "type": "noun",
@@ -8945,14 +9125,15 @@
     "notes": "Stronger and more elevated than 'Zufriedenheit'; implies earned relief, pride, or vindication after hard work or a struggle.",
     "common_mistake": "Using 'Genugtuung' for ordinary customer satisfaction—use 'Zufriedenheit' there instead.",
     "tier": "common",
-    "study_order": 5648,
+    "study_order": 7440,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1679",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "noun",
@@ -8992,13 +9173,14 @@
     "notes": "Opposite: 'die Ungerechtigkeit' (injustice). Related adjective: 'gerecht' (fair/just).",
     "common_mistake": "Confusing 'Gerechtigkeit' (justice/fairness) with 'Richtigkeit' (correctness/accuracy).",
     "tier": "common",
-    "study_order": 4968,
+    "study_order": 3192,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1680",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.39
   },
   {
     "type": "noun",
@@ -9038,14 +9220,15 @@
     "notes": "Nominalized verb from 'geschehen' (to happen), therefore always neuter ('das') and singular-only. Also in medical German: 'Infektionsgeschehen', 'Krankheitsgeschehen'.",
     "common_mistake": "Trying to make a plural form (*Geschehene) instead of using 'die Ereignisse' for countable events.",
     "tier": "common",
-    "study_order": 5649,
+    "study_order": 1493,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1681",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.76
   },
   {
     "type": "noun",
@@ -9085,13 +9268,14 @@
     "notes": "In the sense of 'history' (the academic subject or past events), it is used in the singular; in the sense of 'story', it takes the plural 'Geschichten'. Medical compound: 'Krankengeschichte'.",
     "common_mistake": "Using plural 'Geschichten' when referring to 'history' as a discipline.",
     "tier": "common",
-    "study_order": 4969,
+    "study_order": 49,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1682",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.51
   },
   {
     "type": "noun",
@@ -9131,14 +9315,15 @@
     "notes": "Often paired with adjectives like 'handwerkliches', 'manuelles', or 'diplomatisches'. Related adjective: 'geschickt' (skillful/clever).",
     "common_mistake": "Confusing 'Geschick' (skill/tact) with 'Schicksal' (fate/destiny), though literary 'Geschick' can also mean fate.",
     "tier": "common",
-    "study_order": 5650,
+    "study_order": 6457,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1683",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.66
   },
   {
     "type": "noun",
@@ -9178,13 +9363,14 @@
     "notes": "Very useful C1 phrase for essays and presentations: 'unter diesem Gesichtspunkt' (from this point of view) / 'unter wirtschaftlichen Gesichtspunkten'.",
     "common_mistake": "Using the preposition 'aus' instead of 'unter' in 'unter diesem Gesichtspunkt'.",
     "tier": "common",
-    "study_order": 5651,
+    "study_order": 7320,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1684",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.41
   },
   {
     "type": "noun",
@@ -9224,13 +9410,14 @@
     "notes": "Always paired with 'führen' ('ein Gespräch führen'), not 'machen'. Huge family of compounds: 'Vorstellungsgespräch', 'Aufklärungsgespräch', 'Übergabegespräch'.",
     "common_mistake": "Saying 'ein Gespräch machen' instead of 'ein Gespräch führen'.",
     "tier": "common",
-    "study_order": 4970,
+    "study_order": 833,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1685",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.94
   },
   {
     "type": "noun",
@@ -9270,13 +9457,14 @@
     "notes": "In B2–C1 abstract usage, 'Gestalt annehmen' (to take shape) and 'in Gestalt von' (in the form of) are the two most important expressions.",
     "common_mistake": "Confusing 'Gestalt' (shape/form) with 'Gestaltung' (design/arrangement).",
     "tier": "common",
-    "study_order": 5652,
+    "study_order": 1706,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1686",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.71
   },
   {
     "type": "noun",
@@ -9316,13 +9504,14 @@
     "notes": "Derived from 'gestalten' (to shape/design). Very frequent in compounds: 'Freizeitgestaltung', 'Dienstplangestaltung', 'Preisgestaltung'.",
     "common_mistake": "Translating 'Gestaltung' narrowly as 'graphic design' when it often means 'structuring/organizing' (e.g., of time, work, or a contract).",
     "tier": "common",
-    "study_order": 4971,
+    "study_order": 2867,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1687",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.45
   },
   {
     "type": "noun",
@@ -9362,14 +9551,15 @@
     "notes": "Most famous from the standard German disclaimer 'Alle Angaben ohne Gewähr' (no liability assumed for accuracy). Distinct from 'das Gewehr' (rifle)!",
     "common_mistake": "Confusing 'die Gewähr' (guarantee, with ä) with 'das Gewehr' (rifle, with e).",
     "tier": "common",
-    "study_order": 5653,
+    "study_order": 7443,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1688",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "noun",
@@ -9409,13 +9599,14 @@
     "notes": "Notice the legal term 'höhere Gewalt' (force majeure / act of God) and constitutional 'Gewaltenteilung' (separation of powers).",
     "common_mistake": "Assuming 'Gewalt' only means physical violence—in legal German it also means 'state power/authority' ('Staatsgewalt').",
     "tier": "common",
-    "study_order": 4972,
+    "study_order": 966,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1689",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.9
   },
   {
     "type": "noun",
@@ -9455,13 +9646,14 @@
     "notes": "Mixed masculine noun like 'Gedanke': 'der Glaube', 'des Glaubens', 'dem Glauben', 'den Glauben'. Preposition: 'an + Akkusativ'.",
     "common_mistake": "Forgetting the '-n' in dative/accusative ('den Glauben', not *den Glaube).",
     "tier": "common",
-    "study_order": 4973,
+    "study_order": 96,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1690",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.39
   },
   {
     "type": "noun",
@@ -9501,14 +9693,15 @@
     "notes": "Key related compounds: 'Chancengleichheit' (equal opportunity) and 'Gleichberechtigung' (equal rights, especially gender equality).",
     "common_mistake": "Confusing 'Gleichheit' (equality) with 'Gleichgültigkeit' (indifference).",
     "tier": "common",
-    "study_order": 4974,
+    "study_order": 6396,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1691",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.67
   },
   {
     "type": "noun",
@@ -9548,13 +9741,14 @@
     "notes": "Essential for B2–C1 exams (writing essays, giving presentations) and understanding organizational charts.",
     "common_mistake": "Confusing 'Gliederung' (outline/structural breakdown) with 'Mitglied' (member).",
     "tier": "common",
-    "study_order": 5654,
+    "study_order": 5496,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1692",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.88
   },
   {
     "type": "noun",
@@ -9594,13 +9788,14 @@
     "notes": "In abstract/academic German, 'Größe' also means a variable/parameter ('eine feste Größe', 'eine Messgröße').",
     "common_mistake": "Using 'Höhe' for a person's height instead of 'Größe' or 'Körpergröße'.",
     "tier": "common",
-    "study_order": 4975,
+    "study_order": 882,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1693",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.92
   },
   {
     "type": "noun",
@@ -9640,13 +9835,14 @@
     "notes": "Very high-frequency B2–C1 prepositional phrase: 'auf der Grundlage + Genitiv' or 'auf der Grundlage von + Dativ'.",
     "common_mistake": "Confusing 'Grundlage' (basis/foundation) with 'Grund' (reason/ground).",
     "tier": "common",
-    "study_order": 4976,
+    "study_order": 1070,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1694",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.87
   },
   {
     "type": "noun",
@@ -9686,13 +9882,14 @@
     "notes": "Derived from 'handeln' (to act). Note the legal phrase 'strafbare Handlung' (criminal offense) and nursing term 'Pflegehandlung'.",
     "common_mistake": "Confusing 'Handlung' (action/plot) with 'Behandlung' (medical treatment) or 'Verhandlung' (negotiation).",
     "tier": "common",
-    "study_order": 4977,
+    "study_order": 2108,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1695",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.61
   },
   {
     "type": "noun",
@@ -9732,13 +9929,14 @@
     "notes": "Derived from 'häufig' (frequent). Very common in medical leaflets, statistics, and B2–C1 graph descriptions.",
     "common_mistake": "Confusing 'Häufigkeit' (how often something occurs) with 'Frequenz' (electrical/pulse frequency, e.g., 'Herzfrequenz').",
     "tier": "common",
-    "study_order": 4978,
+    "study_order": 6350,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1696",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "noun",
@@ -9778,14 +9976,15 @@
     "notes": "Used for national/cultural origin, social background ('soziale Herkunft'), and origin of goods/words ('Herkunftsland').",
     "common_mistake": "Confusing 'Herkunft' (origin) with 'Zukunft' (future) or 'Ankunft' (arrival).",
     "tier": "common",
-    "study_order": 4979,
+    "study_order": 2758,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1697",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "noun",
@@ -9825,13 +10024,14 @@
     "notes": "Usually used in the singular. Everyday German sign in bakeries/cafes: 'aus eigener Herstellung' (homemade / in-house production).",
     "common_mistake": "Confusing 'Herstellung' (production/manufacturing) with 'Einstellung' (attitude/hiring) or 'Darstellung' (presentation).",
     "tier": "common",
-    "study_order": 4980,
+    "study_order": 2905,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1698",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.44
   },
   {
     "type": "noun",
@@ -9871,13 +10071,14 @@
     "notes": "Opposite: 'der Tiefpunkt' (low point). Works for both positive highlights and statistical/medical peaks (e.g., fever peak).",
     "common_mistake": "Writing 'Hochpunkt' (a math term) instead of 'Höhepunkt' in everyday or essay German.",
     "tier": "common",
-    "study_order": 4981,
+    "study_order": 3534,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1699",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.32
   },
   {
     "type": "noun",
@@ -9917,13 +10118,14 @@
     "notes": "All nouns ending in '-tät' are feminine ('die'). Used both for official ID checks and cultural/personal identity.",
     "common_mistake": "Misspelling the ending without the umlaut (*Identitat) instead of 'Identität'.",
     "tier": "common",
-    "study_order": 4982,
+    "study_order": 2788,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1700",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "noun",
@@ -9963,13 +10165,14 @@
     "notes": "Standard collocation: 'die Initiative ergreifen' (to take the initiative). Very positive keyword in German CVs ('Eigeninitiative').",
     "common_mistake": "Saying 'die Initiative nehmen' (literal English translation) instead of 'die Initiative ergreifen'.",
     "tier": "common",
-    "study_order": 4983,
+    "study_order": 2291,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1701",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.57
   },
   {
     "type": "noun",
@@ -10009,13 +10212,14 @@
     "notes": "In German exams, 'Inhalt' is contrasted with 'Form' (content vs. form). Compound: 'Inhaltsstoffe' (ingredients).",
     "common_mistake": "Using plural 'Inhalte' when referring to the physical contents of a single bottle or box (use singular 'der Inhalt').",
     "tier": "common",
-    "study_order": 4984,
+    "study_order": 768,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1702",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.96
   },
   {
     "type": "noun",
@@ -10055,13 +10259,14 @@
     "notes": "C1 administrative/legal term; 'in letzter Instanz' (ultimately / in the final instance) is widely used in formal speech and essays.",
     "common_mistake": "Using 'Instanz' to mean 'example' (like English 'for instance')—in German 'for instance' is 'zum Beispiel', NEVER *zum Instanz.",
     "tier": "common",
-    "study_order": 5655,
+    "study_order": 4677,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1703",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.08
   },
   {
     "type": "noun",
@@ -10101,13 +10306,14 @@
     "notes": "Mostly used in the singular. Essential in medical documentation ('Schmerzintensität') and sports/training.",
     "common_mistake": "Pronouncing or spelling it like English 'intensity' instead of German 'Intensität' (stress on the last syllable '-tät').",
     "tier": "common",
-    "study_order": 5656,
+    "study_order": 5849,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1704",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.8
   },
   {
     "type": "noun",
@@ -10147,13 +10353,14 @@
     "notes": "Preposition: 'Interesse an + Dativ' ('Interesse an diesem Kurs'). Note the second meaning: 'im Interesse des Patienten' = in the patient's best interest.",
     "common_mistake": "Using 'für' instead of 'an' with 'Interesse' (correct: 'Interesse an + Dativ', though the verb 'sich interessieren' uses 'für').",
     "tier": "common",
-    "study_order": 4985,
+    "study_order": 294,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1705",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.18
   },
   {
     "type": "noun",
@@ -10193,13 +10400,14 @@
     "notes": "Watch the gender! Almost all '-tum' nouns are neuter ('das Eigentum', 'das Wachstum'), EXCEPT 'der Irrtum' and 'der Reichtum' (both masculine!).",
     "common_mistake": "Saying *das Irrtum instead of the exception 'der Irrtum'.",
     "tier": "common",
-    "study_order": 4986,
+    "study_order": 5147,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1706",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.97
   },
   {
     "type": "noun",
@@ -10239,13 +10447,14 @@
     "notes": "Used for hospital beds ('Bettenkapazität'), personal workload/time, and technical storage/battery capacity.",
     "common_mistake": "Forgetting that 'Kapazitäten' in the plural is very common in German workplaces to mean 'available time/staff bandwidth'.",
     "tier": "common",
-    "study_order": 4987,
+    "study_order": 4297,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1707",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.16
   },
   {
     "type": "noun",
@@ -10285,13 +10494,14 @@
     "notes": "Standard verbs: 'in Kategorien einteilen' (to divide into categories) and 'in eine Kategorie fallen' (to fall into a category).",
     "common_mistake": "Misspelling with '-y' (*Kategory) instead of German '-ie' ('Kategorie').",
     "tier": "common",
-    "study_order": 4988,
+    "study_order": 1370,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1708",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "noun",
@@ -10331,13 +10541,14 @@
     "notes": "Very productive in abstract compounds: 'Kernaufgabe' (core task), 'Kernpunkt' (key point), 'Kernkompetenz' (core competence).",
     "common_mistake": "Forgetting the figurative meaning 'core/essence' when reading B2–C1 articles.",
     "tier": "specialist",
-    "study_order": 6584,
+    "study_order": 2517,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1709",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.53
   },
   {
     "type": "noun",
@@ -10377,13 +10588,14 @@
     "notes": "Crucial in healthcare and logistics compounds: 'Infektionskette' (chain of infection), 'Rettungskette' (chain of survival), 'Lieferkette' (supply chain).",
     "common_mistake": "Thinking 'Kette' only means a physical necklace or bicycle chain and missing its frequent abstract/medical compounds.",
     "tier": "common",
-    "study_order": 4989,
+    "study_order": 2967,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1710",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "noun",
@@ -10423,13 +10635,14 @@
     "notes": "Derived from 'klären' (to clarify/resolve). Note the related word 'Aufklärung' (medical informed consent / enlightenment) and 'Erklärung' (explanation).",
     "common_mistake": "Confusing 'Klärung' (resolving/clarifying an open issue) with 'Erklärung' (explaining how something works or an official declaration).",
     "tier": "common",
-    "study_order": 4990,
+    "study_order": 6107,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1711",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "noun",
@@ -10469,13 +10682,14 @@
     "notes": "Watch the prepositions: 'eine Kombination aus A und B' (a combination of A and B), 'in Kombination mit + Dativ' (in combination with).",
     "common_mistake": "Using 'von' instead of 'aus' in 'eine Kombination aus Theorie und Praxis'.",
     "tier": "common",
-    "study_order": 4991,
+    "study_order": 2496,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1712",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.53
   },
   {
     "type": "noun",
@@ -10515,14 +10729,15 @@
     "notes": "Uncountable singular noun. All '-tion' nouns are feminine ('die').",
     "common_mistake": "Forgetting the double 'm' (*Komunikation) when spelling 'Kommunikation'.",
     "tier": "common",
-    "study_order": 4992,
+    "study_order": 2372,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1713",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.55
   },
   {
     "type": "noun",
@@ -10562,13 +10777,14 @@
     "notes": "Two key meanings in German workplaces: (1) skill/expertise ('Fachkompetenz', 'Sprachkompetenz') and (2) legal/official scope of authority.",
     "common_mistake": "Missing the second meaning 'scope of authority' ('seine Kompetenzen überschreiten' = to overstep one's authority).",
     "tier": "common",
-    "study_order": 4993,
+    "study_order": 3218,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1714",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.38
   },
   {
     "type": "noun",
@@ -10608,14 +10824,15 @@
     "notes": "Uncountable singular noun. Related adjective: 'komplex' (complex). Very common in C1 academic and workplace German.",
     "common_mistake": "Confusing 'Komplexität' (complexity) with 'Komplikation' (medical complication).",
     "tier": "common",
-    "study_order": 5657,
+    "study_order": 5957,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1715",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "noun",
@@ -10655,12 +10872,13 @@
     "notes": "Useful compounds: 'Interessenkonflikt' (conflict of interest), 'Konfliktlösung' (conflict resolution), 'Zielkonflikt'.",
     "common_mistake": "Using 'machen' instead of 'lösen' or 'beilegen' for resolving a conflict.",
     "tier": "common",
-    "study_order": 4994,
+    "study_order": 2187,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1716",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "noun",
@@ -10700,12 +10918,13 @@
     "notes": "Two meanings: plural 'Konsequenzen' = repercussions/outcomes; singular 'Konsequenz' = strict consistency/perseverance ('mit großer Konsequenz').",
     "common_mistake": "Forgetting the idiom 'Konsequenzen aus etwas ziehen' (to draw conclusions and take action from something).",
     "tier": "common",
-    "study_order": 4995,
+    "study_order": 2311,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1717",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.56
   },
   {
     "type": "noun",
@@ -10745,13 +10964,14 @@
     "notes": "Used both in math/physics and figuratively in C1 German for something reliably unchanging in life or society.",
     "common_mistake": "Confusing the noun 'die Konstante' with the adjective 'konstant' (constant/steady).",
     "tier": "common",
-    "study_order": 5658,
+    "study_order": 5653,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1718",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "noun",
@@ -10791,13 +11011,14 @@
     "notes": "In German, 'Konstruktion' usually means structural engineering design or a linguistic/mental construct, whereas a building site/building work is 'der Bau' or 'die Baustelle'.",
     "common_mistake": "Using 'Konstruktion' to mean 'roadworks/building site' (use 'Baustelle' instead).",
     "tier": "common",
-    "study_order": 4996,
+    "study_order": 3946,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1719",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.24
   },
   {
     "type": "noun",
@@ -10837,12 +11058,13 @@
     "notes": "Key B2 collocations: 'Kontakt aufnehmen' (to get in touch), 'Kontakte knüpfen' (to network/make contacts), 'den Kontakt abbrechen' (to cut off contact).",
     "common_mistake": "Saying 'Kontakt machen' instead of 'Kontakt aufnehmen' or 'Kontakte knüpfen'.",
     "tier": "common",
-    "study_order": 4997,
+    "study_order": 742,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1720",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.97
   },
   {
     "type": "noun",
@@ -10882,13 +11104,14 @@
     "notes": "Synonym of 'der Zusammenhang', slightly more academic/international. Very useful in C1 discussions.",
     "common_mistake": "Pronouncing it with English vowel quality instead of German 'Kontext' (stress on the first syllable 'Kon-').",
     "tier": "common",
-    "study_order": 4998,
+    "study_order": 3350,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1721",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "noun",
@@ -10928,14 +11151,15 @@
     "notes": "Related adjective: 'kontinuierlich' (continuous/steady). Important concept in German nursing ('Pflegekontinuität').",
     "common_mistake": "Spelling without the 'u' or umlaut (*Kontinität) instead of 'Kontinuität'.",
     "tier": "common",
-    "study_order": 5659,
+    "study_order": 6607,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1722",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.62
   },
   {
     "type": "noun",
@@ -10975,13 +11199,14 @@
     "notes": "Very frequent in medical German ('Blutzuckerkontrolle', 'Wundkontrolle', 'Nachkontrolle') and everyday Germany ('Fahrkartenkontrolle').",
     "common_mistake": "Forgetting that 'Kontrolle' often translates as 'checkup/inspection' rather than 'power/control'.",
     "tier": "common",
-    "study_order": 4999,
+    "study_order": 1172,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1723",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "noun",
@@ -11021,13 +11246,14 @@
     "notes": "More formal/institutional than 'Zusammenarbeit'. Prepositions: 'Kooperation mit + Dativ' / 'Kooperation zwischen + Dativ'.",
     "common_mistake": "Omitting one 'o' (*Koperation) when spelling 'Kooperation'.",
     "tier": "common",
-    "study_order": 5000,
+    "study_order": 2832,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1724",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "noun",
@@ -11067,14 +11293,15 @@
     "notes": "Used both for organizational coordination (schedules, teams) and neurological/physical motor coordination.",
     "common_mistake": "Confusing 'Koordination' (coordinating tasks/movements) with 'Kooperation' (working together as partners).",
     "tier": "common",
-    "study_order": 5001,
+    "study_order": 6241,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1725",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.7
   },
   {
     "type": "noun",
@@ -11114,12 +11341,13 @@
     "notes": "Key B2–C1 Funktionsverbgefüge: 'Kritik üben an + Dativ' (to criticize). Notice 'üben', NOT 'machen'!",
     "common_mistake": "Saying 'Kritik machen' instead of 'Kritik üben' or 'kritisieren'.",
     "tier": "common",
-    "study_order": 5002,
+    "study_order": 623,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1726",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.02
   },
   {
     "type": "noun",
@@ -11159,13 +11387,14 @@
     "notes": "Widely used in workplace compounds ('Feedbackkultur', 'Fehlerkultur', 'Willkommenskultur') as well as microbiology ('Blutkultur').",
     "common_mistake": "Forgetting that 'Fehlerkultur' (culture of handling mistakes openly) is a very positive concept in German hospitals.",
     "tier": "common",
-    "study_order": 5003,
+    "study_order": 503,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1727",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.08
   },
   {
     "type": "noun",
@@ -11205,12 +11434,13 @@
     "notes": "Crucial B2–C1 expression: 'in der Lage sein, etwas zu tun' (to be able/capable of doing something). Also 'sich in jemandes Lage versetzen' (to put oneself in someone's shoes).",
     "common_mistake": "Confusing 'die Lage' (situation/location) with 'das Lager' (warehouse/storage).",
     "tier": "common",
-    "study_order": 5004,
+    "study_order": 219,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1728",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.25
   },
   {
     "type": "noun",
@@ -11250,13 +11480,14 @@
     "notes": "More formal and neutral than 'Karriere' (which often implies climbing rapidly to the top). Idiom: 'eine Laufbahn einschlagen' (to embark on a career).",
     "common_mistake": "Confusing 'Laufbahn' (career path) with 'Lebenslauf' (CV/résumé).",
     "tier": "common",
-    "study_order": 5660,
+    "study_order": 5543,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1729",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "noun",
@@ -11296,12 +11527,13 @@
     "notes": "Crucial hospital titles: 'Stationsleitung' (ward management), 'Pflegedienstleitung (PDL)' (nursing directorate). Also phone/water/electric line ('Wasserleitung').",
     "common_mistake": "Spelling 'Leistung' when meaning 'Leitung' (management/line)—one letter 's' completely changes the meaning.",
     "tier": "common",
-    "study_order": 5005,
+    "study_order": 1413,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1730",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.78
   },
   {
     "type": "noun",
@@ -11341,13 +11573,14 @@
     "notes": "Very common in German exams ('Lückentext' = cloze/fill-in-the-blank text!) and CVs ('Lücke im Lebenslauf'). Related adjective: 'lückenlos' (seamless/complete).",
     "common_mistake": "Confusing 'Lücke' (gap) with 'Glück' (luck/happiness).",
     "tier": "common",
-    "study_order": 5006,
+    "study_order": 3672,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1731",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "noun",
@@ -11387,12 +11620,13 @@
     "notes": "Idiomatic phrase: 'es steht nicht in meiner Macht' (it is not in my power). Note plural umlaut: 'die Mächte'.",
     "common_mistake": "Confusing 'die Macht' (power) with the verb form 'er/sie macht' (he/she makes).",
     "tier": "common",
-    "study_order": 5007,
+    "study_order": 1116,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1732",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.85
   },
   {
     "type": "noun",
@@ -11432,13 +11666,14 @@
     "notes": "Preposition: 'Mangel an + Dativ' ('Mangel an Vitamin D', 'Mangel an Personal'). Very important in medicine ('Eisenmangel', 'Schlafmangel') and rental law ('Mietmangel').",
     "common_mistake": "Forgetting the umlaut in the plural: 'die Mängel' (not *die Mangeln).",
     "tier": "common",
-    "study_order": 5008,
+    "study_order": 2869,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1733",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.45
   },
   {
     "type": "noun",
@@ -11478,13 +11713,14 @@
     "notes": "Watch the difference: 'in Maßen' (with ß, long a) = in moderation, vs. 'in Massen' (with ss, short a) = in huge masses! C1 favorite: 'ein hohes Maß an + Dativ'.",
     "common_mistake": "Confusing 'in Maßen' (in moderation) with 'in Massen' (in huge quantities), or mixing up 'das Maß' with 'die Maßnahme'.",
     "tier": "common",
-    "study_order": 5661,
+    "study_order": 999,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1734",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.89
   },
   {
     "type": "noun",
@@ -11524,13 +11760,14 @@
     "notes": "Neuter singular 'das Medium', plural 'die Medien' (most often used in the plural). Also used in science/medicine (e.g., 'Kontrastmittel' / 'Nährmedium').",
     "common_mistake": "Using 'die Medien' with a singular verb (*Die Medien berichtet) instead of plural ('Die Medien berichten').",
     "tier": "common",
-    "study_order": 5009,
+    "study_order": 452,
     "reviewed": false,
     "source_note": "Batch 56 – High-frequency B2–C1 abstract nouns (F–M) for everyday & nursing life in Germany",
     "id": "ev-1735",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.1
   },
   {
     "type": "noun",
@@ -11570,13 +11807,14 @@
     "notes": "Often paired with a genitive noun or 'von' + dative (e.g., die Mehrheit der Patienten). Verb agreement can be singular or plural when followed by a plural noun, though singular is standard in formal German.",
     "common_mistake": "Using 'der Mehrheit' instead of 'die Mehrheit'—all nouns ending in '-heit' are feminine (die).",
     "tier": "common",
-    "study_order": 5010,
+    "study_order": 1530,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1736",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.75
   },
   {
     "type": "noun",
@@ -11616,13 +11854,14 @@
     "notes": "Fixed expression 'meiner Meinung nach' (in my opinion) uses the dative case and places the verb in position 2 immediately after it. Also very common with genitive: 'Ich bin der Meinung, dass...'",
     "common_mistake": "Saying 'in meiner Meinung' (direct English translation) instead of 'meiner Meinung nach'.",
     "tier": "common",
-    "study_order": 5011,
+    "study_order": 282,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1737",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.19
   },
   {
     "type": "noun",
@@ -11662,13 +11901,14 @@
     "notes": "Often used in clinical, academic, and bureaucratic German to describe distinguishing features or criteria. Plural is 'die Merkmale' (no umlaut).",
     "common_mistake": "Using 'die Merkmäler' (archaic/wrong for this sense) instead of 'die Merkmale'.",
     "tier": "specialist",
-    "study_order": 6587,
+    "study_order": 3390,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1738",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.35
   },
   {
     "type": "noun",
@@ -11708,13 +11948,14 @@
     "notes": "Direct antonym of 'die Mehrheit'. Used both in statistical contexts (the smaller share) and social/cultural contexts.",
     "common_mistake": "Confusing 'Minderheit' (minority) with 'Minderjährigkeit' (being underage/a minor).",
     "tier": "common",
-    "study_order": 5012,
+    "study_order": 3838,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1739",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.26
   },
   {
     "type": "noun",
@@ -11754,13 +11995,14 @@
     "notes": "Very versatile noun: in medicine it often means a remedy/agent (Desinfektionsmittel, Schmerzmittel); in the plural 'Mittel' often means financial resources/funds.",
     "common_mistake": "Confusing 'das Mittel' (means/remedy) with 'die Mitte' (the middle/center).",
     "tier": "common",
-    "study_order": 5013,
+    "study_order": 1175,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1740",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "noun",
@@ -11800,13 +12042,14 @@
     "notes": "Frequently followed by an infinitive clause with 'zu' (die Möglichkeit haben, etwas zu tun). Very useful for polite requests: 'Besteht die Möglichkeit, ...?'",
     "common_mistake": "Using 'Möglichkeit für etwas machen' instead of 'die Möglichkeit, etwas zu machen'.",
     "tier": "common",
-    "study_order": 5014,
+    "study_order": 183,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1741",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.27
   },
   {
     "type": "noun",
@@ -11846,13 +12089,14 @@
     "notes": "Has two main meanings: (1) inner reason/motivation for an action, and (2) visual pattern/subject (e.g., on a photo or fabric). Stress is on the second syllable: Mo-TIV.",
     "common_mistake": "Confusing 'das Motiv' (underlying reason) with 'die Motivation' (drive/enthusiasm to do something).",
     "tier": "common",
-    "study_order": 5015,
+    "study_order": 2543,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1742",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.52
   },
   {
     "type": "noun",
@@ -11892,13 +12136,14 @@
     "notes": "Key reflexive idiom: 'sich (Dat.) Mühe geben' (to make an effort). Notice the dative reflexive pronoun: 'Ich gebe mir Mühe' (not 'mich').",
     "common_mistake": "Saying 'Ich gebe mich Mühe' instead of 'Ich gebe mir Mühe' (dative reflexive).",
     "tier": "common",
-    "study_order": 5016,
+    "study_order": 2189,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1743",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "noun",
@@ -11938,13 +12183,14 @@
     "notes": "Used for behavioral patterns (Verhaltensmuster), medical patterns (Schmerzmuster), document templates (Musterbrief), and fabric designs. Plural is unchanged: 'die Muster'.",
     "common_mistake": "Adding '-n' in the nominative plural ('die Mustern' instead of 'die Muster').",
     "tier": "specialist",
-    "study_order": 6591,
+    "study_order": 3683,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1744",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "noun",
@@ -11984,14 +12230,15 @@
     "notes": "Almost always used in fixed formal expressions: 'mit Nachdruck' (emphatically) or 'etwas (Dat.) Nachdruck verleihen' (to lend weight/emphasis to something). Note: in publishing, 'der Nachdruck' (Pl. Nachdrucke) means reprint.",
     "common_mistake": "Confusing 'mit Nachdruck' (with emphasis) with 'unter Druck' (under pressure).",
     "tier": "common",
-    "study_order": 5662,
+    "study_order": 5545,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1745",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "noun",
@@ -12031,14 +12278,15 @@
     "notes": "Very polite and useful expression in Germany when apologizing for a delay or small mistake: 'Ich bitte um Nachsicht' (I ask for your understanding/patience).",
     "common_mistake": "Confusing 'Nachsicht' (leniency/patience) with 'Rücksicht' (consideration for others) or 'Vorsicht' (caution).",
     "tier": "common",
-    "study_order": 5663,
+    "study_order": 7805,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1746",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.24
   },
   {
     "type": "noun",
@@ -12078,14 +12326,15 @@
     "notes": "Used both spatially ('in der Nähe des Bahnhofs' / 'in der Nähe von...') and emotionally ('Nähe und Distanz'—a core concept in German nursing ethics).",
     "common_mistake": "Saying 'in Nähe von' without the definite article—it must be 'in der Nähe von'.",
     "tier": "common",
-    "study_order": 5017,
+    "study_order": 598,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1747",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.03
   },
   {
     "type": "noun",
@@ -12125,12 +12374,13 @@
     "notes": "Very frequent in German medical compounds: Blutungsneigung (bleeding tendency), Sturzneigung (tendency to fall), Allergieneigung. Takes the preposition 'zu' + dative.",
     "common_mistake": "Confusing 'die Neigung' (tendency/inclination) with 'die Abneigung' (aversion/dislike).",
     "tier": "specialist",
-    "study_order": 8104,
+    "study_order": 5429,
     "reviewed": false,
     "source_note": "Batch 57 – High-frequency B2–C1 German abstract nouns (M–Z) for nursing and everyday life in Germany",
     "id": "ev-1748",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.9
   }
 ]

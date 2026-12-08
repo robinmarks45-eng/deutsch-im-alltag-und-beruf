@@ -34,10 +34,11 @@
     "plural": "Übergaben",
     "tier": "common",
     "freq_rank": 9251,
-    "study_order": 2799,
+    "study_order": 788,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.94
   },
   {
     "id": "md-002",
@@ -84,9 +85,10 @@
       }
     ],
     "tier": "common",
-    "study_order": 5388,
+    "study_order": 3543,
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.33
   },
   {
     "id": "md-003",
@@ -123,10 +125,11 @@
     "plural": "Anordnungen",
     "tier": "common",
     "freq_rank": 9342,
-    "study_order": 2801,
+    "study_order": 530,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "id": "md-004",
@@ -160,10 +163,11 @@
     "opposite": "nicht nüchtern",
     "tier": "common",
     "freq_rank": 5559,
-    "study_order": 2773,
+    "study_order": 625,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.06
   },
   {
     "id": "md-005",
@@ -210,10 +214,11 @@
       }
     ],
     "tier": "common",
-    "study_order": 2894,
+    "study_order": 8660,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.53
   },
   {
     "id": "md-006",
@@ -247,10 +252,11 @@
     "opposite": "unauffällig",
     "tier": "common",
     "freq_rank": 11454,
-    "study_order": 2806,
+    "study_order": 406,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "id": "md-007",
@@ -287,10 +293,11 @@
     "valency": "in etwas (Akk) ausstrahlen",
     "tier": "common",
     "freq_rank": 38259,
-    "study_order": 5379,
+    "study_order": 934,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.82
   },
   {
     "id": "md-008",
@@ -327,10 +334,11 @@
     "valency": "etwas (Akk) lindern",
     "tier": "common",
     "freq_rank": 12267,
-    "study_order": 5353,
+    "study_order": 1467,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.52
   },
   {
     "id": "md-009",
@@ -366,10 +374,11 @@
     "article": "der",
     "plural": "Verbandswechsel",
     "tier": "common",
-    "study_order": 3562,
+    "study_order": 5994,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.05
   },
   {
     "id": "md-010",
@@ -401,10 +410,11 @@
     "article": "die",
     "plural": "Wundheilungsstörungen",
     "tier": "specialist",
-    "study_order": 7534,
+    "study_order": 6783,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.83
   },
   {
     "id": "md-011",
@@ -440,10 +450,11 @@
     "article": "die",
     "plural": "Fördermengen",
     "tier": "specialist",
-    "study_order": 7536,
+    "study_order": 3754,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.69
   },
   {
     "id": "md-012",
@@ -484,10 +495,11 @@
     "valency": "jemanden (Akk) an die Bettkante / in den Stand mobilisieren",
     "tier": "common",
     "freq_rank": 25832,
-    "study_order": 2850,
+    "study_order": 1099,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "id": "md-013",
@@ -523,10 +535,11 @@
     "article": "die",
     "plural": "Flüssigkeitsbilanzen",
     "tier": "specialist",
-    "study_order": 7539,
+    "study_order": 2848,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.96
   },
   {
     "id": "md-014",
@@ -562,10 +575,11 @@
     "article": "die",
     "plural": "Ausscheidungen",
     "tier": "common",
-    "study_order": 3564,
+    "study_order": 2299,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.16
   },
   {
     "id": "md-015",
@@ -601,10 +615,11 @@
     "article": "die",
     "plural": "Händedesinfektionen",
     "tier": "common",
-    "study_order": 3566,
+    "study_order": 5938,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.06
   },
   {
     "id": "md-016",
@@ -655,10 +670,11 @@
       }
     ],
     "tier": "common",
-    "study_order": 2897,
+    "study_order": 3012,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.53
   },
   {
     "id": "md-017",
@@ -695,9 +711,10 @@
     "valency": "etwas (Akk) dokumentieren",
     "tier": "common",
     "freq_rank": 22666,
-    "study_order": 2843,
+    "study_order": 431,
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.26
   },
   {
     "id": "md-018",
@@ -734,10 +751,11 @@
     "plural": "Aufnahmen",
     "tier": "core",
     "freq_rank": 3422,
-    "study_order": 950,
+    "study_order": 83,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.8
   },
   {
     "id": "md-019",
@@ -769,10 +787,11 @@
     "article": "der",
     "plural": "Entlassungsbriefe",
     "tier": "common",
-    "study_order": 3569,
+    "study_order": 2890,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.94
   },
   {
     "id": "md-020",
@@ -809,9 +828,10 @@
     "plural": "Angehörigen",
     "tier": "common",
     "freq_rank": 14403,
-    "study_order": 2817,
+    "study_order": 236,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.51
   }
 ]

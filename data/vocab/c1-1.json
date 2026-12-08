@@ -1,0 +1,1562 @@
+[
+  {
+    "type": "phrase",
+    "de": "nichtsdestotrotz",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "trotzdem",
+      "dennoch"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "C1 Connectors",
+    "meaning_en": "nevertheless, nonetheless",
+    "meaning_my": "သို့သော်လည်း၊ ဒါတောင်မှ",
+    "example_de": "Die Schicht war extrem anstrengend, nichtsdestotrotz habe ich die Übergabe sorgfältig gemacht.",
+    "example_en": "The shift was extremely tiring; nevertheless I did the handover carefully.",
+    "example_my": "ဂျူတီက အရမ်းပင်ပန်းခဲ့ပေမယ့် ဒါတောင်မှ ကျွန်မ လွှဲပြောင်းမှုကို သေချာဂရုစိုက်ပြီး လုပ်ခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "…, nichtsdestotrotz + verb",
+        "note": "verb comes straight after it (position 1)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal and written-sounding; in speech \"trotzdem\" is more common. Takes position 1, so the verb follows directly.",
+    "common_mistake": "Word order: 'nichtsdestotrotz ich habe' is wrong; correct is 'nichtsdestotrotz habe ich'.",
+    "tier": "common",
+    "study_order": 7389,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "nichtsdestotrotz",
+    "id": "ev-4389",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.43
+  },
+  {
+    "type": "phrase",
+    "de": "insofern … als",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "in dem Maße, wie"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "C1 Connectors",
+    "meaning_en": "in so far as, to the extent that",
+    "meaning_my": "… သလောက်အထိ၊ … ဆိုတဲ့အချက်အရ",
+    "example_de": "Die Lösung ist insofern gut, als sie keine zusätzlichen Kosten verursacht.",
+    "example_en": "The solution is good in so far as it causes no extra costs.",
+    "example_my": "ထပ်ဆောင်းကုန်ကျစရိတ် မဖြစ်စေတဲ့အချက်အရ ဒီဖြေရှင်းနည်းက ကောင်းပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "insofern …, als …",
+        "note": "the als-clause gives the limit / reason"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Typical C1 way to limit a statement precisely. \"als\" starts a subordinate clause (verb at the end).",
+    "common_mistake": "Do not write 'insofern, dass'; the standard pair is 'insofern …, als'.",
+    "tier": "common",
+    "study_order": 4102,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "insofern",
+    "id": "ev-4390",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.37
+  },
+  {
+    "type": "phrase",
+    "de": "zumal",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "vor allem weil",
+      "besonders da"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "C1 Connectors",
+    "meaning_en": "especially since, all the more so as",
+    "meaning_my": "… ဖြစ်တာကြောင့် ပိုလို့တောင်",
+    "example_de": "Ich würde den Dienst gern tauschen, zumal ich am Freitag einen Arzttermin habe.",
+    "example_en": "I would like to swap the shift, especially since I have a doctor's appointment on Friday.",
+    "example_my": "သောကြာနေ့မှာ ဆရာဝန်နဲ့ချိန်းထားတာရှိတာကြောင့် ဂျူတီလဲချင်တာ ပိုလို့တောင်ဖြစ်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "…, zumal + Nebensatz",
+        "note": "adds a second, stronger reason"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adds an extra reason that makes the main statement even more valid. Verb goes to the end.",
+    "common_mistake": "Not a simple 'weil': use it only when there is already a first reason or claim.",
+    "tier": "common",
+    "study_order": 521,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zumal",
+    "id": "wk-1776",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.53
+  },
+  {
+    "type": "phrase",
+    "de": "wohingegen",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "während",
+      "wogegen"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "C1 Connectors",
+    "meaning_en": "whereas",
+    "meaning_my": "… ဖြစ်ပေမယ့် တစ်ဖက်မှာတော့",
+    "example_de": "Im Frühdienst ist es auf Station hektisch, wohingegen der Nachtdienst meistens ruhiger ist.",
+    "example_en": "The early shift on the ward is hectic, whereas the night shift is usually calmer.",
+    "example_my": "မနက်ဂျူတီမှာ ဆောင်ထဲ အလုပ်ရှုပ်ပေမယ့် တစ်ဖက်မှာတော့ ညဂျူတီက များသောအားဖြင့် ပိုငြိမ်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "…, wohingegen + Nebensatz",
+        "note": "contrast between two facts"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal contrast connector; verb at the end of the clause.",
+    "common_mistake": "Do not use it for time; 'während' can mean both 'while' and 'whereas', 'wohingegen' only 'whereas'.",
+    "tier": "common",
+    "study_order": 7308,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "wohingegen",
+    "id": "ev-4391",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.47
+  },
+  {
+    "type": "phrase",
+    "de": "zwar … aber",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "einerseits … andererseits"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "C1 Connectors",
+    "meaning_en": "admittedly … but",
+    "meaning_my": "… ဆိုတာ မှန်ပါတယ်၊ ဒါပေမဲ့",
+    "example_de": "Die Fortbildung war zwar teuer, aber sie hat sich wirklich gelohnt.",
+    "example_en": "The training was admittedly expensive, but it was really worth it.",
+    "example_my": "သင်တန်းက ဈေးကြီးတာ မှန်ပေမယ့် တကယ်တန်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zwar …, aber …",
+        "note": "concede first, then make your point"
+      },
+      {
+        "phrase": "zwar …, doch …",
+        "note": "more formal variant"
+      }
+    ],
+    "register": "neutral",
+    "notes": "The key C1 pattern for fair argument: admit the other side, then give your view.",
+    "common_mistake": "'zwar' is not 'true'; it never stands alone without a following 'aber/doch'.",
+    "tier": "common",
+    "study_order": 355,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zwar",
+    "id": "ev-4392",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 5.49
+  },
+  {
+    "type": "phrase",
+    "de": "je … desto",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "je … umso"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "C1 Connectors",
+    "meaning_en": "the more … the more",
+    "meaning_my": "… လေ … လေ",
+    "example_de": "Je früher wir den Patienten mobilisieren, desto geringer ist das Risiko einer Thrombose.",
+    "example_en": "The earlier we mobilise the patient, the lower the risk of thrombosis.",
+    "example_my": "လူနာကို စောစောလှုပ်ရှားစေလေ သွေးခဲနိုင်ခြေ နည်းလေ ဖြစ်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "je + Komparativ …, desto + Komparativ …",
+        "note": "je-clause: verb at end; desto-clause: verb second"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Both halves need a comparative. Word order differs: \"je\" clause has the verb at the end, \"desto\" clause inverts.",
+    "common_mistake": "'Je früher, desto besser wir mobilisieren' is wrong; correct: 'Je früher wir mobilisieren, desto besser ist es.'",
+    "tier": "common",
+    "study_order": 3238,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "desto",
+    "id": "ev-4393",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.54
+  },
+  {
+    "type": "phrase",
+    "de": "es sei denn",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "außer wenn",
+      "wenn … nicht"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "C1 Connectors",
+    "meaning_en": "unless",
+    "meaning_my": "… မဟုတ်ရင်တော့",
+    "example_de": "Ich komme morgen pünktlich, es sei denn, die S-Bahn fällt wieder aus.",
+    "example_en": "I'll be on time tomorrow unless the S-Bahn is cancelled again.",
+    "example_my": "S-Bahn ထပ်မပျက်ရင်တော့ မနက်ဖြန် အချိန်မှန်ရောက်ပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "…, es sei denn, + Hauptsatz",
+        "note": "main-clause word order after it"
+      },
+      {
+        "phrase": "es sei denn, dass …",
+        "note": "verb at the end"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common in spoken C1. After \"es sei denn,\" you can use normal main-clause order.",
+    "common_mistake": "Do not add 'nicht': 'es sei denn, die Bahn fällt nicht aus' says the opposite.",
+    "tier": "common",
+    "study_order": 338,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "es sei denn",
+    "id": "ev-4394",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 5.5
+  },
+  {
+    "type": "phrase",
+    "de": "somit",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "folglich",
+      "damit",
+      "also"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "C1 Connectors",
+    "meaning_en": "thus, therefore, so",
+    "meaning_my": "ထို့ကြောင့်၊ ဒီလိုနဲ့",
+    "example_de": "Alle Zählkontrollen sind vollständig, somit kann die Wunde verschlossen werden.",
+    "example_en": "All counts are complete, so the wound can be closed.",
+    "example_my": "ရေတွက်စစ်ဆေးမှုအားလုံး ပြည့်စုံပြီ၊ ထို့ကြောင့် ဒဏ်ရာကို ပိတ်ချုပ်လို့ရပါပြီ။",
+    "collocations": [
+      {
+        "phrase": "somit + Verb …",
+        "note": "position 1, verb follows"
+      },
+      {
+        "phrase": "und somit",
+        "note": "linking a consequence"
+      }
+    ],
+    "register": "neutral",
+    "notes": "States a logical consequence. Neutral to formal, common in reports and handovers.",
+    "common_mistake": "Not 'so mit' (two words).",
+    "tier": "common",
+    "study_order": 86,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "somit",
+    "id": "wk-1777",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 5.04
+  },
+  {
+    "type": "phrase",
+    "de": "gleichwohl",
+    "function": "Connector (C1)",
+    "alternatives": [
+      "dennoch",
+      "trotzdem"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "C1 Connectors",
+    "meaning_en": "nonetheless, even so",
+    "meaning_my": "သို့ဖြစ်ငြားလည်း",
+    "example_de": "Die Ergebnisse sind gut, gleichwohl sollten wir die Werte morgen noch einmal kontrollieren.",
+    "example_en": "The results are good; even so, we should check the values again tomorrow.",
+    "example_my": "ရလဒ်တွေကောင်းပါတယ်၊ သို့ဖြစ်ငြားလည်း မနက်ဖြန် တန်ဖိုးတွေကို ထပ်စစ်သင့်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "gleichwohl + Verb",
+        "note": "position 1, verb follows"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Elevated/written style; good for C1 writing and formal meetings.",
+    "common_mistake": "In speech it can sound bookish; \"trotzdem\" is the everyday choice.",
+    "tier": "common",
+    "study_order": 6158,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "gleichwohl",
+    "id": "ev-4395",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.87
+  },
+  {
+    "type": "phrase",
+    "de": "zur Folge haben",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "führen zu",
+      "verursachen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to result in, to lead to",
+    "meaning_my": "… ဖြစ်စေသည်၊ … ရလဒ်ဖြစ်လာသည်",
+    "example_de": "Personalmangel hat oft zur Folge, dass Pausen ausfallen.",
+    "example_en": "Staff shortage often results in breaks being skipped.",
+    "example_my": "ဝန်ထမ်းမလုံလောက်မှုက နားချိန်တွေ မရတော့တာကို မကြာခဏ ဖြစ်စေပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas zur Folge haben",
+        "note": "Akk. object or dass-clause"
+      },
+      {
+        "phrase": "schwere Komplikationen zur Folge haben",
+        "note": "formal medical register"
+      }
+    ],
+    "register": "formal",
+    "notes": "Funktionsverbgefüge: the noun carries the meaning, \"haben\" is only grammatical.",
+    "common_mistake": "Not 'zu Folge' or 'zur Folgen'.",
+    "tier": "common",
+    "study_order": 34,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zur Folge",
+    "id": "wk-1778",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 5.18
+  },
+  {
+    "type": "phrase",
+    "de": "jemanden unter Druck setzen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "drängen",
+      "bedrängen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to put someone under pressure",
+    "meaning_my": "တစ်စုံတစ်ယောက်ကို ဖိအားပေးသည်",
+    "example_de": "Ich lasse mich nicht unter Druck setzen, wenn es um die Patientensicherheit geht.",
+    "example_en": "I won't let myself be pressured when it comes to patient safety.",
+    "example_my": "လူနာဘေးကင်းရေးနဲ့ပတ်သက်လာရင် ကျွန်မကို ဖိအားပေးလို့ မရပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "sich unter Druck setzen lassen",
+        "note": "to let oneself be pressured"
+      },
+      {
+        "phrase": "unter Druck stehen",
+        "note": "to be under pressure (state)"
+      }
+    ],
+    "register": "formal",
+    "notes": "\"setzen\" = cause the state; \"stehen\" = be in the state. A useful sentence for speaking up in the OR.",
+    "common_mistake": "'unter Druck stellen' is wrong.",
+    "tier": "common",
+    "study_order": 337,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "unter Druck setzen",
+    "id": "wk-1779",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.71
+  },
+  {
+    "type": "phrase",
+    "de": "Abschied nehmen von",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "sich verabschieden"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to say goodbye to, to take leave of",
+    "meaning_my": "နှုတ်ဆက်သည်၊ (သေဆုံးသူကို) နောက်ဆုံးနှုတ်ဆက်သည်",
+    "example_de": "Die Angehörigen konnten in Ruhe Abschied von ihrer Mutter nehmen.",
+    "example_en": "The relatives were able to say goodbye to their mother in peace.",
+    "example_my": "ဆွေမျိုးတွေက သူတို့အမေကို အေးအေးဆေးဆေး နောက်ဆုံးနှုတ်ဆက်ခွင့်ရခဲ့ကြပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "in Ruhe Abschied nehmen",
+        "note": "palliative care, after death"
+      },
+      {
+        "phrase": "Abschied nehmen von + Dat.",
+        "note": "from whom"
+      }
+    ],
+    "register": "formal",
+    "notes": "More solemn than \"sich verabschieden\"; typical in palliative care and after a death.",
+    "common_mistake": "Preposition is 'von', not 'an'.",
+    "tier": "common",
+    "study_order": 4497,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Abschied",
+    "id": "ev-4396",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.26
+  },
+  {
+    "type": "phrase",
+    "de": "Bezug nehmen auf",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "sich beziehen auf"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to refer to",
+    "meaning_my": "… ကို ကိုးကားသည်၊ ရည်ညွှန်းသည်",
+    "example_de": "Ich nehme Bezug auf Ihre E-Mail vom 3. Dezember.",
+    "example_en": "I am referring to your e-mail of 3 December.",
+    "example_my": "ဒီဇင်ဘာ ၃ ရက်နေ့က ပို့ထားတဲ့ သင့်ရဲ့ E-Mail ကို ကိုးကားပြီး ရေးပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Bezug nehmen auf + Akk.",
+        "note": "formal letters and e-mails"
+      },
+      {
+        "phrase": "mit Bezug auf",
+        "note": "with reference to"
+      }
+    ],
+    "register": "formal",
+    "notes": "Standard opening in formal e-mails to HR, Regierungspräsidium or a Krankenkasse.",
+    "common_mistake": "Preposition is 'auf' + accusative.",
+    "tier": "common",
+    "study_order": 404,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Bezug",
+    "id": "wk-1780",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.64
+  },
+  {
+    "type": "phrase",
+    "de": "sich in Verbindung setzen mit",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "kontaktieren",
+      "sich melden bei"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to get in touch with, to contact",
+    "meaning_my": "… နဲ့ ဆက်သွယ်သည်",
+    "example_de": "Bitte setzen Sie sich mit der Stationsleitung in Verbindung, falls es Fragen gibt.",
+    "example_en": "Please get in touch with the ward manager if there are any questions.",
+    "example_my": "မေးစရာရှိရင် ဆောင်တာဝန်ခံနဲ့ ဆက်သွယ်ပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "sich mit jdm. in Verbindung setzen",
+        "note": "formal"
+      },
+      {
+        "phrase": "in Verbindung bleiben",
+        "note": "to stay in touch"
+      }
+    ],
+    "register": "formal",
+    "notes": "Formal; common in letters, e-mails and phone calls with offices.",
+    "common_mistake": "Reflexive: 'Ich setze mich … in Verbindung', not 'Ich setze … in Verbindung'.",
+    "tier": "common",
+    "study_order": 271,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Verbindung",
+    "id": "wk-1781",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.73
+  },
+  {
+    "type": "phrase",
+    "de": "zum Abschluss bringen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "abschließen",
+      "beenden"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to bring to a conclusion, to finish",
+    "meaning_my": "အပြီးသတ်သည်",
+    "example_de": "Wir müssen die Dokumentation vor Dienstende zum Abschluss bringen.",
+    "example_en": "We have to finish the documentation before the end of the shift.",
+    "example_my": "ဂျူတီမပြီးခင် မှတ်တမ်းတွေကို အပြီးသတ်ရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas zum Abschluss bringen",
+        "note": "active"
+      },
+      {
+        "phrase": "zum Abschluss kommen",
+        "note": "to come to an end (passive sense)"
+      }
+    ],
+    "register": "formal",
+    "notes": "Pair: bringen (active) / kommen (passive meaning). Typical nominal style of C1.",
+    "common_mistake": "'zum Abschluss machen' is wrong.",
+    "tier": "common",
+    "study_order": 364,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zum Abschluss",
+    "id": "wk-1782",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.67
+  },
+  {
+    "type": "phrase",
+    "de": "zum Einsatz kommen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "eingesetzt werden",
+      "verwendet werden"
+    ],
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to be used, to be deployed",
+    "meaning_my": "အသုံးပြုခံရသည်",
+    "example_de": "Bei diesem Eingriff kommt ein Wärmesystem zum Einsatz, um eine Hypothermie zu vermeiden.",
+    "example_en": "A warming system is used during this procedure to prevent hypothermia.",
+    "example_my": "ဒီခွဲစိတ်မှုမှာ ကိုယ်အပူချိန်ကျခြင်းကို ကာကွယ်ဖို့ အပူပေးစနစ်ကို အသုံးပြုပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zum Einsatz kommen",
+        "note": "passive meaning"
+      },
+      {
+        "phrase": "etwas zum Einsatz bringen",
+        "note": "active, formal"
+      }
+    ],
+    "register": "formal",
+    "notes": "Passive meaning without a passive form; very common in OR and medical texts.",
+    "common_mistake": "Subject is the thing used: 'Das Gerät kommt zum Einsatz', not 'Wir kommen das Gerät zum Einsatz'.",
+    "tier": "common",
+    "study_order": 95,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zum Einsatz",
+    "id": "md-3505",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.98
+  },
+  {
+    "type": "phrase",
+    "de": "zur Anwendung kommen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "angewendet werden"
+    ],
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to be applied, to be used",
+    "meaning_my": "အသုံးချခံရသည်",
+    "example_de": "Auf unserer Station kommt das Expertenstandard-Schema zur Dekubitusprophylaxe zur Anwendung.",
+    "example_en": "On our ward the expert standard for pressure-ulcer prevention is applied.",
+    "example_my": "ကျွန်မတို့ဆောင်မှာ အိပ်ရာနာကာကွယ်ရေးအတွက် Expertenstandard ကို အသုံးချပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zur Anwendung kommen",
+        "note": "passive meaning"
+      },
+      {
+        "phrase": "Anwendung finden",
+        "note": "same meaning"
+      }
+    ],
+    "register": "formal",
+    "notes": "Formal, typical in guidelines (Leitlinien) and quality documents.",
+    "common_mistake": "'zur Anwendung werden' is wrong.",
+    "tier": "common",
+    "study_order": 411,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zur Anwendung",
+    "id": "md-3506",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.58
+  },
+  {
+    "type": "phrase",
+    "de": "in Gefahr bringen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "gefährden"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to endanger, to put at risk",
+    "meaning_my": "အန္တရာယ်ဖြစ်စေသည်",
+    "example_de": "Wer die Händedesinfektion auslässt, bringt Patienten in Gefahr.",
+    "example_en": "Anyone who skips hand disinfection puts patients at risk.",
+    "example_my": "လက်ပိုးသတ်ဖို့ ချန်လှပ်တဲ့သူက လူနာတွေကို အန္တရာယ်ဖြစ်စေပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "jdn./etwas in Gefahr bringen",
+        "note": "active"
+      },
+      {
+        "phrase": "in Gefahr sein / schweben",
+        "note": "state"
+      }
+    ],
+    "register": "formal",
+    "notes": "Same meaning as \"gefährden\", but more emphatic in speech.",
+    "common_mistake": "Accusative after 'in' here (direction): 'in Gefahr bringen', not 'in der Gefahr bringen'.",
+    "tier": "common",
+    "study_order": 2233,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Gefahr",
+    "id": "ev-4397",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.78
+  },
+  {
+    "type": "phrase",
+    "de": "in Angriff nehmen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "angehen",
+      "beginnen mit"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to tackle, to set about",
+    "meaning_my": "စတင်ကိုင်တွယ်သည်",
+    "example_de": "Nach der Visite nehmen wir die Entlassungsplanung in Angriff.",
+    "example_en": "After the ward round we will tackle the discharge planning.",
+    "example_my": "Visite ပြီးရင် ဆေးရုံဆင်းဖို့ စီစဉ်တာကို စတင်ကိုင်တွယ်ကြမယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Projekt in Angriff nehmen",
+        "note": "start working on it"
+      }
+    ],
+    "register": "formal",
+    "notes": "Neutral-formal; good in team meetings.",
+    "common_mistake": "No military meaning here; 'angreifen' (attack) is a different verb.",
+    "tier": "common",
+    "study_order": 430,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Angriff",
+    "id": "wk-1783",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.63
+  },
+  {
+    "type": "phrase",
+    "de": "zur Debatte stehen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "diskutiert werden"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to be under discussion",
+    "meaning_my": "ဆွေးနွေးဆဲဖြစ်သည်",
+    "example_de": "Ob wir zum Drei-Schicht-Modell zurückkehren, steht im Moment nicht zur Debatte.",
+    "example_en": "Whether we return to the three-shift model is not up for discussion at the moment.",
+    "example_my": "ကျွန်မတို့ ဂျူတီသုံးပိုင်းစနစ်ကို ပြန်သွားမလားဆိုတာ လောလောဆယ် ဆွေးနွေးစရာ မရှိပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "etwas steht (nicht) zur Debatte",
+        "note": "often negated"
+      },
+      {
+        "phrase": "zur Debatte stellen",
+        "note": "to put up for discussion"
+      }
+    ],
+    "register": "formal",
+    "notes": "Common in meetings, often negated to close a topic politely but firmly.",
+    "common_mistake": "'in Debatte stehen' is wrong.",
+    "tier": "common",
+    "study_order": 548,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zur Debatte",
+    "id": "wk-1784",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.48
+  },
+  {
+    "type": "phrase",
+    "de": "in Auftrag geben",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "beauftragen",
+      "bestellen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to commission, to order",
+    "meaning_my": "အပ်နှံ၍ လုပ်ခိုင်းသည်၊ မှာသည်",
+    "example_de": "Die Klinikleitung hat eine Mitarbeiterbefragung in Auftrag gegeben.",
+    "example_en": "Hospital management has commissioned a staff survey.",
+    "example_my": "ဆေးရုံစီမံခန့်ခွဲမှုက ဝန်ထမ်းစစ်တမ်းတစ်ခု လုပ်ဖို့ အပ်နှံခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas in Auftrag geben",
+        "note": "formal"
+      }
+    ],
+    "register": "formal",
+    "notes": "Formal; used for surveys, reports, repairs.",
+    "common_mistake": "Perfekt: 'hat in Auftrag gegeben' (not 'hat in Auftrag gegebt').",
+    "tier": "common",
+    "study_order": 351,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Auftrag",
+    "id": "wk-1785",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.68
+  },
+  {
+    "type": "phrase",
+    "de": "außer Acht lassen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "ignorieren",
+      "vernachlässigen"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to disregard, to leave out of account",
+    "meaning_my": "လျစ်လျူရှုသည်၊ ထည့်မတွက်ဘဲထားသည်",
+    "example_de": "Wir dürfen die psychische Belastung der Angehörigen nicht außer Acht lassen.",
+    "example_en": "We must not disregard the psychological strain on the relatives.",
+    "example_my": "ဆွေမျိုးတွေရဲ့ စိတ်ပိုင်းဆိုင်ရာ ဖိစီးမှုကို ကျွန်မတို့ လျစ်လျူမရှုသင့်ပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "etwas nicht außer Acht lassen",
+        "note": "usually negated"
+      },
+      {
+        "phrase": "in Acht nehmen",
+        "note": "to take care, be careful"
+      }
+    ],
+    "register": "formal",
+    "notes": "Usually negated: \"nicht außer Acht lassen\" = take into account.",
+    "common_mistake": "Capital A: 'Acht' (attention), not the number 'acht'.",
+    "tier": "common",
+    "study_order": 2439,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "außer Acht",
+    "id": "ev-4398",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.71
+  },
+  {
+    "type": "phrase",
+    "de": "in Mitleidenschaft ziehen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "beeinträchtigen",
+      "schädigen"
+    ],
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to affect, to damage (as a side effect)",
+    "meaning_my": "ဘေးထွက်ထိခိုက်စေသည်",
+    "example_de": "Durch die lange Lagerung wurde die Haut am Steißbein in Mitleidenschaft gezogen.",
+    "example_en": "The long positioning affected the skin over the coccyx.",
+    "example_my": "ကြာမြင့်စွာ နေရာချထားခဲ့လို့ မြီးညှောင့်ရိုးအပေါ်က အရေပြားကို ဘေးထွက်ထိခိုက်ခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "in Mitleidenschaft gezogen werden",
+        "note": "usually passive"
+      },
+      {
+        "phrase": "die Nierenfunktion in Mitleidenschaft ziehen",
+        "note": "medical"
+      }
+    ],
+    "register": "formal",
+    "notes": "Used for collateral damage to organs, skin, structures or people.",
+    "common_mistake": "Mostly passive: 'wurde in Mitleidenschaft gezogen'.",
+    "tier": "common",
+    "study_order": 3582,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Mitleidenschaft",
+    "id": "md-3507",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.32
+  },
+  {
+    "type": "phrase",
+    "de": "den Ausschlag geben",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "entscheidend sein"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to be the deciding factor",
+    "meaning_my": "ဆုံးဖြတ်ချက်ကို အဆုံးအဖြတ်ပေးသည့်အချက်ဖြစ်သည်",
+    "example_de": "Für meine Bewerbung in Wetzlar hat das gute Einarbeitungskonzept den Ausschlag gegeben.",
+    "example_en": "The good onboarding concept was the deciding factor in my application to Wetzlar.",
+    "example_my": "Wetzlar ကို အလုပ်လျှောက်ဖို့ ဆုံးဖြတ်ရာမှာ ကောင်းမွန်တဲ့ Einarbeitung အစီအစဉ်က အဆုံးအဖြတ်ပေးခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "für etwas den Ausschlag geben",
+        "note": "what decided it"
+      }
+    ],
+    "register": "formal",
+    "notes": "Do not confuse with \"der Ausschlag\" = rash (skin).",
+    "common_mistake": "Article matters: 'den Ausschlag geben', not 'einen Ausschlag geben'.",
+    "tier": "common",
+    "study_order": 6994,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "den Ausschlag",
+    "id": "ev-4399",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.59
+  },
+  {
+    "type": "phrase",
+    "de": "zu Wort kommen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "sprechen dürfen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to get a chance to speak",
+    "meaning_my": "စကားပြောခွင့်ရသည်",
+    "example_de": "In der Teambesprechung sollten auch die neuen Kolleginnen zu Wort kommen.",
+    "example_en": "In the team meeting the new colleagues should also get a chance to speak.",
+    "example_my": "အဖွဲ့အစည်းအဝေးမှာ လုပ်ဖော်ကိုင်ဖက်အသစ်တွေလည်း စကားပြောခွင့်ရသင့်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "jdn. zu Wort kommen lassen",
+        "note": "let someone speak"
+      },
+      {
+        "phrase": "nicht zu Wort kommen",
+        "note": "not get a word in"
+      }
+    ],
+    "register": "formal",
+    "notes": "Pair with \"das Wort ergreifen\" (take the floor).",
+    "common_mistake": "'zum Wort kommen' is wrong.",
+    "tier": "common",
+    "study_order": 74,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zu Wort",
+    "id": "wk-1786",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 5.09
+  },
+  {
+    "type": "phrase",
+    "de": "das Wort ergreifen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "sich zu Wort melden"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to take the floor, to speak up",
+    "meaning_my": "ထ၍ စကားပြောသည်",
+    "example_de": "Als niemand etwas sagte, habe ich das Wort ergriffen und den Fehler angesprochen.",
+    "example_en": "When nobody said anything, I took the floor and raised the mistake.",
+    "example_my": "ဘယ်သူမှ ဘာမှမပြောတော့ ကျွန်မ ထပြောပြီး အမှားကို ထုတ်ပြောခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "das Wort ergreifen",
+        "note": "meetings"
+      },
+      {
+        "phrase": "jdm. das Wort erteilen",
+        "note": "chair gives someone the floor"
+      }
+    ],
+    "register": "formal",
+    "notes": "Formal; strong phrase for speak-up culture.",
+    "common_mistake": "Perfekt: 'habe … ergriffen' (strong verb).",
+    "tier": "common",
+    "study_order": 1974,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "das Wort",
+    "id": "wk-1787",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.88
+  },
+  {
+    "type": "phrase",
+    "de": "Erste Hilfe leisten",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "helfen"
+    ],
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to give first aid",
+    "meaning_my": "ရှေးဦးသူနာပြုစုသည်",
+    "example_de": "Ein Passant hat sofort Erste Hilfe geleistet, bis der Rettungsdienst kam.",
+    "example_en": "A passer-by gave first aid immediately until the ambulance arrived.",
+    "example_my": "အရေးပေါ်ယာဉ်ရောက်လာတဲ့အထိ လမ်းသွားလမ်းလာတစ်ယောက်က ချက်ချင်း ရှေးဦးသူနာပြုစုပေးခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Erste Hilfe leisten",
+        "note": "capital E"
+      },
+      {
+        "phrase": "Hilfe leisten",
+        "note": "to provide help, formal"
+      }
+    ],
+    "register": "formal",
+    "notes": "\"leisten\" is the typical verb with Hilfe, Widerstand, Beitrag, Verzicht.",
+    "common_mistake": "Not 'Erste Hilfe machen/geben' in formal German.",
+    "tier": "common",
+    "study_order": 360,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Erste Hilfe",
+    "id": "md-3508",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.61
+  },
+  {
+    "type": "phrase",
+    "de": "Widerstand leisten",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "sich wehren"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to resist, to offer resistance",
+    "meaning_my": "ခုခံသည်",
+    "example_de": "Der verwirrte Patient leistete beim Verbandswechsel heftigen Widerstand.",
+    "example_en": "The confused patient strongly resisted during the dressing change.",
+    "example_my": "စိတ်ရှုပ်ထွေးနေတဲ့ လူနာက ပတ်တီးလဲချိန်မှာ ပြင်းပြင်းထန်ထန် ခုခံခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Widerstand leisten gegen + Akk.",
+        "note": "against what"
+      },
+      {
+        "phrase": "auf Widerstand stoßen",
+        "note": "to meet resistance"
+      }
+    ],
+    "register": "formal",
+    "notes": "Neutral-formal; used in documentation of agitated patients.",
+    "common_mistake": "'Widerstand machen' is not idiomatic.",
+    "tier": "common",
+    "study_order": 4110,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Widerstand",
+    "id": "ev-4400",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.37
+  },
+  {
+    "type": "phrase",
+    "de": "in Zweifel ziehen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "bezweifeln",
+      "infrage stellen"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to call into question, to doubt",
+    "meaning_my": "သံသယဖြစ်သည်၊ မေးခွန်းထုတ်သည်",
+    "example_de": "Niemand zieht Ihre Fachkompetenz in Zweifel, es geht nur um den Ablauf.",
+    "example_en": "Nobody is questioning your expertise; it is only about the procedure.",
+    "example_my": "ဘယ်သူမှ သင့်ရဲ့ ကျွမ်းကျင်မှုကို သံသယမဖြစ်ပါဘူး၊ လုပ်ငန်းစဉ်အကြောင်းပဲ ပြောနေတာပါ။",
+    "collocations": [
+      {
+        "phrase": "etwas in Zweifel ziehen",
+        "note": "formal"
+      },
+      {
+        "phrase": "außer Zweifel stehen",
+        "note": "to be beyond doubt"
+      }
+    ],
+    "register": "formal",
+    "notes": "Good for de-escalating feedback conversations.",
+    "common_mistake": "'in Zweifel stellen' is wrong.",
+    "tier": "common",
+    "study_order": 3401,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Zweifel",
+    "id": "ev-4401",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.51
+  },
+  {
+    "type": "phrase",
+    "de": "zu bedenken geben",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "einwenden",
+      "darauf hinweisen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to point out (as a concern)",
+    "meaning_my": "စဉ်းစားစရာအဖြစ် ထောက်ပြသည်",
+    "example_de": "Ich möchte zu bedenken geben, dass wir am Wochenende nur zu zweit sind.",
+    "example_en": "I would like to point out that there will only be two of us at the weekend.",
+    "example_my": "စနေ၊ တနင်္ဂနွေမှာ ကျွန်မတို့ နှစ်ယောက်တည်းပဲ ရှိမယ်ဆိုတာ စဉ်းစားစေချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "jdm. zu bedenken geben, dass …",
+        "note": "polite objection"
+      }
+    ],
+    "register": "formal",
+    "notes": "A polite, professional way to object without saying \"No\".",
+    "common_mistake": "Fixed form: 'zu bedenken' (small b).",
+    "tier": "common",
+    "study_order": 680,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zu bedenken",
+    "id": "wk-1788",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.42
+  },
+  {
+    "type": "phrase",
+    "de": "zum Vorschein kommen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "sichtbar werden",
+      "auftauchen"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to come to light, to appear",
+    "meaning_my": "ပေါ်လာသည်",
+    "example_de": "Nach dem Entfernen des Pflasters kam eine Rötung zum Vorschein.",
+    "example_en": "After removing the plaster, a redness appeared.",
+    "example_my": "ပလာစတာကို ခွာလိုက်တော့ နီရဲနေတာ ပေါ်လာပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zum Vorschein kommen",
+        "note": "become visible"
+      },
+      {
+        "phrase": "zum Vorschein bringen",
+        "note": "bring out"
+      }
+    ],
+    "register": "formal",
+    "notes": "Concrete (something becomes visible) and figurative (facts come to light).",
+    "common_mistake": "'zur Vorschein' is wrong: der Vorschein → zum.",
+    "tier": "common",
+    "study_order": 7146,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zum Vorschein",
+    "id": "ev-4402",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.54
+  },
+  {
+    "type": "phrase",
+    "de": "in Schwierigkeiten geraten",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "Probleme bekommen"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to get into difficulties",
+    "meaning_my": "အခက်အခဲထဲ ရောက်သည်",
+    "example_de": "Ohne Rücklagen gerät man bei einer hohen Nachzahlung schnell in Schwierigkeiten.",
+    "example_en": "Without savings you quickly get into difficulties with a large back payment.",
+    "example_my": "စုဆောင်းငွေမရှိရင် ပြန်ပေးရမယ့်ငွေများလာတဲ့အခါ အခက်အခဲထဲ မြန်မြန်ရောက်သွားတတ်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "in Schwierigkeiten geraten",
+        "note": "unplanned"
+      },
+      {
+        "phrase": "in Not geraten",
+        "note": "into need"
+      }
+    ],
+    "register": "formal",
+    "notes": "\"geraten\" = to end up in (something negative, unintended). Perfekt with sein.",
+    "common_mistake": "Perfekt: 'ist in Schwierigkeiten geraten', not 'hat'.",
+    "tier": "common",
+    "study_order": 4900,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Schwierigkeiten",
+    "id": "ev-4403",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.17
+  },
+  {
+    "type": "phrase",
+    "de": "zu dem Schluss kommen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "schlussfolgern",
+      "feststellen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to come to the conclusion",
+    "meaning_my": "… ဆိုတဲ့ ကောက်ချက်ကို ရောက်သည်",
+    "example_de": "Nach der Fallbesprechung sind wir zu dem Schluss gekommen, dass eine Fixierung nicht nötig ist.",
+    "example_en": "After the case discussion we concluded that restraints are not necessary.",
+    "example_my": "Case ဆွေးနွေးပြီးနောက် ချည်နှောင်ထားဖို့ မလိုအပ်ဘူးဆိုတဲ့ ကောက်ချက်ကို ရောက်ခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zu dem Schluss kommen, dass …",
+        "note": "with dass-clause"
+      },
+      {
+        "phrase": "einen Schluss ziehen",
+        "note": "to draw a conclusion"
+      }
+    ],
+    "register": "formal",
+    "notes": "Also short: \"zum Schluss kommen\". Perfekt with sein.",
+    "common_mistake": "Do not confuse with 'zum Schluss' = at the end.",
+    "tier": "common",
+    "study_order": 165,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zu dem Schluss",
+    "id": "wk-1789",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.85
+  },
+  {
+    "type": "phrase",
+    "de": "zu einer Einigung kommen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "sich einigen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to reach an agreement",
+    "meaning_my": "သဘောတူညီမှုရသည်",
+    "example_de": "Nach langer Diskussion sind wir beim Dienstplan zu einer Einigung gekommen.",
+    "example_en": "After a long discussion we reached an agreement on the duty roster.",
+    "example_my": "ကြာမြင့်စွာ ဆွေးနွေးပြီးနောက် ဂျူတီဇယားနဲ့ပတ်သက်ပြီး သဘောတူညီမှုရခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zu einer Einigung kommen über + Akk.",
+        "note": "about what"
+      },
+      {
+        "phrase": "eine Einigung erzielen",
+        "note": "formal"
+      }
+    ],
+    "register": "formal",
+    "notes": "Formal nominal style of \"sich einigen\".",
+    "common_mistake": "Perfekt with sein: \"sind … gekommen\".",
+    "tier": "common",
+    "study_order": 1631,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zu einer Einigung",
+    "id": "wk-1790",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.95
+  },
+  {
+    "type": "phrase",
+    "de": "einen Einwand erheben",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "widersprechen",
+      "einwenden"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to raise an objection",
+    "meaning_my": "ကန့်ကွက်သည်",
+    "example_de": "Hat jemand einen Einwand gegen den neuen Ablauf beim Team-Time-out?",
+    "example_en": "Does anyone have an objection to the new Team Time Out procedure?",
+    "example_my": "Team-Time-out လုပ်ငန်းစဉ်အသစ်ကို ကန့်ကွက်တဲ့သူ ရှိပါသလား။",
+    "collocations": [
+      {
+        "phrase": "Einwand erheben gegen + Akk.",
+        "note": "formal"
+      },
+      {
+        "phrase": "Einwände haben",
+        "note": "neutral"
+      }
+    ],
+    "register": "formal",
+    "notes": "Formal; in meetings the chair often asks \"Gibt es Einwände?\".",
+    "common_mistake": "Plural 'Einwände' (with umlaut).",
+    "tier": "common",
+    "study_order": 3360,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "einen Einwand",
+    "id": "wk-1791",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.47
+  },
+  {
+    "type": "phrase",
+    "de": "auf Widerstand stoßen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "abgelehnt werden"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to meet with resistance",
+    "meaning_my": "ခုခံမှုနဲ့ ကြုံသည်",
+    "example_de": "Der Vorschlag, die Pausenzeiten zu verschieben, stieß im Team auf Widerstand.",
+    "example_en": "The proposal to move the break times met with resistance in the team.",
+    "example_my": "နားချိန်တွေ ရွှေ့ဖို့ အဆိုပြုချက်က အဖွဲ့ထဲမှာ ခုခံမှုနဲ့ ကြုံခဲ့ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "auf Widerstand / Ablehnung / Zustimmung stoßen",
+        "note": "same pattern, different reactions"
+      }
+    ],
+    "register": "formal",
+    "notes": "Pattern: \"auf … stoßen\" + reaction. Perfekt with sein.",
+    "common_mistake": "Preposition 'auf' + accusative.",
+    "tier": "common",
+    "study_order": 1591,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "auf Widerstand",
+    "id": "wk-1792",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.98
+  },
+  {
+    "type": "phrase",
+    "de": "einer Sache Rechnung tragen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "berücksichtigen"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to take something into account",
+    "meaning_my": "… ကို ထည့်သွင်းစဉ်းစားသည်",
+    "example_de": "Der neue Dienstplan trägt den Wünschen der Teilzeitkräfte besser Rechnung.",
+    "example_en": "The new roster takes better account of the part-time staff's wishes.",
+    "example_my": "ဂျူတီဇယားအသစ်က အချိန်ပိုင်းဝန်ထမ်းတွေရဲ့ ဆန္ဒတွေကို ပိုကောင်းကောင်း ထည့်သွင်းစဉ်းစားထားပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "einer Sache (Dat.) Rechnung tragen",
+        "note": "Dative, formal"
+      }
+    ],
+    "register": "formal",
+    "notes": "Very formal, typical in official letters and quality reports.",
+    "common_mistake": "No money meaning here; the object is in the Dative.",
+    "tier": "common",
+    "study_order": 746,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Rechnung",
+    "id": "wk-1793",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.4
+  },
+  {
+    "type": "phrase",
+    "de": "Anklang finden",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "gut ankommen"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to be well received",
+    "meaning_my": "လက်ခံမှုကောင်းသည်",
+    "example_de": "Das neue Einarbeitungskonzept hat bei den Auszubildenden großen Anklang gefunden.",
+    "example_en": "The new onboarding concept was very well received by the trainees.",
+    "example_my": "Einarbeitung အစီအစဉ်အသစ်ကို သင်တန်းသားတွေက အများကြီး ကြိုက်နှစ်သက်ကြပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "großen Anklang finden bei + Dat.",
+        "note": "very popular with"
+      }
+    ],
+    "register": "formal",
+    "notes": "Same pattern: Beachtung / Verwendung / Zustimmung finden.",
+    "common_mistake": "'Anklang bekommen' is not idiomatic.",
+    "tier": "common",
+    "study_order": 7316,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Anklang",
+    "id": "ev-4404",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.47
+  },
+  {
+    "type": "phrase",
+    "de": "Verwendung finden",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "verwendet werden"
+    ],
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to be used",
+    "meaning_my": "အသုံးပြုမှုရှိသည်",
+    "example_de": "Resorbierbares Nahtmaterial findet vor allem bei inneren Nähten Verwendung.",
+    "example_en": "Absorbable suture material is used mainly for internal sutures.",
+    "example_my": "ကိုယ်တွင်းချုပ်ရိုးတွေအတွက် အဓိကအားဖြင့် ပျော်ဝင်နိုင်တဲ့ ချုပ်ကြိုးကို အသုံးပြုပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Verwendung finden bei / in + Dat.",
+        "note": "where it is used"
+      }
+    ],
+    "register": "formal",
+    "notes": "Formal textbook register; passive meaning.",
+    "common_mistake": "Subject is the thing used.",
+    "tier": "common",
+    "study_order": 273,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Verwendung",
+    "id": "md-3509",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 4.67
+  },
+  {
+    "type": "phrase",
+    "de": "Beachtung finden",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "beachtet werden"
+    ],
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to receive attention",
+    "meaning_my": "အာရုံစိုက်ခံရသည်",
+    "example_de": "Beinahe-Fehler finden im CIRS-System inzwischen mehr Beachtung.",
+    "example_en": "Near misses now receive more attention in the CIRS system.",
+    "example_my": "ဖြစ်လုနီးပါးအမှားတွေကို CIRS စနစ်ထဲမှာ အခုဆို ပိုအာရုံစိုက်လာကြပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "(keine) Beachtung finden",
+        "note": "formal"
+      }
+    ],
+    "register": "formal",
+    "notes": "Passive meaning; formal reports.",
+    "common_mistake": "Not 'Beachtung bekommen'.",
+    "tier": "common",
+    "study_order": 1830,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Beachtung",
+    "id": "wk-1794",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.92
+  },
+  {
+    "type": "phrase",
+    "de": "in Einklang bringen",
+    "function": "Funktionsverbgefüge",
+    "alternatives": [
+      "vereinbaren"
+    ],
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Funktionsverbgefüge",
+    "meaning_en": "to reconcile, to bring into line",
+    "meaning_my": "ညှိနှိုင်းပေးသည်၊ ဟန်ချက်ညီအောင်လုပ်သည်",
+    "example_de": "Es ist nicht leicht, Schichtdienst und Familie miteinander in Einklang zu bringen.",
+    "example_en": "It is not easy to reconcile shift work and family.",
+    "example_my": "ဂျူတီလှည့်အလုပ်နဲ့ မိသားစုကို ဟန်ချက်ညီအောင် ညှိရတာ မလွယ်ပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "A mit B in Einklang bringen",
+        "note": "reconcile"
+      },
+      {
+        "phrase": "im Einklang stehen mit",
+        "note": "be in line with"
+      }
+    ],
+    "register": "formal",
+    "notes": "Typical in discussions about Vereinbarkeit von Beruf und Familie (C1 exam topic).",
+    "common_mistake": "'in Einklang machen' is wrong.",
+    "tier": "common",
+    "study_order": 6275,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (C1 connectors and Funktionsverbgefüge, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "in Einklang",
+    "id": "ev-4405",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "zipf": 3.85
+  }
+]
