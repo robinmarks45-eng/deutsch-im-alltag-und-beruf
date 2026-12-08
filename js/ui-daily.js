@@ -174,7 +174,7 @@ export function renderDaily(container, ctx) {
       }
       rerender();
     };
-    // Extra sets picked by level / word type / domain: words that are in no numbered batch, so the batches stay as they are.
+    // Extra sets picked by level / word type / domain: words not had yet (also from batches still to come); resolveBatches leaves them out of their batch later.
     const addByLevel = () => {
       const P = D.pref;
       const wrap = document.createElement('div');
@@ -182,7 +182,7 @@ export function renderDaily(container, ctx) {
       const group = (id, title, opts) => `<div class="opt-group"><div class="opt-title">${title}</div><div class="opt-chips" data-g="${id}">${opts.map(([v, l]) => `<button type="button" class="seg-chip" data-v="${esc(String(v))}">${esc(l)}</button>`).join('')}</div></div>`;
       wrap.innerHTML = `
         <div class="modal-head"><h3 style="margin:0">Add words by level</h3><button class="btn btn-sm modal-close" id="lv-x" aria-label="Close">✕</button></div>
-        <p class="small muted" style="margin:0 0 0.6rem;">Picks the most useful words that are <strong>not</strong> in the numbered batches. The batches stay unchanged and these words never come up again in a batch.</p>
+        <p class="small muted" style="margin:0 0 0.6rem;">Picks the most useful words you have <strong>not had yet</strong>, also from batches that are still to come. Those words are then left out of their batch, so nothing comes up twice.</p>
         ${group('level', 'Level', [['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['all', 'Any']])}
         ${group('type', 'Word type', SET_TYPES)}
         ${group('domain', 'Topic area', SET_DOMAINS)}

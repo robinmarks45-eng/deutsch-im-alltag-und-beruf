@@ -1,0 +1,4680 @@
+[
+  {
+    "id": "ev-3480",
+    "type": "noun",
+    "de": "Zinsen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "interest (on money) – plural-only word",
+    "meaning_my": "အတိုး (ငွေ)",
+    "example_de": "Für den Kredit zahlen wir im Moment ziemlich hohe Zinsen.",
+    "example_en": "We are currently paying quite high interest on the loan.",
+    "example_my": "ချေးငွေအတွက် အခု ကျွန်မတို့ အတိုး တော်တော်များများ ပေးနေရတယ်။",
+    "collocations": [
+      {
+        "phrase": "Zinsen zahlen",
+        "note": "pay interest"
+      },
+      {
+        "phrase": "Zinsen bekommen",
+        "note": "earn interest (savings)"
+      },
+      {
+        "phrase": "die Zinsen steigen / sinken",
+        "note": "interest rates rise / fall"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Used in the plural for interest on money. The singular \"der Zins\" exists but is formal/technical.",
+    "common_mistake": "Saying \"das Interesse\" for bank interest – Interesse means curiosity/interest in a topic only.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Zinsen",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8563
+  },
+  {
+    "id": "ev-3481",
+    "type": "noun",
+    "de": "Zahlung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "payment",
+    "meaning_my": "ငွေပေးချေမှု",
+    "example_de": "Die Zahlung ist bis zum Monatsende fällig.",
+    "example_en": "The payment is due by the end of the month.",
+    "example_my": "ငွေပေးချေမှုကို လကုန်အထိ ပေးရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Zahlung leisten",
+        "note": "make a payment (formal)"
+      },
+      {
+        "phrase": "in Zahlung geben",
+        "note": "trade in (e.g. an old car)"
+      },
+      {
+        "phrase": "die Zahlung erfolgt per Überweisung",
+        "note": "payment is by bank transfer"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common on invoices, reminders and in bank apps.",
+    "common_mistake": "Confusing \"Zahlung\" (payment) with \"Zahl\" (number).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Zahlung",
+    "article": "die",
+    "plural": "Zahlungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8564
+  },
+  {
+    "id": "ev-3482",
+    "type": "noun",
+    "de": "Betrag",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "amount (of money), sum",
+    "meaning_my": "ငွေပမာဏ",
+    "example_de": "Bitte überweisen Sie den Betrag innerhalb von 14 Tagen.",
+    "example_en": "Please transfer the amount within 14 days.",
+    "example_my": "ငွေပမာဏကို ၁၄ ရက်အတွင်း လွှဲပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "den Betrag überweisen",
+        "note": "transfer the amount"
+      },
+      {
+        "phrase": "ein offener Betrag",
+        "note": "an outstanding amount"
+      },
+      {
+        "phrase": "der Gesamtbetrag",
+        "note": "the total amount"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Only for money. For other quantities use \"Menge\" or \"Anzahl\".",
+    "common_mistake": "Writing \"das Betrag\" – it is masculine: der Betrag.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Betrag",
+    "article": "der",
+    "plural": "Beträge",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8527
+  },
+  {
+    "id": "ev-3483",
+    "type": "noun",
+    "de": "Bargeld",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "cash",
+    "meaning_my": "လက်ငင်းငွေ၊ ငွေသား",
+    "example_de": "Auf dem Wochenmarkt zahlt man oft noch mit Bargeld.",
+    "example_en": "At the weekly market people often still pay in cash.",
+    "example_my": "ရက်သတ္တပတ်ဈေးမှာ လူတွေက ငွေသားနဲ့ ပေးလေ့ရှိသေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit Bargeld zahlen",
+        "note": "pay cash"
+      },
+      {
+        "phrase": "Bargeld abheben",
+        "note": "withdraw cash"
+      },
+      {
+        "phrase": "kein Bargeld dabeihaben",
+        "note": "not have any cash on you"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Germany still uses cash more than many countries – small bakeries and markets may not take cards.",
+    "common_mistake": "Saying \"Cash\" in formal situations is fine in speech, but write \"Bargeld\" in forms.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Bargeld",
+    "article": "das",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8565
+  },
+  {
+    "id": "ev-3484",
+    "type": "noun",
+    "de": "Einkommen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "income",
+    "meaning_my": "ဝင်ငွေ",
+    "example_de": "Für den Mietvertrag muss ich mein Einkommen nachweisen.",
+    "example_en": "For the rental contract I have to prove my income.",
+    "example_my": "အိမ်ငှားစာချုပ်အတွက် ကျွန်မရဲ့ ဝင်ငွေကို အထောက်အထားနဲ့ ပြရမယ်။",
+    "collocations": [
+      {
+        "phrase": "das Einkommen nachweisen",
+        "note": "prove one's income"
+      },
+      {
+        "phrase": "ein festes Einkommen",
+        "note": "a regular income"
+      },
+      {
+        "phrase": "das Nettoeinkommen",
+        "note": "net income"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Landlords usually ask for the last three salary slips (Gehaltsabrechnungen) as proof of income.",
+    "common_mistake": "Using \"Einkommen\" for a single payment – it means regular income; one payment is \"Zahlung\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Einkommen",
+    "article": "das",
+    "plural": "Einkommen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8528
+  },
+  {
+    "id": "ev-3485",
+    "type": "noun",
+    "de": "Einnahme",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "income, receipts (money coming in); taking (of medicine)",
+    "meaning_my": "ဝင်ငွေ (ငွေဝင်)၊ (ဆေး) သောက်ခြင်း",
+    "example_de": "Wir schreiben alle Einnahmen und Ausgaben in eine Tabelle.",
+    "example_en": "We write all income and expenses in a spreadsheet.",
+    "example_my": "ကျွန်မတို့ ဝင်ငွေနဲ့ အသုံးစရိတ်အားလုံးကို ဇယားတစ်ခုထဲ ရေးမှတ်ထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "Einnahmen und Ausgaben",
+        "note": "income and expenses"
+      },
+      {
+        "phrase": "die Einnahme der Tabletten",
+        "note": "taking the tablets"
+      },
+      {
+        "phrase": "nach Einnahme des Medikaments",
+        "note": "after taking the medicine"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Two meanings: money coming in (usually plural), and – on the ward – taking a medicine (\"Einnahme\").",
+    "common_mistake": "Mixing up \"Einnahme\" (taking a medicine) with \"Aufnahme\" (admission to hospital).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Einnahmen",
+    "article": "die",
+    "plural": "Einnahmen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8566
+  },
+  {
+    "id": "ev-3486",
+    "type": "noun",
+    "de": "Mehrwertsteuer",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "value added tax (VAT)",
+    "meaning_my": "ကုန်စည်နှင့် ဝန်ဆောင်မှုခွန် (VAT)",
+    "example_de": "Ist die Mehrwertsteuer im Preis schon enthalten?",
+    "example_en": "Is VAT already included in the price?",
+    "example_my": "တန်ဖိုးထပ်ဆင့်ခွန် (VAT) က ဈေးနှုန်းထဲ ပါပြီးသားလား။",
+    "collocations": [
+      {
+        "phrase": "inklusive Mehrwertsteuer (inkl. MwSt.)",
+        "note": "including VAT"
+      },
+      {
+        "phrase": "zuzüglich Mehrwertsteuer (zzgl. MwSt.)",
+        "note": "plus VAT"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Abbreviated MwSt. On receipts you will see 19 % (standard) and 7 % (e.g. most food).",
+    "common_mistake": "Reading \"zzgl.\" as \"included\" – it means VAT is added on top.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Mehrwertsteuer",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8567
+  },
+  {
+    "id": "ev-3487",
+    "type": "noun",
+    "de": "Rente",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "pension (state retirement pension)",
+    "meaning_my": "ပင်စင်လစာ",
+    "example_de": "Meine Nachbarin geht nächstes Jahr in Rente.",
+    "example_en": "My neighbour retires next year.",
+    "example_my": "ကျွန်မရဲ့ အိမ်နီးချင်းအမျိုးသမီးက နောက်နှစ် ပင်စင်ယူမယ်။",
+    "collocations": [
+      {
+        "phrase": "in Rente gehen",
+        "note": "retire"
+      },
+      {
+        "phrase": "die Rente beantragen",
+        "note": "apply for one's pension"
+      },
+      {
+        "phrase": "von der Rente leben",
+        "note": "live on one's pension"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Employees pay into the gesetzliche Rentenversicherung automatically through their salary.",
+    "common_mistake": "Confusing \"Rente\" (pension) with \"Miete\" (rent) – rent for a flat is Miete.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Rente",
+    "article": "die",
+    "plural": "Renten",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8529
+  },
+  {
+    "id": "ev-3488",
+    "type": "noun",
+    "de": "Ermäßigung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Supermarket, Cafe & Errands",
+    "meaning_en": "discount, reduced price (e.g. for students, seniors)",
+    "meaning_my": "လျှော့ဈေး",
+    "example_de": "Gibt es eine Ermäßigung für Auszubildende?",
+    "example_en": "Is there a discount for trainees?",
+    "example_my": "အလုပ်သင်တွေအတွက် လျှော့ဈေး ရှိပါသလား။",
+    "collocations": [
+      {
+        "phrase": "eine Ermäßigung bekommen",
+        "note": "get a discount"
+      },
+      {
+        "phrase": "ermäßigter Eintritt",
+        "note": "reduced admission"
+      },
+      {
+        "phrase": "mit Ermäßigung",
+        "note": "at a reduced price"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Typical at museums, swimming pools, theatres. Ask: \"Gibt es eine Ermäßigung für …?\"",
+    "common_mistake": "Using \"Rabatt\" and \"Ermäßigung\" as identical: Rabatt is a shop price cut; Ermäßigung a reduced fee for a group.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Ermäßigung",
+    "article": "die",
+    "plural": "Ermäßigungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8677
+  },
+  {
+    "id": "ev-3489",
+    "type": "noun",
+    "de": "Urkunde",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "certificate, official document (birth, marriage, degree)",
+    "meaning_my": "တရားဝင်လက်မှတ်/စာတမ်း (မွေးစာရင်း၊ လက်ထပ်စာချုပ် စသည်)",
+    "example_de": "Für die Anmeldung brauchen wir die Heiratsurkunde mit Übersetzung.",
+    "example_en": "For the registration we need the marriage certificate with a translation.",
+    "example_my": "မှတ်ပုံတင်ဖို့ လက်ထပ်လက်မှတ်ကို ဘာသာပြန်နဲ့တကွ လိုပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Geburtsurkunde",
+        "note": "birth certificate"
+      },
+      {
+        "phrase": "die Heiratsurkunde",
+        "note": "marriage certificate"
+      },
+      {
+        "phrase": "eine Urkunde beglaubigen lassen",
+        "note": "have a certificate certified"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Foreign certificates usually need a certified translation (beglaubigte Übersetzung).",
+    "common_mistake": "Calling a marriage certificate \"Heiratszertifikat\" – the standard word is Heiratsurkunde.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Heiratsurkunde",
+    "article": "die",
+    "plural": "Urkunden",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8568
+  },
+  {
+    "id": "ev-3490",
+    "type": "noun",
+    "de": "Angabe",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "piece of information, detail (given on a form)",
+    "meaning_my": "ဖြည့်သွင်းထားသော အချက်အလက်",
+    "example_de": "Bitte prüfen Sie Ihre Angaben, bevor Sie das Formular abschicken.",
+    "example_en": "Please check your details before you send the form.",
+    "example_my": "ပုံစံကို မပို့ခင် ဖြည့်ထားတဲ့ အချက်အလက်တွေကို စစ်ပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "Angaben machen",
+        "note": "give details"
+      },
+      {
+        "phrase": "ohne Gewähr der Angaben",
+        "note": "no guarantee of accuracy"
+      },
+      {
+        "phrase": "persönliche Angaben",
+        "note": "personal details"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very frequent on forms: \"Angaben zur Person\" = personal details.",
+    "common_mistake": "Using singular where German uses plural: \"Ihre Angaben\" (your details).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Angaben",
+    "article": "die",
+    "plural": "Angaben",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8569
+  },
+  {
+    "id": "ev-3491",
+    "type": "noun",
+    "de": "Personalien",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "personal details (name, date of birth, address) – plural-only",
+    "meaning_my": "ကိုယ်ရေးအချက်အလက်",
+    "example_de": "Die Polizistin hat die Personalien beider Fahrer aufgenommen.",
+    "example_en": "The police officer took down the personal details of both drivers.",
+    "example_my": "ရဲအမျိုးသမီးက ကားမောင်းသူ နှစ်ယောက်လုံးရဲ့ ကိုယ်ရေးအချက်အလက်တွေကို မှတ်ယူသွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Personalien aufnehmen",
+        "note": "take down someone's details"
+      },
+      {
+        "phrase": "die Personalien feststellen",
+        "note": "establish someone's identity"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Official word used by police, at reception desks and in hospital admission.",
+    "common_mistake": "Using it in the singular – it only exists in the plural.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Personalien",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8570
+  },
+  {
+    "id": "ev-3492",
+    "type": "noun",
+    "de": "Familienstand",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "marital status",
+    "meaning_my": "အိမ်ထောင်ရေးအခြေအနေ",
+    "example_de": "Im Formular muss ich meinen Familienstand angeben: verheiratet.",
+    "example_en": "In the form I have to state my marital status: married.",
+    "example_my": "ပုံစံထဲမှာ ကျွန်မရဲ့ အိမ်ထောင်ရေးအခြေအနေကို ဖြည့်ရမယ် – လက်ထပ်ပြီး။",
+    "collocations": [
+      {
+        "phrase": "ledig / verheiratet / geschieden / verwitwet",
+        "note": "single / married / divorced / widowed"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Appears on almost every official form, also for the tax class (Steuerklasse).",
+    "common_mistake": "Writing \"single\" – the official word is \"ledig\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Familienstand",
+    "article": "der",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8678
+  },
+  {
+    "id": "ev-3493",
+    "type": "noun",
+    "de": "Aufenthalt",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "stay; residence (legal)",
+    "meaning_my": "နေထိုင်ခြင်း၊ (ဆေးရုံ) တက်ရောက်နေထိုင်ခြင်း",
+    "example_de": "Nach einem kurzen Aufenthalt im Krankenhaus durfte er nach Hause.",
+    "example_en": "After a short stay in hospital he was allowed home.",
+    "example_my": "ဆေးရုံမှာ ခဏတက်ပြီးနောက် သူ အိမ်ပြန်ခွင့်ရခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "der Krankenhausaufenthalt",
+        "note": "hospital stay"
+      },
+      {
+        "phrase": "der Aufenthaltstitel",
+        "note": "residence permit"
+      },
+      {
+        "phrase": "einen angenehmen Aufenthalt!",
+        "note": "enjoy your stay!"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Used both for a stay (hotel, hospital) and for legal residence (Aufenthaltsrecht).",
+    "common_mistake": "Saying \"Bleib\" for a stay – the noun is \"Aufenthalt\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Aufenthalt",
+    "article": "der",
+    "plural": "Aufenthalte",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8571
+  },
+  {
+    "id": "ev-3494",
+    "type": "noun",
+    "de": "Stempel",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "stamp (rubber stamp, official seal)",
+    "meaning_my": "တံဆိပ်တုံး",
+    "example_de": "Ohne Stempel und Unterschrift ist die Bescheinigung nicht gültig.",
+    "example_en": "Without a stamp and signature the certificate is not valid.",
+    "example_my": "တံဆိပ်တုံးနဲ့ လက်မှတ်မပါရင် ထောက်ခံစာက တရားမဝင်ပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "einen Stempel bekommen",
+        "note": "get a stamp"
+      },
+      {
+        "phrase": "mit Stempel und Unterschrift",
+        "note": "stamped and signed"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Postage stamps are \"Briefmarken\", not Stempel.",
+    "common_mistake": "Asking for a \"Stempel\" at the post office when you mean a Briefmarke.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Stempel",
+    "article": "der",
+    "plural": "Stempel",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8572
+  },
+  {
+    "id": "ev-3495",
+    "type": "noun",
+    "de": "Broschüre",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "brochure, leaflet",
+    "meaning_my": "လက်ကမ်းစာစောင်",
+    "example_de": "An der Information liegt eine Broschüre zu den Besuchszeiten.",
+    "example_en": "At the information desk there is a brochure about visiting hours.",
+    "example_my": "သတင်းအချက်အလက်ကောင်တာမှာ လူနာကြည့်ချိန်အကြောင်း လက်ကမ်းစာစောင် ရှိပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Broschüre mitnehmen",
+        "note": "take a brochure"
+      },
+      {
+        "phrase": "eine Broschüre auslegen",
+        "note": "put out brochures"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Close to \"Flyer\" (one sheet) and \"Prospekt\" (advertising leaflet).",
+    "common_mistake": "Spelling: Broschüre with ü and -re.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Broschüre",
+    "article": "die",
+    "plural": "Broschüren",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8573
+  },
+  {
+    "id": "ev-3496",
+    "type": "noun",
+    "de": "Rufnummer",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Phone Calls & Appointments",
+    "meaning_en": "telephone number (formal)",
+    "meaning_my": "ဖုန်းနံပါတ် (တရားဝင်သုံး)",
+    "example_de": "Die Rufnummer des Bereitschaftsdienstes ist 116 117.",
+    "example_en": "The number of the out-of-hours medical service is 116 117.",
+    "example_my": "ညနေ/ပိတ်ရက် ဆေးကုသမှုဝန်ဆောင်မှု (Bereitschaftsdienst) ရဲ့ ဖုန်းနံပါတ်က ၁၁၆ ၁၁၇ ပါ။",
+    "collocations": [
+      {
+        "phrase": "unter der Rufnummer …",
+        "note": "on the number …"
+      },
+      {
+        "phrase": "die Rufnummer mitnehmen",
+        "note": "keep one's number (when switching provider)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal synonym of Telefonnummer, used on recorded messages and in contracts.",
+    "common_mistake": "Thinking it is a different thing from Telefonnummer – it is the same.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Rufnummer",
+    "article": "die",
+    "plural": "Rufnummern",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8574
+  },
+  {
+    "id": "ev-3497",
+    "type": "noun",
+    "de": "Durchsage",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Deutsche Bahn & Commuting",
+    "meaning_en": "announcement (over a loudspeaker)",
+    "meaning_my": "အသံချဲ့စက်ဖြင့် ကြေညာချက်",
+    "example_de": "Hast du die Durchsage verstanden? Der Zug hat zwanzig Minuten Verspätung.",
+    "example_en": "Did you understand the announcement? The train is twenty minutes late.",
+    "example_my": "ကြေညာချက်ကို နားလည်လိုက်လား။ ရထား မိနစ်နှစ်ဆယ် နောက်ကျမယ်တဲ့။",
+    "collocations": [
+      {
+        "phrase": "eine Durchsage machen",
+        "note": "make an announcement"
+      },
+      {
+        "phrase": "laut Durchsage",
+        "note": "according to the announcement"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In hospitals, too: \"eine Durchsage über die Rufanlage\".",
+    "common_mistake": "Confusing \"Durchsage\" (loudspeaker) with \"Ansage\" (any announcement, also a voice message).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Durchsage",
+    "article": "die",
+    "plural": "Durchsagen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8575
+  },
+  {
+    "id": "ev-3498",
+    "type": "noun",
+    "de": "Anrede",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Social Nuance & Small Talk",
+    "meaning_en": "form of address (Sie/du, Frau/Herr, salutation in a letter)",
+    "meaning_my": "လိပ်စာခေါ်ပုံ၊ နှုတ်ဆက်ပုံ (Sie/du၊ စာထဲက အစစကား)",
+    "example_de": "In der E-Mail passt die Anrede „Sehr geehrte Frau Dr. Weber“.",
+    "example_en": "In the email the salutation \"Dear Dr Weber\" fits.",
+    "example_my": "အီးမေးလ်ထဲမှာ „Sehr geehrte Frau Dr. Weber“ ဆိုတဲ့ အစစကားက သင့်တော်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "die förmliche Anrede",
+        "note": "the formal address"
+      },
+      {
+        "phrase": "die Anrede mit Sie / du",
+        "note": "addressing with Sie / du"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Doctors keep the title: \"Frau Dr. Weber\" in speech and writing.",
+    "common_mistake": "Leaving out \"Dr.\" for physicians – in Germany this can sound impolite.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Anrede",
+    "article": "die",
+    "plural": "Anreden",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8576
+  },
+  {
+    "id": "ev-3499",
+    "type": "noun",
+    "de": "Einzelheit",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Problem-Solving Expressions",
+    "meaning_en": "detail",
+    "meaning_my": "အသေးစိတ်",
+    "example_de": "Die Einzelheiten besprechen wir morgen bei der Übergabe.",
+    "example_en": "We will discuss the details tomorrow at the handover.",
+    "example_my": "အသေးစိတ်တွေကို မနက်ဖြန် တာဝန်လွှဲချိန်မှာ ဆွေးနွေးမယ်။",
+    "collocations": [
+      {
+        "phrase": "in allen Einzelheiten",
+        "note": "in every detail"
+      },
+      {
+        "phrase": "auf Einzelheiten eingehen",
+        "note": "go into details"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Mostly plural. Synonym: Details.",
+    "common_mistake": "Using singular \"die Einzelheit\" where the plural is natural.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Einzelheiten",
+    "article": "die",
+    "plural": "Einzelheiten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8680
+  },
+  {
+    "id": "ev-3500",
+    "type": "noun",
+    "de": "Vermieter",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Apartment, Landlord & Neighbors",
+    "meaning_en": "landlord",
+    "meaning_my": "အိမ်ရှင် (အိမ်ငှားပေးသူ)",
+    "example_de": "Der Vermieter will die Heizung erst nächste Woche reparieren lassen.",
+    "example_en": "The landlord only wants to have the heating repaired next week.",
+    "example_my": "အိမ်ရှင်က အပူပေးစက်ကို နောက်အပတ်မှ ပြင်ခိုင်းမယ်တဲ့။",
+    "collocations": [
+      {
+        "phrase": "den Vermieter informieren",
+        "note": "inform the landlord"
+      },
+      {
+        "phrase": "die Vermieterin",
+        "note": "landlady"
+      },
+      {
+        "phrase": "der Mieter",
+        "note": "tenant"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Mieter = tenant, Vermieter = landlord. Hausverwaltung = property management company.",
+    "common_mistake": "Mixing up Mieter and Vermieter.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Vermieter",
+    "article": "der",
+    "plural": "Vermieter",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8577
+  },
+  {
+    "id": "ev-3501",
+    "type": "noun",
+    "de": "Grundstück",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Apartment, Landlord & Neighbors",
+    "meaning_en": "plot of land, property",
+    "meaning_my": "မြေကွက်",
+    "example_de": "Das Grundstück hinter dem Haus gehört der Stadt.",
+    "example_en": "The plot of land behind the house belongs to the town.",
+    "example_my": "အိမ်နောက်က မြေကွက်က မြို့တော်ပိုင်ပါ။",
+    "collocations": [
+      {
+        "phrase": "ein Grundstück kaufen",
+        "note": "buy a plot"
+      },
+      {
+        "phrase": "Betreten des Grundstücks verboten",
+        "note": "no entry to the property"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Signs: \"Privatgrundstück\" = private property.",
+    "common_mistake": "Using \"Land\" for a plot – Land means country/countryside.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Grundstück",
+    "article": "das",
+    "plural": "Grundstücke",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8578
+  },
+  {
+    "id": "ev-3502",
+    "type": "noun",
+    "de": "Vorort",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Travel & Directions",
+    "meaning_en": "suburb",
+    "meaning_my": "မြို့စွန်ရပ်ကွက်",
+    "example_de": "Wir wohnen in einem ruhigen Vorort von Wetzlar.",
+    "example_en": "We live in a quiet suburb of Wetzlar.",
+    "example_my": "ကျွန်မတို့ Wetzlar ရဲ့ တိတ်ဆိတ်တဲ့ မြို့စွန်ရပ်ကွက်တစ်ခုမှာ နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "in einem Vorort wohnen",
+        "note": "live in a suburb"
+      },
+      {
+        "phrase": "der Stadtteil",
+        "note": "district (part of the town)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Many towns are divided into Stadtteile (districts); Vorort stresses \"outside the centre\".",
+    "common_mistake": "Saying \"in Vorort\" without article – use \"in einem Vorort\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Vorort",
+    "article": "der",
+    "plural": "Vororte",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8579
+  },
+  {
+    "id": "ev-3503",
+    "type": "noun",
+    "de": "Müllabfuhr",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Apartment, Landlord & Neighbors",
+    "meaning_en": "refuse collection, rubbish collection service",
+    "meaning_my": "အမှိုက်သိမ်းဝန်ဆောင်မှု",
+    "example_de": "Die Müllabfuhr kommt bei uns immer dienstags.",
+    "example_en": "The rubbish collection comes on Tuesdays where we live.",
+    "example_my": "ကျွန်မတို့ဆီကို အမှိုက်သိမ်းကားက အင်္ဂါနေ့တိုင်း လာတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Abfuhrkalender",
+        "note": "collection calendar"
+      },
+      {
+        "phrase": "die Tonne rausstellen",
+        "note": "put the bin out"
+      }
+    ],
+    "register": "neutral",
+    "notes": "The town publishes an Abfuhrkalender (app or paper) for each bin colour.",
+    "common_mistake": "Putting the bin out on the wrong day – check the Abfuhrkalender.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Müllabfuhr",
+    "article": "die",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8681
+  },
+  {
+    "id": "ev-3504",
+    "type": "noun",
+    "de": "Einfahrt",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Travel & Directions",
+    "meaning_en": "driveway, entrance (for vehicles)",
+    "meaning_my": "ကားဝင်ပေါက်",
+    "example_de": "Bitte nicht vor der Einfahrt parken!",
+    "example_en": "Please do not park in front of the driveway!",
+    "example_my": "ကားဝင်ပေါက်ရှေ့မှာ ကားမရပ်ပါနဲ့။",
+    "collocations": [
+      {
+        "phrase": "Einfahrt freihalten",
+        "note": "keep the driveway clear"
+      },
+      {
+        "phrase": "die Einfahrt zum Krankenhaus",
+        "note": "the hospital entrance (for cars)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Counterpart: Ausfahrt (exit for vehicles). Signs say \"Einfahrt freihalten\".",
+    "common_mistake": "Using \"Eingang\" for cars – Eingang is for people.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Einfahrt",
+    "article": "die",
+    "plural": "Einfahrten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8580
+  },
+  {
+    "id": "ev-3505",
+    "type": "noun",
+    "de": "Panne",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Travel & Directions",
+    "meaning_en": "breakdown (car); mishap",
+    "meaning_my": "ကားပျက်ခြင်း၊ မမျှော်လင့်သော အမှား",
+    "example_de": "Auf dem Weg zur Arbeit hatte ich eine Panne auf der A45.",
+    "example_en": "On the way to work I had a breakdown on the A45.",
+    "example_my": "အလုပ်သွားရင်း A45 လမ်းမကြီးပေါ်မှာ ကျွန်မ ကားပျက်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Panne haben",
+        "note": "break down"
+      },
+      {
+        "phrase": "der Pannendienst",
+        "note": "breakdown service"
+      },
+      {
+        "phrase": "eine technische Panne",
+        "note": "a technical glitch"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also for small embarrassing mishaps: \"eine kleine Panne\".",
+    "common_mistake": "Saying \"Mein Auto ist kaputt gegangen\" in an emergency call – \"Ich habe eine Panne\" is the standard phrase.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Panne",
+    "article": "die",
+    "plural": "Pannen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8581
+  },
+  {
+    "id": "ev-3506",
+    "type": "noun",
+    "de": "Vorfahrt",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Travel & Directions",
+    "meaning_en": "right of way",
+    "meaning_my": "ဦးစားပေးသွားခွင့်",
+    "example_de": "Hier gilt rechts vor links, der Wagen von rechts hat Vorfahrt.",
+    "example_en": "Right before left applies here; the car from the right has right of way.",
+    "example_my": "ဒီမှာ ညာဘက်ကလာသူ ဦးစားပေးရတယ်၊ ညာဘက်က ကားက ဦးစားပေးသွားခွင့်ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "Vorfahrt haben",
+        "note": "have right of way"
+      },
+      {
+        "phrase": "die Vorfahrt beachten",
+        "note": "give way"
+      },
+      {
+        "phrase": "rechts vor links",
+        "note": "priority to the right"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In residential streets without signs \"rechts vor links\" applies.",
+    "common_mistake": "Confusing \"Vorfahrt\" (right of way) with \"Vorrang\" (priority in general).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Vorfahrt",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8582
+  },
+  {
+    "id": "ev-3507",
+    "type": "noun",
+    "de": "Fahrbahn",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Travel & Directions",
+    "meaning_en": "road surface, carriageway, lane",
+    "meaning_my": "ကားလမ်း (မျက်နှာပြင်)",
+    "example_de": "Bei Glätte ist die Fahrbahn auf der Brücke gefährlich.",
+    "example_en": "In icy conditions the road on the bridge is dangerous.",
+    "example_my": "ချော်လွယ်တဲ့အချိန် တံတားပေါ်က ကားလမ်းက အန္တရာယ်များတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Fahrbahn wechseln",
+        "note": "change lanes"
+      },
+      {
+        "phrase": "glatte Fahrbahn",
+        "note": "slippery road"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Heard in traffic news (Verkehrsfunk).",
+    "common_mistake": "Using \"Straße\" when the radio means the lane – \"Fahrbahn\" / \"Fahrstreifen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Fahrbahn",
+    "article": "die",
+    "plural": "Fahrbahnen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8583
+  },
+  {
+    "id": "ev-3508",
+    "type": "noun",
+    "de": "Streik",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Deutsche Bahn & Commuting",
+    "meaning_en": "strike (industrial action)",
+    "meaning_my": "သပိတ်",
+    "example_de": "Wegen des Streiks fahren heute kaum Züge.",
+    "example_en": "Because of the strike hardly any trains are running today.",
+    "example_my": "သပိတ်ကြောင့် ဒီနေ့ ရထား သိပ်မပြေးဘူး။",
+    "collocations": [
+      {
+        "phrase": "streiken",
+        "note": "to strike"
+      },
+      {
+        "phrase": "der Warnstreik",
+        "note": "warning strike"
+      },
+      {
+        "phrase": "zum Streik aufrufen",
+        "note": "call a strike"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Warnstreiks (short strikes) are common in public transport and sometimes in hospitals.",
+    "common_mistake": "Plural is \"Streiks\", not \"Streike\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Streiks",
+    "article": "der",
+    "plural": "Streiks",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8590
+  },
+  {
+    "id": "ev-3509",
+    "type": "noun",
+    "de": "Mitglied",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Society & Integration",
+    "meaning_en": "member",
+    "meaning_my": "အဖွဲ့ဝင်",
+    "example_de": "Ich bin seit Januar Mitglied im Sportverein.",
+    "example_en": "I have been a member of the sports club since January.",
+    "example_my": "ကျွန်မ ဇန်နဝါရီကစပြီး အားကစားအသင်းရဲ့ အဖွဲ့ဝင် ဖြစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Mitglied werden",
+        "note": "become a member"
+      },
+      {
+        "phrase": "die Mitgliedschaft",
+        "note": "membership"
+      },
+      {
+        "phrase": "der Mitgliedsbeitrag",
+        "note": "membership fee"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Neuter even for people: das Mitglied.",
+    "common_mistake": "Saying \"der Mitglied\" – it is always \"das Mitglied\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Mitglied",
+    "article": "das",
+    "plural": "Mitglieder",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8533
+  },
+  {
+    "id": "ev-3510",
+    "type": "noun",
+    "de": "Störung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Phone Calls & Appointments",
+    "meaning_en": "disturbance, interruption; fault, disorder",
+    "meaning_my": "အနှောင့်အယှက်၊ ချို့ယွင်းချက်",
+    "example_de": "Entschuldigen Sie die Störung, haben Sie kurz Zeit?",
+    "example_en": "Sorry to disturb you, do you have a moment?",
+    "example_my": "အနှောင့်အယှက်ပေးမိလို့ တောင်းပန်ပါတယ်၊ ခဏ အားပါသလား။",
+    "collocations": [
+      {
+        "phrase": "Entschuldigen Sie die Störung",
+        "note": "sorry to disturb you"
+      },
+      {
+        "phrase": "eine technische Störung",
+        "note": "a technical fault"
+      },
+      {
+        "phrase": "die Schlafstörung",
+        "note": "sleep disorder"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Polite opener when you knock on a door or call someone.",
+    "common_mistake": "Using \"Problem\" for a network fault – the Bahn and phone companies say \"Störung\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Störung",
+    "article": "die",
+    "plural": "Störungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8598
+  },
+  {
+    "id": "ev-3511",
+    "type": "noun",
+    "de": "Beratung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "advice, counselling; consultation",
+    "meaning_my": "အကြံဉာဏ်ပေးခြင်း၊ ဆွေးနွေးအကြံပေးခြင်း",
+    "example_de": "Für die Anerkennung gibt es eine kostenlose Beratung.",
+    "example_en": "There is free advice for the recognition procedure.",
+    "example_my": "အသိအမှတ်ပြုခံရဖို့အတွက် အခမဲ့ အကြံပေးဝန်ဆောင်မှု ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Beratungsstelle",
+        "note": "advice centre"
+      },
+      {
+        "phrase": "eine Beratung in Anspruch nehmen",
+        "note": "use an advisory service"
+      },
+      {
+        "phrase": "die Pflegeberatung",
+        "note": "care counselling"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Beratungsstellen exist for almost everything: migration, debt, family, care.",
+    "common_mistake": "Saying \"einen Rat nehmen\" – use \"sich beraten lassen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Beratung",
+    "article": "die",
+    "plural": "Beratungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8538
+  },
+  {
+    "id": "ev-3512",
+    "type": "noun",
+    "de": "Entfernung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Travel & Directions",
+    "meaning_en": "distance; removal",
+    "meaning_my": "အကွာအဝေး၊ ဖယ်ရှားခြင်း",
+    "example_de": "Die Entfernung von unserer Wohnung zur Klinik beträgt drei Kilometer.",
+    "example_en": "The distance from our flat to the clinic is three kilometres.",
+    "example_my": "ကျွန်မတို့အိမ်ကနေ ဆေးရုံအထိ အကွာအဝေး သုံးကီလိုမီတာ ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "in einer Entfernung von …",
+        "note": "at a distance of …"
+      },
+      {
+        "phrase": "die Entfernung der Fäden",
+        "note": "removal of stitches"
+      }
+    ],
+    "register": "neutral",
+    "notes": "On the ward: \"Entfernung der Drainage / der Fäden\" = removal.",
+    "common_mistake": "Using \"Distanz\" in everyday speech – correct but sounds technical.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Entfernung",
+    "article": "die",
+    "plural": "Entfernungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8539
+  },
+  {
+    "id": "ev-3513",
+    "type": "noun",
+    "de": "Durchschnitt",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Cause & Analysis",
+    "meaning_en": "average",
+    "meaning_my": "ပျမ်းမျှ",
+    "example_de": "Im Durchschnitt schlafe ich nach dem Nachtdienst fünf Stunden.",
+    "example_en": "On average I sleep five hours after a night shift.",
+    "example_my": "ညဆိုင်းပြီးရင် ကျွန်မ ပျမ်းမျှ ငါးနာရီ အိပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "im Durchschnitt",
+        "note": "on average"
+      },
+      {
+        "phrase": "über / unter dem Durchschnitt",
+        "note": "above / below average"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adjective: durchschnittlich.",
+    "common_mistake": "Saying \"in Durchschnitt\" – it contracts: \"im Durchschnitt\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Durchschnitt",
+    "article": "der",
+    "plural": "Durchschnitte",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8540
+  },
+  {
+    "id": "ev-3514",
+    "type": "noun",
+    "de": "Anbieter",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "provider, supplier",
+    "meaning_my": "ဝန်ဆောင်မှုပေးသူ (ကုမ္ပဏီ)",
+    "example_de": "Wir wollen den Stromanbieter wechseln, weil er zu teuer ist.",
+    "example_en": "We want to switch electricity provider because it is too expensive.",
+    "example_my": "လျှပ်စစ်ကုမ္ပဏီက ဈေးကြီးလွန်းလို့ ပြောင်းချင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "den Anbieter wechseln",
+        "note": "switch provider"
+      },
+      {
+        "phrase": "der Handyanbieter",
+        "note": "mobile provider"
+      },
+      {
+        "phrase": "der Stromanbieter",
+        "note": "electricity supplier"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Comparison portals (Vergleichsportale) help to find a cheaper Anbieter.",
+    "common_mistake": "Plural stays the same: die Anbieter.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Stromanbieter",
+    "article": "der",
+    "plural": "Anbieter",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8541
+  },
+  {
+    "id": "ev-3515",
+    "type": "noun",
+    "de": "Umfrage",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Thinking",
+    "meaning_en": "survey, poll",
+    "meaning_my": "စစ်တမ်း",
+    "example_de": "Die Klinik macht eine Umfrage zur Zufriedenheit der Mitarbeitenden.",
+    "example_en": "The hospital is running a staff satisfaction survey.",
+    "example_my": "ဆေးရုံက ဝန်ထမ်းတွေရဲ့ ကျေနပ်မှုဆိုင်ရာ စစ်တမ်းကောက်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "an einer Umfrage teilnehmen",
+        "note": "take part in a survey"
+      },
+      {
+        "phrase": "laut einer Umfrage",
+        "note": "according to a survey"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Employee surveys are usually anonymous (\"anonym\").",
+    "common_mistake": "Saying \"eine Umfrage antworten\" – you \"nehmen an einer Umfrage teil\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Umfrage",
+    "article": "die",
+    "plural": "Umfragen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8542
+  },
+  {
+    "id": "ev-3516",
+    "type": "noun",
+    "de": "Begründung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "reason, justification",
+    "meaning_my": "အကြောင်းပြချက်",
+    "example_de": "Ohne Begründung kann der Antrag nicht bearbeitet werden.",
+    "example_en": "Without a justification the application cannot be processed.",
+    "example_my": "အကြောင်းပြချက် မပါရင် လျှောက်လွှာကို စီစစ်လို့ မရပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "eine Begründung angeben",
+        "note": "give a reason"
+      },
+      {
+        "phrase": "mit der Begründung, dass …",
+        "note": "on the grounds that …"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Verb: begründen. In writing: \"Zur Begründung …\".",
+    "common_mistake": "Confusing \"Begründung\" (justification) with \"Gründung\" (founding).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Begründung",
+    "article": "die",
+    "plural": "Begründungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8543
+  },
+  {
+    "id": "ev-3517",
+    "type": "noun",
+    "de": "Verhältnis",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Social Family Leisure",
+    "meaning_en": "relationship; ratio; (pl.) circumstances",
+    "meaning_my": "ဆက်ဆံရေး၊ အချိုး၊ အခြေအနေ",
+    "example_de": "Ich habe ein gutes Verhältnis zu meiner Stationsleitung.",
+    "example_en": "I have a good relationship with my ward manager.",
+    "example_my": "ကျွန်မနဲ့ ဆောင်ပိုင်ဆရာမ ဆက်ဆံရေး ကောင်းပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein gutes Verhältnis zu + Dat.",
+        "note": "a good relationship with"
+      },
+      {
+        "phrase": "im Verhältnis zu",
+        "note": "in proportion to"
+      },
+      {
+        "phrase": "in einfachen Verhältnissen",
+        "note": "in modest circumstances"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Use \"Beziehung\" for romantic relationships; \"Verhältnis\" for working/family relations.",
+    "common_mistake": "Using \"Beziehung\" with a boss – \"Verhältnis\" sounds neutral.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Verhältnis",
+    "article": "das",
+    "plural": "Verhältnisse",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8546
+  },
+  {
+    "id": "ev-3518",
+    "type": "noun",
+    "de": "Bevölkerung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Society & Integration",
+    "meaning_en": "population",
+    "meaning_my": "လူဦးရေ",
+    "example_de": "Die Bevölkerung wird älter, deshalb braucht man mehr Pflegekräfte.",
+    "example_en": "The population is getting older, so more nurses are needed.",
+    "example_my": "လူဦးရေ အသက်ကြီးလာတာကြောင့် သူနာပြု ပိုလိုလာတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Bevölkerung wächst",
+        "note": "the population grows"
+      },
+      {
+        "phrase": "die ältere Bevölkerung",
+        "note": "the older population"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Heard in news and statistics.",
+    "common_mistake": "Saying \"die Bevölkerung sind\" – singular verb: \"die Bevölkerung ist\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Bevölkerung",
+    "tier": "common",
+    "article": "die",
+    "plural": "–",
+    "tier_basis": "ai_estimate",
+    "study_order": 8599
+  },
+  {
+    "id": "ev-3519",
+    "type": "noun",
+    "de": "Bewohner",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Apartment, Landlord & Neighbors",
+    "meaning_en": "resident, inhabitant",
+    "meaning_my": "နေထိုင်သူ",
+    "example_de": "Die Bewohner des Hauses treffen sich einmal im Jahr.",
+    "example_en": "The residents of the building meet once a year.",
+    "example_my": "အဆောက်အအုံထဲမှာ နေထိုင်သူတွေက တစ်နှစ်တစ်ခါ တွေ့ဆုံကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Bewohnerin",
+        "note": "female resident"
+      },
+      {
+        "phrase": "die Heimbewohner",
+        "note": "care-home residents"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In nursing homes residents are \"Bewohner\", not \"Patienten\".",
+    "common_mistake": "Calling care-home residents \"Patienten\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Bewohner",
+    "article": "der",
+    "plural": "Bewohner",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8547
+  },
+  {
+    "id": "ev-3520",
+    "type": "noun",
+    "de": "Urteil",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Thinking",
+    "meaning_en": "judgement, verdict; opinion",
+    "meaning_my": "စီရင်ချက်၊ အမြင်/သုံးသပ်ချက်",
+    "example_de": "Ich möchte mir erst ein eigenes Urteil bilden.",
+    "example_en": "I would first like to form my own opinion.",
+    "example_my": "ကျွန်မ ကိုယ်ပိုင်အမြင် အရင်ချမှတ်ချင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "sich ein Urteil bilden",
+        "note": "form an opinion"
+      },
+      {
+        "phrase": "ein Urteil fällen",
+        "note": "pass judgement"
+      },
+      {
+        "phrase": "das Gerichtsurteil",
+        "note": "court ruling"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Vorurteil = prejudice.",
+    "common_mistake": "Using \"Urteil\" for a medical finding – that is \"Befund\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Urteil",
+    "article": "das",
+    "plural": "Urteile",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8548
+  },
+  {
+    "id": "ev-3521",
+    "type": "noun",
+    "de": "Ware",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Supermarket, Cafe & Errands",
+    "meaning_en": "goods, merchandise",
+    "meaning_my": "ကုန်ပစ္စည်း",
+    "example_de": "Reduzierte Ware ist vom Umtausch ausgeschlossen.",
+    "example_en": "Reduced goods cannot be exchanged.",
+    "example_my": "လျှော့ဈေးကုန်ပစ္စည်းကို ပြန်လဲလို့ မရပါ။",
+    "collocations": [
+      {
+        "phrase": "die Ware zurückgeben",
+        "note": "return the goods"
+      },
+      {
+        "phrase": "die Ware ist angekommen",
+        "note": "the goods have arrived"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common in shops and online orders.",
+    "common_mistake": "Using \"Waren\" for a single item – say \"der Artikel\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Ware",
+    "article": "die",
+    "plural": "Waren",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8600
+  },
+  {
+    "id": "ev-3522",
+    "type": "noun",
+    "de": "Gebrauchsanweisung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Food, Kitchen & Home",
+    "meaning_en": "instructions for use",
+    "meaning_my": "အသုံးပြုနည်း ညွှန်ကြားချက်",
+    "example_de": "Lesen Sie vor dem Gebrauch die Gebrauchsanweisung.",
+    "example_en": "Read the instructions before use.",
+    "example_my": "မသုံးခင် အသုံးပြုနည်း ညွှန်ကြားချက်ကို ဖတ်ပါ။",
+    "collocations": [
+      {
+        "phrase": "die Gebrauchsanweisung lesen",
+        "note": "read the instructions"
+      },
+      {
+        "phrase": "laut Gebrauchsanweisung",
+        "note": "according to the instructions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "For medicines: \"Packungsbeilage\" (patient leaflet).",
+    "common_mistake": "Calling a medicine leaflet \"Gebrauchsanweisung\" – it is the \"Packungsbeilage\" / \"Beipackzettel\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Gebrauchsanweisung",
+    "article": "die",
+    "plural": "Gebrauchsanweisungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8684
+  },
+  {
+    "id": "ev-3523",
+    "type": "noun",
+    "de": "Mahlzeit",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Food & Canteen Chat",
+    "meaning_en": "meal; (greeting at lunchtime) \"Mahlzeit!\"",
+    "meaning_my": "အစားအစာ (တစ်နပ်)",
+    "example_de": "Die Tabletten nehmen Sie bitte zu den Mahlzeiten.",
+    "example_en": "Please take the tablets with meals.",
+    "example_my": "ဆေးလုံးတွေကို ထမင်းစားချိန်မှာ သောက်ပါ။",
+    "collocations": [
+      {
+        "phrase": "zu den Mahlzeiten",
+        "note": "with meals"
+      },
+      {
+        "phrase": "vor / nach den Mahlzeiten",
+        "note": "before / after meals"
+      },
+      {
+        "phrase": "Mahlzeit!",
+        "note": "greeting around lunchtime at work"
+      }
+    ],
+    "register": "neutral",
+    "notes": "At work in Germany colleagues greet each other with \"Mahlzeit!\" around midday.",
+    "common_mistake": "Answering \"Mahlzeit!\" with \"Guten Appetit\" – just say \"Mahlzeit!\" back.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Mahlzeiten",
+    "article": "die",
+    "plural": "Mahlzeiten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8603
+  },
+  {
+    "id": "ev-3524",
+    "type": "noun",
+    "de": "Nahrungsmittel",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Supermarket, Cafe & Errands",
+    "meaning_en": "food, foodstuff",
+    "meaning_my": "စားသောက်ကုန်",
+    "example_de": "Manche Nahrungsmittel vertragen sich nicht mit diesem Medikament.",
+    "example_en": "Some foods do not go well with this medicine.",
+    "example_my": "အချို့ စားသောက်ကုန်တွေက ဒီဆေးနဲ့ မတည့်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "Nahrungsmittel einkaufen",
+        "note": "buy food"
+      },
+      {
+        "phrase": "die Nahrungsmittelunverträglichkeit",
+        "note": "food intolerance"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Synonym: Lebensmittel (more common in shops).",
+    "common_mistake": "Treating \"Nahrung\" and \"Nahrungsmittel\" as the same – Nahrung is food in general.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Nahrungsmittel",
+    "article": "das",
+    "plural": "Nahrungsmittel",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8604
+  },
+  {
+    "id": "ev-3525",
+    "type": "noun",
+    "de": "Fleck",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Food, Kitchen & Home",
+    "meaning_en": "stain, spot",
+    "meaning_my": "အစွန်းအထင်း",
+    "example_de": "Auf dem Kittel ist ein Fleck, ich ziehe einen neuen an.",
+    "example_en": "There is a stain on the coat, I will put on a new one.",
+    "example_my": "ဝတ်ရုံပေါ်မှာ အစွန်းရှိလို့ အသစ်တစ်ထည် ဝတ်မယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Fleck entfernen",
+        "note": "remove a stain"
+      },
+      {
+        "phrase": "der Blutfleck",
+        "note": "blood stain"
+      },
+      {
+        "phrase": "der blaue Fleck",
+        "note": "bruise (colloquial)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"Ein blauer Fleck\" is the everyday word for a bruise (Hämatom).",
+    "common_mistake": "Plural: \"Flecken\" (also \"Flecke\" is possible).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Fleck",
+    "article": "der",
+    "plural": "Flecken",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8605
+  },
+  {
+    "id": "ev-3526",
+    "type": "noun",
+    "de": "Neuigkeit",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Chit-Chat & Small Talk",
+    "meaning_en": "piece of news",
+    "meaning_my": "သတင်းသစ်",
+    "example_de": "Gibt es Neuigkeiten von deiner Bewerbung?",
+    "example_en": "Is there any news about your application?",
+    "example_my": "မင်းရဲ့ အလုပ်လျှောက်လွှာနဲ့ ပတ်သက်ပြီး သတင်းသစ် ရှိလား။",
+    "collocations": [
+      {
+        "phrase": "Gibt es Neuigkeiten?",
+        "note": "any news?"
+      },
+      {
+        "phrase": "Neuigkeiten austauschen",
+        "note": "catch up on news"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Mostly plural in questions: \"Gibt es Neuigkeiten?\"",
+    "common_mistake": "Saying \"eine Neuigkeiten\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Neuigkeiten",
+    "article": "die",
+    "plural": "Neuigkeiten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8606
+  },
+  {
+    "id": "ev-3527",
+    "type": "verb",
+    "de": "finanzieren",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "to finance, to pay for",
+    "meaning_my": "ငွေကြေးထောက်ပံ့သည်၊ ငွေစိုက်သည်",
+    "example_de": "Den Sprachkurs finanziert der Arbeitgeber.",
+    "example_en": "The employer pays for the language course.",
+    "example_my": "ဘာသာစကားသင်တန်းကို အလုပ်ရှင်က ငွေကုန်ခံပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Auto finanzieren",
+        "note": "finance a car"
+      },
+      {
+        "phrase": "sich selbst finanzieren",
+        "note": "support oneself financially"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also: \"die Finanzierung\" (financing).",
+    "common_mistake": "Stress and spelling: finan-ZIE-ren, one \"n\" after \"fi\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "finanziert",
+    "praeteritum": "finanzierte",
+    "partizip2": "finanziert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) finanzieren",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8610
+  },
+  {
+    "id": "ev-3528",
+    "type": "verb",
+    "de": "einfallen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Thinking",
+    "meaning_en": "to occur to someone, to come to mind",
+    "meaning_my": "သတိရလာသည်၊ စိတ်ထဲ ပေါ်လာသည်",
+    "example_de": "Mir fällt sein Name gerade nicht ein.",
+    "example_en": "I can't think of his name right now.",
+    "example_my": "သူ့နာမည်ကို အခု ကျွန်မ စဉ်းစားလို့ မရဘူး။",
+    "collocations": [
+      {
+        "phrase": "mir fällt etwas ein",
+        "note": "something occurs to me"
+      },
+      {
+        "phrase": "Was fällt Ihnen ein!",
+        "note": "How dare you!"
+      }
+    ],
+    "register": "neutral",
+    "notes": "The person is in the dative: \"mir fällt … ein\", not \"ich falle ein\".",
+    "common_mistake": "Saying \"Ich falle nicht ein\" – use \"Mir fällt nicht ein\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "fällt",
+    "praeteritum": "fiel ein",
+    "partizip2": "eingefallen",
+    "auxiliary": "sein",
+    "separable": true,
+    "reflexive": false,
+    "valency": "jemandem (Dat) fällt etwas ein",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8611
+  },
+  {
+    "id": "ev-3529",
+    "type": "verb",
+    "de": "sich eignen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Thinking",
+    "meaning_en": "to be suitable (for)",
+    "meaning_my": "သင့်လျော်သည်",
+    "example_de": "Diese Schuhe eignen sich gut für lange Schichten.",
+    "example_en": "These shoes are well suited for long shifts.",
+    "example_my": "ဒီဖိနပ်တွေက ဆိုင်းရှည်ရှည်အတွက် ကောင်းကောင်း သင့်တော်တယ်။",
+    "collocations": [
+      {
+        "phrase": "sich für etwas eignen",
+        "note": "be suitable for"
+      },
+      {
+        "phrase": "geeignet sein",
+        "note": "be suitable"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adjective \"geeignet\" is very common: \"für Diabetiker geeignet\".",
+    "common_mistake": "Forgetting \"sich\": \"Die Schuhe eignen sich\", not \"Die Schuhe eignen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "eignen sich",
+    "praeteritum": "eignete sich",
+    "partizip2": "sich geeignet",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": true,
+    "valency": "sich für etwas (Akk) eignen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8612
+  },
+  {
+    "id": "ev-3530",
+    "type": "verb",
+    "de": "herausfinden",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Problem-Solving & Decision Verbs",
+    "meaning_en": "to find out",
+    "meaning_my": "စုံစမ်းသိရှိသည်",
+    "example_de": "Ich versuche herauszufinden, wer heute Spätdienst hat.",
+    "example_en": "I am trying to find out who is on the late shift today.",
+    "example_my": "ဒီနေ့ ညနေဆိုင်း ဘယ်သူ ဆင်းလဲဆိုတာ ရှာဖွေသိအောင် ကြိုးစားနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas herausfinden",
+        "note": "find something out"
+      },
+      {
+        "phrase": "Ich finde es heraus.",
+        "note": "I'll find out."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Separable: \"Ich finde es heraus\" – \"herauszufinden\" with zu.",
+    "common_mistake": "Saying \"Ich herausfinde\" – the prefix goes to the end.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "herauszufinden",
+    "praeteritum": "fand heraus",
+    "partizip2": "herausgefunden",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) herausfinden",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8613
+  },
+  {
+    "id": "ev-3531",
+    "type": "verb",
+    "de": "genügen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Thinking",
+    "meaning_en": "to be enough, to suffice",
+    "meaning_my": "လုံလောက်သည်",
+    "example_de": "Eine Kopie genügt, das Original brauchen wir nicht.",
+    "example_en": "A copy is enough, we don't need the original.",
+    "example_my": "မိတ္တူတစ်စောင် လုံလောက်ပါတယ်၊ မူရင်း မလိုပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "Das genügt.",
+        "note": "That will do."
+      },
+      {
+        "phrase": "den Anforderungen genügen",
+        "note": "meet the requirements"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Synonym: \"reichen\" (\"Eine Kopie reicht\").",
+    "common_mistake": "Using \"genug sein\" in writing where \"genügen\" is neater.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "genügt",
+    "praeteritum": "genügte",
+    "partizip2": "genügt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemandem (Dat) genügen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8617
+  },
+  {
+    "id": "ev-3532",
+    "type": "verb",
+    "de": "beschränken",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Problem-Solving & Decision Verbs",
+    "meaning_en": "to limit, to restrict",
+    "meaning_my": "ကန့်သတ်သည်",
+    "example_de": "Die Besuchszeit ist auf eine Stunde beschränkt.",
+    "example_en": "Visiting time is limited to one hour.",
+    "example_my": "လူနာကြည့်ချိန်ကို တစ်နာရီလို့ ကန့်သတ်ထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "auf das Nötigste beschränken",
+        "note": "limit to the essentials"
+      },
+      {
+        "phrase": "sich auf etwas beschränken",
+        "note": "confine oneself to"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Noun: Beschränkung. Adjective \"beschränkt\" also means narrow-minded (rude!).",
+    "common_mistake": "Calling a person \"beschränkt\" – it is an insult.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "beschränkt",
+    "praeteritum": "beschränkte",
+    "partizip2": "beschränkt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) auf etwas (Akk) beschränken",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8618
+  },
+  {
+    "id": "ev-3533",
+    "type": "verb",
+    "de": "beleidigen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Emotions & Reactions Verbs",
+    "meaning_en": "to insult, to offend",
+    "meaning_my": "စော်ကားသည်၊ စိတ်နာစေသည်",
+    "example_de": "Der Angehörige hat die Kollegin am Telefon beleidigt.",
+    "example_en": "The relative insulted my colleague on the phone.",
+    "example_my": "လူနာရဲ့ ဆွေမျိုးက ဖုန်းထဲမှာ လုပ်ဖော်ကိုင်ဖက်ကို စော်ကားခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "beleidigt sein",
+        "note": "be offended, sulk"
+      },
+      {
+        "phrase": "sich beleidigt fühlen",
+        "note": "feel insulted"
+      },
+      {
+        "phrase": "die Beleidigung",
+        "note": "insult"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Insults at work can be reported; the hospital has procedures for aggressive visitors.",
+    "common_mistake": "Confusing \"beleidigt\" (offended) with \"verletzt\" (hurt).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "beleidigt",
+    "praeteritum": "beleidigte",
+    "partizip2": "beleidigt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden (Akk) beleidigen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8619
+  },
+  {
+    "id": "ev-3534",
+    "type": "verb",
+    "de": "nützen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Problem-Solving & Decision Verbs",
+    "meaning_en": "to be of use, to help",
+    "meaning_my": "အသုံးဝင်သည်၊ အကျိုးရှိသည်",
+    "example_de": "Das Medikament hat ihm leider nichts genützt.",
+    "example_en": "Unfortunately the medicine did not help him.",
+    "example_my": "ဆေးက သူ့အတွက် ဘာမှ အကျိုးမရှိခဲ့ဘူး။",
+    "collocations": [
+      {
+        "phrase": "Das nützt nichts.",
+        "note": "That's no use."
+      },
+      {
+        "phrase": "Wem nützt das?",
+        "note": "Who benefits?"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also \"nutzen\" without umlaut (more northern). Both are correct.",
+    "common_mistake": "Thinking \"nützen\" and \"benutzen\" are the same – benutzen = to use.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "genützt",
+    "praeteritum": "nützte",
+    "partizip2": "genützt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemandem (Dat) nützen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8621
+  },
+  {
+    "id": "ev-3535",
+    "type": "verb",
+    "de": "unterlassen",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "to refrain from, to stop doing (formal)",
+    "meaning_my": "ရှောင်ကြဉ်သည်၊ မလုပ်ဘဲနေသည် (တရားဝင်)",
+    "example_de": "Bitte unterlassen Sie das Rauchen im Eingangsbereich.",
+    "example_en": "Please refrain from smoking in the entrance area.",
+    "example_my": "ဝင်ပေါက်နားမှာ ဆေးလိပ်မသောက်ပါနဲ့။",
+    "collocations": [
+      {
+        "phrase": "Bitte unterlassen Sie …",
+        "note": "please refrain from …"
+      },
+      {
+        "phrase": "unterlassene Hilfeleistung",
+        "note": "failure to render assistance (crime)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Inseparable: \"unterlässt, unterließ, hat unterlassen\".",
+    "common_mistake": "Saying \"lassen Sie das unter\" – it is inseparable.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "unterlassen",
+    "praeteritum": "unterließ",
+    "partizip2": "unterlassen",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) unterlassen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8651
+  },
+  {
+    "id": "ev-3536",
+    "type": "verb",
+    "de": "ankündigen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Phone Calls & Appointments",
+    "meaning_en": "to announce, to give notice of",
+    "meaning_my": "ကြိုတင်ကြေညာသည်၊ ကြိုတင်အသိပေးသည်",
+    "example_de": "Der Vermieter hat den Besuch des Handwerkers rechtzeitig angekündigt.",
+    "example_en": "The landlord announced the tradesman's visit in good time.",
+    "example_my": "အိမ်ရှင်က ပြင်ဆင်သူလာမယ့်အကြောင်း အချိန်မီ ကြိုတင်အသိပေးခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Besuch ankündigen",
+        "note": "announce a visit"
+      },
+      {
+        "phrase": "sich ankündigen",
+        "note": "announce one's arrival"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Not to be confused with \"kündigen\" (terminate a contract).",
+    "common_mistake": "Mixing up ankündigen (announce) and kündigen (cancel/resign).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "angekündigt",
+    "praeteritum": "kündigte an",
+    "partizip2": "angekündigt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) ankündigen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8622
+  },
+  {
+    "id": "ev-3537",
+    "type": "verb",
+    "de": "einzahlen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "to pay in, to deposit",
+    "meaning_my": "ငွေသွင်းသည်",
+    "example_de": "Ich habe das Bargeld auf mein Konto eingezahlt.",
+    "example_en": "I paid the cash into my account.",
+    "example_my": "ငွေသားကို ကျွန်မ ဘဏ်စာရင်းထဲ သွင်းလိုက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Geld einzahlen",
+        "note": "deposit money"
+      },
+      {
+        "phrase": "in die Rentenkasse einzahlen",
+        "note": "pay into the pension fund"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Opposite: abheben (withdraw).",
+    "common_mistake": "Confusing einzahlen (deposit) with überweisen (transfer).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "eingezahlt",
+    "praeteritum": "zahlte ein",
+    "partizip2": "eingezahlt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) auf etwas (Akk) einzahlen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8685
+  },
+  {
+    "id": "ev-3538",
+    "type": "verb",
+    "de": "abonnieren",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "to subscribe to",
+    "meaning_my": "လစဉ်ပုံမှန် ရယူရန် စာရင်းသွင်းသည်",
+    "example_de": "Ich habe einen Newsletter für Pflegekräfte abonniert.",
+    "example_en": "I subscribed to a newsletter for nurses.",
+    "example_my": "သူနာပြုတွေအတွက် သတင်းလွှာတစ်ခုကို ကျွန်မ စာရင်းသွင်းထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Zeitung abonnieren",
+        "note": "subscribe to a newspaper"
+      },
+      {
+        "phrase": "das Abo",
+        "note": "subscription (colloquial)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Colloquial noun: das Abo. To cancel: \"das Abo kündigen\".",
+    "common_mistake": "Spelling: one b, double n: abonnieren.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "abonniert",
+    "praeteritum": "abonnierte",
+    "partizip2": "abonniert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) abonnieren",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8623
+  },
+  {
+    "id": "ev-3539",
+    "type": "verb",
+    "de": "duzen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Social Nuance & Small Talk",
+    "meaning_en": "to address someone with \"du\"",
+    "meaning_my": "\"du\" ဟု ရင်းရင်းနှီးနှီး ခေါ်သည်",
+    "example_de": "Auf unserer Station duzen sich fast alle Pflegekräfte.",
+    "example_en": "On our ward almost all nurses say \"du\" to each other.",
+    "example_my": "ကျွန်မတို့ဆောင်မှာ သူနာပြုအားလုံးနီးပါး အချင်းချင်း \"du\" လို့ ခေါ်ကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "sich duzen",
+        "note": "say du to each other"
+      },
+      {
+        "phrase": "Wollen wir uns duzen?",
+        "note": "shall we use du?"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Usually the older or senior person offers the \"du\".",
+    "common_mistake": "Using \"du\" with patients – stay with \"Sie\" unless they offer it.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "duzen",
+    "praeteritum": "duzte",
+    "partizip2": "geduzt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden (Akk) duzen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8686
+  },
+  {
+    "id": "ev-3540",
+    "type": "verb",
+    "de": "siezen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Social Nuance & Small Talk",
+    "meaning_en": "to address someone with \"Sie\"",
+    "meaning_my": "\"Sie\" ဟု ယဉ်ယဉ်ကျေးကျေး ခေါ်သည်",
+    "example_de": "Die Chefärztin siezen wir alle.",
+    "example_en": "We all address the head physician as \"Sie\".",
+    "example_my": "ဌာနမှူးဆရာဝန်မကို ကျွန်မတို့အားလုံး \"Sie\" လို့ ခေါ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "sich siezen",
+        "note": "say Sie to each other"
+      },
+      {
+        "phrase": "jemanden weiter siezen",
+        "note": "keep using Sie"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Default for patients, relatives and senior doctors.",
+    "common_mistake": "Switching to \"du\" without being offered.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "siezen",
+    "praeteritum": "siezte",
+    "partizip2": "gesiezt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden (Akk) siezen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8687
+  },
+  {
+    "id": "ev-3541",
+    "type": "verb",
+    "de": "feststehen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Problem-Solving Expressions",
+    "meaning_en": "to be certain, to be fixed (decided)",
+    "meaning_my": "သေချာပြီ၊ ဆုံးဖြတ်ပြီးဖြစ်သည်",
+    "example_de": "Der OP-Termin steht noch nicht fest.",
+    "example_en": "The date of the operation has not been fixed yet.",
+    "example_my": "ခွဲစိတ်မယ့်ရက်ကို မသတ်မှတ်ရသေးဘူး။",
+    "collocations": [
+      {
+        "phrase": "Es steht fest, dass …",
+        "note": "it is certain that …"
+      },
+      {
+        "phrase": "Der Termin steht fest.",
+        "note": "The date is fixed."
+      }
+    ],
+    "register": "neutral",
+    "notes": "South Germany/Austria use \"ist festgestanden\"; standard German uses \"hat festgestanden\".",
+    "common_mistake": "Saying \"Der Termin ist fest\" – correct but \"steht fest\" is the normal phrase.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "steht",
+    "praeteritum": "stand fest",
+    "partizip2": "festgestanden",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas steht fest",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8688
+  },
+  {
+    "id": "ev-3542",
+    "type": "verb",
+    "de": "zwingen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Problem-Solving & Decision Verbs",
+    "meaning_en": "to force, to compel",
+    "meaning_my": "အတင်းအကျပ်ခိုင်းသည်",
+    "example_de": "Wir können den Patienten nicht zwingen, die Tablette zu nehmen.",
+    "example_en": "We cannot force the patient to take the tablet.",
+    "example_my": "လူနာကို ဆေးလုံးသောက်ဖို့ အတင်းအကျပ် ခိုင်းလို့ မရဘူး။",
+    "collocations": [
+      {
+        "phrase": "jemanden zu etwas zwingen",
+        "note": "force someone to do sth"
+      },
+      {
+        "phrase": "gezwungen sein, … zu",
+        "note": "be forced to …"
+      },
+      {
+        "phrase": "sich zwingen",
+        "note": "force oneself"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Strong verb: zwingen – zwang – gezwungen.",
+    "common_mistake": "Saying \"gezwingt\" – the participle is \"gezwungen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zwingen",
+    "praeteritum": "zwang",
+    "partizip2": "gezwungen",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "jemanden (Akk) zu etwas (Dat) zwingen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8625
+  },
+  {
+    "id": "ev-3543",
+    "type": "adj",
+    "de": "zugänglich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Travel & Directions",
+    "meaning_en": "accessible; approachable (person)",
+    "meaning_my": "ဝင်ရောက်နိုင်သော၊ (လူ) ချဉ်းကပ်ရလွယ်သော",
+    "example_de": "Der Eingang ist barrierefrei zugänglich.",
+    "example_en": "The entrance is accessible without barriers.",
+    "example_my": "ဝင်ပေါက်က အတားအဆီးမရှိဘဲ ဝင်လို့ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "barrierefrei zugänglich",
+        "note": "accessible for wheelchairs"
+      },
+      {
+        "phrase": "öffentlich zugänglich",
+        "note": "open to the public"
+      }
+    ],
+    "register": "neutral",
+    "notes": "For people: \"Sie ist sehr zugänglich\" = easy to talk to.",
+    "common_mistake": "Using \"erreichbar\" (reachable by phone) for wheelchair access.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zugänglich",
+    "comparative": "zugänglicher",
+    "superlative": "am zugänglichsten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8626
+  },
+  {
+    "id": "ev-3544",
+    "type": "adj",
+    "de": "einverstanden",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "in agreement, okay with (only with \"sein\")",
+    "meaning_my": "သဘောတူသော",
+    "example_de": "Sind Sie damit einverstanden, dass wir Ihre Tochter informieren?",
+    "example_en": "Do you agree that we inform your daughter?",
+    "example_my": "ရှင့်သမီးကို အကြောင်းကြားတာ သဘောတူပါသလား။",
+    "collocations": [
+      {
+        "phrase": "mit etwas einverstanden sein",
+        "note": "agree with something"
+      },
+      {
+        "phrase": "Einverstanden!",
+        "note": "Agreed!"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Used only predicatively: \"Ich bin einverstanden\".",
+    "common_mistake": "Saying \"Ich einverstanden\" without \"bin\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "einverstanden",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8627
+  },
+  {
+    "id": "ev-3545",
+    "type": "adj",
+    "de": "neulich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Chit-Chat & Small Talk",
+    "meaning_en": "recently, the other day",
+    "meaning_my": "လွန်ခဲ့သည့်ရက်ပိုင်းက",
+    "example_de": "Neulich habe ich Frau Schulz beim Einkaufen getroffen.",
+    "example_en": "The other day I met Mrs Schulz while shopping.",
+    "example_my": "လွန်ခဲ့တဲ့ရက်ပိုင်းက ဈေးဝယ်ရင်း Frau Schulz ကို တွေ့ခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "neulich erst",
+        "note": "only the other day"
+      },
+      {
+        "phrase": "neulich im Dienst",
+        "note": "recently on duty"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Spoken, for a single event in the recent past. \"Kürzlich\" is similar but more neutral/written.",
+    "common_mistake": "Using \"neulich\" for the future – it only refers to the past.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Neulich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8628
+  },
+  {
+    "id": "ev-3546",
+    "type": "adj",
+    "de": "dauernd",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Emotions, Frustration & Relief",
+    "meaning_en": "constantly, all the time (often annoyed)",
+    "meaning_my": "အမြဲတမ်း၊ ခဏခဏ (စိတ်ညစ်သံ)",
+    "example_de": "Das Telefon klingelt heute dauernd.",
+    "example_en": "The phone is ringing constantly today.",
+    "example_my": "ဒီနေ့ ဖုန်းက ခဏခဏ မြည်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "dauernd unterbrochen werden",
+        "note": "be constantly interrupted"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Carries mild annoyance, like \"ständig\".",
+    "common_mistake": "Using it neutrally in reports – write \"wiederholt\" instead.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "dauernd",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8629
+  },
+  {
+    "id": "ev-3547",
+    "type": "adj",
+    "de": "körperlich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Personality & Feelings Adjectives",
+    "meaning_en": "physical, bodily",
+    "meaning_my": "ကိုယ်ခန္ဓာဆိုင်ရာ",
+    "example_de": "Die Arbeit im OP ist körperlich anstrengend.",
+    "example_en": "Work in the operating theatre is physically demanding.",
+    "example_my": "ခွဲစိတ်ခန်းထဲက အလုပ်က ကိုယ်ခန္ဓာပိုင်း ပင်ပန်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "körperlich fit",
+        "note": "physically fit"
+      },
+      {
+        "phrase": "die körperliche Untersuchung",
+        "note": "physical examination"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Opposite: seelisch / psychisch.",
+    "common_mistake": "Spelling: körperlich with ö.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "körperlich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8630
+  },
+  {
+    "id": "ev-3548",
+    "type": "adj",
+    "de": "rechtlich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "legal(ly)",
+    "meaning_my": "ဥပဒေအရ",
+    "example_de": "Rechtlich ist das nicht erlaubt.",
+    "example_en": "Legally that is not allowed.",
+    "example_my": "ဥပဒေအရ အဲဒါ ခွင့်မပြုပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "rechtlich verbindlich",
+        "note": "legally binding"
+      },
+      {
+        "phrase": "rechtliche Fragen",
+        "note": "legal questions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Close to \"gesetzlich\" (by law).",
+    "common_mistake": "Confusing \"rechtlich\" (legal) with \"richtig\" (correct).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Rechtlich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8631
+  },
+  {
+    "id": "ev-3549",
+    "type": "adj",
+    "de": "staatlich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Society & Integration",
+    "meaning_en": "state, governmental; state-run",
+    "meaning_my": "အစိုးရပိုင်၊ နိုင်ငံတော်ဆိုင်ရာ",
+    "example_de": "Sie ist staatlich anerkannte Pflegefachfrau.",
+    "example_en": "She is a state-registered nurse.",
+    "example_my": "သူမက နိုင်ငံတော်က အသိအမှတ်ပြုထားတဲ့ သူနာပြု ဖြစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "staatlich anerkannt",
+        "note": "state-recognised"
+      },
+      {
+        "phrase": "staatliche Förderung",
+        "note": "state funding"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"staatlich anerkannt\" appears on nursing and other professional certificates.",
+    "common_mistake": "Confusing \"staatlich\" (state) with \"städtisch\" (municipal).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "staatlich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8632
+  },
+  {
+    "id": "ev-3550",
+    "type": "adj",
+    "de": "verwandt",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Social Family Leisure",
+    "meaning_en": "related (by family)",
+    "meaning_my": "ဆွေမျိုးတော်စပ်သော",
+    "example_de": "Sind Sie mit der Patientin verwandt?",
+    "example_en": "Are you related to the patient?",
+    "example_my": "ရှင်က လူနာနဲ့ ဆွေမျိုးတော်ပါသလား။",
+    "collocations": [
+      {
+        "phrase": "mit jemandem verwandt sein",
+        "note": "be related to someone"
+      },
+      {
+        "phrase": "der/die Verwandte",
+        "note": "relative"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Important before giving information: only relatives with consent receive details.",
+    "common_mistake": "Saying \"Sind Sie Verwandte?\" – grammatical, but \"Sind Sie verwandt?\" is the natural question.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "verwandt",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8633
+  },
+  {
+    "id": "ev-3551",
+    "type": "adj",
+    "de": "vergeblich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Emotions, Frustration & Relief",
+    "meaning_en": "in vain, futile",
+    "meaning_my": "အလဟဿဖြစ်သော",
+    "example_de": "Ich habe vergeblich versucht, die Angehörigen zu erreichen.",
+    "example_en": "I tried in vain to reach the relatives.",
+    "example_my": "ဆွေမျိုးတွေကို ဆက်သွယ်ဖို့ ကြိုးစားခဲ့ပေမဲ့ အလဟဿပါပဲ။",
+    "collocations": [
+      {
+        "phrase": "vergeblich warten",
+        "note": "wait in vain"
+      },
+      {
+        "phrase": "alle Mühe war vergeblich",
+        "note": "all effort was in vain"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common in documentation: \"Angehörige vergeblich versucht zu erreichen\".",
+    "common_mistake": "Confusing with \"vergesslich\" (forgetful).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "vergeblich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8634
+  },
+  {
+    "id": "ev-3552",
+    "type": "adj",
+    "de": "fällig",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "due (payment, check, task)",
+    "meaning_my": "ပေးရမည့်/လုပ်ရမည့် အချိန်ရောက်သော",
+    "example_de": "Die Miete ist am dritten Werktag fällig.",
+    "example_en": "The rent is due on the third working day.",
+    "example_my": "အိမ်လခကို တတိယ အလုပ်ရက်မှာ ပေးရမယ်။",
+    "collocations": [
+      {
+        "phrase": "fällig sein",
+        "note": "be due"
+      },
+      {
+        "phrase": "der Verbandswechsel ist fällig",
+        "note": "the dressing change is due"
+      },
+      {
+        "phrase": "überfällig",
+        "note": "overdue"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also for tasks: \"Die Lagerung ist fällig.\"",
+    "common_mistake": "Confusing \"fällig\" (due) with \"fehlend\" (missing).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "fällig",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8635
+  },
+  {
+    "id": "ev-3553",
+    "type": "adj",
+    "de": "untersagt",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "prohibited (official, on signs)",
+    "meaning_my": "တားမြစ်ထားသော",
+    "example_de": "Das Fotografieren ist im Krankenhaus untersagt.",
+    "example_en": "Taking photos is prohibited in the hospital.",
+    "example_my": "ဆေးရုံထဲမှာ ဓာတ်ပုံရိုက်ခြင်းကို တားမြစ်ထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "streng untersagt",
+        "note": "strictly prohibited"
+      },
+      {
+        "phrase": "etwas untersagen",
+        "note": "to prohibit"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Sign language; in speech people say \"verboten\".",
+    "common_mistake": "Using it in casual speech – sounds like a sign.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "untersagt",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8636
+  },
+  {
+    "id": "ev-3554",
+    "type": "adj",
+    "de": "strafbar",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "punishable, a criminal offence",
+    "meaning_my": "ပြစ်ဒဏ်ခံရနိုင်သော",
+    "example_de": "Schwarzfahren ist in Deutschland strafbar.",
+    "example_en": "Riding without a ticket is punishable in Germany.",
+    "example_my": "ဂျာမနီမှာ လက်မှတ်မဝယ်ဘဲ စီးတာက ပြစ်ဒဏ်ခံရနိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "sich strafbar machen",
+        "note": "commit an offence"
+      },
+      {
+        "phrase": "strafbar sein",
+        "note": "be punishable"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Breaking medical confidentiality is strafbar (§ 203 StGB).",
+    "common_mistake": "Using \"illegal\" and \"strafbar\" as the same – not every illegal act is a criminal offence.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "strafbar",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8637
+  },
+  {
+    "id": "ev-3555",
+    "type": "adj",
+    "de": "schädlich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Health & Lifestyle",
+    "meaning_en": "harmful",
+    "meaning_my": "အန္တရာယ်ရှိသော၊ ထိခိုက်စေသော",
+    "example_de": "Zu viel Zucker ist schädlich für die Zähne.",
+    "example_en": "Too much sugar is harmful to the teeth.",
+    "example_my": "သကြား အလွန်အကျွံက သွားအတွက် ထိခိုက်စေတယ်။",
+    "collocations": [
+      {
+        "phrase": "gesundheitsschädlich",
+        "note": "harmful to health"
+      },
+      {
+        "phrase": "schädlich für + Akk",
+        "note": "harmful to"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Noun: der Schaden.",
+    "common_mistake": "Using \"schlecht für\" in writing – \"schädlich für\" is more precise.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "schädlich",
+    "comparative": "schädlicher",
+    "superlative": "am schädlichsten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8638
+  },
+  {
+    "id": "ev-3556",
+    "type": "adj",
+    "de": "zahlreich",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Cause & Analysis",
+    "meaning_en": "numerous",
+    "meaning_my": "အမြောက်အမြား",
+    "example_de": "Vielen Dank für die zahlreichen Glückwünsche!",
+    "example_en": "Thank you for the many congratulations!",
+    "example_my": "ဆုတောင်းစကား အမြောက်အမြားအတွက် ကျေးဇူးအများကြီးတင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zahlreiche Fragen",
+        "note": "numerous questions"
+      },
+      {
+        "phrase": "zahlreich erscheinen",
+        "note": "turn up in large numbers"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Written/formal; in speech \"viele\".",
+    "common_mistake": "Placing it after the noun – it goes before: \"zahlreiche Fragen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zahlreichen",
+    "comparative": "zahlreicher",
+    "superlative": "am zahlreichsten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8639
+  },
+  {
+    "id": "ev-3557",
+    "type": "adj",
+    "de": "haltbar",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Supermarket, Cafe & Errands",
+    "meaning_en": "durable; keeps (food), with shelf life",
+    "meaning_my": "ကြာကြာခံသော",
+    "example_de": "Die Milch ist noch bis Freitag haltbar.",
+    "example_en": "The milk keeps until Friday.",
+    "example_my": "နွားနို့က သောကြာနေ့အထိ ခံပါသေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "mindestens haltbar bis",
+        "note": "best before"
+      },
+      {
+        "phrase": "lange haltbar",
+        "note": "long-life"
+      }
+    ],
+    "register": "neutral",
+    "notes": "On packs: \"mindestens haltbar bis\" (MHD).",
+    "common_mistake": "Confusing MHD (best before) with \"zu verbrauchen bis\" (use by).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "haltbar",
+    "comparative": "haltbarer",
+    "superlative": "am haltbarsten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8640
+  },
+  {
+    "id": "ev-3558",
+    "type": "adj",
+    "de": "sparsam",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Banking & Subscriptions",
+    "meaning_en": "economical, thrifty",
+    "meaning_my": "ချွေတာသော",
+    "example_de": "Mit Desinfektionsmittel sollte man nicht sparsam sein.",
+    "example_en": "You should not be sparing with disinfectant.",
+    "example_my": "ပိုးသတ်ဆေးကို ချွေတာပြီး မသုံးသင့်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "sparsam mit etwas umgehen",
+        "note": "use something sparingly"
+      },
+      {
+        "phrase": "sparsam leben",
+        "note": "live frugally"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Positive word; \"geizig\" = stingy (negative).",
+    "common_mistake": "Calling someone \"geizig\" when you mean \"sparsam\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "sparsam",
+    "comparative": "sparsamer",
+    "superlative": "am sparsamsten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8641
+  },
+  {
+    "id": "ev-3559",
+    "type": "adj",
+    "de": "verabredet",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Invitations & Polite Refusals",
+    "meaning_en": "having arranged to meet (sein + verabredet)",
+    "meaning_my": "ချိန်းထားပြီးဖြစ်သော",
+    "example_de": "Heute Abend bin ich leider schon verabredet.",
+    "example_en": "Unfortunately I already have plans this evening.",
+    "example_my": "ဒီည ကျွန်မ တခြားသူနဲ့ ချိန်းထားပြီးသား ဖြစ်နေလို့ပါ။",
+    "collocations": [
+      {
+        "phrase": "mit jemandem verabredet sein",
+        "note": "have arranged to meet someone"
+      },
+      {
+        "phrase": "sich verabreden",
+        "note": "to arrange to meet"
+      }
+    ],
+    "register": "neutral",
+    "notes": "A polite way to decline an invitation.",
+    "common_mistake": "Saying \"Ich habe verabredet\" – it is \"Ich bin verabredet\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "verabredet",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8642
+  },
+  {
+    "id": "ev-3560",
+    "type": "adj",
+    "de": "umsonst",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Supermarket, Cafe & Errands",
+    "meaning_en": "free (of charge); in vain",
+    "meaning_my": "အခမဲ့၊ အလကား (အကျိုးမရှိ)",
+    "example_de": "Der Kaffee im Pausenraum ist umsonst.",
+    "example_en": "The coffee in the break room is free.",
+    "example_my": "နားနေခန်းထဲက ကော်ဖီက အခမဲ့ပါ။",
+    "collocations": [
+      {
+        "phrase": "umsonst sein",
+        "note": "be free"
+      },
+      {
+        "phrase": "alles war umsonst",
+        "note": "it was all in vain"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Two meanings: free of charge AND in vain – context decides.",
+    "common_mistake": "Missing the second meaning: \"Ich bin umsonst gekommen\" = I came for nothing.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "umsonst",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8549
+  },
+  {
+    "id": "ev-3561",
+    "type": "adj",
+    "de": "meinetwegen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Conversational Reactions",
+    "meaning_en": "as far as I'm concerned (fine by me); because of me",
+    "meaning_my": "ကျွန်မအတွက်တော့ ရပါတယ်၊ ကျွန်မကြောင့်",
+    "example_de": "Meinetwegen können wir die Pause auch später machen.",
+    "example_en": "As far as I'm concerned, we can take the break later.",
+    "example_my": "ကျွန်မအတွက်တော့ နားချိန်ကို နောက်မှ ယူလည်း ရပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "meinetwegen gern",
+        "note": "fine by me"
+      },
+      {
+        "phrase": "Machen Sie sich meinetwegen keine Umstände.",
+        "note": "Don't go to any trouble on my account."
+      }
+    ],
+    "register": "neutral",
+    "notes": "Tone matters: can sound slightly reluctant.",
+    "common_mistake": "Using it as an enthusiastic \"yes\" – it can sound grudging.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Meinetwegen",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8643
+  },
+  {
+    "id": "ev-3562",
+    "type": "adj",
+    "de": "jeweils",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Spoken Fillers & Transitions",
+    "meaning_en": "each, in each case",
+    "meaning_my": "တစ်ခုစီ၊ အသီးသီး",
+    "example_de": "Die Tabletten nehmen Sie morgens und abends jeweils eine.",
+    "example_en": "Take one tablet each in the morning and evening.",
+    "example_my": "ဆေးလုံးကို မနက်နဲ့ ညနေ တစ်ကြိမ်ကို တစ်လုံးစီ သောက်ပါ။",
+    "collocations": [
+      {
+        "phrase": "jeweils zwei",
+        "note": "two each"
+      },
+      {
+        "phrase": "jeweils am Montag",
+        "note": "every Monday"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common in instructions and schedules.",
+    "common_mistake": "Leaving it out in instructions, which then become ambiguous.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "jeweils",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8550
+  },
+  {
+    "id": "ev-3563",
+    "type": "adj",
+    "de": "längst",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Spoken Fillers & Transitions",
+    "meaning_en": "long since, a long time ago",
+    "meaning_my": "ကြာလှပြီ",
+    "example_de": "Der Befund ist längst da, er wurde nur nicht ausgedruckt.",
+    "example_en": "The result has been here for ages, it just wasn't printed.",
+    "example_my": "စစ်ဆေးချက်ရလဒ်က ရောက်နေတာ ကြာလှပြီ၊ print မထုတ်ရသေးတာပါ။",
+    "collocations": [
+      {
+        "phrase": "längst nicht",
+        "note": "not nearly, far from"
+      },
+      {
+        "phrase": "das weiß ich längst",
+        "note": "I've known that for ages"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"längst nicht so gut\" = not nearly as good.",
+    "common_mistake": "Confusing \"längst\" (long ago) with \"am längsten\" (the longest).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "längst",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8551
+  },
+  {
+    "id": "ev-3564",
+    "type": "adj",
+    "de": "höchstens",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Spoken Fillers & Transitions",
+    "meaning_en": "at most",
+    "meaning_my": "အများဆုံး",
+    "example_de": "Das dauert höchstens zehn Minuten.",
+    "example_en": "That takes ten minutes at most.",
+    "example_my": "အများဆုံး ဆယ်မိနစ်ပဲ ကြာမှာပါ။",
+    "collocations": [
+      {
+        "phrase": "höchstens zwei Besucher",
+        "note": "two visitors at most"
+      },
+      {
+        "phrase": "mindestens",
+        "note": "at least"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Counterpart: mindestens (at least).",
+    "common_mistake": "Confusing \"höchstens\" (at most) and \"mindestens\" (at least).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "höchstens",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8553
+  },
+  {
+    "id": "ev-3565",
+    "type": "adj",
+    "de": "geeignet",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Opinions & Thinking",
+    "meaning_en": "suitable, appropriate",
+    "meaning_my": "သင့်လျော်သော",
+    "example_de": "Ist dieses Zimmer für einen Rollstuhl geeignet?",
+    "example_en": "Is this room suitable for a wheelchair?",
+    "example_my": "ဒီအခန်းက ဘီးတပ်ကုလားထိုင်အတွက် သင့်တော်ပါသလား။",
+    "collocations": [
+      {
+        "phrase": "für etwas geeignet sein",
+        "note": "be suitable for"
+      },
+      {
+        "phrase": "nicht geeignet",
+        "note": "unsuitable"
+      }
+    ],
+    "register": "neutral",
+    "notes": "From the verb \"sich eignen\".",
+    "common_mistake": "Saying \"geeignet zu\" – use \"für\" with nouns.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "geeignet",
+    "comparative": "geeigneter",
+    "superlative": "am geeignetsten",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8555
+  },
+  {
+    "id": "ev-3566",
+    "type": "phrase",
+    "de": "Bescheid sagen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Phone Calls & Appointments",
+    "meaning_en": "to let someone know",
+    "meaning_my": "အသိပေးသည်",
+    "example_de": "Sag mir bitte Bescheid, wenn der Befund da ist.",
+    "example_en": "Please let me know when the result is in.",
+    "example_my": "စစ်ဆေးချက်ရလဒ် ရောက်ရင် ကျွန်မကို အသိပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "jemandem Bescheid sagen / geben",
+        "note": "let someone know"
+      },
+      {
+        "phrase": "Bescheid wissen",
+        "note": "know about it, be informed"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common at work. \"Bescheid\" here is not the official letter (der Bescheid = decision letter).",
+    "common_mistake": "Saying \"jemanden Bescheid sagen\" – the person is dative: \"jemandem\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Bescheid",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8556
+  },
+  {
+    "id": "ev-3567",
+    "type": "phrase",
+    "de": "sich etwas gefallen lassen",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Emotions, Frustration & Relief",
+    "meaning_en": "to put up with something (usually negative)",
+    "meaning_my": "ခံနေရသည်၊ သည်းခံနေသည် (မကောင်းတာကို)",
+    "example_de": "Diesen Ton muss ich mir nicht gefallen lassen.",
+    "example_en": "I don't have to put up with that tone.",
+    "example_my": "အဲဒီလို လေသံမျိုးကို ကျွန်မ သည်းခံနေစရာ မလိုပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "sich nichts gefallen lassen",
+        "note": "not take anything lying down"
+      },
+      {
+        "phrase": "Das lasse ich mir nicht gefallen!",
+        "note": "I won't stand for that!"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Useful for setting boundaries politely but firmly.",
+    "common_mistake": "Forgetting the dative \"mir\": \"Ich lasse mir das nicht gefallen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "gefallen lassen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8644
+  },
+  {
+    "id": "ev-3568",
+    "type": "noun",
+    "de": "Gratwanderung",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "balancing act, fine line",
+    "meaning_my": "ချိန်ညှိရခက်သော အခြေအနေ (ကြိုးတန်းလျှောက်သလို)",
+    "example_de": "Ehrlich zu sein, ohne die Angehörigen zu verletzen, ist eine Gratwanderung.",
+    "example_en": "Being honest without hurting the relatives is a balancing act.",
+    "example_my": "ဆွေမျိုးတွေကို စိတ်မထိခိုက်စေဘဲ ရိုးရိုးသားသား ပြောဖို့ဆိုတာ ကြိုးတန်းပေါ် လျှောက်ရသလိုပဲ။",
+    "collocations": [
+      {
+        "phrase": "eine Gratwanderung zwischen A und B",
+        "note": "a fine line between A and B"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Image: walking along a mountain ridge (Grat) with a drop on both sides.",
+    "common_mistake": "Using \"Balanceakt\" only – both exist, Gratwanderung is more idiomatic.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Gratwanderung",
+    "article": "die",
+    "plural": "Gratwanderungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8696
+  },
+  {
+    "id": "ev-3569",
+    "type": "noun",
+    "de": "Zwickmühle",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Problem-Solving Expressions",
+    "meaning_en": "dilemma, catch-22",
+    "meaning_my": "အကျပ်ရိုက်နေသော အခြေအနေ",
+    "example_de": "Ich stecke in einer Zwickmühle: Dienst oder Geburtstag meiner Schwester?",
+    "example_en": "I'm in a dilemma: work or my sister's birthday?",
+    "example_my": "ကျွန်မ အကျပ်ရိုက်နေတယ် – ဂျူတီဆင်းမလား၊ ညီမရဲ့ မွေးနေ့ပွဲ သွားမလား။",
+    "collocations": [
+      {
+        "phrase": "in der Zwickmühle stecken / sitzen",
+        "note": "be in a dilemma"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Colloquial, from the board game Nine Men's Morris.",
+    "common_mistake": "Using \"Dilemma\" in casual talk is fine too, but Zwickmühle sounds more natural.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Zwickmühle",
+    "article": "die",
+    "plural": "Zwickmühlen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8697
+  },
+  {
+    "id": "ev-3570",
+    "type": "noun",
+    "de": "Spagat",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Problem-Solving Expressions",
+    "meaning_en": "(fig.) balancing act between two demands; (lit.) the splits",
+    "meaning_my": "နှစ်ဖက်ညှိရခက်ခြင်း",
+    "example_de": "Der Spagat zwischen Schichtdienst und Familie ist nicht leicht.",
+    "example_en": "Balancing shift work and family is not easy.",
+    "example_my": "ဆိုင်းအလုပ်နဲ့ မိသားစုကြား ချိန်ညှိရတာ မလွယ်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "den Spagat schaffen",
+        "note": "manage the balancing act"
+      },
+      {
+        "phrase": "ein Spagat zwischen … und …",
+        "note": "a balancing act between … and …"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common in articles about work-life balance.",
+    "common_mistake": "Saying \"die Spagat\" – it is masculine.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Spagat",
+    "article": "der",
+    "plural": "Spagate",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8698
+  },
+  {
+    "id": "ev-3571",
+    "type": "noun",
+    "de": "Gepflogenheit",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Society & Integration",
+    "meaning_en": "custom, practice, convention",
+    "meaning_my": "ဓလေ့ထုံးစံ",
+    "example_de": "Am Anfang kannte ich die Gepflogenheiten im Team noch nicht.",
+    "example_en": "At first I didn't know the team's customs yet.",
+    "example_my": "အစပိုင်းမှာ အဖွဲ့ရဲ့ ဓလေ့ထုံးစံတွေကို ကျွန်မ မသိသေးဘူး။",
+    "collocations": [
+      {
+        "phrase": "die örtlichen Gepflogenheiten",
+        "note": "local customs"
+      },
+      {
+        "phrase": "nach den Gepflogenheiten",
+        "note": "according to custom"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Usually plural. Slightly formal.",
+    "common_mistake": "Using \"Gewohnheit\" (personal habit) for social customs.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Gepflogenheiten",
+    "article": "die",
+    "plural": "Gepflogenheiten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8699
+  },
+  {
+    "id": "ev-3572",
+    "type": "noun",
+    "de": "Floskel",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Social Nuance & Small Talk",
+    "meaning_en": "empty phrase, stock phrase",
+    "meaning_my": "ပါးစပ်ဖျားစကား၊ အလေ့ကျစကား",
+    "example_de": "„Wie geht’s?“ ist oft nur eine Floskel und keine echte Frage.",
+    "example_en": "\"How are you?\" is often just a stock phrase, not a real question.",
+    "example_my": "„Wie geht’s?“ ဆိုတာ အမှန်တကယ်မေးတာမဟုတ်ဘဲ အလေ့ကျစကားသာ ဖြစ်လေ့ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine leere Floskel",
+        "note": "an empty phrase"
+      },
+      {
+        "phrase": "Höflichkeitsfloskeln",
+        "note": "polite formulas"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Useful to understand German small talk and formal letters.",
+    "common_mistake": "Thinking \"Floskel\" is neutral – it usually criticises empty words.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Floskel",
+    "article": "die",
+    "plural": "Floskeln",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8700
+  },
+  {
+    "id": "ev-3573",
+    "type": "noun",
+    "de": "Unterstellung",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "insinuation, unfounded accusation",
+    "meaning_my": "အကြောင်းမဲ့ စွပ်စွဲချက်",
+    "example_de": "Das ist eine Unterstellung, ich habe die Akte nicht verloren.",
+    "example_en": "That is an unfounded accusation, I did not lose the file.",
+    "example_my": "အဲဒါ အကြောင်းမဲ့ စွပ်စွဲတာပါ၊ ကျွန်မ ဖိုင်ကို မပျောက်စေခဲ့ပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "Das ist eine Unterstellung!",
+        "note": "That's an insinuation!"
+      },
+      {
+        "phrase": "jemandem etwas unterstellen",
+        "note": "insinuate sth about someone"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Strong but polite way to reject an accusation.",
+    "common_mistake": "Confusing with \"Unterstützung\" (support).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Unterstellung",
+    "article": "die",
+    "plural": "Unterstellungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8660
+  },
+  {
+    "id": "ev-3574",
+    "type": "noun",
+    "de": "Tragweite",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Cause & Analysis",
+    "meaning_en": "scope, far-reaching consequences",
+    "meaning_my": "အကျိုးဆက်၏ ကျယ်ပြန့်မှု",
+    "example_de": "Die Tragweite dieser Entscheidung war mir zuerst nicht klar.",
+    "example_en": "The implications of this decision weren't clear to me at first.",
+    "example_my": "ဒီဆုံးဖြတ်ချက်ရဲ့ အကျိုးဆက်ဘယ်လောက်ကြီးမားလဲဆိုတာ အစက ကျွန်မ မသိခဲ့ဘူး။",
+    "collocations": [
+      {
+        "phrase": "die Tragweite erkennen",
+        "note": "recognise the implications"
+      },
+      {
+        "phrase": "von großer Tragweite",
+        "note": "of great consequence"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Typical in news and in consent talks (\"die Tragweite des Eingriffs\").",
+    "common_mistake": "Using \"Reichweite\" (range) instead.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Tragweite",
+    "article": "die",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8703
+  },
+  {
+    "id": "ev-3575",
+    "type": "noun",
+    "de": "Zumutung",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Emotions, Frustration & Relief",
+    "meaning_en": "unreasonable demand; imposition",
+    "meaning_my": "မတရားတောင်းဆိုမှု၊ မလျော်ကန်စွာ ဝန်ပိုခိုင်းမှု",
+    "example_de": "Drei Nachtdienste hintereinander ohne Pause sind eine Zumutung.",
+    "example_en": "Three night shifts in a row without a break are unreasonable.",
+    "example_my": "အနားမပေးဘဲ ညဆိုင်း သုံးခါဆက်တိုက်ဆိုတာ မတရားဝန်ပိုခိုင်းတာပဲ။",
+    "collocations": [
+      {
+        "phrase": "Das ist eine Zumutung!",
+        "note": "That's unreasonable!"
+      },
+      {
+        "phrase": "jemandem etwas zumuten",
+        "note": "expect sth (too much) of someone"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adjective: zumutbar / unzumutbar.",
+    "common_mistake": "Saying \"Zumutung\" for a small inconvenience – it is strong.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Zumutung",
+    "article": "die",
+    "plural": "Zumutungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8704
+  },
+  {
+    "id": "ev-3576",
+    "type": "noun",
+    "de": "Hemmschwelle",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Personality & Feelings Adjectives",
+    "meaning_en": "inhibition threshold",
+    "meaning_my": "စိတ်တားဆီးချက်၊ ချိုးဖောက်ရန် ခက်ခဲမှုအဆင့်",
+    "example_de": "Für viele Patienten ist die Hemmschwelle hoch, nach Schmerzmitteln zu fragen.",
+    "example_en": "For many patients the threshold for asking for painkillers is high.",
+    "example_my": "လူနာအများစုအတွက် အကိုက်အခဲပျောက်ဆေး တောင်းဖို့ အားနာတတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Hemmschwelle senken",
+        "note": "lower the threshold"
+      },
+      {
+        "phrase": "eine hohe Hemmschwelle",
+        "note": "a strong inhibition"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Useful in nursing: encourage patients to ring and ask.",
+    "common_mistake": "Translating literally as \"brake threshold\" – it is about inhibition.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Hemmschwelle",
+    "article": "die",
+    "plural": "Hemmschwellen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8706
+  },
+  {
+    "id": "ev-3577",
+    "type": "noun",
+    "de": "Vorwand",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "pretext, excuse",
+    "meaning_my": "အကြောင်းပြချက်လုပ် ဆင်ခြေ",
+    "example_de": "Unter einem Vorwand hat er die Station verlassen.",
+    "example_en": "He left the ward on a pretext.",
+    "example_my": "ဆင်ခြေတစ်ခုပေးပြီး သူ ဆောင်ကနေ ထွက်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "unter einem Vorwand",
+        "note": "on a pretext"
+      },
+      {
+        "phrase": "als Vorwand dienen",
+        "note": "serve as a pretext"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Stronger than \"Ausrede\": implies deliberate deception.",
+    "common_mistake": "Using \"Vorwand\" for an innocent reason.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Vorwand",
+    "article": "der",
+    "plural": "Vorwände",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8663
+  },
+  {
+    "id": "ev-3578",
+    "type": "noun",
+    "de": "Andeutung",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Social Nuance & Small Talk",
+    "meaning_en": "hint, allusion",
+    "meaning_my": "သွယ်ဝိုက်ပြောခြင်း၊ အရိပ်အမြွက်",
+    "example_de": "Sie hat eine Andeutung gemacht, dass sie kündigen will.",
+    "example_en": "She hinted that she wants to resign.",
+    "example_my": "သူမ အလုပ်ထွက်ချင်ကြောင်း အရိပ်အမြွက် ပြောခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Andeutung machen",
+        "note": "drop a hint"
+      },
+      {
+        "phrase": "in Andeutungen sprechen",
+        "note": "speak in hints"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Verb: andeuten.",
+    "common_mistake": "Using \"Hinweis\" (pointer, tip) when you mean an indirect hint.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Andeutung",
+    "article": "die",
+    "plural": "Andeutungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8709
+  },
+  {
+    "id": "ev-3579",
+    "type": "noun",
+    "de": "Gewissheit",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Thinking",
+    "meaning_en": "certainty",
+    "meaning_my": "သေချာမှု",
+    "example_de": "Erst nach dem Befund haben wir Gewissheit.",
+    "example_en": "Only after the result will we have certainty.",
+    "example_my": "စစ်ဆေးချက်ရလဒ်ရမှပဲ ကျွန်မတို့ သေချာသိရမယ်။",
+    "collocations": [
+      {
+        "phrase": "Gewissheit haben",
+        "note": "be certain"
+      },
+      {
+        "phrase": "sich Gewissheit verschaffen",
+        "note": "make sure"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Related: gewiss (certain).",
+    "common_mistake": "Confusing with \"Gewissen\" (conscience).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Gewissheit",
+    "article": "die",
+    "plural": "Gewissheiten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8665
+  },
+  {
+    "id": "ev-3580",
+    "type": "verb",
+    "de": "relativieren",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "to put into perspective, to qualify (a statement)",
+    "meaning_my": "နှိုင်းယှဉ်သုံးသပ်ပြီး အလေးအနက် လျှော့ပြောသည်",
+    "example_de": "Er hat seine harte Kritik später relativiert.",
+    "example_en": "He later qualified his harsh criticism.",
+    "example_my": "သူ့ရဲ့ ပြင်းထန်တဲ့ ဝေဖန်ချက်ကို နောက်ပိုင်းမှာ သူ လျှော့ပြောခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Aussage relativieren",
+        "note": "qualify a statement"
+      },
+      {
+        "phrase": "das relativiert sich",
+        "note": "that puts it into perspective"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Neutral-to-positive: makes something less absolute.",
+    "common_mistake": "Using \"relativieren\" to mean \"relate to\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "relativiert",
+    "praeteritum": "relativierte",
+    "partizip2": "relativiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) relativieren",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8719
+  },
+  {
+    "id": "ev-3581",
+    "type": "verb",
+    "de": "beschönigen",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "to gloss over, to sugar-coat",
+    "meaning_my": "အလှဆင်ပြောသည်၊ မှန်သည်ထက် ကောင်းအောင် ပြောသည်",
+    "example_de": "Ich will nichts beschönigen: Die Lage auf Station ist schwierig.",
+    "example_en": "I don't want to sugar-coat anything: the situation on the ward is difficult.",
+    "example_my": "ကျွန်မ ဘာမှ အလှဆင်ပြီး မပြောချင်ဘူး – ဆောင်ထဲ အခြေအနေ ခက်ခဲနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "nichts beschönigen",
+        "note": "not sugar-coat anything"
+      },
+      {
+        "phrase": "die Situation beschönigen",
+        "note": "gloss over the situation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common opener for honest feedback: \"Ich will nichts beschönigen, aber …\".",
+    "common_mistake": "Confusing with \"verschönern\" (to decorate, make prettier).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "beschönigen",
+    "praeteritum": "beschönigte",
+    "partizip2": "beschönigt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) beschönigen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8720
+  },
+  {
+    "id": "ev-3582",
+    "type": "verb",
+    "de": "sich zurückhalten",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Social Nuance & Small Talk",
+    "meaning_en": "to hold back, to be restrained",
+    "meaning_my": "ထိန်းထားသည်၊ ချင့်ချိန်နေသည်",
+    "example_de": "In der ersten Woche habe ich mich in Besprechungen eher zurückgehalten.",
+    "example_en": "In the first week I rather held back in meetings.",
+    "example_my": "ပထမအပတ်မှာ အစည်းအဝေးတွေမှာ ကျွန်မ စကားသိပ်မပြောဘဲ ထိန်းထားခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "sich mit Kritik zurückhalten",
+        "note": "refrain from criticism"
+      },
+      {
+        "phrase": "zurückhaltend",
+        "note": "reserved"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adjective \"zurückhaltend\" describes a reserved personality.",
+    "common_mistake": "Placing \"sich\" wrongly in the Perfekt: \"Ich habe mich zurückgehalten\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zurückgehalten",
+    "praeteritum": "hielt sich zurück",
+    "partizip2": "sich zurückgehalten",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": true,
+    "valency": "sich (mit etwas) zurückhalten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8667
+  },
+  {
+    "id": "ev-3583",
+    "type": "verb",
+    "de": "bagatellisieren",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "to trivialise, to belittle",
+    "meaning_my": "အသေးအဖွဲလို လျှော့တွက်သည်",
+    "example_de": "Mobbing darf man nicht bagatellisieren.",
+    "example_en": "Bullying must not be trivialised.",
+    "example_my": "အနိုင်ကျင့်မှုကို အသေးအဖွဲလို သဘောမထားရဘူး။",
+    "collocations": [
+      {
+        "phrase": "ein Problem bagatellisieren",
+        "note": "trivialise a problem"
+      },
+      {
+        "phrase": "die Bagatelle",
+        "note": "trifle"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal synonym of \"verharmlosen\".",
+    "common_mistake": "Spelling: bagatellisieren with double l.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "bagatellisieren",
+    "praeteritum": "bagatellisierte",
+    "partizip2": "bagatellisiert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) bagatellisieren",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8725
+  },
+  {
+    "id": "ev-3584",
+    "type": "adj",
+    "de": "zwiespältig",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Emotions, Frustration & Relief",
+    "meaning_en": "mixed, ambivalent",
+    "meaning_my": "စိတ်နှစ်ခွဖြစ်သော",
+    "example_de": "Ich habe zwiespältige Gefühle, was den Umzug angeht.",
+    "example_en": "I have mixed feelings about the move.",
+    "example_my": "အိမ်ပြောင်းမယ့်ကိစ္စမှာ ကျွန်မ စိတ်နှစ်ခွ ဖြစ်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "zwiespältige Gefühle",
+        "note": "mixed feelings"
+      },
+      {
+        "phrase": "ein zwiespältiger Eindruck",
+        "note": "a mixed impression"
+      }
+    ],
+    "register": "neutral",
+    "notes": "More precise than \"gemischt\" in writing.",
+    "common_mistake": "Confusing with \"zweifelhaft\" (dubious).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zwiespältige",
+    "comparative": "zwiespältiger",
+    "superlative": "am zwiespältigsten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8726
+  },
+  {
+    "id": "ev-3585",
+    "type": "adj",
+    "de": "taktvoll",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Empathy & Emotional Phrases",
+    "meaning_en": "tactful",
+    "meaning_my": "ယဉ်ကျေးလိမ္မာစွာ ဆက်ဆံတတ်သော",
+    "example_de": "Sie hat die schlechte Nachricht sehr taktvoll überbracht.",
+    "example_en": "She delivered the bad news very tactfully.",
+    "example_my": "သူမက သတင်းဆိုးကို အလွန်ယဉ်ကျေးလိမ္မာစွာ ပြောပြခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "taktvoll vorgehen",
+        "note": "proceed tactfully"
+      },
+      {
+        "phrase": "taktlos",
+        "note": "tactless"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Opposite: taktlos.",
+    "common_mistake": "Confusing with \"taktisch\" (tactical).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "taktvoll",
+    "comparative": "taktvoller",
+    "superlative": "am taktvollsten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8728
+  },
+  {
+    "id": "ev-3586",
+    "type": "adj",
+    "de": "voreilig",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "hasty, premature",
+    "meaning_my": "အလျင်စလို",
+    "example_de": "Wir sollten keine voreiligen Schlüsse ziehen.",
+    "example_en": "We shouldn't jump to conclusions.",
+    "example_my": "အလျင်စလို ကောက်ချက်မချသင့်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "voreilige Schlüsse ziehen",
+        "note": "jump to conclusions"
+      },
+      {
+        "phrase": "voreilig handeln",
+        "note": "act rashly"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common phrase in discussions.",
+    "common_mistake": "Saying \"schnelle Schlüsse\" – the idiom uses \"voreilige\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "voreiligen",
+    "comparative": "voreiliger",
+    "superlative": "am voreiligsten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8729
+  },
+  {
+    "id": "ev-3587",
+    "type": "adj",
+    "de": "weitgehend",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Spoken Fillers & Transitions",
+    "meaning_en": "largely, extensively",
+    "meaning_my": "အတော်များများ၊ ကျယ်ကျယ်ပြန့်ပြန့်",
+    "example_de": "Die Patientin ist weitgehend selbstständig.",
+    "example_en": "The patient is largely independent.",
+    "example_my": "လူနာက အတော်များများ ကိုယ်တိုင် လုပ်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "weitgehend selbstständig",
+        "note": "largely independent"
+      },
+      {
+        "phrase": "weitgehend abgeschlossen",
+        "note": "largely completed"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common in nursing reports about mobility and self-care.",
+    "common_mistake": "Writing \"weitgehendst\" – standard is \"weitgehend\" or \"weitestgehend\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "weitgehend",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8559
+  },
+  {
+    "id": "ev-3588",
+    "type": "adj",
+    "de": "durchaus",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "quite, definitely, absolutely (concessive)",
+    "meaning_my": "လုံးဝ၊ အမှန်တကယ်ပင်",
+    "example_de": "Ihre Sorge ist durchaus berechtigt.",
+    "example_en": "Your concern is quite justified.",
+    "example_my": "ရှင့်ရဲ့ စိုးရိမ်မှုက အမှန်တကယ် သင့်တော်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "durchaus möglich",
+        "note": "quite possible"
+      },
+      {
+        "phrase": "durchaus nicht",
+        "note": "not at all"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Softens disagreement: \"Das ist durchaus richtig, aber …\".",
+    "common_mistake": "Using it as \"through\" – it is an intensifier.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "durchaus",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8560
+  },
+  {
+    "id": "ev-3589",
+    "type": "adj",
+    "de": "schlichtweg",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Spoken Fillers & Transitions",
+    "meaning_en": "simply, plainly",
+    "meaning_my": "ရိုးရိုးရှင်းရှင်းပင်",
+    "example_de": "Das ist schlichtweg nicht machbar mit drei Pflegekräften.",
+    "example_en": "That is simply not feasible with three nurses.",
+    "example_my": "သူနာပြု သုံးယောက်နဲ့ဆိုရင် အဲဒါ ရိုးရိုးရှင်းရှင်း မဖြစ်နိုင်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "schlichtweg falsch",
+        "note": "simply wrong"
+      },
+      {
+        "phrase": "schlichtweg unmöglich",
+        "note": "simply impossible"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Emphatic, slightly formal. Also \"schlicht und einfach\".",
+    "common_mistake": "Overusing it – it sounds strong.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "schlichtweg",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8674
+  },
+  {
+    "id": "ev-3590",
+    "type": "noun",
+    "de": "Regierungspräsidium",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "regional government authority (in Hessen: Darmstadt, Gießen, Kassel)",
+    "meaning_my": "တိုင်းအစိုးရရုံး (Hessen တွင် Darmstadt၊ Gießen၊ Kassel)",
+    "example_de": "Für Wetzlar ist das Regierungspräsidium Gießen zuständig.",
+    "example_en": "The regional authority in Gießen is responsible for Wetzlar.",
+    "example_my": "Wetzlar အတွက် Gießen တိုင်းအစိုးရရုံးက တာဝန်ယူတယ်။",
+    "collocations": [
+      {
+        "phrase": "das RP Gießen",
+        "note": "common abbreviation"
+      },
+      {
+        "phrase": "beim Regierungspräsidium beantragen",
+        "note": "apply at the regional authority"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Usually abbreviated \"RP\". Hessen has three: Darmstadt, Gießen, Kassel.",
+    "common_mistake": "Thinking it is the state government itself – it is a middle-level authority.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Regierungspräsidium",
+    "tier": "specialist",
+    "article": "das",
+    "plural": "Regierungspräsidien",
+    "tier_basis": "ai_estimate",
+    "study_order": 8730
+  },
+  {
+    "id": "ev-3591",
+    "type": "noun",
+    "de": "Landkreis",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "district (administrative county)",
+    "meaning_my": "ခရိုင်",
+    "example_de": "Wetzlar liegt im Lahn-Dill-Kreis, einem Landkreis in Mittelhessen.",
+    "example_en": "Wetzlar is in the Lahn-Dill district, a district in central Hesse.",
+    "example_my": "Wetzlar က မဟေဆန်ဒေသ (Mittelhessen) ရှိ Lahn-Dill ခရိုင်ထဲမှာ တည်ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Kreis",
+        "note": "short form"
+      },
+      {
+        "phrase": "die Kreisverwaltung",
+        "note": "district administration"
+      },
+      {
+        "phrase": "das Kreishaus",
+        "note": "district office building"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Often just \"der Kreis\": \"Lahn-Dill-Kreis\".",
+    "common_mistake": "Confusing \"Landkreis\" (district) with \"Bundesland\" (state).",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Landkreis",
+    "tier": "common",
+    "article": "der",
+    "plural": "Landkreise",
+    "tier_basis": "ai_estimate",
+    "study_order": 8652
+  },
+  {
+    "id": "ev-3592",
+    "type": "noun",
+    "de": "Rhein-Main-Verkehrsverbund",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Deutsche Bahn & Commuting",
+    "meaning_en": "RMV – the public transport association for most of Hessen, including Wetzlar",
+    "meaning_my": "Hessen ပြည်နယ်အများစု (Wetzlar အပါအဝင်) ၏ အများသုံးသယ်ယူပို့ဆောင်ရေး အဖွဲ့ (RMV)",
+    "example_de": "Die Busse in Wetzlar fahren im Rhein-Main-Verkehrsverbund, also gilt mein RMV-Ticket.",
+    "example_en": "The buses in Wetzlar run within the RMV, so my RMV ticket is valid.",
+    "example_my": "Wetzlar က ဘတ်စ်ကားတွေက RMV အဖွဲ့ထဲ ပါဝင်လို့ ကျွန်မရဲ့ RMV လက်မှတ်နဲ့ စီးလို့ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "der RMV",
+        "note": "abbreviation used by everyone"
+      },
+      {
+        "phrase": "die RMV-App",
+        "note": "ticket and timetable app"
+      },
+      {
+        "phrase": "das Tarifgebiet",
+        "note": "fare zone"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Everyone says \"der RMV\". The Deutschlandticket is also valid on RMV buses and regional trains.",
+    "common_mistake": "Buying a DB long-distance ticket for a local bus – check the RMV app.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Rhein-Main-Verkehrsverbund",
+    "tier": "common",
+    "article": "der",
+    "plural": "–",
+    "tier_basis": "ai_estimate",
+    "study_order": 8653
+  },
+  {
+    "id": "ev-3593",
+    "type": "noun",
+    "de": "Rufbus",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Deutsche Bahn & Commuting",
+    "meaning_en": "on-demand bus (must be booked by phone or app)",
+    "meaning_my": "ကြိုတင်ဖုန်းဆက်/အက်ပ်ဖြင့် မှာရသော ဘတ်စ်ကား",
+    "example_de": "Abends fährt in unser Dorf nur noch ein Rufbus, den muss man vorher anmelden.",
+    "example_en": "In the evening only an on-demand bus goes to our village; you have to book it in advance.",
+    "example_my": "ညနေပိုင်းမှာ ကျွန်မတို့ရွာကို မှာရတဲ့ ဘတ်စ်ကား (Rufbus) ပဲ ပြေးတော့လို့ ကြိုတင်မှာထားရတယ်။",
+    "collocations": [
+      {
+        "phrase": "den Rufbus bestellen / anmelden",
+        "note": "book the on-demand bus"
+      },
+      {
+        "phrase": "das Anrufsammeltaxi (AST)",
+        "note": "shared on-demand taxi"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common in rural parts of Hessen; check the timetable for the booking deadline.",
+    "common_mistake": "Waiting at the stop without booking – a Rufbus only comes if booked.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Rufbus",
+    "tier": "common",
+    "article": "der",
+    "plural": "Rufbusse",
+    "tier_basis": "ai_estimate",
+    "study_order": 8654
+  },
+  {
+    "id": "ev-3594",
+    "type": "noun",
+    "de": "Fronleichnam",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Weekend & Leisure Chat",
+    "meaning_en": "Corpus Christi (public holiday in Hessen, a Thursday in May/June)",
+    "meaning_my": "Fronleichnam (Hessen ပြည်နယ် အစိုးရရုံးပိတ်ရက်၊ မေ/ဇွန်လ ကြာသပတေးနေ့)",
+    "example_de": "An Fronleichnam ist in Hessen Feiertag, viele machen am Freitag einen Brückentag.",
+    "example_en": "Corpus Christi is a public holiday in Hessen; many people take the Friday off as a bridge day.",
+    "example_my": "Fronleichnam နေ့က Hessen မှာ ရုံးပိတ်ရက်ဖြစ်လို့ လူအများစုက သောကြာနေ့ကို ပေါင်းပြီး ခွင့်ယူကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "an Fronleichnam",
+        "note": "on Corpus Christi"
+      },
+      {
+        "phrase": "der Feiertagszuschlag",
+        "note": "holiday bonus (for working on it)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Hessen has ten public holidays; Fronleichnam is one of them, but not in every German state.",
+    "common_mistake": "Saying \"am Fronleichnam\" – usually \"an Fronleichnam\" without article.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Fronleichnam",
+    "tier": "common",
+    "article": "das",
+    "plural": "–",
+    "tier_basis": "ai_estimate",
+    "study_order": 8655
+  },
+  {
+    "id": "ev-3595",
+    "type": "noun",
+    "de": "Hessentag",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Weekend & Leisure Chat",
+    "meaning_en": "Hessentag – the annual state festival of Hessen, held in a different town each year",
+    "meaning_my": "Hessen ပြည်နယ်ပွဲတော် (နှစ်စဉ် မြို့တစ်မြို့စီတွင် ကျင်းပ)",
+    "example_de": "Der Hessentag findet jedes Jahr in einer anderen Stadt statt.",
+    "example_en": "The Hessentag takes place in a different town every year.",
+    "example_my": "Hessentag ပွဲတော်ကို နှစ်တိုင်း မတူတဲ့မြို့မှာ ကျင်းပတယ်။",
+    "collocations": [
+      {
+        "phrase": "auf den Hessentag gehen",
+        "note": "go to the Hessentag"
+      },
+      {
+        "phrase": "der Hessentagsumzug",
+        "note": "Hessentag parade"
+      }
+    ],
+    "register": "neutral",
+    "notes": "A big state-wide folk festival with concerts and a parade.",
+    "common_mistake": "Thinking it is a public holiday – it is a festival, not a day off.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Hessentag",
+    "tier": "specialist",
+    "article": "der",
+    "plural": "Hessentage",
+    "tier_basis": "ai_estimate",
+    "study_order": 8692
+  },
+  {
+    "id": "ev-3596",
+    "type": "noun",
+    "de": "Apfelwein",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Food & Canteen Chat",
+    "meaning_en": "cider (Hessian \"Ebbelwoi\"), a typical Hessian drink",
+    "meaning_my": "ပန်းသီးဝိုင် (Hessen ဒေသရိုးရာ အရက်)",
+    "example_de": "Zum Betriebsausflug gab es Grüne Soße und Apfelwein.",
+    "example_en": "On the staff outing there was green sauce and cider.",
+    "example_my": "ဝန်ထမ်းခရီးထွက်ပွဲမှာ Grüne Soße နဲ့ ပန်းသီးဝိုင် ရှိခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "der Ebbelwoi / Äppler",
+        "note": "dialect names"
+      },
+      {
+        "phrase": "der Bembel",
+        "note": "stoneware jug for Apfelwein"
+      },
+      {
+        "phrase": "ein Schoppen",
+        "note": "a glass (0.3 l)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Contains alcohol – \"Apfelsaft\" is the non-alcoholic juice.",
+    "common_mistake": "Ordering \"Apfelwein\" when you want juice – say \"Apfelsaft\" or \"Apfelschorle\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Apfelwein",
+    "tier": "common",
+    "article": "der",
+    "plural": "Apfelweine",
+    "tier_basis": "ai_estimate",
+    "study_order": 8656
+  },
+  {
+    "id": "ev-3597",
+    "type": "noun",
+    "de": "Grüne Soße",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Food & Canteen Chat",
+    "meaning_en": "green sauce (Frankfurt/Hessian herb sauce with seven herbs)",
+    "meaning_my": "အစိမ်းရောင်ဆော့စ် (ဟင်းခတ်အရွက် ခုနစ်မျိုးဖြင့် လုပ်သော Hessen ဒေသအစားအစာ)",
+    "example_de": "Heute gibt es in der Kantine Grüne Soße mit Kartoffeln und Eiern.",
+    "example_en": "Today the canteen has green sauce with potatoes and eggs.",
+    "example_my": "ဒီနေ့ စားဖိုဆောင်မှာ အာလူးနဲ့ ကြက်ဥနဲ့အတူ Grüne Soße ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "Grie Soß",
+        "note": "dialect name"
+      },
+      {
+        "phrase": "mit Kartoffeln und Eiern",
+        "note": "typical side dishes"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Usually written with capital G as a dish name; vegetarian.",
+    "common_mistake": "Thinking it is a spicy sauce – it is a cold herb-and-yoghurt sauce.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Grüne Soße",
+    "tier": "specialist",
+    "article": "die",
+    "plural": "–",
+    "tier_basis": "ai_estimate",
+    "study_order": 8693
+  },
+  {
+    "id": "ev-3598",
+    "type": "phrase",
+    "de": "Gude!",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Chit-Chat & Small Talk",
+    "meaning_en": "Hi! / Hello! (Hessian greeting, informal)",
+    "meaning_my": "ဟိုင်း၊ မင်္ဂလာပါ (Hessen ဒေသသုံး အပေါ်ယံ နှုတ်ဆက်စကား)",
+    "example_de": "Gude! Na, wie war dein Wochenende?",
+    "example_en": "Hi! So, how was your weekend?",
+    "example_my": "ဟိုင်း၊ ပိတ်ရက် ဘယ်လိုလဲ။",
+    "collocations": [
+      {
+        "phrase": "Ei Gude, wie?",
+        "note": "Hi, how are you? (strong dialect)"
+      },
+      {
+        "phrase": "Gude zusammen!",
+        "note": "Hi everyone!"
+      }
+    ],
+    "register": "informal",
+    "notes": "Typical in Hessen among colleagues; with patients use \"Guten Morgen / Guten Tag\".",
+    "common_mistake": "Using \"Gude\" with a senior doctor you do not know – start with \"Guten Tag\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Gude",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8557
+  },
+  {
+    "id": "ev-3599",
+    "type": "verb",
+    "de": "babbeln",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Chit-Chat & Small Talk",
+    "meaning_en": "to chat, to talk (Hessian/colloquial)",
+    "meaning_my": "စကားပြောသည်၊ ပေါက်ကရ ပြောသည် (Hessen အပြောစကား)",
+    "example_de": "In der Pause haben wir ein bisschen gebabbelt.",
+    "example_en": "We chatted a bit during the break.",
+    "example_my": "နားချိန်မှာ ကျွန်မတို့ နည်းနည်း စကားစမြည် ပြောခဲ့ကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "dumm babbeln",
+        "note": "talk nonsense"
+      },
+      {
+        "phrase": "Babbel net!",
+        "note": "Don't talk rubbish! (dialect)"
+      }
+    ],
+    "register": "informal",
+    "notes": "Regional for \"reden / quatschen\". Understanding it helps with older patients.",
+    "common_mistake": "Using it in writing or formal speech.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "gebabbelt",
+    "tier": "common",
+    "praeteritum": "babbelte",
+    "partizip2": "gebabbelt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "(mit jemandem) babbeln",
+    "tier_basis": "ai_estimate",
+    "study_order": 8657
+  },
+  {
+    "id": "ev-3600",
+    "type": "noun",
+    "de": "Ummeldung",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "change of registered address (after moving within Germany)",
+    "meaning_my": "နေရပ်လိပ်စာ ပြောင်းလဲမှတ်ပုံတင်ခြင်း",
+    "example_de": "Nach dem Umzug haben wir zwei Wochen Zeit für die Ummeldung im Bürgerbüro.",
+    "example_en": "After the move we have two weeks to re-register at the citizens' office.",
+    "example_my": "အိမ်ပြောင်းပြီးနောက် Bürgerbüro မှာ လိပ်စာပြောင်း မှတ်ပုံတင်ဖို့ နှစ်ပတ် အချိန်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "sich ummelden",
+        "note": "re-register"
+      },
+      {
+        "phrase": "die Ummeldung beantragen",
+        "note": "apply to re-register"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Bring your passport/ID and the Wohnungsgeberbestätigung from the landlord.",
+    "common_mistake": "Waiting too long – the deadline is two weeks after moving.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Ummeldung",
+    "tier": "common",
+    "article": "die",
+    "plural": "Ummeldungen",
+    "tier_basis": "ai_estimate",
+    "study_order": 8645
+  },
+  {
+    "id": "ev-3601",
+    "type": "noun",
+    "de": "Integrationskurs",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Society & Integration",
+    "meaning_en": "integration course (German language + orientation course)",
+    "meaning_my": "ပေါင်းစည်းရေး သင်တန်း (ဂျာမန်ဘာသာနှင့် နိုင်ငံအကြောင်း)",
+    "example_de": "Viele Kolleginnen aus dem Ausland haben zuerst einen Integrationskurs besucht.",
+    "example_en": "Many colleagues from abroad first attended an integration course.",
+    "example_my": "နိုင်ငံခြားက လုပ်ဖော်ကိုင်ဖက်အများအပြားက ပေါင်းစည်းရေးသင်တန်းကို အရင် တက်ခဲ့ကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Integrationskurs besuchen",
+        "note": "attend an integration course"
+      },
+      {
+        "phrase": "der Orientierungskurs",
+        "note": "orientation part (laws, history)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Ends with the \"Leben in Deutschland\" test and the DTZ language exam.",
+    "common_mistake": "Confusing it with a nursing \"Anpassungslehrgang\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Integrationskurs",
+    "tier": "common",
+    "article": "der",
+    "plural": "Integrationskurse",
+    "tier_basis": "ai_estimate",
+    "study_order": 8648
+  },
+  {
+    "id": "ev-3602",
+    "type": "noun",
+    "de": "Einbürgerungstest",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Society & Integration",
+    "meaning_en": "citizenship test",
+    "meaning_my": "နိုင်ငံသားခံယူရေး စာမေးပွဲ",
+    "example_de": "Für die Einbürgerung muss man den Einbürgerungstest bestehen.",
+    "example_en": "For naturalisation you have to pass the citizenship test.",
+    "example_my": "နိုင်ငံသားခံယူဖို့ Einbürgerungstest ကို အောင်ရမယ်။",
+    "collocations": [
+      {
+        "phrase": "den Einbürgerungstest ablegen",
+        "note": "take the citizenship test"
+      },
+      {
+        "phrase": "Leben in Deutschland",
+        "note": "the related test name"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Multiple-choice questions on law, society and history; includes questions about the federal state.",
+    "common_mistake": "Thinking the language exam and this test are the same.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Einbürgerungstest",
+    "tier": "specialist",
+    "article": "der",
+    "plural": "Einbürgerungstests",
+    "tier_basis": "ai_estimate",
+    "study_order": 8694
+  },
+  {
+    "id": "ev-3603",
+    "type": "noun",
+    "de": "Aufenthaltserlaubnis",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "residence permit (temporary)",
+    "meaning_my": "ယာယီနေထိုင်ခွင့်",
+    "example_de": "Meine Aufenthaltserlaubnis läuft im Sommer ab, ich muss einen Termin machen.",
+    "example_en": "My residence permit expires in summer, I have to make an appointment.",
+    "example_my": "ကျွန်မရဲ့ နေထိုင်ခွင့်က နွေရာသီမှာ သက်တမ်းကုန်မှာမို့ ချိန်းဆိုမှု ယူရမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Aufenthaltserlaubnis verlängern",
+        "note": "extend the residence permit"
+      },
+      {
+        "phrase": "die Niederlassungserlaubnis",
+        "note": "permanent residence"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Book the extension appointment early – waiting times can be long.",
+    "common_mistake": "Confusing with \"Aufenthaltstitel\" (the umbrella term for all permits).",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Aufenthaltserlaubnis",
+    "tier": "common",
+    "article": "die",
+    "plural": "Aufenthaltserlaubnisse",
+    "tier_basis": "ai_estimate",
+    "study_order": 8649
+  },
+  {
+    "id": "ev-3604",
+    "type": "noun",
+    "de": "Personalausweis",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Authorities & Paperwork",
+    "meaning_en": "German identity card",
+    "meaning_my": "ဂျာမန် နိုင်ငံသားကတ်",
+    "example_de": "Ausländische Kolleginnen zeigen statt Personalausweis ihren Reisepass.",
+    "example_en": "Foreign colleagues show their passport instead of an ID card.",
+    "example_my": "နိုင်ငံခြားသား လုပ်ဖော်ကိုင်ဖက်တွေက Personalausweis အစား နိုင်ငံကူးလက်မှတ်ကို ပြကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "den Personalausweis vorzeigen",
+        "note": "show one's ID"
+      },
+      {
+        "phrase": "der Ausweis",
+        "note": "ID (short)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Only German citizens get a Personalausweis; others use passport + residence card.",
+    "common_mistake": "Asking a foreign patient for \"Personalausweis\" only – add \"oder Reisepass\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Personalausweis",
+    "tier": "common",
+    "article": "der",
+    "plural": "Personalausweise",
+    "tier_basis": "ai_estimate",
+    "study_order": 8650
+  }
+]

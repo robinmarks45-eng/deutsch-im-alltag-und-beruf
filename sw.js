@@ -1,7 +1,7 @@
 // Service worker: network-first for everything on this origin, cache as the offline fallback.
 // With network-first there is no need to bump a version for every content change: online users
 // always get the newest files, offline users get the last copy they saw.
-const CACHE_NAME = 'dab-cache-v6';
+const CACHE_NAME = 'dab-cache-v7';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -45,6 +45,7 @@ const CORE_ASSETS = [
   './data/vocab/everyday-15.json',
   './data/vocab/everyday-16.json',
   './data/vocab/everyday-17.json',
+  './data/vocab/everyday-18.json',
   './data/vocab/work.json',
   './data/vocab/work-2.json',
   './data/vocab/work-3.json',
@@ -55,6 +56,7 @@ const CORE_ASSETS = [
   './data/vocab/work-8.json',
   './data/vocab/work-9.json',
   './data/vocab/work-10.json',
+  './data/vocab/work-11.json',
   './data/vocab/medical.json',
   './data/vocab/medical-2.json',
   './data/vocab/medical-3.json',
@@ -72,6 +74,7 @@ const CORE_ASSETS = [
   './data/vocab/medical-15.json',
   './data/vocab/medical-16.json',
   './data/vocab/medical-17.json',
+  './data/vocab/medical-18.json',
   './data/dialogues.json',
   './data/speaking.json',
   './data/roleplays.json',

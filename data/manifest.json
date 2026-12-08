@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "vocab_files": [
     "./data/vocab/everyday.json",
     "./data/vocab/everyday-2.json",
@@ -18,6 +18,7 @@
     "./data/vocab/everyday-15.json",
     "./data/vocab/everyday-16.json",
     "./data/vocab/everyday-17.json",
+    "./data/vocab/everyday-18.json",
     "./data/vocab/work.json",
     "./data/vocab/work-2.json",
     "./data/vocab/work-3.json",
@@ -28,6 +29,7 @@
     "./data/vocab/work-8.json",
     "./data/vocab/work-9.json",
     "./data/vocab/work-10.json",
+    "./data/vocab/work-11.json",
     "./data/vocab/medical.json",
     "./data/vocab/medical-2.json",
     "./data/vocab/medical-3.json",
@@ -44,7 +46,8 @@
     "./data/vocab/medical-14.json",
     "./data/vocab/medical-15.json",
     "./data/vocab/medical-16.json",
-    "./data/vocab/medical-17.json"
+    "./data/vocab/medical-17.json",
+    "./data/vocab/medical-18.json"
   ],
   "dialogues_files": [
     "./data/dialogues.json"

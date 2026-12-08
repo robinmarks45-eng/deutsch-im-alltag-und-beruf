@@ -1,0 +1,2558 @@
+[
+  {
+    "id": "wk-1629",
+    "type": "noun",
+    "de": "Arbeitserlaubnis",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "work permit",
+    "meaning_my": "အလုပ်လုပ်ခွင့် (ပါမစ်)",
+    "example_de": "In meinem Aufenthaltstitel steht, dass die Arbeitserlaubnis enthalten ist.",
+    "example_en": "My residence permit states that the work permit is included.",
+    "example_my": "ကျွန်မရဲ့ နေထိုင်ခွင့်ကတ်ထဲမှာ အလုပ်လုပ်ခွင့် ပါဝင်ကြောင်း ရေးထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Arbeitserlaubnis haben",
+        "note": "have a work permit"
+      },
+      {
+        "phrase": "die Arbeitserlaubnis beantragen",
+        "note": "apply for a work permit"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Today the right to work is normally written into the residence title (\"Erwerbstätigkeit gestattet\").",
+    "common_mistake": "Thinking you need a separate paper – check the Aufenthaltstitel first.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Arbeitserlaubnis",
+    "article": "die",
+    "plural": "Arbeitserlaubnisse",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8679
+  },
+  {
+    "id": "wk-1630",
+    "type": "noun",
+    "de": "Notausgang",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Occupational Safety",
+    "meaning_en": "emergency exit",
+    "meaning_my": "အရေးပေါ်ထွက်ပေါက်",
+    "example_de": "Der Notausgang muss immer frei bleiben, auch auf Station.",
+    "example_en": "The emergency exit must always stay clear, on the ward too.",
+    "example_my": "အရေးပေါ်ထွက်ပေါက်က အမြဲ ရှင်းနေရမယ်၊ ဆေးရုံဆောင်ထဲမှာလည်း။",
+    "collocations": [
+      {
+        "phrase": "den Notausgang freihalten",
+        "note": "keep the emergency exit clear"
+      },
+      {
+        "phrase": "den Notausgang benutzen",
+        "note": "use the emergency exit"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Fire-safety training (Brandschutzunterweisung) checks that you know where the Notausgänge are.",
+    "common_mistake": "Parking beds or trolleys in front of the Notausgang.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Notausgang",
+    "article": "der",
+    "plural": "Notausgänge",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8682
+  },
+  {
+    "id": "wk-1631",
+    "type": "noun",
+    "de": "Lohn",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Pay & Benefits",
+    "meaning_en": "wage, pay (often hourly)",
+    "meaning_my": "လုပ်ခ (အလုပ်သမားလစာ)",
+    "example_de": "Der Lohn wird immer am Monatsende überwiesen.",
+    "example_en": "The wage is always transferred at the end of the month.",
+    "example_my": "လုပ်ခကို လကုန်တိုင်း ဘဏ်ကို လွှဲပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Mindestlohn",
+        "note": "minimum wage"
+      },
+      {
+        "phrase": "der Stundenlohn",
+        "note": "hourly wage"
+      },
+      {
+        "phrase": "die Lohnabrechnung",
+        "note": "pay slip"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Lohn = wage (often hourly); Gehalt = monthly salary. Nurses usually say \"Gehalt\".",
+    "common_mistake": "Using Lohn and Gehalt as exactly the same in contracts.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Lohn",
+    "article": "der",
+    "plural": "Löhne",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8584
+  },
+  {
+    "id": "wk-1632",
+    "type": "noun",
+    "de": "Beschäftigung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "employment, job; occupation (activity)",
+    "meaning_my": "အလုပ်အကိုင်၊ လုပ်စရာ",
+    "example_de": "Sie sucht eine Beschäftigung in Teilzeit.",
+    "example_en": "She is looking for part-time employment.",
+    "example_my": "သူမက အချိန်ပိုင်း အလုပ်အကိုင်တစ်ခု ရှာနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Beschäftigung finden",
+        "note": "find employment"
+      },
+      {
+        "phrase": "die Beschäftigung in Teilzeit / Vollzeit",
+        "note": "part-time / full-time employment"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Official word on forms; colloquially just \"Job\" or \"Arbeit\".",
+    "common_mistake": "Confusing with \"beschäftigt\" (busy) – related but different.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Beschäftigung",
+    "article": "die",
+    "plural": "Beschäftigungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8585
+  },
+  {
+    "id": "wk-1633",
+    "type": "noun",
+    "de": "Qualifikation",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "qualification",
+    "meaning_my": "အရည်အချင်း၊ အရည်အချင်းပြ အောင်လက်မှတ်",
+    "example_de": "Meine Qualifikation aus dem Ausland wurde anerkannt.",
+    "example_en": "My qualification from abroad was recognised.",
+    "example_my": "နိုင်ငံခြားက ရထားတဲ့ ကျွန်မရဲ့ အရည်အချင်းကို အသိအမှတ်ပြုလိုက်ပြီ။",
+    "collocations": [
+      {
+        "phrase": "die berufliche Qualifikation",
+        "note": "professional qualification"
+      },
+      {
+        "phrase": "eine Qualifikation erwerben",
+        "note": "gain a qualification"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Plural for several: \"Ihre Qualifikationen passen gut zu der Stelle.\"",
+    "common_mistake": "Spelling: one \"f\", ends in -tion.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Qualifikation",
+    "article": "die",
+    "plural": "Qualifikationen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8586
+  },
+  {
+    "id": "wk-1634",
+    "type": "noun",
+    "de": "Kenntnisse",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "knowledge, skills (plural, e.g. in a CV)",
+    "meaning_my": "ဗဟုသုတ၊ ကျွမ်းကျင်မှု (ကိုယ်ရေးရာဇဝင်တွင်)",
+    "example_de": "Sehr gute Deutschkenntnisse sind für die Stelle Voraussetzung.",
+    "example_en": "Very good knowledge of German is a requirement for the job.",
+    "example_my": "ဒီရာထူးအတွက် ဂျာမန်ဘာသာ အလွန်ကောင်းဖို့ လိုအပ်ချက် ဖြစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Deutschkenntnisse",
+        "note": "knowledge of German"
+      },
+      {
+        "phrase": "EDV-Kenntnisse",
+        "note": "computer skills"
+      },
+      {
+        "phrase": "gute Kenntnisse in …",
+        "note": "good knowledge of …"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Usually plural in CVs and job ads. The Kenntnisprüfung is the knowledge test in recognition procedures.",
+    "common_mistake": "Writing \"Kenntnis\" in a CV – use the plural \"Kenntnisse\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Deutschkenntnisse",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8587
+  },
+  {
+    "id": "wk-1635",
+    "type": "noun",
+    "de": "Vertretung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift & Roster Admin",
+    "meaning_en": "cover, stand-in (person); representation",
+    "meaning_my": "ကိုယ်စားဝင်လုပ်သူ၊ အစားထိုး",
+    "example_de": "Wer macht die Vertretung, während Jana im Urlaub ist?",
+    "example_en": "Who covers while Jana is on holiday?",
+    "example_my": "Jana အားလပ်ရက်ယူနေတုန်း ဘယ်သူ ကိုယ်စားဝင်လုပ်မလဲ။",
+    "collocations": [
+      {
+        "phrase": "die Urlaubsvertretung",
+        "note": "holiday cover"
+      },
+      {
+        "phrase": "in Vertretung (i. V.)",
+        "note": "on behalf of (signature)"
+      },
+      {
+        "phrase": "die Vertretung übernehmen",
+        "note": "take over as cover"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"i. V.\" before a signature means signing on behalf of someone.",
+    "common_mistake": "Saying \"Ersatz\" for a colleague – sounds like a spare part; \"Vertretung\" is polite.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Vertretung",
+    "article": "die",
+    "plural": "Vertretungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8588
+  },
+  {
+    "id": "wk-1636",
+    "type": "noun",
+    "de": "Aushilfe",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift & Roster Admin",
+    "meaning_en": "temporary helper, temp",
+    "meaning_my": "ယာယီကူညီလုပ်ကိုင်သူ",
+    "example_de": "Am Wochenende arbeitet eine Aushilfe in der Cafeteria.",
+    "example_en": "At the weekend a temporary helper works in the cafeteria.",
+    "example_my": "စနေ၊ တနင်္ဂနွေမှာ ကော်ဖီဆိုင်မှာ ယာယီအလုပ်သမားတစ်ယောက် လုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "als Aushilfe arbeiten",
+        "note": "work as a temp"
+      },
+      {
+        "phrase": "die Aushilfskraft",
+        "note": "temporary worker"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Often a mini-job or student job.",
+    "common_mistake": "Using \"Aushilfe\" for a qualified colleague covering a shift – that is \"Vertretung\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Aushilfe",
+    "article": "die",
+    "plural": "Aushilfen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8683
+  },
+  {
+    "id": "wk-1637",
+    "type": "noun",
+    "de": "Praktikant",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Onboarding & Mentoring",
+    "meaning_en": "intern, trainee on a placement",
+    "meaning_my": "လက်တွေ့အလုပ်သင်",
+    "example_de": "Unser neuer Praktikant darf heute beim Verbandswechsel zuschauen.",
+    "example_en": "Our new intern may watch the dressing change today.",
+    "example_my": "ကျွန်မတို့ရဲ့ လက်တွေ့အလုပ်သင်အသစ်က ဒီနေ့ ပတ်တီးလဲတာကို ကြည့်ခွင့်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Praktikantin",
+        "note": "female intern"
+      },
+      {
+        "phrase": "das Praktikum",
+        "note": "internship"
+      },
+      {
+        "phrase": "einen Praktikanten anleiten",
+        "note": "supervise an intern"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Weak noun: den/dem/des Praktikanten.",
+    "common_mistake": "Saying \"dem Praktikant\" – it needs -en: dem Praktikanten.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Praktikant",
+    "article": "der",
+    "plural": "Praktikanten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8589
+  },
+  {
+    "id": "wk-1638",
+    "type": "noun",
+    "de": "Betrieb",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Hospital Administration",
+    "meaning_en": "company, business; operation (running)",
+    "meaning_my": "လုပ်ငန်း၊ (စက်) လည်ပတ်ခြင်း",
+    "example_de": "Der Aufzug ist außer Betrieb, bitte nehmen Sie die Treppe.",
+    "example_en": "The lift is out of order, please take the stairs.",
+    "example_my": "ဓာတ်လှေကား ပျက်နေလို့ လှေကားကို သုံးပါ။",
+    "collocations": [
+      {
+        "phrase": "außer Betrieb",
+        "note": "out of order"
+      },
+      {
+        "phrase": "in Betrieb nehmen",
+        "note": "put into operation"
+      },
+      {
+        "phrase": "der Betriebsrat",
+        "note": "works council"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common sign: \"Außer Betrieb\".",
+    "common_mistake": "Thinking Betrieb only means \"company\" – on machines it means operation.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Betrieb",
+    "article": "der",
+    "plural": "Betriebe",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8530
+  },
+  {
+    "id": "wk-1639",
+    "type": "noun",
+    "de": "Teilnahme",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "participation, attendance",
+    "meaning_my": "ပါဝင်တက်ရောက်ခြင်း",
+    "example_de": "Die Teilnahme an der Hygieneschulung ist Pflicht.",
+    "example_en": "Attendance at the hygiene training is compulsory.",
+    "example_my": "သန့်ရှင်းရေးဆိုင်ရာ သင်တန်းကို တက်ရောက်ဖို့ မဖြစ်မနေ လိုအပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Teilnahme an + Dat.",
+        "note": "participation in"
+      },
+      {
+        "phrase": "die Teilnahmebescheinigung",
+        "note": "certificate of attendance"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Keep your Teilnahmebescheinigungen – they prove mandatory training.",
+    "common_mistake": "Using \"Teilnahme bei\" – the preposition is \"an\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Teilnahme",
+    "article": "die",
+    "plural": "–",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8531
+  },
+  {
+    "id": "wk-1640",
+    "type": "noun",
+    "de": "Teilnehmer",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Meetings & Communication",
+    "meaning_en": "participant",
+    "meaning_my": "ပါဝင်သူ",
+    "example_de": "Jeder Teilnehmer bekommt eine Bescheinigung.",
+    "example_en": "Every participant gets a certificate.",
+    "example_my": "ပါဝင်သူတိုင်း အောင်လက်မှတ် ရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Teilnehmerin",
+        "note": "female participant"
+      },
+      {
+        "phrase": "die Teilnehmerliste",
+        "note": "attendance list"
+      },
+      {
+        "phrase": "Teilnehmende",
+        "note": "participants (gender-neutral)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In emails you will often see \"Liebe Teilnehmende\" (gender-neutral).",
+    "common_mistake": "Plural is the same as singular: die Teilnehmer.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Teilnehmer",
+    "article": "der",
+    "plural": "Teilnehmer",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8532
+  },
+  {
+    "id": "wk-1641",
+    "type": "noun",
+    "de": "Versammlung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Meetings & Communication",
+    "meaning_en": "meeting, assembly",
+    "meaning_my": "အစည်းအဝေး",
+    "example_de": "Die Betriebsversammlung findet am Donnerstag in der Aula statt.",
+    "example_en": "The staff meeting takes place on Thursday in the hall.",
+    "example_my": "ဝန်ထမ်းအစည်းအဝေးကို ကြာသပတေးနေ့ ခန်းမမှာ ကျင်းပမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Betriebsversammlung",
+        "note": "staff assembly"
+      },
+      {
+        "phrase": "die Eigentümerversammlung",
+        "note": "owners' meeting"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal, larger than a \"Besprechung\" (team meeting).",
+    "common_mistake": "Using \"Versammlung\" for a small team meeting – say \"Besprechung\" or \"Teamsitzung\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Betriebsversammlung",
+    "article": "die",
+    "plural": "Versammlungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8591
+  },
+  {
+    "id": "wk-1642",
+    "type": "noun",
+    "de": "Abteilung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Hospital Roles & Units",
+    "meaning_en": "department",
+    "meaning_my": "ဌာန",
+    "example_de": "Ich verbinde Sie mit der zuständigen Abteilung.",
+    "example_en": "I will put you through to the responsible department.",
+    "example_my": "သက်ဆိုင်ရာ ဌာနကို ဖုန်းလွှဲပေးပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Personalabteilung",
+        "note": "HR department"
+      },
+      {
+        "phrase": "die chirurgische Abteilung",
+        "note": "surgical department"
+      },
+      {
+        "phrase": "die Abteilungsleitung",
+        "note": "head of department"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In hospitals also \"Fachabteilung\" or \"Klinik für …\".",
+    "common_mistake": "Confusing with \"Station\" (ward) – one Abteilung can have several Stationen.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Abteilung",
+    "article": "die",
+    "plural": "Abteilungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8534
+  },
+  {
+    "id": "wk-1643",
+    "type": "noun",
+    "de": "Verwaltung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Hospital Administration",
+    "meaning_en": "administration (office, department)",
+    "meaning_my": "စီမံခန့်ခွဲရေး (ရုံး)",
+    "example_de": "Die Bescheinigung bekommen Sie in der Verwaltung im Erdgeschoss.",
+    "example_en": "You get the certificate in the administration office on the ground floor.",
+    "example_my": "ထောက်ခံစာကို မြေညီထပ်က စီမံရေးရုံးမှာ ရနိုင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Krankenhausverwaltung",
+        "note": "hospital administration"
+      },
+      {
+        "phrase": "die Stadtverwaltung",
+        "note": "town administration"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Colloquially staff just say \"in der Verwaltung\".",
+    "common_mistake": "Spelling: Verwaltung, not Verwaltnug.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Verwaltung",
+    "article": "die",
+    "plural": "Verwaltungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8535
+  },
+  {
+    "id": "wk-1644",
+    "type": "noun",
+    "de": "Änderung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift & Roster Admin",
+    "meaning_en": "change, amendment",
+    "meaning_my": "ပြောင်းလဲမှု",
+    "example_de": "Gibt es Änderungen im Dienstplan für nächste Woche?",
+    "example_en": "Are there any changes to the roster for next week?",
+    "example_my": "နောက်အပတ်အတွက် ဆိုင်းဇယားမှာ ပြောင်းလဲမှု ရှိပါသလား။",
+    "collocations": [
+      {
+        "phrase": "eine Änderung vornehmen",
+        "note": "make a change"
+      },
+      {
+        "phrase": "Änderungen vorbehalten",
+        "note": "subject to change"
+      },
+      {
+        "phrase": "die Dienstplanänderung",
+        "note": "roster change"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"Änderungen vorbehalten\" is common small print.",
+    "common_mistake": "Using \"Wechsel\" for a change in a document – use \"Änderung\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Änderungen",
+    "article": "die",
+    "plural": "Änderungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8544
+  },
+  {
+    "id": "wk-1645",
+    "type": "noun",
+    "de": "Bedarf",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Ward Teamwork Phrases",
+    "meaning_en": "need, demand",
+    "meaning_my": "လိုအပ်ချက်",
+    "example_de": "Bei Bedarf können Sie jederzeit klingeln.",
+    "example_en": "If needed you can ring at any time.",
+    "example_my": "လိုအပ်ရင် ဘယ်အချိန်မဆို ခေါ်ဘဲလ် နှိပ်နိုင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "bei Bedarf",
+        "note": "if required, as needed"
+      },
+      {
+        "phrase": "der Bedarf an + Dat.",
+        "note": "need for"
+      },
+      {
+        "phrase": "nach Bedarf",
+        "note": "as required"
+      }
+    ],
+    "register": "neutral",
+    "notes": "On medication charts \"bei Bedarf\" (b. B.) = as needed (PRN).",
+    "common_mistake": "Saying \"nach Bedarf\" and \"bei Bedarf\" are always the same – \"bei Bedarf\" is the fixed chart term.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Bedarf",
+    "article": "der",
+    "plural": "–",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8545
+  },
+  {
+    "id": "wk-1646",
+    "type": "noun",
+    "de": "Meldung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Clinical Documentation",
+    "meaning_en": "report, notification; news item",
+    "meaning_my": "သတင်းပေးပို့ချက်၊ အစီရင်ခံစာ",
+    "example_de": "Nach einem Sturz schreiben wir eine Meldung im System.",
+    "example_en": "After a fall we write a report in the system.",
+    "example_my": "လူနာလဲကျပြီးရင် စနစ်ထဲမှာ အစီရင်ခံစာ ရေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Meldung machen",
+        "note": "file a report"
+      },
+      {
+        "phrase": "die Krankmeldung",
+        "note": "sick note"
+      },
+      {
+        "phrase": "die Sturzmeldung",
+        "note": "fall report"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Verb: melden – also \"sich krankmelden\" (call in sick).",
+    "common_mistake": "Confusing \"Meldung\" (report) and \"Mitteilung\" (message, letter).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Meldung",
+    "article": "die",
+    "plural": "Meldungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8601
+  },
+  {
+    "id": "wk-1647",
+    "type": "noun",
+    "de": "Anleitung",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Onboarding & Mentoring",
+    "meaning_en": "instructions, guide; guidance",
+    "meaning_my": "လမ်းညွှန်ချက်",
+    "example_de": "Unter Anleitung darf die Auszubildende den Verband wechseln.",
+    "example_en": "Under supervision the trainee may change the dressing.",
+    "example_my": "လမ်းညွှန်ကြီးကြပ်မှုအောက်မှာ အလုပ်သင်က ပတ်တီးလဲခွင့်ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "unter Anleitung",
+        "note": "under guidance/supervision"
+      },
+      {
+        "phrase": "die Gebrauchsanleitung",
+        "note": "user instructions"
+      },
+      {
+        "phrase": "die Praxisanleitung",
+        "note": "practical instruction (nurse training)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"Praxisanleiter/in\" is the nurse who supervises trainees on the ward.",
+    "common_mistake": "Using \"Instruktion\" – sounds stiff; \"Anleitung\" is standard.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Anleitung",
+    "article": "die",
+    "plural": "Anleitungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8602
+  },
+  {
+    "id": "wk-1648",
+    "type": "noun",
+    "de": "Recherche",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "research (looking things up)",
+    "meaning_my": "ရှာဖွေစုံစမ်းခြင်း",
+    "example_de": "Nach kurzer Recherche habe ich die richtige Stelle gefunden.",
+    "example_en": "After a short search I found the right office.",
+    "example_my": "ခဏ ရှာဖွေကြည့်ပြီးနောက် မှန်ကန်တဲ့ ရုံးကို ရှာတွေ့ခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Recherche im Internet",
+        "note": "an internet search"
+      },
+      {
+        "phrase": "recherchieren",
+        "note": "to research"
+      }
+    ],
+    "register": "neutral",
+    "notes": "French loan word: pronounced \"re-SHER-she\".",
+    "common_mistake": "Confusing with \"Forschung\" (scientific research).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Recherche",
+    "article": "die",
+    "plural": "Recherchen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8607
+  },
+  {
+    "id": "wk-1649",
+    "type": "noun",
+    "de": "Nachwuchs",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "offspring; new generation (of staff), young talent",
+    "meaning_my": "ကလေး (မွေးကင်းစ)၊ မျိုးဆက်သစ်ဝန်ထမ်း",
+    "example_de": "Die Pflege braucht dringend Nachwuchs.",
+    "example_en": "Nursing urgently needs new young staff.",
+    "example_my": "သူနာပြုလုပ်ငန်းမှာ မျိုးဆက်သစ်ဝန်ထမ်းတွေ အရေးတကြီး လိုအပ်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "Nachwuchs bekommen",
+        "note": "have a baby"
+      },
+      {
+        "phrase": "der Nachwuchs in der Pflege",
+        "note": "young nursing staff"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Two everyday senses: a baby in the family, and the next generation of workers.",
+    "common_mistake": "Using a plural – Nachwuchs has none.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Nachwuchs",
+    "article": "der",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8608
+  },
+  {
+    "id": "wk-1650",
+    "type": "noun",
+    "de": "Fachleute",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Interprofessional Coordination",
+    "meaning_en": "experts, specialists (plural of Fachmann/Fachfrau)",
+    "meaning_my": "ကျွမ်းကျင်သူများ",
+    "example_de": "Fachleute aus Pflege und Medizin arbeiten im Team zusammen.",
+    "example_en": "Experts from nursing and medicine work together in the team.",
+    "example_my": "သူနာပြုနဲ့ ဆေးပညာ ကျွမ်းကျင်သူတွေ အဖွဲ့လိုက် ပူးပေါင်းလုပ်ကိုင်ကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Fachkraft",
+        "note": "skilled worker (singular, often used)"
+      },
+      {
+        "phrase": "die Pflegefachkraft",
+        "note": "qualified nurse"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Plural of Fachmann/Fachfrau. In job ads \"Fachkraft\" is more common.",
+    "common_mistake": "Saying \"Fachmänner\" – the plural is \"Fachleute\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Fachleute",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8609
+  },
+  {
+    "id": "wk-1651",
+    "type": "verb",
+    "de": "einführen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Hospital IT & Charting",
+    "meaning_en": "to introduce (a system, rule); to insert (e.g. a tube)",
+    "meaning_my": "စတင်အသုံးပြုသည်၊ (ပိုက်) ထိုးသွင်းသည်",
+    "example_de": "Nächsten Monat wird auf Station eine neue Software eingeführt.",
+    "example_en": "Next month new software will be introduced on the ward.",
+    "example_my": "နောက်လမှာ ဆေးရုံဆောင်မှာ ဆော့ဖ်ဝဲအသစ် စတင်သုံးမယ်။",
+    "collocations": [
+      {
+        "phrase": "ein neues System einführen",
+        "note": "introduce a new system"
+      },
+      {
+        "phrase": "einen Katheter einführen",
+        "note": "insert a catheter"
+      },
+      {
+        "phrase": "jemanden einführen",
+        "note": "introduce/induct someone"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Noun: Einführung (introduction, induction).",
+    "common_mistake": "Using \"einleiten\" for software – \"einführen\" is the normal verb.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "eingeführt",
+    "praeteritum": "führte ein",
+    "partizip2": "eingeführt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) einführen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8614
+  },
+  {
+    "id": "wk-1652",
+    "type": "verb",
+    "de": "fortsetzen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Meetings & Communication",
+    "meaning_en": "to continue (something)",
+    "meaning_my": "ဆက်လက်လုပ်ဆောင်သည်",
+    "example_de": "Nach der Pause setzen wir die Besprechung fort.",
+    "example_en": "After the break we will continue the meeting.",
+    "example_my": "နားချိန်ပြီးရင် အစည်းအဝေးကို ဆက်လုပ်မယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Therapie fortsetzen",
+        "note": "continue a therapy"
+      },
+      {
+        "phrase": "die Behandlung wird fortgesetzt",
+        "note": "the treatment is continued"
+      }
+    ],
+    "register": "neutral",
+    "notes": "More formal than \"weitermachen\".",
+    "common_mistake": "Placing \"fort\" wrongly: \"Wir setzen … fort\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "setzen",
+    "praeteritum": "setzte fort",
+    "partizip2": "fortgesetzt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) fortsetzen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8615
+  },
+  {
+    "id": "wk-1653",
+    "type": "verb",
+    "de": "einfügen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Hospital IT & Charting",
+    "meaning_en": "to insert, to paste (text)",
+    "meaning_my": "ထည့်သွင်းသည်၊ (ကွန်ပျူတာ) paste လုပ်သည်",
+    "example_de": "Kopieren Sie den Befund und fügen Sie ihn in den Arztbrief ein.",
+    "example_en": "Copy the finding and paste it into the doctor's letter.",
+    "example_my": "စစ်ဆေးတွေ့ရှိချက်ကို copy ကူးပြီး Arztbrief ထဲ paste လုပ်ပါ။",
+    "collocations": [
+      {
+        "phrase": "kopieren und einfügen",
+        "note": "copy and paste"
+      },
+      {
+        "phrase": "sich in ein Team einfügen",
+        "note": "fit into a team"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Computer menus: Ausschneiden (cut), Kopieren (copy), Einfügen (paste).",
+    "common_mistake": "Forgetting the separable prefix at the end: \"fügen Sie … ein\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "fügen",
+    "praeteritum": "fügte ein",
+    "partizip2": "eingefügt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "etwas (Akk) in etwas (Akk) einfügen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8620
+  },
+  {
+    "id": "wk-1654",
+    "type": "verb",
+    "de": "anstellen",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "to employ; to switch on; (sich) to queue; (sich) to make a fuss",
+    "meaning_my": "အလုပ်ခန့်သည်၊ (sich) တန်းစီသည်၊ (sich) ဂျီကျသည်",
+    "example_de": "Ich bin seit März im Klinikum fest angestellt.",
+    "example_en": "I have been permanently employed at the hospital since March.",
+    "example_my": "ကျွန်မ မတ်လကစပြီး ဆေးရုံမှာ အမြဲတမ်းဝန်ထမ်းအဖြစ် ခန့်ထားခံရတယ်။",
+    "collocations": [
+      {
+        "phrase": "fest angestellt sein",
+        "note": "be permanently employed"
+      },
+      {
+        "phrase": "sich hinten anstellen",
+        "note": "join the back of the queue"
+      },
+      {
+        "phrase": "Stell dich nicht so an!",
+        "note": "Don't make such a fuss!"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Several meanings; \"der/die Angestellte\" = employee.",
+    "common_mistake": "Taking \"Stell dich nicht so an\" literally – it means \"stop making a fuss\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "angestellt",
+    "praeteritum": "stellte an",
+    "partizip2": "angestellt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "jemanden (Akk) anstellen; sich anstellen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8624
+  },
+  {
+    "id": "wk-1655",
+    "type": "adj",
+    "de": "berufstätig",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "working, in employment",
+    "meaning_my": "အလုပ်လုပ်နေသော",
+    "example_de": "Beide Eltern sind berufstätig, deshalb ist das Kind in der Kita.",
+    "example_en": "Both parents work, so the child goes to daycare.",
+    "example_my": "မိဘနှစ်ယောက်လုံး အလုပ်လုပ်တာကြောင့် ကလေးက မူကြိုမှာ ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "berufstätig sein",
+        "note": "have a job"
+      },
+      {
+        "phrase": "berufstätige Mütter",
+        "note": "working mothers"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common on forms (\"berufstätig: ja/nein\").",
+    "common_mistake": "Saying \"arbeitend\" – use \"berufstätig\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "berufstätig",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8689
+  },
+  {
+    "id": "wk-1656",
+    "type": "adj",
+    "de": "halbtags",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift & Roster Admin",
+    "meaning_en": "part-time (half days)",
+    "meaning_my": "တစ်ဝက်ချိန် (အချိန်ပိုင်း)",
+    "example_de": "Meine Kollegin arbeitet halbtags in der Ambulanz.",
+    "example_en": "My colleague works half-days in the outpatient clinic.",
+    "example_my": "ကျွန်မရဲ့ လုပ်ဖော်ကိုင်ဖက်က ပြင်ပလူနာဌာနမှာ တစ်ဝက်ချိန် အလုပ်လုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "halbtags arbeiten",
+        "note": "work half-days"
+      },
+      {
+        "phrase": "der Halbtagsjob",
+        "note": "part-time job"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In contracts: \"Teilzeit\" with a percentage (e.g. 50 %).",
+    "common_mistake": "Using \"halbtags\" for any part-time contract – contracts say \"Teilzeit\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "halbtags",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8690
+  },
+  {
+    "id": "wk-1657",
+    "type": "adj",
+    "de": "spätestens",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Shift & Roster Admin",
+    "meaning_en": "at the latest",
+    "meaning_my": "အနောက်ကျဆုံး",
+    "example_de": "Den Dienstplanwunsch bitte spätestens bis zum 15. eintragen.",
+    "example_en": "Please enter roster requests by the 15th at the latest.",
+    "example_my": "ဆိုင်းဇယားဆန္ဒကို အနောက်ကျဆုံး ၁၅ ရက်နေ့အထိ ရေးထည့်ပါ။",
+    "collocations": [
+      {
+        "phrase": "spätestens morgen",
+        "note": "tomorrow at the latest"
+      },
+      {
+        "phrase": "frühestens",
+        "note": "at the earliest"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Counterpart: frühestens (at the earliest).",
+    "common_mistake": "Saying \"am spätesten\" for deadlines – use \"spätestens\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "spätestens",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8552
+  },
+  {
+    "id": "wk-1658",
+    "type": "adj",
+    "de": "verpflichtet",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Hospital Compliance & HR",
+    "meaning_en": "obliged, required (zu + Dat.)",
+    "meaning_my": "တာဝန်ရှိသော၊ ဝတ္တရားရှိသော",
+    "example_de": "Wir sind verpflichtet, jeden Sturz zu dokumentieren.",
+    "example_en": "We are obliged to document every fall.",
+    "example_my": "လူနာလဲကျတိုင်း မှတ်တမ်းတင်ဖို့ ကျွန်မတို့မှာ တာဝန်ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "zu etwas verpflichtet sein",
+        "note": "be obliged to do sth"
+      },
+      {
+        "phrase": "sich verpflichtet fühlen",
+        "note": "feel obliged"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Noun: Pflicht / Verpflichtung.",
+    "common_mistake": "Saying \"Ich bin verpflichtet für\" – it is \"zu\" + dative or an infinitive with \"zu\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "verpflichtet",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8554
+  },
+  {
+    "id": "wk-1659",
+    "type": "noun",
+    "de": "Eigenverantwortung",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Leadership & Culture",
+    "meaning_en": "personal responsibility, self-reliance",
+    "meaning_my": "ကိုယ်ပိုင်တာဝန်ယူမှု",
+    "example_de": "Auf dieser Station wird viel Eigenverantwortung erwartet.",
+    "example_en": "A lot of personal responsibility is expected on this ward.",
+    "example_my": "ဒီဆောင်မှာ ကိုယ်ပိုင်တာဝန်ယူမှု အများကြီး မျှော်လင့်ထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "in Eigenverantwortung handeln",
+        "note": "act on one's own responsibility"
+      },
+      {
+        "phrase": "eigenverantwortlich arbeiten",
+        "note": "work independently"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Typical in job ads and appraisals (\"eigenverantwortliches Arbeiten\").",
+    "common_mistake": "Confusing with \"Selbstständigkeit\" (being self-employed or independent).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Eigenverantwortung",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8659
+  },
+  {
+    "id": "wk-1660",
+    "type": "noun",
+    "de": "Vorbehalt",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Meetings & Communication",
+    "meaning_en": "reservation, proviso",
+    "meaning_my": "ချွင်းချက်၊ စိုးရိမ်ချက် (ကြိုတင်ထိန်းထားချက်)",
+    "example_de": "Ich stimme unter dem Vorbehalt zu, dass die Leitung einverstanden ist.",
+    "example_en": "I agree with the proviso that management agrees.",
+    "example_my": "စီမံသူက သဘောတူမယ်ဆိုတဲ့ ချွင်းချက်နဲ့ ကျွန်မ သဘောတူပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "unter Vorbehalt",
+        "note": "provisionally, with reservations"
+      },
+      {
+        "phrase": "Vorbehalte gegen + Akk. haben",
+        "note": "have reservations about"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also: \"Änderungen vorbehalten\" (subject to change).",
+    "common_mistake": "Saying \"mit Vorbehalt\" – the fixed phrase is \"unter Vorbehalt\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Vorbehalt",
+    "article": "der",
+    "plural": "Vorbehalte",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8661
+  },
+  {
+    "id": "wk-1661",
+    "type": "noun",
+    "de": "Zugeständnis",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Kündigung & Arbeitsrecht",
+    "meaning_en": "concession",
+    "meaning_my": "အလျှော့ပေးမှု",
+    "example_de": "Die Leitung hat beim Dienstplan kleine Zugeständnisse gemacht.",
+    "example_en": "Management made small concessions on the roster.",
+    "example_my": "စီမံသူက ဆိုင်းဇယားမှာ အသေးအဖွဲ အလျှော့ပေးခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "Zugeständnisse machen",
+        "note": "make concessions"
+      },
+      {
+        "phrase": "ein Zugeständnis an + Akk.",
+        "note": "a concession to"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Verb: zugestehen.",
+    "common_mistake": "Saying \"die Zugeständnis\" – it is neuter.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Zugeständnisse",
+    "article": "das",
+    "plural": "Zugeständnisse",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8701
+  },
+  {
+    "id": "wk-1662",
+    "type": "noun",
+    "de": "Gegebenheit",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Hospital Administration",
+    "meaning_en": "circumstance, given condition (usually plural)",
+    "meaning_my": "ရှိရင်းစွဲ အခြေအနေ",
+    "example_de": "Wir müssen uns an die räumlichen Gegebenheiten der Station anpassen.",
+    "example_en": "We have to adapt to the spatial conditions of the ward.",
+    "example_my": "ဆောင်ရဲ့ နေရာထိုင်ခင်း အခြေအနေတွေနဲ့ ကျွန်မတို့ လိုက်လျောညီထွေ ဖြစ်အောင် လုပ်ရမယ်။",
+    "collocations": [
+      {
+        "phrase": "die örtlichen Gegebenheiten",
+        "note": "local conditions"
+      },
+      {
+        "phrase": "den Gegebenheiten anpassen",
+        "note": "adapt to the conditions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Almost always plural.",
+    "common_mistake": "Confusing with \"Begebenheit\" (an event, incident).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Gegebenheiten",
+    "article": "die",
+    "plural": "Gegebenheiten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8702
+  },
+  {
+    "id": "wk-1663",
+    "type": "noun",
+    "de": "Unmut",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Leadership & Culture",
+    "meaning_en": "displeasure, discontent",
+    "meaning_my": "မကျေနပ်မှု",
+    "example_de": "Die neue Pausenregelung sorgt im Team für Unmut.",
+    "example_en": "The new break rule is causing discontent in the team.",
+    "example_my": "နားချိန်စည်းမျဉ်းအသစ်ကြောင့် အဖွဲ့ထဲမှာ မကျေနပ်မှုတွေ ဖြစ်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "für Unmut sorgen",
+        "note": "cause discontent"
+      },
+      {
+        "phrase": "seinem Unmut Luft machen",
+        "note": "vent one's displeasure"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal/journalistic; colloquially \"Ärger\" or \"Frust\".",
+    "common_mistake": "Using a plural – Unmut has none.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Unmut",
+    "article": "der",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8662
+  },
+  {
+    "id": "wk-1664",
+    "type": "noun",
+    "de": "Verbindlichkeit",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Meetings & Communication",
+    "meaning_en": "reliability, commitment; (pl.) liabilities, debts",
+    "meaning_my": "ကတိတည်မှု၊ (အများကိန်း) ပေးရန်ကြွေးမြီ",
+    "example_de": "In unserem Team ist Verbindlichkeit wichtig: Was besprochen ist, wird gemacht.",
+    "example_en": "Reliability is important in our team: what has been agreed is done.",
+    "example_my": "ကျွန်မတို့အဖွဲ့မှာ ကတိတည်ဖို့ အရေးကြီးတယ် – ပြောထားတာ လုပ်ရမယ်။",
+    "collocations": [
+      {
+        "phrase": "Verbindlichkeit zeigen",
+        "note": "show commitment"
+      },
+      {
+        "phrase": "finanzielle Verbindlichkeiten",
+        "note": "financial liabilities"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Singular = being reliable; plural = debts (in banking).",
+    "common_mistake": "Reading the plural in a bank letter as \"commitments\" – it means debts.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Verbindlichkeit",
+    "article": "die",
+    "plural": "Verbindlichkeiten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8705
+  },
+  {
+    "id": "wk-1665",
+    "type": "noun",
+    "de": "Wohlwollen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Leadership & Culture",
+    "meaning_en": "goodwill, benevolence",
+    "meaning_my": "စေတနာ၊ ကောင်းမွန်သော သဘောထား",
+    "example_de": "Die neue Kollegin wurde mit viel Wohlwollen aufgenommen.",
+    "example_en": "The new colleague was received with a lot of goodwill.",
+    "example_my": "လုပ်ဖော်ကိုင်ဖက်အသစ်ကို စေတနာအပြည့်နဲ့ လက်ခံခဲ့ကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit Wohlwollen",
+        "note": "with goodwill"
+      },
+      {
+        "phrase": "auf jemandes Wohlwollen angewiesen sein",
+        "note": "depend on someone's goodwill"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adjective: wohlwollend (e.g. in a job reference).",
+    "common_mistake": "Spelling: Wohlwollen with \"hl\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Wohlwollen",
+    "article": "das",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8707
+  },
+  {
+    "id": "wk-1666",
+    "type": "noun",
+    "de": "Schieflage",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Hospital Administration",
+    "meaning_en": "imbalance; (financial) trouble",
+    "meaning_my": "မမျှတမှု၊ (ငွေကြေး) အခက်အခဲ",
+    "example_de": "Das Krankenhaus ist finanziell in eine Schieflage geraten.",
+    "example_en": "The hospital has got into financial difficulties.",
+    "example_my": "ဆေးရုံက ငွေကြေးအခက်အခဲထဲ ရောက်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "in Schieflage geraten",
+        "note": "get into difficulties"
+      },
+      {
+        "phrase": "eine soziale Schieflage",
+        "note": "a social imbalance"
+      }
+    ],
+    "register": "neutral",
+    "notes": "News word; also for unfair distribution of work.",
+    "common_mistake": "Using it for a crooked picture – that is \"schief hängen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Schieflage",
+    "article": "die",
+    "plural": "Schieflagen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8708
+  },
+  {
+    "id": "wk-1667",
+    "type": "noun",
+    "de": "Erwägung",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Meetings & Communication",
+    "meaning_en": "consideration",
+    "meaning_my": "စဉ်းစားဆင်ခြင်ခြင်း",
+    "example_de": "Eine Versetzung in den OP ziehe ich ernsthaft in Erwägung.",
+    "example_en": "I am seriously considering a transfer to theatre.",
+    "example_my": "ခွဲစိတ်ခန်းကို ပြောင်းဖို့ ကျွန်မ အလေးအနက် စဉ်းစားနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas in Erwägung ziehen",
+        "note": "consider something"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Almost always in the phrase \"in Erwägung ziehen\".",
+    "common_mistake": "Saying \"in Betracht nehmen\" – it is \"in Betracht ziehen\" or \"in Erwägung ziehen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Erwägung",
+    "article": "die",
+    "plural": "Erwägungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8664
+  },
+  {
+    "id": "wk-1668",
+    "type": "noun",
+    "de": "Arbeitsverdichtung",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Shift Life & Workload Phrases",
+    "meaning_en": "work intensification (more tasks in the same time)",
+    "meaning_my": "အချိန်တူအတွင်း အလုပ်ပိုများလာခြင်း",
+    "example_de": "Durch die Arbeitsverdichtung bleibt kaum Zeit für Gespräche mit Patienten.",
+    "example_en": "Because of work intensification there is hardly time to talk to patients.",
+    "example_my": "အလုပ်တွေ ပိုထူထပ်လာတာကြောင့် လူနာတွေနဲ့ စကားပြောဖို့ အချိန်မရှိသလောက်ပဲ။",
+    "collocations": [
+      {
+        "phrase": "zunehmende Arbeitsverdichtung",
+        "note": "increasing work intensification"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Frequent in union and nursing debates.",
+    "common_mistake": "Using \"mehr Arbeit\" in writing – Arbeitsverdichtung names the exact problem.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Arbeitsverdichtung",
+    "article": "die",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8710
+  },
+  {
+    "id": "wk-1669",
+    "type": "noun",
+    "de": "Selbstreflexion",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "self-reflection",
+    "meaning_my": "ကိုယ့်ကိုယ်ကို ပြန်လည်သုံးသပ်ခြင်း",
+    "example_de": "Im Mitarbeitergespräch geht es auch um Selbstreflexion.",
+    "example_en": "The appraisal is also about self-reflection.",
+    "example_my": "ဝန်ထမ်းဆွေးနွေးပွဲမှာ ကိုယ့်ကိုယ်ကို ပြန်သုံးသပ်ခြင်းလည်း ပါဝင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Fähigkeit zur Selbstreflexion",
+        "note": "ability to self-reflect"
+      },
+      {
+        "phrase": "sich selbst reflektieren",
+        "note": "reflect on oneself"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Standard word in nursing education and appraisals.",
+    "common_mistake": "Spelling: Reflexion with x (not ct).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Selbstreflexion",
+    "article": "die",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8711
+  },
+  {
+    "id": "wk-1670",
+    "type": "noun",
+    "de": "Rollenverständnis",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Interprofessional Coordination",
+    "meaning_en": "understanding of one's role",
+    "meaning_my": "ကိုယ့်အခန်းကဏ္ဍကို နားလည်မှု",
+    "example_de": "Das Rollenverständnis der Pflege hat sich in den letzten Jahren verändert.",
+    "example_en": "The understanding of the nursing role has changed in recent years.",
+    "example_my": "သူနာပြုတွေရဲ့ အခန်းကဏ္ဍအပေါ် နားလည်မှုက လွန်ခဲ့တဲ့နှစ်တွေမှာ ပြောင်းလဲလာတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein klares Rollenverständnis",
+        "note": "a clear understanding of one's role"
+      },
+      {
+        "phrase": "das berufliche Rollenverständnis",
+        "note": "professional self-image"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common topic for nurses from abroad: tasks in Germany may differ from home.",
+    "common_mistake": "Saying \"Rollenverstehen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Rollenverständnis",
+    "article": "das",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8712
+  },
+  {
+    "id": "wk-1671",
+    "type": "noun",
+    "de": "Konfliktfähigkeit",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "ability to handle conflict",
+    "meaning_my": "ပဋိပက္ခကို ကိုင်တွယ်နိုင်စွမ်း",
+    "example_de": "In der Stellenanzeige werden Teamgeist und Konfliktfähigkeit verlangt.",
+    "example_en": "The job ad asks for team spirit and the ability to deal with conflict.",
+    "example_my": "အလုပ်ခေါ်ကြော်ငြာမှာ အဖွဲ့လိုက်စိတ်ဓာတ်နဲ့ ပဋိပက္ခကို ကိုင်တွယ်နိုင်စွမ်း လိုအပ်တယ်လို့ ဆိုထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "Konfliktfähigkeit zeigen",
+        "note": "show conflict skills"
+      },
+      {
+        "phrase": "Teamfähigkeit",
+        "note": "team skills"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Typical soft skill in job ads and references.",
+    "common_mistake": "Translating as \"able to start conflicts\" – it means handling them well.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Konfliktfähigkeit",
+    "article": "die",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8713
+  },
+  {
+    "id": "wk-1672",
+    "type": "noun",
+    "de": "Personalgespräch",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "meeting with HR/management about an employee (often about a problem)",
+    "meaning_my": "ဝန်ထမ်းရေးရာ ဆွေးနွေးပွဲ",
+    "example_de": "Nach der Beschwerde wurde sie zu einem Personalgespräch eingeladen.",
+    "example_en": "After the complaint she was invited to a meeting with HR.",
+    "example_my": "တိုင်ကြားမှုပြီးနောက် သူမကို ဝန်ထမ်းရေးရာ ဆွေးနွေးပွဲကို ခေါ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "zu einem Personalgespräch eingeladen werden",
+        "note": "be called to an HR meeting"
+      },
+      {
+        "phrase": "ein Personalgespräch führen",
+        "note": "hold an HR meeting"
+      }
+    ],
+    "register": "neutral",
+    "notes": "You may bring a works council member (Betriebsrat) to such a meeting.",
+    "common_mistake": "Confusing with the routine \"Mitarbeitergespräch\" (appraisal).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Personalgespräch",
+    "article": "das",
+    "plural": "Personalgespräche",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8714
+  },
+  {
+    "id": "wk-1673",
+    "type": "noun",
+    "de": "Freistellung",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Kündigung & Arbeitsrecht",
+    "meaning_en": "release from work duties (paid or unpaid leave)",
+    "meaning_my": "အလုပ်တာဝန်မှ ကင်းလွတ်ခွင့်",
+    "example_de": "Für die Prüfung bekomme ich eine bezahlte Freistellung.",
+    "example_en": "I get paid leave for the exam.",
+    "example_my": "စာမေးပွဲအတွက် လစာပေးပြီး အလုပ်မှ ကင်းလွတ်ခွင့် ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Freistellung beantragen",
+        "note": "apply for leave"
+      },
+      {
+        "phrase": "unter Freistellung",
+        "note": "with release from duties"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also used after a resignation: \"bis zum Vertragsende freigestellt\".",
+    "common_mistake": "Thinking Freistellung always means being fired – it is often a normal leave.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Freistellung",
+    "article": "die",
+    "plural": "Freistellungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8715
+  },
+  {
+    "id": "wk-1674",
+    "type": "noun",
+    "de": "Mehrarbeit",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Pay & Benefits",
+    "meaning_en": "extra work, overtime (formal/legal)",
+    "meaning_my": "အချိန်ပိုအလုပ် (တရားဝင်စကား)",
+    "example_de": "Mehrarbeit muss vorher von der Leitung angeordnet werden.",
+    "example_en": "Extra work has to be ordered by management in advance.",
+    "example_my": "အချိန်ပိုအလုပ်ကို စီမံသူက ကြိုတင်ညွှန်ကြားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "Mehrarbeit leisten",
+        "note": "work extra hours"
+      },
+      {
+        "phrase": "Mehrarbeit vergüten",
+        "note": "pay for extra work"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal synonym of \"Überstunden\" in contracts.",
+    "common_mistake": "Using a plural – say \"Überstunden\" for counting hours.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Mehrarbeit",
+    "article": "die",
+    "plural": "–",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8716
+  },
+  {
+    "id": "wk-1675",
+    "type": "noun",
+    "de": "Wiedereingliederung",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Shift Swaps, Sick Leave & Roster Emails",
+    "meaning_en": "gradual return to work after long illness",
+    "meaning_my": "ရေရှည်နာမကျန်းပြီးနောက် အလုပ်သို့ အဆင့်လိုက် ပြန်ဝင်ခြင်း",
+    "example_de": "Nach der langen Krankheit beginnt sie mit einer stufenweisen Wiedereingliederung.",
+    "example_en": "After the long illness she is starting a gradual return to work.",
+    "example_my": "ကြာမြင့်စွာ နာမကျန်းပြီးနောက် သူမ အဆင့်လိုက် အလုပ်ပြန်ဝင်ခြင်းကို စတင်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "stufenweise Wiedereingliederung",
+        "note": "graded return (Hamburger Modell)"
+      },
+      {
+        "phrase": "das BEM-Gespräch",
+        "note": "return-to-work interview"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Also called the \"Hamburger Modell\": hours increase step by step.",
+    "common_mistake": "Confusing with \"Integration\" (integration of migrants).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Wiedereingliederung",
+    "article": "die",
+    "plural": "Wiedereingliederungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8717
+  },
+  {
+    "id": "wk-1676",
+    "type": "verb",
+    "de": "erwägen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Problem-Solving & Decision Verbs",
+    "meaning_en": "to consider, to weigh up",
+    "meaning_my": "စဉ်းစားဆင်ခြင်သည်",
+    "example_de": "Die Ärztin erwägt, die Therapie umzustellen.",
+    "example_en": "The doctor is considering changing the therapy.",
+    "example_my": "ဆရာဝန်မက ကုထုံးကို ပြောင်းဖို့ စဉ်းစားနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "ernsthaft erwägen",
+        "note": "seriously consider"
+      },
+      {
+        "phrase": "eine Möglichkeit erwägen",
+        "note": "consider an option"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Strong verb: erwägen – erwog – erwogen.",
+    "common_mistake": "Saying \"erwägte\" – the past is \"erwog\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "erwägt",
+    "praeteritum": "erwog",
+    "partizip2": "erwogen",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) erwägen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8666
+  },
+  {
+    "id": "wk-1677",
+    "type": "verb",
+    "de": "untermauern",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Clinical Documentation Phrases",
+    "meaning_en": "to back up, to substantiate",
+    "meaning_my": "အထောက်အထားဖြင့် ခိုင်မာစေသည်",
+    "example_de": "Bitte untermauern Sie Ihre Einschätzung mit Messwerten.",
+    "example_en": "Please back up your assessment with measured values.",
+    "example_my": "ရှင့်ရဲ့ အကဲဖြတ်ချက်ကို တိုင်းတာရလဒ်တွေနဲ့ ခိုင်မာအောင် ပြပါ။",
+    "collocations": [
+      {
+        "phrase": "eine Aussage untermauern",
+        "note": "substantiate a statement"
+      },
+      {
+        "phrase": "mit Fakten untermauern",
+        "note": "back up with facts"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Inseparable: \"Sie untermauert ihre Aussage\".",
+    "common_mistake": "Separating it: \"mauert … unter\" is wrong.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "untermauern",
+    "praeteritum": "untermauerte",
+    "partizip2": "untermauert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) mit etwas (Dat) untermauern",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8718
+  },
+  {
+    "id": "wk-1678",
+    "type": "verb",
+    "de": "sich vergewissern",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Escalation & Clarifying Orders",
+    "meaning_en": "to make sure, to verify",
+    "meaning_my": "သေချာအောင် စစ်ဆေးသည်",
+    "example_de": "Ich vergewissere mich noch einmal, dass es der richtige Patient ist.",
+    "example_en": "I make sure once more that it is the right patient.",
+    "example_my": "လူနာမှန်ကန်ကြောင်း ကျွန်မ နောက်တစ်ခါ သေချာအောင် စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "sich vergewissern, dass …",
+        "note": "make sure that …"
+      },
+      {
+        "phrase": "sich einer Sache vergewissern",
+        "note": "make sure of sth"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal synonym of \"sicherstellen\" / \"nachprüfen\". Key word for patient safety.",
+    "common_mistake": "Forgetting \"sich\": \"Ich vergewissere mich\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "vergewissere mich",
+    "praeteritum": "vergewisserte sich",
+    "partizip2": "sich vergewissert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": true,
+    "valency": "sich (Gen) vergewissern / sich vergewissern, dass …",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8722
+  },
+  {
+    "id": "wk-1679",
+    "type": "verb",
+    "de": "sich behaupten",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Professional Boundaries, Escalation & Feedback",
+    "meaning_en": "to hold one's own, to assert oneself",
+    "meaning_my": "မိမိကိုယ်ကို ရပ်တည်နိုင်သည်",
+    "example_de": "Als neue Kollegin musste ich mich erst im Team behaupten.",
+    "example_en": "As a new colleague I first had to hold my own in the team.",
+    "example_my": "အသစ်ရောက်တဲ့ လုပ်ဖော်ကိုင်ဖက်အနေနဲ့ အဖွဲ့ထဲမှာ ကိုယ့်ကိုယ်ကို ရပ်တည်နိုင်အောင် အရင်လုပ်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "sich durchsetzen",
+        "note": "get one's way"
+      },
+      {
+        "phrase": "sich behaupten gegen",
+        "note": "stand up to"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Without \"sich\", \"behaupten\" means \"to claim\".",
+    "common_mistake": "Mixing up \"behaupten\" (claim) and \"sich behaupten\" (hold one's own).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "behaupten",
+    "praeteritum": "behauptete sich",
+    "partizip2": "sich behauptet",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": true,
+    "valency": "sich gegen jemanden/etwas (Akk) behaupten",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8558
+  },
+  {
+    "id": "wk-1680",
+    "type": "verb",
+    "de": "verinnerlichen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Onboarding & Mentoring",
+    "meaning_en": "to internalise",
+    "meaning_my": "စိတ်ထဲ စွဲမြဲအောင် ကျင့်သားရသည်",
+    "example_de": "Die Hygieneregeln muss man so verinnerlichen, dass man nicht mehr nachdenkt.",
+    "example_en": "You have to internalise the hygiene rules so you no longer think about them.",
+    "example_my": "သန့်ရှင်းရေးစည်းမျဉ်းတွေကို မစဉ်းစားရတော့တဲ့အထိ ကျင့်သားရအောင် လုပ်ရမယ်။",
+    "collocations": [
+      {
+        "phrase": "Regeln verinnerlichen",
+        "note": "internalise rules"
+      },
+      {
+        "phrase": "etwas verinnerlicht haben",
+        "note": "have absorbed something"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Typical in training contexts.",
+    "common_mistake": "Spelling: two \"n\" in the middle: verinnerlichen.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "verinnerlichen",
+    "praeteritum": "verinnerlichte",
+    "partizip2": "verinnerlicht",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) verinnerlichen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8723
+  },
+  {
+    "id": "wk-1681",
+    "type": "verb",
+    "de": "zuspitzen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "to come to a head, to escalate; to sharpen (a point)",
+    "meaning_my": "တင်းမာလာသည်၊ အခြေအနေ ပိုဆိုးလာသည်",
+    "example_de": "Die Lage auf der Intensivstation hat sich am Wochenende zugespitzt.",
+    "example_en": "The situation in the ICU came to a head at the weekend.",
+    "example_my": "အထူးကြပ်မတ်ဆောင်က အခြေအနေက စနေ၊ တနင်္ဂနွေမှာ ပိုတင်းမာလာတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Lage spitzt sich zu",
+        "note": "the situation is escalating"
+      },
+      {
+        "phrase": "zugespitzt formuliert",
+        "note": "to put it bluntly"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"zugespitzt formuliert\" = to exaggerate slightly for effect.",
+    "common_mistake": "Using it without \"sich\" for situations.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zugespitzt",
+    "praeteritum": "spitzte zu",
+    "partizip2": "zugespitzt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "sich zuspitzen; etwas zuspitzen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8724
+  },
+  {
+    "id": "wk-1682",
+    "type": "adj",
+    "de": "maßgeblich",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Leadership & Culture",
+    "meaning_en": "decisive, significant; authoritative",
+    "meaning_my": "အဓိကကျသော၊ ဆုံးဖြတ်ချက်ချရာတွင် အရေးပါသော",
+    "example_de": "Sie war maßgeblich an der Einführung des neuen Konzepts beteiligt.",
+    "example_en": "She played a key role in introducing the new concept.",
+    "example_my": "အစီအစဉ်အသစ်ကို စတင်ရာမှာ သူမက အဓိကကျတဲ့ အခန်းကဏ္ဍကနေ ပါဝင်ခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "maßgeblich beteiligt sein",
+        "note": "play a key role"
+      },
+      {
+        "phrase": "maßgeblich ist …",
+        "note": "what counts is …"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common in job references and reports.",
+    "common_mistake": "Using \"massgeblich\" with ss – in Germany it is ß.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "maßgeblich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8668
+  },
+  {
+    "id": "wk-1683",
+    "type": "adj",
+    "de": "ausschlaggebend",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Problem-Solving & Decision Verbs",
+    "meaning_en": "decisive, crucial",
+    "meaning_my": "ဆုံးဖြတ်ချက်ကို အဆုံးအဖြတ်ပေးသော",
+    "example_de": "Ausschlaggebend für meine Bewerbung war das gute Team.",
+    "example_en": "The good team was the decisive factor for my application.",
+    "example_my": "ကျွန်မ အလုပ်လျှောက်ဖို့ အဆုံးအဖြတ်ပေးခဲ့တာက အဖွဲ့ကောင်းကောင်း ရှိလို့ပါ။",
+    "collocations": [
+      {
+        "phrase": "ausschlaggebend sein für",
+        "note": "be decisive for"
+      },
+      {
+        "phrase": "der ausschlaggebende Grund",
+        "note": "the deciding reason"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Close to \"entscheidend\".",
+    "common_mistake": "Inflecting wrongly: \"der ausschlaggebende Grund\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Ausschlaggebend",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8669
+  },
+  {
+    "id": "wk-1684",
+    "type": "adj",
+    "de": "unumgänglich",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Hospital Compliance & HR",
+    "meaning_en": "unavoidable, essential",
+    "meaning_my": "ရှောင်လွှဲမရသော",
+    "example_de": "Eine Schulung zum neuen Gerät ist unumgänglich.",
+    "example_en": "Training on the new device is essential.",
+    "example_my": "စက်အသစ်အတွက် သင်တန်းက မဖြစ်မနေ လိုအပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "unumgänglich sein",
+        "note": "be unavoidable"
+      },
+      {
+        "phrase": "eine unumgängliche Maßnahme",
+        "note": "an essential measure"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal; spoken \"muss sein\".",
+    "common_mistake": "Confusing with \"unzugänglich\" (inaccessible).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "unumgänglich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8670
+  },
+  {
+    "id": "wk-1685",
+    "type": "adj",
+    "de": "zweckmäßig",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Medical Devices & Ops",
+    "meaning_en": "appropriate, practical, fit for purpose",
+    "meaning_my": "ရည်ရွယ်ချက်နှင့် ကိုက်ညီသော၊ လက်တွေ့ကျသော",
+    "example_de": "Die Kleidung im OP muss vor allem zweckmäßig sein.",
+    "example_en": "Clothing in theatre must above all be practical.",
+    "example_my": "ခွဲစိတ်ခန်းထဲ ဝတ်စုံက အဓိကအားဖြင့် လက်တွေ့အသုံးကျရမယ်။",
+    "collocations": [
+      {
+        "phrase": "zweckmäßig sein",
+        "note": "be practical"
+      },
+      {
+        "phrase": "wirtschaftlich und zweckmäßig",
+        "note": "economical and appropriate"
+      }
+    ],
+    "register": "neutral",
+    "notes": "In German health law, treatment must be \"ausreichend, zweckmäßig und wirtschaftlich\".",
+    "common_mistake": "Using \"praktisch\" in formal writing – \"zweckmäßig\" is the official word.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zweckmäßig",
+    "comparative": "zweckmäßiger",
+    "superlative": "am zweckmäßigsten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8727
+  },
+  {
+    "id": "wk-1686",
+    "type": "adj",
+    "de": "eigenständig",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "independent, autonomous",
+    "meaning_my": "ကိုယ်တိုင် လုပ်ဆောင်နိုင်သော",
+    "example_de": "Nach der Einarbeitung betreut sie eigenständig vier Patienten.",
+    "example_en": "After her induction she independently cares for four patients.",
+    "example_my": "အလုပ်သင်ပြီးနောက် သူမက လူနာလေးယောက်ကို ကိုယ်တိုင် တာဝန်ယူ ပြုစုတယ်။",
+    "collocations": [
+      {
+        "phrase": "eigenständig arbeiten",
+        "note": "work independently"
+      },
+      {
+        "phrase": "eigenständige Entscheidungen",
+        "note": "independent decisions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Positive in appraisals and references.",
+    "common_mistake": "Confusing with \"selbstständig\" (also self-employed).",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "eigenständig",
+    "comparative": "eigenständiger",
+    "superlative": "am eigenständigsten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8671
+  },
+  {
+    "id": "wk-1687",
+    "type": "adj",
+    "de": "vorbildlich",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Feedback & Onboarding",
+    "meaning_en": "exemplary",
+    "meaning_my": "စံနမူနာယူထိုက်သော",
+    "example_de": "Die Dokumentation von Frau Weber ist vorbildlich.",
+    "example_en": "Ms Weber's documentation is exemplary.",
+    "example_my": "Frau Weber ရဲ့ မှတ်တမ်းတင်မှုက စံနမူနာယူထိုက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "vorbildlich arbeiten",
+        "note": "work in an exemplary way"
+      },
+      {
+        "phrase": "das Vorbild",
+        "note": "role model"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Common praise in feedback and in Arbeitszeugnisse.",
+    "common_mistake": "Spelling: vorbildlich with \"d\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "vorbildlich",
+    "comparative": "vorbildlicher",
+    "superlative": "am vorbildlichsten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8672
+  },
+  {
+    "id": "wk-1688",
+    "type": "adj",
+    "de": "nachweislich",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Clinical Documentation Phrases",
+    "meaning_en": "demonstrably, provably",
+    "meaning_my": "သက်သေအထောက်အထားဖြင့် ပြနိုင်သော",
+    "example_de": "Die Maßnahme hat die Zahl der Stürze nachweislich gesenkt.",
+    "example_en": "The measure has demonstrably reduced the number of falls.",
+    "example_my": "ဒီအစီအမံက လူနာလဲကျမှုအရေအတွက်ကို သက်သေပြနိုင်လောက်အောင် လျှော့ချပေးခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "nachweislich wirksam",
+        "note": "demonstrably effective"
+      },
+      {
+        "phrase": "nachweislich falsch",
+        "note": "provably wrong"
+      }
+    ],
+    "register": "neutral",
+    "notes": "From \"nachweisen\" (to prove).",
+    "common_mistake": "Using \"beweisbar\" in reports – \"nachweislich\" is the usual adverb.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "nachweislich",
+    "comparative": "—",
+    "superlative": "—",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8673
+  },
+  {
+    "id": "wk-1689",
+    "type": "phrase",
+    "de": "etwas zur Sprache bringen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Professional Boundaries, Escalation & Feedback",
+    "meaning_en": "to raise an issue",
+    "meaning_my": "ကိစ္စတစ်ခုကို ထုတ်ပြောသည်",
+    "example_de": "Ich möchte die Pausenregelung in der Teamsitzung zur Sprache bringen.",
+    "example_en": "I would like to raise the break rules in the team meeting.",
+    "example_my": "နားချိန်စည်းမျဉ်းအကြောင်းကို အဖွဲ့အစည်းအဝေးမှာ ထုတ်ပြောချင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Problem zur Sprache bringen",
+        "note": "raise a problem"
+      },
+      {
+        "phrase": "zur Sprache kommen",
+        "note": "come up (in discussion)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Polite and professional way to say you will raise a topic.",
+    "common_mistake": "Saying \"zur Sprache machen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "zur Sprache bringen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8675
+  },
+  {
+    "id": "wk-1690",
+    "type": "phrase",
+    "de": "unter vier Augen",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "De-escalation & Difficult Conversations",
+    "meaning_en": "in private, one-to-one",
+    "meaning_my": "နှစ်ယောက်တည်း သီးသန့်",
+    "example_de": "Können wir das bitte unter vier Augen besprechen?",
+    "example_en": "Can we please discuss this in private?",
+    "example_my": "ဒါကို နှစ်ယောက်တည်း သီးသန့် ဆွေးနွေးလို့ ရမလား။",
+    "collocations": [
+      {
+        "phrase": "ein Gespräch unter vier Augen",
+        "note": "a one-to-one conversation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Literally \"under four eyes\". Good for feedback or conflict.",
+    "common_mistake": "Saying \"unter zwei Augen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "unter vier Augen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8561
+  },
+  {
+    "id": "wk-1691",
+    "type": "phrase",
+    "de": "Das sehe ich etwas anders.",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "I see that a little differently (polite disagreement).",
+    "meaning_my": "ကျွန်မကတော့ နည်းနည်း ကွဲပြားတဲ့ အမြင်ရှိပါတယ်။",
+    "example_de": "Das sehe ich etwas anders: Die Lagerung alle zwei Stunden reicht hier nicht.",
+    "example_en": "I see that a little differently: repositioning every two hours is not enough here.",
+    "example_my": "ကျွန်မကတော့ နည်းနည်းကွဲပြားတဲ့ အမြင်ရှိတယ် – ဒီလူနာအတွက် နှစ်နာရီတစ်ခါ နေရာပြောင်းပေးတာ မလုံလောက်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "Da bin ich anderer Meinung.",
+        "note": "I disagree."
+      },
+      {
+        "phrase": "Ich gebe zu bedenken, dass …",
+        "note": "I would point out that …"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Softer than \"Das stimmt nicht\". \"etwas\" makes it polite.",
+    "common_mistake": "Saying \"Ich sehe das anders\" without softener can sound blunt to Germans in hierarchy.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "sehe ich etwas anders",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8562
+  },
+  {
+    "id": "wk-1692",
+    "type": "phrase",
+    "de": "Ich gebe zu bedenken, dass …",
+    "cefr": "C1",
+    "domain": "work",
+    "topic": "Opinions & Gentle Disagreement",
+    "meaning_en": "I would point out that … / Please bear in mind that …",
+    "meaning_my": "… ဆိုတာကို ထည့်စဉ်းစားစေချင်ပါတယ်",
+    "example_de": "Ich gebe zu bedenken, dass die Patientin allein lebt.",
+    "example_en": "I would point out that the patient lives alone.",
+    "example_my": "လူနာက တစ်ယောက်တည်း နေတာကို ထည့်စဉ်းစားစေချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "zu bedenken geben",
+        "note": "point out (a concern)"
+      },
+      {
+        "phrase": "Bedenken äußern",
+        "note": "voice concerns"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Formal; ideal for raising a concern with doctors before discharge.",
+    "common_mistake": "Saying \"Ich gebe zu denken\" – it is \"zu bedenken\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "gebe zu bedenken",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8676
+  },
+  {
+    "id": "wk-1693",
+    "type": "noun",
+    "de": "Hessisches Landesamt für Gesundheit und Pflege",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "Hessian State Office for Health and Care (HLfGP) – the authority for recognising foreign nursing qualifications in Hessen",
+    "meaning_my": "Hessen ပြည်နယ် ကျန်းမာရေးနှင့် စောင့်ရှောက်မှုရုံး (HLfGP) – နိုင်ငံခြား သူနာပြုအရည်အချင်း အသိအမှတ်ပြုရေး တာဝန်ခံ",
+    "example_de": "Meinen Antrag auf Anerkennung habe ich an das Hessische Landesamt für Gesundheit und Pflege geschickt.",
+    "example_en": "I sent my application for recognition to the Hessian State Office for Health and Care.",
+    "example_my": "အသိအမှတ်ပြုလျှောက်လွှာကို Hessisches Landesamt für Gesundheit und Pflege (HLfGP) ကို ပို့ခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "das HLfGP",
+        "note": "abbreviation"
+      },
+      {
+        "phrase": "der Antrag auf Anerkennung",
+        "note": "application for recognition"
+      },
+      {
+        "phrase": "die Eingangsbestätigung",
+        "note": "acknowledgement of receipt"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Seat: Darmstadt (Dezernat Pflegeberufe). Everyone says \"das HLfGP\" or \"das Landesamt\".",
+    "common_mistake": "Sending nursing recognition papers to the Ärztekammer – that is only for doctors.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Hessische Landesamt für Gesundheit und Pflege",
+    "tier": "specialist",
+    "article": "das",
+    "plural": "–",
+    "tier_basis": "ai_estimate",
+    "study_order": 8691
+  },
+  {
+    "id": "wk-1694",
+    "type": "noun",
+    "de": "Minijob",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Pay & Benefits",
+    "meaning_en": "mini-job (small job with low monthly earnings and simplified rules)",
+    "meaning_my": "လစဉ်ဝင်ငွေနည်းသော အချိန်ပိုင်းအလုပ်ငယ် (Minijob)",
+    "example_de": "Neben dem Studium hat er einen Minijob im Supermarkt.",
+    "example_en": "Alongside his studies he has a mini-job at the supermarket.",
+    "example_my": "ကျောင်းတက်ရင်းနဲ့ သူက စူပါမားကတ်မှာ Minijob လုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Minijob haben",
+        "note": "have a mini-job"
+      },
+      {
+        "phrase": "die Minijob-Zentrale",
+        "note": "the authority for mini-jobs"
+      }
+    ],
+    "register": "neutral",
+    "notes": "The earnings limit changes over time – check the current limit before you start.",
+    "common_mistake": "Assuming a second job is always tax-free – ask HR first.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Minijob",
+    "tier": "common",
+    "article": "der",
+    "plural": "Minijobs",
+    "tier_basis": "ai_estimate",
+    "study_order": 8658
+  },
+  {
+    "id": "wk-1695",
+    "type": "noun",
+    "de": "Nebenjob",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Pay & Benefits",
+    "meaning_en": "side job, second job",
+    "meaning_my": "ဘေးလုပ်ငန်း၊ ဒုတိယအလုပ်",
+    "example_de": "Für einen Nebenjob braucht man meist die Zustimmung des Arbeitgebers.",
+    "example_en": "For a side job you usually need your employer's consent.",
+    "example_my": "ဘေးလုပ်ငန်းတစ်ခု လုပ်ဖို့ အလုပ်ရှင်ရဲ့ သဘောတူညီချက် များသောအားဖြင့် လိုတယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Nebenjob anmelden",
+        "note": "register a side job"
+      },
+      {
+        "phrase": "die Nebentätigkeit",
+        "note": "secondary employment (formal)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "The formal word in contracts is \"Nebentätigkeit\".",
+    "common_mistake": "Starting a second job without telling the employer.",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Nebenjob",
+    "tier": "common",
+    "article": "der",
+    "plural": "Nebenjobs",
+    "tier_basis": "ai_estimate",
+    "study_order": 8646
+  },
+  {
+    "id": "wk-1696",
+    "type": "noun",
+    "de": "Dienstreise",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Hospital Administration",
+    "meaning_en": "business trip",
+    "meaning_my": "ရုံးတာဝန်ဖြင့် ခရီးသွားခြင်း",
+    "example_de": "Die Fahrt zur Fortbildung in Frankfurt gilt als Dienstreise.",
+    "example_en": "The trip to the training course in Frankfurt counts as a business trip.",
+    "example_my": "ဖရန့်ဖွတ်က သင်တန်းကို သွားတာကို ရုံးတာဝန်ခရီးအဖြစ် သတ်မှတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Dienstreise beantragen",
+        "note": "apply for a business trip"
+      },
+      {
+        "phrase": "die Reisekostenabrechnung",
+        "note": "travel expense claim"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Keep tickets and receipts for the Reisekostenabrechnung.",
+    "common_mistake": "Calling it \"Geschäftsreise\" in a hospital – fine, but public employers say \"Dienstreise\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Dienstreise",
+    "tier": "common",
+    "article": "die",
+    "plural": "Dienstreisen",
+    "tier_basis": "ai_estimate",
+    "study_order": 8647
+  },
+  {
+    "id": "wk-1697",
+    "type": "noun",
+    "de": "Blaue Karte EU",
+    "cefr": "B2",
+    "domain": "work",
+    "topic": "Career & Applications",
+    "meaning_en": "EU Blue Card (residence permit for qualified workers)",
+    "meaning_my": "EU Blue Card (အရည်အချင်းရှိ အလုပ်သမား နေထိုင်ခွင့်)",
+    "example_de": "Mit der Blauen Karte EU kann man unter bestimmten Bedingungen schneller eine Niederlassungserlaubnis bekommen.",
+    "example_en": "With the EU Blue Card you can, under certain conditions, get permanent residence faster.",
+    "example_my": "EU Blue Card ရှိရင် သတ်မှတ်ချက်အချို့နဲ့ ကိုက်ညီရင် အမြဲတမ်းနေထိုင်ခွင့်ကို ပိုမြန်မြန် ရနိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Blaue Karte beantragen",
+        "note": "apply for the Blue Card"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Conditions (salary threshold, degree) change – check the current rules at the Ausländerbehörde.",
+    "common_mistake": "Declining it as \"die Blaue Karte\" → dative \"der Blauen Karte\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude for life and non-clinical work in Hessen (authority names checked on hessen.de / rmv.de pages); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Blauen Karte EU",
+    "tier": "specialist",
+    "article": "die",
+    "plural": "–",
+    "tier_basis": "ai_estimate",
+    "study_order": 8695
+  }
+]
