@@ -37,14 +37,20 @@
     "plural": "Wunden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 353,
+    "study_order": 339,
     "zipf": 4.28,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -85,14 +91,20 @@
     "plural": "Verletzungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 181,
+    "study_order": 176,
     "zipf": 4.57,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -133,14 +145,20 @@
     "plural": "Notfälle",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 457,
+    "study_order": 444,
     "zipf": 4.16,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -181,14 +199,19 @@
     "plural": "Infektionen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 448,
+    "study_order": 435,
     "zipf": 4.19,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -229,13 +252,18 @@
     "plural": "Flüssigkeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 393,
+    "study_order": 412,
     "zipf": 4.1,
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -276,13 +304,19 @@
     "plural": "Untersuchungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 48,
+    "study_order": 58,
     "zipf": 4.82,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -323,12 +357,16 @@
     "plural": "Entlassungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 505,
+    "study_order": 526,
     "zipf": 4.0,
     "textbooks": [
       "b1b2",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -365,12 +403,15 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 516,
+    "study_order": 506,
     "zipf": 4.08,
     "textbooks": [
       "b1b2",
       "kik",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -415,14 +456,19 @@
     "valency": "etwas (Akk) reinigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 499,
+    "study_order": 486,
     "zipf": 4.1,
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -463,7 +509,7 @@
     "valency": "etwas (Akk) verharmlosen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 3964,
+    "study_order": 4095,
     "zipf": 3.45
   }
 ]

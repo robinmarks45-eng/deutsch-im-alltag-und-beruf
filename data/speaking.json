@@ -1115,6 +1115,126 @@
       "example_de": "Das Licht bleibt ein bisschen an, die Klingel liegt hier. Brauchen Sie noch etwas für die Nacht?",
       "example_en": "The light stays on a little; the bell is here. Do you need anything else for the night?",
       "note": "Evening round: bell, light, water, glasses, urinal within reach."
+    },
+    {
+      "id": "sp-d94",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Guten Morgen, Frau …, ich bin … und heute für Sie da.",
+      "en": "Good morning, Mrs …, I'm … and I'm looking after you today.",
+      "my": "မင်္ဂလာနံနက်ပါ Frau …၊ ကျွန်မ … ပါ၊ ဒီနေ့ ရှင့်ကို စောင့်ရှောက်ပေးမှာပါ။",
+      "example_de": "Guten Morgen, Frau Lenz, ich bin Yamin und heute für Sie da. Haben Sie gut geschlafen?",
+      "example_en": "Good morning, Mrs Lenz, I'm Yamin and I'm looking after you today. Did you sleep well?",
+      "note": "Name yourself every time: residents with dementia may not remember you from yesterday."
+    },
+    {
+      "id": "sp-d95",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Sie sind hier in Ihrem Zuhause.",
+      "en": "You are at home here.",
+      "my": "ဒီမှာ ရှင့်အိမ်ပါ။",
+      "example_de": "Keine Sorge, Sie sind hier in Ihrem Zuhause. Ihr Zimmer ist gleich dort, mit Ihrem Bild an der Tür.",
+      "example_en": "Don't worry, you're at home here. Your room is just there, with your picture on the door.",
+      "note": "Calm orientation without arguing. Avoid \"Sie wohnen jetzt im Heim\" if it upsets."
+    },
+    {
+      "id": "sp-d96",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Was möchten Sie heute anziehen?",
+      "en": "What would you like to wear today?",
+      "my": "ဒီနေ့ ဘာဝတ်ချင်လဲ။",
+      "example_de": "Was möchten Sie heute anziehen – die blaue Bluse oder den grünen Pullover?",
+      "example_en": "What would you like to wear today – the blue blouse or the green jumper?",
+      "note": "Offer two choices, not an open question: easier for people with dementia, and it keeps self-determination."
+    },
+    {
+      "id": "sp-d97",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Das machen Sie schon sehr gut, ich helfe nur hier.",
+      "en": "You're doing that very well; I'll just help here.",
+      "my": "ကိုယ်တိုင် တော်တော်ကောင်းကောင်း လုပ်နိုင်တယ်၊ ဒီနေရာလေးပဲ ကူမယ်။",
+      "example_de": "Das Gesicht waschen Sie schon sehr gut, ich helfe nur hier am Rücken.",
+      "example_en": "You wash your face very well; I'll just help here with your back.",
+      "note": "Enabling care (aktivierende Pflege): praise what the person can still do."
+    },
+    {
+      "id": "sp-d98",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Sie machen sich Sorgen um …, nicht wahr?",
+      "en": "You're worried about …, aren't you?",
+      "my": "… အတွက် စိတ်ပူနေတာ မဟုတ်လား။",
+      "example_de": "Sie wollen nach Hause zu den Kindern. Sie machen sich Sorgen um die Kinder, nicht wahr?",
+      "example_en": "You want to go home to the children. You're worried about the children, aren't you?",
+      "note": "Validation: name the feeling instead of correcting the facts."
+    },
+    {
+      "id": "sp-d99",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Erzählen Sie mir doch von früher.",
+      "en": "Tell me about the old days.",
+      "my": "အရင်ကအကြောင်း ပြောပြပါဦး။",
+      "example_de": "Erzählen Sie mir doch von früher, Herr Pohl. Wie war das in Ihrer Bäckerei?",
+      "example_en": "Tell me about the old days, Mr Pohl. What was it like in your bakery?",
+      "note": "Biography work: questions about old skills and places open conversation."
+    },
+    {
+      "id": "sp-d100",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Ihre Mutter hatte heute einen ruhigen Tag.",
+      "en": "Your mother had a quiet day today.",
+      "my": "ဒီနေ့ အမေ အေးအေးဆေးဆေး နေခဲ့ပါတယ်။",
+      "example_de": "Ihre Mutter hatte heute einen ruhigen Tag, sie hat gut gegessen und beim Singkreis mitgemacht.",
+      "example_en": "Your mother had a quiet day today; she ate well and joined in the singing group.",
+      "note": "For relatives: start with something concrete and positive, then any concerns."
+    },
+    {
+      "id": "sp-d101",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B2",
+      "register": "formal",
+      "de": "Mir ist aufgefallen, dass sie in letzter Zeit weniger trinkt.",
+      "en": "I've noticed she has been drinking less recently.",
+      "my": "သူမ မကြာသေးခင်က ရေနည်းနည်း သောက်တာ သတိထားမိတယ်။",
+      "example_de": "Mir ist aufgefallen, dass Ihre Mutter in letzter Zeit weniger trinkt. Wir haben einen Trinkplan angelegt.",
+      "example_en": "I've noticed your mother has been drinking less recently. We've started a fluid plan.",
+      "note": "Observation + what we already do, then involve the family."
+    },
+    {
+      "id": "sp-d102",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B2",
+      "register": "formal",
+      "de": "Ich gebe das an die Pflegefachkraft weiter.",
+      "en": "I'll pass that on to the registered nurse.",
+      "my": "ဒါကို အရည်အချင်းပြည့် သူနာပြုဆီ ဆက်ပြောပေးမယ်။",
+      "example_de": "Ihre Frage zu den Tabletten gebe ich an die Pflegefachkraft weiter, sie ruft Sie heute noch an.",
+      "example_en": "I'll pass your question about the tablets on to the registered nurse; she'll call you today.",
+      "note": "Know your role: medication questions go to the qualified nurse or GP."
+    },
+    {
+      "id": "sp-d103",
+      "category": "Care home (Altenpflege)",
+      "cefr": "B2",
+      "register": "formal",
+      "de": "Bewohnerin wirkt heute unruhiger als sonst.",
+      "en": "Resident appears more restless than usual today.",
+      "my": "နေထိုင်သူက ဒီနေ့ ပုံမှန်ထက် ပိုဂနာမငြိမ် ဖြစ်ပုံရတယ်။",
+      "example_de": "Bewohnerin wirkt seit dem Mittag unruhiger als sonst, ruft häufig, Temperatur 37,9 °C, Hausarzt informiert.",
+      "example_en": "Resident has seemed more restless than usual since noon, calls out often, temperature 37.9 °C, GP informed.",
+      "note": "Care-report style: describe behaviour + measurable sign + what you did."
     }
   ],
   "repair": [
@@ -1608,6 +1728,36 @@
         "Möchten Sie lieber Tee oder Wasser"
       ],
       "model_answer": "Frau Berg, das Mittagessen ist da. Ich setze Sie zum Essen auf, so können Sie besser schlucken. Heute gibt es Kartoffelbrei mit Gemüse. Soll ich Ihnen helfen, oder probieren Sie es erst allein? Lassen Sie sich Zeit, wir haben keine Eile. Möchten Sie lieber Tee oder Wasser dazu? Sie haben heute noch nicht viel getrunken. Ich schreibe nachher ins Protokoll, wie viel Sie gegessen und getrunken haben."
+    },
+    {
+      "id": "sp-p22",
+      "domain": "medical",
+      "cefr": "B1",
+      "seconds": 90,
+      "title": "Morning in the Care Home",
+      "instruction": "Frau Lenz (84, dementia) is still in bed and says she must go to work. Greet her, calm her using validation, offer a choice of clothes and support her to wash herself.",
+      "target_chunks": [
+        "heute für Sie da",
+        "Sie machen sich Sorgen",
+        "Was möchten Sie heute anziehen",
+        "Das machen Sie schon sehr gut"
+      ],
+      "model_answer": "Guten Morgen, Frau Lenz, ich bin Yamin und heute für Sie da. Sie möchten zur Arbeit? Sie waren immer sehr fleißig. Sie machen sich Sorgen, dass Sie zu spät kommen, nicht wahr? Heute ist Sonntag, heute haben alle frei. Wollen wir uns erst einmal in Ruhe fertig machen? Was möchten Sie heute anziehen, die blaue Bluse oder den grünen Pullover? Hier ist der Waschlappen. Das machen Sie schon sehr gut, ich helfe nur am Rücken. Danach gehen wir zusammen zum Frühstück."
+    },
+    {
+      "id": "sp-p23",
+      "domain": "medical",
+      "cefr": "B2",
+      "seconds": 90,
+      "title": "Talking with a Resident's Daughter",
+      "instruction": "The daughter of Herr Pohl (88) visits. Tell her how her father is doing, mention that he drinks too little and ask what he liked to drink in the past. Pass a medication question on correctly.",
+      "target_chunks": [
+        "hatte heute einen ruhigen Tag",
+        "Mir ist aufgefallen",
+        "Trinkplan",
+        "Ich gebe das an die Pflegefachkraft weiter"
+      ],
+      "model_answer": "Guten Tag, Frau Pohl. Ihr Vater hatte heute einen ruhigen Tag, er war beim Gedächtnistraining und hat viel erzählt. Mir ist aufgefallen, dass er in letzter Zeit zu wenig trinkt. Wir haben deshalb einen Trinkplan angelegt. Wissen Sie, was er früher gern getrunken hat? Vielleicht Malzbier oder Apfelschorle? Zu den neuen Tabletten kann ich Ihnen leider nichts Genaues sagen. Ich gebe das an die Pflegefachkraft weiter, sie ruft Sie heute Nachmittag an."
     }
   ]
 }

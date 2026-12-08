@@ -24,15 +24,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Grundpflege",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2291,
+    "study_order": 2307,
     "zipf": 1.94
   },
   {
@@ -64,16 +66,22 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "wasche",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 124,
+    "study_order": 115,
     "zipf": 4.37
   },
   {
@@ -101,13 +109,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "train"
     ],
     "cloze": "Ganzkörperwäsche",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3157,
+    "study_order": 3202,
     "zipf": 1.58
   },
   {
@@ -141,7 +150,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3669,
+    "study_order": 3771,
     "zipf": 0.0
   },
   {
@@ -172,13 +181,14 @@
       "b1b2",
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Einmalwaschlappen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2722,
+    "study_order": 2753,
     "zipf": 2.06
   },
   {
@@ -208,13 +218,15 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ],
     "cloze": "Waschlotion",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3366,
+    "study_order": 3407,
     "zipf": 1.13
   },
   {
@@ -249,7 +261,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1858,
+    "study_order": 1859,
     "zipf": 2.23
   },
   {
@@ -278,13 +290,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "fokus"
+      "fokus",
+      "train"
     ],
     "cloze": "Zahnersatz",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1516,
+    "study_order": 1459,
     "zipf": 3.03
   },
   {
@@ -318,7 +331,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3223,
+    "study_order": 3263,
     "zipf": 1.44
   },
   {
@@ -347,13 +360,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Mundpflegestäbchen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3500,
+    "study_order": 3565,
     "zipf": 0.8
   },
   {
@@ -383,13 +397,14 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Nagelschere",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2002,
+    "study_order": 1992,
     "zipf": 2.16
   },
   {
@@ -417,15 +432,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Nagelfeile",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1988,
+    "study_order": 1980,
     "zipf": 2.17
   },
   {
@@ -453,16 +470,19 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Kamm",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 440,
+    "study_order": 407,
     "zipf": 3.68
   },
   {
@@ -496,7 +516,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2895,
+    "study_order": 2948,
     "zipf": 1.85
   },
   {
@@ -524,16 +544,20 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
+      "dik",
       "fokus",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Waschbecken",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 625,
+    "study_order": 587,
     "zipf": 3.41
   },
   {
@@ -561,14 +585,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mibpf"
     ],
     "cloze": "Bademantel",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 755,
+    "study_order": 709,
     "zipf": 3.29
   },
   {
@@ -596,7 +622,9 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "kik"
     ],
@@ -604,7 +632,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 822,
+    "study_order": 770,
     "zipf": 3.22
   },
   {
@@ -632,14 +660,18 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Unterwäsche",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 388,
+    "study_order": 358,
     "zipf": 3.75
   },
   {
@@ -673,7 +705,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3538,
+    "study_order": 3626,
     "zipf": 0.71
   },
   {
@@ -707,7 +739,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2501,
+    "study_order": 2535,
     "zipf": 1.72
   },
   {
@@ -741,13 +773,14 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibpf"
     ],
     "cloze": "Ankleiden",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2133,
+    "study_order": 2125,
     "zipf": 2.57
   },
   {
@@ -779,13 +812,15 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "alten",
+      "fokus",
+      "train"
     ],
     "cloze": "Auskleiden",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1622,
+    "study_order": 1580,
     "zipf": 2.88
   },
   {
@@ -814,16 +849,18 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Bettdecke",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 859,
+    "study_order": 805,
     "zipf": 3.19
   },
   {
@@ -851,16 +888,20 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf"
     ],
     "cloze": "Kopfkissen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 834,
+    "study_order": 781,
     "zipf": 3.21
   },
   {
@@ -890,13 +931,15 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ],
     "cloze": "Bettlaken",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1175,
+    "study_order": 1108,
     "zipf": 2.85
   },
   {
@@ -928,13 +971,17 @@
       "fokus",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Unterlage",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1294,
+    "study_order": 1216,
     "zipf": 3.19
   },
   {
@@ -966,16 +1013,22 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "bezogen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 19,
+    "study_order": 17,
     "zipf": 4.77
   },
   {
@@ -1008,6 +1061,7 @@
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "kik",
       "linie1"
@@ -1016,7 +1070,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2408,
+    "study_order": 2427,
     "zipf": 1.81
   },
   {
@@ -1051,10 +1105,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 520,
+    "study_order": 492,
     "zipf": 4.01,
     "textbooks": [
       "b1b2",
+      "dik",
       "kik"
     ]
   },
@@ -1084,16 +1139,19 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf"
     ],
     "cloze": "Nachttisch",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 992,
+    "study_order": 940,
     "zipf": 3.04
   },
   {
@@ -1127,7 +1185,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3683,
+    "study_order": 3782,
     "zipf": 0.0
   },
   {
@@ -1161,7 +1219,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2803,
+    "study_order": 2851,
     "zipf": 1.98
   },
   {
@@ -1193,13 +1251,16 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Gehstock",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1319,
+    "study_order": 1253,
     "zipf": 2.67
   },
   {
@@ -1227,16 +1288,20 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf"
     ],
     "cloze": "Gehwagen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3028,
+    "study_order": 3083,
     "zipf": 1.73
   },
   {
@@ -1268,13 +1333,14 @@
       "fwt",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Krücken",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 677,
+    "study_order": 635,
     "zipf": 3.33
   },
   {
@@ -1303,13 +1369,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ],
     "cloze": "Hüftprotektor",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3563,
+    "study_order": 3661,
     "zipf": 1.59
   },
   {
@@ -1338,13 +1406,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "fokus"
+      "fokus",
+      "mibpf",
+      "train"
     ],
     "cloze": "Stolperfallen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2278,
+    "study_order": 2294,
     "zipf": 2.44
   },
   {
@@ -1376,13 +1446,14 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Bettpfanne",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3105,
+    "study_order": 3154,
     "zipf": 1.64
   },
   {
@@ -1414,13 +1485,16 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Toilettengang",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2238,
+    "study_order": 2259,
     "zipf": 2.49
   },
   {
@@ -1450,13 +1524,14 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Inkontinenzvorlage",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2923,
+    "study_order": 2972,
     "zipf": 1.78
   },
   {
@@ -1495,7 +1570,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3472,
+    "study_order": 3529,
     "zipf": 2.0
   },
   {
@@ -1526,13 +1601,16 @@
       "b1b2",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Wasserlassen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2515,
+    "study_order": 2549,
     "zipf": 2.2
   },
   {
@@ -1563,13 +1641,14 @@
       "b1b2",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Schnabelbecher",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2068,
+    "study_order": 2065,
     "zipf": 2.64
   },
   {
@@ -1605,7 +1684,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 663,
+    "study_order": 624,
     "zipf": 3.35
   },
   {
@@ -1633,13 +1712,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Flüssigkeitszufuhr",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2370,
+    "study_order": 2392,
     "zipf": 2.35
   },
   {
@@ -1668,13 +1750,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Einfuhrplan",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3274,
+    "study_order": 3310,
     "zipf": 2.35
   },
   {
@@ -1702,13 +1785,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Zwischenmahlzeit",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2476,
+    "study_order": 2513,
     "zipf": 2.25
   },
   {
@@ -1737,13 +1822,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Hauptmahlzeit",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1767,
+    "study_order": 1738,
     "zipf": 2.28
   },
   {
@@ -1771,15 +1858,20 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Kost",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 913,
+    "study_order": 852,
     "zipf": 3.65
   },
   {
@@ -1807,16 +1899,18 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Aufbaukost",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3078,
+    "study_order": 3128,
     "zipf": 2.65
   },
   {
@@ -1845,13 +1939,15 @@
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ],
     "cloze": "mundgerecht",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3316,
+    "study_order": 3360,
     "zipf": 2.26
   },
   {
@@ -1882,13 +1978,15 @@
       "b1b2",
       "fwt",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Nahrungsaufnahme",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1464,
+    "study_order": 1398,
     "zipf": 3.08
   },
   {
@@ -1916,13 +2014,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "alten",
+      "dik",
+      "fokus",
+      "train"
     ],
     "cloze": "Hilfestellung",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1136,
+    "study_order": 1070,
     "zipf": 3.42
   },
   {
@@ -1950,13 +2051,15 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "mib",
+      "mibpf"
     ],
     "cloze": "unselbstständig",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2187,
+    "study_order": 2197,
     "zipf": 2.52
   },
   {
@@ -1984,17 +2087,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Fieber",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 503,
+    "study_order": 494,
     "zipf": 4.1
   },
   {
@@ -2022,17 +2131,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Puls",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 576,
+    "study_order": 571,
     "zipf": 3.99
   },
   {
@@ -2060,17 +2175,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Blutdruck",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 826,
+    "study_order": 810,
     "zipf": 3.77
   },
   {
@@ -2098,15 +2219,18 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Thermometer",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1377,
+    "study_order": 1391,
     "zipf": 3.35
   },
   {
@@ -2135,16 +2259,18 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Ohrthermometer",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3173,
+    "study_order": 3271,
     "zipf": 2.35
   },
   {
@@ -2180,7 +2306,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3907,
+    "study_order": 4039,
     "zipf": 2.0
   },
   {
@@ -2211,8 +2337,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 760,
-    "zipf": 3.82
+    "study_order": 750,
+    "zipf": 3.82,
+    "textbooks": [
+      "alten",
+      "mibpf"
+    ]
   },
   {
     "id": "md-3809",
@@ -2242,10 +2372,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6469,
+    "study_order": 6660,
     "zipf": 0.53,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2274,13 +2407,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Blutdruckmessung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3337,
+    "study_order": 3455,
     "zipf": 2.27
   },
   {
@@ -2308,16 +2443,20 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Blutdruckmessgerät",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3466,
+    "study_order": 3582,
     "zipf": 2.23
   },
   {
@@ -2345,13 +2484,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "mib"
     ],
     "cloze": "Blutzuckermessgerät",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4857,
+    "study_order": 5008,
     "zipf": 1.46
   },
   {
@@ -2381,13 +2521,16 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Hautzustand",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3394,
+    "study_order": 3446,
     "zipf": 1.09
   },
   {
@@ -2418,7 +2561,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1478,
+    "study_order": 1410,
     "zipf": 3.08
   },
   {
@@ -2446,16 +2589,18 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "train"
     ],
     "cloze": "Intimbereich",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1937,
+    "study_order": 1931,
     "zipf": 2.69
   },
   {
@@ -2486,10 +2631,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2764,
+    "study_order": 2791,
     "zipf": 1.53,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -2520,11 +2667,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1411,
+    "study_order": 1350,
     "zipf": 2.61,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "train"
     ]
   },
   {
@@ -2555,7 +2703,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2855,
+    "study_order": 2912,
     "zipf": 1.89
   },
   {
@@ -2586,10 +2734,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 689,
+    "study_order": 648,
     "zipf": 3.33,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mibpf"
     ]
   },
   {
@@ -2624,7 +2773,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1791,
+    "study_order": 1785,
     "zipf": 2.27
   },
   {
@@ -2654,13 +2803,15 @@
     "textbooks": [
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Rasierer",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 980,
+    "study_order": 915,
     "zipf": 3.05
   },
   {
@@ -2691,7 +2842,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1595,
+    "study_order": 1545,
     "zipf": 2.42,
     "textbooks": [
       "b1b2"
@@ -2728,7 +2879,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 940,
+    "study_order": 879,
     "zipf": 3.1
   },
   {
@@ -2759,8 +2910,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1505,
-    "zipf": 2.54
+    "study_order": 1446,
+    "zipf": 2.54,
+    "textbooks": [
+      "alten"
+    ]
   },
   {
     "id": "md-3825",
@@ -2790,10 +2944,13 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 99,
+    "study_order": 91,
     "zipf": 4.44,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -2825,14 +2982,17 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "duschen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 217,
+    "study_order": 200,
     "zipf": 4.11
   },
   {
@@ -2864,16 +3024,21 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "stehen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 137,
+    "study_order": 128,
     "zipf": 4.32
   },
   {
@@ -2911,7 +3076,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1806,
+    "study_order": 1797,
     "zipf": 2.27
   },
   {
@@ -2943,15 +3108,18 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf"
     ],
     "cloze": "setzen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 283,
+    "study_order": 261,
     "zipf": 3.94
   },
   {
@@ -2983,13 +3151,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fokus"
     ],
     "cloze": "bücken",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 796,
+    "study_order": 745,
     "zipf": 3.26
   },
   {
@@ -3020,11 +3189,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1423,
+    "study_order": 1362,
     "zipf": 2.61,
     "textbooks": [
       "b1b2",
-      "kik"
+      "kik",
+      "train"
     ]
   },
   {
@@ -3053,15 +3223,20 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Mobilisation",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2464,
+    "study_order": 2488,
     "zipf": 2.26
   },
   {
@@ -3093,13 +3268,15 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "mobil",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 33,
+    "study_order": 30,
     "zipf": 4.65
   },
   {
@@ -3127,15 +3304,19 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Immobile",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1712,
+    "study_order": 1666,
     "zipf": 2.81
   },
   {
@@ -3169,7 +3350,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1347,
+    "study_order": 1277,
     "zipf": 3.16
   },
   {
@@ -3200,11 +3381,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2659,
+    "study_order": 2693,
     "zipf": 2.09,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -3233,13 +3417,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Lagerungsprotokoll",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1883,
+    "study_order": 1884,
     "zipf": 2.72
   },
   {
@@ -3268,13 +3453,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
-      "fokus"
+      "fokus",
+      "train"
     ],
     "cloze": "Transfer",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 493,
+    "study_order": 467,
     "zipf": 4.05
   },
   {
@@ -3308,7 +3494,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3065,
+    "study_order": 3115,
     "zipf": 1.68
   },
   {
@@ -3339,7 +3525,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3695,
+    "study_order": 3796,
     "zipf": 0.0
   },
   {
@@ -3367,13 +3553,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Sturzgefährdung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1662,
+    "study_order": 1616,
     "zipf": 2.83
   },
   {
@@ -3407,7 +3595,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1543,
+    "study_order": 1484,
     "zipf": 3.01
   },
   {
@@ -3435,13 +3623,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "mib"
+      "alten",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Dekubitusgefährdung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3418,
+    "study_order": 3469,
     "zipf": 1.07
   },
   {
@@ -3469,17 +3660,21 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Druckgeschwür",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2830,
+    "study_order": 2876,
     "zipf": 1.93
   },
   {
@@ -3507,17 +3702,22 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Prophylaxen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1307,
+    "study_order": 1241,
     "zipf": 3.17
   },
   {
@@ -3545,14 +3745,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
-      "fokus"
+      "fokus",
+      "mib",
+      "mibpf"
     ],
     "cloze": "Pflegebedarf",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2580,
+    "study_order": 2608,
     "zipf": 2.17
   },
   {
@@ -3582,13 +3785,16 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Pflegeproblem",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3236,
+    "study_order": 3275,
     "zipf": 1.44
   },
   {
@@ -3617,16 +3823,20 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Patientenzimmer",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4020,
+    "study_order": 4147,
     "zipf": 1.93
   },
   {
@@ -3654,13 +3864,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Mitpatient",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1605,
+    "study_order": 1620,
     "zipf": 3.21
   },
   {
@@ -3688,13 +3899,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "train"
     ],
     "cloze": "Mittagsschlaf",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1163,
+    "study_order": 1096,
     "zipf": 2.88
   },
   {
@@ -3722,13 +3934,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "train"
     ],
     "cloze": "Tag-Nacht-Rhythmus",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 532,
+    "study_order": 503,
     "zipf": 3.99
   },
   {
@@ -3758,13 +3971,14 @@
     "textbooks": [
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Krankenhaushemd",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3185,
+    "study_order": 3226,
     "zipf": 1.02
   },
   {
@@ -3798,7 +4012,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2384,
+    "study_order": 2403,
     "zipf": 1.85
   },
   {
@@ -3827,6 +4041,7 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "kik",
       "linie1"
     ],
@@ -3834,7 +4049,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2697,
+    "study_order": 2729,
     "zipf": 2.07
   },
   {
@@ -3863,13 +4078,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Pflegewagen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 557,
+    "study_order": 528,
     "zipf": 3.49
   },
   {
@@ -3900,13 +4117,15 @@
       "b1b2",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Nierenschale",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1359,
+    "study_order": 1290,
     "zipf": 2.66
   },
   {
@@ -3941,7 +4160,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2633,
+    "study_order": 2670,
     "zipf": 1.59
   },
   {
@@ -3975,7 +4194,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2935,
+    "study_order": 2984,
     "zipf": 1.78
   },
   {
@@ -4003,15 +4222,19 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Einlage",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 400,
+    "study_order": 369,
     "zipf": 3.75
   },
   {
@@ -4039,18 +4262,22 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Stuhl",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 112,
+    "study_order": 105,
     "zipf": 4.4
   },
   {
@@ -4078,13 +4305,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus"
     ],
     "cloze": "Trinkbecher",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1649,
+    "study_order": 1605,
     "zipf": 2.34
   },
   {
@@ -4118,7 +4346,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2213,
+    "study_order": 2221,
     "zipf": 2.51
   },
   {
@@ -4149,7 +4377,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1371,
+    "study_order": 1315,
     "zipf": 3.12
   },
   {
@@ -4177,14 +4405,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "train"
     ],
     "cloze": "Essensbestellung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2790,
+    "study_order": 2826,
     "zipf": 1.5
   },
   {
@@ -4215,13 +4445,15 @@
       "b1b2",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Wunschkost",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2042,
+    "study_order": 2028,
     "zipf": 2.65
   },
   {
@@ -4249,13 +4481,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fokus"
     ],
     "cloze": "Armlehnen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1267,
+    "study_order": 1193,
     "zipf": 2.72
   },
   {
@@ -4283,17 +4516,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Krankenhaus",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 105,
+    "study_order": 99,
     "zipf": 4.8
   },
   {
@@ -4321,16 +4560,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Bett",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7,
+    "study_order": 5,
     "zipf": 4.99
   },
   {
@@ -4361,12 +4607,15 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 347,
+    "study_order": 321,
     "zipf": 3.8,
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4397,12 +4646,16 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1673,
+    "study_order": 1627,
     "zipf": 2.33,
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4433,11 +4686,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2332,
+    "study_order": 2354,
     "zipf": 1.91,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -4465,16 +4719,22 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Toilette",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 153,
+    "study_order": 140,
     "zipf": 4.3
   },
   {
@@ -4505,11 +4765,13 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 362,
+    "study_order": 334,
     "zipf": 3.78,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -4538,13 +4800,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Rasierschaum",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1529,
+    "study_order": 1473,
     "zipf": 2.52
   },
   {
@@ -4575,7 +4839,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 926,
+    "study_order": 865,
     "zipf": 3.13
   },
   {
@@ -4604,14 +4868,16 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Zahnputzbecher",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2567,
+    "study_order": 2596,
     "zipf": 1.69
   },
   {
@@ -4642,11 +4908,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2592,
+    "study_order": 2620,
     "zipf": 2.15,
     "plural_note": "plural only",
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -4677,7 +4944,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2316,
+    "study_order": 2342,
     "zipf": 2.41
   },
   {
@@ -4708,7 +4975,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3512,
+    "study_order": 3579,
     "zipf": 0.8,
     "textbooks": [
       "b1b2"
@@ -4739,16 +5006,21 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Kinn",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1000,
+    "study_order": 991,
     "zipf": 3.61
   },
   {
@@ -4777,14 +5049,16 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Genitalbereich",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2304,
+    "study_order": 2320,
     "zipf": 2.43
   },
   {
@@ -4815,7 +5089,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1057,
+    "study_order": 1000,
     "zipf": 3.46
   },
   {
@@ -4851,7 +5125,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 703,
+    "study_order": 660,
     "zipf": 3.33
   },
   {
@@ -4882,10 +5156,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 336,
+    "study_order": 310,
     "zipf": 3.84,
     "textbooks": [
-      "kik"
+      "dik",
+      "kik",
+      "train"
     ]
   },
   {
@@ -4919,7 +5195,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3708,
+    "study_order": 3807,
     "zipf": 0.0
   },
   {
@@ -4948,13 +5224,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Trinkhalm",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2448,
+    "study_order": 2464,
     "zipf": 1.76
   },
   {
@@ -4985,8 +5262,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 467,
-    "zipf": 3.58
+    "study_order": 429,
+    "zipf": 3.58,
+    "textbooks": [
+      "train"
+    ]
   },
   {
     "id": "md-3888",
@@ -5014,13 +5294,16 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Flüssigkeitsaufnahme",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2816,
+    "study_order": 2863,
     "zipf": 1.98
   },
   {
@@ -5049,13 +5332,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Ernährungsverhalten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2883,
+    "study_order": 2937,
     "zipf": 1.86
   },
   {
@@ -5084,16 +5368,18 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Reduktionskost",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2056,
+    "study_order": 2041,
     "zipf": 2.65
   },
   {
@@ -5122,13 +5408,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Halal-Kost",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1636,
+    "study_order": 1592,
     "zipf": 2.87
   },
   {
@@ -5157,13 +5444,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "mibpf"
     ],
     "cloze": "Nahrungsmittelunverträglichkeit",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2999,
+    "study_order": 3059,
     "zipf": 1.76
   },
   {
@@ -5192,13 +5480,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ],
     "cloze": "Gewichtsabnahme",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3728,
+    "study_order": 3858,
     "zipf": 2.6
   },
   {
@@ -5229,10 +5519,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4117,
+    "study_order": 4248,
     "zipf": 2.36,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -5261,13 +5553,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "mibmed"
     ],
     "cloze": "Körpergröße",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1213,
+    "study_order": 1217,
     "zipf": 3.47
   },
   {
@@ -5295,16 +5588,21 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Verdauung",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 715,
+    "study_order": 671,
     "zipf": 3.32
   },
   {
@@ -5334,13 +5632,15 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Stuhlentleerung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3301,
+    "study_order": 3336,
     "zipf": 1.32
   },
   {
@@ -5371,7 +5671,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2947,
+    "study_order": 2997,
     "zipf": 1.78,
     "textbooks": [
       "fwt"
@@ -5404,13 +5704,15 @@
     "textbooks": [
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Blasenschwäche",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2161,
+    "study_order": 2172,
     "zipf": 2.05
   },
   {
@@ -5441,10 +5743,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6378,
+    "study_order": 6561,
     "zipf": 1.66,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5475,11 +5778,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3663,
+    "study_order": 3790,
     "zipf": 2.63,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5507,17 +5811,22 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Harn",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4608,
+    "study_order": 4761,
     "zipf": 2.63
   },
   {
@@ -5548,11 +5857,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8793,
+    "study_order": 9014,
     "zipf": 1.17,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5583,12 +5893,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10183,
+    "study_order": 10394,
     "zipf": 0.0,
     "textbooks": [
       "b1b2",
       "fwt",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -5619,11 +5930,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2640,
+    "study_order": 2758,
     "zipf": 2.67,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5654,10 +5966,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6419,
+    "study_order": 6607,
     "zipf": 1.6,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5688,11 +6001,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8994,
+    "study_order": 9211,
     "zipf": 1.08,
     "textbooks": [
       "fwt",
-      "kik"
+      "kik",
+      "mibpf"
     ]
   },
   {
@@ -5723,10 +6037,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1393,
+    "study_order": 1447,
     "zipf": 3.22,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5755,15 +6070,21 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Labor",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 367,
+    "study_order": 386,
     "zipf": 4.12
   },
   {
@@ -5794,10 +6115,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3251,
+    "study_order": 3385,
     "zipf": 2.48,
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -5828,10 +6153,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1967,
+    "study_order": 2063,
     "zipf": 2.9,
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -5862,10 +6190,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10018,
+    "study_order": 10232,
     "zipf": 1.1,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5896,11 +6225,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5450,
+    "study_order": 5630,
     "zipf": 2.42,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5931,10 +6261,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5151,
+    "study_order": 5313,
     "zipf": 2.49,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -5964,13 +6295,16 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Eiweiß",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 454,
+    "study_order": 419,
     "zipf": 3.67
   },
   {
@@ -6001,13 +6335,14 @@
       "b1b2",
       "fwt",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Immunsystem",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1100,
+    "study_order": 1095,
     "zipf": 3.55
   },
   {
@@ -6038,7 +6373,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2810,
+    "study_order": 2885,
     "zipf": 2.56,
     "plural_note": "plural only",
     "textbooks": [
@@ -6073,10 +6408,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3571,
+    "study_order": 3704,
     "zipf": 2.41,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -6104,16 +6441,18 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Röntgenabteilung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4179,
+    "study_order": 4312,
     "zipf": 1.81
   },
   {
@@ -6141,15 +6480,19 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Ultraschalluntersuchung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3491,
+    "study_order": 3628,
     "zipf": 2.43
   },
   {
@@ -6180,11 +6523,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7137,
+    "study_order": 7336,
     "zipf": 1.93,
     "textbooks": [
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -6212,14 +6558,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Herzkatheteruntersuchung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7642,
+    "study_order": 7844,
     "zipf": 1.74
   },
   {
@@ -6248,16 +6596,20 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Endoskopie",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4804,
+    "study_order": 4966,
     "zipf": 2.58
   },
   {
@@ -6288,10 +6640,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8328,
+    "study_order": 8530,
     "zipf": 1.4,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -6320,15 +6673,18 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Vitalwerte",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4234,
+    "study_order": 4369,
     "zipf": 2.27
   },
   {
@@ -6359,10 +6715,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5275,
+    "study_order": 5439,
     "zipf": 1.65,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -6393,11 +6750,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5763,
+    "study_order": 5937,
     "zipf": 1.27,
     "textbooks": [
+      "alten",
       "b1b2",
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -6428,11 +6787,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2896,
+    "study_order": 2971,
     "zipf": 2.5,
     "textbooks": [
+      "alten",
       "b1b2",
-      "fwt"
+      "dik",
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -6461,13 +6823,17 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Herzschlag",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1311,
+    "study_order": 1322,
     "zipf": 3.42
   },
   {
@@ -6498,10 +6864,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6352,
+    "study_order": 6536,
     "zipf": 1.69,
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -6532,10 +6901,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6395,
+    "study_order": 6576,
     "zipf": 1.63,
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -6563,14 +6935,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fokus",
-      "kik"
+      "kik",
+      "train"
     ],
     "cloze": "Pulsuhr",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4458,
+    "study_order": 4596,
     "zipf": 2.16
   },
   {
@@ -6601,10 +6975,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5633,
+    "study_order": 5803,
     "zipf": 1.89,
     "textbooks": [
-      "b1b2"
+      "alten",
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -6633,13 +7009,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Beatmungsmaske",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8648,
+    "study_order": 8853,
     "zipf": 1.25
   },
   {
@@ -6668,13 +7045,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Atemtechnik",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6051,
+    "study_order": 6231,
     "zipf": 2.25
   },
   {
@@ -6703,13 +7081,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Belastungsdyspnoe",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6799,
+    "study_order": 6998,
     "zipf": 0.91
   },
   {
@@ -6737,17 +7117,24 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ],
     "cloze": "Husten",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 769,
+    "study_order": 759,
     "zipf": 3.81
   },
   {
@@ -6775,17 +7162,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Schmerz",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 128,
+    "study_order": 121,
     "zipf": 4.76
   },
   {
@@ -6816,12 +7209,17 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1146,
+    "study_order": 1148,
     "zipf": 3.51,
     "plural_note": "plural only",
     "textbooks": [
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -6852,13 +7250,17 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1187,
+    "study_order": 1196,
     "zipf": 3.48,
     "plural_note": "plural only",
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -6889,13 +7291,15 @@
       "b1b2",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Wundschmerzen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5888,
+    "study_order": 6068,
     "zipf": 1.19
   },
   {
@@ -6926,10 +7330,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2226,
+    "study_order": 2250,
     "zipf": 3.37,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -6960,10 +7365,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2231,
+    "study_order": 2254,
     "zipf": 3.37,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -6992,13 +7399,16 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Schmerztherapie",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3144,
+    "study_order": 3240,
     "zipf": 2.87
   },
   {
@@ -7029,7 +7439,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2851,
+    "study_order": 2927,
     "zipf": 2.53,
     "textbooks": [
       "fwt"
@@ -7061,13 +7471,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Schlaflosigkeit",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1386,
+    "study_order": 1327,
     "zipf": 3.12
   },
   {
@@ -7096,13 +7508,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Schlaf-Wach-Rhythmus",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 742,
+    "study_order": 697,
     "zipf": 3.8
   },
   {
@@ -7131,13 +7544,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Immobilität",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2908,
+    "study_order": 2960,
     "zipf": 1.84
   },
   {
@@ -7165,14 +7580,18 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Beweglichkeit",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 597,
+    "study_order": 562,
     "zipf": 3.43
   },
   {
@@ -7203,10 +7622,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1897,
+    "study_order": 1896,
     "zipf": 2.72,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -7237,10 +7657,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2620,
+    "study_order": 2658,
     "zipf": 1.63,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -7271,10 +7692,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3355,
+    "study_order": 3395,
     "zipf": 1.14,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -7304,13 +7726,15 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf"
     ],
     "cloze": "Entspannungsübungen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1832,
+    "study_order": 1835,
     "zipf": 2.26
   },
   {
@@ -7321,7 +7745,7 @@
     "plural": "Pflegeheime",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Admission, Discharge & Home Care",
+    "topic": "Care Home: Organisation, Law & Funding",
     "meaning_en": "nursing home",
     "meaning_my": "သူနာပြုစောင့်ရှောက်ရေးဂေဟာ",
     "example_de": "Nach der Entlassung geht sie zunächst in ein Pflegeheim.",
@@ -7342,13 +7766,16 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Pflegeheim",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 875,
+    "study_order": 1059,
     "zipf": 3.57
   },
   {
@@ -7377,17 +7804,21 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Hausarzt",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 788,
+    "study_order": 831,
     "zipf": 3.64
   },
   {
@@ -7416,15 +7847,18 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Rehabilitation",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 935,
+    "study_order": 969,
     "zipf": 3.53
   },
   {
@@ -7454,13 +7888,14 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Stammdaten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4088,
+    "study_order": 4220,
     "zipf": 2.37,
     "plural_note": "plural only"
   },
@@ -7491,13 +7926,15 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Einweisungsgrund",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4282,
+    "study_order": 4418,
     "zipf": 2.24
   },
   {
@@ -7528,13 +7965,16 @@
       "b1b2",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Patientenaufnahme",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4609,
+    "study_order": 4748,
     "zipf": 1.58
   },
   {
@@ -7563,13 +8003,16 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Fragebogen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 847,
+    "study_order": 833,
     "zipf": 3.73
   },
   {
@@ -7598,15 +8041,17 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Konfession",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1840,
+    "study_order": 1855,
     "zipf": 3.56
   },
   {
@@ -7637,11 +8082,13 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1817,
+    "study_order": 1830,
     "zipf": 3.08,
     "plural_note": "plural only",
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -7670,13 +8117,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Patientenaufenthaltsraum",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4802,
+    "study_order": 4952,
     "zipf": 1.99
   },
   {
@@ -7707,10 +8155,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5337,
+    "study_order": 5504,
     "zipf": 1.6,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -7741,9 +8190,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4908,
+    "study_order": 5054,
     "zipf": 1.93,
     "textbooks": [
+      "alten",
       "b1b2",
       "kik"
     ]
@@ -7776,7 +8226,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1251,
+    "study_order": 1265,
     "zipf": 3.94,
     "textbooks": [
       "fwt"
@@ -7810,10 +8260,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2108,
+    "study_order": 2102,
     "zipf": 2.11,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibmed"
     ]
   },
   {
@@ -7844,10 +8295,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1398,
+    "study_order": 1337,
     "zipf": 3.12,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -7878,8 +8330,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3118,
-    "zipf": 1.64
+    "study_order": 3165,
+    "zipf": 1.64,
+    "textbooks": [
+      "alten"
+    ]
   },
   {
     "id": "md-3970",
@@ -7909,10 +8364,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1070,
+    "study_order": 1010,
     "zipf": 3.46,
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -7941,13 +8398,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Stützkorsett",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3171,
+    "study_order": 3215,
     "zipf": 1.53
   },
   {
@@ -7978,11 +8436,14 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2357,
+    "study_order": 2380,
     "zipf": 2.38,
     "textbooks": [
       "b1b2",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -8017,7 +8478,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2173,
+    "study_order": 2184,
     "zipf": 2.53
   },
   {
@@ -8048,10 +8509,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3592,
+    "study_order": 3697,
     "zipf": 1.4,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -8079,14 +8541,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "dik",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Beinprothese",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2685,
+    "study_order": 2717,
     "zipf": 2.08
   },
   {
@@ -8116,13 +8580,15 @@
     "textbooks": [
       "fokus",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Kurzzeitgedächtnis",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4961,
+    "study_order": 5125,
     "zipf": 2.54
   },
   {
@@ -8150,16 +8616,22 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Krankheiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 118,
+    "study_order": 112,
     "zipf": 4.77
   },
   {
@@ -8187,15 +8659,21 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
-      "fwt"
+      "fwt",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Erkrankungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 238,
+    "study_order": 231,
     "zipf": 4.49
   },
   {
@@ -8223,17 +8701,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Behandlung",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 122,
+    "study_order": 116,
     "zipf": 4.77
   },
   {
@@ -8261,15 +8745,20 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Risikofaktor",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2295,
+    "study_order": 2319,
     "zipf": 3.33
   },
   {
@@ -8300,10 +8789,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5181,
+    "study_order": 5332,
     "zipf": 1.73,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -8334,10 +8825,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 861,
+    "study_order": 850,
     "zipf": 3.72,
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mibmed"
     ]
   },
   {
@@ -8368,11 +8861,15 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3424,
+    "study_order": 3542,
     "zipf": 2.74,
     "textbooks": [
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -8401,13 +8898,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Hautabschürfung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7359,
+    "study_order": 7561,
     "zipf": 1.85
   },
   {
@@ -8437,13 +8935,14 @@
     "textbooks": [
       "fwt",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Stichwunde",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5104,
+    "study_order": 5265,
     "zipf": 2.5
   },
   {
@@ -8472,13 +8971,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Oberhaut",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4571,
+    "study_order": 4713,
     "zipf": 2.1
   },
   {
@@ -8507,13 +9007,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Unterhaut",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4641,
+    "study_order": 4779,
     "zipf": 2.07
   },
   {
@@ -8544,10 +9045,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3797,
+    "study_order": 3920,
     "zipf": 2.07,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -8578,10 +9081,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2446,
+    "study_order": 2492,
     "zipf": 2.74,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -8612,10 +9117,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4575,
+    "study_order": 4716,
     "zipf": 2.1,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -8644,13 +9151,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Mundspatel",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7992,
+    "study_order": 8200,
     "zipf": 1.55
   },
   {
@@ -8679,13 +9187,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Speichelproduktion",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6582,
+    "study_order": 6774,
     "zipf": 1.31
   },
   {
@@ -8714,13 +9223,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Aortenklappe",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5948,
+    "study_order": 6124,
     "zipf": 2.15
   },
   {
@@ -8749,13 +9260,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Mitralklappe",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6180,
+    "study_order": 6351,
     "zipf": 1.97
   },
   {
@@ -8786,7 +9298,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3902,
+    "study_order": 4037,
     "zipf": 2.5,
     "textbooks": [
       "fwt"
@@ -8820,10 +9332,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4362,
+    "study_order": 4506,
     "zipf": 2.67,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -8853,13 +9367,14 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Lungenerkrankungen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3463,
+    "study_order": 3578,
     "zipf": 2.73
   },
   {
@@ -8890,12 +9405,17 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 888,
+    "study_order": 877,
     "zipf": 3.7,
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -8923,17 +9443,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Medikamente",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 301,
+    "study_order": 291,
     "zipf": 4.38
   },
   {
@@ -8964,11 +9490,16 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5004,
+    "study_order": 5150,
     "zipf": 1.86,
     "textbooks": [
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -8999,10 +9530,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2092,
+    "study_order": 2113,
     "zipf": 2.93,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -9031,15 +9563,17 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
-      "kik"
+      "kik",
+      "mibpf"
     ],
     "cloze": "Tablettendispenser",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6424,
+    "study_order": 6614,
     "zipf": 0.6
   },
   {
@@ -9070,10 +9604,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4806,
+    "study_order": 4955,
     "zipf": 1.99,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -9104,10 +9639,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4238,
+    "study_order": 4375,
     "zipf": 2.27,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -9138,11 +9675,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2727,
+    "study_order": 2799,
     "zipf": 2.6,
     "textbooks": [
       "fwt",
-      "kik"
+      "kik",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -9173,12 +9712,18 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 424,
+    "study_order": 413,
     "zipf": 4.21,
     "textbooks": [
       "b1b2",
+      "dik",
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "tel",
+      "train"
     ]
   },
   {
@@ -9209,11 +9754,13 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2516,
+    "study_order": 2564,
     "zipf": 2.71,
     "plural_note": "plural only",
     "textbooks": [
-      "fwt"
+      "dik",
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -9244,10 +9791,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4078,
+    "study_order": 4211,
     "zipf": 2.38,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -9278,10 +9827,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6028,
+    "study_order": 6206,
     "zipf": 1.08,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -9309,18 +9859,22 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "fwt",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Katheter",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2098,
+    "study_order": 2119,
     "zipf": 2.93
   },
   {
@@ -9349,13 +9903,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Harnblasenkatheter",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5463,
+    "study_order": 5634,
     "zipf": 1.51
   },
   {
@@ -9384,13 +9939,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Blasenspritze",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5364,
+    "study_order": 5530,
     "zipf": 2.58
   },
   {
@@ -9420,13 +9976,14 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Knopfkanüle",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6512,
+    "study_order": 6701,
     "zipf": 1.48
   },
   {
@@ -9457,13 +10014,17 @@
       "b1b2",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Maske",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 365,
+    "study_order": 352,
     "zipf": 4.27
   },
   {
@@ -9492,13 +10053,16 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Kittel",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1392,
+    "study_order": 1405,
     "zipf": 3.34
   },
   {
@@ -9528,13 +10092,16 @@
     "textbooks": [
       "b1b2",
       "fwt",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Schürze",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1435,
+    "study_order": 1453,
     "zipf": 3.32
   },
   {
@@ -9564,13 +10131,14 @@
     "textbooks": [
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Kopfhaube",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5660,
+    "study_order": 5838,
     "zipf": 1.36
   },
   {
@@ -9601,7 +10169,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2583,
+    "study_order": 2637,
     "zipf": 2.68
   },
   {
@@ -9632,7 +10200,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5809,
+    "study_order": 5984,
     "zipf": 1.24,
     "textbooks": [
       "b1b2"
@@ -9666,9 +10234,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4848,
+    "study_order": 4998,
     "zipf": 1.96,
     "textbooks": [
+      "alten",
       "fwt"
     ]
   },
@@ -9700,10 +10269,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2992,
+    "study_order": 3066,
     "zipf": 2.96,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -9732,13 +10303,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Dekolonisierung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6357,
+    "study_order": 6542,
     "zipf": 1.68
   },
   {
@@ -9767,13 +10339,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Betriebsanweisung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5279,
+    "study_order": 5445,
     "zipf": 1.65
   },
   {
@@ -9803,13 +10376,14 @@
     "textbooks": [
       "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "mibmed"
     ],
     "cloze": "Reinigungskraft",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1831,
+    "study_order": 1843,
     "zipf": 3.07
   },
   {
@@ -9838,16 +10412,21 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Pflegepersonal",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1715,
+    "study_order": 1728,
     "zipf": 3.14
   },
   {
@@ -9875,17 +10454,23 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Pflegekraft",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1216,
+    "study_order": 1222,
     "zipf": 3.47
   },
   {
@@ -9913,16 +10498,19 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "kik",
       "linie1",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf"
     ],
     "cloze": "Pflegeteam",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4157,
+    "study_order": 4286,
     "zipf": 1.83
   },
   {
@@ -9953,8 +10541,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2070,
-    "zipf": 2.94
+    "study_order": 2092,
+    "zipf": 2.94,
+    "textbooks": [
+      "alten"
+    ]
   },
   {
     "id": "md-4029",
@@ -9982,16 +10573,21 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "b1b2",
+      "dik",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Stationsarzt",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3890,
+    "study_order": 4025,
     "zipf": 2.01
   },
   {
@@ -10019,17 +10615,22 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ],
     "cloze": "Notarzt",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1106,
+    "study_order": 1099,
     "zipf": 3.55
   },
   {
@@ -10060,10 +10661,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2538,
+    "study_order": 2592,
     "zipf": 3.19,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -10092,13 +10694,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Ergotherapeut",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4062,
+    "study_order": 4196,
     "zipf": 2.39
   },
   {
@@ -10129,10 +10733,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3998,
+    "study_order": 4127,
     "zipf": 2.44,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -10143,7 +10749,7 @@
     "plural": "Altenpfleger",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Organisation & Handover",
+    "topic": "Care Home: Organisation, Law & Funding",
     "meaning_en": "geriatric nurse",
     "meaning_my": "သက်ကြီးသူနာပြု",
     "example_de": "Sie hat als Altenpflegerin angefangen und ist jetzt auf der Chirurgie.",
@@ -10164,13 +10770,15 @@
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ],
     "cloze": "Altenpflegerin",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1923,
+    "study_order": 1943,
     "zipf": 3.02
   },
   {
@@ -10201,10 +10809,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4519,
+    "study_order": 4664,
     "zipf": 2.65,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -10233,13 +10842,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "linie1"
+      "linie1",
+      "mibpf"
     ],
     "cloze": "Geburtshilfe",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2131,
+    "study_order": 2229,
     "zipf": 3.34
   },
   {
@@ -10268,13 +10878,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Tagesordnungspunkt",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3100,
+    "study_order": 3191,
     "zipf": 2.89
   },
   {
@@ -10304,13 +10915,14 @@
     "textbooks": [
       "fwt",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Beileid",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 720,
+    "study_order": 762,
     "zipf": 3.74
   },
   {
@@ -10341,7 +10953,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4835,
+    "study_order": 4997,
     "zipf": 2.57,
     "textbooks": [
       "fwt"
@@ -10373,13 +10985,15 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf",
+      "train"
     ],
     "cloze": "Bestatter",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2991,
+    "study_order": 3124,
     "zipf": 3.04
   },
   {
@@ -10408,13 +11022,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
-      "mib"
+      "mib",
+      "mibpf"
     ],
     "cloze": "Zehenzettel",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7717,
+    "study_order": 7917,
     "zipf": 2.7
   },
   {
@@ -10445,10 +11060,13 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1667,
+    "study_order": 1744,
     "zipf": 3.57,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -10479,7 +11097,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7149,
+    "study_order": 7347,
     "zipf": 2.92,
     "textbooks": [
       "fwt"

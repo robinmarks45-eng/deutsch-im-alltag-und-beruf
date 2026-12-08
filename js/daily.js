@@ -252,9 +252,17 @@ function setsOf(progress) {
 }
 
 export const SET_TYPES = [['all', 'Any'], ['noun', 'Nouns'], ['verb', 'Verbs'], ['adj', 'Adjectives'], ['phrase', 'Phrases']];
-export const SET_DOMAINS = [['all', 'Any'], ['everyday', 'Everyday'], ['work', 'Workplace'], ['medical', 'Nursing']];
+export const SET_DOMAINS = [['all', 'Any'], ['everyday', 'Everyday'], ['work', 'Workplace'], ['medical', 'Nursing'], ['grundpflege', 'Grundpflege'], ['carehome', 'Care home']];
 const TYPE_WORD = { noun: 'nouns', verb: 'verbs', adj: 'adjectives', phrase: 'phrases' };
-const DOMAIN_WORD = { everyday: 'everyday', work: 'workplace', medical: 'nursing' };
+const DOMAIN_WORD = { everyday: 'everyday', work: 'workplace', medical: 'nursing', grundpflege: 'Grundpflege', carehome: 'care-home' };
+
+/** Topic areas: the three domains, plus two narrower groups inside nursing (by topic name). */
+export function inArea(v, domain) {
+  if (!domain || domain === 'all') return true;
+  if (domain === 'grundpflege') return v.domain === 'medical' && String(v.topic || '').startsWith('Grundpflege');
+  if (domain === 'carehome') return v.domain === 'medical' && String(v.topic || '').startsWith('Care Home');
+  return v.domain === domain;
+}
 
 /** A filter may be a level string ('B1') or {level, type, domain}; 'all' or missing means no restriction. */
 function norm(filter) {
@@ -277,7 +285,7 @@ export function levelPool(allVocab, dailyData, progress, filter) {
   const taken = handedIds(progress, dailyData);
   ((progress.daily && progress.daily.sets) || []).forEach((s) => (s.ids || []).forEach((id) => taken.add(id)));
   return allVocab
-    .filter((v) => (f.level === 'all' || v.cefr === f.level) && (f.type === 'all' || v.type === f.type) && (f.domain === 'all' || v.domain === f.domain)
+    .filter((v) => (f.level === 'all' || v.cefr === f.level) && (f.type === 'all' || v.type === f.type) && inArea(v, f.domain)
       && !taken.has(v.id) && !v.check && !String(v.id).startsWith('custom-'))
     .sort((a, b) => (a.study_order ?? 99999) - (b.study_order ?? 99999));
 }

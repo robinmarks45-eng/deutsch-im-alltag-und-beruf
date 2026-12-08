@@ -28,7 +28,7 @@ WARD_CORE = ('Grundpflege', 'Vital Signs & Monitoring', 'Medication & Infusions'
              'Hygiene & Infection Control', 'Nursing Documentation', 'Ward Organisation & Handover',
              'Patient Communication', 'Pain', 'Wounds & Dressings', 'Instruments & Sterile Processing',
              'Anaesthesia', 'Symptoms & Observation', 'Drains, Catheters & Stoma', 'Reassurance & Explaining',
-             'Ward Rounds & Doctors', 'Emergency & Resuscitation', 'Anatomy & Body')
+             'Ward Rounds & Doctors', 'Emergency & Resuscitation', 'Anatomy & Body', 'Care Home')
 SIZE = 30
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 manifest = json.load(open(os.path.join(root, 'data/manifest.json')))

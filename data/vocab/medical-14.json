@@ -37,7 +37,7 @@
     "notes": "Patient-friendly German equivalent: 'Tochtergeschwulst' or 'Absiedlung'. Very frequent in surgical oncology handover reports.",
     "common_mistake": "Confusing 'Primärtumor' (original tumor) with 'Metastase' (spread to a distant organ).",
     "tier": "core",
-    "study_order": 5026,
+    "study_order": 5170,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Metastasen",
@@ -49,7 +49,8 @@
     "textbooks": [
       "fwt",
       "linie1",
-      "mib"
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -90,7 +91,7 @@
     "notes": "Medically, 'Tumor' simply means any tissue growth/swelling (benign or malignant), though patients often immediately fear cancer—reassure them gently until histology is back.",
     "common_mistake": "Using the plural 'Tumore' in formal writing; in medical German, 'Tumoren' is preferred.",
     "tier": "core",
-    "study_order": 786,
+    "study_order": 776,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2773",
@@ -103,7 +104,10 @@
       "fokus",
       "fwt",
       "kik",
-      "mib"
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -144,7 +148,7 @@
     "notes": "A fluid- or tissue-filled sac, usually benign. Surgical removal is done if it grows large, causes pain, or becomes infected.",
     "common_mistake": "Spelling with 'C' (*Cyste) instead of German 'Z' ('Zyste').",
     "tier": "common",
-    "study_order": 3032,
+    "study_order": 3110,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2774",
@@ -153,7 +157,8 @@
     "common_mistake_lang": "en",
     "zipf": 2.93,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mibpf"
     ]
   },
   {
@@ -194,14 +199,17 @@
     "notes": "'Polyp' is a weak masculine noun (n-Deklination): 'der Polyp', but 'einen Polypen', 'des Polypen'. Very common in gastroenterology and visceral surgery.",
     "common_mistake": "Forgetting the '-en' ending in accusative/dative/genitive singular ('einen Polypen', not *'einen Polyp').",
     "tier": "common",
-    "study_order": 3116,
+    "study_order": 3210,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2775",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 2.88
+    "zipf": 2.88,
+    "textbooks": [
+      "mibpf"
+    ]
   },
   {
     "type": "noun",
@@ -241,7 +249,7 @@
     "notes": "Medical synonym: 'Fokus' (e.g., 'Fokussuche' = searching for the source of sepsis/fever). 'Herd' here means 'focal point/origin', not kitchen stove.",
     "common_mistake": "Taking 'Herd' literally as 'stove'; in medical German it means 'lesion' or 'focus' (e.g., 'Krankheitsherd', 'Entzündungsherd').",
     "tier": "common",
-    "study_order": 5173,
+    "study_order": 5324,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2776",
@@ -288,7 +296,7 @@
     "notes": "Patient-friendly German word for 'Stenose' (stenosis). Very helpful when explaining vascular, cardiac, biliary, or bowel narrowings to patients.",
     "common_mistake": "Using only 'Stenose' with lay patients who may not understand it; 'Engstelle' is immediately clear.",
     "tier": "common",
-    "study_order": 3452,
+    "study_order": 3569,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2777",
@@ -335,7 +343,7 @@
     "notes": "Medical term: 'Adhäsion' (procedure to release them: 'Adhäsiolyse'). Usually used in the plural ('Verwachsungen').",
     "common_mistake": "Confusing 'Verwachsung' (internal tissue adhesion) with 'Wachstum' (growth).",
     "tier": "common",
-    "study_order": 4167,
+    "study_order": 4299,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Verwachsungen",
@@ -383,7 +391,7 @@
     "notes": "Common in patient discharge education after surgery, burns, or skin grafts.",
     "common_mistake": "Confusing 'die Narbe' (the scar itself) with 'die Narbenbildung' (the process of scarring).",
     "tier": "common",
-    "study_order": 4406,
+    "study_order": 4545,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2779",
@@ -431,7 +439,7 @@
     "notes": "Key documentation term on orthopedic, trauma, and neurosurgical wards. Always note whether it is pain-related ('schmerzbedingt') or neurological.",
     "common_mistake": "Omitting the linking '-s-' (*Bewegungeinschränkung); '-ung' compounds always take '-s-'.",
     "tier": "core",
-    "study_order": 4263,
+    "study_order": 4401,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2780",
@@ -441,7 +449,9 @@
     "zipf": 2.25,
     "textbooks": [
       "fokus",
-      "linie1"
+      "linie1",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -482,7 +492,7 @@
     "notes": "Important clinical observation: even if a patient denies pain verbally, a 'Schonhaltung' (e.g., pulling knees up, limping, guarding an arm) signals pain and can lead to contractures or pneumonia.",
     "common_mistake": "Confusing 'Schonhaltung' (unhealthy guarding posture due to pain) with 'Lagerung' (intentional therapeutic positioning by nurses).",
     "tier": "common",
-    "study_order": 5300,
+    "study_order": 5466,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2781",
@@ -491,7 +501,8 @@
     "common_mistake_lang": "en",
     "zipf": 1.63,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -537,7 +548,7 @@
     "notes": "Like all '-ieren' verbs, the Partizip II takes no 'ge-' ('transplantiert'). Used for living biological tissue/organs—contrast with 'implantieren' (artificial devices).",
     "common_mistake": "Confusing 'transplantieren' (biological organs/tissue) with 'implantieren' (artificial implants like stents or pacemakers).",
     "tier": "specialist",
-    "study_order": 4275,
+    "study_order": 4421,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2782",
@@ -589,7 +600,7 @@
     "notes": "Used for artificial/foreign medical materials placed inside the body (pacemakers, stents, prostheses, cochlear implants). Opposite: 'explantieren'.",
     "common_mistake": "Adding 'ge-' to the past participle (*geimplantiert); verbs ending in '-ieren' never take 'ge-'.",
     "tier": "specialist",
-    "study_order": 3034,
+    "study_order": 3112,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2783",
@@ -598,7 +609,10 @@
     "common_mistake_lang": "en",
     "zipf": 2.93,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -644,7 +658,7 @@
     "notes": "Direct opposite of 'implantieren'. Frequently seen in orthopedic infection revisions (Prothesenwechsel) and organ donation contexts.",
     "common_mistake": "Confusing 'explantieren' (removing an implant) with 'entfernen' (general removal, e.g., stitches or drains).",
     "tier": "specialist",
-    "study_order": 6904,
+    "study_order": 7097,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2784",
@@ -696,7 +710,7 @@
     "notes": "In German clinical documentation, patients are often described with 'Z. n. Unterschenkelamputation' or 'beidseits amputiert'.",
     "common_mistake": "Forgetting dative for the person affected: 'Dem Patienten wurde der Fuß amputiert' (not *'Den Patienten...').",
     "tier": "specialist",
-    "study_order": 3036,
+    "study_order": 3168,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2785",
@@ -705,7 +719,8 @@
     "common_mistake_lang": "en",
     "zipf": 3.03,
     "textbooks": [
-      "b1b2"
+      "b1b2",
+      "train"
     ]
   },
   {
@@ -751,14 +766,18 @@
     "notes": "Patient-friendly German equivalent: 'aufdehnen' or 'erweitern'. Also used as an adjective ('dilatiert' = dilated/enlarged).",
     "common_mistake": "Confusing 'dilatieren' (to widen) with 'ligieren' (to tie off/ligate).",
     "tier": "specialist",
-    "study_order": 10021,
+    "study_order": 10236,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2786",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.09
+    "zipf": 1.09,
+    "textbooks": [
+      "mib",
+      "mibpf"
+    ]
   },
   {
     "type": "verb",
@@ -803,7 +822,7 @@
     "notes": "Pronounced [dʁɛˈniːʁən]. Also occasionally spelled 'dränieren', though 'drainieren' is standard in German hospital charts.",
     "common_mistake": "Mispronouncing 'ai' as German 'ei' [aɪ̯]; it retains the French vowel sound [ɛ] ('dränieren').",
     "tier": "specialist",
-    "study_order": 9265,
+    "study_order": 9487,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2787",
@@ -855,7 +874,7 @@
     "notes": "From French 'lavage', pronounced [lavaˈʒiːʁən]. Everyday German synonym: 'ausspülen' or 'spülen'.",
     "common_mistake": "Pronouncing the 'g' hard like in 'gehen'; it is pronounced softly [ʒ] like in 'Garage'.",
     "tier": "specialist",
-    "study_order": 10302,
+    "study_order": 10518,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2788",
@@ -907,7 +926,7 @@
     "notes": "Verb corresponding to 'das Débridement'. Usually written without the accent in German clinical notes.",
     "common_mistake": "Performing sharp surgical debridement without a physician's order—nurses in Germany may only do mechanical/autolytic cleansing unless specifically delegated and trained.",
     "tier": "specialist",
-    "study_order": 10307,
+    "study_order": 10521,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2789",
@@ -959,7 +978,7 @@
     "notes": "Inseparable verb (prefix 'be-'), so Partizip II is 'bestrahlt' (no 'ge-'). Noun form: 'die Bestrahlung'.",
     "common_mistake": "Adding 'ge-' (*gebestrahlt); verbs starting with 'be-' never take 'ge-'.",
     "tier": "specialist",
-    "study_order": 3889,
+    "study_order": 4026,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2790",
@@ -1010,7 +1029,7 @@
     "notes": "In daily hospital speech, nurses more often use the noun 'die Reha' (e.g., 'auf Reha gehen' / 'eine Reha beantragen'), while 'rehabilitieren' is common in formal reports.",
     "common_mistake": "Misspelling with double 'l' (*rehabillitieren); only one 'l'.",
     "tier": "specialist",
-    "study_order": 2595,
+    "study_order": 2714,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2791",
@@ -1057,7 +1076,7 @@
     "notes": "Cannot be compared (no comparative/superlative). Direct opposite of 'kurativ'.",
     "common_mistake": "Thinking 'palliativ' means 'no surgery'; palliative surgery (e.g., bypass or stenting) is common to relieve pain or obstruction.",
     "tier": "specialist",
-    "study_order": 3637,
+    "study_order": 3776,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2792",
@@ -1066,7 +1085,8 @@
     "common_mistake_lang": "en",
     "zipf": 2.88,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "mib"
     ]
   },
   {
@@ -1107,7 +1127,7 @@
     "notes": "Medical counterpart to 'palliativ'. Always appears in oncological surgical plans and Tumorboard reports.",
     "common_mistake": "Spelling with 'c' (*curativ) instead of German 'k'.",
     "tier": "specialist",
-    "study_order": 8670,
+    "study_order": 8880,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2793",
@@ -1153,7 +1173,7 @@
     "notes": "Contrast with 'minimalinvasiv' or 'laparoskopisch'. Expect a larger incision, longer healing time, and higher pain-management needs.",
     "common_mistake": "Translating 'offen' as leaving the wound unclosed; here it means traditional open incision access rather than keyhole access.",
     "tier": "specialist",
-    "study_order": 4330,
+    "study_order": 4477,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2794",
@@ -1199,7 +1219,7 @@
     "notes": "Direct opposite of 'elektiv' (planned/scheduled). Very common in surgical handovers to explain why a patient had no prior preparation.",
     "common_mistake": "Confusing 'notfallmäßig' (emergency) with 'notwendig' (necessary—elective surgeries are also necessary!).",
     "tier": "specialist",
-    "study_order": 7218,
+    "study_order": 7417,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2795",
@@ -1246,7 +1266,7 @@
     "notes": "Does NOT mean 'optional/cosmetic' in German hospitals—it simply means the operation date can be planned in advance (as opposed to 'notfallmäßig').",
     "common_mistake": "Thinking 'elektiv' means 'unnecessary'; it means 'scheduled in advance' rather than an immediate emergency.",
     "tier": "specialist",
-    "study_order": 9436,
+    "study_order": 9655,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2796",
@@ -1292,7 +1312,7 @@
     "notes": "Used both for outpatient surgery/clinic visits and home care ('ambulanter Pflegedienst'). Direct opposite: 'stationär'.",
     "common_mistake": "Confusing 'ambulant' (outpatient) with English 'ambulance' (in German, ambulance is 'der Rettungswagen / RTW').",
     "tier": "common",
-    "study_order": 606,
+    "study_order": 631,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2797",
@@ -1301,10 +1321,14 @@
     "common_mistake_lang": "en",
     "zipf": 3.84,
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1344,7 +1368,7 @@
     "notes": "One of the most frequent words in German hospitals. Contrast with 'ambulant' (outpatient) and 'teilstationär' (day clinic).",
     "common_mistake": "Forgetting the umlaut 'ä' (*stationar) or confusing it with English 'stationary' (not moving).",
     "tier": "common",
-    "study_order": 496,
+    "study_order": 517,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2798",
@@ -1353,11 +1377,16 @@
     "common_mistake_lang": "en",
     "zipf": 4.0,
     "textbooks": [
+      "alten",
       "b1b2",
       "fokus",
       "fwt",
       "kik",
-      "linie1"
+      "linie1",
+      "mib",
+      "mibmed",
+      "mibpf",
+      "train"
     ]
   },
   {
@@ -1397,7 +1426,7 @@
     "notes": "Medical Latin synonym: 'benigne'. Always use 'gutartig' when speaking with patients so they understand immediately.",
     "common_mistake": "Using 'gut' alone (*ein guter Tumor); the medical adjective is always 'gutartig'.",
     "tier": "core",
-    "study_order": 1954,
+    "study_order": 1973,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2799",
@@ -1407,7 +1436,9 @@
     "zipf": 2.99,
     "textbooks": [
       "fwt",
-      "kik"
+      "kik",
+      "mib",
+      "mibpf"
     ]
   },
   {
@@ -1448,7 +1479,7 @@
     "notes": "Medical Latin term corresponding to 'bösartig' (opposite: 'benigne' / 'gutartig'). Note that the base form ends in '-e' ('maligne'), which drops before declension endings ('ein maligner Tumor').",
     "common_mistake": "Writing *maligneer instead of 'maligner' when declining it before a noun.",
     "tier": "specialist",
-    "study_order": 5043,
+    "study_order": 5184,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2800",
@@ -1458,7 +1489,9 @@
     "zipf": 2.83,
     "textbooks": [
       "fwt",
-      "kik"
+      "kik",
+      "mibmed",
+      "mibpf"
     ]
   },
   {
@@ -1500,7 +1533,7 @@
     "notes": "Used daily in German hospitals. Physicians formally place the order in the KIS (hospital information system), and nurses often remind them or track when the specialist arrives.",
     "common_mistake": "Saying *ein Konsil machen (that refers to the specialist performing the exam); requesting it is 'ein Konsil anfordern' or 'anmelden'.",
     "tier": "specialist",
-    "study_order": 9402,
+    "study_order": 9617,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2801",
@@ -1548,7 +1581,7 @@
     "notes": "In Germany, 'Entlassmanagement' (discharge management) is legally required in hospitals, and nurses play a central role in flagging aftercare needs early.",
     "common_mistake": "Confusing 'Nachsorge' (post-treatment follow-up) with 'Vorsorge' (preventive checkup).",
     "tier": "specialist",
-    "study_order": 6591,
+    "study_order": 6850,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2802",
@@ -1595,7 +1628,7 @@
     "notes": "Very useful phrase when answering patient questions before surgery or reading surgical consent forms ('Aufklärungsbogen').",
     "common_mistake": "Saying *minimalinvasiv machen; always pair with 'operieren', 'vorgehen', or 'durchführen'.",
     "tier": "specialist",
-    "study_order": 9255,
+    "study_order": 9478,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Specialties Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-2803",
