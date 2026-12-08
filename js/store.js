@@ -1,6 +1,7 @@
 // Persistence: one JSON blob in localStorage, plus export / import. The API key is never exported.
 import { esc } from './text.js';
 import { mergeDays, mergeSets } from './daily.js';
+import { mergeGenus } from './genus.js';
 export { esc };
 
 export const STORAGE_KEY = 'dab_progress_v1';
@@ -36,6 +37,7 @@ export function defaultProgress() {
     daily: { days: {}, sets: [] }, // Daily 30 page: days: yyyy-mm-dd -> batch index (or list of indexes); sets: extra sets picked by level
     dialogues: {},            // id -> {count, last}
     roleplay: {},             // id -> {count, last, best}
+    genus: {},                // Der·Die·Das drill: id -> {a:[right,wrong], p:[right,wrong], t}
     streak: { current: 0, lastActiveDate: null },
     lastExport: 0
   };
@@ -64,6 +66,7 @@ function mergeWithDefaults(parsed) {
     },
     dialogues: p.dialogues && typeof p.dialogues === 'object' ? p.dialogues : {},
     roleplay: p.roleplay && typeof p.roleplay === 'object' ? p.roleplay : {},
+    genus: p.genus && typeof p.genus === 'object' ? p.genus : {},
     streak: p.streak && typeof p.streak === 'object' ? { ...def.streak, ...p.streak } : def.streak
   };
 }
@@ -177,6 +180,7 @@ export function validateAndImportProgress(rawText, currentProg, mode = 'merge') 
   }
   out.daily.days = mergeDays(out.daily.days, incoming.daily.days);
   out.daily.sets = mergeSets(out.daily.sets, incoming.daily.sets);
+  out.genus = mergeGenus(out.genus, incoming.genus);
   if ((incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) out.streak = incoming.streak;
   saveProgress(out);
   return out;
