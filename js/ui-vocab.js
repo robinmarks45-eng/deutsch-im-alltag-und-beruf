@@ -380,7 +380,7 @@ export function buildVocabDetailModal(item, ctx) {
         </div>`).join('')}` : ''}
 
     ${item.freq_rank ? `<p class="small muted" style="margin:0.5rem 0 0;">Frequency: rank ≈ ${esc(item.freq_rank)} in a German film-subtitle word list (spoken language). Rank 1 is the most frequent word. Forms of one word are counted separately, so the true rank is a bit better.</p>` : ''}
-    ${(item.textbooks || []).length ? `<p class="small muted" style="margin:0.35rem 0 0;">📘 In nursing textbook word lists: ${item.textbooks.map((b) => ({ fokus: 'Fokus Deutsch Pflege', mib: 'Menschen im Beruf Pflege B1/B2' })[b] || esc(b)).join(', ')}</p>` : ''}
+    ${(item.textbooks || []).length ? `<p class="small muted" style="margin:0.35rem 0 0;">📘 In nursing textbook word lists: ${item.textbooks.map((b) => ({ fokus: 'Fokus Deutsch Pflege', mib: 'Menschen im Beruf Pflege B1/B2', linie1: 'Linie 1 Pflege', fwt: 'Im Beruf NEU Fachwortschatztrainer Pflege' })[b] || esc(b)).join(', ')}</p>` : ''}
     ${typeof item.zipf === 'number' ? `<p class="small muted" style="margin:0.35rem 0 0;">How common: ${'●'.repeat(Math.max(0, Math.min(5, Math.round(item.zipf - 1))))}${'○'.repeat(5 - Math.max(0, Math.min(5, Math.round(item.zipf - 1))))} (Zipf ${esc(item.zipf.toFixed(1))} in the <em>wordfreq</em> mix of German texts; 6 = very common, 3 = rare in general text${item.type === 'phrase' ? ', for a phrase its rarest word counts' : ''}; ward words are often rarer in general text than on the ward). Daily batches follow this order.</p>` : ''}
     <p class="small muted" style="margin:0.35rem 0 0;">${item.tier_basis === 'frequency'
       ? `Tier “${esc(item.tier)}” comes from that frequency rank (core ≤ 5,000, common ≤ 15,000, specialist above).`

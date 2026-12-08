@@ -3,7 +3,7 @@
     "id": "md-021",
     "type": "noun",
     "de": "Vitalzeichen",
-    "article": "die",
+    "article": "das",
     "plural": "Vitalzeichen",
     "cefr": "B2",
     "domain": "medical",
@@ -32,19 +32,22 @@
       }
     ],
     "register": "neutral",
-    "notes": "'Vitalwerte' is used as a near-synonym. 'kontrollieren' here means 'to check', not 'to control'.",
+    "notes": "'Vitalwerte' is used as a near-synonym. 'kontrollieren' here means 'to check', not 'to control'. Singular: das Vitalzeichen; mostly used in the plural (die Vitalzeichen).",
     "common_mistake": "'kontrollieren' = to check; do not use 'kontrollieren' to mean 'to have power over'.",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
+    "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker. Article corrected to \"das\" (singular) after the nursing-textbook check (December 2026).",
     "tier": "common",
     "freq_rank": 39155,
-    "study_order": 7853,
+    "study_order": 8249,
     "plural_note": "plural only",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "singular": "das Vitalzeichen",
-    "zipf": 1.53
+    "zipf": 1.53,
+    "textbooks": [
+      "linie1"
+    ]
   },
   {
     "id": "md-022",
@@ -89,10 +92,13 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
     "freq_rank": 4231,
-    "study_order": 442,
+    "study_order": 457,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 4.26
+    "zipf": 4.26,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "id": "md-023",
@@ -132,12 +138,13 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "specialist",
-    "study_order": 3342,
+    "study_order": 3512,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "zipf": 2.88,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "linie1"
     ]
   },
   {
@@ -178,10 +185,14 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "specialist",
-    "study_order": 7437,
+    "study_order": 7798,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 1.7
+    "zipf": 1.7,
+    "textbooks": [
+      "fwt",
+      "linie1"
+    ]
   },
   {
     "id": "md-025",
@@ -242,7 +253,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 2597,
+    "study_order": 2696,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -287,10 +298,13 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 3490,
+    "study_order": 3663,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.83
+    "zipf": 2.83,
+    "textbooks": [
+      "linie1"
+    ]
   },
   {
     "id": "md-027",
@@ -335,11 +349,14 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
     "freq_rank": 7588,
-    "study_order": 590,
+    "study_order": 598,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 4.11
+    "zipf": 4.11,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "id": "md-028",
@@ -384,12 +401,14 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
     "freq_rank": 1985,
-    "study_order": 337,
+    "study_order": 344,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "zipf": 4.39,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "fwt",
+      "linie1"
     ]
   },
   {
@@ -434,11 +453,14 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 1252,
+    "study_order": 1285,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.71
+    "zipf": 3.71,
+    "textbooks": [
+      "linie1"
+    ]
   },
   {
     "id": "md-030",
@@ -495,7 +517,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 878,
+    "study_order": 912,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -551,7 +573,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 802,
+    "study_order": 832,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -611,7 +633,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 5393,
+    "study_order": 5599,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "zipf": 2.81
@@ -671,7 +693,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 1879,
+    "study_order": 1951,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
@@ -712,14 +734,16 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
     "freq_rank": 31981,
-    "study_order": 2607,
+    "study_order": 2721,
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 3.12,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "fwt",
+      "linie1"
     ]
   },
   {
@@ -760,7 +784,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 4320,
+    "study_order": 4538,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "zipf": 2.61
@@ -815,7 +839,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 328,
+    "study_order": 340,
     "tier_basis": "ai_estimate",
     "common_mistake_lang": "en",
     "zipf": 4.65
@@ -863,13 +887,15 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
     "freq_rank": 4772,
-    "study_order": 824,
+    "study_order": 836,
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
     "zipf": 3.94,
     "textbooks": [
       "fokus",
+      "fwt",
+      "linie1",
       "mib"
     ]
   },
@@ -923,7 +949,7 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 2213,
+    "study_order": 2297,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
