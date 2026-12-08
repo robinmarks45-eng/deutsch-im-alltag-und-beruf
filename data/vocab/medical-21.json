@@ -30,7 +30,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3132,
+    "study_order": 3192,
     "zipf": 2.98
   },
   {
@@ -64,7 +64,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3668,
+    "study_order": 3738,
     "zipf": 2.81
   },
   {
@@ -98,7 +98,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3418,
+    "study_order": 3487,
     "zipf": 2.89
   },
   {
@@ -132,7 +132,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3420,
+    "study_order": 3490,
     "zipf": 2.89
   },
   {
@@ -166,7 +166,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1521,
+    "study_order": 1539,
     "zipf": 3.59
   },
   {
@@ -200,7 +200,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1834,
+    "study_order": 1880,
     "zipf": 3.44
   },
   {
@@ -234,7 +234,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9372,
+    "study_order": 9559,
     "zipf": 1.04
   },
   {
@@ -268,7 +268,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2795,
+    "study_order": 2857,
     "zipf": 3.09
   },
   {
@@ -302,7 +302,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3389,
+    "study_order": 3457,
     "zipf": 2.9
   },
   {
@@ -336,7 +336,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8423,
+    "study_order": 8604,
     "zipf": 1.41
   },
   {
@@ -370,7 +370,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6011,
+    "study_order": 6135,
     "zipf": 2.19
   },
   {
@@ -404,7 +404,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8059,
+    "study_order": 8243,
     "zipf": 1.54
   },
   {
@@ -438,7 +438,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4601,
+    "study_order": 4689,
     "zipf": 2.57
   },
   {
@@ -472,7 +472,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6602,
+    "study_order": 6734,
     "zipf": 2.02
   },
   {
@@ -500,13 +500,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Atemwege",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2853,
+    "study_order": 2916,
     "zipf": 3.07,
     "plural_note": "plural only",
     "singular": "der Atemweg"
@@ -536,13 +537,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Sekret",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3731,
+    "study_order": 3798,
     "zipf": 2.8
   },
   {
@@ -570,13 +572,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Schleim",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2136,
+    "study_order": 2198,
     "zipf": 3.32
   },
   {
@@ -607,7 +610,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5096,
+    "study_order": 5199,
     "zipf": 2.44
   },
   {
@@ -641,7 +644,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1632,
+    "study_order": 1667,
     "zipf": 3.52
   },
   {
@@ -669,13 +672,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Rumpf",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1446,
+    "study_order": 1463,
     "zipf": 3.62
   },
   {
@@ -703,13 +707,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Extremitäten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2460,
+    "study_order": 2519,
     "zipf": 3.2
   },
   {
@@ -737,13 +742,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Wurmfortsatz",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6367,
+    "study_order": 6496,
     "zipf": 2.08
   },
   {
@@ -777,7 +783,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7761,
+    "study_order": 7929,
     "zipf": 1.65
   },
   {
@@ -811,7 +817,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10072,
+    "study_order": 10244,
     "zipf": 0.0
   },
   {
@@ -845,7 +851,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2721,
+    "study_order": 2784,
     "zipf": 3.11
   },
   {
@@ -879,7 +885,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8604,
+    "study_order": 8785,
     "zipf": 1.34
   },
   {
@@ -947,7 +953,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3171,
+    "study_order": 3230,
     "zipf": 2.97
   },
   {
@@ -981,7 +987,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6506,
+    "study_order": 6640,
     "zipf": 2.05
   },
   {
@@ -1009,13 +1015,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Gips",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1729,
+    "study_order": 1768,
     "zipf": 3.47
   },
   {
@@ -1043,6 +1050,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1",
       "mib"
     ],
@@ -1050,7 +1058,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3817,
+    "study_order": 3879,
     "zipf": 2.78
   },
   {
@@ -1084,7 +1092,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4753,
+    "study_order": 4846,
     "zipf": 2.53
   },
   {
@@ -1118,7 +1126,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4024,
+    "study_order": 4090,
     "zipf": 2.72
   },
   {
@@ -1152,7 +1160,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10076,
+    "study_order": 10247,
     "zipf": 0.0
   },
   {
@@ -1186,7 +1194,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4028,
+    "study_order": 4092,
     "zipf": 2.72
   },
   {
@@ -1220,7 +1228,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4030,
+    "study_order": 4096,
     "zipf": 2.72
   },
   {
@@ -1248,13 +1256,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Krankheitserreger",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3026,
+    "study_order": 3092,
     "zipf": 3.01
   },
   {
@@ -1288,7 +1297,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8907,
+    "study_order": 9093,
     "zipf": 1.22
   },
   {
@@ -1323,7 +1332,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3919,
+    "study_order": 3980,
     "zipf": 2.75
   },
   {
@@ -1351,13 +1360,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Sichtschutz",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3642,
+    "study_order": 3713,
     "zipf": 2.82
   },
   {
@@ -1391,7 +1401,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8355,
+    "study_order": 8537,
     "zipf": 1.43
   },
   {
@@ -1425,7 +1435,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3200,
+    "study_order": 3258,
     "zipf": 2.96
   },
   {
@@ -1453,13 +1463,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Eiter",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3835,
+    "study_order": 3898,
     "zipf": 2.77
   },
   {
@@ -1493,7 +1504,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1228,
+    "study_order": 1235,
     "zipf": 3.74
   },
   {
@@ -1527,7 +1538,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1003,
+    "study_order": 1006,
     "zipf": 3.83
   },
   {
@@ -1561,7 +1572,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4154,
+    "study_order": 4224,
     "zipf": 2.69
   },
   {
@@ -1595,7 +1606,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4033,
+    "study_order": 4099,
     "zipf": 2.72
   },
   {
@@ -1629,7 +1640,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5690,
+    "study_order": 5814,
     "zipf": 2.26
   },
   {
@@ -1657,13 +1668,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Medikation",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2987,
+    "study_order": 3051,
     "zipf": 3.02
   },
   {
@@ -1691,13 +1703,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Darreichungsform",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5572,
+    "study_order": 5697,
     "zipf": 2.29
   },
   {
@@ -1731,7 +1744,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6956,
+    "study_order": 7094,
     "zipf": 1.93
   },
   {
@@ -1765,7 +1778,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5471,
+    "study_order": 5595,
     "zipf": 2.33
   },
   {
@@ -1799,7 +1812,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3975,
+    "study_order": 4039,
     "zipf": 2.73
   },
   {
@@ -1833,7 +1846,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4089,
+    "study_order": 4155,
     "zipf": 2.71
   },
   {
@@ -1867,7 +1880,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5830,
+    "study_order": 5960,
     "zipf": 2.23
   },
   {
@@ -1901,7 +1914,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8091,
+    "study_order": 8274,
     "zipf": 1.53
   },
   {
@@ -1935,7 +1948,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5292,
+    "study_order": 5407,
     "zipf": 2.39
   },
   {
@@ -1963,13 +1976,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "Seelsorgerin",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2175,
+    "study_order": 2241,
     "zipf": 3.3
   },
   {
@@ -2003,7 +2017,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7863,
+    "study_order": 8042,
     "zipf": 1.61
   },
   {
@@ -2037,7 +2051,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7794,
+    "study_order": 7967,
     "zipf": 1.64
   },
   {
@@ -2071,7 +2085,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8606,
+    "study_order": 8788,
     "zipf": 1.34
   },
   {
@@ -2102,7 +2116,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7109,
+    "study_order": 7254,
     "zipf": 1.88
   },
   {
@@ -2136,7 +2150,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 788,
+    "study_order": 792,
     "zipf": 3.97
   },
   {
@@ -2174,7 +2188,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2904,
+    "study_order": 2967,
     "zipf": 3.05
   },
   {
@@ -2212,7 +2226,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6556,
+    "study_order": 6689,
     "zipf": 2.04
   },
   {
@@ -2250,7 +2264,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 951,
+    "study_order": 952,
     "zipf": 3.86
   },
   {
@@ -2285,8 +2299,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5442,
-    "zipf": 2.34
+    "study_order": 5567,
+    "zipf": 2.34,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "id": "md-3734",
@@ -2323,7 +2340,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3030,
+    "study_order": 3094,
     "zipf": 3.01
   },
   {
@@ -2358,7 +2375,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6658,
+    "study_order": 6787,
     "zipf": 2.01
   },
   {
@@ -2396,7 +2413,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1733,
+    "study_order": 1771,
     "zipf": 3.47
   },
   {
@@ -2431,7 +2448,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6334,
+    "study_order": 6464,
     "zipf": 2.09
   },
   {
@@ -2465,7 +2482,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3135,
+    "study_order": 3196,
     "zipf": 2.98
   },
   {
@@ -2499,7 +2516,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 253,
+    "study_order": 260,
     "zipf": 4.5
   },
   {
@@ -2533,7 +2550,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1332,
+    "study_order": 1348,
     "zipf": 3.68
   },
   {
@@ -2567,7 +2584,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7537,
+    "study_order": 7693,
     "zipf": 1.74
   },
   {
@@ -2601,7 +2618,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3351,
+    "study_order": 3419,
     "zipf": 2.91
   },
   {
@@ -2629,13 +2646,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "medikamentös",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2313,
+    "study_order": 2373,
     "zipf": 3.25
   },
   {
@@ -2669,7 +2687,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2884,
+    "study_order": 2948,
     "zipf": 3.06
   },
   {
@@ -2697,13 +2715,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "fwt",
       "linie1"
     ],
     "cloze": "mazeriert",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8482,
+    "study_order": 8666,
     "zipf": 1.39
   },
   {
@@ -2738,7 +2757,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4493,
+    "study_order": 4572,
     "zipf": 2.61
   },
   {
@@ -2772,7 +2791,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2626,
+    "study_order": 2680,
     "zipf": 3.14
   }
 ]

@@ -44,7 +44,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "eingeliefert",
     "id": "md-3054",
-    "study_order": 1750,
+    "study_order": 1794,
     "zipf": 3.46,
     "textbooks": [
       "fokus"
@@ -92,7 +92,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "fieberhaften",
     "id": "md-3055",
-    "study_order": 3144,
+    "study_order": 3206,
     "zipf": 2.97
   },
   {
@@ -136,8 +136,11 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3056",
-    "study_order": 5419,
-    "zipf": 2.34
+    "study_order": 5544,
+    "zipf": 2.34,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "adj",
@@ -180,9 +183,10 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3057",
-    "study_order": 3864,
+    "study_order": 3926,
     "zipf": 2.76,
     "textbooks": [
+      "fwt",
       "mib"
     ]
   },
@@ -228,7 +232,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "reversiblen",
     "id": "md-3058",
-    "study_order": 4435,
+    "study_order": 4516,
     "zipf": 2.62
   },
   {
@@ -273,7 +277,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "therapierefraktärer",
     "id": "md-3059",
-    "study_order": 9098,
+    "study_order": 9285,
     "zipf": 1.15
   },
   {
@@ -318,7 +322,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "kalkulierte",
     "id": "md-3060",
-    "study_order": 1783,
+    "study_order": 1834,
     "zipf": 3.45
   },
   {
@@ -362,7 +366,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3061",
-    "study_order": 7509,
+    "study_order": 7665,
     "zipf": 1.75
   },
   {
@@ -406,7 +410,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3062",
-    "study_order": 5592,
+    "study_order": 5715,
     "zipf": 2.28
   },
   {
@@ -450,7 +454,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3063",
-    "study_order": 2182,
+    "study_order": 2248,
     "zipf": 3.29
   },
   {
@@ -496,7 +500,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3064",
-    "study_order": 1408,
+    "study_order": 1432,
     "zipf": 4.06
   },
   {
@@ -542,7 +546,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3065",
-    "study_order": 2009,
+    "study_order": 2044,
     "zipf": 3.81
   },
   {
@@ -588,7 +592,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3066",
-    "study_order": 3080,
+    "study_order": 3134,
     "zipf": 3.54
   },
   {
@@ -634,7 +638,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3067",
-    "study_order": 7700,
+    "study_order": 7835,
     "zipf": 2.05
   },
   {
@@ -680,7 +684,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3068",
-    "study_order": 7450,
+    "study_order": 7581,
     "zipf": 2.18
   },
   {
@@ -726,7 +730,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3069",
-    "study_order": 7202,
+    "study_order": 7328,
     "zipf": 2.27
   },
   {
@@ -772,7 +776,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3070",
-    "study_order": 3892,
+    "study_order": 3961,
     "zipf": 3.25
   },
   {
@@ -818,7 +822,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3071",
-    "study_order": 5986,
+    "study_order": 6091,
     "zipf": 2.66
   },
   {
@@ -864,7 +868,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3072",
-    "study_order": 9662,
+    "study_order": 9831,
     "zipf": 1.27
   },
   {
@@ -911,7 +915,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "Es besteht der dringende Verdacht auf",
     "id": "md-3073",
-    "study_order": 3500,
+    "study_order": 3561,
     "zipf": 3.38
   },
   {
@@ -958,7 +962,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "Zum Ausschluss einer akuten Blutung",
     "id": "md-3074",
-    "study_order": 4442,
+    "study_order": 4520,
     "zipf": 3.11
   },
   {
@@ -1004,7 +1008,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3075",
-    "study_order": 8445,
+    "study_order": 8593,
     "zipf": 1.74
   },
   {
@@ -1050,7 +1054,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3076",
-    "study_order": 6954,
+    "study_order": 7076,
     "zipf": 2.39
   },
   {
@@ -1096,7 +1100,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3077",
-    "study_order": 1930,
+    "study_order": 1964,
     "zipf": 3.83
   },
   {
@@ -1142,7 +1146,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3078",
-    "study_order": 2506,
+    "study_order": 2550,
     "zipf": 3.69
   },
   {
@@ -1188,7 +1192,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3079",
-    "study_order": 7556,
+    "study_order": 7689,
     "zipf": 2.13
   },
   {
@@ -1234,7 +1238,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3080",
-    "study_order": 4312,
+    "study_order": 4387,
     "zipf": 3.14
   },
   {
@@ -1280,7 +1284,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3081",
-    "study_order": 1904,
+    "study_order": 1937,
     "zipf": 3.84
   },
   {
@@ -1326,7 +1330,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3082",
-    "study_order": 6640,
+    "study_order": 6757,
     "zipf": 2.49
   },
   {
@@ -1372,7 +1376,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3083",
-    "study_order": 5711,
+    "study_order": 5811,
     "zipf": 2.75
   },
   {
@@ -1418,7 +1422,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3084",
-    "study_order": 2454,
+    "study_order": 2497,
     "zipf": 3.7
   },
   {
@@ -1464,7 +1468,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3085",
-    "study_order": 9113,
+    "study_order": 9273,
     "zipf": 1.5
   },
   {
@@ -1510,7 +1514,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3086",
-    "study_order": 7594,
+    "study_order": 7728,
     "zipf": 2.12
   },
   {
@@ -1556,7 +1560,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3087",
-    "study_order": 3918,
+    "study_order": 3987,
     "zipf": 3.24
   },
   {
@@ -1603,7 +1607,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3088",
-    "study_order": 5319,
+    "study_order": 5412,
     "zipf": 2.87
   },
   {
@@ -1650,7 +1654,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3089",
-    "study_order": 6274,
+    "study_order": 6384,
     "zipf": 2.58
   },
   {
@@ -1697,7 +1701,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3090",
-    "study_order": 4049,
+    "study_order": 4120,
     "zipf": 3.21
   },
   {
@@ -1744,7 +1748,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3091",
-    "study_order": 3382,
+    "study_order": 3441,
     "zipf": 3.44
   },
   {
@@ -1791,7 +1795,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3092",
-    "study_order": 5333,
+    "study_order": 5426,
     "zipf": 2.87
   },
   {
@@ -1838,7 +1842,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3093",
-    "study_order": 7334,
+    "study_order": 7463,
     "zipf": 2.21
   },
   {
@@ -1885,7 +1889,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3094",
-    "study_order": 7634,
+    "study_order": 7768,
     "zipf": 2.12
   },
   {
@@ -1932,7 +1936,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3095",
-    "study_order": 6836,
+    "study_order": 6956,
     "zipf": 2.43
   },
   {
@@ -1979,7 +1983,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3096",
-    "study_order": 622,
+    "study_order": 633,
     "zipf": 4.42
   },
   {
@@ -2026,7 +2030,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3097",
-    "study_order": 1067,
+    "study_order": 1086,
     "zipf": 4.2
   },
   {
@@ -2073,7 +2077,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3098",
-    "study_order": 7360,
+    "study_order": 7489,
     "zipf": 2.19
   },
   {
@@ -2120,7 +2124,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3099",
-    "study_order": 4860,
+    "study_order": 4946,
     "zipf": 2.99
   },
   {
@@ -2167,7 +2171,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3100",
-    "study_order": 4115,
+    "study_order": 4188,
     "zipf": 3.19
   },
   {
@@ -2214,7 +2218,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3101",
-    "study_order": 2807,
+    "study_order": 2856,
     "zipf": 3.62
   },
   {
@@ -2261,7 +2265,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3102",
-    "study_order": 2702,
+    "study_order": 2749,
     "zipf": 3.65
   },
   {
@@ -2308,7 +2312,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3103",
-    "study_order": 466,
+    "study_order": 474,
     "zipf": 4.53
   },
   {
@@ -2355,7 +2359,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3104",
-    "study_order": 2598,
+    "study_order": 2643,
     "zipf": 3.68
   },
   {
@@ -2402,7 +2406,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3105",
-    "study_order": 3828,
+    "study_order": 3895,
     "zipf": 3.29
   },
   {
@@ -2449,7 +2453,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3106",
-    "study_order": 2310,
+    "study_order": 2350,
     "zipf": 3.73
   },
   {
@@ -2496,7 +2500,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3107",
-    "study_order": 2768,
+    "study_order": 2817,
     "zipf": 3.63
   },
   {
@@ -2543,7 +2547,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3108",
-    "study_order": 5240,
+    "study_order": 5332,
     "zipf": 2.88
   },
   {
@@ -2590,7 +2594,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3109",
-    "study_order": 1159,
+    "study_order": 1180,
     "zipf": 4.17
   },
   {
@@ -2637,7 +2641,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3110",
-    "study_order": 6875,
+    "study_order": 6996,
     "zipf": 2.42
   },
   {
@@ -2684,7 +2688,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3111",
-    "study_order": 426,
+    "study_order": 434,
     "zipf": 4.58
   },
   {
@@ -2731,7 +2735,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3112",
-    "study_order": 2350,
+    "study_order": 2391,
     "zipf": 3.72
   },
   {
@@ -2778,7 +2782,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3113",
-    "study_order": 6849,
+    "study_order": 6970,
     "zipf": 2.43
   },
   {
@@ -2825,7 +2829,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3114",
-    "study_order": 4365,
+    "study_order": 4441,
     "zipf": 3.12
   },
   {
@@ -2872,7 +2876,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3115",
-    "study_order": 137,
+    "study_order": 140,
     "zipf": 4.9
   },
   {
@@ -2919,7 +2923,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3116",
-    "study_order": 832,
+    "study_order": 846,
     "zipf": 4.32
   },
   {
@@ -2966,7 +2970,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3117",
-    "study_order": 2780,
+    "study_order": 2829,
     "zipf": 3.63
   },
   {
@@ -3013,7 +3017,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3118",
-    "study_order": 6915,
+    "study_order": 7036,
     "zipf": 2.4
   },
   {
@@ -3060,7 +3064,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3119",
-    "study_order": 7294,
+    "study_order": 7422,
     "zipf": 2.23
   },
   {
@@ -3107,7 +3111,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3120",
-    "study_order": 2728,
+    "study_order": 2776,
     "zipf": 3.65
   },
   {
@@ -3154,7 +3158,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3121",
-    "study_order": 3971,
+    "study_order": 4041,
     "zipf": 3.22
   },
   {
@@ -3201,7 +3205,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3122",
-    "study_order": 2871,
+    "study_order": 2922,
     "zipf": 3.61
   },
   {
@@ -3248,7 +3252,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3123",
-    "study_order": 8614,
+    "study_order": 8766,
     "zipf": 1.69
   },
   {
@@ -3295,7 +3299,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3124",
-    "study_order": 1145,
+    "study_order": 1165,
     "zipf": 4.17
   },
   {
@@ -3342,7 +3346,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3125",
-    "study_order": 386,
+    "study_order": 393,
     "zipf": 4.63
   },
   {
@@ -3389,7 +3393,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3126",
-    "study_order": 6679,
+    "study_order": 6796,
     "zipf": 2.48
   },
   {
@@ -3436,7 +3440,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3127",
-    "study_order": 1106,
+    "study_order": 1126,
     "zipf": 4.2
   },
   {
@@ -3483,7 +3487,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3128",
-    "study_order": 975,
+    "study_order": 992,
     "zipf": 4.25
   },
   {
@@ -3530,7 +3534,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3129",
-    "study_order": 3278,
+    "study_order": 3335,
     "zipf": 3.46
   },
   {
@@ -3577,7 +3581,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3130",
-    "study_order": 4940,
+    "study_order": 5027,
     "zipf": 2.98
   },
   {
@@ -3624,7 +3628,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3131",
-    "study_order": 7099,
+    "study_order": 7223,
     "zipf": 2.32
   },
   {
@@ -3671,7 +3675,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3132",
-    "study_order": 1956,
+    "study_order": 1990,
     "zipf": 3.82
   },
   {
@@ -3718,7 +3722,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3133",
-    "study_order": 8865,
+    "study_order": 9020,
     "zipf": 1.58
   },
   {
@@ -3765,7 +3769,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3134",
-    "study_order": 5005,
+    "study_order": 5093,
     "zipf": 2.97
   },
   {
@@ -3812,7 +3816,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3135",
-    "study_order": 1327,
+    "study_order": 1351,
     "zipf": 4.07
   },
   {
@@ -3859,7 +3863,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3136",
-    "study_order": 2401,
+    "study_order": 2443,
     "zipf": 3.7
   },
   {
@@ -3906,7 +3910,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3137",
-    "study_order": 1537,
+    "study_order": 1564,
     "zipf": 4.01
   },
   {
@@ -3953,7 +3957,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3138",
-    "study_order": 5959,
+    "study_order": 6064,
     "zipf": 2.66
   },
   {
@@ -4000,7 +4004,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3139",
-    "study_order": 5175,
+    "study_order": 5265,
     "zipf": 2.89
   },
   {
@@ -4047,7 +4051,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3140",
-    "study_order": 7529,
+    "study_order": 7661,
     "zipf": 2.14
   },
   {
@@ -4094,7 +4098,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3141",
-    "study_order": 753,
+    "study_order": 766,
     "zipf": 4.36
   },
   {
@@ -4141,7 +4145,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3142",
-    "study_order": 4690,
+    "study_order": 4772,
     "zipf": 3.05
   },
   {
@@ -4188,7 +4192,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3143",
-    "study_order": 635,
+    "study_order": 646,
     "zipf": 4.41
   },
   {
@@ -4235,7 +4239,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3144",
-    "study_order": 2061,
+    "study_order": 2097,
     "zipf": 3.8
   },
   {
@@ -4282,7 +4286,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3145",
-    "study_order": 3095,
+    "study_order": 3150,
     "zipf": 3.54
   },
   {
@@ -4329,7 +4333,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3146",
-    "study_order": 7008,
+    "study_order": 7131,
     "zipf": 2.37
   },
   {
@@ -4376,7 +4380,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3147",
-    "study_order": 8432,
+    "study_order": 8580,
     "zipf": 1.74
   },
   {
@@ -4423,7 +4427,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3148",
-    "study_order": 5685,
+    "study_order": 5785,
     "zipf": 2.76
   },
   {
@@ -4470,7 +4474,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3149",
-    "study_order": 3565,
+    "study_order": 3627,
     "zipf": 3.36
   },
   {
@@ -4517,7 +4521,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3150",
-    "study_order": 858,
+    "study_order": 873,
     "zipf": 4.31
   },
   {
@@ -4564,7 +4568,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3151",
-    "study_order": 4979,
+    "study_order": 5067,
     "zipf": 2.97
   },
   {
@@ -4611,7 +4615,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3152",
-    "study_order": 2414,
+    "study_order": 2456,
     "zipf": 3.7
   },
   {
@@ -4658,7 +4662,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3153",
-    "study_order": 5437,
+    "study_order": 5532,
     "zipf": 2.83
   },
   {
@@ -4705,7 +4709,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3154",
-    "study_order": 584,
+    "study_order": 594,
     "zipf": 4.44
   },
   {
@@ -4752,7 +4756,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3155",
-    "study_order": 1002,
+    "study_order": 1020,
     "zipf": 4.23
   },
   {
@@ -4799,7 +4803,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3156",
-    "study_order": 98,
+    "study_order": 100,
     "zipf": 5.0
   },
   {
@@ -4846,7 +4850,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3157",
-    "study_order": 5189,
+    "study_order": 5280,
     "zipf": 2.89
   },
   {
@@ -4893,7 +4897,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3158",
-    "study_order": 8184,
+    "study_order": 8328,
     "zipf": 1.86
   },
   {
@@ -4940,7 +4944,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3159",
-    "study_order": 3984,
+    "study_order": 4054,
     "zipf": 3.22
   },
   {
@@ -4987,7 +4991,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3160",
-    "study_order": 7831,
+    "study_order": 7968,
     "zipf": 2.01
   },
   {
@@ -5034,7 +5038,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3161",
-    "study_order": 3840,
+    "study_order": 3908,
     "zipf": 3.29
   },
   {
@@ -5081,7 +5085,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3162",
-    "study_order": 2467,
+    "study_order": 2510,
     "zipf": 3.7
   },
   {
@@ -5128,7 +5132,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3163",
-    "study_order": 3409,
+    "study_order": 3469,
     "zipf": 3.41
   },
   {
@@ -5175,7 +5179,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3164",
-    "study_order": 8852,
+    "study_order": 9007,
     "zipf": 1.58
   },
   {
@@ -5222,7 +5226,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3165",
-    "study_order": 5737,
+    "study_order": 5838,
     "zipf": 2.74
   },
   {
@@ -5269,7 +5273,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3166",
-    "study_order": 5646,
+    "study_order": 5745,
     "zipf": 2.77
   },
   {
@@ -5316,7 +5320,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3167",
-    "study_order": 2951,
+    "study_order": 3003,
     "zipf": 3.59
   },
   {
@@ -5363,7 +5367,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3168",
-    "study_order": 8786,
+    "study_order": 8940,
     "zipf": 1.62
   },
   {
@@ -5410,7 +5414,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3169",
-    "study_order": 6026,
+    "study_order": 6131,
     "zipf": 2.65
   },
   {
@@ -5457,7 +5461,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3170",
-    "study_order": 9388,
+    "study_order": 9553,
     "zipf": 1.38
   },
   {
@@ -5504,7 +5508,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3171",
-    "study_order": 7726,
+    "study_order": 7862,
     "zipf": 2.05
   },
   {
@@ -5551,7 +5555,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3172",
-    "study_order": 1799,
+    "study_order": 1831,
     "zipf": 3.88
   },
   {
@@ -5598,7 +5602,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3173",
-    "study_order": 1315,
+    "study_order": 1339,
     "zipf": 4.08
   },
   {
@@ -5645,7 +5649,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3174",
-    "study_order": 5723,
+    "study_order": 5824,
     "zipf": 2.75
   },
   {
@@ -5692,7 +5696,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3175",
-    "study_order": 1838,
+    "study_order": 1870,
     "zipf": 3.87
   },
   {
@@ -5735,7 +5739,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3176",
-    "study_order": 4594,
+    "study_order": 4683,
     "zipf": 2.57
   },
   {
@@ -5778,7 +5782,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3177",
-    "study_order": 8280,
+    "study_order": 8465,
     "zipf": 1.46
   },
   {
@@ -5821,7 +5825,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3178",
-    "study_order": 8936,
+    "study_order": 9121,
     "zipf": 1.21
   },
   {
@@ -5864,7 +5868,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3179",
-    "study_order": 7670,
+    "study_order": 7829,
     "zipf": 1.69
   },
   {
@@ -5907,7 +5911,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3180",
-    "study_order": 4021,
+    "study_order": 4086,
     "zipf": 2.72
   },
   {
@@ -5950,7 +5954,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3181",
-    "study_order": 9389,
+    "study_order": 9576,
     "zipf": 1.03
   },
   {
@@ -5993,7 +5997,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3182",
-    "study_order": 2305,
+    "study_order": 2368,
     "zipf": 3.25
   },
   {
@@ -6036,7 +6040,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3183",
-    "study_order": 6647,
+    "study_order": 6778,
     "zipf": 2.01
   },
   {
@@ -6079,7 +6083,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3184",
-    "study_order": 4489,
+    "study_order": 4568,
     "zipf": 2.61
   },
   {
@@ -6122,7 +6126,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3185",
-    "study_order": 6298,
+    "study_order": 6430,
     "zipf": 2.09
   },
   {
@@ -6165,7 +6169,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3186",
-    "study_order": 3861,
+    "study_order": 3924,
     "zipf": 2.76
   },
   {
@@ -6208,7 +6212,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3187",
-    "study_order": 8811,
+    "study_order": 8996,
     "zipf": 1.25
   },
   {
@@ -6251,7 +6255,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3188",
-    "study_order": 8626,
+    "study_order": 8808,
     "zipf": 1.32
   },
   {
@@ -6294,7 +6298,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3189",
-    "study_order": 8542,
+    "study_order": 8722,
     "zipf": 1.36
   },
   {
@@ -6337,10 +6341,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3190",
-    "study_order": 6227,
+    "study_order": 6351,
     "zipf": 2.12,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "fwt"
     ]
   },
   {
@@ -6383,7 +6388,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3191",
-    "study_order": 7514,
+    "study_order": 7671,
     "zipf": 1.74
   },
   {
@@ -6426,7 +6431,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3192",
-    "study_order": 3355,
+    "study_order": 3424,
     "zipf": 2.9
   },
   {
@@ -6469,7 +6474,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3193",
-    "study_order": 6817,
+    "study_order": 6957,
     "zipf": 1.96
   },
   {
@@ -6512,8 +6517,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3194",
-    "study_order": 8818,
-    "zipf": 1.25
+    "study_order": 9001,
+    "zipf": 1.25,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "noun",
@@ -6555,8 +6563,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3195",
-    "study_order": 3232,
-    "zipf": 2.94
+    "study_order": 3292,
+    "zipf": 2.94,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "noun",
@@ -6598,7 +6609,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3196",
-    "study_order": 6898,
+    "study_order": 7038,
     "zipf": 1.93
   },
   {
@@ -6641,7 +6652,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3197",
-    "study_order": 1556,
+    "study_order": 1587,
     "zipf": 3.55
   },
   {
@@ -6684,7 +6695,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3198",
-    "study_order": 9118,
+    "study_order": 9306,
     "zipf": 1.13
   },
   {
@@ -6727,7 +6738,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3199",
-    "study_order": 7260,
+    "study_order": 7412,
     "zipf": 1.83
   },
   {
@@ -6770,7 +6781,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3200",
-    "study_order": 8573,
+    "study_order": 8757,
     "zipf": 1.35
   },
   {
@@ -6813,7 +6824,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3201",
-    "study_order": 6188,
+    "study_order": 6313,
     "zipf": 2.13
   },
   {
@@ -6857,7 +6868,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3202",
-    "study_order": 5735,
+    "study_order": 5865,
     "zipf": 2.24
   },
   {
@@ -6900,8 +6911,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3203",
-    "study_order": 2828,
-    "zipf": 3.07
+    "study_order": 2891,
+    "zipf": 3.07,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "noun",
@@ -6944,7 +6958,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3204",
-    "study_order": 5674,
+    "study_order": 5799,
     "zipf": 2.26
   },
   {
@@ -6987,7 +7001,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3205",
-    "study_order": 9255,
+    "study_order": 9441,
     "zipf": 1.08
   },
   {
@@ -7030,8 +7044,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3206",
-    "study_order": 3050,
-    "zipf": 2.99
+    "study_order": 3114,
+    "zipf": 2.99,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "noun",
@@ -7073,7 +7090,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3207",
-    "study_order": 3734,
+    "study_order": 3801,
     "zipf": 2.79
   },
   {
@@ -7116,7 +7133,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3208",
-    "study_order": 8047,
+    "study_order": 8230,
     "zipf": 1.54
   },
   {
@@ -7159,8 +7176,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3209",
-    "study_order": 3577,
-    "zipf": 2.83
+    "study_order": 3651,
+    "zipf": 2.83,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "noun",
@@ -7202,7 +7222,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3210",
-    "study_order": 8636,
+    "study_order": 8817,
     "zipf": 1.32
   },
   {
@@ -7245,7 +7265,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3211",
-    "study_order": 5374,
+    "study_order": 5502,
     "zipf": 2.35
   },
   {
@@ -7289,8 +7309,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3212",
-    "study_order": 8456,
-    "zipf": 1.39
+    "study_order": 8641,
+    "zipf": 1.39,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "noun",
@@ -7333,7 +7356,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3213",
-    "study_order": 5311,
+    "study_order": 5429,
     "zipf": 2.38
   },
   {
@@ -7377,7 +7400,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3214",
-    "study_order": 9421,
+    "study_order": 9607,
     "zipf": 1.01
   },
   {
@@ -7421,7 +7444,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3215",
-    "study_order": 9494,
+    "study_order": 9680,
     "zipf": 0.87
   },
   {
@@ -7465,7 +7488,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3216",
-    "study_order": 9666,
+    "study_order": 9852,
     "zipf": 0.0
   },
   {
@@ -7508,7 +7531,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3217",
-    "study_order": 8166,
+    "study_order": 8352,
     "zipf": 1.49
   },
   {
@@ -7551,7 +7574,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3218",
-    "study_order": 5774,
+    "study_order": 5906,
     "zipf": 2.23,
     "textbooks": [
       "fokus",
@@ -7598,7 +7621,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3219",
-    "study_order": 5171,
+    "study_order": 5284,
     "zipf": 2.41
   },
   {
@@ -7641,7 +7664,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3220",
-    "study_order": 6876,
+    "study_order": 7017,
     "zipf": 1.95
   },
   {
@@ -7684,7 +7707,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3221",
-    "study_order": 8381,
+    "study_order": 8562,
     "zipf": 1.42
   },
   {
@@ -7727,7 +7750,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3222",
-    "study_order": 6572,
+    "study_order": 6706,
     "zipf": 2.02
   },
   {
@@ -7770,7 +7793,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3223",
-    "study_order": 7585,
+    "study_order": 7746,
     "zipf": 1.72
   },
   {
@@ -7813,7 +7836,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3224",
-    "study_order": 7739,
+    "study_order": 7907,
     "zipf": 1.65
   },
   {
@@ -7856,7 +7879,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3225",
-    "study_order": 7803,
+    "study_order": 7979,
     "zipf": 1.63
   },
   {
@@ -7899,7 +7922,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3226",
-    "study_order": 4161,
+    "study_order": 4231,
     "zipf": 2.68,
     "textbooks": [
       "linie1"
@@ -7945,9 +7968,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3227",
-    "study_order": 7948,
+    "study_order": 8130,
     "zipf": 1.58,
     "textbooks": [
+      "fwt",
       "mib"
     ]
   },
@@ -7992,7 +8016,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3228",
-    "study_order": 3020,
+    "study_order": 3086,
     "zipf": 3.01
   },
   {
@@ -8035,9 +8059,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3229",
-    "study_order": 4187,
+    "study_order": 4259,
     "zipf": 2.67,
     "textbooks": [
+      "fwt",
       "linie1"
     ]
   },
@@ -8081,8 +8106,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3230",
-    "study_order": 994,
-    "zipf": 3.83
+    "study_order": 997,
+    "zipf": 3.83,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "noun",
@@ -8125,7 +8153,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3231",
-    "study_order": 1599,
+    "study_order": 1633,
     "zipf": 3.54
   },
   {
@@ -8168,7 +8196,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3232",
-    "study_order": 3235,
+    "study_order": 3296,
     "zipf": 2.94
   },
   {
@@ -8216,7 +8244,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3233",
-    "study_order": 4685,
+    "study_order": 4777,
     "zipf": 2.55
   },
   {
@@ -8264,7 +8292,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3234",
-    "study_order": 4689,
+    "study_order": 4779,
     "zipf": 2.55
   },
   {
@@ -8312,7 +8340,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3235",
-    "study_order": 1482,
+    "study_order": 1502,
     "zipf": 3.6
   },
   {
@@ -8360,7 +8388,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3236",
-    "study_order": 4780,
+    "study_order": 4877,
     "zipf": 2.52
   },
   {
@@ -8408,7 +8436,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3237",
-    "study_order": 6351,
+    "study_order": 6480,
     "zipf": 2.08
   },
   {
@@ -8456,7 +8484,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3238",
-    "study_order": 4917,
+    "study_order": 5023,
     "zipf": 2.48
   },
   {
@@ -8504,7 +8532,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3239",
-    "study_order": 2081,
+    "study_order": 2140,
     "zipf": 3.33
   },
   {
@@ -8552,7 +8580,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3240",
-    "study_order": 4505,
+    "study_order": 4584,
     "zipf": 2.6
   },
   {
@@ -8599,7 +8627,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3241",
-    "study_order": 4249,
+    "study_order": 4324,
     "zipf": 2.66
   },
   {
@@ -8646,7 +8674,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3242",
-    "study_order": 381,
+    "study_order": 388,
     "zipf": 4.34
   },
   {
@@ -8694,7 +8722,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3243",
-    "study_order": 2666,
+    "study_order": 2726,
     "zipf": 3.12
   },
   {
@@ -8741,7 +8769,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3244",
-    "study_order": 3675,
+    "study_order": 3744,
     "zipf": 2.8
   },
   {
@@ -8789,7 +8817,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3245",
-    "study_order": 4578,
+    "study_order": 4667,
     "zipf": 2.57
   },
   {
@@ -8836,7 +8864,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3246",
-    "study_order": 5230,
+    "study_order": 5348,
     "zipf": 2.4
   },
   {
@@ -8883,7 +8911,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3247",
-    "study_order": 1794,
+    "study_order": 1842,
     "zipf": 3.44
   },
   {
@@ -8928,7 +8956,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3248",
-    "study_order": 5093,
+    "study_order": 5196,
     "zipf": 2.44,
     "textbooks": [
       "fokus"
@@ -8976,7 +9004,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3249",
-    "study_order": 2932,
+    "study_order": 2995,
     "zipf": 3.04
   },
   {
@@ -9020,7 +9048,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3250",
-    "study_order": 3451,
+    "study_order": 3522,
     "zipf": 2.88
   },
   {
@@ -9065,10 +9093,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3251",
-    "study_order": 644,
+    "study_order": 654,
     "zipf": 4.07,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "fwt"
     ]
   },
   {
@@ -9113,8 +9142,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3252",
-    "study_order": 2861,
-    "zipf": 3.06
+    "study_order": 2926,
+    "zipf": 3.06,
+    "textbooks": [
+      "fwt"
+    ]
   },
   {
     "type": "adj",
@@ -9157,9 +9189,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3253",
-    "study_order": 465,
+    "study_order": 476,
     "zipf": 4.23,
     "textbooks": [
+      "fwt",
       "linie1"
     ]
   },
@@ -9204,7 +9237,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3254",
-    "study_order": 3698,
+    "study_order": 3766,
     "zipf": 2.8
   },
   {
@@ -9248,7 +9281,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3255",
-    "study_order": 9294,
+    "study_order": 9485,
     "zipf": 1.06
   },
   {
@@ -9292,7 +9325,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3256",
-    "study_order": 2554,
+    "study_order": 2612,
     "zipf": 3.16,
     "textbooks": [
       "fokus"
@@ -9339,7 +9372,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3257",
-    "study_order": 1407,
+    "study_order": 1423,
     "zipf": 3.64,
     "textbooks": [
       "linie1"
@@ -9386,7 +9419,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3258",
-    "study_order": 2000,
+    "study_order": 2047,
     "zipf": 3.37
   },
   {
@@ -9430,7 +9463,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3259",
-    "study_order": 3202,
+    "study_order": 3264,
     "zipf": 2.95,
     "textbooks": [
       "mib"
@@ -9477,7 +9510,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3260",
-    "study_order": 2492,
+    "study_order": 2552,
     "zipf": 3.18
   },
   {
@@ -9521,7 +9554,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3261",
-    "study_order": 143,
+    "study_order": 152,
     "zipf": 4.65
   },
   {
@@ -9565,7 +9598,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3262",
-    "study_order": 8039,
+    "study_order": 8224,
     "zipf": 1.54
   },
   {
@@ -9609,7 +9642,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3263",
-    "study_order": 1641,
+    "study_order": 1677,
     "zipf": 3.51
   },
   {
@@ -9653,7 +9686,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3264",
-    "study_order": 3962,
+    "study_order": 4026,
     "zipf": 2.73
   },
   {
@@ -9698,9 +9731,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3265",
-    "study_order": 4516,
+    "study_order": 4594,
     "zipf": 2.6,
     "textbooks": [
+      "fwt",
       "mib"
     ]
   },
@@ -9745,7 +9779,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3266",
-    "study_order": 526,
+    "study_order": 539,
     "zipf": 4.17
   },
   {
@@ -9789,7 +9823,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3267",
-    "study_order": 2185,
+    "study_order": 2251,
     "zipf": 3.29
   },
   {
@@ -9833,7 +9867,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3268",
-    "study_order": 1719,
+    "study_order": 1758,
     "zipf": 3.47
   },
   {
@@ -9879,7 +9913,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3269",
-    "study_order": 988,
+    "study_order": 1005,
     "zipf": 4.24
   },
   {
@@ -9926,7 +9960,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Haben sich Ihre Beschwerden seit gestern gebessert",
     "id": "md-3270",
-    "study_order": 4220,
+    "study_order": 4294,
     "zipf": 3.15
   },
   {
@@ -9972,7 +10006,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3271",
-    "study_order": 4325,
+    "study_order": 4401,
     "zipf": 3.13
   },
   {
@@ -10019,7 +10053,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Könnten Sie bitte einmal tief ein- und ausatmen",
     "id": "md-3272",
-    "study_order": 4468,
+    "study_order": 4546,
     "zipf": 3.11
   },
   {
@@ -10065,7 +10099,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3273",
-    "study_order": 2479,
+    "study_order": 2522,
     "zipf": 3.69
   },
   {
@@ -10112,7 +10146,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Wie gut vertragen Sie die aktuellen Medikamente",
     "id": "md-3274",
-    "study_order": 2676,
+    "study_order": 2723,
     "zipf": 3.67
   },
   {
@@ -10159,7 +10193,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ich werfe kurz einen Blick auf Ihre Wunde",
     "id": "md-3275",
-    "study_order": 3344,
+    "study_order": 3402,
     "zipf": 3.45
   },
   {
@@ -10206,7 +10240,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Wunde sieht heute reizlos und trocken aus",
     "id": "md-3276",
-    "study_order": 8419,
+    "study_order": 8567,
     "zipf": 1.75
   },
   {
@@ -10253,7 +10287,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ihre Vitalzeichen sind heute alle im Normbereich",
     "id": "md-3277",
-    "study_order": 9335,
+    "study_order": 9499,
     "zipf": 1.42
   },
   {
@@ -10299,7 +10333,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3278",
-    "study_order": 648,
+    "study_order": 659,
     "zipf": 4.41
   },
   {
@@ -10346,7 +10380,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Unser Plan für heute sieht folgendermaßen aus",
     "id": "md-3279",
-    "study_order": 2964,
+    "study_order": 3016,
     "zipf": 3.59
   },
   {
@@ -10393,7 +10427,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "stellen wir die Therapie heute von Infusion auf Tabletten um",
     "id": "md-3280",
-    "study_order": 4991,
+    "study_order": 5079,
     "zipf": 2.97
   },
   {
@@ -10439,7 +10473,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3281",
-    "study_order": 6000,
+    "study_order": 6105,
     "zipf": 2.66
   },
   {
@@ -10485,7 +10519,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3282",
-    "study_order": 4639,
+    "study_order": 4720,
     "zipf": 3.06
   },
   {
@@ -10531,7 +10565,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3283",
-    "study_order": 595,
+    "study_order": 605,
     "zipf": 4.43
   },
   {
@@ -10577,7 +10611,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3284",
-    "study_order": 3591,
+    "study_order": 3654,
     "zipf": 3.35
   },
   {
@@ -10623,7 +10657,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3285",
-    "study_order": 7320,
+    "study_order": 7448,
     "zipf": 2.21
   },
   {
@@ -10669,7 +10703,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3286",
-    "study_order": 5567,
+    "study_order": 5665,
     "zipf": 2.8
   },
   {
@@ -10716,7 +10750,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Unter der laufenden Therapie bleibt der Zustand leider progredient",
     "id": "md-3287",
-    "study_order": 9413,
+    "study_order": 9578,
     "zipf": 1.38
   },
   {
@@ -10763,7 +10797,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "müssen wir das Therapieziel heute im Team neu bewerten",
     "id": "md-3288",
-    "study_order": 8510,
+    "study_order": 8660,
     "zipf": 1.72
   },
   {
@@ -10809,7 +10843,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3289",
-    "study_order": 9126,
+    "study_order": 9286,
     "zipf": 1.5
   },
   {
@@ -10855,7 +10889,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3290",
-    "study_order": 5398,
+    "study_order": 5493,
     "zipf": 2.84
   },
   {
@@ -10901,7 +10935,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3291",
-    "study_order": 3041,
+    "study_order": 3095,
     "zipf": 3.57
   },
   {
@@ -10947,7 +10981,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3292",
-    "study_order": 1342,
+    "study_order": 1366,
     "zipf": 4.07
   },
   {
@@ -10993,7 +11027,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3293",
-    "study_order": 1498,
+    "study_order": 1524,
     "zipf": 4.01
   },
   {
@@ -11040,7 +11074,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Nehmen Sie den vorläufigen Arztbrief mit und stellen Sie sich bitte zeitnah bei Ihrer Hausärztin vor",
     "id": "md-3294",
-    "study_order": 6588,
+    "study_order": 6704,
     "zipf": 2.49
   },
   {
@@ -11086,7 +11120,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3295",
-    "study_order": 3488,
+    "study_order": 3549,
     "zipf": 3.39
   },
   {
@@ -11132,7 +11166,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3296",
-    "study_order": 1512,
+    "study_order": 1538,
     "zipf": 4.01
   },
   {
@@ -11179,7 +11213,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bekommen Sie im Liegen schlechter Luft",
     "id": "md-3297",
-    "study_order": 870,
+    "study_order": 885,
     "zipf": 4.31
   },
   {
@@ -11225,7 +11259,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3298",
-    "study_order": 8367,
+    "study_order": 8514,
     "zipf": 1.77
   },
   {
@@ -11272,7 +11306,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "lasse ich Ihnen gleich Ihren aktuellen Medikationsplan ausdrucken",
     "id": "md-3299",
-    "study_order": 8471,
+    "study_order": 8620,
     "zipf": 1.72
   },
   {
@@ -11319,7 +11353,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "melden wir heute ein kardiologisches Konsil an",
     "id": "md-3300",
-    "study_order": 9990,
+    "study_order": 10165,
     "zipf": 1.0
   },
   {
@@ -11365,7 +11399,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3301",
-    "study_order": 4298,
+    "study_order": 4373,
     "zipf": 3.14
   },
   {
@@ -11412,7 +11446,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Unsere konkrete Fragestellung an Sie lautet wie folgt",
     "id": "md-3302",
-    "study_order": 3356,
+    "study_order": 3415,
     "zipf": 3.45
   },
   {
@@ -11459,7 +11493,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "halten wir das weitere Vorgehen eng mit der Chirurgie abgesprochen",
     "id": "md-3303",
-    "study_order": 3789,
+    "study_order": 3856,
     "zipf": 3.3
   }
 ]

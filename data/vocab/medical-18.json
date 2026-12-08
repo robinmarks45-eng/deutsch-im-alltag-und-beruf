@@ -37,10 +37,11 @@
     "plural": "Wunden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 432,
+    "study_order": 441,
     "zipf": 4.28,
     "textbooks": [
       "fokus",
+      "fwt",
       "linie1"
     ]
   },
@@ -82,10 +83,11 @@
     "plural": "Verletzungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 201,
+    "study_order": 209,
     "zipf": 4.57,
     "textbooks": [
       "fokus",
+      "fwt",
       "linie1"
     ]
   },
@@ -127,10 +129,11 @@
     "plural": "Notfälle",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 550,
+    "study_order": 560,
     "zipf": 4.16,
     "textbooks": [
       "fokus",
+      "fwt",
       "linie1"
     ]
   },
@@ -172,9 +175,10 @@
     "plural": "Infektionen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 521,
+    "study_order": 532,
     "zipf": 4.19,
     "textbooks": [
+      "fwt",
       "linie1",
       "mib"
     ]
@@ -217,9 +221,10 @@
     "plural": "Flüssigkeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 608,
+    "study_order": 620,
     "zipf": 4.1,
     "textbooks": [
+      "fwt",
       "linie1"
     ]
   },
@@ -261,10 +266,11 @@
     "plural": "Untersuchungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 70,
+    "study_order": 71,
     "zipf": 4.82,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "fwt"
     ]
   },
   {
@@ -305,7 +311,7 @@
     "plural": "Entlassungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 742,
+    "study_order": 748,
     "zipf": 4.0,
     "textbooks": [
       "linie1"
@@ -345,7 +351,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 641,
+    "study_order": 652,
     "zipf": 4.08,
     "textbooks": [
       "mib"
@@ -393,10 +399,11 @@
     "valency": "etwas (Akk) reinigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 612,
+    "study_order": 623,
     "zipf": 4.1,
     "textbooks": [
       "fokus",
+      "fwt",
       "linie1"
     ]
   },
@@ -438,7 +445,7 @@
     "valency": "etwas (Akk) verharmlosen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 1790,
+    "study_order": 1838,
     "zipf": 3.45
   }
 ]
