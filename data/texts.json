@@ -2895,6 +2895,196 @@
         "Mein Rat"
       ],
       "model": "Meiner Erfahrung nach ist die Arbeit als Pflegekraft in Deutschland fachlich sehr gut organisiert: Es gibt klare Standards, moderne Geräte und regelmäßige Fortbildungen. Zwar war der Anfang schwer, vor allem wegen der Fachsprache und der vielen Dokumentation, aber nach einigen Monaten wurde vieles zur Routine. Schwierig finde ich bis heute den Personalmangel, der manchmal zu sehr anstrengenden Diensten führt, und den Dialekt mancher Patienten. Was mir geholfen hat, war eine feste Ansprechpartnerin im Team und ein Sprachkurs speziell für Pflege. Mein Rat: Lerne vor der Ausreise so viel Deutsch wie möglich, frage im Dienst ohne Scheu nach und suche dir Kontakte außerhalb der Arbeit."
+    },
+    {
+      "id": "wt-07",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Intraoperative Pflegedokumentation",
+      "title_my": "ခွဲစိတ်ချိန် သူနာပြုမှတ်တမ်း",
+      "task": "Write a short intraoperative nursing note for a fictional knee arthroscopy: positioning, padding, tourniquet documented by the team, count, specimens, anything special. Telegram style is fine. No doses or device settings.",
+      "words": [
+        40,
+        80
+      ],
+      "chunks": [
+        "Lagerung in",
+        "abgepolstert",
+        "Zählkontrolle vollständig",
+        "keine Besonderheiten"
+      ],
+      "model": "Lagerung in Rückenlage, rechtes Bein im Beinhalter. Fersen und Ellenbogen abgepolstert, Arme auf Armauslagern gesichert. Neutralelektrode am linken Oberschenkel, Haut vor und nach der OP intakt. Blutsperre durch Anästhesie dokumentiert. Zählkontrolle vollständig und korrekt. Kein Präparat. Intraoperativ keine Besonderheiten. Patient mit Verband an den Aufwachraum übergeben."
+    },
+    {
+      "id": "wt-08",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Antrag auf eine Fortbildung",
+      "title_my": "သင်တန်းတက်ခွင့် လျှောက်ထားခြင်း",
+      "task": "Write an e-mail to your OR manager asking to attend a two-day course on positioning in the OR. Say why it is useful for the team, when it is, and that you can swap shifts.",
+      "words": [
+        70,
+        120
+      ],
+      "chunks": [
+        "ich würde gern",
+        "Fortbildung",
+        "für unser Team",
+        "Ich würde mich über eine positive Rückmeldung freuen"
+      ],
+      "model": "Sehr geehrte Frau Hartmann,\n\nich würde gern an der zweitägigen Fortbildung „Lagerung im OP“ teilnehmen, die am 12. und 13. März im Bildungszentrum in Gießen stattfindet. In den letzten Monaten habe ich häufig in der Unfallchirurgie gearbeitet, wo die Lagerung besonders anspruchsvoll ist. Ich glaube, dass das Wissen auch für unser Team nützlich wäre, deshalb könnte ich die Inhalte danach in einer kurzen Teambesprechung vorstellen.\n\nFür beide Tage habe ich bereits mit Herrn Roth gesprochen, der meine Dienste übernehmen würde.\n\nIch würde mich über eine positive Rückmeldung freuen.\n\nMit freundlichen Grüßen\nYamin Ei"
+    },
+    {
+      "id": "wt-09",
+      "domain": "medical",
+      "cefr": "C1",
+      "title": "CIRS-Meldung: Verwechslungsgefahr",
+      "title_my": "CIRS အစီရင်ခံစာ – ရောထွေးနိုင်သည့် အန္တရာယ်",
+      "task": "Write an anonymous CIRS report (no names, no patient data): two similar-looking packages were stored next to each other in the OR, and a mix-up was noticed just before use. Describe what happened, why it was possible, and suggest a change.",
+      "words": [
+        90,
+        150
+      ],
+      "chunks": [
+        "Was ist passiert",
+        "Beinahe-Ereignis",
+        "begünstigt",
+        "Vorschlag zur Vermeidung"
+      ],
+      "model": "Was ist passiert: Bei der Vorbereitung eines Eingriffs wurde aus dem Regal ein Nahtmaterial entnommen, das in Größe und Farbe der Verpackung fast identisch mit dem angeforderten war. Die Verwechslung fiel erst beim Anreichen durch das Vorlesen der Beschriftung auf. Es handelte sich also um ein Beinahe-Ereignis, ein Schaden ist nicht entstanden.\n\nWas hat das Ereignis begünstigt: Beide Produkte lagern direkt nebeneinander im selben Fach. Zudem war es Spätdienst mit hohem Zeitdruck und der Saal war schlecht ausgeleuchtet.\n\nVorschlag zur Vermeidung: Ähnliche Produkte räumlich trennen und die Fächer mit gut lesbaren, farbigen Etiketten markieren. Außerdem wäre es sinnvoll, im Team daran zu erinnern, Verpackungen vor dem Öffnen laut vorzulesen."
+    },
+    {
+      "id": "wt-10",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Motivationsschreiben: Fachweiterbildung OP",
+      "title_my": "လှုံ့ဆော်ချက်စာ – OP အထူးပြုသင်တန်း",
+      "task": "Write the core paragraph of a motivation letter for the two-year specialist training in OR nursing: your background, what you have learned in Germany, and what you want to achieve.",
+      "words": [
+        110,
+        170
+      ],
+      "chunks": [
+        "Meine bisherige Erfahrung",
+        "Besonders wichtig ist mir",
+        "Durch die Weiterbildung möchte ich",
+        "Ich bin überzeugt, dass"
+      ],
+      "model": "Meine bisherige Erfahrung im Operationsdienst stammt aus mehreren Jahren in einem großen Krankenhaus in Myanmar, wo ich überwiegend in der Allgemein- und Unfallchirurgie instrumentiert habe. Seit meiner Anerkennung arbeite ich im Zentral-OP in Wetzlar. Hier habe ich gelernt, wie wichtig standardisierte Abläufe, eine genaue Dokumentation und eine offene Kommunikation im Team sind.\n\nBesonders wichtig ist mir die Patientensicherheit. Ich habe erlebt, dass ein klar ausgesprochener Hinweis während des Team-Time-outs einen Fehler verhindern kann, und ich möchte selbst noch sicherer werden, solche Situationen zu erkennen und anzusprechen.\n\nDurch die Weiterbildung möchte ich mein Fachwissen vertiefen, insbesondere in der Endoprothetik und der minimalinvasiven Chirurgie, und später neue Kolleginnen einarbeiten. Ich bin überzeugt, dass ich meine internationale Erfahrung und meine Motivation gewinnbringend einbringen kann."
+    },
+    {
+      "id": "wt-11",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Termin beim Bürgeramt verschieben",
+      "title_my": "Bürgeramt ချိန်းဆိုမှု ရွှေ့ခြင်း",
+      "task": "Write a short e-mail to the citizens' office: you cannot come to your appointment because of a change in your shift plan. Give your booking number and ask for a new date.",
+      "words": [
+        50,
+        90
+      ],
+      "chunks": [
+        "leider kann ich",
+        "Buchungsnummer",
+        "einen neuen Termin",
+        "Mit freundlichen Grüßen"
+      ],
+      "model": "Sehr geehrte Damen und Herren,\n\nleider kann ich meinen Termin am Dienstag, den 9. Januar, um 10:30 Uhr nicht wahrnehmen, weil sich mein Dienstplan im Krankenhaus kurzfristig geändert hat. Meine Buchungsnummer lautet 4471-B.\n\nIch möchte Sie bitten, mir einen neuen Termin zu geben. Am besten passen mir Termine am Nachmittag ab 15 Uhr oder an einem Freitag.\n\nVielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nYamin Ei"
+    },
+    {
+      "id": "wt-12",
+      "domain": "everyday",
+      "cefr": "C1",
+      "title": "Widerspruch gegen die Nebenkostenabrechnung",
+      "title_my": "အိမ်ဆိုင်ရာ အပိုစရိတ်ရှင်းတမ်းကို ကန့်ကွက်ခြင်း",
+      "task": "Write a formal letter to your landlord objecting to the service-charge statement: the heating costs are much higher than last year although your flat is the same. Ask for the receipts and set a deadline.",
+      "words": [
+        100,
+        160
+      ],
+      "chunks": [
+        "hiermit widerspreche ich",
+        "Nebenkostenabrechnung",
+        "Einsicht in die Belege",
+        "bis zum"
+      ],
+      "model": "Sehr geehrter Herr Schneider,\n\nhiermit widerspreche ich der Nebenkostenabrechnung für das Jahr 2025, die ich am 2. Dezember erhalten habe.\n\nDie Heizkosten sind im Vergleich zum Vorjahr um fast 60 Prozent gestiegen, obwohl sich weder die Größe der Wohnung noch mein Heizverhalten verändert haben. Außerdem war ich wegen meiner Arbeit im Schichtdienst häufig tagsüber nicht zu Hause. Aus der Abrechnung geht für mich nicht hervor, wie dieser Anstieg zustande kommt.\n\nIch bitte Sie daher um Einsicht in die Belege, insbesondere in die Rechnungen des Energieversorgers und die Ablesewerte meiner Heizkörper. Bitte teilen Sie mir bis zum 31. Dezember mit, wann eine Einsicht möglich ist. Bis zur Klärung werde ich die Nachzahlung unter Vorbehalt zurückhalten.\n\nMit freundlichen Grüßen\nYamin Ei"
+    },
+    {
+      "id": "wt-13",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Übergabenotiz an den Spätdienst",
+      "title_my": "Spätdienst ကို လွှဲပြောင်းမှတ်စု",
+      "task": "Write a short handover note for the late-shift team of your OR: what is still running in which room, what material is missing or ordered, and one thing they need to watch.",
+      "words": [
+        50,
+        90
+      ],
+      "chunks": [
+        "läuft noch",
+        "ist nachbestellt",
+        "Bitte denkt daran",
+        "Bei Fragen"
+      ],
+      "model": "Hallo Spätdienst,\n\nin Saal 3 läuft noch die Hüft-TEP, voraussichtliches Ende gegen 15 Uhr. Saal 1 ist fertig und gereinigt. Das große Laparoskopie-Sieb ist noch in der AEMP und kommt laut Telefonat um 14:30 Uhr zurück. Die 30-Grad-Optik ist nachbestellt. Bitte denkt daran, dass der letzte Patient in Saal 2 eine Latexallergie hat, der Saal ist schon entsprechend vorbereitet.\n\nBei Fragen bin ich bis 15:30 Uhr erreichbar.\nYamin"
+    },
+    {
+      "id": "wt-14",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Verbesserungsvorschlag: Einarbeitung neuer Kolleginnen",
+      "title_my": "တိုးတက်အောင် အကြံပြုချက် – ဝန်ထမ်းသစ် သင်ကြားခြင်း",
+      "task": "Write a short proposal to your OR manager on how to improve onboarding for new (especially international) colleagues. Describe the current problem, your concrete proposal, and the expected benefit.",
+      "words": [
+        110,
+        170
+      ],
+      "chunks": [
+        "Mir ist aufgefallen, dass",
+        "Konkret schlage ich vor",
+        "Davon würden",
+        "Gern bin ich bereit"
+      ],
+      "model": "Sehr geehrte Frau Hartmann,\n\nmir ist aufgefallen, dass neue Kolleginnen, vor allem aus dem Ausland, in den ersten Wochen oft mit wechselnden Ansprechpartnerinnen arbeiten. Dadurch bekommen sie unterschiedliche Informationen, und viele trauen sich nicht, mehrmals dieselbe Frage zu stellen.\n\nKonkret schlage ich vor, für jede neue Kollegin für die ersten acht Wochen eine feste Mentorin zu benennen. Zusätzlich könnten wir eine kurze Liste mit den wichtigsten Begriffen und Abläufen in unserem OP erstellen, zum Beispiel zur Patientenübernahme, zur Zählkontrolle und zum Sign-out.\n\nDavon würden nicht nur die neuen Kolleginnen profitieren, sondern das ganze Team, weil Fehler und Rückfragen abnehmen. Gern bin ich bereit, an der Begriffsliste mitzuarbeiten.\n\nMit freundlichen Grüßen\nYamin Ei"
+    },
+    {
+      "id": "wt-15",
+      "domain": "everyday",
+      "cefr": "C1",
+      "title": "Leserbrief: Pflegekräfte aus dem Ausland",
+      "title_my": "စာဖတ်သူစာ – နိုင်ငံခြားသူနာပြုများ",
+      "task": "Write a letter to the editor responding to a newspaper article claiming that foreign nurses are 'only a stopgap'. Give your view, one example from your experience, and a constructive conclusion.",
+      "words": [
+        110,
+        170
+      ],
+      "chunks": [
+        "Mit Interesse habe ich",
+        "Aus eigener Erfahrung",
+        "Zwar … aber",
+        "Statt"
+      ],
+      "model": "Mit Interesse habe ich Ihren Artikel „Notlösung aus dem Ausland?“ gelesen. Als Pflegefachkraft aus Myanmar, die seit zwei Jahren in einem hessischen Krankenhaus arbeitet, möchte ich dazu Stellung nehmen.\n\nZwar ist es richtig, dass die Sprache am Anfang eine Hürde ist, aber das bedeutet nicht, dass wir weniger qualifiziert sind. Aus eigener Erfahrung kann ich sagen, dass viele meiner Kolleginnen aus dem Ausland jahrelange Berufserfahrung mitbringen, zum Beispiel in der Intensiv- oder OP-Pflege.\n\nStatt von einer Notlösung zu sprechen, sollten wir fragen, wie Integration im Team gelingen kann: durch gute Einarbeitung, Sprachförderung und gegenseitigen Respekt. Dann profitieren am Ende vor allem die Patientinnen und Patienten.\n\nYamin Ei, Wetzlar"
+    },
+    {
+      "id": "wt-16",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Team-Chat: Einweisung in ein neues Gerät",
+      "title_my": "Team-Chat – စက်အသစ် လမ်းညွှန်ချက်တောင်းခြင်း",
+      "task": "Write a short message in the team chat: a new device (e.g. a new suction/irrigation system) is being used next week and you have not been trained yet. Ask who can show you, and suggest a time.",
+      "words": [
+        40,
+        80
+      ],
+      "chunks": [
+        "noch keine Einweisung",
+        "Könnte mir jemand",
+        "Würde es",
+        "Danke euch"
+      ],
+      "model": "Hallo zusammen,\n\nab nächster Woche benutzen wir ja das neue Saug-Spül-System in Saal 4. Ich hatte noch keine Einweisung, weil ich beim Termin im Urlaub war. Könnte mir jemand das Gerät kurz zeigen, bevor ich damit eingeteilt bin? Würde es euch am Freitag nach dem Frühdienst passen, so gegen 14 Uhr? Eine halbe Stunde würde wahrscheinlich reichen.\n\nDanke euch!\nYamin"
     }
   ],
   "note": "Practice texts written by Claude in December 2026 (fictional, marked Übungstext). Not checked by a native speaker.",
