@@ -836,5 +836,479 @@
     ],
     "common_mistakes": "Mixing up roles: drugs and anaesthesia details are handed over by the anaesthesia team; the OR nurse covers positioning, drains, wounds, specimens and special events. No doses here on purpose.",
     "reviewed": false
+  },
+  {
+    "id": "dlg-015",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Receiving a Patient at the OR Holding Area",
+    "title_de": "Patientenübernahme in der OP-Schleuse",
+    "situation": "A ward nurse brings fictional patient Frau Schäfer (67) for a planned right hip replacement. You (OR nurse) take her over at the OR transfer area and run through the safety checks.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Können Sie mir bitte Ihren vollständigen Namen und Ihr Geburtsdatum sagen",
+      "Wann haben Sie zuletzt etwas gegessen",
+      "Haben Sie Allergien",
+      "Ich übernehme"
+    ],
+    "lines": [
+      {
+        "speaker": "Stationspflegekraft",
+        "de": "Hallo, ich bringe Frau Schäfer für die Hüfte rechts. Die Unterlagen sind komplett.",
+        "en": "Hello, I'm bringing Mrs Schäfer for the right hip. The documents are complete.",
+        "my": "မင်္ဂလာပါ၊ ညာဘက်တင်ပါးဆုံရိုး ခွဲစိတ်ဖို့ ဖရောင်ရှဲဖားကို ခေါ်လာတာပါ။ စာရွက်စာတမ်း အစုံပါတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Danke. Guten Morgen, Frau Schäfer, ich bin Schwester Yamin aus dem OP. Können Sie mir bitte Ihren vollständigen Namen und Ihr Geburtsdatum sagen?",
+        "en": "Thanks. Good morning, Mrs Schäfer, I'm Nurse Yamin from the OR. Could you please tell me your full name and date of birth?",
+        "my": "ကျေးဇူးပါ။ မင်္ဂလာနံနက်ခင်းပါ ဖရောင်ရှဲဖား၊ ကျွန်မက OP က သူနာပြု ယမင်းပါ။ နာမည်အပြည့်အစုံနဲ့ မွေးနေ့ကို ပြောပြပေးပါလား။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Ingrid Schäfer, geboren am 3. Mai 1958.",
+        "en": "Ingrid Schäfer, born on 3 May 1958.",
+        "my": "အင်ဂရစ် ရှဲဖား၊ ၁၉၅၈ မေ ၃ ရက် မွေးပါတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Danke, das stimmt mit dem Armband überein. Welche Seite wird heute operiert?",
+        "en": "Thank you, that matches the wristband. Which side is being operated on today?",
+        "my": "ကျေးဇူးပါ၊ လက်ပတ်နဲ့ ကိုက်ညီပါတယ်။ ဒီနေ့ ဘယ်ဘက်ကို ခွဲမှာလဲ။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Die rechte Hüfte. Der Arzt hat gestern einen Pfeil draufgemalt.",
+        "en": "The right hip. The doctor drew an arrow on it yesterday.",
+        "my": "ညာဘက်တင်ပါးဆုံပါ။ မနေ့က ဆရာဝန်က မြှားဆွဲပေးထားတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Sehr gut. Wann haben Sie zuletzt etwas gegessen oder getrunken?",
+        "en": "Very good. When did you last eat or drink anything?",
+        "my": "ကောင်းပါတယ်။ နောက်ဆုံး ဘယ်အချိန်က စားသောက်ခဲ့လဲ။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Gegessen gestern Abend um acht, und heute früh um sechs noch ein Glas Wasser.",
+        "en": "I ate last night at eight, and had a glass of water at six this morning.",
+        "my": "မနေ့ည ၈ နာရီမှာ စားခဲ့ပြီး ဒီမနက် ၆ နာရီမှာ ရေတစ်ခွက် သောက်ခဲ့တယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "In Ordnung. Haben Sie Allergien, tragen Sie Schmuck, eine Zahnprothese oder Kontaktlinsen?",
+        "en": "All right. Do you have any allergies, are you wearing jewellery, dentures or contact lenses?",
+        "my": "ကောင်းပါပြီ။ ဓာတ်မတည့်တာ ရှိလား၊ လက်ဝတ်ရတနာ၊ သွားတု ဒါမှမဟုတ် contact lens တပ်ထားလား။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Gegen Pflaster bin ich empfindlich. Den Ehering habe ich auf Station gelassen.",
+        "en": "I'm sensitive to plasters. I left my wedding ring on the ward.",
+        "my": "ပလာစတာနဲ့ အရေပြားမတည့်ဘူး။ လက်ထပ်လက်စွပ်ကို ဆောင်မှာ ထားခဲ့တယ်။"
+      },
+      {
+        "speaker": "Stationspflegekraft",
+        "de": "Die Pflasterallergie steht auch im Bogen. Aufklärung und Einverständnis sind unterschrieben.",
+        "en": "The plaster allergy is also on the form. Consent discussion and consent are signed.",
+        "my": "ပလာစတာ ဓာတ်မတည့်တာ စာရွက်ထဲမှာလည်း ပါပါတယ်။ Aufklärung နဲ့ သဘောတူညီချက် လက်မှတ်ထိုးပြီးပါပြီ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Danke, dann ist alles vollständig. Ich übernehme Frau Schäfer. Frau Schäfer, wir fahren jetzt gleich in den Einleitungsraum.",
+        "en": "Thanks, then everything is complete. I'll take over Mrs Schäfer. Mrs Schäfer, we're going to the induction room now.",
+        "my": "ကျေးဇူးပါ၊ အားလုံး ပြည့်စုံပါပြီ။ ဖရောင်ရှဲဖားကို ကျွန်မ လက်ခံလိုက်ပါမယ်။ ဖရောင်ရှဲဖား၊ အခု Einleitungsraum ကို သွားကြမယ်နော်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Darf ich Sie bitten, mir Ihren Namen und Ihr Geburtsdatum zu nennen?",
+      "informal": "(Kollegin zu Kollegin) Passt alles, ich nehm sie."
+    },
+    "alternatives": [
+      "Ich muss Ihnen ein paar Sicherheitsfragen stellen, auch wenn Sie die schon oft gehört haben.",
+      "Bitte sagen Sie mir selbst, welche Seite operiert wird."
+    ],
+    "common_mistakes": "Asking closed questions like 'Sind Sie Frau Schäfer?' or 'Rechts, oder?'. Patients often just say yes. Let the patient say name, birth date and side in their own words. Exact fasting rules follow your hospital's SOP.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-016",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Patient Questions About the Consent: Referring to the Doctor",
+    "title_de": "Fragen zur Aufklärung an den Arzt weiterleiten",
+    "situation": "In the holding area, fictional patient Herr Yilmaz (45, planned inguinal hernia repair) asks you about complications and says he did not really understand the consent talk. Informing the patient is the doctor's task, so you take his questions seriously and call the surgeon.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Das ist eine wichtige Frage",
+      "Die Aufklärung ist Aufgabe der Ärztin",
+      "Ich sage der Operateurin Bescheid",
+      "Sie müssen nichts unterschreiben, was Sie nicht verstanden haben"
+    ],
+    "lines": [
+      {
+        "speaker": "Patient",
+        "de": "Schwester, ehrlich gesagt habe ich gestern beim Gespräch nicht alles verstanden. Kann bei der OP der Hoden verletzt werden?",
+        "en": "Nurse, to be honest I didn't understand everything in yesterday's talk. Can the testicle be injured during the operation?",
+        "my": "ဆရာမ၊ အမှန်ပြောရရင် မနေ့က ဆွေးနွေးတုန်းက အားလုံး နားမလည်ခဲ့ဘူး။ ခွဲစိတ်တုန်း ဝှေးစေ့ ထိခိုက်နိုင်သလား။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Das ist eine wichtige Frage, und gut, dass Sie sie stellen. Die Aufklärung ist Aufgabe der Ärztin, deshalb möchte ich Ihnen dazu nichts Falsches sagen.",
+        "en": "That's an important question, and it's good that you ask it. Informing you is the doctor's job, so I don't want to tell you anything wrong.",
+        "my": "အရေးကြီးတဲ့ မေးခွန်းပါ၊ မေးတာ ကောင်းပါတယ်။ ရှင်းပြတာက ဆရာဝန်ရဲ့ တာဝန်မို့ မှားတာ မပြောမိအောင် ကျွန်မ ဒီအကြောင်း မပြောချင်ပါဘူး။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Aber ich habe doch schon unterschrieben.",
+        "en": "But I've already signed.",
+        "my": "ဒါပေမဲ့ ကျွန်တော် လက်မှတ်ထိုးပြီးပြီလေ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Das macht nichts. Sie müssen nichts unterschreiben, was Sie nicht verstanden haben, und Sie dürfen jederzeit nachfragen. Ich sage der Operateurin Bescheid, dass Sie noch Fragen haben.",
+        "en": "That doesn't matter. You don't have to sign anything you haven't understood, and you can ask at any time. I'll let the surgeon know you still have questions.",
+        "my": "ကိစ္စမရှိပါဘူး။ နားမလည်တာကို လက်မှတ်ထိုးစရာ မလိုပါဘူး၊ ဘယ်အချိန်မဆို ပြန်မေးလို့ရပါတယ်။ မေးစရာ ရှိသေးတယ်လို့ ခွဲစိတ်ဆရာဝန်ကို ပြောပေးပါမယ်။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Verzögert sich dann alles?",
+        "en": "Will everything be delayed then?",
+        "my": "ဒါဆို အားလုံး နောက်ကျသွားမလား။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Vielleicht ein paar Minuten, aber das ist in Ordnung. Ihre Sicherheit und Ihr Verständnis sind wichtiger. Möchten Sie, dass ein Dolmetscher dazukommt?",
+        "en": "Maybe a few minutes, but that's fine. Your safety and your understanding are more important. Would you like an interpreter to join?",
+        "my": "မိနစ်အနည်းငယ် ကြာနိုင်ပေမယ့် ရပါတယ်။ ရှင့်ဘေးကင်းမှုနဲ့ နားလည်မှုက ပိုအရေးကြီးပါတယ်။ စကားပြန် ခေါ်ပေးစေချင်လား။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Nein, Deutsch geht, wenn sie langsam spricht.",
+        "en": "No, German is fine if she speaks slowly.",
+        "my": "မလိုပါဘူး၊ ဖြည်းဖြည်းပြောရင် ဂျာမန်လို ရပါတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Gut, ich gebe das weiter. – (am Telefon) Frau Dr. Wolf, Herr Yilmaz hat vor dem Eingriff noch Fragen zu möglichen Komplikationen. Könnten Sie bitte kurz in die Schleuse kommen? Er bittet darum, langsam zu sprechen.",
+        "en": "Fine, I'll pass that on. – (on the phone) Dr Wolf, Mr Yilmaz still has questions about possible complications before the procedure. Could you briefly come to the transfer area? He asks that you speak slowly.",
+        "my": "ကောင်းပါပြီ၊ ပြောပေးပါမယ်။ – (ဖုန်းထဲ) ဒေါက်တာဗုလ်ဖ်၊ မစ္စတာယီလ်မတ်ဇ်က မခွဲခင် ဖြစ်နိုင်တဲ့ နောက်ဆက်တွဲပြဿနာတွေအကြောင်း မေးစရာ ရှိသေးပါတယ်။ Schleuse ကို ခဏ လာပေးနိုင်မလား။ ဖြည်းဖြည်း ပြောပေးဖို့ သူ တောင်းဆိုပါတယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich informiere die zuständige Ärztin, damit sie Ihre Fragen beantworten kann.",
+      "informal": "(zur Kollegin) Der Herr hat noch Fragen zur Aufklärung, kannst du Dr. Wolf anpiepen?"
+    },
+    "alternatives": [
+      "Diese Frage kann Ihnen die Ärztin am besten beantworten.",
+      "Ich möchte sicherstellen, dass Sie gut informiert sind, bevor es losgeht."
+    ],
+    "common_mistakes": "Answering medical risk questions yourself ('Nein, das passiert nie') or brushing them off ('Das ist schon unterschrieben'). In Germany the consent talk is the doctor's duty; the nurse checks that it is documented and passes questions on. Do not promise outcomes.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-017",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Calming an Anxious Patient Before Induction",
+    "title_de": "Eine ängstliche Patientin vor der Einleitung beruhigen",
+    "situation": "Fictional patient Frau Nowak (34) lies in the induction room before a laparoscopy. She is trembling and says she is afraid of not waking up. You (OR nurse) stay with her while the anaesthetist prepares.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Ich bleibe bei Ihnen",
+      "Das ist ganz normal",
+      "Atmen Sie mit mir",
+      "Sagen Sie mir Bescheid, wenn"
+    ],
+    "lines": [
+      {
+        "speaker": "Patientin",
+        "de": "Ich habe solche Angst. Was ist, wenn ich nicht mehr aufwache?",
+        "en": "I'm so scared. What if I don't wake up again?",
+        "my": "အရမ်းကြောက်တယ်။ ပြန်မနိုးတော့ရင် ဘာဖြစ်မလဲ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ich verstehe, dass Sie Angst haben. Das ist ganz normal vor einer Operation, und Sie sind damit nicht allein.",
+        "en": "I understand that you're scared. That's completely normal before an operation, and you're not alone in it.",
+        "my": "ကြောက်တာ နားလည်ပါတယ်။ ခွဲစိတ်မခင် ဒါ လုံးဝ သာမန်ပါပဲ၊ ရှင်တစ်ယောက်တည်း မဟုတ်ပါဘူး။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Mein Herz rast total.",
+        "en": "My heart is racing.",
+        "my": "နှလုံး အရမ်းခုန်နေတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Atmen Sie mit mir: langsam durch die Nase ein … und ganz lang durch den Mund aus. Genau so. Noch einmal.",
+        "en": "Breathe with me: slowly in through the nose … and a long breath out through the mouth. Exactly. Once more.",
+        "my": "ကျွန်မနဲ့ အတူ အသက်ရှူကြမယ်၊ နှာခေါင်းကနေ ဖြည်းဖြည်း ရှူသွင်း … ပါးစပ်ကနေ ရှည်ရှည် ရှူထုတ်။ အဲဒီလိုပဲ။ နောက်တစ်ခါ။"
+      },
+      {
+        "speaker": "Anästhesist",
+        "de": "Frau Nowak, ich bin die ganze Zeit neben Ihnen und überwache Sie, bis Sie wieder wach sind.",
+        "en": "Mrs Nowak, I'll be next to you the whole time and monitor you until you're awake again.",
+        "my": "ဖရောင်နိုဗတ်၊ ရှင်ပြန်နိုးတဲ့အထိ ကျွန်တော် တစ်ချိန်လုံး ဘေးမှာနေပြီး စောင့်ကြည့်နေမှာပါ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ich bleibe bei Ihnen, bis Sie eingeschlafen sind. Möchten Sie meine Hand halten?",
+        "en": "I'll stay with you until you've fallen asleep. Would you like to hold my hand?",
+        "my": "ရှင်အိပ်ပျော်သွားတဲ့အထိ ကျွန်မ ဘေးမှာ ရှိနေပါမယ်။ လက်ကိုင်ထားချင်လား။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Ja, bitte. Mir ist auch kalt.",
+        "en": "Yes, please. I'm also cold.",
+        "my": "ဟုတ်ကဲ့၊ ကိုင်ပေးပါ။ ချမ်းလည်း ချမ်းတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ich hole Ihnen sofort eine warme Decke. Sagen Sie mir Bescheid, wenn Ihnen etwas unangenehm ist, egal was.",
+        "en": "I'll get you a warm blanket right away. Let me know if anything is uncomfortable, no matter what.",
+        "my": "စောင်နွေးနွေး ချက်ချင်း ယူပေးမယ်။ ဘာပဲ မသက်မသာ ဖြစ်ဖြစ် ပြောပါနော်။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Danke. Es ist schon ein bisschen besser.",
+        "en": "Thank you. It's already a bit better.",
+        "my": "ကျေးဇူးပါ။ နည်းနည်း သက်သာလာပြီ။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich kann gut nachvollziehen, dass Sie beunruhigt sind.",
+      "informal": "Keine Sorge, wir passen gut auf Sie auf."
+    },
+    "alternatives": [
+      "Was würde Ihnen jetzt guttun?",
+      "Wir erklären Ihnen jeden Schritt, bevor wir ihn machen."
+    ],
+    "common_mistakes": "Saying 'Sie brauchen keine Angst zu haben' (dismisses the feeling) or promising 'Es passiert garantiert nichts'. Acknowledge the fear, stay close, give concrete actions (breathing, blanket). Medical reassurance about anaesthesia risk comes from the anaesthetist.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-018",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Pointing Out a Sterility Breach",
+    "title_de": "Eine Sterilitätsverletzung ansprechen",
+    "situation": "During a fictional knee replacement, an assistant doctor touches the unsterile lamp handle with his sterile glove and continues. You (instrumenting nurse) saw it.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Sie haben gerade",
+      "unsteril",
+      "Bitte wechseln Sie den Handschuh",
+      "Ich reiche Ihnen"
+    ],
+    "lines": [
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Herr Krause, Sie haben gerade mit dem rechten Handschuh die Lampe außerhalb des sterilen Griffs berührt.",
+        "en": "Mr Krause, you just touched the lamp outside the sterile handle with your right glove.",
+        "my": "ဒေါက်တာ ခရောက်စ်၊ ရှင် ညာဘက်လက်အိတ်နဲ့ sterile လက်ကိုင်အပြင်ဘက် မီးအိမ်ကို အခုလေးတင် ထိလိုက်ပါတယ်။"
+      },
+      {
+        "speaker": "Assistenzarzt",
+        "de": "Echt? Ich glaube, das war nur ganz kurz.",
+        "en": "Really? I think that was only for a second.",
+        "my": "တကယ်လား။ ခဏလေးပဲ ထိတာ ထင်တယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Auch kurz reicht. Der Handschuh ist jetzt unsteril. Bitte wechseln Sie den Handschuh, bevor Sie weiter ins Feld greifen.",
+        "en": "Even briefly is enough. The glove is now unsterile. Please change the glove before you reach into the field again.",
+        "my": "ခဏလေးဆိုလည်း လုံလောက်ပါတယ်။ လက်အိတ်က အခု unsteril ဖြစ်သွားပါပြီ။ ခွဲစိတ်နေရာထဲ ထပ်မထည့်ခင် လက်အိတ် လဲပေးပါ။"
+      },
+      {
+        "speaker": "Operateurin",
+        "de": "Sie hat recht. Handschuh wechseln, und den Kittelärmel bitte auch anschauen.",
+        "en": "She's right. Change the glove, and please check the gown sleeve too.",
+        "my": "သူပြောတာ မှန်တယ်။ လက်အိတ်လဲ၊ ဝတ်ရုံလက်ကိုလည်း ကြည့်လိုက်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ich reiche Ihnen einen neuen Handschuh in Größe siebeneinhalb. Der Ärmel sieht unberührt aus.",
+        "en": "I'll hand you a new glove in size seven and a half. The sleeve looks untouched.",
+        "my": "အရွယ်အစား ၇ ခွဲ လက်အိတ်အသစ် ပေးပါမယ်။ လက်ကတော့ မထိထားသလို ပုံပေါ်ပါတယ်။"
+      },
+      {
+        "speaker": "Assistenzarzt",
+        "de": "Okay, danke. Sorry.",
+        "en": "Okay, thanks. Sorry.",
+        "my": "ဟုတ်ကဲ့၊ ကျေးဇူး။ တောင်းပန်ပါတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Kein Problem, kann passieren. Springerin, kannst du bitte den Lampengriff gleich neu beziehen?",
+        "en": "No problem, it happens. Circulating nurse, could you please put a new cover on the lamp handle?",
+        "my": "ကိစ္စမရှိပါဘူး၊ ဖြစ်တတ်ပါတယ်။ Springerin၊ မီးအိမ်လက်ကိုင်ကို အဖုံးအသစ် ချက်ချင်း စွပ်ပေးပါလား။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "Mach ich sofort.",
+        "en": "I'll do it right away.",
+        "my": "ချက်ချင်း လုပ်ပေးမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich muss Sie auf eine Kontamination hinweisen.",
+      "informal": "Achtung, Handschuh ist unsteril – bitte wechseln."
+    },
+    "alternatives": [
+      "Da ist eine Kontamination passiert.",
+      "Bitte nicht mehr ins Feld, Ihr Handschuh ist unsteril."
+    ],
+    "common_mistakes": "Staying silent because the person is a doctor, or asking vaguely ('Haben Sie vielleicht was berührt?'). State what you saw, what it means and what must happen. Avoid blame; end the topic quickly so the team can go on.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-019",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Requesting Missing Material from the Circulating Nurse",
+    "title_de": "Fehlendes Material bei der Springerin anfordern",
+    "situation": "During a fictional bowel operation you (instrumenting nurse) notice that a needle holder in the tray is defective and that the surgeon will soon need a linear stapler that is not yet open.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Kannst du mir bitte",
+      "ist defekt",
+      "Ich brauche gleich",
+      "Ich habe es ins Protokoll"
+    ],
+    "lines": [
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Kannst du mir bitte einen neuen Nadelhalter anreichen? Der aus dem Sieb ist defekt, er schließt nicht richtig.",
+        "en": "Could you please pass me a new needle holder? The one from the tray is defective; it doesn't close properly.",
+        "my": "Nadelhalter အသစ်တစ်ခု ပေးပါလား။ Sieb ထဲကဟာ ပျက်နေတယ်၊ ကောင်းကောင်း မပိတ်ဘူး။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "Welche Länge?",
+        "en": "Which length?",
+        "my": "ဘယ်လောက်အရှည်လဲ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Achtzehn Zentimeter, wie der alte. Und ich brauche gleich das Klammernahtgerät, das linear schneidende.",
+        "en": "Eighteen centimetres, like the old one. And I'll need the stapler soon, the linear cutting one.",
+        "my": "၁၈ စင်တီမီတာ၊ အဟောင်းလိုပဲ။ ပြီးတော့ ခဏနေရင် linear cutting stapler လိုမယ်။"
+      },
+      {
+        "speaker": "Operateur",
+        "de": "In etwa fünf Minuten, ja.",
+        "en": "In about five minutes, yes.",
+        "my": "ငါးမိနစ်လောက်နေရင်ပါ။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "Das liegt im Schrank im Nebenraum. Ich hole es und zeige dir die Verpackung, bevor ich es öffne.",
+        "en": "It's in the cupboard in the next room. I'll fetch it and show you the packaging before I open it.",
+        "my": "ဘေးအခန်း ဗီရိုထဲမှာ ရှိတယ်။ ယူလာပြီး မဖွင့်ခင် ထုပ်ပိုးကို ပြမယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Danke. Den defekten Nadelhalter lege ich zur Seite. Ich habe es ins Protokoll geschrieben, damit die AEMP Bescheid weiß.",
+        "en": "Thanks. I'll put the defective needle holder aside. I've written it in the record so the sterile services department knows.",
+        "my": "ကျေးဇူး။ ပျက်နေတဲ့ Nadelhalter ကို ဘေးဖယ်ထားမယ်။ AEMP သိအောင် မှတ်တမ်းထဲ ရေးထားပြီ။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "So, hier ist das Gerät. Verfallsdatum passt, Verpackung ist intakt.",
+        "en": "Here's the device. Expiry date is fine, packaging is intact.",
+        "my": "ဒီမှာ ကိရိယာ။ သက်တမ်းကုန်ရက် အဆင်ပြေတယ်၊ ထုပ်ပိုး မပျက်ဘူး။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Passt, dann bitte steril anreichen.",
+        "en": "Good, then please pass it in sterile.",
+        "my": "ရပြီ၊ ဒါဆို sterile နည်းနဲ့ ပေးပါ။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Würden Sie mir bitte einen Nadelhalter anreichen?",
+      "informal": "Gib mir mal 'nen neuen Nadelhalter, der hier klemmt."
+    },
+    "alternatives": [
+      "Kannst du schon mal … vorbereiten?",
+      "Das brauchen wir gleich, bitte noch nicht öffnen."
+    ],
+    "common_mistakes": "Asking too late or without specifying size/type, so the circulating nurse has to come back. Plan ahead ('Ich brauche gleich …'), name size and type, and report defective instruments so they leave the cycle. In many OR teams colleagues use 'du'; follow your team.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-020",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Handling a Specimen at Sign-out",
+    "title_de": "Präparat beim Sign-out korrekt übergeben",
+    "situation": "End of a fictional breast-conserving operation. During the Sign-out you (instrumenting nurse) and the circulating nurse confirm the labelling of the tissue specimen with the surgeon.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Wir haben ein Präparat",
+      "Bitte bestätigen Sie",
+      "Fadenmarkierung",
+      "beschriftet"
+    ],
+    "lines": [
+      {
+        "speaker": "Operateurin",
+        "de": "Gut, wir machen das Sign-out.",
+        "en": "Good, let's do the Sign-out.",
+        "my": "ကောင်းပြီ၊ Sign-out လုပ်ကြမယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Zählkontrolle ist vollständig und stimmt. Wir haben ein Präparat: Gewebe aus der linken Brust.",
+        "en": "The count is complete and correct. We have one specimen: tissue from the left breast.",
+        "my": "ရေတွက်စစ်ဆေးမှု ပြည့်စုံပြီး မှန်ပါတယ်။ Präparat တစ်ခုရှိတယ်၊ ဘယ်ဘက်ရင်သားက တစ်ရှူးပါ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Bitte bestätigen Sie die Fadenmarkierung: kurzer Faden kranial, langer Faden lateral?",
+        "en": "Please confirm the suture marking: short suture cranial, long suture lateral?",
+        "my": "ချည်အမှတ်အသားကို အတည်ပြုပေးပါ၊ ချည်တို ခေါင်းဘက်၊ ချည်ရှည် ဘေးဘက်လား။"
+      },
+      {
+        "speaker": "Operateurin",
+        "de": "Bestätigt. Kurz kranial, lang lateral.",
+        "en": "Confirmed. Short cranial, long lateral.",
+        "my": "အတည်ပြုတယ်။ တို ခေါင်းဘက်၊ ရှည် ဘေးဘက်။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "Das Gefäß ist mit Name, Geburtsdatum, Seite und Entnahmeort beschriftet. Der Anforderungsschein für die Pathologie ist ausgefüllt.",
+        "en": "The container is labelled with name, date of birth, side and site of removal. The pathology request form is filled in.",
+        "my": "ဗူးကို နာမည်၊ မွေးနေ့၊ ဘက်နဲ့ ထုတ်ယူတဲ့နေရာ ရေးထားပါတယ်။ Pathology တောင်းခံလွှာ ဖြည့်ပြီးပါပြီ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Danke. Soll es als Schnellschnitt gehen oder normal?",
+        "en": "Thanks. Should it go as a frozen section or routine?",
+        "my": "ကျေးဇူး။ Schnellschnitt အဖြစ် ပို့မလား၊ ပုံမှန်လား။"
+      },
+      {
+        "speaker": "Operateurin",
+        "de": "Normal, kein Schnellschnitt.",
+        "en": "Routine, no frozen section.",
+        "my": "ပုံမှန်ပဲ၊ Schnellschnitt မလိုဘူး။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Alles klar. Dann ist das Präparat korrekt beschriftet und wird so verschickt. Ich dokumentiere das Sign-out.",
+        "en": "All right. Then the specimen is correctly labelled and will be sent like that. I'll document the Sign-out.",
+        "my": "ကောင်းပါပြီ။ ဒါဆို Präparat ကို မှန်မှန်ကန်ကန် တံဆိပ်ကပ်ပြီးပြီ၊ ဒီအတိုင်း ပို့ပါမယ်။ Sign-out ကို မှတ်တမ်းတင်ပါမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich bitte um Bestätigung der Präparatbeschriftung.",
+      "informal": "Präparat ist beschriftet, passt so?"
+    },
+    "alternatives": [
+      "Gibt es weitere Präparate?",
+      "Wie soll das Präparat markiert werden?"
+    ],
+    "common_mistakes": "Labelling the container after it leaves the room, or not repeating orientation markings back to the surgeon. Read back (closed loop), label at the point of removal and check the request form. Marking conventions differ between hospitals; follow your SOP.",
+    "reviewed": false
   }
 ]
