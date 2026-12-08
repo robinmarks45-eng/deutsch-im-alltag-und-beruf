@@ -1,17 +1,18 @@
-// One "Practice" group for the three speaking-style areas that have little content each:
+// One "Practice" group: the Der · Die · Das drill (articles and plurals) and the three speaking-style areas
 // Dialogues, Speaking and Roleplay (including the optional online AI mode with an API key).
 // The three views themselves are unchanged; this file only provides the shared tab bar.
 import { esc } from './store.js';
 import { renderDialogues } from './ui-dialogues.js';
 import { renderSpeaking, cleanupSpeaking } from './ui-speaking.js';
 import { renderRoleplay } from './ui-roleplay.js';
+import { renderGenus, cleanupGenus } from './ui-genus.js';
 
-export const PRACTICE_TABS = ['dialogues', 'speaking', 'roleplay'];
-const LABELS = { dialogues: 'Dialogues', speaking: 'Speaking', roleplay: 'Roleplay' };
-const RENDERERS = { dialogues: renderDialogues, speaking: renderSpeaking, roleplay: renderRoleplay };
+export const PRACTICE_TABS = ['genus', 'dialogues', 'speaking', 'roleplay'];
+const LABELS = { genus: 'Der · Die · Das', dialogues: 'Dialogues', speaking: 'Speaking', roleplay: 'Roleplay' };
+const RENDERERS = { genus: renderGenus, dialogues: renderDialogues, speaking: renderSpeaking, roleplay: renderRoleplay };
 
 export function renderPractice(container, ctx, tab) {
-  const active = PRACTICE_TABS.includes(tab) ? tab : 'dialogues';
+  const active = PRACTICE_TABS.includes(tab) ? tab : 'genus';
   container.innerHTML = `
     <div class="tabs practice-tabs" role="tablist" aria-label="Practice">
       ${PRACTICE_TABS.map((t) => `<button class="tab-btn ${t === active ? 'active' : ''}" role="tab" aria-selected="${t === active}" data-ptab="${t}">${esc(LABELS[t])}</button>`).join('')}
@@ -23,4 +24,4 @@ export function renderPractice(container, ctx, tab) {
   RENDERERS[active](container.querySelector('#practice-body'), ctx);
 }
 
-export function cleanupPractice() { cleanupSpeaking(); }
+export function cleanupPractice() { cleanupSpeaking(); cleanupGenus(); }

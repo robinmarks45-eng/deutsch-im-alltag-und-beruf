@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
+import { isDrillable, hasPlural, genusPool, recordGenus, mergeGenus, pluralChoices, genderHint, umlaut, seenIds, NO_PLURAL } from '../js/genus.js';
 import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
@@ -298,12 +299,56 @@ t('every reflexive verb gets one "sich" in its Perfekt', () => {
   });
 });
 
+
+// ---- Der · Die · Das drill ----
+t('genus: only plain der/die/das single-word nouns are drilled', () => {
+  ok(isDrillable({ type: 'noun', article: 'die', de: 'Wunde' }));
+  ok(!isDrillable({ type: 'noun', article: 'der/die', de: 'Angestellte' }));
+  ok(!isDrillable({ type: 'noun', article: 'die', de: 'Grüne Soße' }));
+  ok(!isDrillable({ type: 'verb', de: 'gehen' }));
+  ok(hasPlural({ plural: 'Wunden' })); ok(!hasPlural({ plural: '–' }));
+});
+t('genus: plural choices hold the right answer once, four different options', () => {
+  let x = 0; const rand = () => ((x = (x * 9301 + 49297) % 233280) / 233280);
+  for (const v of [{ de: 'Wunde', plural: 'Wunden' }, { de: 'Arzt', plural: 'Ärzte' }, { de: 'Bargeld', plural: '–' }, { de: 'Zimmer', plural: 'Zimmer' }]) {
+    const c = pluralChoices(v, rand);
+    eq(c.options.length, 4); eq(new Set(c.options).size, 4);
+    eq(c.options.filter((o) => o === c.correct).length, 1);
+  }
+  eq(pluralChoices({ de: 'Bargeld', plural: '–' }).correct, NO_PLURAL);
+  eq(umlaut('Arzt'), 'Ärzt'); eq(umlaut('Haus'), 'Häus'); eq(umlaut('Mutter'), 'Mütter');
+});
+t('genus: ending rules, with exceptions flagged', () => {
+  eq(genderHint({ de: 'Zeitung', article: 'die' }).fits, true);
+  eq(genderHint({ de: 'Mädchen', article: 'das' }).article, 'das');
+  eq(genderHint({ de: 'Kollege', article: 'der' }).fits, false);   // -e is usually die: exception shown
+  eq(genderHint({ de: 'Tisch', article: 'der' }), null);
+});
+t('genus: pool puts mistakes first, then new words by study order; answers are stored and merged', () => {
+  const V = [
+    { id: 'n1', type: 'noun', article: 'die', de: 'Wunde', study_order: 3 },
+    { id: 'n2', type: 'noun', article: 'der', de: 'Arzt', study_order: 1 },
+    { id: 'n3', type: 'noun', article: 'das', de: 'Bett', study_order: 2 },
+    { id: 'v1', type: 'verb', de: 'gehen', study_order: 0 }];
+  const p = {};
+  recordGenus(p, 'n1', 'a', false, 10); recordGenus(p, 'n3', 'a', true, 5);
+  eq(genusPool(V, p, null).map((v) => v.id), ['n1', 'n2', 'n3']);
+  eq(p.genus.n1.a, [0, 1]);
+  eq(mergeGenus({ n1: { a: [1, 0], p: [0, 0] } }, { n1: { a: [2, 1], p: [1, 0] }, n2: { a: [1, 0] } }).n1.a, [2, 1]);
+  const prog = { srs: { n2: {} }, daily: { days: { '2026-12-08': 0 }, sets: [{ ids: ['n3'] }] } };
+  eq([...seenIds(prog, { batches: [{ ids: ['n1'] }, { ids: ['x'] }] })].sort(), ['n1', 'n2', 'n3']);
+  eq(genusPool(V, prog, { batches: [{ ids: ['n1'] }] }, { scope: 'seen' }).length, 3);
+});
+t('genus: every drillable noun in the data has a plural that is a word or –', () => vocab.filter(isDrillable).forEach((v) => {
+  ok(v.plural === '–' || /^[A-ZÄÖÜ]|^[a-zA-Z]+-[A-ZÄÖÜ]/.test(v.plural), v.id + ' plural: ' + v.plural);
+}));
+
 // ---- service worker precache list matches real files ----
 const sw = readFileSync(path.join(root, 'sw.js'), 'utf8');
 const listed = [...sw.matchAll(/'\.\/([^']*)'/g)].map((m) => m[1]).filter((p) => p && p !== '');
 t('sw precache files exist', () => listed.forEach((p) => ok(existsSync(path.join(root, p)), 'missing ' + p)));
 t('every js/data file is precached', () => {
-  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2)];
+  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2)];
   need.forEach((p) => ok(listed.includes(p), 'not precached: ' + p));
 });
 

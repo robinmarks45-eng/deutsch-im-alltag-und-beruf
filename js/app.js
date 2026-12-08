@@ -7,12 +7,12 @@ import { renderPractice, cleanupPractice, PRACTICE_TABS } from './ui-practice.js
 import { renderSettings } from './ui-settings.js';
 
 // 'vocab' is the All Words page, 'daily' the Daily 30 page, 'practice' groups Dialogues, Speaking
-// and Roleplay. The old routes #/dialogues, #/speaking and #/roleplay still work: they open that tab.
+// and Roleplay, plus the Der · Die · Das drill (#/genus, the default tab). The old routes #/dialogues, #/speaking and #/roleplay still work.
 const VIEWS = ['dashboard', 'vocab', 'daily', 'train', 'practice', 'settings'];
 
 const state = {
   view: 'dashboard',
-  practiceTab: 'dialogues',
+  practiceTab: 'genus',
   baseVocab: [],
   daily: { batch_size: 30, batches: [] },
   dialogues: [],
