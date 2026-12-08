@@ -175,7 +175,6 @@
     "register": "neutral",
     "notes": "'Überstunden abbauen' = to take the overtime back as time off. 'Freizeitausgleich' = time off in lieu.",
     "common_mistake": "",
-    "check": "",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
@@ -594,10 +593,10 @@
     "domain": "work",
     "topic": "Workload & Team",
     "meaning_en": "ward manager (nursing lead of a ward)",
-    "meaning_my": "ဌာန/ဝပ်ဒ် အကြီးအကဲ သူနာပြု",
+    "meaning_my": "ဆောင်ပိုင် သူနာပြု / ဆောင်တာဝန်ခံ (ward manager)",
     "example_de": "Das müssen wir der Stationsleitung melden.",
     "example_en": "We have to report this to the ward manager.",
-    "example_my": "ဒါကို ဌာနအကြီးအကဲကို အကြောင်းကြားရမယ်။",
+    "example_my": "ဒါကို ဆောင်ပိုင်ဆရာမကို အကြောင်းကြားရမယ်။",
     "collocations": [
       {
         "phrase": "die Stationsleitung informieren",
@@ -615,7 +614,6 @@
     "register": "neutral",
     "notes": "'Pflegedienstleitung' (PDL) is usually the next level above the ward in many hospitals.",
     "common_mistake": "",
-    "check": "Verify that your hospital uses these titles exactly (structures differ).",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",

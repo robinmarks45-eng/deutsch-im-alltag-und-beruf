@@ -1,0 +1,402 @@
+[
+  {
+    "id": "md-3427",
+    "type": "noun",
+    "de": "Wunde",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Wound Care",
+    "meaning_en": "wound",
+    "meaning_my": "အနာ၊ ဒဏ်ရာ",
+    "example_de": "Die Wunde ist trocken und sieht gut aus.",
+    "example_en": "The wound is dry and looks good.",
+    "example_my": "အနာက ခြောက်နေပြီး ကောင်းကောင်း ကျက်နေပုံရတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Wunde versorgen",
+        "note": "dress the wound"
+      },
+      {
+        "phrase": "die Wunde nässt",
+        "note": "the wound is weeping"
+      },
+      {
+        "phrase": "die Wunde blutet nach",
+        "note": "the wound is bleeding again"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Basic word for every ward round; compounds: Wundversorgung, Wundverband, Wundheilung.",
+    "common_mistake": "Saying \"die Wunde ist geheilt\" too early – first \"die Wunde verheilt gut\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Wunde",
+    "article": "die",
+    "plural": "Wunden",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8592
+  },
+  {
+    "id": "md-3428",
+    "type": "noun",
+    "de": "Verletzung",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Emergency & Admission",
+    "meaning_en": "injury",
+    "meaning_my": "ဒဏ်ရာ",
+    "example_de": "Bei dem Sturz hat sie sich keine schwere Verletzung zugezogen.",
+    "example_en": "She did not suffer a serious injury in the fall.",
+    "example_my": "လဲကျတုန်း သူမမှာ ပြင်းထန်တဲ့ ဒဏ်ရာ မရခဲ့ပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "sich eine Verletzung zuziehen",
+        "note": "suffer an injury"
+      },
+      {
+        "phrase": "eine leichte / schwere Verletzung",
+        "note": "a minor / serious injury"
+      },
+      {
+        "phrase": "die Kopfverletzung",
+        "note": "head injury"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Verb: verletzen / sich verletzen.",
+    "common_mistake": "Using \"Wunde\" for every injury – a sprain is a Verletzung, not a Wunde.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Verletzung",
+    "article": "die",
+    "plural": "Verletzungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8536
+  },
+  {
+    "id": "md-3429",
+    "type": "noun",
+    "de": "Notfall",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Emergency & Admission",
+    "meaning_en": "emergency",
+    "meaning_my": "အရေးပေါ်",
+    "example_de": "Im Notfall wählen Sie bitte die 112.",
+    "example_en": "In an emergency please dial 112.",
+    "example_my": "အရေးပေါ်ဖြစ်ရင် ၁၁၂ ကို ခေါ်ပါ။",
+    "collocations": [
+      {
+        "phrase": "im Notfall",
+        "note": "in an emergency"
+      },
+      {
+        "phrase": "die Notfallnummer",
+        "note": "emergency number"
+      },
+      {
+        "phrase": "ein medizinischer Notfall",
+        "note": "a medical emergency"
+      }
+    ],
+    "register": "neutral",
+    "notes": "112 = fire brigade and ambulance; 110 = police; 116 117 = out-of-hours doctor (not an emergency).",
+    "common_mistake": "Calling 110 for an ambulance – that is the police; ambulance is 112.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Notfall",
+    "article": "der",
+    "plural": "Notfälle",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8593
+  },
+  {
+    "id": "md-3430",
+    "type": "noun",
+    "de": "Infektion",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "infection",
+    "meaning_my": "ပိုးဝင်ခြင်း",
+    "example_de": "Rötung und Überwärmung können Zeichen einer Infektion sein.",
+    "example_en": "Redness and warmth can be signs of an infection.",
+    "example_my": "နီရဲခြင်းနဲ့ ပူနွေးခြင်းက ပိုးဝင်ခြင်းရဲ့ လက္ခဏာ ဖြစ်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Infektion bekommen",
+        "note": "get an infection"
+      },
+      {
+        "phrase": "die Wundinfektion",
+        "note": "wound infection"
+      },
+      {
+        "phrase": "eine Infektion vermeiden",
+        "note": "prevent an infection"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adjective: infiziert (\"die Wunde ist infiziert\").",
+    "common_mistake": "Saying \"Infekt\" and \"Infektion\" interchangeably in reports: Infekt is colloquial (e.g. grippaler Infekt).",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Infektion",
+    "article": "die",
+    "plural": "Infektionen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8594
+  },
+  {
+    "id": "md-3431",
+    "type": "noun",
+    "de": "Flüssigkeit",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Nutrition & Fluids",
+    "meaning_en": "liquid, fluid",
+    "meaning_my": "အရည်",
+    "example_de": "Bitte trinken Sie heute viel Flüssigkeit, mindestens zwei Liter.",
+    "example_en": "Please drink plenty of fluid today, at least two litres.",
+    "example_my": "ဒီနေ့ အရည် အများကြီး သောက်ပါ၊ အနည်းဆုံး နှစ်လီတာ။",
+    "collocations": [
+      {
+        "phrase": "genug Flüssigkeit zu sich nehmen",
+        "note": "take in enough fluid"
+      },
+      {
+        "phrase": "die Flüssigkeitszufuhr",
+        "note": "fluid intake"
+      },
+      {
+        "phrase": "Flüssigkeiten im Handgepäck",
+        "note": "liquids in hand luggage"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Patients understand \"trinken\" better than \"Flüssigkeit zuführen\".",
+    "common_mistake": "Spelling: Flüssigkeit with ü and double s.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Flüssigkeit",
+    "article": "die",
+    "plural": "Flüssigkeiten",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8595
+  },
+  {
+    "id": "md-3432",
+    "type": "noun",
+    "de": "Untersuchung",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Diagnostics & Tests",
+    "meaning_en": "examination, test, check-up; investigation",
+    "meaning_my": "စစ်ဆေးမှု",
+    "example_de": "Für die Untersuchung müssen Sie nüchtern bleiben.",
+    "example_en": "For the examination you have to stay nil by mouth.",
+    "example_my": "ဒီစစ်ဆေးမှုအတွက် ဘာမှ မစားမသောက်ဘဲ နေရပါမယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Untersuchung machen / durchführen",
+        "note": "carry out an examination"
+      },
+      {
+        "phrase": "die Blutuntersuchung",
+        "note": "blood test"
+      },
+      {
+        "phrase": "die Vorsorgeuntersuchung",
+        "note": "screening check-up"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Verb: untersuchen. Patients often say \"der Check\".",
+    "common_mistake": "Saying \"eine Untersuchung nehmen\" – use \"machen\" or \"durchführen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Untersuchung",
+    "article": "die",
+    "plural": "Untersuchungen",
+    "tier": "core",
+    "tier_basis": "ai_estimate",
+    "study_order": 8537
+  },
+  {
+    "id": "md-3433",
+    "type": "noun",
+    "de": "Entlassung",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Discharge & Care Coordination",
+    "meaning_en": "discharge (from hospital); dismissal (from a job)",
+    "meaning_my": "ဆေးရုံဆင်းခြင်း၊ (အလုပ်) ထုတ်ပယ်ခြင်း",
+    "example_de": "Vor der Entlassung bekommt der Patient seinen Arztbrief.",
+    "example_en": "Before discharge the patient gets his doctor's letter.",
+    "example_my": "ဆေးရုံမဆင်းခင် လူနာက ဆရာဝန်ရဲ့ စာ (Arztbrief) ကို ရပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Entlassung planen",
+        "note": "plan the discharge"
+      },
+      {
+        "phrase": "der Entlassungstag",
+        "note": "day of discharge"
+      },
+      {
+        "phrase": "die Entlassung aus dem Krankenhaus",
+        "note": "discharge from hospital"
+      }
+    ],
+    "register": "neutral",
+    "notes": "On wards people say \"Entlassung\" (discharge); in HR it means being fired.",
+    "common_mistake": "Telling a patient \"Sie werden entlassen\" without context – it is correct, but add \"nach Hause\" so it sounds friendly.",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Entlassung",
+    "article": "die",
+    "plural": "Entlassungen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8596
+  },
+  {
+    "id": "md-3434",
+    "type": "noun",
+    "de": "Besserung",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Patient Communication",
+    "meaning_en": "improvement, recovery",
+    "meaning_my": "သက်သာလာခြင်း",
+    "example_de": "Seit gestern ist eine deutliche Besserung zu sehen.",
+    "example_en": "Since yesterday a clear improvement can be seen.",
+    "example_my": "မနေ့ကစပြီး သိသိသာသာ သက်သာလာတာ မြင်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "Gute Besserung!",
+        "note": "Get well soon!"
+      },
+      {
+        "phrase": "eine Besserung tritt ein",
+        "note": "an improvement sets in"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"Gute Besserung!\" is the standard wish to someone who is ill.",
+    "common_mistake": "Saying \"Gute Erholung\" to a sick person – fine after surgery, but the standard wish is \"Gute Besserung\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "Besserung",
+    "article": "die",
+    "plural": "–",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8597
+  },
+  {
+    "id": "md-3435",
+    "type": "verb",
+    "de": "reinigen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "to clean (thoroughly)",
+    "meaning_my": "သန့်ရှင်းရေးလုပ်သည်",
+    "example_de": "Die Wunde wird zuerst mit steriler Lösung gereinigt.",
+    "example_en": "The wound is first cleaned with sterile solution.",
+    "example_my": "အနာကို ပိုးမွှားကင်းစင်တဲ့ အရည်နဲ့ အရင် သန့်ရှင်းရေးလုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Wunde reinigen",
+        "note": "clean the wound"
+      },
+      {
+        "phrase": "chemische Reinigung",
+        "note": "dry cleaning"
+      },
+      {
+        "phrase": "die Hände reinigen",
+        "note": "clean one's hands"
+      }
+    ],
+    "register": "neutral",
+    "notes": "More formal/technical than \"putzen\" (housework) or \"sauber machen\".",
+    "common_mistake": "Using \"putzen\" for a wound – say \"reinigen\".",
+    "reviewed": false,
+    "source_note": "Selected by Claude from a gap check against the Goethe-Zertifikat B1 Wortliste (words on the list but missing here, A2-list words left out); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "gereinigt",
+    "praeteritum": "reinigte",
+    "partizip2": "gereinigt",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) reinigen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "study_order": 8616
+  },
+  {
+    "id": "md-3436",
+    "type": "verb",
+    "de": "verharmlosen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Patient Communication",
+    "meaning_en": "to play down, to trivialise",
+    "meaning_my": "အန္တရာယ်ကို လျှော့တွက်ပြောသည်",
+    "example_de": "Viele Patienten verharmlosen ihre Brustschmerzen.",
+    "example_en": "Many patients play down their chest pain.",
+    "example_my": "လူနာအများအပြားက သူတို့ရဲ့ ရင်ဘတ်နာတာကို ပေါ့ပေါ့ပါးပါး ပြောလေ့ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Risiko verharmlosen",
+        "note": "play down a risk"
+      },
+      {
+        "phrase": "Symptome verharmlosen",
+        "note": "play down symptoms"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Synonym: herunterspielen, bagatellisieren.",
+    "common_mistake": "Using it positively – it is always critical.",
+    "reviewed": false,
+    "source_note": "Selected by Claude as C1 vocabulary for everyday and workplace use (no official C1 word list exists; checked to be in current use with the wordfreq corpus); entry text AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
+    "notes_lang": "en",
+    "common_mistake_lang": "en",
+    "cloze": "verharmlosen",
+    "praeteritum": "verharmloste",
+    "partizip2": "verharmlost",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "etwas (Akk) verharmlosen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "study_order": 8721
+  }
+]

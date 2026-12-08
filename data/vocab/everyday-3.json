@@ -1283,7 +1283,7 @@
       {
         "de": "Hast du alles für das Gespräch mit der Ausländerbehörde vorbereitet?",
         "en": "Have you prepared everything for the meeting at the immigration office?",
-        "my": "ဒုက္ခသည်/နိုင်ငံခြားသားရုံးနဲ့ တွေ့ဆုံမှုအတွက် အားလုံးပြင်ထားပြီးပြီလား။"
+        "my": "နိုင်ငံခြားသားရေးရာရုံး (Ausländerbehörde) နဲ့ တွေ့ဆုံမှုအတွက် အားလုံး ပြင်ဆင်ပြီးပြီလား။"
       }
     ],
     "collocations": [
@@ -1310,7 +1310,6 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich auf etwas (Akk) / etwas (Akk)",
-    "check": "Burmese example 2: I translated Ausländerbehörde loosely; consider the term နိုင်ငံခြားသားရေးရာ ရုံး (Ausländerbehörde).",
     "freq_rank": 3042,
     "study_order": 49,
     "id": "ev-060",
@@ -1463,7 +1462,6 @@
     "separable": true,
     "reflexive": false,
     "valency": "jemanden/etwas (Akk)",
-    "check": "Verb is conjugated like werden + los; the auxiliary is sein (Perfekt: ist losgeworden).",
     "freq_rank": 2627,
     "study_order": 1365,
     "id": "ev-063",
@@ -1918,7 +1916,6 @@
     "comparative": "peinlicher",
     "superlative": "am peinlichsten",
     "opposite": "unpeinlich (rare)",
-    "check": "Burmese phrase 'ရှက်စရာကောင်း' covers both embarrassed and embarrassing; fine for beginners.",
     "freq_rank": 2044,
     "study_order": 979,
     "id": "ev-072",
@@ -2260,7 +2257,7 @@
     "domain": "everyday",
     "topic": "Emotions",
     "meaning_en": "of all things/people/times",
-    "meaning_my": "ဘာဖြစ်လို့ အဲဒီအချိန်/လူကိုမှ (အံ့အားသင့်၊ စိတ်ပျက်မှုပြသော စကား)",
+    "meaning_my": "... ကျမှ / ... မှပဲ (မမျှော်လင့်ဘဲ စိတ်ပျက်စရာ၊ အံ့ဩစရာ ဖြစ်ကြောင်း ပြသည့်စကား)",
     "example_de": "Ausgerechnet heute fährt keine U-Bahn, und ich habe einen Termin.",
     "example_en": "Of all days, the underground is not running today, and I have an appointment.",
     "example_my": "ဒီနေ့မှပဲ မြေအောက်ရထားမောင်းမနေဘူး၊ ကျွန်မမှာ အချိန်ချိန်းရှိနေတယ်။",
@@ -2268,7 +2265,7 @@
       {
         "de": "Warum muss ausgerechnet er das entscheiden?",
         "en": "Why does it have to be him of all people who decides this?",
-        "my": "ဘာကြောင့် သူ့လိုလူကိုမှ အဲဒါကို ဆုံးဖြတ်ခိုင်းရတာလဲ။"
+        "my": "ဘာလို့ သူ့ကိုမှ အဲဒါ ဆုံးဖြတ်ခိုင်းရတာလဲ။"
       }
     ],
     "collocations": [
@@ -2289,7 +2286,6 @@
     "notes": "Adds frustration or surprise about bad timing. Place it directly before the word it stresses.",
     "common_mistake": "",
     "tier": "core",
-    "check": "Burmese gloss is explanatory; Burmese has no single word for this, please review.",
     "freq_rank": 3434,
     "study_order": 1371,
     "id": "ev-080",
@@ -2556,7 +2552,6 @@
     "notes": "Used to introduce a new topic; verb 'angehen' stays last. Also 'Was … betrifft' (slightly more formal).",
     "common_mistake": "Dropping 'was': 'Die Miete angeht …' is wrong; the whole frame is 'Was X angeht'.",
     "tier": "core",
-    "check": "Burmese is a free rendering of a topic-introducing frame; it is not word-for-word.",
     "freq_rank": 2186,
     "study_order": 990,
     "id": "ev-088",
@@ -6933,7 +6928,6 @@
     "separable": true,
     "reflexive": false,
     "valency": "etwas (Akk) einschalten; jemanden (Akk) einschalten",
-    "check": "Burmese for 'involve a lawyer' is explanatory, not a fixed term.",
     "freq_rank": 7724,
     "study_order": 2811,
     "id": "ev-180",
@@ -7929,7 +7923,7 @@
     "meaning_my": "ရိုင်းစိုင်းတဲ့၊ မျက်နှာပြောင်တိုက်တဲ့၊ မတန်တဆ ဈေးကြီးတဲ့",
     "example_de": "Ich finde es unverschämt, dass wir für diesen Service extra zahlen sollen.",
     "example_en": "I think it's outrageous that we should pay extra for this service.",
-    "example_my": "ဒီဝန်ဆောင်မှုအတွက် ငွေအပိုပေးရမယ်ဆိုတာ ကျွန်မအမြင်မှာ အရမ်း မတရားဘူး။",
+    "example_my": "ဒီဝန်ဆောင်မှုအတွက် ငွေအပိုပေးရမယ်ဆိုတာ မျက်နှာပြောင်တိုက်ရာကျတယ်လို့ ကျွန်မ ထင်တယ်။",
     "more_examples": [
       {
         "de": "Der Ton des Kunden war ziemlich unverschämt, aber sie blieb ruhig.",
@@ -7958,7 +7952,6 @@
     "comparative": "unverschämter",
     "superlative": "am unverschämtesten",
     "opposite": "höflich",
-    "check": "Burmese covers two senses (rude; outrageous price); please review naturalness.",
     "freq_rank": 8751,
     "study_order": 5399,
     "id": "ev-202",
@@ -9107,7 +9100,6 @@
     "separable": true,
     "reflexive": false,
     "valency": "etwas (Akk) einleiten",
-    "check": "Burmese for 'Verfahren' (legal proceedings) kept simple; please check wording.",
     "freq_rank": 12037,
     "study_order": 5455,
     "id": "ev-225",
@@ -9362,7 +9354,7 @@
       {
         "de": "Ihr Deutsch ist einwandfrei, man hört kaum einen Akzent.",
         "en": "Her German is flawless, you hardly hear an accent.",
-        "my": "သူမရဲ့ ဂျာမန်စကားက အမှားအယွင်းမရှိဘဲ လေသံ (accent) ကို ခက်ခက်ခဲခဲ ကြားရပါတယ်။"
+        "my": "သူမရဲ့ ဂျာမန်စကားက အပြစ်အနာအဆာ မရှိဘူး၊ လေယူလေသိမ်း (accent) မကြားရသလောက်ပဲ။"
       }
     ],
     "collocations": [
@@ -9384,7 +9376,6 @@
     "common_mistake": "",
     "tier": "common",
     "opposite": "mangelhaft",
-    "check": "Burmese for the accent sentence is a loose rendering; please check.",
     "freq_rank": 13079,
     "study_order": 2940,
     "id": "ev-231",

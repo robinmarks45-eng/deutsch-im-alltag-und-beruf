@@ -162,6 +162,13 @@ t('daily.json: batches are lists of existing, unique ids (30 each unless batch_s
     list.forEach((id) => { ok(ids.has(id), 'batch ' + (i + 1) + ' unknown id ' + id); ok(!seenIds.has(id), 'id used twice in daily batches: ' + id); seenIds.add(id); });
   });
 });
+t('daily.json: every vocab entry without a noted doubt is in a batch (nothing left out by accident)', () => {
+  const inBatch = new Set((dailyData.batches || []).flatMap((b) => (Array.isArray(b) ? b : b.ids)));
+  vocab.filter((v) => !v.check).forEach((v) => ok(inBatch.has(v.id), v.id + ' not in any batch'));
+});
+t('vocab: every entry has a cloze that is found in its example sentence', () => vocab.filter((v) => v.cloze).forEach((v) => {
+  ok(v.example_de.toLowerCase().includes(v.cloze.toLowerCase()), v.id + ' cloze not in example: ' + v.cloze);
+}));
 const fakeVocab = Array.from({ length: 6 }, (_, i) => ({ id: 'w' + i, de: 'x' + i }));
 const fakeDaily = { batches: [{ ids: ['w0', 'w1'] }, { ids: ['w2', 'w3', 'missing'] }, ['w4', 'w5']] };
 t('daily: words already taken in a level set are not shown again in a later batch', () => {
@@ -219,12 +226,12 @@ t('daily: undo removes only the newest batch of today and the batch is offered a
   eq(p.daily.days, {}); eq(removeLastBatch(p, '2026-12-08'), null);
   eq(addBatch(p, 5, '2026-12-09'), { state: 'new', index: 0 });
 });
-t('level sets: only words outside every batch and earlier sets, best first, never touching the batches', () => {
+t('level sets: only words not had yet (handed-out batches and earlier sets excluded), best first, never touching the batches', () => {
   const V = [1, 2, 3, 4, 5, 6].map((i) => ({ id: 'v' + i, cefr: i % 2 ? 'B1' : 'B2', study_order: 10 - i }));
   V.push({ id: 'chk', cefr: 'B1', study_order: 0, check: 'doubt' }, { id: 'custom-1', cefr: 'B1', study_order: 0 });
   const data = { batches: [{ ids: ['v1'] }] };
   const p = { daily: { days: { '2026-12-08': 0 } } };
-  eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['v5', 'v3']);          // v1 is in a batch; check/custom left out; best study_order first
+  eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['v5', 'v3']);          // v1 is in a handed-out batch; check/custom left out; best study_order first
   const r = addLevelSet(p, V, data, 'B1', 1, '2026-12-08', 1);
   eq(r.set.ids, ['v5']); eq(p.daily.days, { '2026-12-08': 0 });             // batches untouched
   eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['v3']);                 // not offered twice
@@ -251,9 +258,19 @@ t('level sets: filter by word type and topic area, and a mixed set keeps phrases
   eq(r.set.ids.length, 5); eq(setLabel(r.set), 'B1 workplace verbs');
   eq(setLabel({ level: 'all', type: 'all', domain: 'all' }), 'Mixed set'); eq(setLabel({ level: 'B2', type: 'all' }), 'B2 set'); eq(setLabel({ level: 'C1' }), 'C1 set');
 });
-t('level sets: counts work on the real data (the batches now hold nearly every word, so few are left)', () => {
+t('level sets: words from batches still to come can be picked, then that batch leaves them out', () => {
+  const V = ['a', 'b', 'c', 'd'].map((id, i) => ({ id, cefr: 'B1', study_order: i }));
+  const data = { batches: [{ ids: ['a', 'b'] }, { ids: ['c', 'd'] }] };
+  const p = { daily: { days: { '2026-12-08': 0 } } };                         // batch 1 handed out, batch 2 waiting
+  eq(levelPool(V, data, p, 'B1').map((v) => v.id), ['c', 'd']);
+  const r = addLevelSet(p, V, data, 'B1', 1, '2026-12-08', 1);
+  eq(r.set.ids, ['c']);
+  eq(resolveBatches(data, V, p)[1].words.map((w) => w.id), ['d']);           // not shown twice
+  eq(resolveBatches(data, V, p)[0].words.map((w) => w.id), ['a', 'b']);      // handed-out batch untouched
+});
+t('level sets: counts work on the real data (nothing handed out yet, so every level has words)', () => {
   const c = levelCounts(vocab, dailyData, {});
-  ok(['B1', 'B2', 'C1'].every((l) => Number.isInteger(c[l]) && c[l] >= 0 && c[l] < 100), JSON.stringify(c));
+  ok(['B1', 'B2', 'C1'].every((l) => Number.isInteger(c[l]) && c[l] > 100), JSON.stringify(c));
 });
 t('daily: backup merge keeps batches from both devices', () => {
   eq(mergeDays({ a: 0, b: [1, 2] }, { a: [0, 3], c: 4 }), { a: [0, 3], b: [1, 2], c: 4 });

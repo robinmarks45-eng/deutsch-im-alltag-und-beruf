@@ -108,8 +108,10 @@ export function mergeDays(a, b) {
 // ---- Level sets: extra sets of 30 picked by CEFR level, kept apart from the numbered batches ----
 //
 // progress.daily.sets = [{id, date, level, ids}]. They never touch data/daily.json or progress.daily.days.
-// Words come only from entries that are in NO batch of daily.json (so a word can never turn up twice) and
-// in no earlier level set, most useful first (study_order: tier, then level, then frequency).
+// Words come from every entry the learner has not had yet: not in a batch that was already handed out and
+// not in an earlier level set, most useful first (study_order: tier, then level, then frequency).
+// A word taken from a batch that is still waiting is left out of that batch later (resolveBatches), so it
+// never turns up twice; that batch is then simply a little shorter.
 // Entries with a noted doubt (`check`) and the learner's own entries are left out, as for the batches.
 
 function setsOf(progress) {
@@ -141,7 +143,10 @@ export function setLabel(set) {
 export function levelPool(allVocab, dailyData, progress, filter) {
   const f = norm(filter);
   const taken = new Set();
-  ((dailyData && dailyData.batches) || []).forEach((b) => (Array.isArray(b) ? b : (b && b.ids) || []).forEach((id) => taken.add(id)));
+  const handed = new Set(Object.values((progress.daily && progress.daily.days) || {}).flatMap(indexesOf));
+  ((dailyData && dailyData.batches) || []).forEach((b, i) => {
+    if (handed.has(i)) (Array.isArray(b) ? b : (b && b.ids) || []).forEach((id) => taken.add(id));
+  });
   ((progress.daily && progress.daily.sets) || []).forEach((s) => (s.ids || []).forEach((id) => taken.add(id)));
   return allVocab
     .filter((v) => (f.level === 'all' || v.cefr === f.level) && (f.type === 'all' || v.type === f.type) && (f.domain === 'all' || v.domain === f.domain)
