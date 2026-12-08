@@ -1,0 +1,2778 @@
+[
+  {
+    "id": "md-3667",
+    "type": "noun",
+    "de": "Durchblutung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "blood flow, circulation (to an area)",
+    "meaning_my": "သွေးလည်ပတ်မှု",
+    "example_de": "Wir kontrollieren Durchblutung, Motorik und Sensibilität am operierten Bein.",
+    "example_en": "We check circulation, movement and sensation in the operated leg.",
+    "example_my": "ခွဲထားတဲ့ ခြေထောက်မှာ သွေးလည်ပတ်မှု၊ လှုပ်ရှားနိုင်မှု၊ ခံစားနိုင်မှုကို စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Durchblutung prüfen",
+        "note": "check circulation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Durchblutung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3073,
+    "zipf": 2.98
+  },
+  {
+    "id": "md-3668",
+    "type": "noun",
+    "de": "Frühschicht",
+    "article": "die",
+    "plural": "Frühschichten",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "early shift",
+    "meaning_my": "မနက်ဂျူတီ",
+    "example_de": "Die Frühschicht beginnt bei uns im OP um halb sieben.",
+    "example_en": "The early shift starts at half past six in our OR.",
+    "example_my": "ကျွန်မတို့ OP မှာ မနက်ဂျူတီ ၆ နာရီခွဲ စတယ်။",
+    "collocations": [
+      {
+        "phrase": "Frühschicht haben",
+        "note": "be on the early shift"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Frühschicht",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3613,
+    "zipf": 2.81
+  },
+  {
+    "id": "md-3669",
+    "type": "noun",
+    "de": "Stationsübergabe",
+    "article": "die",
+    "plural": "Stationsübergaben",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "ward handover",
+    "meaning_my": "ဆောင်တာဝန်လွှဲပြောင်းခြင်း",
+    "example_de": "Bei der Stationsübergabe werden nur die wichtigsten Informationen weitergegeben.",
+    "example_en": "At the ward handover only the most important information is passed on.",
+    "example_my": "ဆောင်တာဝန်လွှဲတဲ့အခါ အရေးကြီးဆုံးအချက်တွေပဲ ပြောတယ်။",
+    "collocations": [
+      {
+        "phrase": "bei der Stationsübergabe",
+        "note": "at handover"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Stationsübergabe",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3368,
+    "zipf": 2.89
+  },
+  {
+    "id": "md-3670",
+    "type": "noun",
+    "de": "Übergabemodell",
+    "article": "das",
+    "plural": "Übergabemodelle",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "handover model (e.g. SBAR)",
+    "meaning_my": "လွှဲပြောင်းပုံစံ",
+    "example_de": "Viele Kliniken nutzen SBAR als einheitliches Übergabemodell.",
+    "example_en": "Many hospitals use SBAR as a standard handover model.",
+    "example_my": "ဆေးရုံအများစုက SBAR ကို တူညီတဲ့ လွှဲပြောင်းပုံစံအဖြစ် သုံးကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein strukturiertes Übergabemodell",
+        "note": "a structured handover model"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Übergabemodell",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3371,
+    "zipf": 2.89
+  },
+  {
+    "id": "md-3671",
+    "type": "noun",
+    "de": "Leitlinie",
+    "article": "die",
+    "plural": "Leitlinien",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "(clinical) guideline",
+    "meaning_my": "လမ်းညွှန်ချက်",
+    "example_de": "Die Behandlung richtet sich nach der aktuellen Leitlinie.",
+    "example_en": "Treatment follows the current guideline.",
+    "example_my": "ကုသမှုကို လက်ရှိ လမ်းညွှန်ချက်အတိုင်း လုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "nach Leitlinie",
+        "note": "according to the guideline"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Leitlinie",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1499,
+    "zipf": 3.59
+  },
+  {
+    "id": "md-3672",
+    "type": "noun",
+    "de": "Klinikstandard",
+    "article": "der",
+    "plural": "Klinikstandards",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "hospital standard (SOP)",
+    "meaning_my": "ဆေးရုံစံသတ်မှတ်ချက်",
+    "example_de": "Laut Klinikstandard wird der Katheter nach drei Tagen überprüft.",
+    "example_en": "According to the hospital standard the catheter is reviewed after three days.",
+    "example_my": "ဆေးရုံစံအရ ကက်သီတာကို သုံးရက်ပြီးရင် ပြန်စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "laut Klinikstandard",
+        "note": "according to the standard"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Klinikstandard",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1817,
+    "zipf": 3.44
+  },
+  {
+    "id": "md-3673",
+    "type": "noun",
+    "de": "Laborwert",
+    "article": "der",
+    "plural": "Laborwerte",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "lab value",
+    "meaning_my": "ဓာတ်ခွဲတန်ဖိုး",
+    "example_de": "Die Laborwerte von heute Morgen sind noch nicht da.",
+    "example_en": "This morning's lab values are not in yet.",
+    "example_my": "ဒီမနက်က ဓာတ်ခွဲတန်ဖိုးတွေ မရောက်သေးဘူး။",
+    "collocations": [
+      {
+        "phrase": "Laborwerte kontrollieren",
+        "note": "check lab values"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Laborwerte",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9256,
+    "zipf": 1.04
+  },
+  {
+    "id": "md-3674",
+    "type": "noun",
+    "de": "Laborergebnis",
+    "article": "das",
+    "plural": "Laborergebnisse",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "lab result",
+    "meaning_my": "ဓာတ်ခွဲအဖြေ",
+    "example_de": "Sobald das Laborergebnis vorliegt, rufe ich Sie an.",
+    "example_en": "As soon as the lab result is available I'll call you.",
+    "example_my": "ဓာတ်ခွဲအဖြေ ထွက်တာနဲ့ ဖုန်းဆက်ပေးမယ်။",
+    "collocations": [
+      {
+        "phrase": "das Laborergebnis liegt vor",
+        "note": "the lab result is available"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Laborergebnis",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2749,
+    "zipf": 3.09
+  },
+  {
+    "id": "md-3675",
+    "type": "noun",
+    "de": "Nüchternwert",
+    "article": "der",
+    "plural": "Nüchternwerte",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "fasting value (e.g. blood sugar)",
+    "meaning_my": "အစာမစားခင် တိုင်းတန်ဖိုး",
+    "example_de": "Der Blutzucker-Nüchternwert wird morgens vor dem Frühstück gemessen.",
+    "example_en": "The fasting blood-sugar value is measured in the morning before breakfast.",
+    "example_my": "အစာမစားခင် သွေးချိုတန်ဖိုးကို မနက်စာ မစားခင် တိုင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Nüchternwert",
+        "note": "the fasting value"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Nüchternwert",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3339,
+    "zipf": 2.9
+  },
+  {
+    "id": "md-3676",
+    "type": "noun",
+    "de": "Prämedikation",
+    "article": "die",
+    "plural": "Prämedikationen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "premedication; pre-anaesthetic visit",
+    "meaning_my": "မေ့ဆေးမတိုင်မီ ဆေး/ဆွေးနွေးချက်",
+    "example_de": "Die Prämedikation bekommt der Patient auf Station, bevor er in den OP kommt.",
+    "example_en": "The patient gets the premedication on the ward before coming to the OR.",
+    "example_my": "OP မလာခင် ဆောင်မှာ လူနာကို Prämedikation ပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Prämedikation geben",
+        "note": "give the premedication"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Prämedikation",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8291,
+    "zipf": 1.41
+  },
+  {
+    "id": "md-3677",
+    "type": "noun",
+    "de": "Narkosevorbereitung",
+    "article": "die",
+    "plural": "Narkosevorbereitungen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "preparation for anaesthesia",
+    "meaning_my": "မေ့ဆေးပြင်ဆင်မှု",
+    "example_de": "Während der Narkosevorbereitung bleibe ich beim Patienten.",
+    "example_en": "During anaesthesia preparation I stay with the patient.",
+    "example_my": "မေ့ဆေးပြင်ဆင်နေစဉ် လူနာဘေးမှာ ကျွန်မ ရှိနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "während der Narkosevorbereitung",
+        "note": "during anaesthesia prep"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Narkosevorbereitung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5913,
+    "zipf": 2.19
+  },
+  {
+    "id": "md-3678",
+    "type": "noun",
+    "de": "Routineeingriff",
+    "article": "der",
+    "plural": "Routineeingriffe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "routine procedure",
+    "meaning_my": "ပုံမှန်ခွဲစိတ်မှု",
+    "example_de": "Auch ein Routineeingriff braucht ein vollständiges Team-Time-out.",
+    "example_en": "Even a routine procedure needs a complete team time-out.",
+    "example_my": "ပုံမှန်ခွဲစိတ်မှုမှာတောင် Team-Time-out အပြည့်အစုံ လုပ်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein kleiner Routineeingriff",
+        "note": "a minor routine procedure"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Routineeingriff",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7935,
+    "zipf": 1.54
+  },
+  {
+    "id": "md-3679",
+    "type": "noun",
+    "de": "Erstversorgung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "first aid, initial treatment",
+    "meaning_my": "ပထမအဆင့်ကုသမှု",
+    "example_de": "Nach der Erstversorgung in der Notaufnahme kommt er direkt in den OP.",
+    "example_en": "After initial treatment in A&E he comes straight to the OR.",
+    "example_my": "အရေးပေါ်ဌာနမှာ ပထမကုသမှု ခံယူပြီး OP ကို တိုက်ရိုက် လာမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Erstversorgung übernehmen",
+        "note": "provide initial care"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Erstversorgung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4534,
+    "zipf": 2.57
+  },
+  {
+    "id": "md-3680",
+    "type": "noun",
+    "de": "Thoraxkompression",
+    "article": "die",
+    "plural": "Thoraxkompressionen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "chest compression",
+    "meaning_my": "ရင်ဘတ်ဖိနှိပ်ခြင်း",
+    "example_de": "Die Thoraxkompressionen sollen möglichst ohne Unterbrechung erfolgen.",
+    "example_en": "Chest compressions should be done with as few interruptions as possible.",
+    "example_my": "ရင်ဘတ်ဖိနှိပ်တာကို တတ်နိုင်သမျှ မရပ်ဘဲ လုပ်ရမယ်။",
+    "collocations": [
+      {
+        "phrase": "Thoraxkompressionen durchführen",
+        "note": "do chest compressions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Thoraxkompressionen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6501,
+    "zipf": 2.02
+  },
+  {
+    "id": "md-3681",
+    "type": "noun",
+    "de": "Atemwege",
+    "article": "die",
+    "plural": "Atemwege",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy",
+    "meaning_en": "airways (plural)",
+    "meaning_my": "လေပြွန်လမ်းကြောင်း",
+    "example_de": "Bei Bewusstlosigkeit müssen die Atemwege freigehalten werden.",
+    "example_en": "When unconscious, the airways must be kept clear.",
+    "example_my": "သတိလစ်နေရင် လေလမ်းကြောင်းကို ပွင့်နေအောင် ထားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Atemwege freihalten",
+        "note": "keep the airway clear"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Atemwege",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2802,
+    "zipf": 3.07,
+    "plural_note": "plural only",
+    "singular": "der Atemweg"
+  },
+  {
+    "id": "md-3682",
+    "type": "noun",
+    "de": "Sekret",
+    "article": "das",
+    "plural": "Sekrete",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "secretion (fluid)",
+    "meaning_my": "ကိုယ်တွင်းမှထွက်သောအရည်",
+    "example_de": "Aus der Wunde tritt etwas trübes Sekret aus.",
+    "example_en": "Some cloudy secretion is coming out of the wound.",
+    "example_my": "ဒဏ်ရာကနေ နောက်ကျိတဲ့ အရည် နည်းနည်း ထွက်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "Sekret absaugen",
+        "note": "suction secretions"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Sekret",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3674,
+    "zipf": 2.8
+  },
+  {
+    "id": "md-3683",
+    "type": "noun",
+    "de": "Schleim",
+    "article": "der",
+    "plural": "Schleime",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "mucus, phlegm",
+    "meaning_my": "သလိပ်",
+    "example_de": "Versuchen Sie, den Schleim abzuhusten.",
+    "example_en": "Try to cough up the phlegm.",
+    "example_my": "သလိပ်ကို ချောင်းဆိုးပြီး ထုတ်ကြည့်ပါ။",
+    "collocations": [
+      {
+        "phrase": "Schleim abhusten",
+        "note": "cough up phlegm"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Schleim",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2109,
+    "zipf": 3.32
+  },
+  {
+    "id": "md-3684",
+    "type": "noun",
+    "de": "Erbrochenes",
+    "article": "das",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "vomit",
+    "meaning_my": "အန်ဖတ်",
+    "example_de": "Das Erbrochene war kaffeesatzartig, das muss der Arzt wissen.",
+    "example_en": "The vomit looked like coffee grounds; the doctor must know that.",
+    "example_my": "အန်ဖတ်က ကော်ဖီဖတ်လိုဖြစ်နေလို့ ဆရာဝန်ကို ပြောရမယ်။",
+    "collocations": [
+      {
+        "phrase": "das Erbrochene",
+        "note": "the vomit (adjectival noun)"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Nursing word chosen while comparing the app with nursing textbooks; meaning, example and Burmese written by Claude. Not yet checked by a native speaker.",
+    "cloze": "Erbrochene",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5027,
+    "zipf": 2.44
+  },
+  {
+    "id": "md-3685",
+    "type": "noun",
+    "de": "Stoffwechsel",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy",
+    "meaning_en": "metabolism",
+    "meaning_my": "ဇီဝြဖစ်",
+    "example_de": "Bei Fieber ist der Stoffwechsel gesteigert.",
+    "example_en": "With fever, metabolism is increased.",
+    "example_my": "အဖျားရှိရင် ဇီဝြဖစ်နှုန်း မြင့်တက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "den Stoffwechsel anregen",
+        "note": "stimulate metabolism"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Stoffwechsel",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1613,
+    "zipf": 3.52
+  },
+  {
+    "id": "md-3686",
+    "type": "noun",
+    "de": "Rumpf",
+    "article": "der",
+    "plural": "Rümpfe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy",
+    "meaning_en": "trunk, torso",
+    "meaning_my": "ကိုယ်ထည်",
+    "example_de": "Bei der Lagerung muss der Rumpf stabil liegen.",
+    "example_en": "During positioning the trunk must lie stable.",
+    "example_my": "Lagerung လုပ်တဲ့အခါ ကိုယ်ထည် တည်ငြိမ်နေရမယ်။",
+    "collocations": [
+      {
+        "phrase": "den Rumpf drehen",
+        "note": "turn the trunk"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Rumpf",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1422,
+    "zipf": 3.62
+  },
+  {
+    "id": "md-3687",
+    "type": "noun",
+    "de": "Extremität",
+    "article": "die",
+    "plural": "Extremitäten",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Anatomy",
+    "meaning_en": "limb, extremity",
+    "meaning_my": "လက်ခြေ",
+    "example_de": "Alle Extremitäten sind gut durchblutet und warm.",
+    "example_en": "All limbs are well perfused and warm.",
+    "example_my": "လက်ခြေအားလုံး သွေးကောင်းကောင်းရောက်ပြီး နွေးနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "die oberen Extremitäten",
+        "note": "the upper limbs"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Extremitäten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2422,
+    "zipf": 3.2
+  },
+  {
+    "id": "md-3688",
+    "type": "noun",
+    "de": "Wurmfortsatz",
+    "article": "der",
+    "plural": "Wurmfortsätze",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy",
+    "meaning_en": "appendix",
+    "meaning_my": "အူအတက်",
+    "example_de": "Bei einer Blinddarmentzündung wird meist der Wurmfortsatz entfernt.",
+    "example_en": "In appendicitis the appendix is usually removed.",
+    "example_my": "အူအတက်ရောင်ရင် များသောအားဖြင့် အူအတက်ကို ဖြတ်ထုတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "den Wurmfortsatz entfernen",
+        "note": "remove the appendix"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Wurmfortsatz",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6266,
+    "zipf": 2.08
+  },
+  {
+    "id": "md-3689",
+    "type": "noun",
+    "de": "Vitalparameter",
+    "article": "der",
+    "plural": "Vitalparameter",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "vital parameter (vital sign)",
+    "meaning_my": "အသက်ရှင်မှုလက္ခဏာ တန်ဖိုး",
+    "example_de": "Die Vitalparameter werden alle fünf Minuten automatisch gemessen.",
+    "example_en": "The vital parameters are measured automatically every five minutes.",
+    "example_my": "vital parameters တွေကို ငါးမိနစ်တစ်ခါ အလိုအလျောက် တိုင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "Vitalparameter überwachen",
+        "note": "monitor vital signs"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Vitalparameter",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7642,
+    "zipf": 1.65
+  },
+  {
+    "id": "md-3690",
+    "type": "noun",
+    "de": "Venenverweilkatheter",
+    "article": "der",
+    "plural": "Venenverweilkatheter",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "peripheral venous cannula",
+    "meaning_my": "သွေးပြန်ကြောထဲထားသည့်ပိုက်",
+    "example_de": "Der Venenverweilkatheter wird täglich auf Rötung kontrolliert.",
+    "example_en": "The peripheral venous cannula is checked daily for redness.",
+    "example_my": "သွေးပြန်ကြောပိုက်ကို နေ့တိုင်း နီမနီ စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Venenverweilkatheter legen",
+        "note": "place an IV cannula"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Venenverweilkatheter",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9963,
+    "zipf": 0.0
+  },
+  {
+    "id": "md-3691",
+    "type": "noun",
+    "de": "Stauband",
+    "article": "das",
+    "plural": "Staubänder",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "tourniquet (for blood draws)",
+    "meaning_my": "သွေးကြောစည်းကြိုး",
+    "example_de": "Nach der Punktion das Stauband sofort lösen.",
+    "example_en": "Release the tourniquet immediately after the puncture.",
+    "example_my": "အပ်ထိုးပြီးတာနဲ့ သွေးကြောစည်းကြိုးကို ချက်ချင်း ဖြေပါ။",
+    "collocations": [
+      {
+        "phrase": "das Stauband anlegen",
+        "note": "apply the tourniquet"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Stauband",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2675,
+    "zipf": 3.11
+  },
+  {
+    "id": "md-3692",
+    "type": "noun",
+    "de": "Laryngoskop",
+    "article": "das",
+    "plural": "Laryngoskope",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "laryngoscope",
+    "meaning_my": "လည်ချောင်းကြည့်ကိရိယာ",
+    "example_de": "Vor der Einleitung prüfen wir, ob das Laryngoskop funktioniert.",
+    "example_en": "Before induction we check that the laryngoscope works.",
+    "example_my": "မေ့ဆေးမစခင် laryngoscope အလုပ်လုပ်မလုပ် စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "das Laryngoskop prüfen",
+        "note": "check the laryngoscope"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Laryngoskop",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8477,
+    "zipf": 1.34
+  },
+  {
+    "id": "md-3693",
+    "type": "noun",
+    "de": "Schlauch",
+    "article": "der",
+    "plural": "Schläuche",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "tube, hose",
+    "meaning_my": "ပိုက်",
+    "example_de": "Nach der Operation werden Sie an ein paar Schläuchen hängen, das ist normal.",
+    "example_en": "After the operation you'll be attached to a few tubes; that's normal.",
+    "example_my": "ခွဲစိတ်ပြီးရင် ပိုက်တချို့ တပ်ထားမှာပါ၊ ဒါ ပုံမှန်ပါ။",
+    "collocations": [
+      {
+        "phrase": "der Schlauch ist abgeknickt",
+        "note": "the tube is kinked"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Schläuchen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 963,
+    "zipf": 3.84
+  },
+  {
+    "id": "md-3694",
+    "type": "noun",
+    "de": "Sauerstoffbrille",
+    "article": "die",
+    "plural": "Sauerstoffbrillen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "nasal cannula (oxygen)",
+    "meaning_my": "နှာခေါင်းအောက်ဆီဂျင်ပိုက်",
+    "example_de": "Die Sauerstoffbrille drückt hinter den Ohren, ich polstere sie ab.",
+    "example_en": "The nasal cannula is pressing behind the ears; I'll pad it.",
+    "example_my": "အောက်ဆီဂျင်ပိုက်က နားနောက်မှာ ဖိနေလို့ အုံ့ပေးမယ်။",
+    "collocations": [
+      {
+        "phrase": "über die Sauerstoffbrille",
+        "note": "via nasal cannula"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Sauerstoffbrille",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3114,
+    "zipf": 2.97
+  },
+  {
+    "id": "md-3695",
+    "type": "noun",
+    "de": "Endoprothese",
+    "article": "die",
+    "plural": "Endoprothesen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "endoprosthesis, joint replacement",
+    "meaning_my": "အဆစ်အစားထိုး",
+    "example_de": "Für die Endoprothese wird ein spezielles Instrumentensieb benötigt.",
+    "example_en": "A special instrument tray is needed for the joint replacement.",
+    "example_my": "အဆစ်အစားထိုးဖို့ အထူး ကိရိယာ Sieb လိုတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Endoprothese einsetzen",
+        "note": "implant a joint replacement"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Endoprothese",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6402,
+    "zipf": 2.05
+  },
+  {
+    "id": "md-3696",
+    "type": "noun",
+    "de": "Gips",
+    "article": "der",
+    "plural": "Gipse",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "plaster cast",
+    "meaning_my": "ကျောက်ပတ်တီး",
+    "example_de": "Der Gips darf nicht nass werden.",
+    "example_en": "The cast must not get wet.",
+    "example_my": "ကျောက်ပတ်တီး မစိုရဘူး။",
+    "collocations": [
+      {
+        "phrase": "einen Gips anlegen",
+        "note": "put on a cast"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Gips",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1710,
+    "zipf": 3.47
+  },
+  {
+    "id": "md-3697",
+    "type": "noun",
+    "de": "Verbandschere",
+    "article": "die",
+    "plural": "Verbandscheren",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "bandage scissors",
+    "meaning_my": "ပတ်တီးကတ်ကြေး",
+    "example_de": "Mit der Verbandschere schneide ich den alten Verband vorsichtig auf.",
+    "example_en": "I cut the old dressing open carefully with the bandage scissors.",
+    "example_my": "ပတ်တီးကတ်ကြေးနဲ့ ပတ်တီးအဟောင်းကို ဂရုတစိုက် ညှပ်ဖွင့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Verbandschere",
+        "note": "bandage scissors"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1",
+      "mib"
+    ],
+    "cloze": "Verbandschere",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3760,
+    "zipf": 2.78
+  },
+  {
+    "id": "md-3698",
+    "type": "noun",
+    "de": "Einstich",
+    "article": "der",
+    "plural": "Einstiche",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Care & Communication",
+    "meaning_en": "puncture, needle prick",
+    "meaning_my": "အပ်ထိုးခြင်း",
+    "example_de": "Sie spüren jetzt einen kleinen Einstich.",
+    "example_en": "You'll now feel a small prick.",
+    "example_my": "အခု အပ်ထိုးတာ နည်းနည်း ခံစားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "einen kleinen Einstich spüren",
+        "note": "feel a small prick"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Einstich",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4685,
+    "zipf": 2.53
+  },
+  {
+    "id": "md-3699",
+    "type": "noun",
+    "de": "Flachlagerung",
+    "article": "die",
+    "plural": "Flachlagerungen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "flat (supine) positioning",
+    "meaning_my": "ပြားပြား လှဲထားခြင်း",
+    "example_de": "Nach der Spinalanästhesie ist zunächst keine strikte Flachlagerung nötig.",
+    "example_en": "After spinal anaesthesia strict flat positioning is not needed at first.",
+    "example_my": "spinal မေ့ဆေးပြီးနောက် အရင်ဆုံး ပြားပြားတင်းကြပ်စွာ လှဲထားဖို့ မလိုဘူး။",
+    "collocations": [
+      {
+        "phrase": "in Flachlagerung",
+        "note": "lying flat"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Flachlagerung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3974,
+    "zipf": 2.72
+  },
+  {
+    "id": "md-3700",
+    "type": "noun",
+    "de": "Oberkörperhochlagerung",
+    "article": "die",
+    "plural": "Oberkörperhochlagerungen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "raising the upper body (position)",
+    "meaning_my": "ကိုယ်အပေါ်ပိုင်း မြှင့်ထားခြင်း",
+    "example_de": "Eine Oberkörperhochlagerung erleichtert die Atmung.",
+    "example_en": "Raising the upper body makes breathing easier.",
+    "example_my": "ကိုယ်အပေါ်ပိုင်းကို မြှင့်ထားရင် အသက်ရှူရ ပိုလွယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "30 Grad Oberkörperhochlagerung",
+        "note": "upper body raised 30 degrees"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Oberkörperhochlagerung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9967,
+    "zipf": 0.0
+  },
+  {
+    "id": "md-3701",
+    "type": "noun",
+    "de": "Schocklagerung",
+    "article": "die",
+    "plural": "Schocklagerungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "shock position (legs raised)",
+    "meaning_my": "shock အနေအထား",
+    "example_de": "Bei Kreislaufproblemen hilft die Schocklagerung mit erhöhten Beinen.",
+    "example_en": "With circulatory problems the shock position with raised legs helps.",
+    "example_my": "သွေးလည်ပတ်မှု ပြဿနာရှိရင် ခြေထောက်မြှင့်ထားတဲ့ shock အနေအထားက ကူညီတယ်။",
+    "collocations": [
+      {
+        "phrase": "in Schocklagerung bringen",
+        "note": "put in shock position"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Schocklagerung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3979,
+    "zipf": 2.72
+  },
+  {
+    "id": "md-3702",
+    "type": "noun",
+    "de": "Mikrolagerung",
+    "article": "die",
+    "plural": "Mikrolagerungen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "micro-positioning (small position changes)",
+    "meaning_my": "အနေအထား အနည်းငယ်ပြောင်းခြင်း",
+    "example_de": "Durch Mikrolagerung entlasten wir gefährdete Stellen, ohne den Patienten zu wecken.",
+    "example_en": "With micro-positioning we relieve at-risk areas without waking the patient.",
+    "example_my": "အနေအထားကို နည်းနည်းချင်း ပြောင်းပေးပြီး လူနာကို မနိုးစေဘဲ ဖိအားလျှော့တယ်။",
+    "collocations": [
+      {
+        "phrase": "Mikrolagerung durchführen",
+        "note": "do micro-positioning"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Mikrolagerung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3981,
+    "zipf": 2.72
+  },
+  {
+    "id": "md-3703",
+    "type": "noun",
+    "de": "Krankheitserreger",
+    "article": "der",
+    "plural": "Krankheitserreger",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "pathogen",
+    "meaning_my": "ရောဂါပိုး",
+    "example_de": "Über die Hände werden Krankheitserreger am häufigsten übertragen.",
+    "example_en": "Pathogens are most often transmitted via the hands.",
+    "example_my": "ရောဂါပိုးတွေ လက်ကနေ အများဆုံး ကူးတယ်။",
+    "collocations": [
+      {
+        "phrase": "Krankheitserreger übertragen",
+        "note": "transmit pathogens"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Krankheitserreger",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2970,
+    "zipf": 3.01
+  },
+  {
+    "id": "md-3704",
+    "type": "noun",
+    "de": "Antisepsis",
+    "article": "die",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "antisepsis",
+    "meaning_my": "ပိုးသတ်ခြင်း",
+    "example_de": "Die Hautantisepsis vor der OP folgt einer festen Einwirkzeit.",
+    "example_en": "Skin antisepsis before surgery follows a fixed contact time.",
+    "example_my": "ခွဲစိတ်မခင် အရေပြားပိုးသတ်တာက သတ်မှတ်ထားတဲ့ အချိန်အတိုင်း လုပ်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "Hautantisepsis",
+        "note": "skin antisepsis"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Hautantisepsis",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8789,
+    "zipf": 1.22
+  },
+  {
+    "id": "md-3705",
+    "type": "noun",
+    "de": "Hygienevorschrift",
+    "article": "die",
+    "plural": "Hygienevorschriften",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "hygiene regulation",
+    "meaning_my": "သန့်ရှင်းရေးစည်းမျဉ်း",
+    "example_de": "Die Hygienevorschriften gelten für alle, auch für Besucher.",
+    "example_en": "The hygiene rules apply to everyone, visitors included.",
+    "example_my": "သန့်ရှင်းရေးစည်းမျဉ်းတွေက ဧည့်သည်အပါအဝင် အားလုံးအတွက်ပါ။",
+    "collocations": [
+      {
+        "phrase": "Hygienevorschriften beachten",
+        "note": "follow hygiene rules"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "linie1"
+    ],
+    "cloze": "Hygienevorschriften",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3867,
+    "zipf": 2.75
+  },
+  {
+    "id": "md-3706",
+    "type": "noun",
+    "de": "Sichtschutz",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Care & Communication",
+    "meaning_en": "privacy screen",
+    "meaning_my": "ကာရံ",
+    "example_de": "Stellen Sie bitte den Sichtschutz auf, bevor wir den Patienten waschen.",
+    "example_en": "Please put up the screen before we wash the patient.",
+    "example_my": "လူနာကို မဆေးခင် ကာရံကို ထောင်ပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "den Sichtschutz aufstellen",
+        "note": "put up the screen"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Sichtschutz",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3586,
+    "zipf": 2.82
+  },
+  {
+    "id": "md-3707",
+    "type": "noun",
+    "de": "Spülraum",
+    "article": "der",
+    "plural": "Spülräume",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "sluice room",
+    "meaning_my": "ဆေးကြောခန်း",
+    "example_de": "Die benutzte Bettpfanne kommt in den Spülraum.",
+    "example_en": "The used bedpan goes to the sluice room.",
+    "example_my": "သုံးပြီးသား အိပ်ရာဆီးခွက်ကို ဆေးကြောခန်းကို ယူသွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "im Spülraum",
+        "note": "in the sluice room"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Spülraum",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8222,
+    "zipf": 1.43
+  },
+  {
+    "id": "md-3708",
+    "type": "noun",
+    "de": "Infektionsverdacht",
+    "article": "der",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "suspected infection",
+    "meaning_my": "ပိုးဝင်သည်ဟု သံသယ",
+    "example_de": "Bei Infektionsverdacht nehmen wir einen Abstrich.",
+    "example_en": "If infection is suspected we take a swab.",
+    "example_my": "ပိုးဝင်တယ်လို့ သံသယရှိရင် swab ယူတယ်။",
+    "collocations": [
+      {
+        "phrase": "bei Infektionsverdacht",
+        "note": "if infection is suspected"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Infektionsverdacht",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3143,
+    "zipf": 2.96
+  },
+  {
+    "id": "md-3709",
+    "type": "noun",
+    "de": "Eiter",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "pus",
+    "meaning_my": "ပြည်",
+    "example_de": "Aus der Wunde kommt Eiter, sie ist infiziert.",
+    "example_en": "Pus is coming from the wound; it is infected.",
+    "example_my": "ဒဏ်ရာကနေ ပြည်ထွက်နေတယ်၊ ပိုးဝင်နေပြီ။",
+    "collocations": [
+      {
+        "phrase": "Eiter entleeren",
+        "note": "drain pus"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Eiter",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3780,
+    "zipf": 2.77
+  },
+  {
+    "id": "md-3710",
+    "type": "noun",
+    "de": "Koma",
+    "article": "das",
+    "plural": "Komas",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "coma",
+    "meaning_my": "မေ့မျောခြင်း",
+    "example_de": "Nach dem Unfall lag er zwei Tage im künstlichen Koma.",
+    "example_en": "After the accident he was in an induced coma for two days.",
+    "example_my": "မတော်တဆဖြစ်ပြီးနောက် သူ နှစ်ရက် မေ့မျောအောင် ထားခံခဲ့ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "im Koma liegen",
+        "note": "be in a coma"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Koma",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1204,
+    "zipf": 3.74
+  },
+  {
+    "id": "md-3711",
+    "type": "noun",
+    "de": "Trauma",
+    "article": "das",
+    "plural": "Traumata",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "trauma (injury; psychological)",
+    "meaning_my": "ဒဏ်ရာ၊ စိတ်ဒဏ်ရာ",
+    "example_de": "Patienten mit schwerem Trauma werden im Schockraum versorgt.",
+    "example_en": "Patients with severe trauma are treated in the resuscitation room.",
+    "example_my": "ပြင်းထန်ဒဏ်ရာရ လူနာတွေကို Schockraum မှာ ကုတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein schweres Trauma",
+        "note": "severe trauma"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Trauma",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 987,
+    "zipf": 3.83
+  },
+  {
+    "id": "md-3712",
+    "type": "noun",
+    "de": "Schwächeanfall",
+    "article": "der",
+    "plural": "Schwächeanfälle",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "weak spell, collapse",
+    "meaning_my": "ရုတ်တရက်အားပျော့ခြင်း",
+    "example_de": "Sie hatte zu Hause einen Schwächeanfall und ist gestürzt.",
+    "example_en": "She had a weak spell at home and fell.",
+    "example_my": "သူ အိမ်မှာ ရုတ်တရက် အားပျော့ပြီး လဲကျခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Schwächeanfall erleiden",
+        "note": "have a weak spell"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Schwächeanfall",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4101,
+    "zipf": 2.69
+  },
+  {
+    "id": "md-3713",
+    "type": "noun",
+    "de": "Verspannung",
+    "article": "die",
+    "plural": "Verspannungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "(muscle) tension",
+    "meaning_my": "ကြွက်သားတင်းခြင်း",
+    "example_de": "Langes Stehen im OP führt oft zu Verspannungen im Nacken.",
+    "example_en": "Long standing in the OR often leads to neck tension.",
+    "example_my": "OP ထဲမှာ ကြာကြာ ရပ်ရတော့ ဇက်ကြော တင်းတတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Verspannungen lösen",
+        "note": "relieve tension"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Verspannungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3984,
+    "zipf": 2.72
+  },
+  {
+    "id": "md-3714",
+    "type": "noun",
+    "de": "Antibiotikaresistenz",
+    "article": "die",
+    "plural": "Antibiotikaresistenzen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "antibiotic resistance",
+    "meaning_my": "ပဋိဇီဝဆေးမတိုးခြင်း",
+    "example_de": "Ungezielter Antibiotikaeinsatz fördert Antibiotikaresistenzen.",
+    "example_en": "Untargeted use of antibiotics promotes antibiotic resistance.",
+    "example_my": "ပဋိဇီဝဆေးကို မလိုဘဲ သုံးတာက ဆေးမတိုးမှုကို ဖြစ်စေတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Antibiotikaresistenz entwickeln",
+        "note": "develop resistance"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Antibiotikaresistenzen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5601,
+    "zipf": 2.26
+  },
+  {
+    "id": "md-3715",
+    "type": "noun",
+    "de": "Medikation",
+    "article": "die",
+    "plural": "Medikationen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "medication (as prescribed)",
+    "meaning_my": "သောက်နေသည့်ဆေးများ",
+    "example_de": "Die aktuelle Medikation steht im Arztbrief.",
+    "example_en": "The current medication is in the doctor's letter.",
+    "example_my": "လက်ရှိသောက်နေတဲ့ ဆေးတွေက ဆရာဝန်စာထဲမှာ ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Medikation anpassen",
+        "note": "adjust the medication"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Medikation",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2930,
+    "zipf": 3.02
+  },
+  {
+    "id": "md-3716",
+    "type": "noun",
+    "de": "Darreichungsform",
+    "article": "die",
+    "plural": "Darreichungsformen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "dosage form (tablet, syrup…)",
+    "meaning_my": "ဆေးပုံစံ",
+    "example_de": "Wenn der Patient nicht schlucken kann, fragen wir nach einer anderen Darreichungsform.",
+    "example_en": "If the patient cannot swallow we ask for another dosage form.",
+    "example_my": "လူနာ မမျိုနိုင်ရင် အခြားဆေးပုံစံ ရှိမရှိ မေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine andere Darreichungsform",
+        "note": "another dosage form"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Darreichungsform",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5496,
+    "zipf": 2.29
+  },
+  {
+    "id": "md-3717",
+    "type": "noun",
+    "de": "Thrombosespritze",
+    "article": "die",
+    "plural": "Thrombosespritzen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "anti-thrombosis injection",
+    "meaning_my": "သွေးခဲကာကွယ်ဆေးထိုး",
+    "example_de": "Die Thrombosespritze bekommen Sie einmal täglich in den Bauch.",
+    "example_en": "You get the anti-thrombosis injection once a day in the abdomen.",
+    "example_my": "သွေးခဲကာကွယ်ဆေးကို တစ်နေ့တစ်ခါ ဗိုက်မှာ ထိုးပေးမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Thrombosespritze",
+        "note": "the blood-thinning injection"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Thrombosespritze",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6853,
+    "zipf": 1.93
+  },
+  {
+    "id": "md-3718",
+    "type": "noun",
+    "de": "Rekonvaleszenz",
+    "article": "die",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "convalescence, recovery period",
+    "meaning_my": "နာလန်ထစ်ကာလ",
+    "example_de": "In der Rekonvaleszenz sollte man schweres Heben vermeiden.",
+    "example_en": "During recovery you should avoid heavy lifting.",
+    "example_my": "နာလန်ထစ်ကာလမှာ အလေးအပင် မမပါနဲ့။",
+    "collocations": [
+      {
+        "phrase": "in der Rekonvaleszenz",
+        "note": "during recovery"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Rekonvaleszenz",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5392,
+    "zipf": 2.33
+  },
+  {
+    "id": "md-3719",
+    "type": "noun",
+    "de": "Schichtarbeit",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "shift work",
+    "meaning_my": "အလှည့်ကျအလုပ်",
+    "example_de": "Schichtarbeit ist anstrengend, vor allem der Wechsel von Nacht- zu Frühdienst.",
+    "example_en": "Shift work is tiring, especially switching from nights to earlies.",
+    "example_my": "အလှည့်ကျအလုပ်က ပင်ပန်းတယ်၊ အထူးသဖြင့် ညဂျူတီကနေ မနက်ဂျူတီ ပြောင်းတာ။",
+    "collocations": [
+      {
+        "phrase": "in Schichtarbeit",
+        "note": "in shift work"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Schichtarbeit",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3925,
+    "zipf": 2.73
+  },
+  {
+    "id": "md-3720",
+    "type": "noun",
+    "de": "Teilzeitarbeit",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "part-time work",
+    "meaning_my": "အချိန်ပိုင်းအလုပ်",
+    "example_de": "Nach der Elternzeit möchte sie in Teilzeitarbeit zurückkehren.",
+    "example_en": "After parental leave she wants to return part-time.",
+    "example_my": "မွေးဖွားခွင့်ပြီးရင် သူ အချိန်ပိုင်းအလုပ်နဲ့ ပြန်လာချင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "in Teilzeit arbeiten",
+        "note": "work part-time"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Teilzeitarbeit",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4035,
+    "zipf": 2.71
+  },
+  {
+    "id": "md-3721",
+    "type": "noun",
+    "de": "Hochbetrieb",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "peak activity, rush",
+    "meaning_my": "အလုပ်အရှုပ်ဆုံးအချိန်",
+    "example_de": "Am Montagvormittag ist im OP immer Hochbetrieb.",
+    "example_en": "On Monday mornings the OR is always at full stretch.",
+    "example_my": "တနင်္လာမနက်ဆို OP မှာ အမြဲ အလုပ်ရှုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "es herrscht Hochbetrieb",
+        "note": "it's very busy"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Hochbetrieb",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5736,
+    "zipf": 2.23
+  },
+  {
+    "id": "md-3722",
+    "type": "noun",
+    "de": "Überlappungszeit",
+    "article": "die",
+    "plural": "Überlappungszeiten",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "shift overlap time",
+    "meaning_my": "ဂျူတီထပ်ချိန်",
+    "example_de": "Die Überlappungszeit zwischen Früh- und Spätdienst nutzen wir für die Übergabe.",
+    "example_en": "We use the overlap between early and late shift for handover.",
+    "example_my": "မနက်နဲ့ ညနေဂျူတီ ထပ်ချိန်ကို လွှဲပြောင်းဖို့ သုံးတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Überlappungszeit nutzen",
+        "note": "use the overlap"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Überlappungszeit",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7966,
+    "zipf": 1.53
+  },
+  {
+    "id": "md-3723",
+    "type": "noun",
+    "de": "Rettungsleitstelle",
+    "article": "die",
+    "plural": "Rettungsleitstellen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "emergency control centre",
+    "meaning_my": "အရေးပေါ်ထိန်းချုပ်ရေးစင်တာ",
+    "example_de": "Die Rettungsleitstelle kündigt einen Schwerverletzten an.",
+    "example_en": "The emergency control centre announces a severely injured patient.",
+    "example_my": "အရေးပေါ်ထိန်းချုပ်ရေးစင်တာက ပြင်းထန်ဒဏ်ရာရသူ လာမယ်လို့ ကြိုပြောတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Rettungsleitstelle informieren",
+        "note": "inform the control centre"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Rettungsleitstelle",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5221,
+    "zipf": 2.39
+  },
+  {
+    "id": "md-3724",
+    "type": "noun",
+    "de": "Seelsorger",
+    "article": "der",
+    "plural": "Seelsorger",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Care & Communication",
+    "meaning_en": "chaplain, pastoral carer",
+    "meaning_my": "ဘာသာရေးစိတ်ဓာတ်ပံ့ပိုးသူ",
+    "example_de": "Auf Wunsch kann die Familie mit einer Seelsorgerin sprechen.",
+    "example_en": "If they wish, the family can speak to a chaplain.",
+    "example_my": "မိသားစုက လိုချင်ရင် ဘာသာရေး စိတ်ဓာတ်ပံ့ပိုးသူနဲ့ စကားပြောနိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Seelsorger rufen",
+        "note": "call the chaplain"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Seelsorgerin",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2149,
+    "zipf": 3.3
+  },
+  {
+    "id": "md-3725",
+    "type": "noun",
+    "de": "Praxisanleiter",
+    "article": "der",
+    "plural": "Praxisanleiter",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "practical instructor, preceptor",
+    "meaning_my": "လက်တွေ့သင်ကြားပေးသူ",
+    "example_de": "Meine Praxisanleiterin hat mir die Instrumente Schritt für Schritt erklärt.",
+    "example_en": "My preceptor explained the instruments to me step by step.",
+    "example_my": "လက်တွေ့သင်ပေးသူက ကိရိယာတွေကို တစ်ဆင့်ချင်း ရှင်းပြပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Praxisanleiterin",
+        "note": "the (female) preceptor"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Praxisanleiterin",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7742,
+    "zipf": 1.61
+  },
+  {
+    "id": "md-3726",
+    "type": "noun",
+    "de": "Debriefing",
+    "article": "das",
+    "plural": "Debriefings",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "debriefing",
+    "meaning_my": "ပြီးနောက် ပြန်လည်သုံးသပ်ခြင်း",
+    "example_de": "Nach dem Notfall gab es ein kurzes Debriefing mit allen Beteiligten.",
+    "example_en": "After the emergency there was a short debrief with everyone involved.",
+    "example_my": "အရေးပေါ်ပြီးနောက် ပါဝင်သူအားလုံးနဲ့ ခဏ ပြန်သုံးသပ်ခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Debriefing machen",
+        "note": "do a debrief"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Debriefing",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7675,
+    "zipf": 1.64
+  },
+  {
+    "id": "md-3727",
+    "type": "noun",
+    "de": "Funkruf",
+    "article": "der",
+    "plural": "Funkrufe",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "pager call",
+    "meaning_my": "pager ခေါ်ခြင်း",
+    "example_de": "Ich erreiche den Oberarzt über seinen Funkruf.",
+    "example_en": "I reach the senior physician via his pager.",
+    "example_my": "senior ဆရာဝန်ကို pager နဲ့ ဆက်သွယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "per Funkruf",
+        "note": "by pager"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Funkruf",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8480,
+    "zipf": 1.34
+  },
+  {
+    "id": "md-3728",
+    "type": "noun",
+    "de": "Ereignishergang",
+    "article": "der",
+    "plural": "Ereignishergänge",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "course of events",
+    "meaning_my": "ဖြစ်စဉ်အစီအစဉ်",
+    "example_de": "Schildern Sie den Ereignishergang bitte sachlich und ohne Schuldzuweisung.",
+    "example_en": "Please describe the course of events factually and without blame.",
+    "example_my": "ဖြစ်စဉ်ကို အပြစ်မတင်ဘဲ အချက်အလက်အတိုင်း ပြောပြပါ။",
+    "collocations": [
+      {
+        "phrase": "den Ereignishergang schildern",
+        "note": "describe what happened"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Nursing word chosen while comparing the app with nursing textbooks; meaning, example and Burmese written by Claude. Not yet checked by a native speaker.",
+    "cloze": "Ereignishergang",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6999,
+    "zipf": 1.88
+  },
+  {
+    "id": "md-3729",
+    "type": "noun",
+    "de": "Vorgesetzte",
+    "article": "der/die",
+    "plural": "Vorgesetzten",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "superior, line manager (adjectival noun)",
+    "meaning_my": "အထက်လူကြီး",
+    "example_de": "Bei Sicherheitsbedenken wenden Sie sich bitte an Ihre Vorgesetzte.",
+    "example_en": "If you have safety concerns, please speak to your line manager.",
+    "example_my": "ဘေးကင်းရေး စိုးရိမ်ချက်ရှိရင် အထက်လူကြီးကို ပြောပါ။",
+    "collocations": [
+      {
+        "phrase": "die direkte Vorgesetzte",
+        "note": "the direct superior"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Vorgesetzte",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 769,
+    "zipf": 3.97
+  },
+  {
+    "id": "md-3730",
+    "type": "verb",
+    "de": "urinieren",
+    "praeteritum": "urinierte",
+    "partizip2": "uriniert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "to urinate",
+    "meaning_my": "ဆီးသွားသည်",
+    "example_de": "Hat der Patient nach der OP schon uriniert?",
+    "example_en": "Has the patient passed urine since the operation?",
+    "example_my": "ခွဲစိတ်ပြီး လူနာ ဆီးသွားပြီးပြီလား။",
+    "collocations": [
+      {
+        "phrase": "spontan urinieren",
+        "note": "pass urine spontaneously"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "uriniert",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2853,
+    "zipf": 3.05
+  },
+  {
+    "id": "md-3731",
+    "type": "verb",
+    "de": "abtupfen",
+    "praeteritum": "tupfte ab",
+    "partizip2": "abgetupft",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Care & Communication",
+    "meaning_en": "to dab, to blot",
+    "meaning_my": "ဖိသုတ်သည်",
+    "example_de": "Die Haut nach dem Waschen nur vorsichtig abtupfen, nicht reiben.",
+    "example_en": "After washing just dab the skin carefully, don't rub.",
+    "example_my": "ဆေးပြီးရင် အရေပြားကို မပွတ်ဘဲ ဖိသုတ်ပါ။",
+    "collocations": [
+      {
+        "phrase": "die Wunde abtupfen",
+        "note": "dab the wound"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "abtupfen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6454,
+    "zipf": 2.04
+  },
+  {
+    "id": "md-3732",
+    "type": "verb",
+    "de": "sich infizieren",
+    "praeteritum": "infizierte sich",
+    "partizip2": "sich infiziert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "to become infected",
+    "meaning_my": "ပိုးကူးစက်ခံရသည်",
+    "example_de": "Sie hat sich vermutlich im Krankenhaus infiziert.",
+    "example_en": "She probably got infected in hospital.",
+    "example_my": "သူ ဆေးရုံမှာ ပိုးကူးခံရတာ ဖြစ်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "sich mit etwas infizieren",
+        "note": "get infected with something"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "infiziert",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 933,
+    "zipf": 3.86
+  },
+  {
+    "id": "md-3733",
+    "type": "verb",
+    "de": "bereitlegen",
+    "praeteritum": "legte bereit",
+    "partizip2": "bereitgelegt",
+    "auxiliary": "haben",
+    "separable": true,
+    "reflexive": false,
+    "valency": "",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "to lay out ready",
+    "meaning_my": "အသင့်ချထားသည်",
+    "example_de": "Legen Sie bitte schon mal das Nahtmaterial bereit.",
+    "example_en": "Please lay out the suture material ready.",
+    "example_my": "ချုပ်ကြိုးကို ကြိုပြီး အသင့်ချထားပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "Material bereitlegen",
+        "note": "lay out material"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Nursing word chosen while comparing the app with nursing textbooks; meaning, example and Burmese written by Claude. Not yet checked by a native speaker.",
+    "cloze": "Legen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5365,
+    "zipf": 2.34
+  },
+  {
+    "id": "md-3734",
+    "type": "verb",
+    "de": "verrutschen",
+    "praeteritum": "verrutschte",
+    "partizip2": "verrutscht",
+    "auxiliary": "sein",
+    "separable": false,
+    "reflexive": false,
+    "valency": "",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "to slip (out of place)",
+    "meaning_my": "ချော်ရွှေ့သည်",
+    "example_de": "Die Polsterung ist beim Umlagern verrutscht.",
+    "example_en": "The padding slipped during repositioning.",
+    "example_my": "နေရာရွှေ့တုန်း အုံ့ထားတာ ချော်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Verband ist verrutscht",
+        "note": "the dressing has slipped"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "verrutscht",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2973,
+    "zipf": 3.01
+  },
+  {
+    "id": "md-3735",
+    "type": "verb",
+    "de": "kondolieren",
+    "praeteritum": "kondolierte",
+    "partizip2": "kondoliert",
+    "auxiliary": "haben",
+    "separable": false,
+    "reflexive": false,
+    "valency": "",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Care & Communication",
+    "meaning_en": "to offer condolences",
+    "meaning_my": "ဝမ်းနည်းကြောင်း ပြောသည်",
+    "example_de": "Wir kondolieren den Angehörigen und geben ihnen Zeit zum Abschied.",
+    "example_en": "We offer our condolences to the relatives and give them time to say goodbye.",
+    "example_my": "ဆွေမျိုးတွေကို ဝမ်းနည်းကြောင်းပြောပြီး နှုတ်ဆက်ဖို့ အချိန်ပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "jemandem kondolieren",
+        "note": "offer someone condolences"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Nursing word chosen while comparing the app with nursing textbooks; meaning, example and Burmese written by Claude. Not yet checked by a native speaker.",
+    "cloze": "kondolieren",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6557,
+    "zipf": 2.01
+  },
+  {
+    "id": "md-3736",
+    "type": "verb",
+    "de": "schwellen",
+    "praeteritum": "schwoll",
+    "partizip2": "geschwollen",
+    "auxiliary": "sein",
+    "separable": false,
+    "reflexive": false,
+    "valency": "",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "to swell",
+    "meaning_my": "ရောင်သည်",
+    "example_de": "Der Knöchel ist über Nacht stark geschwollen.",
+    "example_en": "The ankle swelled up badly overnight.",
+    "example_my": "ခြေကျင်းဝတ် တစ်ညတည်းနဲ့ အရမ်းရောင်လာတယ်။",
+    "collocations": [
+      {
+        "phrase": "stark geschwollen",
+        "note": "badly swollen"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Strong verb: schwillt, schwoll, ist geschwollen. Transitive 'schwellen' (to swell sails) is weak and rare.",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "geschwollen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1715,
+    "zipf": 3.47
+  },
+  {
+    "id": "md-3737",
+    "type": "adj",
+    "de": "nosokomial",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "hospital-acquired",
+    "meaning_my": "ဆေးရုံတွင်းဖြစ်ပွားသော",
+    "example_de": "Händedesinfektion ist die wichtigste Maßnahme gegen nosokomiale Infektionen.",
+    "example_en": "Hand disinfection is the most important measure against hospital-acquired infections.",
+    "example_my": "ဆေးရုံတွင်း ပိုးကူးစက်မှုကို ကာကွယ်ဖို့ လက်ပိုးသတ်တာ အရေးကြီးဆုံးပါ။",
+    "collocations": [
+      {
+        "phrase": "nosokomiale Infektion",
+        "note": "hospital-acquired infection"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1",
+      "mib"
+    ],
+    "cloze": "nosokomiale",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6235,
+    "zipf": 2.09
+  },
+  {
+    "id": "md-3738",
+    "type": "adj",
+    "de": "infektiös",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "infectious",
+    "meaning_my": "ကူးစက်တတ်သော",
+    "example_de": "Potenziell infektiöses Material wird in gelbe Säcke entsorgt.",
+    "example_en": "Potentially infectious material is disposed of in yellow bags.",
+    "example_my": "ကူးစက်နိုင်တဲ့ ပစ္စည်းတွေကို အိတ်ဝါထဲ စွန့်ပစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "infektiöses Material",
+        "note": "infectious material"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "infektiöses",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3077,
+    "zipf": 2.98
+  },
+  {
+    "id": "md-3739",
+    "type": "adj",
+    "de": "konservativ",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "conservative (non-surgical)",
+    "meaning_my": "ခွဲစိတ်မပါသော ကုသမှု",
+    "example_de": "Der Bruch wird konservativ mit einem Gips behandelt.",
+    "example_en": "The fracture is treated conservatively with a cast.",
+    "example_my": "အရိုးကျိုးကို မခွဲဘဲ ကျောက်ပတ်တီးနဲ့ ကုတယ်။",
+    "collocations": [
+      {
+        "phrase": "konservativ behandeln",
+        "note": "treat conservatively"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "konservativ",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 254,
+    "zipf": 4.5
+  },
+  {
+    "id": "md-3740",
+    "type": "adj",
+    "de": "chirurgisch",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "surgical",
+    "meaning_my": "ခွဲစိတ်ဆိုင်ရာ",
+    "example_de": "Auf der chirurgischen Station liegen vor allem frisch operierte Patienten.",
+    "example_en": "On the surgical ward there are mainly freshly operated patients.",
+    "example_my": "ခွဲစိတ်ဆောင်မှာ ခွဲစိတ်ပြီးစ လူနာတွေ အများဆုံးပါ။",
+    "collocations": [
+      {
+        "phrase": "chirurgischer Eingriff",
+        "note": "surgical procedure"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "chirurgischen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1311,
+    "zipf": 3.68
+  },
+  {
+    "id": "md-3741",
+    "type": "adj",
+    "de": "immungeschwächt",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection",
+    "meaning_en": "immunocompromised",
+    "meaning_my": "ကိုယ်ခံအားကျသော",
+    "example_de": "Immungeschwächte Patienten werden besonders geschützt.",
+    "example_en": "Immunocompromised patients are specially protected.",
+    "example_my": "ကိုယ်ခံအားကျနေတဲ့ လူနာတွေကို အထူးကာကွယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "immungeschwächte Patienten",
+        "note": "immunocompromised patients"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "Immungeschwächte",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7421,
+    "zipf": 1.74
+  },
+  {
+    "id": "md-3742",
+    "type": "adj",
+    "de": "prophylaktisch",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "preventive, prophylactic",
+    "meaning_my": "ကြိုတင်ကာကွယ်သော",
+    "example_de": "Vor der OP bekommt der Patient prophylaktisch ein Antibiotikum.",
+    "example_en": "Before the operation the patient gets an antibiotic as a preventive measure.",
+    "example_my": "ခွဲစိတ်မခင် ကြိုတင်ကာကွယ်ဖို့ ပဋိဇီဝဆေး ပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "prophylaktisch geben",
+        "note": "give preventively"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "prophylaktisch",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3298,
+    "zipf": 2.91
+  },
+  {
+    "id": "md-3743",
+    "type": "adj",
+    "de": "medikamentös",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "with medication",
+    "meaning_my": "ဆေးဖြင့်",
+    "example_de": "Der Blutdruck ist medikamentös gut eingestellt.",
+    "example_en": "The blood pressure is well controlled with medication.",
+    "example_my": "သွေးပေါင်ကို ဆေးနဲ့ ကောင်းကောင်း ထိန်းထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "medikamentös behandeln",
+        "note": "treat with medication"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "medikamentös",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2285,
+    "zipf": 3.25
+  },
+  {
+    "id": "md-3744",
+    "type": "adj",
+    "de": "verheilt",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "OR & Surgical Nursing",
+    "meaning_en": "healed",
+    "meaning_my": "ကျက်ပြီးသော",
+    "example_de": "Die Narbe ist gut verheilt.",
+    "example_en": "The scar has healed well.",
+    "example_my": "အမာရွတ် ကောင်းကောင်း ကျက်ပြီ။",
+    "collocations": [
+      {
+        "phrase": "gut verheilt",
+        "note": "well healed"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "verheilt",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2833,
+    "zipf": 3.06
+  },
+  {
+    "id": "md-3745",
+    "type": "adj",
+    "de": "mazeriert",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "macerated (softened by moisture)",
+    "meaning_my": "စိုလွန်းပြီး ဖြူပျော့နေသော",
+    "example_de": "Der Wundrand ist weißlich und mazeriert.",
+    "example_en": "The wound edge is whitish and macerated.",
+    "example_my": "ဒဏ်ရာအနားက ဖြူဖြူ ပျော့ပျော့ ဖြစ်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "mazerierte Haut",
+        "note": "macerated skin"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "mazeriert",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8353,
+    "zipf": 1.39
+  },
+  {
+    "id": "md-3746",
+    "type": "adj",
+    "de": "examiniert",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "qualified (passed the state exam)",
+    "meaning_my": "စာမေးပွဲအောင် လက်မှတ်ရ",
+    "example_de": "Für diese Aufgabe brauchen wir eine examinierte Pflegefachkraft.",
+    "example_en": "For this task we need a qualified registered nurse.",
+    "example_my": "ဒီအလုပ်အတွက် လက်မှတ်ရ သူနာပြု လိုတယ်။",
+    "collocations": [
+      {
+        "phrase": "examinierte Pflegekraft",
+        "note": "qualified nurse"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "linie1"
+    ],
+    "cloze": "examinierte",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4432,
+    "zipf": 2.61
+  },
+  {
+    "id": "md-3747",
+    "type": "adj",
+    "de": "berufsbegleitend",
+    "comparative": "—",
+    "superlative": "—",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward & OR Organisation",
+    "meaning_en": "alongside work, part-time (training)",
+    "meaning_my": "အလုပ်လုပ်ရင်း",
+    "example_de": "Die Fachweiterbildung läuft berufsbegleitend über zwei Jahre.",
+    "example_en": "The specialist training runs alongside work over two years.",
+    "example_my": "အထူးပြုသင်တန်းကို အလုပ်လုပ်ရင်း နှစ်နှစ် တက်ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "berufsbegleitend studieren",
+        "note": "study while working"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "linie1"
+    ],
+    "cloze": "berufsbegleitend",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2582,
+    "zipf": 3.14
+  }
+]

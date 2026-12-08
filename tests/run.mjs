@@ -526,7 +526,7 @@ t('data: outside-practice list and OR dialogues', () => {
 });
 
 t('vocab: textbook tags well-formed, textbook additions present', () => {
-  vocab.forEach((v) => { if (v.textbooks !== undefined) ok(Array.isArray(v.textbooks) && v.textbooks.length && v.textbooks.every((b) => ['fokus', 'mib'].includes(b)), v.id + ' textbooks'); });
+  vocab.forEach((v) => { if (v.textbooks !== undefined) ok(Array.isArray(v.textbooks) && v.textbooks.length && v.textbooks.every((b) => ['fokus', 'mib', 'linie1'].includes(b)), v.id + ' textbooks'); });
   ok(vocab.filter((v) => (v.textbooks || []).length).length >= 900, 'textbook-tagged entries');
   ok(manifest.vocab_files.includes('./data/vocab/medical-20.json'), 'medical-20 in manifest');
 });

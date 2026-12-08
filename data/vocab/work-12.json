@@ -29,10 +29,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 219,
+    "study_order": 221,
     "zipf": 4.82,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "linie1"
     ]
   },
   {
@@ -65,7 +66,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1667,
+    "study_order": 1681,
     "zipf": 4.11
   },
   {
@@ -102,7 +103,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1274,
+    "study_order": 1285,
     "zipf": 4.27
   },
   {
@@ -135,7 +136,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 912,
+    "study_order": 919,
     "zipf": 4.42
   },
   {
@@ -172,7 +173,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 3197,
+    "study_order": 3223,
     "zipf": 3.53
   },
   {
@@ -205,7 +206,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 752,
+    "study_order": 758,
     "zipf": 4.48
   },
   {
@@ -238,7 +239,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 790,
+    "study_order": 796,
     "zipf": 4.47,
     "textbooks": [
       "fokus"
@@ -274,7 +275,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 3152,
+    "study_order": 3177,
     "zipf": 3.55
   },
   {
@@ -340,7 +341,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 855,
+    "study_order": 862,
     "zipf": 4.45
   },
   {
@@ -410,10 +411,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 117,
+    "study_order": 118,
     "zipf": 5.01,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "linie1"
     ]
   },
   {
@@ -446,7 +448,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1583,
+    "study_order": 1596,
     "zipf": 4.14
   },
   {
@@ -483,10 +485,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 154,
+    "study_order": 155,
     "zipf": 4.92,
     "textbooks": [
-      "fokus"
+      "fokus",
+      "linie1"
     ]
   },
   {
@@ -519,7 +522,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1900,
+    "study_order": 1916,
     "zipf": 3.98
   },
   {
@@ -552,7 +555,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 715,
+    "study_order": 721,
     "zipf": 4.49
   },
   {
@@ -585,7 +588,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 173,
+    "study_order": 174,
     "zipf": 4.9
   },
   {
@@ -618,7 +621,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 921,
+    "study_order": 929,
     "zipf": 4.42
   },
   {
@@ -651,8 +654,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1265,
-    "zipf": 4.27
+    "study_order": 1276,
+    "zipf": 4.27,
+    "textbooks": [
+      "linie1"
+    ]
   },
   {
     "id": "wk-1717",
@@ -684,7 +690,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1825,
+    "study_order": 1840,
     "zipf": 4.02
   },
   {
@@ -721,7 +727,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 5130,
+    "study_order": 5172,
     "zipf": 2.97
   },
   {
@@ -791,7 +797,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 2003,
+    "study_order": 2020,
     "zipf": 3.94
   },
   {
@@ -828,7 +834,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 2591,
+    "study_order": 2612,
     "zipf": 3.75
   },
   {
@@ -861,7 +867,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 519,
+    "study_order": 523,
     "zipf": 4.61
   },
   {
@@ -898,7 +904,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1770,
+    "study_order": 1785,
     "zipf": 4.06
   },
   {
@@ -935,7 +941,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 985,
+    "study_order": 993,
     "zipf": 4.39
   },
   {
@@ -968,7 +974,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 6896,
+    "study_order": 6952,
     "zipf": 2.39
   },
   {
@@ -1001,7 +1007,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1219,
+    "study_order": 1229,
     "zipf": 4.3,
     "textbooks": [
       "mib"
@@ -1037,7 +1043,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 3040,
+    "study_order": 3065,
     "zipf": 3.57
   },
   {
@@ -1070,7 +1076,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 397,
+    "study_order": 400,
     "zipf": 4.71
   },
   {
@@ -1103,7 +1109,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1237,
+    "study_order": 1247,
     "zipf": 4.29
   },
   {
@@ -1140,7 +1146,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 883,
+    "study_order": 891,
     "zipf": 4.43
   },
   {
@@ -1173,7 +1179,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1004,
+    "study_order": 1012,
     "zipf": 4.38
   },
   {
@@ -1210,7 +1216,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1714,
+    "study_order": 1728,
     "zipf": 4.09
   },
   {
@@ -1243,7 +1249,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 5505,
+    "study_order": 5550,
     "zipf": 2.89
   },
   {
@@ -1276,7 +1282,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 3600,
+    "study_order": 3629,
     "zipf": 3.41
   },
   {
@@ -1309,7 +1315,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 6568,
+    "study_order": 6622,
     "zipf": 2.53
   },
   {
@@ -1342,7 +1348,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 462,
+    "study_order": 466,
     "zipf": 4.65
   },
   {
@@ -1375,7 +1381,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 527,
+    "study_order": 532,
     "zipf": 4.61
   },
   {
@@ -1408,7 +1414,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 2740,
+    "study_order": 2763,
     "zipf": 3.69
   },
   {
@@ -1441,7 +1447,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 4374,
+    "study_order": 4410,
     "zipf": 3.18
   },
   {
@@ -1478,7 +1484,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 369,
+    "study_order": 372,
     "zipf": 4.72
   },
   {
@@ -1511,7 +1517,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 107,
+    "study_order": 108,
     "zipf": 5.01
   },
   {
@@ -1544,7 +1550,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 3702,
+    "study_order": 3732,
     "zipf": 3.36
   },
   {
@@ -1577,7 +1583,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 230,
+    "study_order": 232,
     "zipf": 4.82
   },
   {
@@ -1610,7 +1616,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1163,
+    "study_order": 1173,
     "zipf": 4.33
   },
   {
@@ -1643,7 +1649,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 201,
+    "study_order": 202,
     "zipf": 4.85
   },
   {
@@ -1676,7 +1682,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1873,
+    "study_order": 1888,
     "zipf": 3.99
   },
   {
@@ -1709,7 +1715,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 257,
+    "study_order": 259,
     "zipf": 4.81
   },
   {
@@ -1742,7 +1748,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 640,
+    "study_order": 645,
     "zipf": 4.54
   },
   {
@@ -1775,7 +1781,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 2320,
+    "study_order": 2339,
     "zipf": 3.83
   },
   {
@@ -1808,7 +1814,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 658,
+    "study_order": 663,
     "zipf": 4.53,
     "textbooks": [
       "fokus"
@@ -1844,7 +1850,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1424,
+    "study_order": 1436,
     "zipf": 4.21
   },
   {
@@ -1881,7 +1887,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 240,
+    "study_order": 242,
     "zipf": 4.82
   },
   {
@@ -1914,7 +1920,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1574,
+    "study_order": 1587,
     "zipf": 4.14
   },
   {
@@ -1947,7 +1953,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 2330,
+    "study_order": 2349,
     "zipf": 3.82
   },
   {
@@ -1980,7 +1986,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1472,
+    "study_order": 1484,
     "zipf": 4.19
   },
   {
@@ -2013,7 +2019,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 2712,
+    "study_order": 2734,
     "zipf": 3.71
   },
   {
@@ -2046,8 +2052,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1172,
-    "zipf": 4.33
+    "study_order": 1182,
+    "zipf": 4.33,
+    "textbooks": [
+      "linie1"
+    ]
   },
   {
     "id": "wk-1758",
@@ -2112,7 +2121,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 677,
+    "study_order": 683,
     "zipf": 4.51
   },
   {
@@ -2145,7 +2154,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1863,
+    "study_order": 1879,
     "zipf": 3.99
   },
   {
@@ -2178,7 +2187,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1909,
+    "study_order": 1925,
     "zipf": 3.97,
     "textbooks": [
       "mib"
@@ -2214,7 +2223,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 3778,
+    "study_order": 3809,
     "zipf": 3.34,
     "textbooks": [
       "mib"
@@ -2254,7 +2263,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 2059,
+    "study_order": 2076,
     "zipf": 3.92
   },
   {
@@ -2287,7 +2296,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 341,
+    "study_order": 344,
     "zipf": 4.74
   },
   {
@@ -2320,7 +2329,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1704,
+    "study_order": 1718,
     "zipf": 4.09
   },
   {
@@ -2353,7 +2362,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 136,
+    "study_order": 137,
     "zipf": 4.95,
     "textbooks": [
       "fokus"
@@ -2389,7 +2398,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 332,
+    "study_order": 335,
     "zipf": 4.74,
     "textbooks": [
       "mib"
@@ -2425,7 +2434,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1722,
+    "study_order": 1736,
     "zipf": 4.08
   },
   {
@@ -2458,8 +2467,11 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 387,
-    "zipf": 4.71
+    "study_order": 391,
+    "zipf": 4.71,
+    "textbooks": [
+      "linie1"
+    ]
   },
   {
     "id": "wk-1770",
@@ -2491,7 +2503,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 1593,
+    "study_order": 1606,
     "zipf": 4.14
   },
   {
@@ -2524,7 +2536,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 3161,
+    "study_order": 3187,
     "zipf": 3.55
   },
   {
@@ -2557,7 +2569,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 547,
+    "study_order": 551,
     "zipf": 4.59
   },
   {
@@ -2590,7 +2602,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 977,
+    "study_order": 985,
     "zipf": 4.39
   },
   {
@@ -2623,7 +2635,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 500,
+    "study_order": 504,
     "zipf": 4.62
   },
   {
@@ -2656,7 +2668,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 305,
-    "zipf": 4.78
+    "study_order": 307,
+    "zipf": 4.78,
+    "textbooks": [
+      "linie1"
+    ]
   }
 ]
