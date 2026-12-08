@@ -2,11 +2,15 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+
+// store.js saves to localStorage; a tiny in-memory stand-in keeps the import tests quiet.
+if (!globalThis.localStorage) { const m = new Map(); globalThis.localStorage = { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) }; }
 import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
 import { isDrillable, hasPlural, genusPool, recordGenus, mergeGenus, pluralChoices, genderHint, umlaut, seenIds, genusTodo, NO_PLURAL } from '../js/genus.js';
 import { saveReport, removeReport, mergeReports, reportList, reportsText } from '../js/reports.js';
-import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel } from '../js/daily.js';
+import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel, migrateDaily, needsDailyMigration, legacyLayoutsNeeded, layoutOf, handedIds } from '../js/daily.js';
+import { validateAndImportProgress, defaultProgress } from '../js/store.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -155,12 +159,14 @@ t('roleplays: no dead links, every path ends, all reachable', () => rps.forEach(
 
 // ---- Daily 30 ----
 const dailyData = J(manifest.daily_file);
-t('daily.json: batches are lists of existing, unique ids (30 each unless batch_size says otherwise)', () => {
+t('daily.json: batches are lists of existing, unique ids (30 each unless batch_size says otherwise; the last may be shorter)', () => {
   const size = dailyData.batch_size || 30;
   const seenIds = new Set();
-  (dailyData.batches || []).forEach((b, i) => {
+  const all = dailyData.batches || [];
+  all.forEach((b, i) => {
     const list = Array.isArray(b) ? b : b.ids;
-    eq(list.length, size, 'batch ' + (i + 1) + ' size');
+    if (i < all.length - 1) eq(list.length, size, 'batch ' + (i + 1) + ' size');
+    else ok(list.length >= 1 && list.length <= size, 'last batch size ' + list.length);
     list.forEach((id) => { ok(ids.has(id), 'batch ' + (i + 1) + ' unknown id ' + id); ok(!seenIds.has(id), 'id used twice in daily batches: ' + id); seenIds.add(id); });
   });
 });
@@ -173,9 +179,10 @@ t('vocab: every entry has a cloze that is found in its example sentence', () => 
 }));
 const fakeVocab = Array.from({ length: 6 }, (_, i) => ({ id: 'w' + i, de: 'x' + i }));
 const fakeDaily = { batches: [{ ids: ['w0', 'w1'] }, { ids: ['w2', 'w3', 'missing'] }, ['w4', 'w5']] };
-t('daily: words already taken in a level set are not shown again in a later batch', () => {
+t('daily: words already taken in a level set are not shown again; later batches are filled up', () => {
   const p = { daily: { days: {}, sets: [{ id: 's1', date: '2026-12-08', level: 'B1', ids: ['w3'] }] } };
-  eq(resolveBatches(fakeDaily, fakeVocab, p)[1].words.map((w) => w.id), ['w2']);
+  eq(resolveBatches(fakeDaily, fakeVocab, p)[1].words.map((w) => w.id), ['w2', 'w4']);
+  eq(resolveBatches(fakeDaily, fakeVocab, p)[2].words.map((w) => w.id), ['w5']);
   eq(resolveBatches(fakeDaily, fakeVocab, {})[1].words.map((w) => w.id), ['w2', 'w3']);
 });
 t('daily: resolveBatches skips unknown ids and accepts both batch shapes', () => {
@@ -391,6 +398,82 @@ t('sw precache files exist', () => listed.forEach((p) => ok(existsSync(path.join
 t('every js/data file is precached', () => {
   const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', 'js/reports.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2)];
   need.forEach((p) => ok(listed.includes(p), 'not precached: ' + p));
+});
+
+// ---- December 2026: frequency re-order (layout 2), progress migration, plural-only nouns, C1 content ----
+{
+  const fv = Array.from({ length: 8 }, (_, i) => ({ id: 'v' + i, de: 'x' + i }));
+  const legacy = { layout: 1, batches: [{ ids: ['v0', 'v1'] }, { ids: ['v2', 'v3'] }, { ids: ['v4', 'v5'] }, { ids: ['v6', 'v7'] }] };
+  const fresh = { layout: 2, batch_size: 2, batches: [{ ids: ['v7', 'v2'] }, { ids: ['v0', 'v5'] }, { ids: ['v3', 'v6'] }, { ids: ['v1', 'v4'] }] };
+  t('layout: missing layout is 1; old progress needs migration only when the file has a new layout', () => {
+    eq(layoutOf({}), 1); eq(layoutOf(fresh), 2);
+    ok(needsDailyMigration({ daily: { days: { '2026-12-01': 0 } } }, fresh));
+    ok(!needsDailyMigration({ daily: { days: { '2026-12-01': 0 } } }, legacy));
+    eq(legacyLayoutsNeeded({ daily: { days: { '2026-12-01': 0 } } }, fresh), [1]);
+  });
+  t('layout: batches handed out in the old order become "Batch N (old order)" sets; nothing is lost or repeated', () => {
+    const p = { daily: { days: { '2026-12-01': [0, 1], '2026-12-03': 2 }, sets: [] }, srs: { v0: { reps: 2 } } };
+    eq(migrateDaily(p, fresh, { 1: legacy }), 3);
+    eq(p.daily.layout, 2); eq(p.daily.days, {});
+    eq(p.daily.sets.map((s) => [s.label, s.date, s.ids]), [['Batch 1 (old order)', '2026-12-01', ['v0', 'v1']], ['Batch 2 (old order)', '2026-12-01', ['v2', 'v3']], ['Batch 3 (old order)', '2026-12-03', ['v4', 'v5']]]);
+    eq(setLabel(p.daily.sets[0]), 'Batch 1 (old order)');
+    eq(p.srs, { v0: { reps: 2 } }, 'srs untouched');
+    const b = resolveBatches(fresh, fv, p);
+    eq(b.map((x) => x.words.map((w) => w.id)), [['v7', 'v6']], 'only the 2 words not had yet remain, packed into one full batch');
+    eq(migrateDaily(p, fresh, { 1: legacy }), 0, 'running twice changes nothing');
+    ok(!needsDailyMigration(p, fresh));
+  });
+  t('layout: a fresh learner just gets the new layout', () => {
+    const p = { daily: { days: {}, sets: [] } };
+    eq(migrateDaily(p, fresh, {}), 0); eq(p.daily.layout, 2);
+    eq(resolveBatches(fresh, fv, p).map((x) => x.words.map((w) => w.id)), [['v7', 'v2'], ['v0', 'v5'], ['v3', 'v6'], ['v1', 'v4']]);
+  });
+  t('batches: a handed-out batch keeps its exact words even if the file changes later', () => {
+    const p = { daily: { days: {}, sets: [], layout: 2 } };
+    const got = addBatch(p, resolveBatches(fresh, fv, p), '2026-12-08');
+    eq(got, { state: 'new', index: 0 }); eq(p.daily.got[0], ['v7', 'v2']);
+    const changed = { ...fresh, batches: [{ ids: ['v0', 'v1'] }, ...fresh.batches.slice(1)] };
+    eq(resolveBatches(changed, fv, p)[0].words.map((w) => w.id), ['v7', 'v2']);
+    ok(handedIds(p, changed).has('v7'));
+    eq(removeLastBatch(p, '2026-12-08'), 0); ok(!(0 in p.daily.got), 'snapshot removed with the batch');
+  });
+  t('import: merging a backup from the old order waits as pending and is migrated, not mixed into new batch numbers', () => {
+    const cur = defaultProgress(); cur.daily.layout = 2; cur.daily.days = { '2026-12-08': 0 }; cur.daily.got = { 0: ['v7', 'v2'] };
+    const old = defaultProgress(); old.daily.days = { '2026-11-20': 0 };
+    const out = validateAndImportProgress(JSON.stringify(old), cur, 'merge');
+    eq(out.daily.days, { '2026-12-08': 0 }); eq(out.daily.pending.length, 1);
+    ok(needsDailyMigration(out, fresh)); eq(legacyLayoutsNeeded(out, fresh), [1]);
+    migrateDaily(out, fresh, { 1: legacy });
+    eq(out.daily.days, { '2026-12-08': 0 }, 'current batches kept');
+    eq(out.daily.sets.map((s) => s.ids), [['v0', 'v1']]); eq(out.daily.pending, []);
+  });
+}
+t('genus: plural-only headwords (die Leukozyten, die Eltern) are not drilled as if "die" were their gender', () => {
+  ok(!isDrillable({ type: 'noun', article: 'die', de: 'Leukozyten', plural: 'Leukozyten', plural_note: 'plural only' }));
+  eq(essentialForms({ type: 'noun', article: 'die', de: 'Leukozyten', plural: 'Leukozyten', plural_note: 'plural only', singular: 'der Leukozyt' }).map((f) => f.text), ['plural only', 'der Leukozyt']);
+  vocab.filter((v) => v.type === 'noun' && v.article === 'die' && v.plural === v.de && !/\s/.test(v.de)).forEach((v) => ok(v.plural_note === 'plural only', v.id + ' headword equals plural but not marked plural only'));
+});
+t('data: daily.json is layout 2 (frequency order) and the old order is kept for migration', () => {
+  eq(dailyData.layout, 2);
+  const leg = J('data/daily-legacy-1.json');
+  eq(leg.layout, 1); ok(leg.batches.length === 322, 'legacy batches ' + leg.batches.length);
+});
+t('data: study_order follows the daily order', () => {
+  const order = (dailyData.batches || []).flatMap((b) => b.ids);
+  const so = new Map(vocab.map((v) => [v.id, v.study_order]));
+  for (let i = 1; i < order.length; i++) ok(so.get(order[i - 1]) < so.get(order[i]), 'study_order not increasing at ' + order[i]);
+});
+t('data: every entry has a frequency score', () => vocab.forEach((v) => ok(typeof v.zipf === 'number' && v.zipf >= 0 && v.zipf < 8, v.id + ' zipf')));
+t('speaking: every phrase has Burmese and an example; prompts have chunks', () => {
+  const sp = J(manifest.speaking_file);
+  const idsSp = new Set();
+  sp.discourse.forEach((d) => { ok(d.de && d.en && d.my && d.example_de && d.category, d.id); ok(!idsSp.has(d.id), 'dup ' + d.id); idsSp.add(d.id); });
+  sp.repair.forEach((r) => { ok(r.strategy && r.strategy_my && r.chunks.length, r.id); ok(!idsSp.has(r.id)); idsSp.add(r.id); });
+  sp.prompts.forEach((p) => { ok(p.title && p.instruction && p.seconds > 0 && p.target_chunks.length, p.id); ok(!idsSp.has(p.id)); idsSp.add(p.id); });
+});
+t('dialogues: ids unique, every line has Burmese', () => {
+  const s = new Set();
+  dlg.forEach((d) => { ok(!s.has(d.id), d.id); s.add(d.id); d.lines.forEach((l) => ok(l.de && l.en && l.my, d.id + ' line')); });
 });
 
 console.log(`${pass} passed, ${fail} failed`);

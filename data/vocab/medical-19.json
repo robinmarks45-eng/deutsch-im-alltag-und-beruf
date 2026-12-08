@@ -29,7 +29,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8895
+    "study_order": 155,
+    "zipf": 4.65
   },
   {
     "id": "md-3438",
@@ -61,7 +62,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9403
+    "study_order": 877,
+    "zipf": 3.85
   },
   {
     "id": "md-3439",
@@ -93,7 +95,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8819
+    "study_order": 27,
+    "zipf": 5.04
   },
   {
     "id": "md-3440",
@@ -129,7 +132,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9297
+    "study_order": 618,
+    "zipf": 4.07
   },
   {
     "id": "md-3441",
@@ -161,7 +165,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9072
+    "study_order": 105,
+    "zipf": 4.77
   },
   {
     "id": "md-3442",
@@ -193,7 +198,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9196
+    "study_order": 441,
+    "zipf": 4.24
   },
   {
     "id": "md-3443",
@@ -225,7 +231,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8806
+    "study_order": 41,
+    "zipf": 4.98
   },
   {
     "id": "md-3444",
@@ -257,7 +264,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9187
+    "study_order": 246,
+    "zipf": 4.5
   },
   {
     "id": "md-3445",
@@ -289,7 +297,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8864
+    "study_order": 116,
+    "zipf": 4.73
   },
   {
     "id": "md-3446",
@@ -321,7 +330,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9036
+    "study_order": 223,
+    "zipf": 4.55
   },
   {
     "id": "md-3447",
@@ -348,12 +358,13 @@
     "source_note": "Added from a gap check against the Goethe-Zertifikat B1 Wortliste (basic B1 words not yet in the app; articles, plurals and verb forms taken from the list); meanings and examples AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
     "cloze": "Diät",
     "article": "die",
-    "plural": "–",
+    "plural": "Diäten",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9372
+    "study_order": 675,
+    "zipf": 4.02
   },
   {
     "id": "md-3448",
@@ -385,7 +396,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9219
+    "study_order": 456,
+    "zipf": 4.23
   },
   {
     "id": "md-3449",
@@ -417,7 +429,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9452
+    "study_order": 180,
+    "zipf": 4.61
   },
   {
     "id": "md-3450",
@@ -449,7 +462,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8790
+    "study_order": 38,
+    "zipf": 4.99
   },
   {
     "id": "md-3451",
@@ -475,13 +489,14 @@
     "reviewed": false,
     "source_note": "Added from a gap check against the Goethe-Zertifikat B1 Wortliste (basic B1 words not yet in the app; articles, plurals and verb forms taken from the list); meanings and examples AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
     "cloze": "durstig",
-    "comparative": "—",
-    "superlative": "—",
+    "comparative": "durstiger",
+    "superlative": "am durstigsten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9613
+    "study_order": 2118,
+    "zipf": 3.23
   },
   {
     "id": "md-3452",
@@ -513,7 +528,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9599
+    "study_order": 2114,
+    "zipf": 3.23
   },
   {
     "id": "md-3453",
@@ -545,7 +561,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8891
+    "study_order": 144,
+    "zipf": 4.66
   },
   {
     "id": "md-3454",
@@ -577,7 +594,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8938
+    "study_order": 187,
+    "zipf": 4.6
   },
   {
     "id": "md-3455",
@@ -609,7 +627,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9330
+    "study_order": 621,
+    "zipf": 4.07
   },
   {
     "id": "md-3456",
@@ -635,13 +654,14 @@
     "reviewed": false,
     "source_note": "Added from a gap check against the Goethe-Zertifikat B1 Wortliste (basic B1 words not yet in the app; articles, plurals and verb forms taken from the list); meanings and examples AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
     "cloze": "giftig",
-    "comparative": "—",
-    "superlative": "—",
+    "comparative": "giftiger",
+    "superlative": "am giftigsten",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9524
+    "study_order": 809,
+    "zipf": 3.93
   },
   {
     "id": "md-3457",
@@ -673,7 +693,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9553
+    "study_order": 1786,
+    "zipf": 3.38
   },
   {
     "id": "md-3458",
@@ -705,7 +726,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8840
+    "study_order": 91,
+    "zipf": 4.79
   },
   {
     "id": "md-3459",
@@ -737,7 +759,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8767
+    "study_order": 12,
+    "zipf": 5.23
   },
   {
     "id": "md-3460",
@@ -763,13 +786,14 @@
     "reviewed": false,
     "source_note": "Added from a gap check against the Goethe-Zertifikat B1 Wortliste (basic B1 words not yet in the app; articles, plurals and verb forms taken from the list); meanings and examples AI-drafted by Claude. Not yet checked against a dictionary or by a native speaker.",
     "cloze": "hungrig",
-    "comparative": "—",
-    "superlative": "—",
+    "comparative": "hungriger",
+    "superlative": "am hungrigsten",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9443
+    "study_order": 802,
+    "zipf": 3.94
   },
   {
     "id": "md-3461",
@@ -801,7 +825,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9017
+    "study_order": 228,
+    "zipf": 4.54
   },
   {
     "id": "md-3462",
@@ -833,7 +858,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9060
+    "study_order": 359,
+    "zipf": 4.35
   },
   {
     "id": "md-3463",
@@ -865,7 +891,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9179
+    "study_order": 413,
+    "zipf": 4.28
   },
   {
     "id": "md-3464",
@@ -897,7 +924,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9266
+    "study_order": 295,
+    "zipf": 4.43
   },
   {
     "id": "md-3465",
@@ -929,7 +957,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9573
+    "study_order": 1910,
+    "zipf": 3.32
   },
   {
     "id": "md-3466",
@@ -961,7 +990,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9427
+    "study_order": 798,
+    "zipf": 3.94
   },
   {
     "id": "md-3467",
@@ -993,7 +1023,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9522
+    "study_order": 1518,
+    "zipf": 3.5
   },
   {
     "id": "md-3468",
@@ -1025,7 +1056,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8973
+    "study_order": 217,
+    "zipf": 4.55
   },
   {
     "id": "md-3469",
@@ -1057,7 +1089,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9375
+    "study_order": 303,
+    "zipf": 4.43
   },
   {
     "id": "md-3470",
@@ -1089,7 +1122,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8943
+    "study_order": 214,
+    "zipf": 4.56
   },
   {
     "id": "md-3471",
@@ -1121,7 +1155,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9345
+    "study_order": 717,
+    "zipf": 3.98
   },
   {
     "id": "md-3472",
@@ -1153,7 +1188,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9491
+    "study_order": 459,
+    "zipf": 4.22
   },
   {
     "id": "md-3473",
@@ -1185,7 +1221,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9446
+    "study_order": 721,
+    "zipf": 3.98
   },
   {
     "id": "md-3474",
@@ -1217,7 +1254,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8913
+    "study_order": 137,
+    "zipf": 4.67
   },
   {
     "id": "md-3475",
@@ -1249,7 +1287,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9540
+    "study_order": 1712,
+    "zipf": 3.42
   },
   {
     "id": "md-3476",
@@ -1281,7 +1320,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8981
+    "study_order": 190,
+    "zipf": 4.6
   },
   {
     "id": "md-3477",
@@ -1313,7 +1353,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9223
+    "study_order": 48,
+    "zipf": 4.92
   },
   {
     "id": "md-3478",
@@ -1345,7 +1386,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9488
+    "study_order": 1216,
+    "zipf": 3.67
   },
   {
     "id": "md-3479",
@@ -1377,7 +1419,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9414
+    "study_order": 660,
+    "zipf": 4.04
   },
   {
     "id": "md-3480",
@@ -1409,7 +1452,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9496
+    "study_order": 1284,
+    "zipf": 3.63
   },
   {
     "id": "md-3481",
@@ -1441,7 +1485,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8963
+    "study_order": 232,
+    "zipf": 4.52
   },
   {
     "id": "md-3482",
@@ -1473,7 +1518,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9224
+    "study_order": 479,
+    "zipf": 4.21
   },
   {
     "id": "md-3483",
@@ -1505,7 +1551,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9554
+    "study_order": 1790,
+    "zipf": 3.38
   },
   {
     "id": "md-3484",
@@ -1537,7 +1584,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9181
+    "study_order": 261,
+    "zipf": 4.49
   },
   {
     "id": "md-3485",
@@ -1569,7 +1617,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9556
+    "study_order": 1794,
+    "zipf": 3.38
   },
   {
     "id": "md-3486",
@@ -1601,7 +1650,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9466
+    "study_order": 543,
+    "zipf": 4.12
   },
   {
     "id": "md-3487",
@@ -1633,7 +1683,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8997
+    "study_order": 141,
+    "zipf": 4.67
   },
   {
     "id": "md-3488",
@@ -1665,7 +1716,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9629
+    "study_order": 1539,
+    "zipf": 3.49
   },
   {
     "id": "md-3489",
@@ -1697,7 +1749,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9479
+    "study_order": 834,
+    "zipf": 3.91
   },
   {
     "id": "md-3490",
@@ -1733,7 +1786,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9309
+    "study_order": 300,
+    "zipf": 4.43
   },
   {
     "id": "md-3491",
@@ -1765,7 +1819,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8768
+    "study_order": 664,
+    "zipf": 4.03
   },
   {
     "id": "md-3492",
@@ -1797,7 +1852,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9651
+    "study_order": 4511,
+    "zipf": 2.48
   },
   {
     "id": "md-3493",
@@ -1829,7 +1885,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9497
+    "study_order": 1085,
+    "zipf": 3.75
   },
   {
     "id": "md-3494",
@@ -1861,7 +1918,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8948
+    "study_order": 101,
+    "zipf": 4.77
   },
   {
     "id": "md-3495",
@@ -1893,7 +1951,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9012
+    "study_order": 257,
+    "zipf": 4.49
   },
   {
     "id": "md-3496",
@@ -1925,7 +1984,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8756
+    "study_order": 10,
+    "zipf": 5.23
   },
   {
     "id": "md-3497",
@@ -1957,7 +2017,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8986
+    "study_order": 70,
+    "zipf": 4.83
   },
   {
     "id": "md-3498",
@@ -1989,7 +2050,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9175
+    "study_order": 369,
+    "zipf": 4.34
   },
   {
     "id": "md-3499",
@@ -2021,7 +2083,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9331
+    "study_order": 314,
+    "zipf": 4.42
   },
   {
     "id": "md-3500",
@@ -2053,7 +2116,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9397
+    "study_order": 685,
+    "zipf": 4.01
   },
   {
     "id": "md-3501",
@@ -2085,7 +2149,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9583
+    "study_order": 1752,
+    "zipf": 3.4
   },
   {
     "id": "md-3502",
@@ -2117,7 +2182,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9364
+    "study_order": 388,
+    "zipf": 4.31
   },
   {
     "id": "md-3503",
@@ -2149,7 +2215,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 8932
+    "study_order": 164,
+    "zipf": 4.64
   },
   {
     "id": "md-3504",
@@ -2181,6 +2248,7 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "study_order": 9551
+    "study_order": 862,
+    "zipf": 3.87
   }
 ]

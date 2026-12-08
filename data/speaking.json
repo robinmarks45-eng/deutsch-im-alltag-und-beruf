@@ -95,6 +95,390 @@
       "example_de": "Wäre es eine Option, die Pause heute in zwei Gruppen aufzuteilen?",
       "example_en": "Would it be an option to split the break into two groups today?",
       "note": "Low-friction way to suggest workflow improvements."
+    },
+    {
+      "id": "sp-d9",
+      "category": "Opinion & Position",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Ich vertrete die Auffassung, dass …",
+      "en": "I take the view that …",
+      "my": "… ဆိုတဲ့ အမြင်ကို ကျွန်မ ကိုင်စွဲပါတယ်",
+      "example_de": "Ich vertrete die Auffassung, dass Pflegekräfte bei der OP-Planung stärker mitreden sollten.",
+      "example_en": "I take the view that nurses should have more say in OR planning.",
+      "note": "Stronger and more formal than \"Ich finde, dass …\". C1 exam and meetings."
+    },
+    {
+      "id": "sp-d10",
+      "category": "Opinion & Position",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Meines Erachtens …",
+      "en": "In my view …",
+      "my": "ကျွန်မအမြင်အရတော့ …",
+      "example_de": "Meines Erachtens ist die Übergabe am Bett sicherer als im Stationszimmer.",
+      "example_en": "In my view, bedside handover is safer than in the ward office.",
+      "note": "Verb comes right after it: \"Meines Erachtens IST …\"."
+    },
+    {
+      "id": "sp-d11",
+      "category": "Opinion & Position",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Ich bin der festen Überzeugung, dass …",
+      "en": "I am firmly convinced that …",
+      "my": "… ဆိုတာ ကျွန်မ အခိုင်အမာ ယုံကြည်ပါတယ်",
+      "example_de": "Ich bin der festen Überzeugung, dass gute Einarbeitung Kündigungen verhindert.",
+      "example_en": "I am firmly convinced that good onboarding prevents resignations.",
+      "note": "Use for a strong position; follow with one concrete reason."
+    },
+    {
+      "id": "sp-d12",
+      "category": "Agreeing with nuance",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Da stimme ich Ihnen grundsätzlich zu, allerdings …",
+      "en": "I agree with you in principle, however …",
+      "my": "အခြေခံအားဖြင့် သဘောတူပါတယ်၊ ဒါပေမဲ့ …",
+      "example_de": "Da stimme ich Ihnen grundsätzlich zu, allerdings sehe ich bei der Umsetzung noch Probleme.",
+      "example_en": "I agree with you in principle, however I still see problems with the implementation.",
+      "note": "Partial agreement is the most useful C1 move: agree, then add your point."
+    },
+    {
+      "id": "sp-d13",
+      "category": "Agreeing with nuance",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Das sehe ich ähnlich, wobei man bedenken muss, dass …",
+      "en": "I see it similarly, although one has to bear in mind that …",
+      "my": "ကျွန်မလည်း အဲဒီလိုပဲမြင်ပါတယ်၊ ဒါပေမဲ့ … ဆိုတာကိုလည်း ထည့်စဉ်းစားရမယ်",
+      "example_de": "Das sehe ich ähnlich, wobei man bedenken muss, dass im Nachtdienst nur zwei Pflegekräfte da sind.",
+      "example_en": "I see it similarly, although one has to bear in mind that only two nurses are on at night.",
+      "note": "\"wobei\" adds a limitation; verb at the end."
+    },
+    {
+      "id": "sp-d14",
+      "category": "Disagreeing politely",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Da muss ich Ihnen leider widersprechen.",
+      "en": "I'm afraid I have to disagree with you there.",
+      "my": "ဒီနေရာမှာတော့ ကျွန်မ သဘောမတူကြောင်း ပြောရမှာ စိတ်မကောင်းပါဘူး",
+      "example_de": "Da muss ich Ihnen leider widersprechen: Die Zählkontrolle ist noch nicht abgeschlossen.",
+      "example_en": "I'm afraid I have to disagree: the count is not yet complete.",
+      "note": "Clear but polite. In safety matters say it immediately, then give the fact."
+    },
+    {
+      "id": "sp-d15",
+      "category": "Disagreeing politely",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Ich sehe das etwas anders, und zwar …",
+      "en": "I see that a bit differently, namely …",
+      "my": "ကျွန်မကတော့ နည်းနည်းကွဲပြားစွာ မြင်ပါတယ်၊ ဆိုလိုတာက …",
+      "example_de": "Ich sehe das etwas anders, und zwar halte ich die Frühmobilisation hier für zu riskant.",
+      "example_en": "I see that a bit differently: I think early mobilisation is too risky here.",
+      "note": "\"und zwar\" introduces the precise point. Softer than \"Das stimmt nicht\"."
+    },
+    {
+      "id": "sp-d16",
+      "category": "Disagreeing politely",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Ist das wirklich so? Meiner Erfahrung nach …",
+      "en": "Is that really so? In my experience …",
+      "my": "တကယ်ပဲ အဲဒီလိုလား။ ကျွန်မအတွေ့အကြုံအရတော့ …",
+      "example_de": "Ist das wirklich so? Meiner Erfahrung nach klappt die Übergabe am Bett gut, wenn sie kurz bleibt.",
+      "example_en": "Is that really so? In my experience bedside handover works well if it stays short.",
+      "note": "Uses your own experience as evidence; very natural in team discussions."
+    },
+    {
+      "id": "sp-d17",
+      "category": "Arguing & Giving reasons",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Dafür spricht vor allem, dass …",
+      "en": "The main argument for this is that …",
+      "my": "ဒီဘက်က အဓိကအကြောင်းပြချက်ကတော့ …",
+      "example_de": "Dafür spricht vor allem, dass weniger Informationen verloren gehen.",
+      "example_en": "The main argument for this is that less information is lost.",
+      "note": "Pair with \"Dagegen spricht, dass …\" for a balanced argument."
+    },
+    {
+      "id": "sp-d18",
+      "category": "Arguing & Giving reasons",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Dagegen spricht allerdings, dass …",
+      "en": "However, an argument against it is that …",
+      "my": "ဒါပေမဲ့ ဆန့်ကျင်ဘက်အကြောင်းပြချက်ကတော့ …",
+      "example_de": "Dagegen spricht allerdings, dass die Patienten nachts geweckt werden müssten.",
+      "example_en": "However, an argument against it is that patients would have to be woken at night.",
+      "note": "Shows you can weigh both sides (C1 descriptor)."
+    },
+    {
+      "id": "sp-d19",
+      "category": "Arguing & Giving reasons",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Ein weiterer Aspekt, der nicht zu unterschätzen ist, ist …",
+      "en": "Another aspect that should not be underestimated is …",
+      "my": "လျှော့မတွက်သင့်တဲ့ နောက်ထပ်ရှုထောင့်တစ်ခုကတော့ …",
+      "example_de": "Ein weiterer Aspekt, der nicht zu unterschätzen ist, ist die Belastung der Angehörigen.",
+      "example_en": "Another aspect that should not be underestimated is the strain on relatives.",
+      "note": "Adds a third point; keeps your talk structured."
+    },
+    {
+      "id": "sp-d20",
+      "category": "Arguing & Giving reasons",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Das lässt sich an einem Beispiel aus meinem Alltag verdeutlichen: …",
+      "en": "This can be illustrated with an example from my daily work: …",
+      "my": "ကျွန်မနေ့စဉ်အလုပ်က ဥပမာတစ်ခုနဲ့ ရှင်းပြလို့ရပါတယ် …",
+      "example_de": "Das lässt sich an einem Beispiel aus meinem Alltag verdeutlichen: Letzte Woche fehlte bei der Übergabe die Allergie.",
+      "example_en": "This can be illustrated with an example from my daily work: last week the allergy was missing at handover.",
+      "note": "Concrete examples make spoken C1 answers convincing."
+    },
+    {
+      "id": "sp-d21",
+      "category": "Hypothesis & Speculation",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Angenommen, …, dann …",
+      "en": "Suppose …, then …",
+      "my": "… လို့ ယူဆကြည့်ရင်၊ ဒါဆိုရင် …",
+      "example_de": "Angenommen, der Springer fällt aus, dann müssten wir den Saal später starten.",
+      "example_en": "Suppose the circulating nurse is off sick, then we would have to start the theatre later.",
+      "note": "Konjunktiv II in the main clause: \"müssten, würden, könnten\"."
+    },
+    {
+      "id": "sp-d22",
+      "category": "Hypothesis & Speculation",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Es ist durchaus denkbar, dass …",
+      "en": "It is quite conceivable that …",
+      "my": "… ဖြစ်နိုင်ခြေ အတော်ရှိပါတယ်",
+      "example_de": "Es ist durchaus denkbar, dass die Unruhe vom Harnverhalt kommt.",
+      "example_en": "It is quite conceivable that the restlessness comes from urinary retention.",
+      "note": "Hedging for clinical observations: you suggest, the doctor decides."
+    },
+    {
+      "id": "sp-d23",
+      "category": "Hypothesis & Speculation",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Ich könnte mir vorstellen, dass …",
+      "en": "I could imagine that …",
+      "my": "… လို့ ကျွန်မ ထင်မိပါတယ်",
+      "example_de": "Ich könnte mir vorstellen, dass ein fester Ansprechpartner den neuen Kolleginnen hilft.",
+      "example_en": "I could imagine that a fixed contact person would help the new colleagues.",
+      "note": "Soft way to make a proposal."
+    },
+    {
+      "id": "sp-d24",
+      "category": "Structuring a talk",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Ich möchte zunächst auf … eingehen und anschließend …",
+      "en": "I would first like to address … and then …",
+      "my": "ပထမဦးဆုံး … အကြောင်းကို ပြောပြီး ပြီးရင် …",
+      "example_de": "Ich möchte zunächst auf die Ursachen eingehen und anschließend mögliche Lösungen vorstellen.",
+      "example_en": "I would first like to address the causes and then present possible solutions.",
+      "note": "Opening of a presentation (C1 exam Teil 1, team meeting, Fortbildung)."
+    },
+    {
+      "id": "sp-d25",
+      "category": "Structuring a talk",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Damit komme ich zum nächsten Punkt.",
+      "en": "That brings me to the next point.",
+      "my": "ဒါနဲ့ နောက်တစ်ချက်ကို ရောက်လာပါပြီ",
+      "example_de": "Damit komme ich zum nächsten Punkt: der Personalplanung am Wochenende.",
+      "example_en": "That brings me to the next point: staffing at weekends.",
+      "note": "Signals structure to the listener."
+    },
+    {
+      "id": "sp-d26",
+      "category": "Structuring a talk",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Abschließend lässt sich festhalten, dass …",
+      "en": "In conclusion, it can be said that …",
+      "my": "နိဂုံးချုပ်အနေနဲ့ … လို့ ပြောလို့ရပါတယ်",
+      "example_de": "Abschließend lässt sich festhalten, dass die Checkliste die Wechselzeiten verkürzt hat.",
+      "example_en": "In conclusion, it can be said that the checklist shortened changeover times.",
+      "note": "Closing sentence; follow with one recommendation."
+    },
+    {
+      "id": "sp-d27",
+      "category": "Clarifying & Checking",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Wenn ich Sie richtig verstanden habe, meinen Sie, dass …",
+      "en": "If I have understood you correctly, you mean that …",
+      "my": "သင်ပြောတာကို မှန်မှန်နားလည်တယ်ဆိုရင် … လို့ ဆိုလိုတာပါ",
+      "example_de": "Wenn ich Sie richtig verstanden habe, meinen Sie, dass das Antibiotikum pausiert werden soll?",
+      "example_en": "If I have understood you correctly, you mean the antibiotic should be paused?",
+      "note": "Read-back technique: essential for verbal orders (closed loop)."
+    },
+    {
+      "id": "sp-d28",
+      "category": "Clarifying & Checking",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Könnten Sie das bitte präzisieren?",
+      "en": "Could you please be more specific?",
+      "my": "ဒါကို နည်းနည်း ပိုတိတိကျကျ ပြောပေးနိုင်မလား",
+      "example_de": "Könnten Sie das bitte präzisieren? Ab wann genau soll der Patient nüchtern bleiben?",
+      "example_en": "Could you please be more specific? From when exactly should the patient stay nil by mouth?",
+      "note": "Asking for precision is professional, not rude."
+    },
+    {
+      "id": "sp-d29",
+      "category": "Clarifying & Checking",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Darf ich kurz nachfragen: …?",
+      "en": "May I just ask: …?",
+      "my": "ခဏလေး ပြန်မေးခွင့်ပြုပါ …",
+      "example_de": "Darf ich kurz nachfragen: Ist die Blutsperre schon geöffnet?",
+      "example_en": "May I just ask: has the tourniquet been released yet?",
+      "note": "Short and polite; works with surgeons during the operation."
+    },
+    {
+      "id": "sp-d30",
+      "category": "Speaking up (safety)",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Ich habe ein Sicherheitsbedenken: …",
+      "en": "I have a safety concern: …",
+      "my": "ကျွန်မမှာ ဘေးကင်းရေးဆိုင်ရာ စိုးရိမ်ချက်တစ်ခုရှိပါတယ်",
+      "example_de": "Ich habe ein Sicherheitsbedenken: Die Zählung der Bauchtücher stimmt nicht.",
+      "example_en": "I have a safety concern: the count of abdominal swabs does not match.",
+      "note": "Key phrase of speak-up culture (CUS: concerned – uncomfortable – safety issue). Say it clearly and early."
+    },
+    {
+      "id": "sp-d31",
+      "category": "Speaking up (safety)",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Ich muss hier Stopp sagen, bevor wir weitermachen.",
+      "en": "I have to say stop here before we continue.",
+      "my": "ဆက်မလုပ်ခင် ဒီနေရာမှာ ရပ်ဖို့ ပြောရပါမယ်",
+      "example_de": "Ich muss hier Stopp sagen, bevor wir weitermachen: Die Seitenmarkierung fehlt.",
+      "example_en": "I have to say stop before we continue: the site marking is missing.",
+      "note": "Everyone in the OR may stop the process for safety; this is the wording."
+    },
+    {
+      "id": "sp-d32",
+      "category": "Speaking up (safety)",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Mir ist dabei nicht wohl, weil …",
+      "en": "I'm not comfortable with this because …",
+      "my": "… ကြောင့် ဒါကို ကျွန်မ စိတ်မသက်မသာ ဖြစ်နေပါတယ်",
+      "example_de": "Mir ist dabei nicht wohl, weil die Einwilligung noch nicht unterschrieben ist.",
+      "example_en": "I'm not comfortable with this because the consent is not signed yet.",
+      "note": "Middle step of the CUS escalation; softer than \"Stopp\"."
+    },
+    {
+      "id": "sp-d33",
+      "category": "Negotiating & Compromise",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Wie wäre es, wenn wir uns in der Mitte treffen?",
+      "en": "How about meeting halfway?",
+      "my": "အလယ်မှာ တွေ့ကြရင် ဘယ်လိုလဲ",
+      "example_de": "Wie wäre es, wenn wir uns in der Mitte treffen: Ich übernehme den Samstag, du den Sonntag?",
+      "example_en": "How about meeting halfway: I take Saturday, you take Sunday?",
+      "note": "For shift swaps and team conflicts."
+    },
+    {
+      "id": "sp-d34",
+      "category": "Negotiating & Compromise",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Ich wäre unter der Bedingung bereit, dass …",
+      "en": "I would be willing on condition that …",
+      "my": "… ဆိုတဲ့ အခြေအနေနဲ့ဆိုရင် ကျွန်မ လုပ်ပေးဖို့ အသင့်ပါ",
+      "example_de": "Ich wäre unter der Bedingung bereit, den Nachtdienst zu übernehmen, dass ich danach zwei Tage frei habe.",
+      "example_en": "I would be willing to take the night shift on condition that I then have two days off.",
+      "note": "Useful with the Stationsleitung and in salary/contract talks."
+    },
+    {
+      "id": "sp-d35",
+      "category": "Feedback & Conflict",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Mir ist aufgefallen, dass … Können wir kurz darüber sprechen?",
+      "en": "I've noticed that … Can we talk about it briefly?",
+      "my": "… ဆိုတာ သတိထားမိပါတယ်။ ခဏလောက် ပြောလို့ရမလား",
+      "example_de": "Mir ist aufgefallen, dass die Übergaben bei uns oft länger dauern. Können wir kurz darüber sprechen?",
+      "example_en": "I've noticed that our handovers often take longer. Can we talk about it briefly?",
+      "note": "Observation first, no blame (Ich-Botschaft)."
+    },
+    {
+      "id": "sp-d36",
+      "category": "Feedback & Conflict",
+      "cefr": "C1",
+      "register": "neutral",
+      "de": "Ich fühle mich übergangen, wenn …",
+      "en": "I feel passed over when …",
+      "my": "… တဲ့အခါ ကျွန်မကို လျစ်လျူရှုခံရသလို ခံစားရပါတယ်",
+      "example_de": "Ich fühle mich übergangen, wenn Entscheidungen zum Dienstplan ohne Rücksprache getroffen werden.",
+      "example_en": "I feel passed over when roster decisions are made without consultation.",
+      "note": "Ich-Botschaft for conflicts: describes your feeling, not the other person's character."
+    },
+    {
+      "id": "sp-d37",
+      "category": "Small talk at C1",
+      "cefr": "C1",
+      "register": "informal",
+      "de": "Das kann ich gut nachvollziehen.",
+      "en": "I can really understand that.",
+      "my": "အဲဒါကို ကျွန်မ ကောင်းကောင်းနားလည်ပါတယ်",
+      "example_de": "Das kann ich gut nachvollziehen, nach so einem Dienst bin ich auch völlig platt.",
+      "example_en": "I can really understand that; after a shift like that I am completely worn out too.",
+      "note": "Empathic reply; more natural than \"Ich verstehe\"."
+    },
+    {
+      "id": "sp-d38",
+      "category": "Small talk at C1",
+      "cefr": "C1",
+      "register": "informal",
+      "de": "Ehrlich gesagt hätte ich nicht damit gerechnet, dass …",
+      "en": "To be honest, I wouldn't have expected that …",
+      "my": "တကယ်ပြောရရင် … လို့ ကျွန်မ မမျှော်လင့်ခဲ့ဘူး",
+      "example_de": "Ehrlich gesagt hätte ich nicht damit gerechnet, dass Wetzlar so eine schöne Altstadt hat.",
+      "example_en": "To be honest, I wouldn't have expected Wetzlar to have such a nice old town.",
+      "note": "Konjunktiv II past; shows grammatical range in casual talk."
+    },
+    {
+      "id": "sp-d39",
+      "category": "Reporting (SBAR)",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Ich rufe an wegen …, Situation: …",
+      "en": "I'm calling about …, situation: …",
+      "my": "… အကြောင်းနဲ့ ဖုန်းဆက်တာပါ၊ အခြေအနေကတော့ …",
+      "example_de": "Ich rufe an wegen Herrn K., Zimmer 4. Situation: Er ist seit einer Stunde zunehmend kaltschweißig und tachykard.",
+      "example_en": "I'm calling about Mr K., room 4. Situation: for an hour he has been increasingly clammy and tachycardic.",
+      "note": "S of SBAR: who you are, which patient, what is happening now."
+    },
+    {
+      "id": "sp-d40",
+      "category": "Reporting (SBAR)",
+      "cefr": "C1",
+      "register": "formal",
+      "de": "Meine Einschätzung ist, dass …; ich bitte Sie, …",
+      "en": "My assessment is that …; I am asking you to …",
+      "my": "ကျွန်မရဲ့ သုံးသပ်ချက်ကတော့ …၊ … လုပ်ပေးဖို့ မေတ္တာရပ်ခံပါတယ်",
+      "example_de": "Meine Einschätzung ist, dass er nachblutet; ich bitte Sie, sich den Patienten in den nächsten zehn Minuten anzusehen.",
+      "example_en": "My assessment is that he is bleeding again; I am asking you to see the patient within the next ten minutes.",
+      "note": "A and R of SBAR: say your assessment and a concrete request with a time."
     }
   ],
   "repair": [
@@ -187,6 +571,96 @@
           "en": "What is particularly important to me here is: …"
         }
       ]
+    },
+    {
+      "id": "sp-r7",
+      "strategy": "Did not understand (fast speech)",
+      "strategy_my": "စကားမြန်လို့ နားမလည်သည့်အခါ",
+      "chunks": [
+        {
+          "de": "Entschuldigung, das ging mir gerade etwas zu schnell. Könnten Sie das wiederholen?",
+          "en": "Sorry, that was a bit too fast for me. Could you repeat it?"
+        },
+        {
+          "de": "Meinten Sie … oder …?",
+          "en": "Did you mean … or …?"
+        }
+      ]
+    },
+    {
+      "id": "sp-r8",
+      "strategy": "Dialect or abbreviation",
+      "strategy_my": "ဒေသိယစကား သို့မဟုတ် အတိုကောက်ကို နားမလည်သည့်အခါ",
+      "chunks": [
+        {
+          "de": "Was genau bedeutet die Abkürzung …?",
+          "en": "What exactly does the abbreviation … mean?"
+        },
+        {
+          "de": "Das Wort kenne ich aus dem Hessischen noch nicht – was heißt das?",
+          "en": "I don't know that word from the Hessian dialect yet – what does it mean?"
+        }
+      ]
+    },
+    {
+      "id": "sp-r9",
+      "strategy": "Lost the thread",
+      "strategy_my": "ပြောနေရင်း အကြောင်းအရာပျောက်သွားသည့်အခါ",
+      "chunks": [
+        {
+          "de": "Wo war ich stehen geblieben? Ach ja, …",
+          "en": "Where was I? Oh yes, …"
+        },
+        {
+          "de": "Lassen Sie mich das noch einmal anders formulieren.",
+          "en": "Let me put that differently."
+        }
+      ]
+    },
+    {
+      "id": "sp-r10",
+      "strategy": "Buying time",
+      "strategy_my": "စဉ်းစားချိန်ယူချင်သည့်အခါ",
+      "chunks": [
+        {
+          "de": "Das ist eine gute Frage, da muss ich kurz überlegen.",
+          "en": "That is a good question, I need to think for a moment."
+        },
+        {
+          "de": "Wie soll ich sagen …",
+          "en": "How shall I put it …"
+        }
+      ]
+    },
+    {
+      "id": "sp-r11",
+      "strategy": "Correcting yourself",
+      "strategy_my": "မိမိကိုယ်ကို ပြင်ဆိုသည့်အခါ",
+      "chunks": [
+        {
+          "de": "Moment, ich korrigiere mich: …",
+          "en": "Wait, let me correct myself: …"
+        },
+        {
+          "de": "Ich meinte natürlich nicht …, sondern …",
+          "en": "I didn't mean …, of course, but …"
+        }
+      ]
+    },
+    {
+      "id": "sp-r12",
+      "strategy": "Checking you were understood",
+      "strategy_my": "နားလည်မလည်စစ်သည့်အခါ",
+      "chunks": [
+        {
+          "de": "Habe ich mich verständlich ausgedrückt?",
+          "en": "Did I make myself clear?"
+        },
+        {
+          "de": "Können Sie mir kurz in eigenen Worten sagen, was Sie jetzt machen?",
+          "en": "Can you briefly tell me in your own words what you will do now? (teach-back with patients)"
+        }
+      ]
     }
   ],
   "prompts": [
@@ -202,7 +676,8 @@
         "Vitalzeichen stabil",
         "reizlos",
         "Für den Spätdienst steht noch … an"
-      ]
+      ],
+      "model_answer": "Ich übergebe Herrn M., erster postoperativer Tag nach Knie-TEP rechts. Die Vitalzeichen sind stabil, er ist orientiert. Bei Bewegung hat er mäßige Schmerzen, in Ruhe ist er schmerzfrei. Der Verband ist trocken, die Redon-Drainage liegt noch und hat wenig gefördert. Für den Spätdienst steht noch die Mobilisation mit der Physiotherapie an; bitte danach die Schmerzen neu einschätzen."
     },
     {
       "id": "sp-p2",
@@ -245,6 +720,186 @@
         "Facharzttermin",
         "Rückmeldung"
       ]
+    },
+    {
+      "id": "sp-p5",
+      "domain": "medical",
+      "cefr": "C1",
+      "seconds": 90,
+      "title": "Team-Time-out: speak up about a missing item",
+      "instruction": "Before the incision you notice that the site marking cannot be seen under the drape. Stop the team politely but clearly, say what is missing and what you suggest.",
+      "target_chunks": [
+        "Ich muss hier Stopp sagen",
+        "Die Seitenmarkierung ist nicht sichtbar",
+        "Ich schlage vor, dass …",
+        "Erst wenn … geklärt ist"
+      ],
+      "model_answer": "Entschuldigung, ich muss hier Stopp sagen, bevor wir schneiden. Die Seitenmarkierung ist unter dem Abdecktuch nicht sichtbar. Ich schlage vor, dass wir das Tuch kurz anheben und die Seite gemeinsam mit dem Aufklärungsbogen abgleichen. Erst wenn das geklärt ist, sollten wir beginnen. Danke, dann dokumentiere ich das Time-out als vollständig."
+    },
+    {
+      "id": "sp-p6",
+      "domain": "medical",
+      "cefr": "C1",
+      "seconds": 90,
+      "title": "Count discrepancy before wound closure",
+      "instruction": "The final count shows one abdominal swab (Bauchtuch) missing. Inform the surgeon, request a search and possibly an X-ray, and document.",
+      "target_chunks": [
+        "Ich habe ein Sicherheitsbedenken",
+        "Die Zählkontrolle ist nicht vollständig",
+        "ein Bauchtuch fehlt",
+        "Röntgenkontrolle"
+      ],
+      "model_answer": "Ich habe ein Sicherheitsbedenken: Die Zählkontrolle ist nicht vollständig, es fehlt ein Bauchtuch. Wir haben zwölf ausgegeben und zählen elf. Die Springerin hat Abwurf und Boden bereits kontrolliert. Ich bitte Sie, den Situs noch einmal systematisch abzusuchen, bevor wir verschließen. Falls wir es nicht finden, sollten wir laut Standard eine Röntgenkontrolle machen. Ich dokumentiere die Differenz im Zählprotokoll."
+    },
+    {
+      "id": "sp-p7",
+      "domain": "medical",
+      "cefr": "C1",
+      "seconds": 60,
+      "title": "Handover to the recovery room (Aufwachraum)",
+      "instruction": "Hand over a fictional patient after laparoscopic cholecystectomy: procedure, positioning, drains, special events, what to watch.",
+      "target_chunks": [
+        "Der Patient kommt nach …",
+        "intraoperativ unauffällig",
+        "Drainage",
+        "Bitte achten Sie auf …"
+      ],
+      "model_answer": "Ich übergebe Ihnen Frau S., 47 Jahre, nach laparoskopischer Cholezystektomie. Intraoperativ gab es keine Besonderheiten. Sie lag in Rückenlage, die Haut ist ohne Druckstellen. Es liegt eine Easy-Flow-Drainage rechts, bisher kaum gefördert; die Wunden sind trocken mit Pflaster versorgt. Die Medikation übergibt Ihnen die Anästhesie. Bitte achten Sie auf Übelkeit, sie hatte früher starkes postoperatives Erbrechen."
+    },
+    {
+      "id": "sp-p8",
+      "domain": "medical",
+      "cefr": "C1",
+      "seconds": 90,
+      "title": "SBAR call to the on-call doctor at night",
+      "instruction": "A post-op patient is newly hypotensive and tachycardic. Call the on-call doctor using SBAR and ask for a concrete action within a time frame.",
+      "target_chunks": [
+        "Ich rufe an wegen",
+        "Situation",
+        "Meine Einschätzung ist",
+        "Ich bitte Sie"
+      ],
+      "model_answer": "Guten Abend, hier ist Pflegekraft N. von der chirurgischen Station, ich rufe an wegen Herrn K., Zimmer 4. Situation: Er ist seit einer Stunde hypoton und tachykard und wirkt kaltschweißig. Hintergrund: Er ist am ersten Tag nach einer Darmresektion. Einschätzung: Ich mache mir Sorgen, dass er nachblutet; die Drainage hat in der letzten Stunde deutlich mehr gefördert. Ich bitte Sie, sich den Patienten in den nächsten zehn Minuten anzusehen. Soll ich bis dahin schon Blut für ein kleines Blutbild abnehmen?"
+    },
+    {
+      "id": "sp-p9",
+      "domain": "work",
+      "cefr": "C1",
+      "seconds": 120,
+      "title": "Team meeting: argue for a change",
+      "instruction": "Propose introducing a short bedside handover in your team. Give two arguments for it, name one counter-argument and answer it.",
+      "target_chunks": [
+        "Ich vertrete die Auffassung",
+        "Dafür spricht vor allem",
+        "Dagegen spricht allerdings",
+        "Abschließend"
+      ],
+      "model_answer": "Ich möchte vorschlagen, dass wir die Übergabe künftig kurz am Bett machen. Ich vertrete die Auffassung, dass dadurch weniger Informationen verloren gehen. Dafür spricht vor allem, dass wir den Patienten direkt sehen und ihn einbeziehen können. Dagegen spricht allerdings, dass die Schweigepflicht in Mehrbettzimmern schwierig ist. Das ließe sich lösen, indem wir sensible Punkte weiterhin im Stationszimmer besprechen. Abschließend schlage ich vor, es vier Wochen lang zu testen und dann gemeinsam auszuwerten."
+    },
+    {
+      "id": "sp-p10",
+      "domain": "work",
+      "cefr": "C1",
+      "seconds": 90,
+      "title": "Feedback to a colleague (conflict)",
+      "instruction": "A colleague regularly leaves tasks for your shift. Address it calmly with an Ich-Botschaft and agree on a solution.",
+      "target_chunks": [
+        "Mir ist aufgefallen, dass",
+        "Ich fühle mich",
+        "Wie wäre es, wenn",
+        "Können wir vereinbaren"
+      ],
+      "model_answer": "Hast du kurz Zeit? Mir ist aufgefallen, dass in den letzten Wochen öfter Aufgaben aus dem Frühdienst bei mir im Spätdienst gelandet sind, zum Beispiel die Aufnahmen. Ich fühle mich dann ziemlich unter Druck, weil ich selbst schon voll ausgelastet bin. Mir ist klar, dass der Frühdienst oft sehr hektisch ist. Wie wäre es, wenn wir bei der Übergabe offen sagen, was liegen geblieben ist, und es gemeinsam verteilen? Können wir das so vereinbaren?"
+    },
+    {
+      "id": "sp-p11",
+      "domain": "work",
+      "cefr": "C1",
+      "seconds": 120,
+      "title": "Onboarding a new colleague",
+      "instruction": "Explain to a new colleague from abroad how the OR day is organised (Saalplanung, Springer, Instrumentieren, Dokumentation).",
+      "target_chunks": [
+        "Zunächst",
+        "anschließend",
+        "Wichtig ist vor allem",
+        "Falls du Fragen hast"
+      ],
+      "model_answer": "Ich erkläre dir kurz, wie unser OP-Tag läuft. Zunächst schauen wir morgens auf den OP-Plan, da steht, welcher Saal welche Eingriffe hat. Pro Saal gibt es eine instrumentierende Pflegekraft und einen Springer, der die unsterilen Aufgaben übernimmt. Wichtig ist vor allem das Team-Time-out vor dem Schnitt und die Zählkontrolle vor dem Verschluss. Anschließend wird alles in der OP-Dokumentation eingetragen. Falls du Fragen hast, sprich mich jederzeit an."
+    },
+    {
+      "id": "sp-p12",
+      "domain": "everyday",
+      "cefr": "C1",
+      "seconds": 120,
+      "title": "Discussion: work–life balance in shift work",
+      "instruction": "Give your opinion on whether shift work can be reconciled with family life. Use an example and weigh both sides.",
+      "target_chunks": [
+        "in Einklang bringen",
+        "Meines Erachtens",
+        "zwar … aber",
+        "Ein weiterer Aspekt"
+      ],
+      "model_answer": "Meines Erachtens lässt sich Schichtarbeit nur schwer mit dem Familienleben in Einklang bringen. Zwar hat man unter der Woche manchmal frei, wenn andere arbeiten, aber an Wochenenden und Feiertagen fehlt man oft. Ein weiterer Aspekt, der nicht zu unterschätzen ist, ist der Schlaf nach Nachtdiensten. Bei uns hilft ein Dienstplan, der Wünsche früh berücksichtigt. Abschließend würde ich sagen: Es geht, aber nur mit einem fairen Team und einer guten Planung."
+    },
+    {
+      "id": "sp-p13",
+      "domain": "everyday",
+      "cefr": "C1",
+      "seconds": 120,
+      "title": "Discussion: skilled-worker immigration",
+      "instruction": "Talk about the opportunities and problems of recruiting nurses from abroad for German hospitals, from your own experience.",
+      "target_chunks": [
+        "Ich bin der festen Überzeugung",
+        "Meiner Erfahrung nach",
+        "Dagegen spricht",
+        "zur Folge haben"
+      ],
+      "model_answer": "Ich bin der festen Überzeugung, dass deutsche Krankenhäuser ohne Pflegekräfte aus dem Ausland nicht mehr auskommen. Meiner Erfahrung nach ist die fachliche Qualifikation meistens nicht das Problem. Dagegen spricht allerdings oft die lange Anerkennung, die viel Zeit und Geld kostet. Außerdem hat fehlende Einarbeitung zur Folge, dass viele sich alleingelassen fühlen. Ich würde mir wünschen, dass Sprachkurse und Mentoren fester Bestandteil der Einstellung werden."
+    },
+    {
+      "id": "sp-p14",
+      "domain": "everyday",
+      "cefr": "C1",
+      "seconds": 90,
+      "title": "Complaint call (landlord / Hausverwaltung)",
+      "instruction": "The heating has failed for the third time this winter. Call the Hausverwaltung, describe the problem, set a deadline and mention a rent reduction (Mietminderung) politely.",
+      "target_chunks": [
+        "Ich rufe an wegen",
+        "bereits zum dritten Mal",
+        "Ich bitte Sie, bis … ",
+        "Mietminderung"
+      ],
+      "model_answer": "Guten Tag, mein Name ist M., ich wohne in der Bahnhofstraße 12, zweiter Stock. Ich rufe an wegen der Heizung: Sie ist jetzt bereits zum dritten Mal in diesem Winter ausgefallen, seit gestern Abend ist die Wohnung kalt. Ich bitte Sie, bis spätestens Freitag einen Handwerker zu schicken. Ich möchte Sie außerdem darauf hinweisen, dass ich mir eine Mietminderung vorbehalte, falls der Mangel länger besteht. Können Sie mir den Termin bitte schriftlich bestätigen?"
+    },
+    {
+      "id": "sp-p15",
+      "domain": "everyday",
+      "cefr": "C1",
+      "seconds": 60,
+      "title": "Summarise a news item",
+      "instruction": "Summarise a short news item you read today (any topic) in your own words and give your opinion in two sentences.",
+      "target_chunks": [
+        "Es geht um",
+        "Laut dem Artikel",
+        "Ich halte das für",
+        "Abschließend"
+      ],
+      "model_answer": "In dem Artikel geht es um den Personalmangel in hessischen Kliniken. Laut dem Artikel fehlen vor allem Pflegekräfte im OP und auf Intensivstationen. Die Landesregierung will deshalb die Anerkennung ausländischer Abschlüsse beschleunigen. Ich halte das für einen richtigen Schritt, allerdings reicht schnellere Anerkennung allein nicht aus. Abschließend finde ich, dass auch die Arbeitsbedingungen besser werden müssen."
+    },
+    {
+      "id": "sp-p16",
+      "domain": "work",
+      "cefr": "C1",
+      "seconds": 120,
+      "title": "Appraisal interview (Mitarbeitergespräch)",
+      "instruction": "Talk with your manager about your development: what went well, what you want to learn (e.g. Fachweiterbildung OP), what support you need.",
+      "target_chunks": [
+        "Ich würde mich gern weiterentwickeln",
+        "Fachweiterbildung",
+        "Ich wäre bereit, … unter der Bedingung",
+        "Unterstützung"
+      ],
+      "model_answer": "Ich bin mit meinem ersten Jahr im OP insgesamt sehr zufrieden, vor allem die Einarbeitung in der Allgemeinchirurgie hat gut funktioniert. Ich würde mich gern weiterentwickeln und mittelfristig die Fachweiterbildung für den Operationsdienst machen. Dafür bräuchte ich Unterstützung bei der Freistellung für die Theorieblöcke. Ich wäre bereit, in dieser Zeit flexibler bei den Diensten zu sein, unter der Bedingung, dass die Planung früh feststeht. Was halten Sie davon?"
     }
   ]
 }

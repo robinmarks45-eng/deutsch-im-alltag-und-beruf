@@ -141,8 +141,12 @@ const isForm = (s) => s && !/^[—–-]/.test(String(s).trim());
  */
 export function essentialForms(item) {
   if (item.type === 'noun') {
+    if (item.plural_note === 'plural only') {
+      const out = [{ label: 'Pl.', text: 'plural only', speak: false }];
+      if (item.singular) out.push({ label: 'Sg.', text: item.singular, speak: true });
+      return out;
+    }
     if (!item.plural || item.plural === '–' || item.plural === '-') return [{ label: 'Pl.', text: 'no plural', speak: false }];
-    if (item.plural_note === 'plural only') return [{ label: 'Pl.', text: 'plural only', speak: false }];
     // "die" only before a bare noun: "allergische Schocks" is stored without article, and "die allergische Schocks" would be wrong.
     const pl = /^[A-ZÄÖÜ]/.test(item.plural) ? `die ${item.plural}` : item.plural;
     return [{ label: 'Pl.', text: pl, speak: true }];

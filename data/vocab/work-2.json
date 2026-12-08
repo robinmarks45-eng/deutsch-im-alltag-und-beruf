@@ -41,9 +41,10 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 3740,
+    "study_order": 2387,
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.78
   },
   {
     "id": "wk-022",
@@ -88,9 +89,10 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
     "freq_rank": 1381,
-    "study_order": 942,
+    "study_order": 89,
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 5.05
   },
   {
     "id": "wk-023",
@@ -135,10 +137,11 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
     "freq_rank": 3714,
-    "study_order": 5,
+    "study_order": 1296,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.24
   },
   {
     "id": "wk-024",
@@ -179,10 +182,12 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
     "freq_rank": 7538,
-    "study_order": 1392,
+    "study_order": 2698,
     "plural_note": "plural only",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "singular": "die Überstunde",
+    "zipf": 3.68
   },
   {
     "id": "wk-025",
@@ -222,10 +227,11 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
-    "study_order": 513,
+    "study_order": 7681,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.0
   },
   {
     "id": "wk-026",
@@ -265,10 +271,11 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 1732,
+    "study_order": 8122,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.87
   },
   {
     "id": "wk-027",
@@ -313,9 +320,10 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
     "freq_rank": 13035,
-    "study_order": 2854,
+    "study_order": 1490,
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.17
   },
   {
     "id": "wk-028",
@@ -368,10 +376,11 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 2910,
+    "study_order": 126,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.94
   },
   {
     "id": "wk-029",
@@ -424,10 +433,11 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 2914,
+    "study_order": 218,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "id": "wk-030",
@@ -479,10 +489,11 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 1410,
+    "study_order": 47,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.17
   },
   {
     "id": "wk-031",
@@ -534,10 +545,11 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 5429,
+    "study_order": 1313,
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.08
   },
   {
     "id": "wk-032",
@@ -578,10 +590,11 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
     "freq_rank": 4127,
-    "study_order": 963,
+    "study_order": 1975,
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.93
   },
   {
     "id": "wk-033",
@@ -617,9 +630,10 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "common",
-    "study_order": 3876,
+    "study_order": 7910,
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.92
   },
   {
     "id": "wk-034",
@@ -660,8 +674,9 @@
     "source_note": "AI-drafted by Claude (earlier draft). Not yet checked against a dictionary or by a native speaker.",
     "tier": "core",
     "freq_rank": 4546,
-    "study_order": 967,
+    "study_order": 262,
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.8
   }
 ]

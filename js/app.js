@@ -3,6 +3,7 @@ import { renderDashboard } from './ui-dashboard.js';
 import { renderVocab, buildVocabDetailModal, buildAddCustomModal } from './ui-vocab.js';
 import { renderTrain, setTrainParams, leaveTrain, enterTrain } from './ui-train.js';
 import { renderDaily, cleanupDaily } from './ui-daily.js';
+import { needsDailyMigration, legacyLayoutsNeeded, migrateDaily } from './daily.js';
 import { renderPractice, cleanupPractice, PRACTICE_TABS } from './ui-practice.js';
 import { renderSettings } from './ui-settings.js';
 
@@ -168,8 +169,31 @@ function route() {
   if (main) main.focus({ preventScroll: true });
 }
 
+// The Daily batches were re-ordered (new `layout` in data/daily.json), or an older backup was merged in:
+// turn the batches handed out under the old order into "Batch N (old order)" sets before showing anything.
+let migrating = false;
+let migrateFailed = false;
+function maybeMigrateDaily() {
+  if (migrating || migrateFailed || !needsDailyMigration(state.progress, state.daily)) return false;
+  migrating = true;
+  const layouts = legacyLayoutsNeeded(state.progress, state.daily);
+  Promise.all(layouts.map((l) => fetchJSON(`./data/daily-legacy-${l}.json`).then((d) => [l, d]).catch(() => [l, null])))
+    .then((pairs) => {
+      const moved = migrateDaily(state.progress, state.daily, Object.fromEntries(pairs));
+      saveProgress(state.progress);
+      if (moved) toast(`Daily list re-ordered by frequency. Your ${moved} earlier batch${moved === 1 ? '' : 'es'} are kept under Previous days.`);
+    })
+    .catch((e) => { migrateFailed = true; console.warn('Daily migration failed:', e); })
+    .finally(() => { migrating = false; renderCurrentView(); });
+  return true;
+}
+
 function renderCurrentView() {
   const main = document.getElementById('main-content');
+  if (state.ready && maybeMigrateDaily()) {
+    main.innerHTML = '<div class="card"><p class="muted" style="margin:0;">Updating your Daily list …</p></div>';
+    return;
+  }
   const ctx = makeCtx();
   const v = state.view;
   if (v === 'dashboard') renderDashboard(main, ctx);

@@ -1,6 +1,6 @@
 // Persistence: one JSON blob in localStorage, plus export / import. The API key is never exported.
 import { esc } from './text.js';
-import { mergeDays, mergeSets } from './daily.js';
+import { mergeDays, mergeSets, mergeGot } from './daily.js';
 import { mergeGenus } from './genus.js';
 import { mergeReports } from './reports.js';
 export { esc };
@@ -35,7 +35,7 @@ export function defaultProgress() {
     reviewedLocal: {},        // id -> true : marked as checked by the learner herself
     customVocab: [],
     dailyLog: {},             // yyyy-mm-dd -> {reviews, newSeen, routine:{}}
-    daily: { days: {}, sets: [] }, // Daily 30 page: days: yyyy-mm-dd -> batch index (or list of indexes); sets: extra sets picked by level
+    daily: { days: {}, sets: [], got: {}, pending: [] }, // Daily 30 page (layout: which data/daily.json layout the batch numbers refer to; got: words of each handed-out batch): days: yyyy-mm-dd -> batch index (or list of indexes); sets: extra sets picked by level
     dialogues: {},            // id -> {count, last}
     roleplay: {},             // id -> {count, last, best}
     genus: {},                // Der·Die·Das drill: id -> {a:[right,wrong], p:[right,wrong], t}
@@ -64,7 +64,10 @@ function mergeWithDefaults(parsed) {
     dailyLog: p.dailyLog && typeof p.dailyLog === 'object' ? p.dailyLog : {},
     daily: {
       days: p.daily && p.daily.days && typeof p.daily.days === 'object' ? p.daily.days : {},
-      sets: p.daily && Array.isArray(p.daily.sets) ? p.daily.sets.filter((x) => x && x.id && Array.isArray(x.ids)) : []
+      sets: p.daily && Array.isArray(p.daily.sets) ? p.daily.sets.filter((x) => x && x.id && Array.isArray(x.ids)) : [],
+      got: p.daily && p.daily.got && typeof p.daily.got === 'object' && !Array.isArray(p.daily.got) ? p.daily.got : {},
+      pending: p.daily && Array.isArray(p.daily.pending) ? p.daily.pending : [],
+      ...(p.daily && Number.isInteger(p.daily.layout) ? { layout: p.daily.layout } : {})
     },
     dialogues: p.dialogues && typeof p.dialogues === 'object' ? p.dialogues : {},
     roleplay: p.roleplay && typeof p.roleplay === 'object' ? p.roleplay : {},
@@ -181,7 +184,16 @@ export function validateAndImportProgress(rawText, currentProg, mode = 'merge') 
     const cur = out.dailyLog[k];
     if (!cur || (l.reviews || 0) > (cur.reviews || 0)) out.dailyLog[k] = l;
   }
-  out.daily.days = mergeDays(out.daily.days, incoming.daily.days);
+  // Batch numbers only mean something within one layout of data/daily.json; an older backup waits in
+  // daily.pending and is turned into "Batch N (old order)" sets by migrateDaily.
+  const layoutOf = (d) => (Number.isInteger(d.layout) ? d.layout : 1);
+  if (layoutOf(out.daily) === layoutOf(incoming.daily)) {
+    out.daily.days = mergeDays(out.daily.days, incoming.daily.days);
+    out.daily.got = mergeGot(out.daily.got, incoming.daily.got);
+  } else if (Object.keys(incoming.daily.days).length) {
+    out.daily.pending = [...(out.daily.pending || []), { layout: layoutOf(incoming.daily), days: incoming.daily.days, got: incoming.daily.got }];
+  }
+  (incoming.daily.pending || []).forEach((p) => out.daily.pending.push(p));
   out.daily.sets = mergeSets(out.daily.sets, incoming.daily.sets);
   out.genus = mergeGenus(out.genus, incoming.genus);
   out.reports = mergeReports(out.reports, incoming.reports);

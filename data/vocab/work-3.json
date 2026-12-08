@@ -42,13 +42,14 @@
     "reflexive": false,
     "valency": "jemanden/etwas (Akk) bei etwas (Dat)",
     "freq_rank": 2658,
-    "study_order": 953,
+    "study_order": 42,
     "id": "wk-035",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.13
   },
   {
     "type": "verb",
@@ -93,13 +94,14 @@
     "reflexive": false,
     "valency": "jemandem (Dat) über/von etwas (Akk/Dat)",
     "freq_rank": 3022,
-    "study_order": 956,
+    "study_order": 79,
     "id": "wk-036",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.06
   },
   {
     "type": "verb",
@@ -144,13 +146,14 @@
     "reflexive": true,
     "valency": "sich mit etwas (Dat)",
     "freq_rank": 1230,
-    "study_order": 939,
+    "study_order": 97,
     "id": "wk-037",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.01
   },
   {
     "type": "adj",
@@ -192,13 +195,14 @@
     "superlative": "am verantwortlichsten",
     "opposite": "unverantwortlich",
     "freq_rank": 1391,
-    "study_order": 946,
+    "study_order": 124,
     "id": "wk-038",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.95
   },
   {
     "type": "noun",
@@ -239,12 +243,13 @@
     "common_mistake": "",
     "tier": "core",
     "freq_rank": 1663,
-    "study_order": 1354,
+    "study_order": 243,
     "id": "wk-039",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.81
   },
   {
     "type": "verb",
@@ -289,13 +294,14 @@
     "reflexive": false,
     "valency": "über etwas (Akk) mit jemandem (Dat)",
     "freq_rank": 3511,
-    "study_order": 960,
+    "study_order": 1260,
     "id": "wk-040",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.26
   },
   {
     "type": "verb",
@@ -340,13 +346,14 @@
     "reflexive": false,
     "valency": "(jemandem) etwas (Akk) / bei jemandem",
     "freq_rank": 6143,
-    "study_order": 2781,
+    "study_order": 857,
     "id": "wk-041",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "verb",
@@ -391,12 +398,13 @@
     "reflexive": false,
     "valency": "jemanden/etwas (Akk) (auf etwas (Akk))",
     "freq_rank": 3718,
-    "study_order": 1356,
+    "study_order": 269,
     "id": "wk-042",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "noun",
@@ -437,14 +445,15 @@
     "common_mistake": "Confusing Feierabend with Feiertag (public holiday).",
     "tier": "common",
     "freq_rank": 5862,
-    "study_order": 1385,
+    "study_order": 2030,
     "id": "wk-043",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.91
   },
   {
     "type": "noun",
@@ -485,12 +494,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 5259,
-    "study_order": 2774,
+    "study_order": 1204,
     "id": "wk-044",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "noun",
@@ -531,13 +541,14 @@
     "common_mistake": "Forgetting the umlaut in the plural: Gehälter.",
     "tier": "core",
     "freq_rank": 4997,
-    "study_order": 9,
+    "study_order": 783,
     "id": "wk-045",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "noun",
@@ -578,12 +589,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 5820,
-    "study_order": 2777,
+    "study_order": 2102,
     "id": "wk-046",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "verb",
@@ -628,12 +640,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) einhalten",
     "freq_rank": 9987,
-    "study_order": 2826,
+    "study_order": 1480,
     "id": "wk-047",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 4.17
   },
   {
     "type": "verb",
@@ -678,12 +691,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) bearbeiten",
     "freq_rank": 8921,
-    "study_order": 2812,
+    "study_order": 847,
     "id": "wk-048",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.44
   },
   {
     "type": "verb",
@@ -728,13 +742,14 @@
     "reflexive": false,
     "valency": "jemanden (Akk) auf etwas (Akk) hinweisen",
     "freq_rank": 7950,
-    "study_order": 2795,
+    "study_order": 793,
     "id": "wk-049",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "verb",
@@ -779,12 +794,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) durchführen",
     "freq_rank": 10357,
-    "study_order": 2837,
+    "study_order": 307,
     "id": "wk-050",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.76
   },
   {
     "type": "verb",
@@ -829,13 +845,14 @@
     "reflexive": false,
     "valency": "einer Sache (Dat) nachkommen",
     "freq_rank": 8018,
-    "study_order": 5355,
+    "study_order": 1654,
     "id": "wk-051",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.1
   },
   {
     "type": "noun",
@@ -876,12 +893,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 8503,
-    "study_order": 1396,
+    "study_order": 1764,
     "id": "wk-052",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.04
   },
   {
     "type": "noun",
@@ -922,11 +940,12 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 10079,
-    "study_order": 2830,
+    "study_order": 2945,
     "id": "wk-053",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
-    "tier_basis": "frequency"
+    "tier_basis": "frequency",
+    "zipf": 3.58
   },
   {
     "type": "noun",
@@ -967,13 +986,14 @@
     "common_mistake": "Mixing up Arbeitgeber (employer) and Arbeitnehmer (employee) because of the verbs geben/nehmen.",
     "tier": "common",
     "freq_rank": 8701,
-    "study_order": 2805,
+    "study_order": 692,
     "id": "wk-054",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.49
   },
   {
     "type": "noun",
@@ -1014,12 +1034,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 9608,
-    "study_order": 2819,
+    "study_order": 1535,
     "id": "wk-055",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "noun",
@@ -1060,12 +1081,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 10483,
-    "study_order": 2840,
+    "study_order": 1617,
     "id": "wk-056",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.11
   },
   {
     "type": "noun",
@@ -1106,11 +1128,12 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 6986,
-    "study_order": 2788,
+    "study_order": 2479,
     "id": "wk-057",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
-    "tier_basis": "frequency"
+    "tier_basis": "frequency",
+    "zipf": 3.76
   },
   {
     "type": "noun",
@@ -1151,11 +1174,12 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 9087,
-    "study_order": 2816,
+    "study_order": 931,
     "id": "wk-058",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
-    "tier_basis": "frequency"
+    "tier_basis": "frequency",
+    "zipf": 4.41
   },
   {
     "type": "adj",
@@ -1195,12 +1219,13 @@
     "tier": "common",
     "opposite": "öffentlich",
     "freq_rank": 6502,
-    "study_order": 2784,
+    "study_order": 2149,
     "id": "wk-059",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "adj",
@@ -1242,12 +1267,13 @@
     "superlative": "am sorgfältigsten",
     "opposite": "nachlässig",
     "freq_rank": 7334,
-    "study_order": 2791,
+    "study_order": 1416,
     "id": "wk-060",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.19
   },
   {
     "type": "adj",
@@ -1287,12 +1313,13 @@
     "tier": "common",
     "opposite": "langfristig",
     "freq_rank": 8708,
-    "study_order": 2809,
+    "study_order": 995,
     "id": "wk-061",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.37
   },
   {
     "type": "adj",
@@ -1332,12 +1359,13 @@
     "tier": "common",
     "opposite": "unerreichbar",
     "freq_rank": 9653,
-    "study_order": 2823,
+    "study_order": 1305,
     "id": "wk-062",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.24
   },
   {
     "type": "adj",
@@ -1376,12 +1404,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 7267,
-    "study_order": 5348,
+    "study_order": 1708,
     "id": "wk-063",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.06
   },
   {
     "type": "phrase",
@@ -1420,12 +1449,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 7626,
-    "study_order": 5352,
+    "study_order": 1604,
     "id": "wk-064",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.96
   },
   {
     "type": "phrase",
@@ -1464,12 +1494,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 8401,
-    "study_order": 5359,
+    "study_order": 2264,
     "id": "wk-065",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.75
   },
   {
     "type": "phrase",
@@ -1508,12 +1539,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 9377,
-    "study_order": 5362,
+    "study_order": 1735,
     "id": "wk-066",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.93
   },
   {
     "type": "phrase",
@@ -1552,12 +1584,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 10252,
-    "study_order": 2833,
+    "study_order": 509,
     "id": "wk-067",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "verb",
@@ -1602,13 +1635,14 @@
     "reflexive": true,
     "valency": "sich mit etwas (Dat) befassen",
     "freq_rank": 10627,
-    "study_order": 5369,
+    "study_order": 1086,
     "id": "wk-068",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.34
   },
   {
     "type": "verb",
@@ -1653,12 +1687,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) veranlassen / jemanden (Akk) zu etwas (Dat) veranlassen",
     "freq_rank": 12774,
-    "study_order": 5397,
+    "study_order": 1463,
     "id": "wk-069",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.18
   },
   {
     "type": "verb",
@@ -1703,13 +1738,14 @@
     "reflexive": false,
     "valency": "über etwas (Akk) verfügen",
     "freq_rank": 10727,
-    "study_order": 5373,
+    "study_order": 426,
     "id": "wk-070",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.67
   },
   {
     "type": "verb",
@@ -1754,12 +1790,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) einberufen",
     "freq_rank": 10734,
-    "study_order": 5380,
+    "study_order": 3055,
     "id": "wk-071",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.55
   },
   {
     "type": "verb",
@@ -1804,13 +1841,14 @@
     "reflexive": true,
     "valency": "sich um etwas (Akk) bei jemandem (Dat) bewerben",
     "freq_rank": 12903,
-    "study_order": 1399,
+    "study_order": 1031,
     "id": "wk-072",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.35
   },
   {
     "type": "verb",
@@ -1855,12 +1893,13 @@
     "reflexive": true,
     "valency": "sich (bei/gegen jemanden) durchsetzen",
     "freq_rank": 14394,
-    "study_order": 5408,
+    "study_order": 820,
     "id": "wk-073",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.45
   },
   {
     "type": "verb",
@@ -1905,12 +1944,13 @@
     "reflexive": false,
     "valency": "etwas/jemanden (Akk) berücksichtigen",
     "freq_rank": 14126,
-    "study_order": 2861,
+    "study_order": 582,
     "id": "wk-074",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.56
   },
   {
     "type": "verb",
@@ -1955,12 +1995,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) erfordern",
     "freq_rank": 14434,
-    "study_order": 5411,
+    "study_order": 1022,
     "id": "wk-075",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "verb",
@@ -2005,12 +2046,13 @@
     "reflexive": false,
     "valency": "jemandem (Dat) zustehen",
     "freq_rank": 12254,
-    "study_order": 5390,
+    "study_order": 3065,
     "id": "wk-076",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.55
   },
   {
     "type": "verb",
@@ -2055,12 +2097,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) ausüben",
     "freq_rank": 12374,
-    "study_order": 5394,
+    "study_order": 1425,
     "id": "wk-077",
     "cloze": "übt",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
-    "tier_basis": "frequency"
+    "tier_basis": "frequency",
+    "zipf": 4.19
   },
   {
     "type": "adj",
@@ -2100,12 +2143,13 @@
     "tier": "common",
     "opposite": "vorübergehend",
     "freq_rank": 12302,
-    "study_order": 2844,
+    "study_order": 719,
     "id": "wk-078",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "phrase",
@@ -2144,13 +2188,14 @@
     "common_mistake": "Using Dativ or Akkusativ after it; it needs the Genitiv.",
     "tier": "common",
     "freq_rank": 13859,
-    "study_order": 5401,
+    "study_order": 1618,
     "id": "wk-079",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.96
   },
   {
     "type": "phrase",
@@ -2189,12 +2234,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 11334,
-    "study_order": 5387,
+    "study_order": 2871,
     "id": "wk-080",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.58
   },
   {
     "type": "phrase",
@@ -2233,12 +2279,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 10797,
-    "study_order": 5383,
+    "study_order": 2884,
     "id": "wk-081",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.58
   },
   {
     "type": "phrase",
@@ -2277,12 +2324,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 12709,
-    "study_order": 2847,
+    "study_order": 1670,
     "id": "wk-082",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.94
   },
   {
     "type": "noun",
@@ -2323,13 +2371,14 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 10728,
-    "study_order": 5376,
+    "study_order": 977,
     "id": "wk-083",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.38
   },
   {
     "type": "noun",
@@ -2370,12 +2419,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 13868,
-    "study_order": 5404,
+    "study_order": 1342,
     "id": "wk-084",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "noun",
@@ -2416,12 +2466,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 12832,
-    "study_order": 2851,
+    "study_order": 4008,
     "id": "wk-085",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.25
   },
   {
     "type": "noun",
@@ -2462,13 +2513,14 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 15545,
-    "study_order": 2868,
+    "study_order": 4247,
     "id": "wk-086",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.19
   },
   {
     "type": "noun",
@@ -2508,12 +2560,13 @@
     "notes": "Also called Gefährdungsanzeige or Entlastungsanzeige; the Betriebsrat can advise on it.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7587,
+    "study_order": 9422,
     "id": "wk-087",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.06
   },
   {
     "type": "noun",
@@ -2553,14 +2606,15 @@
     "notes": "Often written 'Wunschfrei' or 'WF' in the plan. Deadlines for requests are set by the ward.",
     "common_mistake": "Not countable: say 'ein Wunschfrei' only informally; normally 'ein Wunsch-Frei-Tag'.",
     "tier": "core",
-    "study_order": 516,
+    "study_order": 2552,
     "id": "wk-088",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "noun",
@@ -2600,12 +2654,13 @@
     "notes": "A person is 'Springer' or 'Springerin'. Ask what the notice period is for being moved between wards.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3880,
+    "study_order": 4311,
     "id": "wk-089",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.17
   },
   {
     "type": "noun",
@@ -2645,12 +2700,13 @@
     "notes": "Typical rotations: Früh-, Spät-, Nachtdienst; 'Wechselschicht' is the general word.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3883,
+    "study_order": 7426,
     "id": "wk-090",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.13
   },
   {
     "type": "noun",
@@ -2691,13 +2747,14 @@
     "common_mistake": "Not 'Nachtschicht' in the plan; both exist, but Dienst is more usual in hospitals.",
     "tier": "core",
     "freq_rank": 33749,
-    "study_order": 19,
+    "study_order": 5510,
     "id": "wk-091",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.85
   },
   {
     "type": "noun",
@@ -2737,12 +2794,13 @@
     "notes": "Bereitschaftsdienst = at the hospital; Rufbereitschaft = at home. Rules for pay differ.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7591,
+    "study_order": 5301,
     "id": "wk-092",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.9
   },
   {
     "type": "noun",
@@ -2782,13 +2840,14 @@
     "notes": "Regulated by the Arbeitszeitgesetz; do not confuse with Ruhepause (a break during a shift).",
     "common_mistake": "Not 'Pause': Pause is during work, Ruhezeit is between two shifts.",
     "tier": "specialist",
-    "study_order": 7594,
+    "study_order": 4558,
     "id": "wk-093",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.11
   },
   {
     "type": "noun",
@@ -2828,13 +2887,14 @@
     "notes": "Compare with Überstunden abbauen (already in the app); here the focus is on the compensation itself.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7598,
+    "study_order": 7801,
     "id": "wk-094",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.96
   },
   {
     "type": "verb",
@@ -2879,13 +2939,14 @@
     "reflexive": false,
     "valency": "etwas (Akk) an jemanden (Akk)",
     "freq_rank": 2644,
-    "study_order": 2,
+    "study_order": 747,
     "id": "wk-095",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "verb",
@@ -2930,13 +2991,14 @@
     "reflexive": false,
     "valency": "etwas (Akk) in etwas (Akk)",
     "freq_rank": 15557,
-    "study_order": 12,
+    "study_order": 1288,
     "id": "wk-096",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "verb",
@@ -2980,12 +3042,13 @@
     "separable": true,
     "reflexive": false,
     "valency": "etwas (Akk)",
-    "study_order": 3743,
+    "study_order": 5850,
     "id": "wk-097",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.78
   },
   {
     "type": "adj",
@@ -3024,12 +3087,13 @@
     "common_mistake": "",
     "tier": "common",
     "opposite": "lückenhaft",
-    "study_order": 4289,
+    "study_order": 3413,
     "id": "wk-098",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.44
   },
   {
     "type": "adj",
@@ -3071,12 +3135,13 @@
     "superlative": "am nachvollziehbarsten",
     "opposite": "unverständlich",
     "freq_rank": 33266,
-    "study_order": 977,
+    "study_order": 1700,
     "id": "wk-099",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.06
   },
   {
     "type": "verb",
@@ -3120,12 +3185,13 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich (Akk) an jemanden (Akk)",
-    "study_order": 1231,
+    "study_order": 1013,
     "id": "wk-100",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 4.36
   },
   {
     "type": "verb",
@@ -3170,12 +3236,13 @@
     "reflexive": false,
     "valency": "jemanden (Akk) (zu etwas)",
     "freq_rank": 26291,
-    "study_order": 5418,
+    "study_order": 4017,
     "id": "wk-101",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.25
   },
   {
     "type": "verb",
@@ -3220,12 +3287,13 @@
     "reflexive": false,
     "valency": "(intransitiv)",
     "freq_rank": 33594,
-    "study_order": 5422,
+    "study_order": 2068,
     "id": "wk-102",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.9
   },
   {
     "type": "phrase",
@@ -3263,13 +3331,14 @@
     "notes": "'Bescheid' is capitalised and never takes an article in this phrase.",
     "common_mistake": "Writing 'bescheid geben' in lower case.",
     "tier": "core",
-    "study_order": 26,
+    "study_order": 694,
     "id": "wk-103",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "phrase",
@@ -3307,13 +3376,14 @@
     "notes": "bitten um + Akk (not 'für'). Asking early is seen as professional, not weak.",
     "common_mistake": "Saying 'bitten für Hilfe'; correct is 'um Hilfe bitten'.",
     "tier": "core",
-    "study_order": 30,
+    "study_order": 627,
     "id": "wk-104",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "phrase",
@@ -3351,11 +3421,12 @@
     "notes": "Typical order: colleague, Stationsleitung, Pflegedienstleitung, then higher management.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5432,
+    "study_order": 6357,
     "id": "wk-105",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
-    "tier_basis": "ai_estimate"
+    "tier_basis": "ai_estimate",
+    "zipf": 2.52
   },
   {
     "type": "phrase",
@@ -3393,12 +3464,13 @@
     "notes": "Polite but firm. Soften with 'Leider' and add who is responsible.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5436,
+    "study_order": 4746,
     "id": "wk-106",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.09
   },
   {
     "type": "phrase",
@@ -3436,12 +3508,13 @@
     "notes": "Clear but friendly. Add an alternative: 'Vielleicht kann X das?' or 'Ab 14 Uhr hätte ich Zeit.'",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 981,
+    "study_order": 483,
     "id": "wk-107",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.55
   },
   {
     "type": "phrase",
@@ -3479,12 +3552,13 @@
     "notes": "Dative for the person: jemandem Grenzen setzen.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2917,
+    "study_order": 390,
     "id": "wk-108",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.66
   },
   {
     "type": "verb",
@@ -3528,12 +3602,13 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich (Akk) von jemandem/etwas (Dat)",
-    "study_order": 5582,
+    "study_order": 3220,
     "id": "wk-109",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "phrase",
@@ -3571,12 +3646,13 @@
     "notes": "Softer than 'Das stimmt nicht'. Start with 'Ich verstehe …' to keep the tone friendly.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1413,
+    "study_order": 258,
     "id": "wk-110",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.73
   },
   {
     "type": "phrase",
@@ -3614,12 +3690,13 @@
     "notes": "Use 'Sie'/'du' as appropriate; 'aber' signals your counter-argument, so give a reason next.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2921,
+    "study_order": 442,
     "id": "wk-111",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.62
   },
   {
     "type": "phrase",
@@ -3657,12 +3734,13 @@
     "notes": "'Feedback' is neuter (das Feedback), normally used without plural. Related to Rückmeldung.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2924,
+    "study_order": 1261,
     "id": "wk-112",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.09
   },
   {
     "type": "phrase",
@@ -3700,12 +3778,13 @@
     "notes": "'Kritik üben' is a close synonym; 'äußern' is the neutral choice at work.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5439,
+    "study_order": 983,
     "id": "wk-113",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "noun",
@@ -3746,12 +3825,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 46681,
-    "study_order": 1406,
+    "study_order": 3146,
     "id": "wk-114",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.52
   },
   {
     "type": "noun",
@@ -3791,12 +3871,13 @@
     "notes": "Many public hospitals follow TVöD; private employers may have their own or none. Ask early.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7601,
+    "study_order": 3037,
     "id": "wk-115",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.56
   },
   {
     "type": "noun",
@@ -3837,12 +3918,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 27386,
-    "study_order": 1403,
+    "study_order": 3989,
     "id": "wk-116",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.26
   },
   {
     "type": "noun",
@@ -3883,12 +3965,13 @@
     "common_mistake": "",
     "tier": "specialist",
     "freq_rank": 31009,
-    "study_order": 5745,
+    "study_order": 2605,
     "id": "wk-117",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.72
   },
   {
     "type": "noun",
@@ -3928,12 +4011,13 @@
     "notes": "Also 'Lohnabrechnung', 'Entgeltabrechnung' (most official). Keep copies; you may need them for rent or loans.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6064,
+    "study_order": 6115,
     "id": "wk-118",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.64
   },
   {
     "type": "adj",
@@ -3972,12 +4056,13 @@
     "common_mistake": "",
     "tier": "specialist",
     "opposite": "unbefristet",
-    "study_order": 6739,
+    "study_order": 2267,
     "id": "wk-119",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.83
   },
   {
     "type": "verb",
@@ -4021,12 +4106,13 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich (Akk)",
-    "study_order": 3747,
+    "study_order": 6986,
     "id": "wk-120",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.31
   },
   {
     "type": "verb",
@@ -4070,14 +4156,15 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich (Dat) etwas (Akk)",
-    "study_order": 3750,
+    "study_order": 6427,
     "id": "wk-121",
     "cloze": "frei",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.53
   },
   {
     "type": "noun",
@@ -4117,12 +4204,13 @@
     "notes": "The figure in the example is only an illustration; your contract and the Tarifvertrag decide.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3887,
+    "study_order": 6317,
     "id": "wk-122",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.55
   },
   {
     "type": "noun",
@@ -4162,12 +4250,13 @@
     "notes": "Fortbildung = continuing training in your job; Weiterbildung = a larger qualification (e.g. Fachweiterbildung).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1735,
+    "study_order": 2176,
     "id": "wk-123",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "verb",
@@ -4212,13 +4301,14 @@
     "reflexive": false,
     "valency": "an etwas (Dat)",
     "freq_rank": 6230,
-    "study_order": 1389,
+    "study_order": 756,
     "id": "wk-124",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "verb",
@@ -4262,12 +4352,13 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich (Akk) in/zu etwas (Dat)",
-    "study_order": 3754,
+    "study_order": 4612,
     "id": "wk-125",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.08
   },
   {
     "type": "verb",
@@ -4311,12 +4402,13 @@
     "separable": true,
     "reflexive": false,
     "valency": "jemanden (Akk) für/von etwas",
-    "study_order": 5584,
+    "study_order": 3440,
     "id": "wk-126",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.42
   },
   {
     "type": "noun",
@@ -4356,13 +4448,14 @@
     "notes": "The person is 'Praxisanleiterin'. Plural is rarely used.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3890,
+    "study_order": 8882,
     "id": "wk-127",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.47
   },
   {
     "type": "verb",
@@ -4407,12 +4500,13 @@
     "reflexive": false,
     "valency": "jemanden (Akk) in etwas (Akk)",
     "freq_rank": 43628,
-    "study_order": 2886,
+    "study_order": 3047,
     "id": "wk-128",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.55
   },
   {
     "type": "phrase",
@@ -4450,12 +4544,13 @@
     "notes": "Can be neutral (learning by watching) or negative (being controlled); tone decides.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5443,
+    "study_order": 1050,
     "id": "wk-129",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "noun",
@@ -4495,13 +4590,14 @@
     "notes": "Linked to patient safety: the goal is learning from mistakes, not blaming individuals.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7605,
+    "study_order": 7214,
     "id": "wk-130",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -4541,12 +4637,13 @@
     "notes": "Also written 'Beinahefehler'. Linked to CIRS, the anonymous incident reporting system.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7608,
+    "study_order": 1133,
     "id": "wk-131",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.33
   },
   {
     "type": "noun",
@@ -4586,13 +4683,14 @@
     "notes": "Abbreviated QM. Hospitals use audits, standards and incident reporting as tools.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3894,
+    "study_order": 4183,
     "id": "wk-132",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.2
   },
   {
     "type": "phrase",
@@ -4630,13 +4728,14 @@
     "notes": "Preposition 'aus'. Often paired with 'nicht nach Schuldigen suchen'.",
     "common_mistake": "Saying 'von Fehlern lernen'; the fixed phrase uses 'aus'.",
     "tier": "common",
-    "study_order": 2928,
+    "study_order": 1986,
     "id": "wk-133",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "adj",
@@ -4676,12 +4775,13 @@
     "tier": "specialist",
     "opposite": "befugt",
     "freq_rank": 41578,
-    "study_order": 5749,
+    "study_order": 3725,
     "id": "wk-134",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.33
   },
   {
     "type": "verb",
@@ -4726,11 +4826,12 @@
     "reflexive": false,
     "valency": "jemanden (Akk) von etwas (Dat)",
     "freq_rank": 28210,
-    "study_order": 7199,
+    "study_order": 3587,
     "id": "wk-135",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
-    "tier_basis": "ai_estimate"
+    "tier_basis": "ai_estimate",
+    "zipf": 3.37
   },
   {
     "type": "verb",
@@ -4775,12 +4876,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) an jemanden (Akk)",
     "freq_rank": 11063,
-    "study_order": 5742,
+    "study_order": 1781,
     "id": "wk-136",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.02
   },
   {
     "type": "phrase",
@@ -4818,12 +4920,13 @@
     "notes": "Formal phrase; 'in + Akk'. Staff only see data they need for their own work.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7202,
+    "study_order": 1816,
     "id": "wk-137",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.92
   },
   {
     "type": "phrase",
@@ -4861,13 +4964,14 @@
     "notes": "'übernehmen' alone is already in the app; here the full chunk with 'für' + Akk matters.",
     "common_mistake": "Using 'Verantwortung nehmen'; German says 'übernehmen' or 'tragen'.",
     "tier": "common",
-    "study_order": 2931,
+    "study_order": 667,
     "id": "wk-138",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "noun",
@@ -4907,12 +5011,13 @@
     "notes": "Short: 'Teamsitzung' or 'Besprechung'. Minutes are called 'Protokoll'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1739,
+    "study_order": 7727,
     "id": "wk-139",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.97
   },
   {
     "type": "phrase",
@@ -4950,12 +5055,13 @@
     "notes": "More formal than 'ansprechen' (already in the app). Fixed with 'zur', no article change.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5446,
+    "study_order": 153,
     "id": "wk-140",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.85
   },
   {
     "type": "verb",
@@ -4999,12 +5105,13 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich (Akk) in etwas (Akk)",
-    "study_order": 5586,
+    "study_order": 1470,
     "id": "wk-141",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.18
   },
   {
     "type": "verb",
@@ -5049,12 +5156,13 @@
     "reflexive": false,
     "valency": "etwas (Akk) an jemanden (Akk)",
     "freq_rank": 46254,
-    "study_order": 2889,
+    "study_order": 3210,
     "id": "wk-142",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "verb",
@@ -5099,12 +5207,13 @@
     "reflexive": false,
     "valency": "zwischen jemandem (Dat) und jemandem (Dat)",
     "freq_rank": 9491,
-    "study_order": 5366,
+    "study_order": 481,
     "id": "wk-143",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.62
   },
   {
     "type": "adj",
@@ -5146,12 +5255,13 @@
     "superlative": "am konstruktivsten",
     "opposite": "destruktiv",
     "freq_rank": 42820,
-    "study_order": 2882,
+    "study_order": 1645,
     "id": "wk-144",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.1
   },
   {
     "type": "adj",
@@ -5192,12 +5302,13 @@
     "comparative": "kollegialer",
     "superlative": "am kollegialsten",
     "opposite": "unkollegial",
-    "study_order": 4293,
+    "study_order": 4897,
     "id": "wk-145",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.02
   },
   {
     "type": "adj",
@@ -5237,12 +5348,13 @@
     "tier": "common",
     "comparative": "belastbarer",
     "superlative": "am belastbarsten",
-    "study_order": 4296,
+    "study_order": 3503,
     "id": "wk-146",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.41
   },
   {
     "type": "adj",
@@ -5282,12 +5394,13 @@
     "tier": "common",
     "opposite": "gut besetzt",
     "freq_rank": 22001,
-    "study_order": 2875,
+    "study_order": 5649,
     "id": "wk-147",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.81
   },
   {
     "type": "verb",
@@ -5332,12 +5445,13 @@
     "reflexive": false,
     "valency": "jemanden (Akk) für etwas (Akk)",
     "freq_rank": 29984,
-    "study_order": 974,
+    "study_order": 2333,
     "id": "wk-148",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "noun",
@@ -5378,12 +5492,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 47363,
-    "study_order": 2893,
+    "study_order": 2460,
     "id": "wk-149",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.77
   },
   {
     "type": "noun",
@@ -5424,12 +5539,13 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 8009,
-    "study_order": 2798,
+    "study_order": 1049,
     "id": "wk-150",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.35
   },
   {
     "type": "noun",
@@ -5469,12 +5585,13 @@
     "notes": "'Wohlwollend' wording is mandatory, so mild phrases can mean a weak rating. Ask for a review if unsure.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7612,
+    "study_order": 5482,
     "id": "wk-151",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.86
   },
   {
     "type": "phrase",
@@ -5512,11 +5629,12 @@
     "notes": "'kurz' signals a small request; 'bei' + Dativ names the task. Thank them afterwards.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 984,
+    "study_order": 560,
     "id": "wk-152",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.47
   }
 ]

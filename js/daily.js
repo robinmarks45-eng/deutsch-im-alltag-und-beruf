@@ -8,19 +8,125 @@
 
 export const DEFAULT_BATCH_SIZE = 30;
 
+function idsOfBatch(b) {
+  return Array.isArray(b) ? b : b && Array.isArray(b.ids) ? b.ids : [];
+}
+/** Layout number of a daily.json (files without one are layout 1, the original priority order). */
+export function layoutOf(data) {
+  return data && Number.isInteger(data.layout) ? data.layout : 1;
+}
+
 /**
- * Turn daily.json into [{index, words}], dropping ids that no longer exist.
- * With `progress`, words the learner already got in a level set are dropped too: a level set only takes words
- * that were in no batch at that time, so such a word can only sit in a batch appended later; it is not shown twice.
+ * Turn daily.json into [{index, words}].
+ * Batches already handed out keep exactly the words they had (`progress.daily.got[index]`, saved when the batch
+ * was added; older saves without it fall back to the file's batch). Every other word that is not in a level set
+ * is packed, in file order, into the following batches, so a batch that is still to come is always full
+ * (words a level set took earlier no longer leave holes) and ids that no longer exist are dropped.
  */
 export function resolveBatches(data, allVocab, progress) {
-  const inSets = new Set(((progress && progress.daily && progress.daily.sets) || []).flatMap((s) => (s && s.ids) || []));
-  const byId = new Map(allVocab.filter((v) => !inSets.has(v.id)).map((v) => [v.id, v]));
+  const d = (progress && progress.daily) || {};
+  const inSets = new Set((d.sets || []).flatMap((s) => (s && s.ids) || []));
+  const byId = new Map(allVocab.map((v) => [v.id, v]));
   const raw = data && Array.isArray(data.batches) ? data.batches : [];
-  return raw.map((b, index) => {
-    const ids = Array.isArray(b) ? b : b && Array.isArray(b.ids) ? b.ids : [];
-    return { index, words: ids.map((id) => byId.get(id)).filter(Boolean) };
+  const size = (data && data.batch_size) || DEFAULT_BATCH_SIZE;
+  const got = d.got || {};
+  const handed = new Set(Object.values(d.days || {}).flatMap(indexesOf));
+  const next = handed.size ? Math.max(...handed) + 1 : 0;
+  const out = [];
+  const used = new Set();
+  for (let i = 0; i < next; i++) {
+    const ids = Array.isArray(got[i]) ? got[i] : idsOfBatch(raw[i]).filter((id) => !inSets.has(id));
+    ids.forEach((id) => used.add(id));
+    out.push({ index: i, words: ids.map((id) => byId.get(id)).filter(Boolean) });
+  }
+  const pool = raw.flatMap(idsOfBatch).filter((id) => !used.has(id) && !inSets.has(id) && byId.has(id));
+  // Each later batch keeps the size it has in the file (so nothing moves when no word was taken early).
+  let k = 0;
+  for (let j = next; k < pool.length; j++) {
+    const n = j < raw.length ? idsOfBatch(raw[j]).filter((id) => byId.has(id)).length || size : size;
+    out.push({ index: out.length, words: pool.slice(k, k + n).map((id) => byId.get(id)) });
+    k += n;
+  }
+  return out;
+}
+
+/** Ids of every batch already handed out (for level sets and the Der · Die · Das drill). */
+export function handedIds(progress, data) {
+  const d = (progress && progress.daily) || {};
+  const got = d.got || {};
+  const raw = data && Array.isArray(data.batches) ? data.batches : [];
+  const inSets = new Set((d.sets || []).flatMap((s) => (s && s.ids) || []));
+  const out = new Set();
+  new Set(Object.values(d.days || {}).flatMap(indexesOf)).forEach((i) => {
+    (Array.isArray(got[i]) ? got[i] : idsOfBatch(raw[i]).filter((id) => !inSets.has(id))).forEach((id) => out.add(id));
   });
+  return out;
+}
+
+// ---- Layout changes (batches re-ordered, e.g. by frequency) ----
+// progress.daily.days holds batch POSITIONS, which only mean something for the layout they were made with.
+// When data/daily.json has a new `layout`, every batch handed out under the old layout becomes a set
+// "Batch N (old order)" with exactly its words (from progress.daily.got, or data/daily-legacy-<layout>.json),
+// dated the day it was added. Then days start again for the new layout. SRS, notes, genus and reports are
+// stored per word id and are not touched. Backups from an older layout that are merged in later wait in
+// progress.daily.pending and are converted the same way.
+
+function jobsOf(progress, data) {
+  const d = (progress && progress.daily) || {};
+  const jobs = [];
+  const cur = Number.isInteger(d.layout) ? d.layout : 1;
+  if (cur !== layoutOf(data)) jobs.push({ layout: cur, days: d.days || {}, got: d.got || {} });
+  (Array.isArray(d.pending) ? d.pending : []).forEach((p) => p && jobs.push({ layout: p.layout || 1, days: p.days || {}, got: p.got || {} }));
+  return jobs;
+}
+
+export function needsDailyMigration(progress, data) {
+  return jobsOf(progress, data).length > 0;
+}
+
+/** Old layouts whose batch list is needed to migrate (handed-out batches without a saved word list). */
+export function legacyLayoutsNeeded(progress, data) {
+  const out = new Set();
+  jobsOf(progress, data).forEach((j) => {
+    if (Object.values(j.days).flatMap(indexesOf).some((i) => !Array.isArray(j.got[i]))) out.add(j.layout);
+  });
+  return [...out];
+}
+
+/**
+ * Convert batches handed out under older layouts into sets. legacyByLayout: {1: <daily-legacy-1.json>}.
+ * Returns the number of batches moved. Safe to run twice (set ids are fixed).
+ */
+export function migrateDaily(progress, data, legacyByLayout = {}) {
+  const jobs = jobsOf(progress, data);
+  if (!progress.daily || typeof progress.daily !== 'object') progress.daily = { days: {}, sets: [] };
+  const d = progress.daily;
+  const target = layoutOf(data);
+  if ((Number.isInteger(d.layout) ? d.layout : 1) !== target) { d.days = {}; d.got = {}; }
+  d.pending = [];
+  d.layout = target;
+  const sets = setsOf(progress);
+  const inSets = new Set(sets.flatMap((s) => s.ids || []));
+  const haveSet = new Set(sets.map((s) => s.id));
+  let moved = 0;
+  for (const job of jobs) {
+    const legacy = legacyByLayout[job.layout];
+    const firstDate = new Map();
+    Object.entries(job.days).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+      .forEach(([date, v]) => indexesOf(v).forEach((i) => { if (!firstDate.has(i)) firstDate.set(i, date); }));
+    [...firstDate.entries()].sort((a, b) => a[0] - b[0]).forEach(([i, date]) => {
+      const sid = `old${job.layout}-${i}`;
+      if (haveSet.has(sid)) return;
+      const src = Array.isArray(job.got[i]) ? job.got[i] : legacy && Array.isArray(legacy.batches) ? idsOfBatch(legacy.batches[i]) : [];
+      const ids = src.filter((id) => !inSets.has(id));
+      if (!ids.length) return;
+      ids.forEach((id) => inSets.add(id));
+      sets.push({ id: sid, date, level: 'all', type: 'all', domain: 'all', ids, label: `Batch ${i + 1} (old order)` });
+      haveSet.add(sid);
+      moved++;
+    });
+  }
+  return moved;
 }
 
 /** The batch indexes stored for one day, as a list (accepts a number or a list). */
@@ -60,12 +166,18 @@ export function peekNext(progress, batchCount) {
  * Hand out the next batch for `today`. Can be called any number of times a day.
  * Returns {state:'new', index} (caller should save progress), or {state:'finished'|'empty', index:null}.
  */
-export function addBatch(progress, batchCount, today) {
+export function addBatch(progress, batches, today) {
   const days = daysOf(progress);
+  const batchCount = Array.isArray(batches) ? batches.length : batches;
   if (batchCount === 0) return { state: 'empty', index: null };
   const next = nextIndex(days);
   if (next >= batchCount) return { state: 'finished', index: null };
   days[today] = [...indexesOf(days[today]), next];
+  // Pass the resolved batches to keep the exact words of this batch, whatever happens to the file later.
+  if (Array.isArray(batches) && batches[next]) {
+    if (!progress.daily.got || typeof progress.daily.got !== 'object') progress.daily.got = {};
+    progress.daily.got[next] = batches[next].words.map((v) => v.id);
+  }
   return { state: 'new', index: next };
 }
 
@@ -78,6 +190,7 @@ export function removeLastBatch(progress, today) {
   const list = indexesOf(days[today]);
   if (!list.length) return null;
   const removed = list.pop();
+  if (progress.daily.got) delete progress.daily.got[removed];
   if (list.length === 0) delete days[today];
   else days[today] = list.length === 1 ? list[0] : list;
   return removed;
@@ -96,6 +209,13 @@ export function studiedBatches(progress, today) {
 }
 
 /** Merge two date → batch(es) maps (backup import): keeps every batch from both, no duplicates. */
+/** Merge two saved word lists of handed-out batches (same layout): keeps the existing list for an index. */
+export function mergeGot(a, b) {
+  const out = { ...(a || {}) };
+  for (const [i, ids] of Object.entries(b || {})) if (!Array.isArray(out[i]) && Array.isArray(ids)) out[i] = ids;
+  return out;
+}
+
 export function mergeDays(a, b) {
   const out = { ...a };
   for (const [date, value] of Object.entries(b || {})) {
@@ -133,6 +253,7 @@ function norm(filter) {
 
 /** Short name of a set, e.g. "B1 verbs", "B2 nursing nouns", "Mixed set". */
 export function setLabel(set) {
+  if (set && set.label) return set.label;
   const f = norm(set);
   const parts = [f.level !== 'all' ? f.level : '', DOMAIN_WORD[f.domain] || '', TYPE_WORD[f.type] || ''].filter(Boolean);
   if (!parts.length) return 'Mixed set';
@@ -142,11 +263,7 @@ export function setLabel(set) {
 /** Words that a level set may still draw from, best first. */
 export function levelPool(allVocab, dailyData, progress, filter) {
   const f = norm(filter);
-  const taken = new Set();
-  const handed = new Set(Object.values((progress.daily && progress.daily.days) || {}).flatMap(indexesOf));
-  ((dailyData && dailyData.batches) || []).forEach((b, i) => {
-    if (handed.has(i)) (Array.isArray(b) ? b : (b && b.ids) || []).forEach((id) => taken.add(id));
-  });
+  const taken = handedIds(progress, dailyData);
   ((progress.daily && progress.daily.sets) || []).forEach((s) => (s.ids || []).forEach((id) => taken.add(id)));
   return allVocab
     .filter((v) => (f.level === 'all' || v.cefr === f.level) && (f.type === 'all' || v.type === f.type) && (f.domain === 'all' || v.domain === f.domain)

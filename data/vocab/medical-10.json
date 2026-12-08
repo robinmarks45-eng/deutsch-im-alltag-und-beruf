@@ -37,14 +37,15 @@
     "notes": "Very common German clinical shorthand for 'eine Sonografie durchführen'. You will hear this daily on surgical wards in Hessen!",
     "common_mistake": "Using 'schallen' in formal written reports — write 'sonografisch untersuchen' in official documentation.",
     "tier": "specialist",
-    "study_order": 7464,
+    "study_order": 3566,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "schallt",
     "id": "md-1772",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.74
   },
   {
     "type": "verb",
@@ -84,14 +85,15 @@
     "notes": "Takes auxiliary 'sein' ('ist abgeheilt') because it expresses a change of state.",
     "common_mistake": "Using 'haben' ('hat abgeheilt') instead of 'sein' ('ist abgeheilt').",
     "tier": "common",
-    "study_order": 3464,
+    "study_order": 5156,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "heilt",
     "id": "md-1773",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.28
   },
   {
     "type": "verb",
@@ -131,14 +133,15 @@
     "notes": "Also used as a participial adjective: 'verhärtet' (indurated). Noun form: 'die Verhärtung' (induration).",
     "common_mistake": "Forgetting the reflexive pronoun 'sich' when describing tissue hardening on its own.",
     "tier": "specialist",
-    "study_order": 7466,
+    "study_order": 2427,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "verhärtet",
     "id": "md-1774",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.11
   },
   {
     "type": "verb",
@@ -182,14 +185,15 @@
     "notes": "More professional/clinical than 'leeren' when talking about bodily functions ('Blase entleeren', 'Darm entleeren').",
     "common_mistake": "Using 'ausleeren' for 'Blase' — always say 'die Blase entleeren'.",
     "tier": "specialist",
-    "study_order": 6033,
+    "study_order": 2006,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "entleere",
     "id": "md-1775",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.27
   },
   {
     "type": "verb",
@@ -229,13 +233,14 @@
     "notes": "Separable verb ('wertet ... aus', 'ausgewertet'). Noun form: 'die Auswertung'.",
     "common_mistake": "Confusing 'auswerten' (analyze/evaluate data) with 'abwarten' (wait and see).",
     "tier": "common",
-    "study_order": 3466,
+    "study_order": 866,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ausgewertet",
     "id": "md-1776",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "verb",
@@ -275,12 +280,13 @@
     "notes": "Key hospital hygiene verb ('Isolierung'). Remember PPE ('Schutzkittel, Handschuhe, Mundschutz') before entering.",
     "common_mistake": "Saying 'geisoliert' instead of 'isoliert' (verbs in '-ieren' take no 'ge-').",
     "tier": "common",
-    "study_order": 3468,
+    "study_order": 596,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1777",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.08
   },
   {
     "type": "adj",
@@ -317,13 +323,14 @@
     "notes": "In German charts, you will also see 'druckschmerzhaft' (painful on pressure) or 'DS' (Druckschmerz).",
     "common_mistake": "Confusing 'druckempfindlich' (tender when pressed) with 'schmerzempfindlich' (generally sensitive to pain).",
     "tier": "common",
-    "study_order": 4527,
+    "study_order": 6009,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1778",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.05
   },
   {
     "type": "adj",
@@ -358,12 +365,13 @@
     "notes": "Emergency observation term. Noun form: 'die Zyanose'. Everyday description: 'bläulich verfärbt'.",
     "common_mistake": "Not distinguishing peripheral cyanosis (cold fingers) from central cyanosis (lips/tongue — urgent hypoxia!).",
     "tier": "specialist",
-    "study_order": 8495,
+    "study_order": 7888,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1779",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.43
   },
   {
     "type": "adj",
@@ -398,13 +406,14 @@
     "notes": "Medical synonym: 'afebril'. Very frequent in German shift handovers ('Übergabe').",
     "common_mistake": "Saying 'ohne Fieber frei' — 'fieberfrei' already means 'free of fever'.",
     "tier": "common",
-    "study_order": 2230,
+    "study_order": 8246,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1780",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.29
   },
   {
     "type": "adj",
@@ -439,13 +448,14 @@
     "notes": "In German hospital handover, 'Zimmer 14 ist isoliert' is standard shorthand. Note: for Clostridioides (C. diff), wash hands with soap AND water after disinfecting!",
     "common_mistake": "Relying only on alcohol hand rub for C. diff spores instead of washing with soap and water.",
     "tier": "common",
-    "study_order": 4529,
+    "study_order": 599,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1781",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.08
   },
   {
     "type": "adj",
@@ -480,13 +490,14 @@
     "notes": "One of the 5 classic signs of inflammation ('Calor' = Überwärmung). Noun: 'die Überwärmung'.",
     "common_mistake": "Saying 'zu warm' in clinical charts instead of the exact medical term 'überwärmt'.",
     "tier": "specialist",
-    "study_order": 8496,
+    "study_order": 5719,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1782",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.14
   },
   {
     "type": "phrase",
@@ -525,14 +536,15 @@
     "notes": "Standard polite bedside phrase. Always follow up with 'Bitte drücken Sie noch kurz auf den Tupfer' afterward.",
     "common_mistake": "Saying 'Ich nehme Sie Blut ab' instead of Dative 'Ihnen'.",
     "tier": "core",
-    "study_order": 50,
+    "study_order": 663,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ich nehme Ihnen jetzt Blut ab",
     "id": "md-1783",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.38
   },
   {
     "type": "phrase",
@@ -571,14 +583,15 @@
     "notes": "Always clarify whether morning medications (e.g. blood pressure pills) may be taken with a small sip of water ('mit einem kleinen Schluck Wasser').",
     "common_mistake": "Confusing medical 'nüchtern' (fasting) with everyday 'nüchtern' (sober).",
     "tier": "core",
-    "study_order": 52,
+    "study_order": 1940,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bitte bleiben Sie bis zur Untersuchung nüchtern",
     "id": "md-1784",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.8
   },
   {
     "type": "phrase",
@@ -617,12 +630,13 @@
     "notes": "Gold-standard documentation sentence in German surgical nursing.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3006,
+    "study_order": 8091,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1785",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.75
   },
   {
     "type": "phrase",
@@ -661,13 +675,14 @@
     "notes": "'Wasserlassen' is the standard polite medical-everyday term in German hospitals (much better than colloquial 'pinkeln').",
     "common_mistake": "Using informal 'pinkeln' with adult patients instead of polite 'Wasserlassen'.",
     "tier": "common",
-    "study_order": 1491,
+    "study_order": 7067,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1786",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.2
   },
   {
     "type": "phrase",
@@ -706,12 +721,13 @@
     "notes": "Useful during team handovers ('Übergabe') and preoperative readiness checks.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3009,
+    "study_order": 9013,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1787",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 1.39
   },
   {
     "type": "phrase",
@@ -750,14 +766,15 @@
     "notes": "Patients often feel anxious or stigmatized when isolated — using 'vorsorglich' (as a precaution) and reassuring tone helps enormously.",
     "common_mistake": "Sounding abrupt without explaining why isolation is necessary or how long it lasts.",
     "tier": "common",
-    "study_order": 3011,
+    "study_order": 4404,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "wir müssen Sie vorsorglich isolieren",
     "id": "md-1788",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.07
   },
   {
     "type": "phrase",
@@ -796,13 +813,14 @@
     "notes": "In German surgical jargon, drains 'fördern' (put out/convey fluid) — this verb is essential to sound like an experienced German surgical nurse!",
     "common_mistake": "Saying 'Die Drainage gibt Blut' instead of idiomatic 'Die Drainage fördert blutig'.",
     "tier": "specialist",
-    "study_order": 7245,
+    "study_order": 7927,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1789",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.83
   },
   {
     "type": "phrase",
@@ -841,12 +859,13 @@
     "notes": "Standard opening question in every German surgical admission interview ('Aufnahmegespräch').",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 55,
+    "study_order": 5678,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Surgical Nursing Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1790",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 2.67
   },
   {
     "type": "noun",
@@ -886,14 +905,15 @@
     "notes": "Oberbegriff für CT und MRT, im Gegensatz zum konventionellen Röntgenbild.",
     "common_mistake": "Oft mit einfachem Röntgen verwechselt; meint aber gezielt Schichtaufnahmen wie CT oder MRT.",
     "tier": "specialist",
-    "study_order": 8218,
+    "study_order": 7392,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1791",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.61
   },
   {
     "type": "noun",
@@ -933,13 +953,14 @@
     "notes": "Im Stationsalltag oft kurz 'Sono' genannt (umgangssprachlich 'das Sono').",
     "common_mistake": "Die Kurzform 'Sono' wird oft sächlich ('das Sono') gebraucht, die Vollform ist aber feminin: die Sonografie.",
     "tier": "specialist",
-    "study_order": 6916,
+    "study_order": 5131,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1792",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.29
   },
   {
     "type": "noun",
@@ -979,13 +1000,14 @@
     "notes": "Vor i.v. Kontrastmittelgabe im CT immer Kreatinin/GFR, TSH und Metformin-Einnahme prüfen.",
     "common_mistake": "Metformin-Pause vergessen: Je nach Klinikstandard und GFR muss Metformin vor oder nach KM-Gabe pausiert werden.",
     "tier": "specialist",
-    "study_order": 6917,
+    "study_order": 7908,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1793",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.42
   },
   {
     "type": "noun",
@@ -1025,13 +1047,14 @@
     "notes": "Neutraler radiologischer Begriff für jedes Gebilde, das Raum einnimmt (Tumor, Zyste, Abszess, Hämatom).",
     "common_mistake": "Patienten gegenüber nicht vorschnell mit 'Tumor' übersetzen, da Raumforderung auch gutartig sein kann.",
     "tier": "specialist",
-    "study_order": 8220,
+    "study_order": 6713,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1794",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.85
   },
   {
     "type": "noun",
@@ -1071,13 +1094,14 @@
     "notes": "Typischer Befundbegriff vor allem in der Thoraxradiologie (bis 3 cm Durchmesser).",
     "common_mistake": "Artikel ist maskulin ('der Rundherd', wie 'der Herd'), nicht 'das Rundherd'.",
     "tier": "specialist",
-    "study_order": 8221,
+    "study_order": 3120,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1795",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.87
   },
   {
     "type": "noun",
@@ -1117,13 +1141,14 @@
     "notes": "Kommt sowohl in der Gefäßchirurgie (Arteriosklerose) als auch in der Senologie (Mikroverkalkungen) häufig vor.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6918,
+    "study_order": 4667,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Verkalkungen",
     "id": "md-1796",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.44
   },
   {
     "type": "noun",
@@ -1163,14 +1188,15 @@
     "notes": "Patienten gegenüber oft als 'Bauchwasser' erklärt. Bei Punktion ab großer Menge an Albumingabe denken.",
     "common_mistake": "Artikel ist maskulin ('der Aszites'), kein Plural.",
     "tier": "specialist",
-    "study_order": 8223,
+    "study_order": 6260,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1797",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -1210,13 +1236,14 @@
     "notes": "In der Chirurgie heilen Abszesshöhlen meist sekundär von der Tiefe her zu (offene Wundbehandlung).",
     "common_mistake": "Rechtschreibung beachten: 'Abszesshöhle' mit 'h' in 'Höhle' (nicht 'Hölle').",
     "tier": "specialist",
-    "study_order": 8225,
+    "study_order": 7718,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1798",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.49
   },
   {
     "type": "noun",
@@ -1256,13 +1283,14 @@
     "notes": "Häufig in der Proktologie (Analfistel) und Viszeralchirurgie (z. B. bei Morbus Crohn).",
     "common_mistake": "Plural: die Fistelgänge (mit Umlaut).",
     "tier": "specialist",
-    "study_order": 8226,
+    "study_order": 8773,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1799",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.11
   },
   {
     "type": "noun",
@@ -1302,14 +1330,15 @@
     "notes": "Beschreibt sowohl äußere Hautnarben als auch innere Gewebsveränderungen (z. B. Lunge, Leber, Darm).",
     "common_mistake": "Nicht mit 'Verwachsung' gleichsetzen: Vernarbung = Narbenbildung; Verwachsung = Verklebung zweier Strukturen.",
     "tier": "specialist",
-    "study_order": 6919,
+    "study_order": 5134,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Vernarbungen",
     "id": "md-1800",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.29
   },
   {
     "type": "noun",
@@ -1349,12 +1378,13 @@
     "notes": "Bezeichnet die krankhafte Vermehrung von Bindegewebe; Vorstufe bzw. Teilprozess der Zirrhose in der Leber.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8228,
+    "study_order": 5039,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1801",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.33
   },
   {
     "type": "noun",
@@ -1394,12 +1424,13 @@
     "notes": "Bezeichnet jede krankhafte Verengung von Hohlorganen oder Gefäßen; Gegenteil: Dilatation.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6920,
+    "study_order": 5297,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1802",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.24
   },
   {
     "type": "noun",
@@ -1439,12 +1470,13 @@
     "notes": "Kann sowohl den Befund (Erweiterung) als auch die Therapie (Aufdehnung einer Stenose) bedeuten.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8230,
+    "study_order": 5927,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1803",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.07
   },
   {
     "type": "noun",
@@ -1484,12 +1516,13 @@
     "notes": "Chirurgischer Notfall! Man unterscheidet freie Perforation (sofortige OP) und gedeckte Perforation.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6921,
+    "study_order": 4270,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1804",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.55
   },
   {
     "type": "noun",
@@ -1529,13 +1562,14 @@
     "notes": "Einstülpung eines Darmabschnitts in den folgenden; drohender Ileus und Durchblutungsstörung.",
     "common_mistake": "Englisch heißt es 'intussusception', im Deutschen aber fast ausschließlich 'Invagination'.",
     "tier": "specialist",
-    "study_order": 8231,
+    "study_order": 8090,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1805",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.36
   },
   {
     "type": "noun",
@@ -1575,13 +1609,14 @@
     "notes": "Umgangssprachlich 'Bruch' (z. B. Leistenbruch). Eine 'inkarzerierte' (eingeklemmte) Hernie ist ein Notfall!",
     "common_mistake": "Betonung liegt auf der ersten Silbe: HER-ni-e.",
     "tier": "specialist",
-    "study_order": 6922,
+    "study_order": 4914,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1806",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.37
   },
   {
     "type": "noun",
@@ -1621,12 +1656,13 @@
     "notes": "Sehr häufige Langzeitkomplikation nach Bauch-OPs; Prophylaxe durch Schonung und richtiges Aufstehen über die Seite.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6923,
+    "study_order": 8542,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1807",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.19
   },
   {
     "type": "noun",
@@ -1666,12 +1702,13 @@
     "notes": "Eine der häufigsten chirurgischen Operationen in Deutschland (z. B. nach Lichtenstein, TAPP oder TEP).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6924,
+    "study_order": 8447,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1808",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.22
   },
   {
     "type": "noun",
@@ -1711,12 +1748,13 @@
     "notes": "Wichtiges klinisches und radiologisches Zeichen in der Unfallchirurgie und Orthopädie.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6925,
+    "study_order": 1881,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1809",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.34
   },
   {
     "type": "noun",
@@ -1756,13 +1794,14 @@
     "notes": "Wird meist nach Outerbridge (Grad I–IV) eingeteilt; im MRT deutlich besser beurteilbar als im Röntgen.",
     "common_mistake": "Plural mit Umlaut: die Knorpelschäden.",
     "tier": "specialist",
-    "study_order": 6926,
+    "study_order": 6086,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1810",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.03
   },
   {
     "type": "noun",
@@ -1802,14 +1841,15 @@
     "notes": "Entscheidend in der Tumorchirurgie für die R-Klassifikation (R0, R1, R2) und die Frage nach einer Nachresektion.",
     "common_mistake": "Plural: die Resektionsränder (mit Umlaut).",
     "tier": "specialist",
-    "study_order": 8233,
+    "study_order": 8135,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Resektionsränder",
     "id": "md-1811",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.35
   },
   {
     "type": "noun",
@@ -1849,13 +1889,14 @@
     "notes": "R0 = kein Resttumor im Schnittrand; R1 = mikroskopischer Resttumor; R2 = makroskopischer Resttumor.",
     "common_mistake": "Aussprache im Deutschen: 'Er-Null-Resektion' (Null, nicht englisch 'O').",
     "tier": "specialist",
-    "study_order": 8235,
+    "study_order": 6717,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1812",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.85
   },
   {
     "type": "noun",
@@ -1895,12 +1936,13 @@
     "notes": "Kommt sowohl in der Tumorpathologie (zentrale Nekrose) als auch in der chirurgischen Wunddokumentation vor.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8236,
+    "study_order": 8380,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1813",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.25
   },
   {
     "type": "noun",
@@ -1940,14 +1982,15 @@
     "notes": "Positives Heilungszeichen in der Wundpflege: tiefrot, körnig, feucht und leicht verletzlich (atraumatische Verbände nutzen).",
     "common_mistake": "Kein Plural; Artikel ist neutral ('das Granulationsgewebe', wie 'das Gewebe').",
     "tier": "specialist",
-    "study_order": 8238,
+    "study_order": 7987,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1814",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.4
   },
   {
     "type": "noun",
@@ -1987,13 +2030,14 @@
     "notes": "Bindegewebiger Ersatz nach Gewebsdefekten; weniger elastisch als gesundes Gewebe.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6927,
+    "study_order": 5138,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1815",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.29
   },
   {
     "type": "noun",
@@ -2033,13 +2077,14 @@
     "notes": "Gutartiger Tumor aus Drüsengewebe (z. B. Dickdarm, Schilddrüse, Hypophyse); kann im Kolon eine Krebsvorstufe sein.",
     "common_mistake": "Alle Tumorbegriffe auf '-om' sind im Deutschen neutral: das Adenom, das Karzinom, das Sarkom.",
     "tier": "specialist",
-    "study_order": 8240,
+    "study_order": 5279,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1816",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.25
   },
   {
     "type": "noun",
@@ -2079,13 +2124,14 @@
     "notes": "Bösartiger Tumor aus Deck- oder Drüsengewebe (Epithel); häufigste Gruppe bösartiger Tumoren.",
     "common_mistake": "Im Deutschen mit 'K' und 'z' geschrieben: das Karzinom (nicht 'Carcinom' im normalen Text, außer lateinisch).",
     "tier": "specialist",
-    "study_order": 6928,
+    "study_order": 3691,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1817",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.71
   },
   {
     "type": "noun",
@@ -2125,14 +2171,15 @@
     "notes": "Bösartiger Tumor aus Binde-, Muskel-, Fett- oder Knochengewebe; deutlich seltener als Karzinome.",
     "common_mistake": "Unterschied zu Karzinom: Karzinom = Epithelgewebe; Sarkom = Binde-/Stützgewebe.",
     "tier": "specialist",
-    "study_order": 8241,
+    "study_order": 5222,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Weichteilsarkom",
     "id": "md-1818",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.27
   },
   {
     "type": "noun",
@@ -2172,13 +2219,14 @@
     "notes": "Entspricht dem 'N' in der TNM-Klassifikation (N0 = kein Befall, N1–N3 = zunehmender Befall).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8243,
+    "study_order": 8526,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1819",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.2
   },
   {
     "type": "noun",
@@ -2218,13 +2266,14 @@
     "notes": "Entspricht dem 'M' im TNM-Staging (M0 = keine Fernmetastasen, M1 = Fernmetastasen vorhanden).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8245,
+    "study_order": 9106,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Fernmetastasen",
     "id": "md-1820",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.84
   },
   {
     "type": "noun",
@@ -2264,13 +2313,14 @@
     "notes": "Beispiele in der Chirurgie: CEA (Darm), CA 19-9 (Pankreas/Galle), AFP (Leber), PSA (Prostata).",
     "common_mistake": "Plural bleibt gleich: die Tumormarker (ohne -s).",
     "tier": "specialist",
-    "study_order": 6929,
+    "study_order": 6776,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1821",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.83
   },
   {
     "type": "noun",
@@ -2310,13 +2360,14 @@
     "notes": "Verständlicher Begriff im Patientengespräch für 'Dysplasie' oder 'Atypie'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6930,
+    "study_order": 3931,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Zellveränderungen",
     "id": "md-1822",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.65
   },
   {
     "type": "noun",
@@ -2356,13 +2407,14 @@
     "notes": "Gegenteil: Bösartigkeit. Der Oberbegriff für Gut- oder Bösartigkeit heißt in Befunden 'Dignität'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6931,
+    "study_order": 8854,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1823",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.07
   },
   {
     "type": "noun",
@@ -2402,13 +2454,14 @@
     "notes": "Fachbegriff im Befund: 'Malignität'. Gegenteil: Gutartigkeit (Benignität).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6932,
+    "study_order": 3594,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1824",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.73
   },
   {
     "type": "noun",
@@ -2448,11 +2501,12 @@
     "notes": "G1 = gut differenziert (ähnlich Normalgewebe), G2 = mäßig, G3 = schlecht, G4 = undifferenziert.",
     "common_mistake": "G3 bedeutet NICHT 'gut', sondern 'schlecht differenziert' (aggressiver).",
     "tier": "specialist",
-    "study_order": 8246,
+    "study_order": 9038,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1825",
-    "tier_basis": "ai_estimate"
+    "tier_basis": "ai_estimate",
+    "zipf": 1.01
   },
   {
     "type": "noun",
@@ -2492,12 +2546,13 @@
     "notes": "Zwei wichtige Bedeutungen: (1) Onkologie: Einwachsen von Tumorzellen; (2) Anästhesie/Orthopädie: gezielte Injektion ins Gewebe.",
     "common_mistake": "Kontext beachten: Tumorinfiltration vs. therapeutische Spritze (z. B. Facetteninfiltration).",
     "tier": "specialist",
-    "study_order": 8248,
+    "study_order": 3889,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1826",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.66
   },
   {
     "type": "noun",
@@ -2537,12 +2592,13 @@
     "notes": "In der TNM-Formel: L0/L1 = Lymphgefäßinvasion, V0/V1 = Veneninvasion; wichtiger Prognosefaktor.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8250,
+    "study_order": 4564,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1827",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -2582,12 +2638,13 @@
     "notes": "Auch 'Gewebeflüssigkeit' ist korrekt. Im klinischen Alltag oft 'seröses Sekret' genannt.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6933,
+    "study_order": 7420,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1828",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.6
   },
   {
     "type": "noun",
@@ -2627,12 +2684,13 @@
     "notes": "Standardinstrument in Endoskopie, Bronchoskopie, Urologie und Gynäkologie.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8251,
+    "study_order": 7296,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1829",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.65
   },
   {
     "type": "noun",
@@ -2672,14 +2730,15 @@
     "notes": "Arbeitsschutz: Formalin ist reizend und krebserregend; Gefäße stets dicht verschließen. Ausnahme: Schnellschnitt und Mikrobiologie NIEMALS in Formalin!",
     "common_mistake": "Niemals Gewebe für Mikrobiologie (Keimnachweis) oder Schnellschnitt in Formalin geben!",
     "tier": "specialist",
-    "study_order": 6934,
+    "study_order": 8907,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1830",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.05
   },
   {
     "type": "noun",
@@ -2719,12 +2778,13 @@
     "notes": "Im Krankenhausalltag oft einfach 'Schein' oder 'Patho-Schein' genannt; bei mehreren Proben Nummerierung genau abgleichen.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6935,
+    "study_order": 9388,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1831",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -2764,12 +2824,13 @@
     "notes": "Wichtig für Pflegekräfte: Pathologiebefunde (besonders Krebsdiagnosen) teilt immer die Ärztin bzw. der Arzt mit, nicht die Pflege.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6936,
+    "study_order": 5212,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1832",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.27
   },
   {
     "type": "noun",
@@ -2809,13 +2870,14 @@
     "notes": "Abkürzung 'IHC'; bestimmt z. B. Hormonrezeptoren (ER/PR), HER2 oder Ki-67 für zielgerichtete Krebstherapien.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8253,
+    "study_order": 7669,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1833",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.51
   },
   {
     "type": "noun",
@@ -2855,12 +2917,13 @@
     "notes": "Zentrales Gremium in deutschen Kliniken (Chirurgie, Onkologie, Radiologie, Pathologie, Strahlentherapie) zur gemeinsamen Therapieplanung.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6937,
+    "study_order": 7969,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1834",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.4
   },
   {
     "type": "noun",
@@ -2900,14 +2963,15 @@
     "notes": "Bei liegendem Dauerkatheter Urin niemals aus dem Ablaufbeutel, sondern nur steril aus der Punktionsstelle entnehmen.",
     "common_mistake": "Urin aus dem Katheterbeutel nehmen – dort sind fast immer Kontaminationskeime.",
     "tier": "specialist",
-    "study_order": 6938,
+    "study_order": 3818,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1835",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.67
   },
   {
     "type": "noun",
@@ -2947,12 +3011,13 @@
     "notes": "Auf Laboranforderungen oft abgekürzt als 'E+R' (Erreger und Resistenz).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8255,
+    "study_order": 6263,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1836",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -2992,13 +3057,14 @@
     "notes": "Grundlage der kalkulierten (empirischen) Antibiotikatherapie, bevor das Antibiogramm vorliegt.",
     "common_mistake": "Plural: die Keimspektren (nicht 'Keimspektrums').",
     "tier": "specialist",
-    "study_order": 8256,
+    "study_order": 4671,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1837",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.44
   },
   {
     "type": "noun",
@@ -3038,12 +3104,13 @@
     "notes": "Normalbereich Leukozyten ca. 4.000–10.000/µl; auch nach OP oder unter Kortison kann eine reaktive Leukozytose auftreten.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6939,
+    "study_order": 7474,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1838",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.58
   },
   {
     "type": "noun",
@@ -3083,11 +3150,12 @@
     "notes": "Normalbereich Thrombozyten ca. 150.000–400.000/µl. Auch kurz 'Thrombopenie' genannt.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8258,
+    "study_order": 5929,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1839",
-    "tier_basis": "ai_estimate"
+    "tier_basis": "ai_estimate",
+    "zipf": 2.07
   },
   {
     "type": "noun",
@@ -3127,12 +3195,13 @@
     "notes": "Präoperativ essenziell: Blutungsanamnese und Medikamentenliste (Marcumar, Eliquis, Xarelto, ASS, Clopidogrel) prüfen.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6940,
+    "study_order": 6402,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1840",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.94
   },
   {
     "type": "noun",
@@ -3172,13 +3241,14 @@
     "notes": "Häufig bei Ileus, hohem Stoma-Output, Diarrhö oder Nierenversagen; Kalium immer langsam und verdünnt (nie als Bolus!) substituieren.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8260,
+    "study_order": 7767,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1841",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.48
   },
   {
     "type": "noun",
@@ -3219,12 +3289,13 @@
     "notes": "Meist im Plural verwendet ('die Nierenretentionswerte'); umfasst Kreatinin, Harnstoff und Harnsäure.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8261,
+    "study_order": 9597,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1842",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -3265,13 +3336,14 @@
     "notes": "In deutschen Laboren oft GOT (= AST) und GPT (= ALT) sowie Gamma-GT und AP genannt.",
     "common_mistake": "Englisch AST/ALT entsprechen im deutschen Klinikalltag häufig GOT/GPT.",
     "tier": "specialist",
-    "study_order": 6941,
+    "study_order": 5508,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1843",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.2
   },
   {
     "type": "noun",
@@ -3311,11 +3383,12 @@
     "notes": "Normbereich arterieller pH: 7,35–7,45. Unter 7,35 = Azidose; über 7,45 = Alkalose.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8263,
+    "study_order": 5764,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1844",
-    "tier_basis": "ai_estimate"
+    "tier_basis": "ai_estimate",
+    "zipf": 2.12
   },
   {
     "type": "noun",
@@ -3355,12 +3428,13 @@
     "notes": "Gegenteil von Azidose (pH > 7,45); typisch bei Hyperventilation (CO2-Verlust) oder starkem Erbrechen (Säureverlust).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8265,
+    "study_order": 7449,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1845",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.59
   },
   {
     "type": "noun",
@@ -3400,13 +3474,14 @@
     "notes": "Im Alltag kurz 'der Hb' oder 'der Hb-Wert'. Wichtigster Verlaufswert bei postoperativem Blutverlust.",
     "common_mistake": "Einheit beachten: In Westdeutschland (inkl. Hessen) meist g/dl, in Ostdeutschland oft mmol/l!",
     "tier": "specialist",
-    "study_order": 6942,
+    "study_order": 7314,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1846",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.64
   },
   {
     "type": "verb",
@@ -3450,12 +3525,13 @@
     "notes": "Schlüsselverb in Radiologiebefunden: 'scharf abgegrenzt' spricht eher für gutartig, 'unscharf abgegrenzt' eher für infiltrativ/entzündlich.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5458,
+    "study_order": 1494,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1847",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.51
   },
   {
     "type": "verb",
@@ -3499,12 +3575,13 @@
     "notes": "In Befunden extrem häufig reflexiv gebraucht: 'Die Leber stellt sich homogen und normal groß dar.'",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3471,
+    "study_order": 88,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1848",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 4.79
   },
   {
     "type": "adj",
@@ -3546,12 +3623,13 @@
     "notes": "In radiologischen Befunden oft als Fachwort 'suspekt' oder Zusammensetzung wie 'metastasenverdächtig' geschrieben.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4530,
+    "study_order": 289,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1849",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 4.44
   },
   {
     "type": "adj",
@@ -3590,12 +3668,13 @@
     "notes": "Wichtiges Notfall-Adjektiv besonders in der Neurochirurgie (Hirndruckgefahr) und Viszeralchirurgie.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8497,
+    "study_order": 8018,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1850",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.39
   },
   {
     "type": "adj",
@@ -3634,12 +3713,13 @@
     "notes": "In Radiologiebefunden oft abgekürzt als 'KM-aufnehmend' oder 'KM-affin'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8498,
+    "study_order": 9148,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1851",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.71
   },
   {
     "type": "phrase",
@@ -3682,12 +3762,13 @@
     "notes": "Wichtige OP-Formulierung! Immer bedenken: Endgültige Sicherheit gibt erst die reguläre Paraffin-Histologie nach einigen Tagen.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7247,
+    "study_order": 9455,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1852",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.13
   },
   {
     "type": "phrase",
@@ -3730,12 +3811,13 @@
     "notes": "Standardformulierung in Übergaben, Visiten und vorläufigen Entlassbriefen.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3013,
+    "study_order": 7851,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1853",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.88
   },
   {
     "type": "phrase",
@@ -3778,13 +3860,14 @@
     "notes": "In Hessen/Deutschland sehr häufig delegierte Tätigkeit im Pflegealltag (bei entsprechender Anordnung): streng aseptisch arbeiten!",
     "common_mistake": "Blutkultur über einen alten peripheren Venenzugang abnehmen – wegen Kontaminationsgefahr besser neu punktieren.",
     "tier": "common",
-    "study_order": 3016,
+    "study_order": 9152,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Diagnostics & Pathology Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1854",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.33
   },
   {
     "type": "noun",
@@ -3824,14 +3907,15 @@
     "notes": "Wird meist im Entlassungsbrief oder als separates Merkblatt mitgegeben; fasst Kontrolltermine, Belastungsaufbau und Medikation zusammen.",
     "common_mistake": "Artikel ist 'der' (von der Plan), nicht 'die' (wie die Nachsorge).",
     "tier": "common",
-    "study_order": 4126,
+    "study_order": 6673,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Nachsorgeplan",
     "id": "md-1855",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.86
   },
   {
     "type": "noun",
@@ -3871,14 +3955,15 @@
     "notes": "Wird im klinischen Alltag fast immer im Plural verwendet.",
     "common_mistake": "Singular ist 'die Verhaltensregel', Plural 'die Verhaltensregeln' (mit -n).",
     "tier": "common",
-    "study_order": 2026,
+    "study_order": 7778,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Verhaltensregeln",
     "id": "md-1856",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.47
   },
   {
     "type": "noun",
@@ -3918,14 +4003,15 @@
     "notes": "Bezeichnet sowohl die orthopädische Gewichtsbelastung (z. B. nach Fraktur/TEP) als auch die allgemeine körperliche Belastbarkeit.",
     "common_mistake": "Nicht mit 'Schmerzgrenze' verwechseln: Eine Struktur kann mechanisch überlastet werden, bevor starke Schmerzen auftreten.",
     "tier": "common",
-    "study_order": 4129,
+    "study_order": 3906,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Belastungsgrenze",
     "id": "md-1857",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.65
   },
   {
     "type": "noun",
@@ -3965,14 +4051,15 @@
     "notes": "Patientenfreundlicher Begriff in der Aufklärung; fachsprachlich auch 'Rekonvaleszenzzeit' oder 'Schonungsphase'.",
     "common_mistake": "Im Deutschen bedeutet 'Schonzeit' in der Jagd auch geschützte Zeit für Wildtiere – im Krankenhauskontext immer eindeutig als Erholungsphase verstanden.",
     "tier": "common",
-    "study_order": 4131,
+    "study_order": 3952,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Schonzeit",
     "id": "md-1858",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.64
   },
   {
     "type": "noun",
@@ -4012,14 +4099,15 @@
     "notes": "Besonders wichtig nach Laparotomien, Hernien-OPs und Sternotomien zur Vermeidung von Narbenbrüchen oder Nahtdehiszenzen.",
     "common_mistake": "Das Verb ist 'heben', das Nomen 'das Hebeverbot' (nicht 'Hebungsverbot').",
     "tier": "common",
-    "study_order": 4133,
+    "study_order": 4880,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hebeverbot",
     "id": "md-1859",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.38
   },
   {
     "type": "noun",
@@ -4059,14 +4147,15 @@
     "notes": "Kernbegriff im chirurgischen Entlassungsgespräch; in Deutschland meist alle 2–3 Tage beim Hausarzt oder in der chirurgischen Ambulanz.",
     "common_mistake": "Oft wird 'Wundekontrolle' gesagt – korrekt ohne '-e': 'Wundkontrolle'.",
     "tier": "common",
-    "study_order": 2028,
+    "study_order": 5316,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wundkontrolle",
     "id": "md-1860",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -4106,14 +4195,15 @@
     "notes": "Synonym im Patientengespräch: 'Fäden ziehen'. Bei selbstauflösendem (resorbierbarem) Nahtmaterial entfällt der Fadenzug.",
     "common_mistake": "Artikel ist 'der' (der Zug). Plural wird im Klinikalltag selten genutzt.",
     "tier": "common",
-    "study_order": 4136,
+    "study_order": 2621,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Fadenzug",
     "id": "md-1861",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.04
   },
   {
     "type": "noun",
@@ -4153,14 +4243,15 @@
     "notes": "Im Krankenhaus oft abgekürzt als 'KE'. Häufig wird bei langen Wunden erst jede zweite Klammer entfernt.",
     "common_mistake": "Nicht 'Klammerziehung' sagen – bei Fäden heißt es 'Fadenzug', bei Klammern 'Klammerentfernung'.",
     "tier": "common",
-    "study_order": 4138,
+    "study_order": 4749,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Klammerentfernung",
     "id": "md-1862",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.41
   },
   {
     "type": "noun",
@@ -4200,14 +4291,15 @@
     "notes": "Umfasst medizinische Kompressionsstrümpfe (MKS) und Kompressionsverbände; nicht identisch mit reinen ATS im Liegen.",
     "common_mistake": "Betonung liegt auf der letzten Silbe: Kompressions-thera-PIE.",
     "tier": "specialist",
-    "study_order": 8266,
+    "study_order": 7538,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kompressionstherapie",
     "id": "md-1863",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.56
   },
   {
     "type": "noun",
@@ -4247,13 +4339,14 @@
     "notes": "Im Krankenhaus oft als ATS (Antithrombosestrumpf) oder MTPS (medizinischer Thromboseprophylaxestrumpf) abgekürzt.",
     "common_mistake": "Plural hat Umlaut: 'die Thrombosestrümpfe' (nicht 'Thrombosestrumpfe').",
     "tier": "common",
-    "study_order": 2030,
+    "study_order": 6422,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Thrombosestrumpf",
     "id": "md-1864",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.93
   },
   {
     "type": "noun",
@@ -4293,14 +4386,15 @@
     "notes": "Gemeint sind meist Fertigspritzen mit niedermolekularem Heparin (NMH, z. B. Clexane/Enoxaparin). Luftblase in der Fertigspritze nicht vorher entfernen.",
     "common_mistake": "Oft wird nach dem Spritzen gerieben – Patienten anleiten, die Einstichstelle nur leicht abzudrücken, nicht zu reiben (Hämatomgefahr).",
     "tier": "common",
-    "study_order": 4140,
+    "study_order": 7311,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Heparinspritzen",
     "id": "md-1865",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.64
   },
   {
     "type": "noun",
@@ -4340,14 +4434,15 @@
     "notes": "Pflegerische Anleitung und Dokumentation der sicheren Durchführung sind vor Entlassung Standard.",
     "common_mistake": "Aussprache: '-injektion' wird wie '-injektsion' gesprochen.",
     "tier": "common",
-    "study_order": 4143,
+    "study_order": 5120,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Selbstinjektion",
     "id": "md-1866",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.29
   },
   {
     "type": "noun",
@@ -4387,14 +4482,15 @@
     "notes": "Immer mindestens 2–3 Fingerbreit Abstand zum Bauchnabel und zu Operationsnarben halten; Einstichstelle täglich wechseln.",
     "common_mistake": "Viele Patienten drücken die Hautfalte zu fest zusammen – besser sanft anheben.",
     "tier": "common",
-    "study_order": 2031,
+    "study_order": 8050,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bauchfalte",
     "id": "md-1867",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.37
   },
   {
     "type": "noun",
@@ -4434,14 +4530,15 @@
     "notes": "Zentraler Bestandteil der postoperativen Pneumonie- und Atelektasenprophylaxe, besonders nach Oberbauch- und Thorax-OPs.",
     "common_mistake": "Artikel ist 'das' (das Training).",
     "tier": "common",
-    "study_order": 4145,
+    "study_order": 2544,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Atemtraining",
     "id": "md-1868",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.07
   },
   {
     "type": "noun",
@@ -4481,14 +4578,15 @@
     "notes": "Professioneller als das umgangssprachliche 'Krücke'; wird in Klinik und Sanitätshaus standardmäßig verwendet.",
     "common_mistake": "Umgangssprachlich sagen Patienten oft 'Krücken', im professionellen Pflegegespräch bevorzugt man 'Gehstützen'.",
     "tier": "common",
-    "study_order": 2033,
+    "study_order": 4337,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Gehstützen",
     "id": "md-1869",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.53
   },
   {
     "type": "noun",
@@ -4528,14 +4626,15 @@
     "notes": "Standard-Hilfsmittel nach Hüft-TEP zur Vermeidung einer Hüftluxation; wird über das Sanitätshaus auf Rezept geliefert.",
     "common_mistake": "Oft fehlt das '-n-' in 'Toiletten-': korrekt 'Toilettensitzerhöhung'.",
     "tier": "common",
-    "study_order": 4147,
+    "study_order": 9070,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Toilettensitzerhöhung",
     "id": "md-1870",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.92
   },
   {
     "type": "noun",
@@ -4575,14 +4674,15 @@
     "notes": "Wichtiges Hilfsmittel zur Sturzprophylaxe im häuslichen Bad; für Badewannen gibt es alternativ einen Badewannenlifter oder ein Badewannenbrett.",
     "common_mistake": "Singular und Plural sind identisch: 'der Duschhocker' – 'die Duschhocker'.",
     "tier": "common",
-    "study_order": 2035,
+    "study_order": 6695,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Duschhocker",
     "id": "md-1871",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.85
   },
   {
     "type": "noun",
@@ -4622,13 +4722,14 @@
     "notes": "In Deutschland gibt es 5 Pflegegrade (seit 2017, früher 'Pflegestufen'). Die Begutachtung erfolgt durch den Medizinischen Dienst (MD).",
     "common_mistake": "Manche ältere Patienten sagen noch 'Pflegestufe' – heute gilt offiziell 'Pflegegrad'.",
     "tier": "common",
-    "study_order": 4150,
+    "study_order": 6050,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Pflegegrad",
     "id": "md-1872",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.04
   },
   {
     "type": "noun",
@@ -4668,14 +4769,15 @@
     "notes": "Unterschied im deutschen Sozialrecht: Medizinische Hilfsmittel zahlt die Krankenkasse, Pflegehilfsmittel die Pflegekasse.",
     "common_mistake": "Singular und Plural sind gleich ('das Pflegehilfsmittel' / 'die Pflegehilfsmittel').",
     "tier": "specialist",
-    "study_order": 6943,
+    "study_order": 7809,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Pflegehilfsmitteln",
     "id": "md-1873",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.46
   },
   {
     "type": "noun",
@@ -4715,7 +4817,7 @@
     "notes": "Wichtige Option im Entlassmanagement für alleinlebende ältere Patienten nach größeren OPs (über Pflegekasse oder bei fehlendem Pflegegrad über Krankenkasse nach § 39c SGB V).",
     "common_mistake": "Hat im Deutschen keinen gebräuchlichen Plural.",
     "tier": "common",
-    "study_order": 4152,
+    "study_order": 4822,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kurzzeitpflege",
@@ -4723,7 +4825,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.4
   },
   {
     "type": "noun",
@@ -4763,14 +4866,15 @@
     "notes": "Im Klinikalltag fast immer abgekürzt als 'AHB'. Kostenträger ist meist die Deutsche Rentenversicherung (DRV) oder die Krankenkasse.",
     "common_mistake": "Oft verwechselt mit einer allgemeinen 'Kur' – die AHB schließt direkt an einen Krankenhausaufenthalt an.",
     "tier": "specialist",
-    "study_order": 8268,
+    "study_order": 7722,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anschlussheilbehandlung",
     "id": "md-1875",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.49
   },
   {
     "type": "noun",
@@ -4810,13 +4914,14 @@
     "notes": "Wird im Krankenhaus vom ärztlichen Dienst und Sozialdienst gemeinsam vorbereitet; Patienten haben ein Wunsch- und Wahlrecht für die Klinik.",
     "common_mistake": "Bindestrichschreibung beachten: 'der Reha-Antrag', Plural 'die Reha-Anträge' (Umlaut!).",
     "tier": "common",
-    "study_order": 4154,
+    "study_order": 1007,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Reha-Antrag",
     "id": "md-1876",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.79
   },
   {
     "type": "noun",
@@ -4856,14 +4961,15 @@
     "notes": "Typischer Standardbegriff in Arztbriefen ('WV in 2 Wochen' oder 'WV bei Bedarf').",
     "common_mistake": "Wird im Entlassungsbrief oft mit 'WV' abgekürzt – sollte Patienten mündlich als 'Kontrolltermin' erklärt werden.",
     "tier": "common",
-    "study_order": 4157,
+    "study_order": 1276,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wiedervorstellung",
     "id": "md-1877",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.63
   },
   {
     "type": "noun",
@@ -4903,14 +5009,15 @@
     "notes": "Besonders relevant nach Gefäß-, Schilddrüsen-, Bauch- und Tonsillektomie-Operationen sowie unter Antikoagulation.",
     "common_mistake": "Fugen-s nicht vergessen: 'Nachblutungszeichen' (nicht 'Nachblutungzeichen').",
     "tier": "specialist",
-    "study_order": 8270,
+    "study_order": 9159,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Nachblutungszeichen",
     "id": "md-1878",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.67
   },
   {
     "type": "noun",
@@ -4950,7 +5057,7 @@
     "notes": "Die 5 klassischen Entzündungszeichen (Rubor, Calor, Tumor, Dolor, Functio laesa) im Patientengespräch immer in Alltagssprache übersetzen.",
     "common_mistake": "Wird meist im Plural verwendet ('die Infektionszeichen').",
     "tier": "common",
-    "study_order": 4159,
+    "study_order": 2840,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Infektionszeichen",
@@ -4958,7 +5065,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.96
   },
   {
     "type": "noun",
@@ -4998,14 +5106,15 @@
     "notes": "Hilfreich bei schrittweiser Reduktion postoperativer Analgetika (z. B. nach Gelenkersatz oder Wirbelsäulen-OP).",
     "common_mistake": "Plural ist 'die Schmerztagebücher' (mit Umlaut).",
     "tier": "common",
-    "study_order": 4161,
+    "study_order": 2416,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Schmerztagebuch",
     "id": "md-1880",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.11
   },
   {
     "type": "noun",
@@ -5045,14 +5154,15 @@
     "notes": "Bei Herz- oder Niereninsuffizienz unbedingt klären, ob eine Trinkmengenbeschränkung vorliegt, bevor zum 'viel Trinken' geraten wird.",
     "common_mistake": "Nicht 'Trinkungsmengen' – korrekt 'Trinkmenge'.",
     "tier": "common",
-    "study_order": 2036,
+    "study_order": 6698,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Trinkmenge",
     "id": "md-1881",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.85
   },
   {
     "type": "noun",
@@ -5092,14 +5202,15 @@
     "notes": "Wird orthopädisch (Nullbelastung/Entlastung) sowie psychosozial (Entlastung pflegender Angehöriger) verwendet.",
     "common_mistake": "Nicht mit 'Entlassung' (discharge) verwechseln – nur ein Buchstabe Unterschied!",
     "tier": "common",
-    "study_order": 4164,
+    "study_order": 1011,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Entlastung",
     "id": "md-1882",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.79
   },
   {
     "type": "noun",
@@ -5139,14 +5250,15 @@
     "notes": "Fördert Durchblutung, Gelenkbeweglichkeit und Muskelkraft nach chirurgischen Eingriffen.",
     "common_mistake": "Fugen-s nicht vergessen: 'Bewegungsübung' (nicht 'Bewegungübung').",
     "tier": "common",
-    "study_order": 2038,
+    "study_order": 2123,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bewegungsübungen",
     "id": "md-1883",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.23
   },
   {
     "type": "noun",
@@ -5186,14 +5298,15 @@
     "notes": "In Deutschland übernimmt der Hausarzt nach der stationären Entlassung die Weiterverordnung von Medikamenten, Arbeitsunfähigkeitsbescheinigungen (AU) und Wundkontrollen.",
     "common_mistake": "Artikel ist 'der' (der Termin).",
     "tier": "common",
-    "study_order": 2040,
+    "study_order": 4242,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hausarzttermin",
     "id": "md-1884",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.55
   },
   {
     "type": "verb",
@@ -5237,14 +5350,15 @@
     "notes": "Kann sowohl reflexiv ('sich schonen') als auch transitiv ('den Rücken schonen') verwendet werden.",
     "common_mistake": "Häufig wird 'schonen' mit 'schützen' verwechselt: 'schonen' bedeutet weniger belasten/ausruhen.",
     "tier": "common",
-    "study_order": 1628,
+    "study_order": 908,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "schonen",
     "id": "md-1885",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.83
   },
   {
     "type": "verb",
@@ -5288,14 +5402,15 @@
     "notes": "Narbenmassage verhindert Verklebungen mit dem Unterhautgewebe; bei Thromboseverdacht am Bein ist Massieren streng verboten (Emboliegefahr!).",
     "common_mistake": "Verben auf '-ieren' bilden das Partizip II ohne 'ge-': 'massiert' (nicht 'gemassiert').",
     "tier": "common",
-    "study_order": 1631,
+    "study_order": 1421,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "massieren",
     "id": "md-1886",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.54
   },
   {
     "type": "verb",
@@ -5339,13 +5454,14 @@
     "notes": "In der Chirurgie ist kurzes Abduschen (ohne Seife direkt auf der Wunde) meist früh erlaubt, Vollbäder erst nach vollständiger Wundheilung.",
     "common_mistake": "Trennbares Verb: 'Duschen Sie die Stelle vorsichtig ab.'",
     "tier": "common",
-    "study_order": 1633,
+    "study_order": 5983,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "abduschen",
     "id": "md-1887",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.05
   },
   {
     "type": "adj",
@@ -5384,14 +5500,15 @@
     "notes": "Nicht steigerbar. Immer klären, wie viel Kilogramm genau erlaubt sind (meist 15–20 kg oder halbes Körpergewicht).",
     "common_mistake": "Immer als ein Wort schreiben ('teilbelastbar').",
     "tier": "common",
-    "study_order": 4532,
+    "study_order": 6200,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "teilbelastbar",
     "id": "md-1888",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.0
   },
   {
     "type": "adj",
@@ -5430,14 +5547,15 @@
     "notes": "Eines der häufigsten Adjektive in der chirurgischen Pflegedokumentation und im Entlassungsbrief.",
     "common_mistake": "Gegenteil im Befund ist 'gerötet', 'gereizt' oder 'entzündlich verändert'.",
     "tier": "common",
-    "study_order": 4534,
+    "study_order": 3191,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "reizfrei",
     "id": "md-1889",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.84
   },
   {
     "type": "adj",
@@ -5478,14 +5596,15 @@
     "notes": "Beschreibt in der Reha und Pflegeberatung Lösungen, die Patienten zu Hause realistisch umsetzen können.",
     "common_mistake": "Fugen-s nicht vergessen: 'alltagstauglich' (nicht 'alltagtauglich').",
     "tier": "common",
-    "study_order": 4535,
+    "study_order": 3775,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "alltagstauglich",
     "id": "md-1890",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.68
   },
   {
     "type": "phrase",
@@ -5524,14 +5643,15 @@
     "notes": "Standardanweisung nach Viszeral- und Hernienchirurgie zur Vorbeugung eines Narbenbruchs.",
     "common_mistake": "Im Deutschen sagt man 'nicht schwer heben', nicht 'keine schweren Sachen heben' (letzteres ist umgangssprachlicher, beides verständlich).",
     "tier": "common",
-    "study_order": 1493,
+    "study_order": 1448,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "heben Sie in den ersten sechs Wochen nicht schwer",
     "id": "md-1891",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.01
   },
   {
     "type": "phrase",
@@ -5570,13 +5690,14 @@
     "notes": "Konkrete, patientengerechte Aufklärung über lokale Infektionszeichen.",
     "common_mistake": "'achten auf' verlangt den Akkusativ ('auf Rötung oder Überwärmung').",
     "tier": "common",
-    "study_order": 3018,
+    "study_order": 8419,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Rötung oder Überwärmung",
     "id": "md-1892",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.63
   },
   {
     "type": "phrase",
@@ -5615,14 +5736,15 @@
     "notes": "Gilt bei reizfreien, primär verschlossenen Wunden oft ab dem 2. postoperativen Tag (je nach Klinikstandard).",
     "common_mistake": "Immer klar zwischen 'duschen' (erlaubt) und 'baden' (noch verboten) unterscheiden.",
     "tier": "common",
-    "study_order": 1495,
+    "study_order": 1509,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ab morgen wieder kurz duschen",
     "id": "md-1893",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.97
   },
   {
     "type": "phrase",
@@ -5661,14 +5783,15 @@
     "notes": "In der Regel erst 2–4 Wochen postoperativ bzw. nach sicherem Wundverschluss wieder erlaubt.",
     "common_mistake": "'verzichten' steht immer mit 'auf + Akkusativ'.",
     "tier": "common",
-    "study_order": 3020,
+    "study_order": 8962,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "verzichten Sie noch auf Vollbäder und Sauna",
     "id": "md-1894",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.42
   },
   {
     "type": "phrase",
@@ -5707,13 +5830,14 @@
     "notes": "Essenzielle Sicherheitsanweisung (Safety-Netting) am Ende jedes Entlassungsgesprächs.",
     "common_mistake": "Reflexivpronomen nicht vergessen: 'Melden Sie sich...' (nicht 'Melden Sie...').",
     "tier": "common",
-    "study_order": 1498,
+    "study_order": 1989,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "melden Sie sich sofort bei Fieber oder starken Schmerzen",
     "id": "md-1895",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.8
   },
   {
     "type": "phrase",
@@ -5752,14 +5876,15 @@
     "notes": "Vorgangspassiv ('werden gezogen') ist im Klinikalltag besonders gebräuchlich und höflich.",
     "common_mistake": "Im Deutschen werden Fäden 'gezogen' (nicht 'geschnitten' oder 'genommen').",
     "tier": "common",
-    "study_order": 1500,
+    "study_order": 3593,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Die Fäden werden in zehn Tagen beim Hausarzt gezogen",
     "id": "md-1896",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.31
   },
   {
     "type": "phrase",
@@ -5798,14 +5923,15 @@
     "notes": "Patienten immer zeigen, wie die Sicherheitskappe nach der Injektion einrastet.",
     "common_mistake": "'in die Bauchfalte' steht im Akkusativ (Richtung: wohin?).",
     "tier": "common",
-    "study_order": 3023,
+    "study_order": 9102,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Spritzen Sie das Heparin einmal täglich in die Bauchfalte",
     "id": "md-1897",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.35
   },
   {
     "type": "phrase",
@@ -5844,14 +5970,15 @@
     "notes": "Wichtig: Bei Schmerzen, Taubheitsgefühl oder bläulicher Verfärbung der Zehen sofort ausziehen und ärztlich prüfen lassen.",
     "common_mistake": "'konsequent' bedeutet im Deutschen 'regelmäßig und zuverlässig', nicht 'streng'.",
     "tier": "common",
-    "study_order": 3025,
+    "study_order": 7813,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "tragen Sie die Thrombosestrümpfe tagsüber konsequent",
     "id": "md-1898",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.92
   },
   {
     "type": "phrase",
@@ -5890,14 +6017,15 @@
     "notes": "Häufige Empfehlung nach Cholezystektomie, Appendektomie und anderen abdominalchirurgischen Eingriffen.",
     "common_mistake": "'mit' verlangt den Dativ: 'mit leichter Schonkost' (weiblich Dativ ohne Artikel -> -er).",
     "tier": "common",
-    "study_order": 1502,
+    "study_order": 7522,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beginnen Sie langsam mit leichter Schonkost",
     "id": "md-1899",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.01
   },
   {
     "type": "phrase",
@@ -5936,14 +6064,15 @@
     "notes": "Nur empfehlen, wenn keine ärztliche Trinkmengenbeschränkung (z. B. bei Herz- oder Niereninsuffizienz) besteht.",
     "common_mistake": "'anderthalb' und 'eineinhalb' sind völlig gleichbedeutend (1,5).",
     "tier": "common",
-    "study_order": 1505,
+    "study_order": 2900,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "über den Tag verteilt mindestens anderthalb Liter",
     "id": "md-1900",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.57
   },
   {
     "type": "phrase",
@@ -5982,13 +6111,14 @@
     "notes": "Patientenfreundliche Alternative zum fachlicheren 'hochlagern'.",
     "common_mistake": "Trennbares Verb 'hochlegen': 'Legen Sie ... hoch.'",
     "tier": "common",
-    "study_order": 1507,
+    "study_order": 5324,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Legen Sie das operierte Bein regelmäßig hoch",
     "id": "md-1901",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.8
   },
   {
     "type": "phrase",
@@ -6027,14 +6157,15 @@
     "notes": "Standard-Mobilisationstechnik ('En-bloc-Aufstehen') nach Bauch-, Thorax- und Wirbelsäulenoperationen.",
     "common_mistake": "Präposition ist 'über die Seite' (Akkusativ), nicht 'mit der Seite'.",
     "tier": "common",
-    "study_order": 1509,
+    "study_order": 209,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "stehen Sie bitte langsam über die Seite auf",
     "id": "md-1902",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.75
   },
   {
     "type": "phrase",
@@ -6073,7 +6204,7 @@
     "notes": "Wichtig gegen Stürze und Überlastung bei verordneter Teilbelastung.",
     "common_mistake": "'unbedingt' verstärkt die Dringlichkeit freundlich aber bestimmt.",
     "tier": "common",
-    "study_order": 3027,
+    "study_order": 9493,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Nutzen Sie beim Gehen unbedingt beide Unterarmgehstützen",
@@ -6081,7 +6212,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.1
   },
   {
     "type": "phrase",
@@ -6120,14 +6252,15 @@
     "notes": "Klassische postoperative Pneumonieprophylaxe; Patienten darauf hinweisen, langsam einzuatmen und kurz die Luft anzuhalten.",
     "common_mistake": "'stündlich' gilt für die wachen Stunden des Tages (nicht nachts aufwecken).",
     "tier": "common",
-    "study_order": 3030,
+    "study_order": 6474,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "stündlich zehn tiefe Atemzüge mit dem Atemtrainer",
     "id": "md-1904",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.46
   },
   {
     "type": "phrase",
@@ -6166,14 +6299,15 @@
     "notes": "In Hessen/Deutschland erhält der Patient bei Entlassung meist einen vorläufigen Entlassungsbrief (inkl. Medikationsplan), der endgültige Brief folgt oft per Post.",
     "common_mistake": "'bereitliegen' ist ein trennbares Verb: 'Der Brief liegt bereit.'",
     "tier": "common",
-    "study_order": 1512,
+    "study_order": 5199,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Entlassungsbrief liegt für den Hausarzt bereit",
     "id": "md-1905",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.84
   },
   {
     "type": "phrase",
@@ -6212,13 +6346,14 @@
     "notes": "Schlüsselfrage im Rahmen des gesetzlichen Entlassmanagements, möglichst schon bei Aufnahme oder früh im Verlauf stellen.",
     "common_mistake": "Relativsatz: 'jemanden, der Sie unterstützen kann' (Akkusativ 'jemanden', Nominativ 'der').",
     "tier": "common",
-    "study_order": 1514,
+    "study_order": 372,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "jemanden, der Sie unterstützen kann",
     "id": "md-1906",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 4.6
   },
   {
     "type": "phrase",
@@ -6257,13 +6392,14 @@
     "notes": "Behandlungspflege (z. B. Verbandswechsel, s.c.-Injektionen, Kompressionsstrümpfe anziehen) wird in Deutschland über 'Häusliche Krankenpflege' (HKP) verordnet.",
     "common_mistake": "'ambulanter Pflegedienst' (männlich) -> Akkusativ 'einen ambulanten Pflegedienst'.",
     "tier": "common",
-    "study_order": 3032,
+    "study_order": 5275,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "einen ambulanten Pflegedienst",
     "id": "md-1907",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.81
   },
   {
     "type": "phrase",
@@ -6302,13 +6438,14 @@
     "notes": "Gute Schmerztherapie ermöglicht frühe Mobilisation und tiefes Durchatmen; auch auf Magenschutz (PPI) hinweisen, falls NSAR verordnet sind.",
     "common_mistake": "Trennbares Verb 'einnehmen': 'Nehmen Sie ... ein.'",
     "tier": "common",
-    "study_order": 1516,
+    "study_order": 3304,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Schmerzmittel regelmäßig nach Plan ein",
     "id": "md-1908",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.4
   },
   {
     "type": "phrase",
@@ -6347,14 +6484,15 @@
     "notes": "Wichtig zur Vermeidung von Rückfällen und Antibiotikaresistenzen.",
     "common_mistake": "'absetzen' ist trennbar: 'Setzen Sie ... nicht ab.'",
     "tier": "common",
-    "study_order": 3034,
+    "study_order": 3076,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "setzen Sie die Antibiotika bitte nicht vorzeitig ab",
     "id": "md-1909",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.49
   },
   {
     "type": "phrase",
@@ -6393,13 +6531,14 @@
     "notes": "Kurzer, einprägsamer Merksatz für alle chirurgischen Patienten.",
     "common_mistake": "Im Deutschen 'sauber und trocken halten' (nicht 'behalten').",
     "tier": "common",
-    "study_order": 1519,
+    "study_order": 2330,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Halten Sie die Wunde sauber und trocken",
     "id": "md-1910",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.7
   },
   {
     "type": "phrase",
@@ -6438,14 +6577,15 @@
     "notes": "Praktische Umsetzung der Händehygiene für die häusliche Wundversorgung.",
     "common_mistake": "Artikel ist 'das Pflaster' (Neutrum).",
     "tier": "common",
-    "study_order": 1521,
+    "study_order": 3720,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "wechseln Sie das Pflaster bitte nur mit sauberen Händen",
     "id": "md-1911",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.26
   },
   {
     "type": "phrase",
@@ -6484,13 +6624,14 @@
     "notes": "Kratzen kann Krusten lösen und Bakterien in die frische Wunde einbringen.",
     "common_mistake": "Im Deutschen 'kratzen an + Dativ' ('an der Wunde').",
     "tier": "common",
-    "study_order": 1523,
+    "study_order": 3772,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "kratzen Sie nicht an der Wunde, auch wenn sie juckt",
     "id": "md-1912",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.24
   },
   {
     "type": "phrase",
@@ -6529,14 +6670,15 @@
     "notes": "Bei Gefühlsstörungen (Neuropathie) oder arterieller Verschlusskrankheit besonders vorsichtig kühlen.",
     "common_mistake": "'mehrmals täglich' (ohne 'am') oder 'mehrmals am Tag'.",
     "tier": "common",
-    "study_order": 1526,
+    "study_order": 5578,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "kühlen Sie die geschwollene Stelle mehrmals täglich für zehn Minuten",
     "id": "md-1913",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.71
   },
   {
     "type": "phrase",
@@ -6575,13 +6717,14 @@
     "notes": "Übersetzt das ärztliche 'schmerzadaptierte Belastung' in klare Patientenkommunikation.",
     "common_mistake": "'bis zur Schmerzgrenze' (zu + der = zur, Dativ weiblich).",
     "tier": "common",
-    "study_order": 3037,
+    "study_order": 6171,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Belasten Sie das operierte Bein zunächst nur bis zur Schmerzgrenze",
     "id": "md-1914",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.55
   },
   {
     "type": "phrase",
@@ -6620,14 +6763,15 @@
     "notes": "Wichtiger rechtlicher und versicherungstechnischer Hinweis in Deutschland (Fahrtüchtigkeit nach OP und unter Analgetika/Opioiden).",
     "common_mistake": "'Auto fahren' wird heute getrennt geschrieben (oder 'autofahren' als Nomen 'das Autofahren').",
     "tier": "common",
-    "study_order": 1528,
+    "study_order": 828,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Fahren Sie bitte erst wieder Auto, wenn der Arzt es erlaubt",
     "id": "md-1915",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.31
   },
   {
     "type": "phrase",
@@ -6666,13 +6810,14 @@
     "notes": "'zeitnah' ist ein sehr beliebtes, professionelles Wort im deutschen Gesundheitswesen für 'bald / innerhalb weniger Tage'.",
     "common_mistake": "'einen Termin vereinbaren' (gehoben/professionell) vs. 'einen Termin ausmachen' (alltäglich).",
     "tier": "common",
-    "study_order": 3039,
+    "study_order": 7194,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "vereinbaren Sie bitte zeitnah einen Termin zur Wundkontrolle",
     "id": "md-1916",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.18
   },
   {
     "type": "phrase",
@@ -6711,14 +6856,15 @@
     "notes": "In ganz Deutschland (inkl. Hessen) gilt 112 für lebensbedrohliche Notfälle und 116117 für den ärztlichen Bereitschaftsdienst.",
     "common_mistake": "Immer klar zwischen 112 (Notarzt/Rettungsdienst) und 116117 (ärztlicher Bereitschaftsdienst) unterscheiden.",
     "tier": "common",
-    "study_order": 3041,
+    "study_order": 7181,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "rufen Sie sofort den Notruf 112",
     "id": "md-1917",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.18
   },
   {
     "type": "phrase",
@@ -6757,14 +6903,15 @@
     "notes": "Sehr wichtig nach Hernien-, Viszeral-, Proktologie- und Gefäß-OPs sowie unter Opioid-Schmerzmitteln (Obstipationsprophylaxe).",
     "common_mistake": "'das Pressen' ist ein substantiviertes Verb (Neutrum -> 'starkes Pressen').",
     "tier": "common",
-    "study_order": 3044,
+    "study_order": 4845,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Vermeiden Sie beim Stuhlgang starkes Pressen",
     "id": "md-1918",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.94
   },
   {
     "type": "phrase",
@@ -6803,14 +6950,15 @@
     "notes": "Klassische chirurgische Pflegemaßnahme (Gegendruck / Wundschienung) nach Laparotomie und Thorakotomie.",
     "common_mistake": "'gegen' verlangt immer den Akkusativ ('gegen den Bauch').",
     "tier": "common",
-    "study_order": 3046,
+    "study_order": 4629,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ein Kissen leicht gegen den Bauch",
     "id": "md-1919",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.01
   },
   {
     "type": "phrase",
@@ -6849,14 +6997,15 @@
     "notes": "Verhindert Wundheilungsstörungen durch zu frühes Auftragen von Salben auf frische Nähte.",
     "common_mistake": "'erst, wenn...' betont die zeitliche Bedingung ('not until').",
     "tier": "common",
-    "study_order": 3048,
+    "study_order": 7030,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "cremen Sie die Narbe erst ein, wenn sie vollständig geschlossen ist",
     "id": "md-1920",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.22
   },
   {
     "type": "phrase",
@@ -6895,13 +7044,14 @@
     "notes": "In deutschen Krankenhäusern kümmert sich der Sozialdienst (oft auch 'Case Management') um AHB, Pflegegrad, Hilfsmittel und Kurzzeitpflege.",
     "common_mistake": "'Antrag auf + Akkusativ' ('Antrag auf eine Anschlussheilbehandlung').",
     "tier": "common",
-    "study_order": 3051,
+    "study_order": 8886,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Antrag auf eine Anschlussheilbehandlung",
     "id": "md-1921",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.47
   },
   {
     "type": "phrase",
@@ -6940,13 +7090,14 @@
     "notes": "In Deutschland hat jeder Patient mit mindestens 3 verordneten Medikamenten Anspruch auf den bundeseinheitlichen Medikationsplan (BMP).",
     "common_mistake": "'Medikationsplan' (nicht 'Medikamentenplan', obwohl letzteres umgangssprachlich auch vorkommt).",
     "tier": "common",
-    "study_order": 3053,
+    "study_order": 8318,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "aktueller Medikationsplan mit allen Einnahmezeiten",
     "id": "md-1922",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.69
   },
   {
     "type": "phrase",
@@ -6985,14 +7136,15 @@
     "notes": "Konkrete Beschreibung einer möglichen Wundinfektion oder Nahtdehiszenz.",
     "common_mistake": "Verb 'nässen' (3. Person Singular: 'die Wunde nässt') – nicht mit 'nass machen' verwechseln.",
     "tier": "common",
-    "study_order": 3055,
+    "study_order": 8330,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "plötzlich nässt oder riecht",
     "id": "md-1923",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.68
   },
   {
     "type": "phrase",
@@ -7031,14 +7183,15 @@
     "notes": "Motivierende, realistische Anleitung für die postoperative Mobilisation zu Hause.",
     "common_mistake": "'Schritt für Schritt' wird ohne Artikel verwendet.",
     "tier": "common",
-    "study_order": 3058,
+    "study_order": 8571,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Steigern Sie Ihre tägliche Gehstrecke Schritt für Schritt",
     "id": "md-1924",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.56
   },
   {
     "type": "phrase",
@@ -7077,14 +7230,15 @@
     "notes": "Professioneller Abschluss des pflegerischen Entlassungsgesprächs (ideal in Kombination mit der Teach-Back-Methode).",
     "common_mistake": "Präposition ist 'Fragen zu + Dativ' ('zu den Verhaltensregeln').",
     "tier": "common",
-    "study_order": 1530,
+    "study_order": 4819,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Patient Education & Rehab Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Fragen zu den Verhaltensregeln für zu Hause",
     "id": "md-1925",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.96
   },
   {
     "type": "noun",
@@ -7120,7 +7274,7 @@
     "notes": "Wird im klinischen Alltag meist als 'HF-Chirurgie' abgekürzt; Alkohol-Desinfektionsmittel müssen vor Aktivierung vollständig abgetrocknet sein (Brandgefahr).",
     "common_mistake": "Singularwort ohne gebräuchlichen Plural.",
     "tier": "specialist",
-    "study_order": 8271,
+    "study_order": 7682,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hochfrequenzchirurgie",
@@ -7128,7 +7282,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.5
   },
   {
     "type": "noun",
@@ -7168,14 +7323,15 @@
     "notes": "Enthält typischerweise Monitor, Kameraprozessor, Kaltlichtquelle, Insufflator und Dokumentationssystem.",
     "common_mistake": "Plural mit Umlaut: die Laparoskopietürme (nicht -turme).",
     "tier": "specialist",
-    "study_order": 6944,
+    "study_order": 9044,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Laparoskopieturm",
     "id": "md-1927",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.99
   },
   {
     "type": "noun",
@@ -7211,13 +7367,14 @@
     "notes": "Leitet CO2-Gas in die Bauchhöhle (Pneumoperitoneum); immer auf ausreichenden Füllstand der CO2-Flasche und intakten Sterilfilter achten.",
     "common_mistake": "Plural lautet 'die Insufflatoren' (Betonung auf '-to-').",
     "tier": "specialist",
-    "study_order": 8273,
+    "study_order": 9601,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Insufflator",
     "id": "md-1928",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7253,14 +7410,15 @@
     "notes": "Trotz des Namens 'Kaltlicht' wird das Ende des Lichtleiterkabels extrem heiß und kann OP-Tücher entzünden oder Haut verbrennen!",
     "common_mistake": "Oft wird unterschätzt, dass die Kaltlichtquelle dennoch erhebliche Hitze am Kabelende erzeugt.",
     "tier": "specialist",
-    "study_order": 6945,
+    "study_order": 6058,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kaltlichtquelle",
     "id": "md-1929",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.04
   },
   {
     "type": "noun",
@@ -7296,13 +7454,14 @@
     "notes": "Die Farbcodierung der Magazine (z. B. weiß für Gefäße, blau für normales Gewebe, grün für dickes Gewebe) richtet sich nach der Gewebedicke.",
     "common_mistake": "Im Deutschen maskulin ('der Endostapler'), Plural unverändert ('die Endostapler').",
     "tier": "specialist",
-    "study_order": 8275,
+    "study_order": 8079,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Endostapler",
     "id": "md-1930",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.37
   },
   {
     "type": "noun",
@@ -7338,14 +7497,15 @@
     "notes": "Arbeitet mit hochfrequenten mechanischen Schwingungen statt Strom durch den Patienten; keine Neutralelektrode erforderlich.",
     "common_mistake": "Artikel ist 'das' (wie 'das Skalpell').",
     "tier": "specialist",
-    "study_order": 8276,
+    "study_order": 6935,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ultraschallskalpell",
     "id": "md-1931",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.78
   },
   {
     "type": "noun",
@@ -7381,14 +7541,15 @@
     "notes": "Spülflüssigkeit (meist NaCl 0,9 % oder Ringer) sollte körperwarm sein, um Hypothermie des Patienten zu vermeiden.",
     "common_mistake": "Bindestriche nicht vergessen: Saug-Spül-System.",
     "tier": "specialist",
-    "study_order": 6946,
+    "study_order": 4222,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Saug-Spül-System",
     "id": "md-1932",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.56
   },
   {
     "type": "noun",
@@ -7428,14 +7589,15 @@
     "notes": "In der Orthopädie/Unfallchirurgie üblich; maximale Ischämiezeit (meist 120 Minuten) strikt überwachen und Haut darunter faltenfrei polstern, damit kein Desinfektionsmittel einläuft.",
     "common_mistake": "Unterschied zur Blutleere: Bei der Blutleere wird die Extremität vorher zusätzlich mit einer Esmarch-Binde ausgewickelt.",
     "tier": "specialist",
-    "study_order": 6947,
+    "study_order": 3460,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Blutsperre",
     "id": "md-1933",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.77
   },
   {
     "type": "noun",
@@ -7475,14 +7637,15 @@
     "notes": "Mobiler Bildwandler für intraoperative Röntgendurchleuchtung, besonders in der Unfallchirurgie, Orthopädie und Gefäßchirurgie; Fachkunde Strahlenschutz beachten.",
     "common_mistake": "Plural ist 'die C-Bögen' (mit Umlaut).",
     "tier": "specialist",
-    "study_order": 6948,
+    "study_order": 451,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "C-Bogen",
     "id": "md-1934",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.23
   },
   {
     "type": "noun",
@@ -7518,7 +7681,7 @@
     "notes": "In Deutschland gesetzlich in der Strahlenschutzverordnung (StrlSchV) geregelt; Grundprinzipien: Abstand, Abschirmung, Zeitbegrenzung.",
     "common_mistake": "Singularwort ohne Plural.",
     "tier": "specialist",
-    "study_order": 6949,
+    "study_order": 3163,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Strahlenschutz",
@@ -7526,7 +7689,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.85
   },
   {
     "type": "noun",
@@ -7562,14 +7726,15 @@
     "notes": "Standard in der Neurochirurgie, HNO, Augenheilkunde und plastischen Chirurgie; immer vor dem sterilen Beziehen ausbalancieren.",
     "common_mistake": "Artikel richtet sich nach dem Grundwort: 'das' OP-Mikroskop.",
     "tier": "specialist",
-    "study_order": 6950,
+    "study_order": 1970,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "OP-Mikroskop",
     "id": "md-1936",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.29
   },
   {
     "type": "noun",
@@ -7605,14 +7770,15 @@
     "notes": "Häufig bei Wirbelsäulen-, Gelenkersatz- und neurochirurgischen Eingriffen; niemand darf in die Sichtlinie der optischen Kamera treten.",
     "common_mistake": "Artikel ist 'das' (wegen '-system').",
     "tier": "specialist",
-    "study_order": 6951,
+    "study_order": 2815,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Navigationssystem",
     "id": "md-1937",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.97
   },
   {
     "type": "noun",
@@ -7648,13 +7814,14 @@
     "notes": "In deutschen Kliniken weit verbreitet (z. B. Da-Vinci-System in Urologie, Gynäkologie und Viszeralchirurgie); spezielles Notfall-Abdocken muss jedes Team beherrschen.",
     "common_mistake": "Plural ist 'die OP-Roboter' (ohne '-s').",
     "tier": "specialist",
-    "study_order": 6952,
+    "study_order": 658,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "OP-Roboters",
     "id": "md-1938",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.04
   },
   {
     "type": "noun",
@@ -7690,14 +7857,15 @@
     "notes": "Im OP-Alltag oft kurz 'CO2-Flasche' genannt; Gasflaschen müssen immer gegen Umfallen gesichert sein.",
     "common_mistake": "Nicht mit Sauerstoffflaschen verwechseln (Farbkennzeichnung beachten: CO2 ist grau).",
     "tier": "specialist",
-    "study_order": 6953,
+    "study_order": 5065,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kohlendioxidflasche",
     "id": "md-1939",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.32
   },
   {
     "type": "noun",
@@ -7733,13 +7901,14 @@
     "notes": "Wichtig für die intraoperative Bilanzierung des Blutverlustes (abzüglich verwendeter Spüllösung).",
     "common_mistake": "Immer 'das' Absauggerät.",
     "tier": "common",
-    "study_order": 2041,
+    "study_order": 9223,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Absauggerät",
     "id": "md-1940",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7775,13 +7944,14 @@
     "notes": "Wird sowohl für schnelle Volumengabe als auch für die arterielle Druckmessung genutzt; Luftemboliegefahr bei nicht entlüfteten Beuteln!",
     "common_mistake": "Lang, aber regelmäßig zusammengesetzt: Druck + Infusion + s + Manschette.",
     "tier": "specialist",
-    "study_order": 8278,
+    "study_order": 9604,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Druckinfusionsmanschette",
     "id": "md-1941",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7817,14 +7987,15 @@
     "notes": "Neutrale, herstellerunabhängige Bezeichnung für den umgangssprachlich oft 'Perfusor' genannten Pumpentyp.",
     "common_mistake": "Bei Wechsel von Katecholaminen immer überlappend arbeiten, um Blutdruckabfälle zu vermeiden.",
     "tier": "specialist",
-    "study_order": 6954,
+    "study_order": 4001,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Spritzenpumpe",
     "id": "md-1942",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.63
   },
   {
     "type": "noun",
@@ -7860,14 +8031,15 @@
     "notes": "Wichtiger Baustein des perioperativen Wärmemanagements; Blutprodukte dürfen nicht überhitzt werden (Hämolysegefahr über ca. 41–42 °C).",
     "common_mistake": "Artikel ist maskulin: 'der' Infusionswärmer.",
     "tier": "specialist",
-    "study_order": 6955,
+    "study_order": 6016,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Infusionswärmer",
     "id": "md-1943",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.05
   },
   {
     "type": "noun",
@@ -7903,7 +8075,7 @@
     "notes": "Alarme dürfen niemals dauerhaft stummgeschaltet werden; akustische Signale dienen der unmittelbaren Patientensicherheit.",
     "common_mistake": "Plural im technischen Deutsch meist 'die Patientenmonitore' (auch 'Patientenmonitoren').",
     "tier": "common",
-    "study_order": 2043,
+    "study_order": 2980,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Patientenmonitor",
@@ -7911,7 +8083,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.91
   },
   {
     "type": "noun",
@@ -7947,7 +8120,7 @@
     "notes": "Unverzichtbarer Standard bei jeder Allgemeinanästhesie; misst das endtidale CO2 (etCO2, Normbereich ca. 35–45 mmHg).",
     "common_mistake": "Rechtschreibung mit 'f' oder 'ph' (Kapnografie / Kapnographie); heute wird meist 'Kapnografie' bevorzugt.",
     "tier": "specialist",
-    "study_order": 8280,
+    "study_order": 9609,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kapnografie",
@@ -7955,7 +8128,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -7991,14 +8165,15 @@
     "notes": "Dunkler Nagellack, kalte Extremitäten oder gleichzeitige Blutdruckmessung am selben Arm können die Messung verfälschen.",
     "common_mistake": "Artikel ist 'das' Pulsoximeter (nicht 'der').",
     "tier": "common",
-    "study_order": 2045,
+    "study_order": 8531,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Pulsoximeter",
     "id": "md-1946",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.19
   },
   {
     "type": "noun",
@@ -8034,13 +8209,14 @@
     "notes": "Täglicher Gerätetest nach Medizinprodukte-Betreiberverordnung (MPBetreibV) ist zwingend vorgeschrieben und muss dokumentiert werden.",
     "common_mistake": "Immer neutral: 'das' Narkosegerät.",
     "tier": "specialist",
-    "study_order": 6956,
+    "study_order": 8705,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Narkosegerät",
     "id": "md-1947",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.13
   },
   {
     "type": "noun",
@@ -8076,14 +8252,15 @@
     "notes": "Ermöglicht eine indirekte, vergrößerte Sicht auf die Stimmritze über einen Bildschirm; reduziert Fehlintubationen.",
     "common_mistake": "Artikel ist 'das' (alle Zusammensetzungen auf '-skop' sind neutral).",
     "tier": "specialist",
-    "study_order": 8281,
+    "study_order": 9611,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Videolaryngoskop",
     "id": "md-1948",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -8119,13 +8296,14 @@
     "notes": "Wichtig bei Thoraxoperationen und schwierigen Intubationen; Einmal-Bronchoskope gewinnen wegen der Hygiene im OP zunehmend an Bedeutung.",
     "common_mistake": "Immer 'das' Bronchoskop.",
     "tier": "specialist",
-    "study_order": 8283,
+    "study_order": 9175,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bronchoskop",
     "id": "md-1949",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.61
   },
   {
     "type": "noun",
@@ -8161,13 +8339,14 @@
     "notes": "Standardoptik in der Orthopädie/Unfallchirurgie (Knie, Schulter, Sprunggelenk); beim Instrumentieren immer am Okular und nicht am Schaft halten.",
     "common_mistake": "Immer 'das' Arthroskop.",
     "tier": "specialist",
-    "study_order": 8285,
+    "study_order": 9614,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Arthroskop",
     "id": "md-1950",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -8203,7 +8382,7 @@
     "notes": "Wichtig zur Vermeidung von Plexus-brachialis-Läsionen: Arm niemals über 90 Grad abspreizen und Handfläche nach oben (Supination) lagern.",
     "common_mistake": "Plural unverändert: die Armausleger.",
     "tier": "specialist",
-    "study_order": 6957,
+    "study_order": 6805,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Armausleger",
@@ -8211,7 +8390,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.82
   },
   {
     "type": "noun",
@@ -8247,7 +8427,7 @@
     "notes": "Druck auf das Fibulaköpfchen (Nervus peroneus) unbedingt vermeiden; nach der OP beide Beine langsam und gleichzeitig absenken (Kreislaufabfall!).",
     "common_mistake": "Plural ist 'die Beinhalter' (ohne '-n').",
     "tier": "specialist",
-    "study_order": 6958,
+    "study_order": 4122,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beinhalter",
@@ -8255,7 +8435,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.59
   },
   {
     "type": "noun",
@@ -8291,14 +8472,15 @@
     "notes": "Typisch bei Thorax-, Nieren- und Hüfteingriffen; auf druckfreie Lagerung des unteren Ohrs, der Axilla und der Knie achten.",
     "common_mistake": "Seitenstützen an Symphyse und Kreuzbein immer gut abpolstern.",
     "tier": "specialist",
-    "study_order": 6959,
+    "study_order": 3644,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Seitenlagerung",
     "id": "md-1953",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.72
   },
   {
     "type": "noun",
@@ -8334,7 +8516,7 @@
     "notes": "Häufigste OP-Lagerung; Hauptdruckstellen sind Hinterkopf, Schulterblätter, Ellenbogen (N. ulnaris), Kreuzbein und Fersen.",
     "common_mistake": "Beine in Rückenlagerung niemals übereinanderschlagen (Thrombose- und Druckgefahr).",
     "tier": "common",
-    "study_order": 2046,
+    "study_order": 3619,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Rückenlagerung",
@@ -8342,7 +8524,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.72
   },
   {
     "type": "noun",
@@ -8378,14 +8561,15 @@
     "notes": "Kopftieflage verlagert Darmschlingen Richtung Zwerchfell und schafft Sicht im kleinen Becken; erhöht jedoch Hirn-, Augeninnen- und Beatmungsdruck.",
     "common_mistake": "Schulterstützen sind bei steiler Trendelenburg-Lagerung wegen Plexus-Schäden heute möglichst durch Vakuum- oder Antirutschmatten zu ersetzen.",
     "tier": "specialist",
-    "study_order": 8286,
+    "study_order": 5226,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Trendelenburg-Lagerung",
     "id": "md-1955",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.27
   },
   {
     "type": "noun",
@@ -8421,14 +8605,15 @@
     "notes": "Leitet Wärme über direkten Kontakt (Konduktion) zu; auf trockene, faltenfreie Unterlage achten, um Hautschäden zu verhindern.",
     "common_mistake": "Wärmematte (liegt unter dem Patienten) nicht mit Wärmedecke (liegt über dem Patienten) verwechseln.",
     "tier": "specialist",
-    "study_order": 6960,
+    "study_order": 4141,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wärmematte",
     "id": "md-1956",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.58
   },
   {
     "type": "noun",
@@ -8464,14 +8649,15 @@
     "notes": "In deutschen OP-Abteilungen gibt es getrennte Wärmeschränke oder Fächer für Wäsche und für Infusions-/Spüllösungen (Verfallsdatum nach Erwärmung markieren!).",
     "common_mistake": "Plural mit Umlaut: die Wärmeschränke.",
     "tier": "specialist",
-    "study_order": 6961,
+    "study_order": 8628,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wärmeschrank",
     "id": "md-1957",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.16
   },
   {
     "type": "noun",
@@ -8507,14 +8693,15 @@
     "notes": "Bei beschädigter Plombe, defektem Filter oder Restfeuchte im Container gilt das gesamte Sieb als unsteril und darf nicht verwendet werden.",
     "common_mistake": "Plural unverändert: die Sterilcontainer (ohne '-s').",
     "tier": "specialist",
-    "study_order": 6962,
+    "study_order": 5912,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Sterilcontainers",
     "id": "md-1958",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.07
   },
   {
     "type": "noun",
@@ -8550,14 +8737,15 @@
     "notes": "Liegt jedem sterilen Instrumentensieb (Packliste aus der AEMP/ZSVA) bei und ist Grundlage für die intraoperative Zählkontrolle.",
     "common_mistake": "'Sieb' bezeichnet im OP den Drahtkorb mit den chirurgischen Instrumenten, nicht ein Küchensieb.",
     "tier": "specialist",
-    "study_order": 6963,
+    "study_order": 5169,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Siebliste",
     "id": "md-1959",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.28
   },
   {
     "type": "noun",
@@ -8593,7 +8781,7 @@
     "notes": "Im OP oft als 'Mayo-Tisch' bezeichnet; darf niemals auf den Beinen des Patienten aufliegen (Druckschadengefahr!).",
     "common_mistake": "Beim Höhenverstellen des OP-Tisches immer kontrollieren, dass der Beistelltisch nicht gegen den Patienten drückt.",
     "tier": "common",
-    "study_order": 2048,
+    "study_order": 4199,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beistelltisch",
@@ -8601,7 +8789,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.56
   },
   {
     "type": "noun",
@@ -8637,14 +8826,15 @@
     "notes": "Sehr kleine, feste Mulltupfer zum schonenden Abschieben von Gewebeschichten; werden immer eingespannt in einer Klemme (z. B. Overholt) angereicht.",
     "common_mistake": "Wegen der geringen Größe besonders hohes Risiko, im Situs übersehen zu werden – strikte Zählpflicht!",
     "tier": "specialist",
-    "study_order": 8288,
+    "study_order": 9619,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Präpariertupfer",
     "id": "md-1961",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -8680,7 +8870,7 @@
     "notes": "Nicht resorbierbare Masse (meist auf Bienenwachsbasis) zur mechanischen Blutstillung am Knochen; sparsam anwenden, da es die Knochenheilung hemmen kann.",
     "common_mistake": "Stoffname ohne Plural: 'das Knochenwachs'.",
     "tier": "specialist",
-    "study_order": 8290,
+    "study_order": 4232,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Knochenwachs",
@@ -8688,7 +8878,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.56
   },
   {
     "type": "noun",
@@ -8724,14 +8915,15 @@
     "notes": "Beispiele im OP sind Kollagenschwämme, oxidierte Zellulose (z. B. Tabotamp) oder Fibrin-Vlies; manche Produkte dürfen nicht nass angereicht werden.",
     "common_mistake": "Lateinischer Plural: die Hämostyptika (nicht Hämostyptikums).",
     "tier": "specialist",
-    "study_order": 8291,
+    "study_order": 9622,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hämostyptikum",
     "id": "md-1963",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -8767,14 +8959,15 @@
     "notes": "Umfasst Hautkleber (Cyanoacrylat) für äußere Wunden und Fibrinkleber zur inneren Abdichtung; bei Hautkleber keinen Kontakt mit Handschuhen oder Instrumenten zulassen.",
     "common_mistake": "Plural unverändert: die Gewebekleber.",
     "tier": "specialist",
-    "study_order": 6964,
+    "study_order": 4436,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Gewebekleber",
     "id": "md-1964",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.5
   },
   {
     "type": "noun",
@@ -8810,14 +9003,15 @@
     "notes": "In Deutschland gesetzliche Pflicht nach MPBetreibV / EU-MDR für bestimmte Implantate (z. B. Gelenkprothesen, Herzklappen, Netze); wichtig für MRT-Untersuchungen und Rückrufe.",
     "common_mistake": "Plural mit Umlaut: die Implantatpässe.",
     "tier": "specialist",
-    "study_order": 6965,
+    "study_order": 6345,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Implantatpass",
     "id": "md-1965",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.96
   },
   {
     "type": "noun",
@@ -8853,14 +9047,15 @@
     "notes": "Titan ist sehr biokompatibel, leicht und gut verträglich für Patienten mit Nickelallergie.",
     "common_mistake": "Implantate immer erst öffnen, wenn der Operateur die exakte Größe und Seite bestätigt hat.",
     "tier": "specialist",
-    "study_order": 6966,
+    "study_order": 3870,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Titanplatte",
     "id": "md-1966",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.66
   },
   {
     "type": "noun",
@@ -8896,14 +9091,15 @@
     "notes": "Standard in der Unfallchirurgie/Orthopädie; erfordert genaues Vorbohren (Gleitloch und Gewindeloch) und Tiefenmessung.",
     "common_mistake": "Länge in Millimetern immer deutlich wiederholen (z. B. '34er Zugschraube'), um Verwechslungen auszuschließen.",
     "tier": "specialist",
-    "study_order": 8293,
+    "study_order": 4281,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Zugschraube",
     "id": "md-1967",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.55
   },
   {
     "type": "noun",
@@ -8939,14 +9135,15 @@
     "notes": "Sichert Rotations- und Längenstabilität bei Marknägeln; wird meist unter C-Bogen-Kontrolle platziert.",
     "common_mistake": "Fugen-'s' nicht vergessen: Verriegelung + s + schraube.",
     "tier": "specialist",
-    "study_order": 8295,
+    "study_order": 7394,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Verriegelungsschraube",
     "id": "md-1968",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.61
   },
   {
     "type": "noun",
@@ -8982,14 +9179,15 @@
     "notes": "Besteht aus Pulver und Flüssigkeit (PMMA); Vakuum-Absaugung reduziert gesundheitsschädliche Monomerdämpfe; Stoppuhr für die exakte Aushärtezeit starten!",
     "common_mistake": "Artikel ist 'der' Knochenzement.",
     "tier": "specialist",
-    "study_order": 6967,
+    "study_order": 7912,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Knochenzement",
     "id": "md-1969",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.42
   },
   {
     "type": "noun",
@@ -9025,14 +9223,15 @@
     "notes": "Im OP-Alltag oft kurz 'das Netz' oder 'Herniennetz' genannt; stets in den Implantatpass eintragen.",
     "common_mistake": "Artikel ist 'das' Netzimplantat.",
     "tier": "specialist",
-    "study_order": 8296,
+    "study_order": 6351,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Netzimplantat",
     "id": "md-1970",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.96
   },
   {
     "type": "noun",
@@ -9068,14 +9267,15 @@
     "notes": "Besitzt im Gegensatz zum handgehaltenen Wundhaken eine Zahnstange oder Feder zum Fixieren; scharfe Zinken vorsichtig handhaben (Handschuhperforationsgefahr).",
     "common_mistake": "Plural unverändert: die Wundspreizer.",
     "tier": "specialist",
-    "study_order": 6968,
+    "study_order": 8941,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wundspreizer",
     "id": "md-1971",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.04
   },
   {
     "type": "verb",
@@ -9115,14 +9315,15 @@
     "notes": "Bei endoskopischen Kameras wird vor dem Einführen zusammen mit dem Weißabgleich (White Balance) scharfgestellt.",
     "common_mistake": "Partizip II ohne 'ge-': fokussiert.",
     "tier": "specialist",
-    "study_order": 6035,
+    "study_order": 954,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fokussiere",
     "id": "md-1972",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.81
   },
   {
     "type": "verb",
@@ -9162,13 +9363,14 @@
     "notes": "Schlüsselverb beim Instrumentieren (Nadeln, Skalpellklingen, Bohrer, Sägeblätter, Tupfer).",
     "common_mistake": "Trennbares Verb: 'Ich spanne die Nadel ein' (Partizip II: eingespannt).",
     "tier": "specialist",
-    "study_order": 6037,
+    "study_order": 2301,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "spanne",
     "id": "md-1973",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.16
   },
   {
     "type": "verb",
@@ -9208,13 +9410,14 @@
     "notes": "Schützt Augen vor Austrocknung und Hornhautverletzungen während der Narkose; bei der sterilen Abdeckung fixiert es die Ränder des OP-Feldes.",
     "common_mistake": "Trennbares Verb: 'Sie klebt die Augen ab.'",
     "tier": "specialist",
-    "study_order": 6040,
+    "study_order": 3803,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "klebt",
     "id": "md-1974",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.67
   },
   {
     "type": "verb",
@@ -9254,13 +9457,14 @@
     "notes": "Sterile Lampengriffe erlauben es dem Operateur, selbst nachzujustieren; sonst übernimmt die Springerin das Ausleuchten von außen.",
     "common_mistake": "Trennbares Verb: 'Die Lampe leuchtet die Wunde gut aus.'",
     "tier": "specialist",
-    "study_order": 6042,
+    "study_order": 2966,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ausleuchten",
     "id": "md-1975",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.92
   },
   {
     "type": "verb",
@@ -9300,14 +9504,15 @@
     "notes": "Bei Beingurten immer prüfen, dass noch zwei Finger locker zwischen Gurt und Haut passen (keine Durchblutungsstörung!).",
     "common_mistake": "Nicht mit 'versichern' (to insure / assure) verwechseln.",
     "tier": "common",
-    "study_order": 1635,
+    "study_order": 109,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "sichern",
     "id": "md-1976",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.76
   },
   {
     "type": "adj",
@@ -9342,14 +9547,15 @@
     "notes": "Streng mikrobiologisch gibt es zwar nur 'steril' oder 'unsteril', im Klinikalltag betont 'hochsteril' jedoch besondere Anforderungen (z. B. Endoprothetik, Raumklasse Ia).",
     "common_mistake": "Nur im klinischen Sprachgebrauch für besonders strenge Asepsis-Standards verwenden.",
     "tier": "specialist",
-    "study_order": 7190,
+    "study_order": 5920,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hochsterilen",
     "id": "md-1977",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.07
   },
   {
     "type": "adj",
@@ -9384,14 +9590,15 @@
     "notes": "Strom fließt von der aktiven Elektrode durch den Körper des Patienten zur Neutralelektrode; Vorsicht bei Herzschrittmachern und Metallimplantaten.",
     "common_mistake": "Nie monopolar arbeiten, ohne vorher den festen Sitz der Neutralelektrode zu kontrollieren.",
     "tier": "specialist",
-    "study_order": 8499,
+    "study_order": 7735,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "monopolar",
     "id": "md-1978",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.49
   },
   {
     "type": "adj",
@@ -9426,14 +9633,15 @@
     "notes": "Der Strom fließt nur zwischen den beiden Branchen der Pinzette, nicht durch den übrigen Körper – keine Neutralelektrode nötig.",
     "common_mistake": "Im psychiatrischen Kontext bedeutet 'bipolar' etwas anderes (bipolare Störung); im OP bezieht es sich auf HF-Chirurgie.",
     "tier": "specialist",
-    "study_order": 8500,
+    "study_order": 2582,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bipolaren",
     "id": "md-1979",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.06
   },
   {
     "type": "adj",
@@ -9468,7 +9676,7 @@
     "notes": "Ermöglicht das sichere Auffinden eines vergessenen Tupfers oder Katheters im Röntgenbild; normale Stationskompressen ohne Kontrastfaden gehören niemals ins OP-Feld.",
     "common_mistake": "Gegenteil für OP-Tische: 'röntgendurchlässig' (radiolucent), damit der C-Bogen durchstrahlen kann.",
     "tier": "specialist",
-    "study_order": 7191,
+    "study_order": 4780,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "röntgendichtem",
@@ -9476,7 +9684,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.41
   },
   {
     "type": "adj",
@@ -9511,14 +9720,15 @@
     "notes": "Auch getrennt geschrieben ('nicht resorbierbar'); bleibt dauerhaft im Gewebe (z. B. Gefäßanastomosen) oder wird an der Haut später gezogen.",
     "common_mistake": "Beide Schreibweisen ('nichtresorbierbar' und 'nicht resorbierbar') sind gebräuchlich.",
     "tier": "specialist",
-    "study_order": 7192,
+    "study_order": 9396,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "nichtresorbierbaren",
     "id": "md-1981",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "adj",
@@ -9555,14 +9765,15 @@
     "notes": "Wichtige Eigenschaft von Implantaten, Gefäßprothesen, Netzen und Kathetern.",
     "common_mistake": "Bei Deklination entfällt das 'e' vor '-l': ein biokompatibles Material (nicht biokompatibeles).",
     "tier": "specialist",
-    "study_order": 8501,
+    "study_order": 4373,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "biokompatibel",
     "id": "md-1982",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.52
   },
   {
     "type": "phrase",
@@ -9601,14 +9812,15 @@
     "notes": "Zentraler Bestandteil der WHO-OP-Sicherheitscheckliste in allen deutschen Krankenhäusern; alle im Saal halten kurz inne und hören aktiv zu.",
     "common_mistake": "Das Skalpell erst nach abgeschlossenem Team-Time-out anreichen!",
     "tier": "specialist",
-    "study_order": 5823,
+    "study_order": 2078,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Team-Time-out durchführen",
     "id": "md-1983",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.78
   },
   {
     "type": "phrase",
@@ -9647,14 +9859,15 @@
     "notes": "Verhindert hohe Stromdichten und gefährliche thermische Verbrennungen während der monopolaren HF-Chirurgie.",
     "common_mistake": "Nach jedem Umlagern des Patienten erneut prüfen, ob sich eine Ecke gelöst hat.",
     "tier": "specialist",
-    "study_order": 5825,
+    "study_order": 8848,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "die Neutralelektrode vollflächig kleben",
     "id": "md-1984",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.48
   },
   {
     "type": "phrase",
@@ -9693,7 +9906,7 @@
     "notes": "Klare, geschlossene Kommunikation (Closed-Loop-Kommunikation): Der Operateur sollte die Meldung kurz bestätigen ('Danke, verstanden').",
     "common_mistake": "Niemals 'wahrscheinlich vollständig' melden – bei jeder Unsicherheit sofort nachzählen.",
     "tier": "specialist",
-    "study_order": 5827,
+    "study_order": 7472,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "die Zählkontrolle ist vollständig",
@@ -9701,7 +9914,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.05
   },
   {
     "type": "phrase",
@@ -9740,14 +9954,15 @@
     "notes": "Pflichtwarnung im Saal; auch das rote Warnlicht über den OP-Türen zeigt an, dass im Saal gerade geröntgt wird.",
     "common_mistake": "Immer laut und deutlich genug rufen, damit auch die Anästhesie hinter dem Tuch reagieren kann.",
     "tier": "common",
-    "study_order": 1533,
+    "study_order": 6412,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Achtung, Röntgenstrahlung!",
     "id": "md-1986",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.48
   },
   {
     "type": "phrase",
@@ -9786,7 +10001,7 @@
     "notes": "Kurze, präzise Anweisungen sind im OP Standard; die Springerin fasst nur an die unsterilen Außenränder der Leuchte, niemals an den sterilen Handgriff.",
     "common_mistake": "Als Springerin niemals den sterilen Mittelgriff der OP-Lampe berühren!",
     "tier": "common",
-    "study_order": 1535,
+    "study_order": 7220,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bitte das Licht nachjustieren",
@@ -9794,7 +10009,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.15
   },
   {
     "type": "phrase",
@@ -9833,7 +10049,7 @@
     "notes": "In deutschen OPs gilt strikte Fehlerkultur bei Asepsis-Verstößen: Sofort melden, Tisch austauschen oder neu abdecken, niemals vertuschen.",
     "common_mistake": "Perfekt mit 'sein': ist unsteril geworden (nicht 'hat geworden').",
     "tier": "specialist",
-    "study_order": 5830,
+    "study_order": 9000,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "der Tisch ist unsteril geworden",
@@ -9841,7 +10057,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.4
   },
   {
     "type": "phrase",
@@ -9880,14 +10097,15 @@
     "notes": "Beim Anfordern immer die genaue Bezeichnung und Artikel-/Siebnummer nennen, damit die Springerin oder AEMP schnell das richtige Set liefert.",
     "common_mistake": "Trennbares Verb 'anfordern': Ich fordere ein neues Sieb an.",
     "tier": "specialist",
-    "study_order": 5832,
+    "study_order": 4606,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ein neues Sieb anfordern",
     "id": "md-1989",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.03
   },
   {
     "type": "phrase",
@@ -9926,14 +10144,15 @@
     "notes": "Beim Öffnen der Blutsperre können Stoffwechselprodukte ausgeschwemmt werden und der Blutdruck plötzlich abfallen – daher immer vorher der Anästhesie ansagen!",
     "common_mistake": "Nicht vergessen, nach dem Öffnen die Manschette zeitnah komplett vom Bein/Arm zu entfernen (sonst venöse Stauung).",
     "tier": "specialist",
-    "study_order": 5834,
+    "study_order": 5477,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "die Blutsperre öffnen",
     "id": "md-1990",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.76
   },
   {
     "type": "phrase",
@@ -9972,14 +10191,15 @@
     "notes": "Gesetzliche Rückverfolgbarkeitspflicht (EU-MDR / Implantateregister Deutschland); Verpackungsetiketten erst nach vollständiger Dokumentation entsorgen.",
     "common_mistake": "Immer sowohl Artikelnummer (REF) als auch Chargen-/Seriennummer (LOT/SN) und Verfallsdatum erfassen.",
     "tier": "specialist",
-    "study_order": 5837,
+    "study_order": 7698,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Implantatnummer dokumentieren",
     "id": "md-1991",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.95
   },
   {
     "type": "phrase",
@@ -10018,13 +10238,14 @@
     "notes": "Lagerungsschäden (Dekubitus, Nervenlähmungen) zählen zu den häufigsten vermeidbaren Komplikationen im OP und sind voll dokumentationspflichtig.",
     "common_mistake": "Verbkonstruktion: 'achten auf + Akkusativ' (auf Druckstellen achten).",
     "tier": "specialist",
-    "study_order": 5839,
+    "study_order": 6865,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OR Technology & Safety Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "auf Druckstellen bei der Lagerung achten",
     "id": "md-1992",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.3
   },
   {
     "type": "verb",
@@ -10062,7 +10283,7 @@
     "notes": "First step in clinical assessment. On surgical wards, nurses routinely inspect wounds, drains, and IV sites and document the visual finding.",
     "common_mistake": "Forgetting that verbs ending in '-ieren' never take the 'ge-' prefix in Partizip II ('inspiziert', not 'geinspiziert').",
     "tier": "core",
-    "study_order": 1195,
+    "study_order": 2073,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "inspizierte",
@@ -10075,7 +10296,8 @@
     "id": "md-1993",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.24
   },
   {
     "type": "verb",
@@ -10113,7 +10335,7 @@
     "notes": "Used transitively in surgery (electrocautery) and intransitively in hematology (blood clotting, synonym: 'gerinnen').",
     "common_mistake": "Using 'koagulieren' with patients instead of 'gerinnen' (clot) or 'veröden' (seal/cauterize).",
     "tier": "specialist",
-    "study_order": 7469,
+    "study_order": 7760,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "koagulierte",
@@ -10126,7 +10348,8 @@
     "id": "md-1994",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.48
   },
   {
     "type": "verb",
@@ -10164,7 +10387,7 @@
     "notes": "Everyday clinical synonym: 'ruhigstellen'. Remember thrombosis prophylaxis (Thromboseprophylaxe) whenever a patient or limb is immobilized.",
     "common_mistake": "Forgetting that prolonged immobilization requires documenting thrombosis and decubitus prophylaxis.",
     "tier": "common",
-    "study_order": 5461,
+    "study_order": 6887,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "immobilisierte",
@@ -10177,7 +10400,8 @@
     "id": "md-1995",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.78
   },
   {
     "type": "verb",
@@ -10215,7 +10439,7 @@
     "notes": "In German clinical medicine, 'relaxieren' almost always refers to neuromuscular blockade (Muskelrelaxanzien like Rocuronium), NOT everyday relaxation ('entspannen').",
     "common_mistake": "Telling a nervous patient 'Bitte relaxieren Sie sich'—use 'Bitte entspannen Sie sich' instead!",
     "tier": "specialist",
-    "study_order": 7471,
+    "study_order": 9421,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "relaxierte",
@@ -10228,7 +10452,8 @@
     "id": "md-1996",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "verb",
@@ -10266,7 +10491,7 @@
     "notes": "Electrical cardioversion requires brief sedation and R-wave synchronization (EKG-getriggert) plus prior anticoagulation check.",
     "common_mistake": "Forgetting that elective electrical cardioversion requires the patient to be fasting (nüchtern).",
     "tier": "specialist",
-    "study_order": 7473,
+    "study_order": 9424,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "kardiovertierte",
@@ -10279,7 +10504,8 @@
     "id": "md-1997",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "verb",
@@ -10317,7 +10543,7 @@
     "notes": "In Germany, initiating a blood transfusion (Anhängen + Bedside-Test) is legally a physician's responsibility (Arztvorbehalt), while nurses prepare, monitor, and document vital signs.",
     "common_mistake": "Confusing 'transfundieren' (blood products) with 'infundieren' (crystalloids/medications).",
     "tier": "core",
-    "study_order": 1197,
+    "study_order": 8503,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "transfundierte",
@@ -10330,7 +10556,8 @@
     "id": "md-1998",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.2
   },
   {
     "type": "verb",
@@ -10368,7 +10595,7 @@
     "notes": "Everyday ward phrasing with colleagues is also 'eine Infusion anhängen' or 'laufen lassen'.",
     "common_mistake": "Confusing 'infundieren' (continuous IV drip) with 'injizieren' (bolus shot with a syringe).",
     "tier": "core",
-    "study_order": 1198,
+    "study_order": 6999,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "infundierte",
@@ -10381,7 +10608,8 @@
     "id": "md-1999",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.75
   },
   {
     "type": "verb",
@@ -10419,7 +10647,7 @@
     "notes": "With patients, use the everyday verb 'spritzen' (e.g., 'Ich spritze Ihnen jetzt die Thrombosespritze').",
     "common_mistake": "Using accusative instead of dative for the patient: 'Ich injiziere dem Patienten (Dat.) das Medikament (Akk.)'.",
     "tier": "core",
-    "study_order": 1200,
+    "study_order": 2157,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "injizierte",
@@ -10432,7 +10660,8 @@
     "id": "md-2000",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.21
   },
   {
     "type": "verb",
@@ -10470,7 +10699,7 @@
     "notes": "Umbrella clinical verb covering oral, IV, topical, rectal, and inhalational administration. Everyday alternative: 'verabreichen' or 'geben'.",
     "common_mistake": "Translating English 'apply for a job' as 'applizieren'—for jobs, always use 'sich bewerben'!",
     "tier": "common",
-    "study_order": 5463,
+    "study_order": 4033,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "applizierte",
@@ -10483,7 +10712,8 @@
     "id": "md-2001",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.62
   },
   {
     "type": "verb",
@@ -10521,7 +10751,7 @@
     "notes": "Almost always used reflexively ('sich verschlechtern') in clinical handovers and nursing documentation. Opposite: 'sich verbessern'.",
     "common_mistake": "Omitting the reflexive pronoun 'sich' when describing a patient's condition ('Der Zustand verschlechtert' is wrong; say 'verschlechtert sich').",
     "tier": "core",
-    "study_order": 587,
+    "study_order": 1018,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "verschlechterte",
@@ -10534,7 +10764,8 @@
     "id": "md-2002",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "verb",
@@ -10572,7 +10803,7 @@
     "notes": "Very common in Arztbriefe (discharge letters) and shift handovers when describing lab trends (CRP, Leukozyten, Blutzucker).",
     "common_mistake": "Forgetting the reflexive 'sich' when values normalize on their own ('Die Werte haben sich normalisiert').",
     "tier": "core",
-    "study_order": 1202,
+    "study_order": 2002,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "normalisierte",
@@ -10585,7 +10816,8 @@
     "id": "md-2003",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.27
   },
   {
     "type": "verb",
@@ -10623,7 +10855,7 @@
     "notes": "High-register medical verb used in Arztbriefe and rounds. Everyday equivalent: 'anhalten' or 'bestehen bleiben'.",
     "common_mistake": "Using 'sein' in the perfect tense; 'persistieren' takes 'haben' ('hat persistiert').",
     "tier": "specialist",
-    "study_order": 7476,
+    "study_order": 6992,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "persistierte",
@@ -10636,7 +10868,8 @@
     "id": "md-2004",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.76
   },
   {
     "type": "verb",
@@ -10674,7 +10907,7 @@
     "notes": "Very frequent as Partizip I adjective ('rezidivierend') in medical histories. Related noun: 'das Rezidiv'.",
     "common_mistake": "Confusing 'rezidivieren' (disease returns after remission) with 'exazerbieren' (chronic disease acutely worsens).",
     "tier": "specialist",
-    "study_order": 7478,
+    "study_order": 9426,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "rezidivierte",
@@ -10687,7 +10920,8 @@
     "id": "md-2005",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "verb",
@@ -10725,7 +10959,7 @@
     "notes": "Standard term in internal medicine and perioperative care for chronic conditions (COPD, asthma, chronic pancreatitis). Noun: 'die Exazerbation'.",
     "common_mistake": "Spelling it 'exazibieren' instead of 'exazerbieren'.",
     "tier": "specialist",
-    "study_order": 7480,
+    "study_order": 9430,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "exazerbierte",
@@ -10738,7 +10972,8 @@
     "id": "md-2006",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "verb",
@@ -10776,7 +11011,7 @@
     "notes": "A 'pulsierende Blutung' indicates arterial bleeding and is a surgical emergency. Synonym for throbbing pain: 'pochen'.",
     "common_mistake": "Overlooking the clinical red flag of a 'pulsierende Schwellung' in the abdomen (possible aortic aneurysm).",
     "tier": "common",
-    "study_order": 3473,
+    "study_order": 3114,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "pulsierte",
@@ -10789,7 +11024,8 @@
     "id": "md-2007",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.87
   },
   {
     "type": "verb",
@@ -10827,7 +11063,7 @@
     "notes": "In German hospitals, 'Der Patient krampft!' almost always means an acute epileptic seizure (Krampfanfall). Protect the head, note the time, and call the doctor.",
     "common_mistake": "Confusing 'krampfen' (active seizure/cramping) with 'verkrampfen' (tensing up/spasm of muscles).",
     "tier": "core",
-    "study_order": 1203,
+    "study_order": 6217,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "krampfte",
@@ -10840,7 +11076,8 @@
     "id": "md-2008",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.99
   },
   {
     "type": "verb",
@@ -10878,7 +11115,7 @@
     "notes": "Intransitive in medical context ('der Patient würgt' = retches/gags). Note that transitive 'jdn. würgen' means 'to choke/strangle someone'—context makes it unmistakable.",
     "common_mistake": "Confusing 'würgen' (retching/gagging) with 'erbrechen' (actually vomiting).",
     "tier": "core",
-    "study_order": 1205,
+    "study_order": 1769,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "würgte",
@@ -10891,7 +11128,8 @@
     "id": "md-2009",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.38
   },
   {
     "type": "verb",
@@ -10929,7 +11167,7 @@
     "notes": "Important observational verb when assessing Belastungsdyspnoe during mobilization. Also related to 'Keuchhusten' (whooping cough).",
     "common_mistake": "Confusing 'keuchen' (gasping/panting) with 'husten' (coughing).",
     "tier": "common",
-    "study_order": 3475,
+    "study_order": 3483,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "keuchte",
@@ -10942,7 +11180,8 @@
     "id": "md-2010",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.76
   },
   {
     "type": "verb",
@@ -10980,7 +11219,7 @@
     "notes": "Key auscultation and bedside observation term. Related clinical noun: 'das Rasselgeräusch' (abbreviated RG in charts).",
     "common_mistake": "Confusing 'rasseln' (moist rattling/crackles from fluid or mucus) with 'pfeifen' (high-pitched wheezing from narrowed airways).",
     "tier": "common",
-    "study_order": 3478,
+    "study_order": 2886,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "rasselte",
@@ -10993,7 +11232,8 @@
     "id": "md-2011",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.94
   },
   {
     "type": "verb",
@@ -11031,7 +11271,7 @@
     "notes": "Patient-friendly word for expiratory wheezing; the formal auscultation term in German charts is 'Giemen' or 'exspiratorischer Stridor'.",
     "common_mistake": "Forgetting the irregular stem change: 'pfeifen – pfiff – gepfiffen'.",
     "tier": "core",
-    "study_order": 589,
+    "study_order": 731,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "pfiff",
@@ -11044,7 +11284,8 @@
     "id": "md-2012",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.96
   },
   {
     "type": "verb",
@@ -11082,7 +11323,7 @@
     "notes": "Postoperative hypothermia ('postoperatives Frieren' / Shivering) is common after anesthesia; always measure body temperature to distinguish hypothermia from rising fever.",
     "common_mistake": "Saying 'Ich bin kalt' (which sounds awkward/metaphorical) instead of 'Mir ist kalt' or 'Ich friere'.",
     "tier": "core",
-    "study_order": 591,
+    "study_order": 1373,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "fror",
@@ -11095,7 +11336,8 @@
     "id": "md-2013",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.58
   },
   {
     "type": "verb",
@@ -11133,7 +11375,7 @@
     "notes": "Milder than 'Schüttelfrost' (rigors/violent shaking chills), which can indicate bacteremia or sepsis.",
     "common_mistake": "Using 'frösteln' when the patient has severe shaking chills—document severe rigors as 'Schüttelfrost'.",
     "tier": "common",
-    "study_order": 3480,
+    "study_order": 4834,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "fröstelte",
@@ -11146,7 +11388,8 @@
     "id": "md-2014",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.39
   },
   {
     "type": "verb",
@@ -11184,7 +11427,7 @@
     "notes": "Takes 'sein' ('ist erblasst'). Everyday equivalent: 'blass werden'. Sudden pallor during mobilization is an early sign of orthostatic hypotension.",
     "common_mistake": "Using 'haben' instead of 'sein'—change-of-state verbs like 'erblassen' take 'sein'.",
     "tier": "common",
-    "study_order": 5465,
+    "study_order": 4267,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "erblasste",
@@ -11197,7 +11440,8 @@
     "id": "md-2015",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.55
   },
   {
     "type": "verb",
@@ -11235,7 +11479,7 @@
     "notes": "Regular weak verb ('bluten – blutete – geblutet'). Always assess whether blood is bright red (hellrot/arterial) or dark red (dunkelrot/venous).",
     "common_mistake": "Confusing 'bluten' (verb: to bleed) with 'Blutung' (noun: hemorrhage/bleeding).",
     "tier": "core",
-    "study_order": 594,
+    "study_order": 1482,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "blutete",
@@ -11248,7 +11492,8 @@
     "id": "md-2016",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "verb",
@@ -11286,7 +11531,7 @@
     "notes": "Related noun: 'der Eiter' (pus), adjective: 'eitrig' (formal: 'purulent'). Always inform the ward physician if a surgical wound begins to suppurate.",
     "common_mistake": "Confusing 'eitern' (to ooze pus) with 'heilen' (to heal).",
     "tier": "core",
-    "study_order": 1207,
+    "study_order": 6946,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "eiterte",
@@ -11299,7 +11544,8 @@
     "id": "md-2017",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.77
   },
   {
     "type": "verb",
@@ -11337,7 +11583,7 @@
     "notes": "Crucial in trauma surgery (Unfallchirurgie): surgeons wait for soft tissue to 'abschwellen' before osteosynthesis to avoid wound-healing complications.",
     "common_mistake": "Using 'haben' instead of 'sein' ('ist abgeschwollen', not 'hat abgeschwollen').",
     "tier": "core",
-    "study_order": 1208,
+    "study_order": 5659,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "schwoll ab",
@@ -11350,7 +11596,8 @@
     "id": "md-2018",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.15
   },
   {
     "type": "verb",
@@ -11388,7 +11635,7 @@
     "notes": "Often used reflexively ('sich verkrampfen') for muscular guarding or tension; also used as adjective 'verkrampft'.",
     "common_mistake": "Confusing 'sich verkrampfen' (tensing/cramping of muscles) with 'krampfen' (having an epileptic seizure).",
     "tier": "common",
-    "study_order": 3482,
+    "study_order": 2239,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "praeteritum": "verkrampfte",
@@ -11401,7 +11648,8 @@
     "id": "md-2019",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.18
   },
   {
     "type": "adj",
@@ -11439,14 +11687,15 @@
     "notes": "In German clinical practice: afebril (< 37.5 °C), subfebril (37.5–37.9 °C), febril (>= 38.0 °C), hochfebril (>= 39.0 °C).",
     "common_mistake": "Confusing 'febril' (feverish) with 'fragil' (fragile).",
     "tier": "common",
-    "study_order": 5500,
+    "study_order": 8883,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "afebril",
     "cloze": "febril",
     "id": "md-2020",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.06
   },
   {
     "type": "adj",
@@ -11484,7 +11733,7 @@
     "notes": "Prefix 'a-' means 'without'. Everyday equivalent: 'fieberfrei'.",
     "common_mistake": "Writing 'unfebril'—the correct medical negation is always 'afebril'.",
     "tier": "common",
-    "study_order": 5503,
+    "study_order": 9194,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Clinical Verbs & Adjectives Expansion). Not yet checked by a native speaker or a dictionary.",
     "opposite": "febril",
@@ -11492,6 +11741,7 @@
     "id": "md-2021",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.57
   }
 ]

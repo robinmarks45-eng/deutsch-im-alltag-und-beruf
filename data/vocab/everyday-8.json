@@ -41,14 +41,15 @@
     "notes": "Stem ends in -tm-, so an extra -e- is inserted in conjugation: du atmest, er atmet, er atmete.",
     "common_mistake": "Omitting the extra -e- (writing 'er atmt' instead of 'er atmet').",
     "tier": "core",
-    "study_order": 707,
+    "study_order": 4604,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "atmen",
     "id": "ev-1249",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.09
   },
   {
     "type": "verb",
@@ -92,14 +93,15 @@
     "notes": "In 1st person singular present, the -e- before -l- is usually dropped: 'ich bastle' (spoken also 'ich bastel').",
     "common_mistake": "Using 'basteln' for heavy construction instead of 'bauen' or 'reparieren'.",
     "tier": "common",
-    "study_order": 2273,
+    "study_order": 4839,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bastle",
     "id": "ev-1250",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.04
   },
   {
     "type": "verb",
@@ -143,14 +145,15 @@
     "notes": "Figuratively, 'auf jemanden/etwas bauen' (Akk) means 'to count on / trust in' and is common at B2–C1.",
     "common_mistake": "Using Dative instead of Accusative in 'auf jemanden bauen' (correct: auf dich bauen).",
     "tier": "core",
-    "study_order": 709,
+    "study_order": 422,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bauen",
     "id": "ev-1251",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.11
   },
   {
     "type": "verb",
@@ -194,14 +197,15 @@
     "notes": "Distinguish 'bieten' (bot, geboten = offer) from 'bitten' (bat, gebeten = ask/request) and 'beten' (betete, gebetet = pray).",
     "common_mistake": "Mixing up the past participles 'geboten' (bieten) and 'gebeten' (bitten).",
     "tier": "core",
-    "study_order": 712,
+    "study_order": 465,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bietet",
     "id": "ev-1252",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.09
   },
   {
     "type": "verb",
@@ -245,14 +249,15 @@
     "notes": "Often used in passive/stative form: 'an eine Frist gebunden sein' (to be bound to a deadline).",
     "common_mistake": "Using regular conjugation 'bindete' instead of 'band / gebunden'.",
     "tier": "common",
-    "study_order": 4613,
+    "study_order": 353,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "binde",
     "id": "ev-1253",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.15
   },
   {
     "type": "verb",
@@ -296,14 +301,15 @@
     "notes": "Always takes Accusative for the person AND 'um + Accusative' for the thing requested.",
     "common_mistake": "Saying 'für Hilfe bitten' (English interference) instead of 'um Hilfe bitten'.",
     "tier": "core",
-    "study_order": 714,
+    "study_order": 985,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gebeten",
     "id": "ev-1254",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.89
   },
   {
     "type": "verb",
@@ -347,14 +353,15 @@
     "notes": "Strong verb with umlaut in 2nd/3rd person singular: du bläst, er bläst. In everyday speech, 'pusten' is also common for gentle blowing.",
     "common_mistake": "Forgetting the umlaut in 'er bläst' or writing 'blaste' instead of 'blies'.",
     "tier": "common",
-    "study_order": 4615,
+    "study_order": 4028,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bläst",
     "id": "ev-1255",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "verb",
@@ -398,14 +405,15 @@
     "notes": "Always used with 'in + Dativ' when specifying the book, magazine, or file.",
     "common_mistake": "Using 'blättern' directly with an Accusative object ('ein Buch blättern') instead of 'in einem Buch blättern'.",
     "tier": "common",
-    "study_order": 4616,
+    "study_order": 5528,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "blätterte",
     "id": "ev-1256",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "verb",
@@ -449,14 +457,15 @@
     "notes": "Slightly more elevated or literary than 'schauen' or 'gucken'; very common in figurative phrases.",
     "common_mistake": "Forgetting the directional preposition ('auf', 'in', 'aus') required after 'blicken'.",
     "tier": "common",
-    "study_order": 4617,
+    "study_order": 3530,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "blicke",
     "id": "ev-1257",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.32
   },
   {
     "type": "verb",
@@ -500,14 +509,15 @@
     "notes": "Colloquially, 'Dir blüht noch was!' means 'You're in for trouble!'.",
     "common_mistake": "Using 'sein' as auxiliary instead of 'haben' (correct: die Rosen haben geblüht).",
     "tier": "common",
-    "study_order": 2274,
+    "study_order": 6279,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "blühen",
     "id": "ev-1258",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "verb",
@@ -551,14 +561,15 @@
     "notes": "Very relevant for German apartment living (Hausordnung / Ruhezeiten) and dental visits.",
     "common_mistake": "Confusing 'bohren' (drill) with 'bauen' (build) in pronunciation.",
     "tier": "common",
-    "study_order": 4618,
+    "study_order": 5885,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bohren",
     "id": "ev-1259",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "verb",
@@ -602,14 +613,15 @@
     "notes": "Strong verb with umlaut in present: du brätst, er brät (no extra -t at the end!).",
     "common_mistake": "Writing 'er bratet' instead of 'er brät' or 'gebratet' instead of 'gebraten'.",
     "tier": "core",
-    "study_order": 717,
+    "study_order": 5613,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "brate",
     "id": "ev-1260",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "verb",
@@ -653,14 +665,15 @@
     "notes": "Stem change e→i: du brichst, er bricht. Uses 'haben' when transitive ('hat sich den Arm gebrochen') and 'sein' when intransitive ('der Ast ist gebrochen').",
     "common_mistake": "Using possessive 'sein Bein brechen' instead of reflexive Dative 'sich das Bein brechen'.",
     "tier": "core",
-    "study_order": 719,
+    "study_order": 1516,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gebrochen",
     "id": "ev-1261",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.75
   },
   {
     "type": "verb",
@@ -704,14 +717,15 @@
     "notes": "Like 'basteln', drops the -e- in 1st person singular written German: 'ich bügle' (spoken: 'ich bügel').",
     "common_mistake": "Confusing 'bügeln' (to iron) with 'biegen' (to bend).",
     "tier": "common",
-    "study_order": 2275,
+    "study_order": 7215,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "bügle",
     "id": "ev-1262",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.43
   },
   {
     "type": "verb",
@@ -755,14 +769,15 @@
     "notes": "Strictly governs the Dative ('ich danke dir / Ihnen'). For reflexive, use 'sich bei jemandem für etwas bedanken'.",
     "common_mistake": "Using Accusative ('ich danke dich') instead of Dative ('ich danke dir').",
     "tier": "core",
-    "study_order": 722,
+    "study_order": 3554,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "danke",
     "id": "ev-1263",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.31
   },
   {
     "type": "verb",
@@ -806,14 +821,15 @@
     "notes": "Used with events or impersonal 'es', not with people as the subject (say 'es dauert bei mir lange', not 'ich dauere lange').",
     "common_mistake": "Translating 'I take 20 minutes' as 'Ich dauere 20 Minuten' instead of 'Ich brauche 20 Minuten' or 'Es dauert 20 Minuten'.",
     "tier": "core",
-    "study_order": 724,
+    "study_order": 1519,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gedauert",
     "id": "ev-1264",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.75
   },
   {
     "type": "verb",
@@ -857,14 +873,15 @@
     "notes": "Very useful in medical and academic C1 contexts ('auf etwas deuten' / 'etwas als ... deuten').",
     "common_mistake": "Confusing 'deuten' (interpret/indicate) with 'bedeuten' (to mean).",
     "tier": "common",
-    "study_order": 4619,
+    "study_order": 4291,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "deuten",
     "id": "ev-1265",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.16
   },
   {
     "type": "verb",
@@ -908,14 +925,15 @@
     "notes": "Takes Dative ('der Gesundheit dienen') or 'als + Nominative' ('als Beispiel dienen').",
     "common_mistake": "Using Accusative instead of Dative ('dient die Gesundheit' → correct: 'dient der Gesundheit').",
     "tier": "common",
-    "study_order": 4620,
+    "study_order": 1440,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "dient",
     "id": "ev-1266",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.77
   },
   {
     "type": "verb",
@@ -959,14 +977,15 @@
     "notes": "Do not confuse with 'dringen' (drang, gedrungen = penetrate/insist).",
     "common_mistake": "Confusing 'drängen' (regular: drängte, gedrängt) with 'dringen' (strong: drang, gedrungen).",
     "tier": "common",
-    "study_order": 4621,
+    "study_order": 3802,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "drängt",
     "id": "ev-1267",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.27
   },
   {
     "type": "verb",
@@ -1010,14 +1029,15 @@
     "notes": "Very versatile: physical rotation ('den Kopf drehen'), filmmaking ('einen Film drehen'), and abstract topics ('es dreht sich um ...').",
     "common_mistake": "Using 'über' instead of 'um' in 'sich drehen um' (correct: es dreht sich um die Kosten).",
     "tier": "core",
-    "study_order": 727,
+    "study_order": 1151,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "drehte",
     "id": "ev-1268",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "verb",
@@ -1061,14 +1081,15 @@
     "notes": "In C1, 'drohen + zu + Infinitiv' is used as a modal-like verb meaning 'is in danger of': 'Das Projekt droht zu scheitern.'",
     "common_mistake": "Using Accusative instead of Dative for the person threatened (correct: er drohte ihr).",
     "tier": "common",
-    "study_order": 4622,
+    "study_order": 3341,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "droht",
     "id": "ev-1269",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "verb",
@@ -1112,14 +1133,15 @@
     "notes": "No umlaut! Distinguish clearly from 'drücken' (to press/push/squeeze).",
     "common_mistake": "Confusing 'drucken' (print) with 'drücken' (press) in speech and writing.",
     "tier": "core",
-    "study_order": 729,
+    "study_order": 3648,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "drucken",
     "id": "ev-1270",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "verb",
@@ -1163,14 +1185,15 @@
     "notes": "Also means 'to dodge/shirk' when reflexive: 'sich vor einer Aufgabe drücken'.",
     "common_mistake": "Forgetting the umlaut and writing 'drucken' when you mean 'press a button'.",
     "tier": "core",
-    "study_order": 732,
+    "study_order": 1879,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "drücken",
     "id": "ev-1271",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.66
   },
   {
     "type": "verb",
@@ -1214,14 +1237,15 @@
     "notes": "Related to 'die Geduld' (patience) and 'die Duldung' (temporary suspension of deportation in German immigration law).",
     "common_mistake": "Confusing 'dulden' (tolerate/allow) with 'sich gedulden' (to be patient and wait).",
     "tier": "common",
-    "study_order": 5603,
+    "study_order": 5493,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "geduldet",
     "id": "ev-1272",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.88
   },
   {
     "type": "verb",
@@ -1265,14 +1289,15 @@
     "notes": "Takes 'sein' for movement ('sie ist geeilt'), but 'haben' in the impersonal phrase 'es hat geeilt'. In spoken German, 'sich beeilen' is more common.",
     "common_mistake": "Using 'eilen' reflexively ('ich eile mich') instead of 'ich beeile mich'.",
     "tier": "common",
-    "study_order": 4623,
+    "study_order": 6633,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "eilte",
     "id": "ev-1273",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.61
   },
   {
     "type": "verb",
@@ -1316,14 +1341,15 @@
     "notes": "In German, 'er-' here is part of the root, NOT an inseparable prefix—so Partizip II takes 'ge-': 'geerbt'!",
     "common_mistake": "Omitting 'ge-' and writing 'erbt' instead of 'geerbt' (thinking 'er-' is a prefix).",
     "tier": "common",
-    "study_order": 4624,
+    "study_order": 4177,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "geerbt",
     "id": "ev-1274",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.19
   },
   {
     "type": "verb",
@@ -1367,14 +1393,15 @@
     "notes": "Regular transitive verb ('fällte, gefällt, haben'). Do not confuse with 'fallen' (fiel, gefallen, sein = to fall) or 'gefallen' (to please).",
     "common_mistake": "Confusing 'fällen' (regular, transitive) with 'fallen' (strong, intransitive).",
     "tier": "common",
-    "study_order": 4625,
+    "study_order": 279,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fällt",
     "id": "ev-1275",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.19
   },
   {
     "type": "verb",
@@ -1418,14 +1445,15 @@
     "notes": "Regular verb. In everyday speech, 'zusammenlegen' is also used for folding clothes.",
     "common_mistake": "Using 'gefallen' instead of 'gefaltet' as the past participle.",
     "tier": "common",
-    "study_order": 2276,
+    "study_order": 5518,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "falten",
     "id": "ev-1276",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "verb",
@@ -1469,13 +1497,14 @@
     "notes": "Key B2–C1 Funktionsverbgefüge: 'Fuß fassen' (gain a foothold), 'Mut fassen' (take courage), 'einen Beschluss fassen' (pass a resolution).",
     "common_mistake": "Forgetting the reflexive pronoun in 'sich kurz fassen'.",
     "tier": "common",
-    "study_order": 4626,
+    "study_order": 1701,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fassen",
     "id": "ev-1277",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.71
   },
   {
     "type": "verb",
@@ -1519,14 +1548,15 @@
     "notes": "Standard in northern/central Germany; in southern Germany and Austria, 'kehren' is often used instead.",
     "common_mistake": "Using 'fegen' for mopping with water (mopping is 'wischen').",
     "tier": "common",
-    "study_order": 4627,
+    "study_order": 7226,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fegen",
     "id": "ev-1278",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.43
   },
   {
     "type": "verb",
@@ -1570,14 +1600,15 @@
     "notes": "In 1st person singular: 'ich feiere' or 'ich feier'. Also used in 'Überstunden abfeiern' (taking comp time for overtime).",
     "common_mistake": "Writing 'ich feire' (rare/dated) instead of 'ich feiere'.",
     "tier": "core",
-    "study_order": 734,
+    "study_order": 762,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "feiern",
     "id": "ev-1279",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.96
   },
   {
     "type": "verb",
@@ -1621,14 +1652,15 @@
     "notes": "Regular verb used in everyday life (water, coffee), IT (search results), and physiology (kidneys).",
     "common_mistake": "Misspelling as 'filtrieren' in everyday contexts (that form is mainly used in chemistry).",
     "tier": "common",
-    "study_order": 4628,
+    "study_order": 6595,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "filtere",
     "id": "ev-1280",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.62
   },
   {
     "type": "verb",
@@ -1672,14 +1704,15 @@
     "notes": "Uses 'sein' for travel/movement ('ich bin geflogen'); uses 'haben' only when transitive (e.g., a pilot piloting a plane: 'Er hat den Airbus geflogen').",
     "common_mistake": "Confusing 'fliegen' (flog, geflogen = fly) with 'fliehen' (floh, geflohen = flee).",
     "tier": "core",
-    "study_order": 737,
+    "study_order": 1153,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fliegen",
     "id": "ev-1281",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "verb",
@@ -1723,14 +1756,15 @@
     "notes": "Always uses 'sein' in Perfekt. Prepositions: 'vor + Dativ' (flee from a danger/person), 'aus + Dativ' (flee from a place).",
     "common_mistake": "Writing 'geflogen' (from fliegen) instead of 'geflohen' (from fliehen).",
     "tier": "common",
-    "study_order": 4629,
+    "study_order": 3381,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fliehen",
     "id": "ev-1282",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.35
   },
   {
     "type": "verb",
@@ -1774,13 +1808,14 @@
     "notes": "Spelling: long vowel = 'ß' (fließen, fließt), short vowel = 'ss' (floss, geflossen).",
     "common_mistake": "Writing 'gefloßen' instead of 'geflossen' (after a short vowel, always use 'ss').",
     "tier": "core",
-    "study_order": 739,
+    "study_order": 3867,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fließt",
     "id": "ev-1283",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "verb",
@@ -1824,14 +1859,15 @@
     "notes": "Regular verb. Useful in hospital night shifts, libraries, and storytelling.",
     "common_mistake": "Forgetting the umlaut ('flustern' does not exist).",
     "tier": "common",
-    "study_order": 4630,
+    "study_order": 6867,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "flüsterten",
     "id": "ev-1284",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.54
   },
   {
     "type": "verb",
@@ -1875,14 +1911,15 @@
     "notes": "Always takes Dative! Uses 'sein' in Perfekt ('ich bin ihm gefolgt'); only in the sense of obeying ('gehorchen') is 'haben' occasionally heard.",
     "common_mistake": "Using Accusative ('ich folge dich') instead of Dative ('ich folge dir').",
     "tier": "core",
-    "study_order": 742,
+    "study_order": 139,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Folgen",
     "id": "ev-1285",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.31
   },
   {
     "type": "verb",
@@ -1926,14 +1963,15 @@
     "notes": "Intransitive verb; for researching a specific object directly, use 'etwas (Akk) erforschen'.",
     "common_mistake": "Using 'forschen' with a direct Accusative object instead of 'nach + Dativ' or 'erforschen'.",
     "tier": "common",
-    "study_order": 4631,
+    "study_order": 5953,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "forschen",
     "id": "ev-1286",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.78
   },
   {
     "type": "verb",
@@ -1977,14 +2015,15 @@
     "notes": "Often encountered with prefixes ('hinzufügen', 'einfügen', 'verfügen'), while simple 'sich fügen' (+ Dativ) is a classic C1 verb.",
     "common_mistake": "Confusing 'sich fügen' (submit/comply) with 'sich fühlen' (feel).",
     "tier": "common",
-    "study_order": 5604,
+    "study_order": 4446,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fügte",
     "id": "ev-1287",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.13
   },
   {
     "type": "verb",
@@ -2028,14 +2067,15 @@
     "notes": "Reflexive ('sich wohl/müde fühlen') for personal state; non-reflexive ('den Puls/Wärme fühlen') for sensing something.",
     "common_mistake": "Forgetting the reflexive pronoun ('Ich fühle müde' → correct: 'Ich fühle mich müde').",
     "tier": "core",
-    "study_order": 744,
+    "study_order": 572,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fühlen",
     "id": "ev-1288",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.04
   },
   {
     "type": "verb",
@@ -2079,14 +2119,15 @@
     "notes": "For filling out a form, use separable 'ausfüllen' (not simple 'füllen').",
     "common_mistake": "Saying 'ein Formular füllen' instead of 'ein Formular ausfüllen'.",
     "tier": "core",
-    "study_order": 747,
+    "study_order": 2606,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fülle",
     "id": "ev-1289",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "verb",
@@ -2130,14 +2171,15 @@
     "notes": "'Ich fürchte, ...' is a polite way to deliver bad news. Slightly more formal than 'Angst haben vor'.",
     "common_mistake": "Using 'von' instead of 'vor' in 'sich vor etwas fürchten'.",
     "tier": "common",
-    "study_order": 4632,
+    "study_order": 3730,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "fürchte",
     "id": "ev-1290",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "verb",
@@ -2181,14 +2223,15 @@
     "notes": "Regular verb. Note the idiomatic participle 'gähnende Leere' (utter emptiness).",
     "common_mistake": "Confusing 'gähnen' (yawn) with 'gönnen' (treat oneself / not begrudge).",
     "tier": "common",
-    "study_order": 4633,
+    "study_order": 8275,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gähnen",
     "id": "ev-1291",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.04
   },
   {
     "type": "verb",
@@ -2232,14 +2275,15 @@
     "notes": "Verbs ending in '-ieren' NEVER take 'ge-' in the past participle: 'garantiert'.",
     "common_mistake": "Writing 'gegarantiert' instead of 'garantiert'.",
     "tier": "core",
-    "study_order": 749,
+    "study_order": 2400,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "garantieren",
     "id": "ev-1292",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "verb",
@@ -2283,13 +2327,14 @@
     "notes": "Spelling: long vowel = 'ß' (gießen), short vowel = 'ss' (goss, gegossen).",
     "common_mistake": "Writing 'gegoßen' instead of 'gegossen'.",
     "tier": "core",
-    "study_order": 752,
+    "study_order": 3650,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gießt",
     "id": "ev-1293",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "verb",
@@ -2333,14 +2378,15 @@
     "notes": "Very common in C1 journalism and evaluations ('durch Fachkompetenz glänzen').",
     "common_mistake": "Confusing 'glänzen' (shine/gleam) with 'grenzen' (border on).",
     "tier": "common",
-    "study_order": 4634,
+    "study_order": 6296,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "glänzte",
     "id": "ev-1294",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "verb",
@@ -2384,14 +2430,15 @@
     "notes": "Strong verb with double 't' in past forms: gleiten – glitt – ist geglitten.",
     "common_mistake": "Using 'haben' instead of 'sein' or writing regular 'gleitete' instead of 'glitt'.",
     "tier": "common",
-    "study_order": 4635,
+    "study_order": 6963,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "glitt",
     "id": "ev-1295",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "verb",
@@ -2435,14 +2482,15 @@
     "notes": "Source of 'Glühbirne' (light bulb) and 'Glühwein' (mulled wine).",
     "common_mistake": "Confusing 'glühen' (glow/burn hot) with 'blühen' (bloom).",
     "tier": "common",
-    "study_order": 5605,
+    "study_order": 7887,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "glühte",
     "id": "ev-1296",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.2
   },
   {
     "type": "verb",
@@ -2486,14 +2534,15 @@
     "notes": "Strong verb with umlaut in 2nd/3rd person singular: du gräbst, er gräbt.",
     "common_mistake": "Writing 'er grabt' or 'grabte' instead of 'er gräbt' and 'grub'.",
     "tier": "common",
-    "study_order": 4636,
+    "study_order": 4069,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "graben",
     "id": "ev-1297",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.21
   },
   {
     "type": "verb",
@@ -2537,14 +2586,15 @@
     "notes": "Very important B2–C1 verb: 'nach + Dativ' (physically reach for), 'zu + Dativ' (resort to), and intransitive 'greifen' (take effect).",
     "common_mistake": "Writing 'gegreift' instead of 'gegriffen'.",
     "tier": "common",
-    "study_order": 4637,
+    "study_order": 1218,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "greife",
     "id": "ev-1298",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.83
   },
   {
     "type": "verb",
@@ -2588,14 +2638,15 @@
     "notes": "More casual/expressive than 'lächeln' (to smile gently).",
     "common_mistake": "Using 'grinsen' in formal contexts where 'lächeln' is expected.",
     "tier": "common",
-    "study_order": 4638,
+    "study_order": 5642,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "grinsen",
     "id": "ev-1299",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "verb",
@@ -2639,14 +2690,15 @@
     "notes": "Do not confuse 'gründen' (to found/establish) with 'begründen' (to justify/give reasons for).",
     "common_mistake": "Using 'gründen' when you mean 'to give a reason' (correct: 'begründen').",
     "tier": "core",
-    "study_order": 754,
+    "study_order": 467,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gegründet",
     "id": "ev-1300",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.09
   },
   {
     "type": "verb",
@@ -2690,14 +2742,15 @@
     "notes": "Compare 'grüßen' (say hello in passing) with 'begrüßen' (formally welcome someone arriving).",
     "common_mistake": "Using Dative instead of Accusative ('ich grüße dir' → correct: 'ich grüße dich').",
     "tier": "core",
-    "study_order": 757,
+    "study_order": 4418,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "grüßen",
     "id": "ev-1301",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.13
   },
   {
     "type": "verb",
@@ -2741,14 +2794,15 @@
     "notes": "Three core B2–C1 patterns: (1) 'handeln' = act; (2) 'es handelt sich um + Akk' = it is/concerns; (3) 'handeln von + Dat' = be about.",
     "common_mistake": "Mixing up 'es handelt sich um' (takes 'sich' + 'um') and 'das Buch handelt von' (no 'sich', takes 'von').",
     "tier": "core",
-    "study_order": 759,
+    "study_order": 776,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "handeln",
     "id": "ev-1302",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.95
   },
   {
     "type": "verb",
@@ -2792,14 +2846,15 @@
     "notes": "Two conjugations! Intransitive state (wo? + Dativ) is strong: hing, gehangen. Transitive action (wohin? + Akkusativ) is weak: hängte, gehängt ('Ich habe das Bild an die Wand gehängt').",
     "common_mistake": "Using 'gehängt' for a state ('Das Bild hat an der Wand gehängt' → correct: 'gehangen').",
     "tier": "core",
-    "study_order": 762,
+    "study_order": 1848,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hing",
     "id": "ev-1303",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.67
   },
   {
     "type": "verb",
@@ -2843,14 +2898,15 @@
     "notes": "Often paired with placeholder 'es' before a 'zu'-infinitive or 'wenn'-clause.",
     "common_mistake": "Forgetting 'es' in 'Ich hasse es zu warten' (writing 'Ich hasse zu warten').",
     "tier": "core",
-    "study_order": 764,
+    "study_order": 3370,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hasse",
     "id": "ev-1304",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.35
   },
   {
     "type": "verb",
@@ -2894,14 +2950,15 @@
     "notes": "Strong verb: heben – hob – gehoben. Present tense is regular (er hebt, no vowel change).",
     "common_mistake": "Writing 'gehebt' instead of 'gehoben'.",
     "tier": "core",
-    "study_order": 767,
+    "study_order": 2611,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "heben",
     "id": "ev-1305",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.5
   },
   {
     "type": "verb",
@@ -2945,14 +3002,15 @@
     "notes": "Essential German living concept: 'richtig heizen und lüften' (Stoßlüften) is frequently mentioned in German rental contracts.",
     "common_mistake": "Using 'heizen' for warming up food (for food, use 'aufwärmen' or 'erhitzen').",
     "tier": "core",
-    "study_order": 769,
+    "study_order": 6376,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "heize",
     "id": "ev-1306",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.67
   },
   {
     "type": "verb",
@@ -2996,14 +3054,15 @@
     "notes": "Very frequent in pharmacology ('entzündungshemmend', 'gerinnungshemmend' = anti-inflammatory, anticoagulant) and C1 essays.",
     "common_mistake": "Confusing 'hemmen' (inhibit/slow down) with 'hindern' (prevent someone from doing something).",
     "tier": "common",
-    "study_order": 5606,
+    "study_order": 7391,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hemmt",
     "id": "ev-1307",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.39
   },
   {
     "type": "verb",
@@ -3047,14 +3106,15 @@
     "notes": "C1 upgrade for 'es gibt' when talking about abstract conditions (silence, chaos, shortage, atmosphere, weather).",
     "common_mistake": "Using 'es herrscht' with concrete physical objects (use it for abstract states/conditions).",
     "tier": "common",
-    "study_order": 4639,
+    "study_order": 3943,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "herrscht",
     "id": "ev-1308",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.24
   },
   {
     "type": "verb",
@@ -3098,14 +3158,15 @@
     "notes": "Uses 'sein' for rushing somewhere ('ich bin gehetzt'), 'haben' when transitive ('er hat mich gehetzt') or inciting ('gegen jemanden hetzen').",
     "common_mistake": "Confusing 'hetzen' (rush/incite) with 'heizen' (heat a room).",
     "tier": "common",
-    "study_order": 4640,
+    "study_order": 5724,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gehetzt",
     "id": "ev-1309",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.83
   },
   {
     "type": "verb",
@@ -3149,14 +3210,15 @@
     "notes": "For crying, 'heulen' is colloquial and stronger than 'weinen'; for sirens and wind, it is standard neutral German.",
     "common_mistake": "Using 'heulen' in formal clinical documentation instead of 'weinen'.",
     "tier": "common",
-    "study_order": 4641,
+    "study_order": 5186,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "heulten",
     "id": "ev-1310",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.96
   },
   {
     "type": "verb",
@@ -3200,14 +3262,15 @@
     "notes": "Always paired with 'an + Dativ' (or 'daran + zu-Infinitiv'). Compare 'verhindern' (etwas Akk verhindern = prevent an event).",
     "common_mistake": "Using 'von' instead of 'an' ('hinderte mich davon' → correct: 'hinderte mich daran').",
     "tier": "common",
-    "study_order": 4642,
+    "study_order": 5101,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hinderte",
     "id": "ev-1311",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -3251,14 +3314,15 @@
     "notes": "Takes 'haben' when describing the manner ('er hat gehinkt') and 'sein' when a destination is specified ('er ist ins Zimmer gehinkt').",
     "common_mistake": "Confusing 'hinken' (limp) with 'hängen' (hang).",
     "tier": "common",
-    "study_order": 4643,
+    "study_order": 7996,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hinkt",
     "id": "ev-1312",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.15
   },
   {
     "type": "verb",
@@ -3302,13 +3366,14 @@
     "notes": "Always takes 'auf + Accusative' ('auf eine Antwort hoffen'), never 'für'.",
     "common_mistake": "Saying 'für gutes Wetter hoffen' instead of 'auf gutes Wetter hoffen'.",
     "tier": "core",
-    "study_order": 772,
+    "study_order": 1336,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hoffe",
     "id": "ev-1313",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "verb",
@@ -3352,14 +3417,15 @@
     "notes": "Very high-frequency everyday verb. Compare 'holen' (go get something) with 'bringen' (bring something to someone).",
     "common_mistake": "Confusing 'holen' (go fetch) with 'nehmen' (take what is already right there).",
     "tier": "core",
-    "study_order": 774,
+    "study_order": 620,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hole",
     "id": "ev-1314",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.02
   },
   {
     "type": "verb",
@@ -3403,14 +3469,15 @@
     "notes": "Takes 'sein' in Perfekt because it describes movement ('sie ist gehüpft').",
     "common_mistake": "Using 'haben' instead of 'sein' when describing moving from one place to another.",
     "tier": "common",
-    "study_order": 4644,
+    "study_order": 6906,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "hüpfte",
     "id": "ev-1315",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.53
   },
   {
     "type": "verb",
@@ -3454,13 +3521,14 @@
     "notes": "Reflexive 'sich irren' takes 'haben' ('ich habe mich geirrt'). Non-reflexive 'umherirren' (wander lost) takes 'sein'.",
     "common_mistake": "Using 'sein' with reflexive 'sich irren' (correct: 'ich habe mich geirrt', never 'ich bin mich geirrt').",
     "tier": "common",
-    "study_order": 4645,
+    "study_order": 4627,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "irre",
     "id": "ev-1316",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.09
   },
   {
     "type": "verb",
@@ -3504,14 +3572,15 @@
     "notes": "Takes 'haben' when hunting/chasing something; takes 'sein' when speeding somewhere ('das Auto ist durch die Straße gejagt').",
     "common_mistake": "Confusing 'jagen' (hunt/chase) with 'joggen' (jog).",
     "tier": "common",
-    "study_order": 4646,
+    "study_order": 3987,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "jagen",
     "id": "ev-1317",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.23
   },
   {
     "type": "verb",
@@ -3555,14 +3624,15 @@
     "notes": "Carries a slightly critical tone compared to neutral 'klagen' or 'sich beschweren'.",
     "common_mistake": "Using 'jammern' in formal emails where 'sich beschweren' or 'bedauern' is appropriate.",
     "tier": "common",
-    "study_order": 4647,
+    "study_order": 5887,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "jammern",
     "id": "ev-1318",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "verb",
@@ -3606,14 +3676,15 @@
     "notes": "Reflexive takes Dative when 'die Haare' is named ('ich kämme mir die Haare') and Accusative without it ('ich kämme mich').",
     "common_mistake": "Saying 'ich kämme mich die Haare' instead of 'ich kämme mir die Haare'.",
     "tier": "common",
-    "study_order": 2277,
+    "study_order": 7962,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "kämmen",
     "id": "ev-1319",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.16
   },
   {
     "type": "verb",
@@ -3657,13 +3728,14 @@
     "notes": "Prepositions: 'für + Akk' (for a goal), 'gegen + Akk' (against an enemy/problem), 'um + Akk' (for survival/a prize), 'mit + Dat' (struggle with).",
     "common_mistake": "Mixing up 'kämpfen um' (fight over/for survival) and 'kämpfen für' (fight in support of).",
     "tier": "core",
-    "study_order": 777,
+    "study_order": 1084,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "kämpfte",
     "id": "ev-1320",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.86
   },
   {
     "type": "verb",
@@ -3707,14 +3779,15 @@
     "notes": "In southern Germany/Austria/Switzerland, 'kehren' is the everyday word for 'fegen'. Also the base of 'umkehren' and 'zurückkehren' (which take 'sein').",
     "common_mistake": "Confusing 'kehren' (sweep/turn) with 'klären' (clarify).",
     "tier": "common",
-    "study_order": 4648,
+    "study_order": 3344,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "kehrt",
     "id": "ev-1321",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "verb",
@@ -3758,14 +3831,15 @@
     "notes": "Also gives the noun 'der Klatsch' (gossip).",
     "common_mistake": "Using 'klatschen' when you mean 'to knock on a door' (knocking is 'klopfen').",
     "tier": "common",
-    "study_order": 2278,
+    "study_order": 5777,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "klatschten",
     "id": "ev-1322",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.81
   },
   {
     "type": "verb",
@@ -3809,14 +3883,15 @@
     "notes": "Can be transitive with Accusative ('etwas auf den Tisch kleben') or intransitive with Dative ('das Etikett klebt auf dem Glas').",
     "common_mistake": "Using Dative instead of Accusative for the action of sticking something onto a surface.",
     "tier": "core",
-    "study_order": 779,
+    "study_order": 5081,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "klebe",
     "id": "ev-1323",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -3860,14 +3935,15 @@
     "notes": "Always takes 'sein' in Perfekt ('er ist geklettert', 'die Preise sind geklettert').",
     "common_mistake": "Using 'haben' instead of 'sein' in Perfekt.",
     "tier": "core",
-    "study_order": 782,
+    "study_order": 4829,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "klettern",
     "id": "ev-1324",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.04
   },
   {
     "type": "verb",
@@ -3911,14 +3987,15 @@
     "notes": "Note German classroom/lecture culture: students knock on the desk ('auf den Tisch klopfen') instead of clapping at university!",
     "common_mistake": "Using 'auf die Tür klopfen' instead of 'an die Tür klopfen'.",
     "tier": "core",
-    "study_order": 784,
+    "study_order": 5616,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "klopfen",
     "id": "ev-1325",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "verb",
@@ -3962,14 +4039,15 @@
     "notes": "Related to separable 'umknicken' (to twist/sprain one's ankle: 'Ich bin mit dem Fuß umgeknickt').",
     "common_mistake": "Confusing 'knicken' (bend/kink unintentionally) with 'falten' (fold neatly).",
     "tier": "common",
-    "study_order": 4649,
+    "study_order": 7560,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "knicken",
     "id": "ev-1326",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.32
   },
   {
     "type": "verb",
@@ -4013,14 +4091,15 @@
     "notes": "High-value B2–C1 collocation verb: 'Kontakte knüpfen' and 'an Bedingungen geknüpft sein'.",
     "common_mistake": "Saying 'Kontakte machen' (anglicism) instead of 'Kontakte knüpfen'.",
     "tier": "common",
-    "study_order": 4650,
+    "study_order": 5189,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "knüpfen",
     "id": "ev-1327",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.96
   },
   {
     "type": "verb",
@@ -4064,14 +4143,15 @@
     "notes": "Covers both 'to cook' (transitive) and 'to boil' (intransitive: 'das Wasser kocht').",
     "common_mistake": "Using 'kochen' for baking cakes/bread (baking is 'backen').",
     "tier": "core",
-    "study_order": 787,
+    "study_order": 1972,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "koche",
     "id": "ev-1328",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.64
   },
   {
     "type": "verb",
@@ -4115,14 +4195,15 @@
     "notes": "In abstract expressions ('Das hat mich/mir viel Mühe gekostet'), both Accusative ('mich') and Dative ('mir') are accepted, with Accusative more standard.",
     "common_mistake": "Forgetting the -e- in past tense ('kostte' → correct: 'kostete').",
     "tier": "core",
-    "study_order": 788,
+    "study_order": 244,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gekostet",
     "id": "ev-1329",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.23
   },
   {
     "type": "verb",
@@ -4166,14 +4247,15 @@
     "notes": "Takes 'haben' for making noise ('es hat gekracht') and 'sein' for crashing into something ('das Auto ist gegen die Mauer gekracht').",
     "common_mistake": "Confusing 'krachen' (crash/bang) with 'kratzen' (scratch).",
     "tier": "common",
-    "study_order": 4651,
+    "study_order": 6172,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "krachte",
     "id": "ev-1330",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.72
   },
   {
     "type": "verb",
@@ -4217,14 +4299,15 @@
     "notes": "Very expressive B2–C1 verb for mental rumination ('meine Gedanken kreisen um ...').",
     "common_mistake": "Confusing 'kreisen' (circle) with 'kreischen' (screech/shriek).",
     "tier": "common",
-    "study_order": 4652,
+    "study_order": 4250,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "kreisen",
     "id": "ev-1331",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.17
   },
   {
     "type": "verb",
@@ -4268,14 +4351,15 @@
     "notes": "Strong verb taking 'sein': kriechen – kroch – ist gekrochen.",
     "common_mistake": "Confusing 'kriechen' (kroch, gekrochen = crawl) with 'kriegen' (kriegte, gekriegt = get, colloquial).",
     "tier": "common",
-    "study_order": 4653,
+    "study_order": 6300,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "krochen",
     "id": "ev-1332",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "verb",
@@ -4319,14 +4403,15 @@
     "notes": "Use 'um + Accusative' to state the amount of the cut ('das Gehalt um zehn Prozent kürzen').",
     "common_mistake": "Confusing 'kürzen' (shorten/cut) with 'abkürzen' (abbreviate / take a shortcut).",
     "tier": "common",
-    "study_order": 4654,
+    "study_order": 5139,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Core Verbs Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gekürzt",
     "id": "ev-1333",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.97
   },
   {
     "type": "noun",
@@ -4366,14 +4451,15 @@
     "notes": "Takes the preposition 'von' + Dative (Abweichung von etwas). Derived from the verb 'abweichen'.",
     "common_mistake": "Using 'Abweichung aus' instead of 'Abweichung von'.",
     "tier": "specialist",
-    "study_order": 8002,
+    "study_order": 5323,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Abweichung",
     "id": "ev-1334",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.93
   },
   {
     "type": "noun",
@@ -4413,7 +4499,7 @@
     "notes": "Uncountable. When meaning 'respect', it takes 'vor' + Dative (Achtung vor jemandem/etwas). Also used as an exclamation 'Achtung!' (Watch out!).",
     "common_mistake": "Confusing 'Achtung' (respect/warning) with 'Beachtung' (attention/notice given to rules).",
     "tier": "specialist",
-    "study_order": 6440,
+    "study_order": 2551,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Achtung",
@@ -4421,7 +4507,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.52
   },
   {
     "type": "noun",
@@ -4461,14 +4548,15 @@
     "notes": "Takes 'von' + Dative when specifying the topic (keine Ahnung von Buchhaltung haben).",
     "common_mistake": "Using 'Idee' instead of 'Ahnung' for 'I have no idea' ('Ich habe keine Ahnung', not 'Ich habe keine Idee').",
     "tier": "specialist",
-    "study_order": 6444,
+    "study_order": 748,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ahnung",
     "id": "ev-1336",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.97
   },
   {
     "type": "noun",
@@ -4508,14 +4596,15 @@
     "notes": "Masculine noun with umlaut in plural (die Anlässe). Often used in formal writing with 'aus diesem Anlass' (on this occasion).",
     "common_mistake": "Confusing 'Anlass' (trigger/occasion) with 'Grund' (underlying reason) or 'Ursache' (scientific/root cause).",
     "tier": "specialist",
-    "study_order": 6447,
+    "study_order": 2195,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anlass",
     "id": "ev-1337",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "noun",
@@ -4555,14 +4644,15 @@
     "notes": "Very frequently used in the plural ('die Anforderungen'). Takes 'an' + Accusative (Anforderungen an jemanden/etwas).",
     "common_mistake": "Confusing 'Anforderung' (requirement/qualification) with 'Forderung' (demand/claim, e.g., in politics or finance).",
     "tier": "specialist",
-    "study_order": 6451,
+    "study_order": 2792,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anforderungen",
     "id": "ev-1338",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "noun",
@@ -4602,14 +4692,15 @@
     "notes": "Softer and more collaborative than 'Vorschlag' (concrete proposal). Often paired with 'Kritik' ('Für Fragen und Anregungen stehe ich gern zur Verfügung').",
     "common_mistake": "Confusing 'Anregung' (suggestion/stimulus) with 'Aufregung' (excitement/agitation).",
     "tier": "specialist",
-    "study_order": 6454,
+    "study_order": 4394,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anregung",
     "id": "ev-1339",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "noun",
@@ -4649,14 +4740,15 @@
     "notes": "Used both psychologically (motivation/energy, e.g., 'Antriebslosigkeit' in depression) and technically (engine/drive system).",
     "common_mistake": "Confusing 'aus eigenem Antrieb' (of one's own accord) with 'mit eigenem Antrieb'.",
     "tier": "specialist",
-    "study_order": 8006,
+    "study_order": 4753,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Antrieb",
     "id": "ev-1340",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.06
   },
   {
     "type": "noun",
@@ -4696,14 +4788,15 @@
     "notes": "Key formal/medical noun. Also means 'software application / app' in IT contexts.",
     "common_mistake": "Using 'Benutzung' instead of 'Anwendung' for methods, laws, or medicines.",
     "tier": "specialist",
-    "study_order": 6458,
+    "study_order": 1663,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anwendung",
     "id": "ev-1341",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.72
   },
   {
     "type": "noun",
@@ -4743,14 +4836,15 @@
     "notes": "Elevated C1 alternative to 'Meinung'. Note the Genitive structure 'der Auffassung sein' (feminine singular Genitive = der).",
     "common_mistake": "Writing 'ich bin die Auffassung' instead of the Genitive 'ich bin der Auffassung'.",
     "tier": "specialist",
-    "study_order": 8009,
+    "study_order": 3915,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Auffassung",
     "id": "ev-1342",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "noun",
@@ -4790,14 +4884,15 @@
     "notes": "Can also refer to physical orientation (e.g., 'Südausrichtung' of an apartment) or organizing/hosting an event ('Ausrichtung einer Konferenz').",
     "common_mistake": "Confusing 'Ausrichtung' (orientation/focus) with 'Einrichtung' (institution/facility/furniture).",
     "tier": "specialist",
-    "study_order": 8013,
+    "study_order": 4545,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ausrichtung",
     "id": "ev-1343",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.11
   },
   {
     "type": "noun",
@@ -4837,14 +4932,15 @@
     "notes": "Very frequent in C1 reading/listening comprehension ('Welche Aussage stimmt?'). In legal contexts, it means 'testimony'.",
     "common_mistake": "Using 'Aussage' for 'pronunciation' — pronunciation is 'Aussprache'.",
     "tier": "specialist",
-    "study_order": 6461,
+    "study_order": 794,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Aussage",
     "id": "ev-1344",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.95
   },
   {
     "type": "noun",
@@ -4884,14 +4980,15 @@
     "notes": "In the singular it often means a physical view ('eine schöne Aussicht'), while in the plural ('die Aussichten') it usually means future prospects.",
     "common_mistake": "Confusing 'Aussicht' (view/prospect) with 'Ansicht' (opinion/viewpoint) or 'Absicht' (intention).",
     "tier": "specialist",
-    "study_order": 6465,
+    "study_order": 2794,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Aussichten",
     "id": "ev-1345",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "noun",
@@ -4931,14 +5028,15 @@
     "notes": "Used for hospital gear, apartment fittings, car features, and even institutional funding ('finanzielle Ausstattung').",
     "common_mistake": "Using 'Ausstattung' when referring to a single tool — it refers to the overall set of equipment/fittings.",
     "tier": "specialist",
-    "study_order": 6468,
+    "study_order": 3537,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ausstattung",
     "id": "ev-1346",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.32
   },
   {
     "type": "noun",
@@ -4978,14 +5076,15 @@
     "notes": "Neuter noun ('das Bedürfnis'), plural doubles the 's' ('die Bedürfnisse'). Takes 'nach' + Dative.",
     "common_mistake": "Using 'die Bedürfnis' instead of neuter 'das Bedürfnis' (note: -nis nouns can be das or die).",
     "tier": "specialist",
-    "study_order": 6472,
+    "study_order": 3263,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bedürfnisse",
     "id": "ev-1347",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.37
   },
   {
     "type": "noun",
@@ -5025,14 +5124,15 @@
     "notes": "Feminine noun ('die Befugnis'), unlike 'das Bedürfnis'! Plural doubles the 's' ('die Befugnisse').",
     "common_mistake": "Assigning neuter gender ('das Befugnis') instead of feminine 'die Befugnis'.",
     "tier": "specialist",
-    "study_order": 8016,
+    "study_order": 6329,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Befugnis",
     "id": "ev-1348",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "noun",
@@ -5072,14 +5172,15 @@
     "notes": "Uncountable feminine noun. Takes 'für' + Accusative ('Begeisterung für Musik').",
     "common_mistake": "Using 'Begeisterung' in the plural — it is always singular.",
     "tier": "specialist",
-    "study_order": 6475,
+    "study_order": 4499,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Begeisterung",
     "id": "ev-1349",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.12
   },
   {
     "type": "noun",
@@ -5119,14 +5220,15 @@
     "notes": "Often refers to setting a cap or upper limit ('Begrenzung auf + Accusative'). Compare with 'Beschränkung' (restriction of freedom/access).",
     "common_mistake": "Confusing 'Begrenzung' (upper limit/boundary) with 'Begründung' (justification/reason).",
     "tier": "specialist",
-    "study_order": 6479,
+    "study_order": 5904,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Begrenzung",
     "id": "ev-1350",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.79
   },
   {
     "type": "noun",
@@ -5166,14 +5268,15 @@
     "notes": "Antonym: 'die Entlastung' (relief). Also used in finance (debit) and environment ('Umweltbelastung').",
     "common_mistake": "Using 'Stress' in formal medical or academic writing where 'Belastung' is more precise.",
     "tier": "specialist",
-    "study_order": 6482,
+    "study_order": 3196,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Belastung",
     "id": "ev-1351",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.39
   },
   {
     "type": "noun",
@@ -5213,14 +5316,15 @@
     "notes": "Almost always used in the plural ('die Bemühungen'). Very common in formal correspondence and news.",
     "common_mistake": "Using the singular 'für Ihre Bemühung' in formal emails instead of the standard plural 'für Ihre Bemühungen'.",
     "tier": "specialist",
-    "study_order": 8020,
+    "study_order": 8701,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bemühungen",
     "id": "ev-1352",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.83
   },
   {
     "type": "noun",
@@ -5260,14 +5364,15 @@
     "notes": "Very frequent in clinical nursing ('Patientenbeobachtung', 'zur Beobachtung').",
     "common_mistake": "Confusing 'Beobachtung' (observation) with 'Betrachtung' (contemplation/consideration).",
     "tier": "specialist",
-    "study_order": 6486,
+    "study_order": 3575,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beobachtung",
     "id": "ev-1353",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.31
   },
   {
     "type": "noun",
@@ -5307,7 +5412,7 @@
     "notes": "Takes 'zu' + Dative ('Bereitschaft zu Kompromissen') or an infinitive clause. In hospital work, 'Bereitschaft haben' means being on call.",
     "common_mistake": "Using 'Bereitschaft für' instead of 'Bereitschaft zu'.",
     "tier": "specialist",
-    "study_order": 6489,
+    "study_order": 4890,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bereitschaft",
@@ -5315,7 +5420,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.03
   },
   {
     "type": "noun",
@@ -5355,7 +5461,7 @@
     "notes": "Classic C1 nominalization of 'berücksichtigen'. 'unter Berücksichtigung + Genitive' is a top-scoring C1 grammar structure.",
     "common_mistake": "Writing 'mit Berücksichtigung' instead of 'unter Berücksichtigung'.",
     "tier": "specialist",
-    "study_order": 8023,
+    "study_order": 4501,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Berücksichtigung",
@@ -5363,7 +5469,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.12
   },
   {
     "type": "noun",
@@ -5403,7 +5510,7 @@
     "notes": "Almost exclusively singular. Describes the physical or structural qualities of a material, surface, or biological tissue.",
     "common_mistake": "Confusing 'Beschaffenheit' (texture/nature) with 'Beschäftigung' (employment/occupation).",
     "tier": "specialist",
-    "study_order": 8027,
+    "study_order": 6416,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beschaffenheit",
@@ -5411,7 +5518,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.67
   },
   {
     "type": "noun",
@@ -5451,14 +5559,15 @@
     "notes": "Close synonym to 'Einschränkung', though 'Beschränkung' often refers to official rules/limits while 'Einschränkung' also covers personal/physical limitations.",
     "common_mistake": "Using 'Beschränkung' for physical mobility impairments — 'Einschränkung' is much more natural there.",
     "tier": "specialist",
-    "study_order": 6493,
+    "study_order": 5502,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beschränkungen",
     "id": "ev-1357",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.88
   },
   {
     "type": "noun",
@@ -5498,14 +5607,15 @@
     "notes": "Derived from 'beschreiben'. Very useful in compound nouns like 'Wegbeschreibung', 'Produktbeschreibung', 'Stellenbeschreibung'.",
     "common_mistake": "Confusing 'Beschreibung' (description) with 'Verschreibung' (medical prescription).",
     "tier": "common",
-    "study_order": 2541,
+    "study_order": 1941,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beschreibung",
     "id": "ev-1358",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.65
   },
   {
     "type": "noun",
@@ -5545,7 +5655,7 @@
     "notes": "Uncountable formal noun derived from 'beseitigen'. Used for removing problems, defects, waste, or obstacles.",
     "common_mistake": "Confusing 'Beseitigung' (removal/elimination) with 'Bestätigung' (confirmation).",
     "tier": "specialist",
-    "study_order": 8030,
+    "study_order": 6056,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beseitigung",
@@ -5553,7 +5663,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.75
   },
   {
     "type": "noun",
@@ -5593,14 +5704,15 @@
     "notes": "Also used psychologically to mean 'personal validation/affirmation' ('Bestätigung suchen').",
     "common_mistake": "Forgetting the umlaut 'ä' in 'Bestätigung'.",
     "tier": "specialist",
-    "study_order": 6496,
+    "study_order": 4215,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bestätigung",
     "id": "ev-1360",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.18
   },
   {
     "type": "noun",
@@ -5640,14 +5752,15 @@
     "notes": "Masculine ('der Bestandteil'). Very common in C1 essays and descriptions of systems or curricula.",
     "common_mistake": "Using 'das Bestandteil' instead of masculine 'der Bestandteil'.",
     "tier": "specialist",
-    "study_order": 6500,
+    "study_order": 3031,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bestandteil",
     "id": "ev-1361",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "noun",
@@ -5687,7 +5800,7 @@
     "notes": "Neuter nominalized infinitive ('das Bestreben'), uncountable. Elevated C1 style; often introduces an infinitive clause with 'zu'.",
     "common_mistake": "Using 'die Bestreben' instead of neuter 'das Bestreben' (note: the plural noun 'Bestrebungen' is a separate related word).",
     "tier": "specialist",
-    "study_order": 8034,
+    "study_order": 7282,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bestreben",
@@ -5695,7 +5808,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.42
   },
   {
     "type": "noun",
@@ -5735,14 +5849,15 @@
     "notes": "Takes 'an' + Dative ('Beteiligung an einem Projekt'). Also used in business for equity/financial stakes.",
     "common_mistake": "Using 'Beteiligung in' instead of 'Beteiligung an'.",
     "tier": "specialist",
-    "study_order": 6503,
+    "study_order": 3100,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beteiligung",
     "id": "ev-1363",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.41
   },
   {
     "type": "noun",
@@ -5782,13 +5897,14 @@
     "notes": "Very useful C1 discourse marker: 'Bei genauerer Betrachtung ...' (Upon closer examination ...).",
     "common_mistake": "Confusing 'Betrachtung' (examination/view) with 'Beachtung' (observance/attention).",
     "tier": "specialist",
-    "study_order": 8037,
+    "study_order": 4590,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Betrachtung",
     "id": "ev-1364",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.1
   },
   {
     "type": "noun",
@@ -5828,14 +5944,15 @@
     "notes": "Covers formal grading/assessment as well as online product/service reviews.",
     "common_mistake": "Confusing 'Bewertung' (evaluation/rating) with 'Bewerbung' (job application).",
     "tier": "specialist",
-    "study_order": 6507,
+    "study_order": 2796,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bewertung",
     "id": "ev-1365",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.47
   },
   {
     "type": "noun",
@@ -5875,7 +5992,7 @@
     "notes": "Neuter uncountable noun ('das Bewusstsein'). Essential in both clinical nursing (consciousness) and society/politics (Umweltbewusstsein).",
     "common_mistake": "Using 'im Bewusstsein sein' instead of 'bei Bewusstsein sein' for 'to be conscious'.",
     "tier": "specialist",
-    "study_order": 6510,
+    "study_order": 3681,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bewusstsein",
@@ -5883,7 +6000,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.29
   },
   {
     "type": "noun",
@@ -5923,13 +6041,14 @@
     "notes": "Beyond romantic/personal relationships, B2–C1 German frequently uses 'in dieser/jeder Beziehung' (in this/every respect).",
     "common_mistake": "Using 'Beziehung mit' instead of 'Beziehung zu' when describing non-romantic connections or professional rapport.",
     "tier": "common",
-    "study_order": 2542,
+    "study_order": 659,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beziehung",
     "id": "ev-1367",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.0
   },
   {
     "type": "noun",
@@ -5969,14 +6088,15 @@
     "notes": "Masculine ('der Bezug', plural 'die Bezüge'). Note spelling: 'in Bezug auf' (capital B) vs. 'bezüglich'. Also means pillow/duvet cover ('Kissenbezug').",
     "common_mistake": "Writing 'in Bezug zu' instead of 'in Bezug auf' + Accusative.",
     "tier": "specialist",
-    "study_order": 8041,
+    "study_order": 1502,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bezug",
     "id": "ev-1368",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.76
   },
   {
     "type": "noun",
@@ -6016,14 +6136,15 @@
     "notes": "Used in psychology (attachment), HR (Mitarbeiterbindung), chemistry (chemische Bindung), and books (Buchbindung).",
     "common_mistake": "Confusing 'Bindung' (bond/attachment) with 'Verbindung' (connection/train connection/compound).",
     "tier": "specialist",
-    "study_order": 6514,
+    "study_order": 4709,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bindung",
     "id": "ev-1369",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.07
   },
   {
     "type": "noun",
@@ -6063,14 +6184,15 @@
     "notes": "Common in banking ('Deckung des Kontos' = sufficient funds), insurance, and resource planning ('Bedarfsdeckung').",
     "common_mistake": "Confusing 'Deckung' (financial/demand coverage) with 'Decke' (blanket/ceiling).",
     "tier": "specialist",
-    "study_order": 8044,
+    "study_order": 5235,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Deckung",
     "id": "ev-1370",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.95
   },
   {
     "type": "noun",
@@ -6110,14 +6232,15 @@
     "notes": "Native German equivalent of 'Interpretation', very common in C1 academic texts, journalism, and psychology ('Traumdeutung').",
     "common_mistake": "Confusing 'Deutung' (interpretation) with 'Bedeutung' (meaning/importance).",
     "tier": "specialist",
-    "study_order": 8048,
+    "study_order": 6332,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Deutungen",
     "id": "ev-1371",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "noun",
@@ -6157,14 +6280,15 @@
     "notes": "In the singular, 'Differenz' is used for numbers, sums, and measurements; in the plural ('Differenzen'), it often means interpersonal or political disagreements.",
     "common_mistake": "Using 'Differenz' for general qualitative differences where 'Unterschied' is standard.",
     "tier": "specialist",
-    "study_order": 6517,
+    "study_order": 4587,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Differenz",
     "id": "ev-1372",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.1
   },
   {
     "type": "noun",
@@ -6204,14 +6328,15 @@
     "notes": "Very frequent in C1 journalism and academic prose to describe the scope or facet of a complex issue.",
     "common_mistake": "Pronouncing '-ion' as in English instead of German /iˈoːn/ with stress on the final syllable.",
     "tier": "specialist",
-    "study_order": 8051,
+    "study_order": 4078,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Dimension",
     "id": "ev-1373",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.21
   },
   {
     "type": "noun",
@@ -6251,14 +6376,15 @@
     "notes": "Usually singular ('die Dynamik'), though plural 'Dynamiken' is increasingly used in sociology and psychology.",
     "common_mistake": "Spelling it 'Dynamic' instead of German 'Dynamik'.",
     "tier": "specialist",
-    "study_order": 8055,
+    "study_order": 5165,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Dynamik",
     "id": "ev-1374",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.97
   },
   {
     "type": "noun",
@@ -6298,14 +6424,15 @@
     "notes": "Masculine ('der Effekt'). For medication side effects, always use 'die Nebenwirkung' rather than 'Nebeneffekt'.",
     "common_mistake": "Using 'Nebeneffekt' instead of 'Nebenwirkung' for medical drug side effects.",
     "tier": "specialist",
-    "study_order": 6521,
+    "study_order": 2238,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Effekt",
     "id": "ev-1375",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.58
   },
   {
     "type": "noun",
@@ -6345,7 +6472,7 @@
     "notes": "Uncountable feminine noun. Distinguish from 'Effektivität' (effectiveness = achieving the goal; Effizienz = achieving it with minimal waste of resources).",
     "common_mistake": "Confusing 'Effizienz' (doing things right/economically) with 'Effektivität' (doing the right things/achieving the result).",
     "tier": "specialist",
-    "study_order": 8058,
+    "study_order": 5607,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Effizienz",
@@ -6353,7 +6480,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "noun",
@@ -6393,14 +6521,15 @@
     "notes": "Masculine uncountable noun ('der Ehrgeiz'). Adjective: 'ehrgeizig' (ambitious).",
     "common_mistake": "Confusing 'Ehrgeiz' (ambition) with 'Geiz' (stinginess/greed).",
     "tier": "specialist",
-    "study_order": 6524,
+    "study_order": 6326,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ehrgeiz",
     "id": "ev-1377",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.69
   },
   {
     "type": "noun",
@@ -6440,14 +6569,15 @@
     "notes": "Used for both human personality traits and scientific/material properties. Also appears in the formal phrase 'in meiner Eigenschaft als ...' (in my capacity as ...).",
     "common_mistake": "Confusing 'Eigenschaft' (trait/property) with 'Eigentum' (ownership/property).",
     "tier": "specialist",
-    "study_order": 6528,
+    "study_order": 2022,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Eigenschaften",
     "id": "ev-1378",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.63
   },
   {
     "type": "noun",
@@ -6487,7 +6617,7 @@
     "notes": "Crucial vocabulary for nurses and doctors undergoing German 'Anerkennung' (gesundheitliche Eignung = medical fitness certificate).",
     "common_mistake": "Confusing 'Eignung' (suitability/aptitude) with 'Einigung' (agreement/settlement).",
     "tier": "specialist",
-    "study_order": 8062,
+    "study_order": 6746,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Eignung",
@@ -6495,7 +6625,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.58
   },
   {
     "type": "noun",
@@ -6535,14 +6666,15 @@
     "notes": "Derived from 'einführen'. Note the difference from 'Einleitung' (the opening paragraph/section of an essay or book).",
     "common_mistake": "Using 'Einführung' instead of 'Einleitung' for the introduction section of an essay.",
     "tier": "specialist",
-    "study_order": 6531,
+    "study_order": 1821,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Einführung",
     "id": "ev-1380",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.68
   },
   {
     "type": "noun",
@@ -6582,14 +6714,15 @@
     "notes": "Covers measurement units (mg, IE), organizational units, teaching units ('Unterrichtseinheit'), and political/social unity.",
     "common_mistake": "Confusing 'Einheit' (unit/unity) with 'Einzelheit' (detail).",
     "tier": "specialist",
-    "study_order": 6535,
+    "study_order": 1500,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Einheiten",
     "id": "ev-1381",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.76
   },
   {
     "type": "noun",
@@ -6629,14 +6762,15 @@
     "notes": "Very common in news about labor unions ('Tarifverhandlungen'), politics, and legal disputes. Takes 'über' + Accusative.",
     "common_mistake": "Confusing 'Einigung' (agreement) with 'Eignung' (suitability).",
     "tier": "specialist",
-    "study_order": 6538,
+    "study_order": 5159,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Einigung",
     "id": "ev-1382",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.97
   },
   {
     "type": "noun",
@@ -6676,14 +6810,15 @@
     "notes": "Very important in healthcare ('körperliche/kognitive Einschränkungen'), public transit announcements, and formal argumentation ('mit einer Einschränkung').",
     "common_mistake": "Using 'Behinderung' when a softer, broader clinical term like 'Einschränkung' is more appropriate.",
     "tier": "specialist",
-    "study_order": 6542,
+    "study_order": 3269,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Einschränkungen",
     "id": "ev-1383",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.37
   },
   {
     "type": "noun",
@@ -6723,14 +6858,15 @@
     "notes": "Two key meanings: (1) official right to view documents ('Akteneinsicht'), (2) moral/intellectual realization ('zur Einsicht gelangen').",
     "common_mistake": "Confusing 'Einsicht' (insight/file inspection) with 'Ansicht' (opinion/view).",
     "tier": "specialist",
-    "study_order": 8065,
+    "study_order": 4940,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Einsicht",
     "id": "ev-1384",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.02
   },
   {
     "type": "noun",
@@ -6770,14 +6906,15 @@
     "notes": "More physical/scientific than 'Auswirkung' (consequence): 'Einwirkung' describes an external force acting upon a body, substance, or surface.",
     "common_mistake": "Confusing 'Einwirkung' (external force acting on something) with 'Auswirkung' (resulting consequence).",
     "tier": "specialist",
-    "study_order": 8069,
+    "study_order": 7323,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Einwirkung",
     "id": "ev-1385",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.41
   },
   {
     "type": "noun",
@@ -6817,14 +6954,15 @@
     "notes": "Derived from 'empfehlen'. Formal verb: 'eine Empfehlung aussprechen' (to give a recommendation).",
     "common_mistake": "Using 'eine Empfehlung machen' instead of 'eine Empfehlung aussprechen' or 'geben'.",
     "tier": "specialist",
-    "study_order": 6545,
+    "study_order": 2835,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Empfehlung",
     "id": "ev-1386",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "noun",
@@ -6864,14 +7002,15 @@
     "notes": "More refined or clinical than 'Gefühl'. Frequently used for sensory perception (pain, heat, pressure) and nuanced emotions.",
     "common_mistake": "Confusing 'Empfindung' (sensation/feeling) with 'Erfindung' (invention).",
     "tier": "specialist",
-    "study_order": 8072,
+    "study_order": 7036,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Empfindung",
     "id": "ev-1387",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.49
   },
   {
     "type": "noun",
@@ -6911,7 +7050,7 @@
     "notes": "Uncountable feminine noun from 'entfalten' (literally 'to unfold'). Emphasizes realizing inner potential rather than general growth ('Entwicklung').",
     "common_mistake": "Using 'Entfaltung' for economic or technical trends where 'Entwicklung' is required.",
     "tier": "specialist",
-    "study_order": 8076,
+    "study_order": 7142,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Entfaltung",
@@ -6919,7 +7058,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.46
   },
   {
     "type": "noun",
@@ -6959,14 +7099,15 @@
     "notes": "Always pair with 'treffen' (or formal 'fällen'), never with 'machen'.",
     "common_mistake": "Saying 'eine Entscheidung machen' instead of 'eine Entscheidung treffen'.",
     "tier": "common",
-    "study_order": 2543,
+    "study_order": 308,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Entscheidung",
     "id": "ev-1389",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.17
   },
   {
     "type": "noun",
@@ -7006,7 +7147,7 @@
     "notes": "Uncountable feminine noun from 'entstehen'. Describes how something comes into existence (diseases, conflicts, institutions).",
     "common_mistake": "Confusing 'Entstehung' (coming into existence) with 'Entscheidung' (decision).",
     "tier": "specialist",
-    "study_order": 6549,
+    "study_order": 3578,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Entstehung",
@@ -7014,7 +7155,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.31
   },
   {
     "type": "noun",
@@ -7054,14 +7196,15 @@
     "notes": "Neuter noun ('das Ereignis', plural 'die Ereignisse'). Unlike 'Erlebnis' (personal lived experience), 'Ereignis' is an objective event that happens.",
     "common_mistake": "Confusing 'Ereignis' (objective event) with 'Erlebnis' (subjective personal experience) or 'Ergebnis' (result).",
     "tier": "specialist",
-    "study_order": 6552,
+    "study_order": 1987,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ereignis",
     "id": "ev-1391",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.64
   },
   {
     "type": "noun",
@@ -7101,14 +7244,15 @@
     "notes": "Standard gender is neuter ('das Erfordernis', plural 'die Erfordernisse'). Elevated C1 synonym for 'Notwendigkeit' or 'Anforderung'.",
     "common_mistake": "Confusing 'Erfordernis' (necessity/requirement) with 'Ergebnis' (result).",
     "tier": "specialist",
-    "study_order": 8079,
+    "study_order": 7861,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erfordernis",
     "id": "ev-1392",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.21
   },
   {
     "type": "noun",
@@ -7148,14 +7292,15 @@
     "notes": "Very frequent in C1 texts on research, GDPR/privacy ('Datenerhebung'), and nursing history taking ('Anamneseerhebung').",
     "common_mistake": "Confusing 'Erhebung' (data collection/survey) with 'Erhöhung' (increase).",
     "tier": "specialist",
-    "study_order": 8083,
+    "study_order": 3846,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erhebung",
     "id": "ev-1393",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.26
   },
   {
     "type": "noun",
@@ -7195,14 +7340,15 @@
     "notes": "Takes 'um' for the amount of increase ('Erhöhung um 5 Prozent') and 'auf' for the new total ('Erhöhung auf 20 Euro').",
     "common_mistake": "Confusing 'Erhöhung um' (increase by) with 'Erhöhung auf' (increase to).",
     "tier": "specialist",
-    "study_order": 6556,
+    "study_order": 3753,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erhöhung",
     "id": "ev-1394",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "noun",
@@ -7242,7 +7388,7 @@
     "notes": "Uncountable feminine noun. Used for physical healing, vacation rest, and economic rebound.",
     "common_mistake": "Using 'Erholung' in the plural — it is always singular.",
     "tier": "specialist",
-    "study_order": 6559,
+    "study_order": 5162,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erholung",
@@ -7250,7 +7396,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.97
   },
   {
     "type": "noun",
@@ -7290,14 +7437,15 @@
     "notes": "Feminine noun ('die Erkenntnis', plural 'die Erkenntnisse') — do not confuse its gender with neuter 'das Ergebnis'!",
     "common_mistake": "Using neuter 'das Erkenntnis' instead of feminine 'die Erkenntnis'.",
     "tier": "specialist",
-    "study_order": 8086,
+    "study_order": 2379,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erkenntnissen",
     "id": "ev-1396",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.55
   },
   {
     "type": "noun",
@@ -7337,14 +7485,15 @@
     "notes": "Means both 'explanation' (everyday) and 'official declaration' (Steuererklärung, Einverständniserklärung, Datenschutzerklärung).",
     "common_mistake": "Forgetting that 'Erklärung' in legal/medical compounds usually means 'signed declaration/form', not 'explanation'.",
     "tier": "common",
-    "study_order": 2544,
+    "study_order": 1479,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erklärung",
     "id": "ev-1397",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.76
   },
   {
     "type": "noun",
@@ -7384,14 +7533,15 @@
     "notes": "Feminine noun ('die Erlaubnis', plural 'die Erlaubnisse'). Essential in German residence and professional licensing bureaucracy.",
     "common_mistake": "Using neuter 'das Erlaubnis' instead of feminine 'die Erlaubnis'.",
     "tier": "specialist",
-    "study_order": 6563,
+    "study_order": 4458,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erlaubnis",
     "id": "ev-1398",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.13
   },
   {
     "type": "noun",
@@ -7431,14 +7581,15 @@
     "notes": "Neuter ('das Erlebnis', plural 'die Erlebnisse'). Use 'Erlebnis' for a memorable personal episode, and 'Erfahrung' for learned/professional experience.",
     "common_mistake": "Using 'Erlebnis' for work experience in a CV — always use 'Berufserfahrung'.",
     "tier": "common",
-    "study_order": 2545,
+    "study_order": 3178,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erlebnis",
     "id": "ev-1399",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.39
   },
   {
     "type": "noun",
@@ -7478,14 +7629,15 @@
     "notes": "Masculine compound ('der Raum' → 'der Ermessensspielraum', plural '...räume'). Very useful in German administrative law and workplace regulations.",
     "common_mistake": "Dropping the linking '-s-' between 'Ermessen' and 'Spielraum' (correct: Ermessen + s + spielraum).",
     "tier": "specialist",
-    "study_order": 8090,
+    "study_order": 9054,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ermessensspielraum",
     "id": "ev-1400",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.6
   },
   {
     "type": "noun",
@@ -7525,14 +7677,15 @@
     "notes": "Used for infrastructure upgrades, institutional reform, biological regeneration ('Zellerneuerung'), and contract renewals.",
     "common_mistake": "Using 'Erneuerung' for extending a visa or ID — for documents, 'Verlängerung' is standard.",
     "tier": "specialist",
-    "study_order": 6566,
+    "study_order": 5277,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erneuerung",
     "id": "ev-1401",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.94
   },
   {
     "type": "noun",
@@ -7572,14 +7725,15 @@
     "notes": "Refers to major historical, scientific, or societal breakthroughs (rather than personal everyday wins, where 'Erfolg' or 'Leistung' fits better).",
     "common_mistake": "Using 'Errungenschaft' for minor personal tasks instead of historic, scientific, or collective achievements.",
     "tier": "specialist",
-    "study_order": 8093,
+    "study_order": 6154,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Errungenschaften",
     "id": "ev-1402",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.73
   },
   {
     "type": "noun",
@@ -7619,14 +7773,15 @@
     "notes": "Extremely productive in medical German compounds: 'Mangelerscheinung' (deficiency symptom), 'Entzugserscheinung' (withdrawal symptom), 'Ausfallerscheinung' (neurological deficit).",
     "common_mistake": "Confusing 'Erscheinung' (phenomenon/symptom) with 'Entscheidung' (decision).",
     "tier": "specialist",
-    "study_order": 8097,
+    "study_order": 4346,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Begleiterscheinungen",
     "id": "ev-1403",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.15
   },
   {
     "type": "noun",
@@ -7666,14 +7821,15 @@
     "notes": "Feminine in standard German ('die Ersparnis'). Singular = a saving (money/time); plural ('die Ersparnisse') = personal financial savings.",
     "common_mistake": "Using singular 'meine Ersparnis' when talking about your savings account balance — always use plural 'meine Ersparnisse'.",
     "tier": "specialist",
-    "study_order": 6570,
+    "study_order": 6744,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ersparnis",
     "id": "ev-1404",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.58
   },
   {
     "type": "noun",
@@ -7713,14 +7869,15 @@
     "notes": "Very practical for life in Germany: tax refunds ('Steuererstattung'), health insurance reimbursements ('Kostenerstattung'), and Deutsche Bahn refunds.",
     "common_mistake": "Confusing 'Erstattung' (reimbursement/refund) with 'Ausstattung' (equipment/furnishings).",
     "tier": "specialist",
-    "study_order": 6573,
+    "study_order": 7446,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erstattung",
     "id": "ev-1405",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "noun",
@@ -7760,14 +7917,15 @@
     "notes": "Used in architecture, skills ('Wortschatzerweiterung'), IT (browser extension), and medicine ('Gefäßerweiterung', 'Pupillenerweiterung').",
     "common_mistake": "Confusing 'Erweiterung' (widening/expanding scope) with 'Verlängerung' (extending time/length).",
     "tier": "specialist",
-    "study_order": 6577,
+    "study_order": 3034,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erweiterung",
     "id": "ev-1406",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "noun",
@@ -7807,7 +7965,7 @@
     "notes": "Uncountable feminine noun from 'erzeugen'. Common in energy policy and organic agriculture ('aus biologischer Erzeugung').",
     "common_mistake": "Confusing 'Erzeugung' (production/generation) with 'Überzeugung' (conviction/belief).",
     "tier": "specialist",
-    "study_order": 8100,
+    "study_order": 6420,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Erzeugung",
@@ -7815,7 +7973,8 @@
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.67
   },
   {
     "type": "noun",
@@ -7855,14 +8014,15 @@
     "notes": "Masculine ('der Faktor', plural 'die Faktoren' with stress shifting to '-to-'). Very common in medical and C1 academic discourse.",
     "common_mistake": "Forming the plural as 'Faktors' instead of 'Faktoren'.",
     "tier": "specialist",
-    "study_order": 6580,
+    "study_order": 2198,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B2-C1 Abstract Nouns Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Risikofaktoren",
     "id": "ev-1408",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "phrase",
@@ -7905,14 +8065,15 @@
     "notes": "Takes the Genitive case (aufgrund des Wetters). When followed by a bare noun without an article, use 'aufgrund von' + Dative (aufgrund von Personalmangel). Can also be written 'auf Grund'.",
     "common_mistake": "Using Dative directly after 'aufgrund' in formal writing (e.g., 'aufgrund dem Regen' instead of 'aufgrund des Regens').",
     "tier": "specialist",
-    "study_order": 5793,
+    "study_order": 849,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Aufgrund des",
     "id": "ev-1409",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.16
   },
   {
     "type": "phrase",
@@ -7955,14 +8116,15 @@
     "notes": "Always governs the Genitive case and highlights a pressing circumstance or fact that explains a reaction or decision.",
     "common_mistake": "Confusing 'angesichts' (in view of) with 'im Gesicht' (in the face).",
     "tier": "specialist",
-    "study_order": 7215,
+    "study_order": 3292,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Angesichts der",
     "id": "ev-1410",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.53
   },
   {
     "type": "phrase",
@@ -8005,14 +8167,15 @@
     "notes": "Takes Genitive (anhand der Daten), or 'anhand von' + Dative when there is no article. Used for concrete evidence, examples, or reference materials.",
     "common_mistake": "Using 'anhand' for physical tools like a hammer instead of data, examples, or documents.",
     "tier": "specialist",
-    "study_order": 7218,
+    "study_order": 3509,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anhand der",
     "id": "ev-1411",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "phrase",
@@ -8055,14 +8218,15 @@
     "notes": "Always takes the Genitive case. Typically used for formal events, anniversaries, visits, or official milestones.",
     "common_mistake": "Using 'anlässlich' for casual everyday reasons instead of a specific event or occasion.",
     "tier": "specialist",
-    "study_order": 7222,
+    "study_order": 4280,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anlässlich des",
     "id": "ev-1412",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.32
   },
   {
     "type": "phrase",
@@ -8105,14 +8269,15 @@
     "notes": "Governs the Genitive case (anstelle des Kollegen). Use 'anstelle von' + Dative before bare nouns or proper names. Also written 'an Stelle'.",
     "common_mistake": "Forgetting 'von' before a noun without an article (say 'anstelle von Kaffee', not 'anstelle Kaffee').",
     "tier": "specialist",
-    "study_order": 5796,
+    "study_order": 5178,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Anstelle des",
     "id": "ev-1413",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.11
   },
   {
     "type": "phrase",
@@ -8155,14 +8320,15 @@
     "notes": "Takes Genitive (außerhalb der Stadt). With proper place names without articles, use 'außerhalb von' + Dative (außerhalb von München).",
     "common_mistake": "Using 'außer' instead of 'außerhalb' for locations or time windows ('außer' means 'except for').",
     "tier": "specialist",
-    "study_order": 5800,
+    "study_order": 1963,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Außerhalb der",
     "id": "ev-1414",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.84
   },
   {
     "type": "phrase",
@@ -8205,14 +8371,15 @@
     "notes": "Takes Genitive with an article (innerhalb eines Monats). Before numbers or bare plural nouns, use 'innerhalb von' + Dative (innerhalb von drei Tagen).",
     "common_mistake": "Saying 'innerhalb drei Tagen' without 'von' when no genitive ending is visible.",
     "tier": "specialist",
-    "study_order": 5803,
+    "study_order": 858,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "innerhalb von",
     "id": "ev-1415",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.16
   },
   {
     "type": "phrase",
@@ -8254,14 +8421,15 @@
     "notes": "Takes Genitive (oberhalb des Dorfes), or 'oberhalb von' + Dative before numbers and measurements.",
     "common_mistake": "Using Accusative after 'oberhalb' instead of Genitive.",
     "tier": "specialist",
-    "study_order": 5807,
+    "study_order": 5188,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "oberhalb von",
     "id": "ev-1416",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.11
   },
   {
     "type": "phrase",
@@ -8303,14 +8471,15 @@
     "notes": "Takes Genitive (unterhalb der Brücke) or 'unterhalb von' + Dative with bare numbers or proper nouns.",
     "common_mistake": "Confusing 'unterhalb' (position/scale below) with 'innerhalb' (within).",
     "tier": "specialist",
-    "study_order": 5810,
+    "study_order": 4702,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "unterhalb des",
     "id": "ev-1417",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "phrase",
@@ -8353,14 +8522,15 @@
     "notes": "Takes Genitive (mithilfe eines Geräts) or 'mithilfe von' + Dative when no article is present. Also spelled 'mit Hilfe'.",
     "common_mistake": "Writing 'mit Hilfe' with Dative directly ('mit Hilfe dem Programm' instead of 'mithilfe des Programms').",
     "tier": "specialist",
-    "study_order": 5814,
+    "study_order": 4954,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Mithilfe eines",
     "id": "ev-1418",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.16
   },
   {
     "type": "phrase",
@@ -8403,14 +8573,15 @@
     "notes": "Strictly formal/technical Genitive preposition. Unlike 'mithilfe', it is used only for tools, methods, or instruments—never for people.",
     "common_mistake": "Using 'mittels' with a person (say 'mithilfe einer Kollegin', never 'mittels einer Kollegin').",
     "tier": "specialist",
-    "study_order": 7225,
+    "study_order": 3086,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "mittels eines",
     "id": "ev-1419",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.57
   },
   {
     "type": "phrase",
@@ -8453,14 +8624,15 @@
     "notes": "Takes Genitive (infolge des Unfalls) or 'infolge von' + Dative when there is no article. Emphasizes a direct cause-and-effect consequence.",
     "common_mistake": "Confusing the preposition 'infolge' (+ noun) with the adverb 'infolgedessen' (consequently, at clause level).",
     "tier": "specialist",
-    "study_order": 7229,
+    "study_order": 4721,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Infolge des",
     "id": "ev-1420",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.22
   },
   {
     "type": "phrase",
@@ -8503,14 +8675,15 @@
     "notes": "Elevated C1 synonym for 'trotz'. Takes Genitive and can occasionally follow its noun (dessen ungeachtet).",
     "common_mistake": "Using 'ungeachtet' in very casual speech where 'trotz' sounds much more natural.",
     "tier": "specialist",
-    "study_order": 7232,
+    "study_order": 6240,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Ungeachtet des",
     "id": "ev-1421",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "phrase",
@@ -8553,14 +8726,15 @@
     "notes": "Takes Genitive (zugunsten der Kinder) or 'zugunsten von' + Dative. Direct opposite of 'zulasten'. Also spelled 'zu Gunsten'.",
     "common_mistake": "Confusing 'zugunsten' (for the benefit of) with 'zulasten' (at the expense of).",
     "tier": "specialist",
-    "study_order": 7236,
+    "study_order": 4648,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zugunsten einer",
     "id": "ev-1422",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.23
   },
   {
     "type": "phrase",
@@ -8603,14 +8777,15 @@
     "notes": "Takes Genitive (zulasten der Qualität) and frequently pairs with the verb 'gehen'. Opposite of 'zugunsten'. Also spelled 'zu Lasten'.",
     "common_mistake": "Forgetting the verb 'gehen' in the common expression 'etwas geht zulasten + Genitiv'.",
     "tier": "specialist",
-    "study_order": 7239,
+    "study_order": 8350,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zulasten der",
     "id": "ev-1423",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.92
   },
   {
     "type": "phrase",
@@ -8653,14 +8828,15 @@
     "notes": "Very common in German administrative and office correspondence. Takes Genitive, often with a bare singular noun without an article (zwecks Rücksprache).",
     "common_mistake": "Using 'zwecks' in casual spoken conversation where 'für' or 'um ... zu' is expected.",
     "tier": "specialist",
-    "study_order": 7243,
+    "study_order": 6166,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zwecks Terminvereinbarung",
     "id": "ev-1424",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.86
   },
   {
     "type": "phrase",
@@ -8703,13 +8879,14 @@
     "notes": "Governs the Genitive case and is widely used in formal emails, reports, and C1 essays to introduce a specific aspect of a topic.",
     "common_mistake": "Adding 'auf' after 'hinsichtlich' (incorrect: 'hinsichtlich auf'; 'im Hinblick auf' takes 'auf', but 'hinsichtlich' takes Genitive directly).",
     "tier": "specialist",
-    "study_order": 7246,
+    "study_order": 4208,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hinsichtlich der",
     "id": "ev-1425",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.33
   },
   {
     "type": "phrase",
@@ -8752,14 +8929,15 @@
     "notes": "Standard opening preposition for formal German emails and letters. Always takes Genitive (bezüglich des Vertrags).",
     "common_mistake": "Confusing 'bezüglich' (+ Genitive) with 'in Bezug auf' (+ Accusative).",
     "tier": "specialist",
-    "study_order": 7250,
+    "study_order": 3598,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Bezüglich meines",
     "id": "ev-1426",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "phrase",
@@ -8802,14 +8980,15 @@
     "notes": "Takes Genitive (einschließlich der Kosten). Very useful in the date phrase 'bis einschließlich + Tag' (meaning that final day is included!).",
     "common_mistake": "Thinking 'bis einschließlich Freitag' means it reopens on Friday (it actually reopens on Saturday/Monday).",
     "tier": "specialist",
-    "study_order": 5817,
+    "study_order": 3840,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "einschließlich aller",
     "id": "ev-1427",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.41
   },
   {
     "type": "phrase",
@@ -8852,14 +9031,15 @@
     "notes": "Watch the double meaning! As a Genitive preposition it means 'excluding' (opposite of einschließlich); as an adverb it means 'exclusively/only'.",
     "common_mistake": "Misreading 'ausschließlich der Nebenkosten' as 'only utility costs' instead of 'excluding utility costs'.",
     "tier": "specialist",
-    "study_order": 7253,
+    "study_order": 2161,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ausschließlich der",
     "id": "ev-1428",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.79
   },
   {
     "type": "phrase",
@@ -8902,14 +9082,15 @@
     "notes": "Very common on German payslips (Gehaltsabrechnung), bank statements, and rental contracts. Takes Genitive (or bare nouns without an article).",
     "common_mistake": "Confusing 'abzüglich' (minus/deducting) with 'zuzüglich' (plus/adding).",
     "tier": "specialist",
-    "study_order": 7257,
+    "study_order": 7712,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "abzüglich Steuern",
     "id": "ev-1429",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.24
   },
   {
     "type": "phrase",
@@ -8952,14 +9133,15 @@
     "notes": "Often abbreviated 'zzgl.' on German invoices, rental listings, and contracts. Governs the Genitive case.",
     "common_mistake": "Not recognizing the common abbreviation 'zzgl.' (zuzüglich) on German apartment ads.",
     "tier": "specialist",
-    "study_order": 7260,
+    "study_order": 7631,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zuzüglich 170",
     "id": "ev-1430",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.26
   },
   {
     "type": "phrase",
@@ -9002,14 +9184,15 @@
     "notes": "Always governs the Accusative case (im Hinblick auf den Vertrag). Often looks forward to a future goal, plan, or upcoming event.",
     "common_mistake": "Using Dative instead of Accusative after 'auf' (say 'im Hinblick auf den Test', not 'auf dem Test').",
     "tier": "specialist",
-    "study_order": 7264,
+    "study_order": 4820,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Im Hinblick auf",
     "id": "ev-1431",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.19
   },
   {
     "type": "phrase",
@@ -9052,14 +9235,15 @@
     "notes": "Takes the Accusative case (in Bezug auf diesen Punkt). Notice the capitalization: 'Bezug' is capitalized in current German spelling.",
     "common_mistake": "Writing 'in bezug auf' with a lowercase 'b' (old spelling) or using Dative after 'auf'.",
     "tier": "specialist",
-    "study_order": 5821,
+    "study_order": 2412,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "In Bezug auf",
     "id": "ev-1432",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.72
   },
   {
     "type": "phrase",
@@ -9102,13 +9286,14 @@
     "notes": "Use 'im Rahmen von' + Dative before bare nouns, or 'im Rahmen' + Genitive when there is an article (im Rahmen einer Studie).",
     "common_mistake": "Saying 'im Rahmen von eines Projekts' (do not combine 'von' with Genitive).",
     "tier": "specialist",
-    "study_order": 7267,
+    "study_order": 1154,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Im Rahmen von",
     "id": "ev-1433",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 5.08
   },
   {
     "type": "phrase",
@@ -9151,14 +9336,15 @@
     "notes": "When used with 'dass', a comma is usually placed before 'vorausgesetzt' and optionally before 'dass', with the verb at the end. You can also drop 'dass' and use normal main-clause word order.",
     "common_mistake": "Putting the verb in position 2 after 'dass' instead of at the end of the subordinate clause.",
     "tier": "specialist",
-    "study_order": 7271,
+    "study_order": 5898,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "vorausgesetzt, dass",
     "id": "ev-1434",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.93
   },
   {
     "type": "phrase",
@@ -9201,14 +9387,15 @@
     "notes": "Written as one word when used as a conjunction ('solange ich hier bin'), sending the verb to the end. Written as two words ('so lange') when emphasizing duration ('Ich habe so lange gewartet!').",
     "common_mistake": "Writing 'so lange' as two words when functioning as a conjunction.",
     "tier": "specialist",
-    "study_order": 5824,
+    "study_order": 1918,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Solange das",
     "id": "ev-1435",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.85
   },
   {
     "type": "phrase",
@@ -9250,14 +9437,15 @@
     "notes": "Subordinating conjunction (verb at the end) answering 'Wie?' or 'Wodurch?'. Both clauses normally share the same subject.",
     "common_mistake": "Using 'bei + Verb' (literal translation of English 'by doing') instead of 'indem + Satz'.",
     "tier": "specialist",
-    "study_order": 5828,
+    "study_order": 1477,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "indem man",
     "id": "ev-1436",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.97
   },
   {
     "type": "phrase",
@@ -9300,14 +9488,15 @@
     "notes": "Can be used even when the two clauses have different subjects (unlike 'indem'). 'Dadurch' can sit in the main clause or right before ', dass'.",
     "common_mistake": "Omitting the comma between 'dadurch' and 'dass'.",
     "tier": "specialist",
-    "study_order": 5831,
+    "study_order": 868,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "dadurch erleichtert, dass",
     "id": "ev-1437",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.16
   },
   {
     "type": "phrase",
@@ -9349,14 +9538,15 @@
     "notes": "Mandatory when the main clause and subordinate clause have DIFFERENT subjects (e.g., 'Der Plan wurde geändert, ohne dass jemand...'). If the subject is the same, use 'ohne ... zu + Infinitiv'.",
     "common_mistake": "Using 'ohne ... zu' when the two clauses have different subjects.",
     "tier": "specialist",
-    "study_order": 5835,
+    "study_order": 58,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ohne dass",
     "id": "ev-1438",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.88
   },
   {
     "type": "phrase",
@@ -9399,14 +9589,15 @@
     "notes": "Use 'statt dass' (or 'anstatt dass') with verb-final word order when the two clauses have different subjects. If the subject is the same, prefer 'statt ... zu + Infinitiv'.",
     "common_mistake": "Putting a comma between 'statt' and 'dass' (the comma goes BEFORE 'statt dass', never between them).",
     "tier": "specialist",
-    "study_order": 5838,
+    "study_order": 428,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Statt dass",
     "id": "ev-1439",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.44
   },
   {
     "type": "phrase",
@@ -9448,14 +9639,15 @@
     "notes": "Crucial C1 word-order rule: the 'je'-clause is a subordinate clause (verb at the END), while the 'desto'-clause puts the verb IMMEDIATELY after the comparative adjective/adverb ('desto schneller erholen sich...').",
     "common_mistake": "Putting the subject before the verb in the 'desto'-clause (incorrect: 'desto schneller die Patienten erholen sich').",
     "tier": "specialist",
-    "study_order": 5842,
+    "study_order": 3211,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Je früher",
     "id": "ev-1440",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "phrase",
@@ -9498,14 +9690,15 @@
     "notes": "No comma before 'als auch'. When connecting two singular subjects, the verb is usually plural ('Sowohl der Arzt als auch die Pflegekraft sind da').",
     "common_mistake": "Putting a comma before 'als auch' or using 'wie auch' inconsistently.",
     "tier": "specialist",
-    "study_order": 5845,
+    "study_order": 1100,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "sowohl fachliche Kompetenz als auch",
     "id": "ev-1441",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.1
   },
   {
     "type": "phrase",
@@ -9547,14 +9740,15 @@
     "notes": "Already carries full negation, so never add 'nicht' or 'kein' to the same elements. No comma before 'noch' unless it connects two full clauses.",
     "common_mistake": "Double negation such as 'Ich habe weder keine Zeit noch kein Geld' (incorrect!).",
     "tier": "specialist",
-    "study_order": 5849,
+    "study_order": 1441,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "weder Lust zu kochen noch",
     "id": "ev-1442",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.98
   },
   {
     "type": "phrase",
@@ -9596,14 +9790,15 @@
     "notes": "Always place a comma before 'sondern'. Places stronger emphasis on the second element than 'sowohl ... als auch'.",
     "common_mistake": "Using 'aber auch' instead of 'sondern auch', or forgetting the comma before 'sondern'.",
     "tier": "common",
-    "study_order": 1482,
+    "study_order": 194,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "nicht nur theoretisches Wissen, sondern auch",
     "id": "ev-1443",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.65
   },
   {
     "type": "phrase",
@@ -9646,14 +9841,15 @@
     "notes": "'Zwar' signals that a contrast ('aber', 'jedoch', 'allerdings', 'dennoch') is coming. Remember: 'aber' takes position 0 (no inversion), whereas 'dennoch' or 'allerdings' in position 1 triggers inversion.",
     "common_mistake": "Using 'zwar' in the first clause and forgetting to follow up with a contrast in the second clause.",
     "tier": "specialist",
-    "study_order": 5852,
+    "study_order": 346,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zwar etwas klein, aber",
     "id": "ev-1444",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.49
   },
   {
     "type": "phrase",
@@ -9696,14 +9892,15 @@
     "notes": "Great C1 contrast marker. Very often placed right after the contrasted topic/subject ('ich hingegen', 'in dieser Woche hingegen') without taking an extra position!",
     "common_mistake": "Using 'hingegen' when there is no direct contrast between two parallel subjects or situations.",
     "tier": "specialist",
-    "study_order": 7274,
+    "study_order": 2296,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "dieser Woche hingegen",
     "id": "ev-1445",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.76
   },
   {
     "type": "phrase",
@@ -9742,14 +9939,15 @@
     "notes": "Expresses a logical conclusion drawn from the previous statement. Takes Position 1 (verb immediately follows) or Mittelfeld.",
     "common_mistake": "Forgetting inversion after 'folglich' at the start of a clause.",
     "tier": "specialist",
-    "study_order": 7278,
+    "study_order": 5808,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "folglich muss",
     "id": "ev-1446",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.95
   },
   {
     "type": "phrase",
@@ -9788,14 +9986,15 @@
     "notes": "Formal C1 connector meaning 'following from what was just stated'. Occupies Position 1 (verb comes next) or the Mittelfeld.",
     "common_mistake": "Confusing 'demzufolge' (consequently) with 'zufolge' (according to, placed after a Dative noun like 'einem Bericht zufolge').",
     "tier": "specialist",
-    "study_order": 7281,
+    "study_order": 6975,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "demzufolge erhalten",
     "id": "ev-1447",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.6
   },
   {
     "type": "phrase",
@@ -9838,14 +10037,15 @@
     "notes": "Can connect whole clauses (Position 1 + verb) or directly modify an adjective ('dementsprechend hoch', 'dementsprechend müde').",
     "common_mistake": "Using 'dementsprechend' with a noun instead of 'entsprechend + Dativ/Genitiv'.",
     "tier": "specialist",
-    "study_order": 7285,
+    "study_order": 4765,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "dementsprechend angepasst",
     "id": "ev-1448",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "phrase",
@@ -9888,14 +10088,15 @@
     "notes": "Very natural in both spoken and written German for summing up the decisive point after weighing arguments. Position 1 triggers inversion.",
     "common_mistake": "Confusing 'letztendlich' (ultimately) with 'endlich' (finally, after a long wait).",
     "tier": "specialist",
-    "study_order": 5856,
+    "study_order": 4550,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "letztendlich zählte",
     "id": "ev-1449",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "phrase",
@@ -9933,14 +10134,15 @@
     "notes": "Takes Dative after 'von'. Usually appended after a comma at the end of a sentence to add an even stronger point.",
     "common_mistake": "Using Accusative instead of Dative after 'von' (say 'von den hohen Kosten', not 'von die hohen Kosten').",
     "tier": "specialist",
-    "study_order": 7288,
+    "study_order": 3823,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "ganz zu schweigen von",
     "id": "ev-1450",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "phrase",
@@ -9983,14 +10185,15 @@
     "notes": "Active/transitive counterpart of 'zur Verfügung stehen': someone (Nominative) makes something (Accusative) available to someone (Dative).",
     "common_mistake": "Confusing 'zur Verfügung stellen' (to provide) with 'zur Verfügung stehen' (to be available).",
     "tier": "specialist",
-    "study_order": 5859,
+    "study_order": 2107,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zur Verfügung",
     "id": "ev-1451",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.8
   },
   {
     "type": "phrase",
@@ -10033,14 +10236,15 @@
     "notes": "Takes an Accusative object or a 'zu'-infinitive clause. Note the strong verb 'ziehen' (zog in Betracht, hat in Betracht gezogen).",
     "common_mistake": "Using 'im Betracht' instead of 'in Betracht' (no article).",
     "tier": "specialist",
-    "study_order": 7292,
+    "study_order": 5600,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "in Betracht",
     "id": "ev-1452",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.99
   },
   {
     "type": "phrase",
@@ -10083,14 +10287,15 @@
     "notes": "Takes an Accusative object. Both 'in Frage stellen' and 'infrage stellen' are accepted spellings in German.",
     "common_mistake": "Confusing 'in Frage stellen' (to doubt/question) with 'eine Frage stellen' (to ask a question).",
     "tier": "specialist",
-    "study_order": 7295,
+    "study_order": 876,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "in Frage",
     "id": "ev-1453",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.16
   },
   {
     "type": "phrase",
@@ -10133,14 +10338,15 @@
     "notes": "Very popular in German cover letters (Anschreiben) and job references (Arbeitszeugnis). Always takes an Accusative object.",
     "common_mistake": "Adding an article ('unter den Beweis stellen' is incorrect; always 'unter Beweis stellen').",
     "tier": "specialist",
-    "study_order": 7299,
+    "study_order": 3517,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "unter Beweis stellen",
     "id": "ev-1454",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "phrase",
@@ -10183,14 +10389,15 @@
     "notes": "Always takes 'zu' + Dative. Standard phrasing in German exams (Goethe/telc C1) and formal workplace replies.",
     "common_mistake": "Using 'über' instead of 'zu' ('Stellung nehmen zu einem Problem', never 'über ein Problem').",
     "tier": "specialist",
-    "study_order": 5863,
+    "study_order": 3751,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Stellung nehmen",
     "id": "ev-1455",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.43
   },
   {
     "type": "phrase",
@@ -10233,14 +10440,15 @@
     "notes": "Takes 'auf' + Accusative. Emphasizes deliberate action more than 'Einfluss haben auf'.",
     "common_mistake": "Using Dative instead of Accusative after 'auf'.",
     "tier": "specialist",
-    "study_order": 7302,
+    "study_order": 2376,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Einfluss auf",
     "id": "ev-1456",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.73
   },
   {
     "type": "phrase",
@@ -10283,14 +10491,15 @@
     "notes": "Fixed verb pairing: always 'ergreifen' (ergriff, hat ergriffen) or 'treffen', never 'machen'.",
     "common_mistake": "Saying 'Maßnahmen machen' or 'Maßnahmen nehmen' (literal translation of English 'take measures').",
     "tier": "specialist",
-    "study_order": 5866,
+    "study_order": 6230,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Hygienemaßnahmen ergreifen",
     "id": "ev-1457",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "phrase",
@@ -10333,13 +10542,14 @@
     "notes": "Takes 'für' + Accusative. Note that 'übernehmen' is an inseparable verb (übernahm, hat übernommen).",
     "common_mistake": "Separating 'übernehmen' ('ich nehme Verantwortung über' is incorrect; say 'ich übernehme Verantwortung').",
     "tier": "specialist",
-    "study_order": 5870,
+    "study_order": 3795,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Verantwortung",
     "id": "ev-1458",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.42
   },
   {
     "type": "phrase",
@@ -10382,14 +10592,15 @@
     "notes": "Use 'schließen' (schloss, hat geschlossen) or 'eingehen' with 'Kompromiss', not 'machen'.",
     "common_mistake": "Saying 'einen Kompromiss machen' instead of 'schließen' or 'eingehen'.",
     "tier": "specialist",
-    "study_order": 5873,
+    "study_order": 6140,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kompromiss für alle geschlossen",
     "id": "ev-1459",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.87
   },
   {
     "type": "phrase",
@@ -10428,13 +10639,14 @@
     "notes": "Very idiomatic and natural at C1 level, especially in discussions, meetings, and presentations.",
     "common_mistake": "Using Dative ('auf dem Punkt bringen' is wrong; always Accusative 'auf den Punkt bringen').",
     "tier": "specialist",
-    "study_order": 7306,
+    "study_order": 2053,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "auf den Punkt gebracht",
     "id": "ev-1460",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.82
   },
   {
     "type": "phrase",
@@ -10477,14 +10689,15 @@
     "notes": "Fixed verb pairing: always 'leisten' (not 'machen' or 'geben'). Connects with 'zu' + Dative or 'für' + Accusative.",
     "common_mistake": "Saying 'einen Beitrag machen' instead of 'einen Beitrag leisten'.",
     "tier": "specialist",
-    "study_order": 5877,
+    "study_order": 3221,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Beitrag",
     "id": "ev-1461",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "phrase",
@@ -10527,14 +10740,15 @@
     "notes": "Formal C1 alternative to 'ausdrücken'. Passive counterpart: 'etwas kommt zum Ausdruck' (something is expressed).",
     "common_mistake": "Forgetting the contraction 'zum' (= zu dem) and writing 'zu Ausdruck bringen'.",
     "tier": "specialist",
-    "study_order": 7309,
+    "study_order": 3607,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zum Ausdruck",
     "id": "ev-1462",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.46
   },
   {
     "type": "phrase",
@@ -10577,14 +10791,15 @@
     "notes": "Uses the auxiliary 'sein' in Perfekt ('ist in Kraft getreten'). Opposite of 'außer Kraft treten' / 'außer Kraft setzen'.",
     "common_mistake": "Using 'haben' instead of 'sein' in the Perfekt tense ('hat in Kraft getreten' is wrong).",
     "tier": "specialist",
-    "study_order": 7313,
+    "study_order": 3383,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "in Kraft",
     "id": "ev-1463",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.51
   },
   {
     "type": "phrase",
@@ -10627,13 +10842,14 @@
     "notes": "Transitive active verb ('etwas außer Kraft setzen' = abolish/suspend something). Intransitive counterpart: 'etwas tritt außer Kraft'.",
     "common_mistake": "Confusing 'außer Kraft setzen' (actively repeal) with 'in Kraft treten' (come into effect).",
     "tier": "specialist",
-    "study_order": 7316,
+    "study_order": 2933,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "außer Kraft gesetzt",
     "id": "ev-1464",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.59
   },
   {
     "type": "phrase",
@@ -10676,14 +10892,15 @@
     "notes": "Transitive: someone sets a process/machine in motion. Intransitive counterpart: 'in Gang kommen' (get underway) / 'in Gang sein' (be underway).",
     "common_mistake": "Adding an article ('in den Gang setzen' is incorrect; always 'in Gang setzen').",
     "tier": "specialist",
-    "study_order": 7320,
+    "study_order": 3526,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "in Gang gesetzt",
     "id": "ev-1465",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.48
   },
   {
     "type": "phrase",
@@ -10726,13 +10943,14 @@
     "notes": "Transitive ('etwas zu Ende bringen'). Intransitive counterpart: 'etwas geht zu Ende' (something is coming to an end).",
     "common_mistake": "Saying 'zum Ende bringen' when 'zu Ende bringen' (without article) is the standard idiom.",
     "tier": "specialist",
-    "study_order": 5880,
+    "study_order": 984,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zu Ende bringen",
     "id": "ev-1466",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.14
   },
   {
     "type": "phrase",
@@ -10775,14 +10993,15 @@
     "notes": "Very common on official German workplace circulars and policies ('Kenntnisnahme' = acknowledgment). Note: taking note of something does not necessarily mean agreeing with it.",
     "common_mistake": "Writing 'zur Kentnis' with one 'n' (correct spelling: 'Kenntnis' with double 'n').",
     "tier": "specialist",
-    "study_order": 7323,
+    "study_order": 4470,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zur Kenntnis genommen",
     "id": "ev-1467",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.27
   },
   {
     "type": "phrase",
@@ -10825,14 +11044,15 @@
     "notes": "Always governs the Dative case ('einer Anweisung Folge leisten'). Very common in official signs, safety protocols, and legal letters.",
     "common_mistake": "Using Accusative instead of Dative ('die Anweisung Folge leisten' is wrong; say 'der Anweisung Folge leisten').",
     "tier": "specialist",
-    "study_order": 7327,
+    "study_order": 2638,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Folge leisten",
     "id": "ev-1468",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.66
   },
   {
     "type": "phrase",
@@ -10875,14 +11095,15 @@
     "notes": "Fixed verb 'üben' + 'an' + Dative ('Kritik an dem Plan üben'). Standard C1 newspaper and essay vocabulary.",
     "common_mistake": "Saying 'Kritik machen' or using 'über' instead of 'an + Dativ'.",
     "tier": "specialist",
-    "study_order": 7330,
+    "study_order": 4514,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kritik an",
     "id": "ev-1469",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "phrase",
@@ -10925,14 +11146,15 @@
     "notes": "Always governs Dative ('im Vergleich zu meinem alten Job'). Contraction 'zum' (= zu dem) is used before masculine/neuter singular nouns.",
     "common_mistake": "Using 'mit' instead of 'zu' (say 'im Vergleich zu', but 'verglichen mit').",
     "tier": "common",
-    "study_order": 3014,
+    "study_order": 1299,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Im Vergleich zu",
     "id": "ev-1470",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.03
   },
   {
     "type": "phrase",
@@ -10975,14 +11197,15 @@
     "notes": "Always takes Dative. Great for structuring contrast arguments in C1 writing and speaking.",
     "common_mistake": "Using 'als' or 'wie' instead of 'zu' after 'im Gegensatz'.",
     "tier": "common",
-    "study_order": 3017,
+    "study_order": 2278,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Im Gegensatz zu",
     "id": "ev-1471",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.76
   },
   {
     "type": "phrase",
@@ -11025,14 +11248,15 @@
     "notes": "Uses Genitive after 'im Laufe' ('der Zeit', 'des Tages', 'der Jahre'). Occupies Position 1 at the start of a sentence.",
     "common_mistake": "Saying 'im Lauf von der Zeit' instead of the natural Genitive 'im Laufe der Zeit'.",
     "tier": "common",
-    "study_order": 3021,
+    "study_order": 2682,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Im Laufe der Zeit",
     "id": "ev-1472",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.64
   },
   {
     "type": "phrase",
@@ -11075,14 +11299,15 @@
     "notes": "Great nuanced C1 way to hedge a claim ('möglicherweise'). Often abbreviated 'u. U.' in official letters and package inserts.",
     "common_mistake": "Confusing 'unter Umständen' (possibly) with 'unter keinen Umständen' (under no circumstances).",
     "tier": "common",
-    "study_order": 3024,
+    "study_order": 3679,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "unter Umständen",
     "id": "ev-1473",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.44
   },
   {
     "type": "phrase",
@@ -11121,13 +11346,14 @@
     "notes": "Usually followed by ', dass' + subordinate clause (verb at the end). More emphatic and explicit than 'wenn'.",
     "common_mistake": "Using 'auf der Bedingung' (wrong preposition; always 'unter der Bedingung').",
     "tier": "common",
-    "study_order": 3028,
+    "study_order": 5546,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "unter der Bedingung",
     "id": "ev-1474",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.0
   },
   {
     "type": "phrase",
@@ -11170,13 +11396,14 @@
     "notes": "Lowercase 'vornherein' (also spelled 'von vorneherein'). Opposite of 'im Nachhinein'.",
     "common_mistake": "Capitalizing 'Vornherein' (unlike 'im Nachhinein', 'von vornherein' is lowercase).",
     "tier": "common",
-    "study_order": 5515,
+    "study_order": 6375,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "von vornherein",
     "id": "ev-1475",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.8
   },
   {
     "type": "phrase",
@@ -11219,14 +11446,15 @@
     "notes": "Elevated, C1-ready alternative to 'immer noch'. Emphasizes continuity despite time passing or changes happening.",
     "common_mistake": "Mixing up the word order as 'vor wie nach' (always 'nach wie vor').",
     "tier": "common",
-    "study_order": 3031,
+    "study_order": 31,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "nach wie vor",
     "id": "ev-1476",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 6.0
   },
   {
     "type": "phrase",
@@ -11265,14 +11493,15 @@
     "notes": "Idiomatic alternative to 'früher oder später'. Both 'kurz' and 'lang' stay lowercase.",
     "common_mistake": "Writing 'über kurz und lang' instead of 'über kurz oder lang'.",
     "tier": "common",
-    "study_order": 5518,
+    "study_order": 1290,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "über kurz oder lang",
     "id": "ev-1477",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.04
   },
   {
     "type": "phrase",
@@ -11311,13 +11540,14 @@
     "notes": "Polished C1 way to express an observation-based assumption without sounding overly certain. Occupies Position 1 at the start of a sentence.",
     "common_mistake": "Writing 'nach allem Anschein' (the standard fixed order is 'allem Anschein nach').",
     "tier": "common",
-    "study_order": 5522,
+    "study_order": 6643,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Allem Anschein nach",
     "id": "ev-1478",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.73
   },
   {
     "type": "phrase",
@@ -11356,13 +11586,14 @@
     "notes": "Top C1 exam phrase for stating your opinion cleanly. Never add 'nach' at the end (it is a standalone Genitive phrase).",
     "common_mistake": "Saying 'meines Erachtens nach' (mixing it with 'meiner Meinung nach' — 'nach' is wrong here!).",
     "tier": "common",
-    "study_order": 5525,
+    "study_order": 6895,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Meines Erachtens",
     "id": "ev-1479",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 3.64
   },
   {
     "type": "phrase",
@@ -11401,14 +11632,15 @@
     "notes": "Sophisticated C1 hedge used when making a figurative comparison or softened claim. Slightly more formal than 'sozusagen'.",
     "common_mistake": "Misspelling it with 'ss' instead of 'ß' ('gewissermaßen' uses ß after a long 'a').",
     "tier": "common",
-    "study_order": 5529,
+    "study_order": 6598,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "gewissermaßen",
     "id": "ev-1480",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.74
   },
   {
     "type": "phrase",
@@ -11451,13 +11683,14 @@
     "notes": "Strong, polished C1 negation word replacing 'gar nicht' or 'überhaupt nicht'. Do not add 'nicht' alongside it.",
     "common_mistake": "Adding 'nicht' after 'keineswegs' (double negation).",
     "tier": "common",
-    "study_order": 5532,
+    "study_order": 4757,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "keineswegs",
     "id": "ev-1481",
     "tier_basis": "ai_estimate",
-    "notes_lang": "en"
+    "notes_lang": "en",
+    "zipf": 4.2
   },
   {
     "type": "phrase",
@@ -11500,14 +11733,15 @@
     "notes": "More flexible than 'mindestens' (which is mainly for numbers): 'zumindest' works for both numbers and qualitative concessions ('at least it stopped raining').",
     "common_mistake": "Using 'mindestens' for non-numeric concessions where 'zumindest' or 'wenigstens' is required.",
     "tier": "common",
-    "study_order": 3035,
+    "study_order": 1173,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "zumindest",
     "id": "ev-1482",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.07
   },
   {
     "type": "phrase",
@@ -11550,14 +11784,15 @@
     "notes": "Has two essential meanings at B2–C1: (1) 'finally/eventually' in a timeline, and (2) 'after all' to introduce an obvious justification.",
     "common_mistake": "Not recognizing the causal 'after all' meaning of 'schließlich' in spoken German.",
     "tier": "common",
-    "study_order": 3038,
+    "study_order": 687,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (C1 Connectors & FVG Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "schließlich",
     "id": "ev-1483",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.23
   },
   {
     "type": "verb",
@@ -11601,13 +11836,14 @@
     "notes": "Takes 'über + Akkusativ' for the reason you laugh. Do not confuse with 'auslachen' (to laugh at/mock someone).",
     "common_mistake": "Using 'an' or 'für' instead of 'über + Akk.' (correct: über etw. lachen).",
     "tier": "common",
-    "study_order": 2279,
+    "study_order": 1126,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1484",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.85
   },
   {
     "type": "verb",
@@ -11651,13 +11887,14 @@
     "notes": "Strong verb with stem vowel change in 2nd/3rd person singular present: du lädst, er/sie lädt. In everyday speech, 'aufladen' is also very common for charging.",
     "common_mistake": "Conjugating it weakly as 'ladete' or 'er ladet' instead of 'lud' and 'er lädt'.",
     "tier": "common",
-    "study_order": 2280,
+    "study_order": 789,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1485",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.95
   },
   {
     "type": "verb",
@@ -11701,13 +11938,14 @@
     "notes": "Takes 'sein' as auxiliary for the standard intransitive meaning (landing/ending up). Figuratively very common for 'to end up somewhere'.",
     "common_mistake": "Using 'haben' instead of 'sein' in Perfekt (correct: ist gelandet).",
     "tier": "common",
-    "study_order": 2281,
+    "study_order": 1934,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1486",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.65
   },
   {
     "type": "verb",
@@ -11751,13 +11989,14 @@
     "notes": "In Perfekt with another infinitive, 'lassen' uses the double infinitive (Ersatzinfinitiv): 'Ich habe das Dokument übersetzen lassen' (not 'gelassen').",
     "common_mistake": "Writing 'Ich habe die Haare schneiden gelassen' instead of 'Ich habe die Haare schneiden lassen'.",
     "tier": "common",
-    "study_order": 2282,
+    "study_order": 1,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1487",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 5.87
   },
   {
     "type": "verb",
@@ -11801,13 +12040,14 @@
     "notes": "Often used metaphorically in news and health writing with 'Gefahr' (danger) or 'Risiko' (risk).",
     "common_mistake": "Confusing 'lauern' (to lurk) with 'lauschen' (to listen attentively).",
     "tier": "common",
-    "study_order": 5607,
+    "study_order": 7200,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1488",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.44
   },
   {
     "type": "verb",
@@ -11851,13 +12091,14 @@
     "notes": "Governs the dative case (dem Regen, der Musik). With 'an der Tür', it means to eavesdrop.",
     "common_mistake": "Using accusative instead of dative after 'lauschen' (correct: der Musik lauschen, not die Musik).",
     "tier": "common",
-    "study_order": 4655,
+    "study_order": 6559,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1489",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.63
   },
   {
     "type": "verb",
@@ -11901,13 +12142,14 @@
     "notes": "In Germany, 'läuten' is mainly used for church bells or alarms, while 'klingeln' is standard for doorbells and phones. In Austria and Switzerland, 'läuten' is also everyday for doorbells.",
     "common_mistake": "Confusing 'läuten' (to ring) with 'lauten' (to read/be worded, e.g., Wie lautet Ihre Adresse?).",
     "tier": "common",
-    "study_order": 4656,
+    "study_order": 6732,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1490",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.58
   },
   {
     "type": "verb",
@@ -11951,13 +12193,14 @@
     "notes": "Has two distinct everyday meanings: 'to lick' (transitive or with 'an + Dat.') and 'to leak' (intransitive, for pipes, roofs, containers).",
     "common_mistake": "Forgetting the preposition 'an + Dat.' when licking an ice cream cone (correct: an einem Eis lecken).",
     "tier": "common",
-    "study_order": 4657,
+    "study_order": 5013,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1491",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.0
   },
   {
     "type": "verb",
@@ -12001,13 +12244,14 @@
     "notes": "Derived from the adjective 'leer' (empty). Also used reflexively: 'Der Wartesaal leerte sich langsam' (The waiting room slowly emptied).",
     "common_mistake": "Confusing 'leeren' (to empty) with 'lehren' (to teach) or 'lernen' (to learn).",
     "tier": "common",
-    "study_order": 2283,
+    "study_order": 4052,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1492",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.21
   },
   {
     "type": "verb",
@@ -12051,13 +12295,14 @@
     "notes": "Uses Wechselpräpositionen: accusative for movement/placing (sich an die Wand lehnen) and dative for static position (an der Wand lehnen).",
     "common_mistake": "Mixing up dative (static position) and accusative (action of leaning something).",
     "tier": "common",
-    "study_order": 4658,
+    "study_order": 3888,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1493",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.25
   },
   {
     "type": "verb",
@@ -12101,13 +12346,14 @@
     "notes": "Means both 'lend' (jmdm. etw. leihen) and 'borrow' (sich Dat. etw. leihen). Context and the dative pronoun make the direction clear.",
     "common_mistake": "Using accusative 'mich' instead of dative 'mir' when borrowing (correct: Ich leihe mir ein Buch).",
     "tier": "common",
-    "study_order": 2284,
+    "study_order": 5083,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1494",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -12151,13 +12397,14 @@
     "notes": "Forms key prefix verbs: 'ablenken' (distract) and 'einlenken' (give in/relent).",
     "common_mistake": "Using 'dative' instead of 'accusative' in 'die Aufmerksamkeit auf + Akk. lenken'.",
     "tier": "common",
-    "study_order": 4659,
+    "study_order": 4376,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1495",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.14
   },
   {
     "type": "verb",
@@ -12201,13 +12448,14 @@
     "notes": "Intransitive for emitting light (die Lampe leuchtet). Related to 'einleuchten' (to make sense to someone).",
     "common_mistake": "Using 'leuchten' transitively for 'switching on a light' (use 'anmachen' or 'einschalten' instead).",
     "tier": "common",
-    "study_order": 4660,
+    "study_order": 5104,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1496",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.98
   },
   {
     "type": "verb",
@@ -12251,13 +12499,14 @@
     "notes": "Used both for physical goods (Pakete liefern) and abstract results (Ergebnisse, Beweise, Gründe liefern).",
     "common_mistake": "Dropping the 'e' in the wrong places; standard present is 'ich liefere' (or colloquial 'liefre'), 'du lieferst', 'er liefert'.",
     "tier": "common",
-    "study_order": 2285,
+    "study_order": 1300,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1497",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.8
   },
   {
     "type": "verb",
@@ -12301,12 +12550,13 @@
     "notes": "Can be positive/neutral (das schöne Wetter lockt) or cautious/critical (mit falschen Versprechen locken).",
     "common_mistake": "Confusing 'locken' (to attract/lure) with 'lockern' (to loosen/relax).",
     "tier": "common",
-    "study_order": 4661,
+    "study_order": 4253,
     "reviewed": false,
     "source_note": "Batch 54: High-frequency B1-C1 simple verbs (L-R) curated for nursing professionals in Germany",
     "id": "ev-1498",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.17
   }
 ]

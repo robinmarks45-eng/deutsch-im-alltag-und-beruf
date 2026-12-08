@@ -608,5 +608,233 @@
     ],
     "common_mistakes": "Only calling without sending a brief follow-up email (in German tenancy law, written documentation of a Mangel protects your rights).",
     "reviewed": false
+  },
+  {
+    "id": "dlg-012",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Team Time Out: Speaking Up About a Missing Site Marking",
+    "title_de": "Team-Time-out: Fehlende Seitenmarkierung ansprechen",
+    "situation": "OR, just before the incision. During the Team Time Out you (instrumenting nurse) cannot see the site marking for a fictional right knee arthroscopy. The surgeon wants to start.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Ich muss hier Stopp sagen",
+      "Die Seitenmarkierung ist nicht sichtbar",
+      "Erst wenn das geklärt ist"
+    ],
+    "lines": [
+      {
+        "speaker": "Operateur",
+        "de": "Gut, alle bereit? Dann fangen wir an. Skalpell, bitte.",
+        "en": "Right, everyone ready? Then let's start. Scalpel, please.",
+        "my": "ကောင်းပြီ၊ အားလုံးအသင့်ပဲလား။ ဒါဆို စကြမယ်။ ဓားလေးပေးပါ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Entschuldigung, ich muss hier Stopp sagen, bevor wir schneiden. Wir haben das Team-Time-out noch nicht abgeschlossen.",
+        "en": "Sorry, I have to say stop here before we cut. We have not finished the Team Time Out.",
+        "my": "တောင်းပန်ပါတယ်၊ မခွဲခင် ဒီနေရာမှာ ရပ်ဖို့ ပြောရပါမယ်။ Team-Time-out ကို မပြီးသေးပါဘူး။"
+      },
+      {
+        "speaker": "Operateur",
+        "de": "Was fehlt denn noch? Der Patient ist identifiziert.",
+        "en": "What is still missing? The patient has been identified.",
+        "my": "ဘာကျန်သေးလို့လဲ။ လူနာကို အတည်ပြုပြီးပြီလေ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Die Seitenmarkierung ist nicht sichtbar. Unter dem Abdecktuch kann ich am rechten Knie keinen Pfeil erkennen.",
+        "en": "The site marking is not visible. Under the drape I cannot see an arrow on the right knee.",
+        "my": "နေရာသတ်မှတ်ချက် မမြင်ရပါဘူး။ အုပ်ထားတဲ့အဝတ်အောက်မှာ ညာဘက်ဒူးပေါ်က မြှားကို မတွေ့ရပါဘူး။"
+      },
+      {
+        "speaker": "Anästhesistin",
+        "de": "Laut Aufklärungsbogen ist es rechts. Aber sie hat recht, die Markierung müssen wir sehen.",
+        "en": "According to the consent form it is the right side. But she is right, we must see the marking.",
+        "my": "ခွင့်ပြုချက်စာရွက်အရ ညာဘက်ပါ။ ဒါပေမဲ့ သူပြောတာမှန်တယ်၊ အမှတ်အသားကို မြင်ရမယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ich schlage vor, dass wir das Tuch kurz anheben und die Markierung gemeinsam kontrollieren. Erst wenn das geklärt ist, sollten wir beginnen.",
+        "en": "I suggest we lift the drape briefly and check the marking together. Only once that is clarified should we start.",
+        "my": "အဝတ်ကို ခဏလှန်ပြီး အမှတ်အသားကို အတူတူစစ်ဖို့ အကြံပြုပါတယ်။ အဲဒါ ရှင်းပြီးမှသာ စသင့်ပါတယ်။"
+      },
+      {
+        "speaker": "Operateur",
+        "de": "Na gut. … Da ist sie, rechts, alles korrekt. Danke für den Hinweis.",
+        "en": "All right. … There it is, right side, everything correct. Thanks for pointing it out.",
+        "my": "ကောင်းပြီ။ … ဟော ဒီမှာ၊ ညာဘက်၊ အားလုံးမှန်တယ်။ သတိပေးတဲ့အတွက် ကျေးဇူးပဲ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Danke. Dann ist das Team-Time-out vollständig, ich dokumentiere es jetzt.",
+        "en": "Thank you. Then the Team Time Out is complete; I will document it now.",
+        "my": "ကျေးဇူးပါ။ ဒါဆို Team-Time-out ပြည့်စုံပါပြီ၊ အခု မှတ်တမ်းတင်လိုက်ပါမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich muss hier aus Sicherheitsgründen Stopp sagen.",
+      "informal": "Moment mal, kurz stopp – ich seh die Markierung nicht."
+    },
+    "alternatives": [
+      "Ich habe ein Sicherheitsbedenken: Die Markierung fehlt.",
+      "Bevor wir anfangen, möchte ich noch die Seite bestätigen."
+    ],
+    "common_mistakes": "Speaking too quietly or as a question ('Vielleicht … fehlt etwas?'). In safety situations name the problem as a fact and say what must happen before continuing. Everyone in the team may stop the WHO checklist process.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-013",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Count Discrepancy Before Wound Closure",
+    "title_de": "Zähldifferenz vor dem Wundverschluss",
+    "situation": "Fictional open bowel resection. During the final count you (instrumenting nurse) and the circulating nurse (Springerin) count one abdominal swab (Bauchtuch) too few.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Die Zählkontrolle ist nicht vollständig",
+      "Es fehlt ein Bauchtuch",
+      "Röntgenkontrolle"
+    ],
+    "lines": [
+      {
+        "speaker": "Operateur",
+        "de": "Wir können zumachen. Faden für die Faszie, bitte.",
+        "en": "We can close. Suture for the fascia, please.",
+        "my": "ပိတ်လို့ရပါပြီ။ Fascia အတွက် ချုပ်ကြိုးပေးပါ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Einen Moment bitte. Die Zählkontrolle ist nicht vollständig: Es fehlt ein Bauchtuch. Wir haben zwölf ausgegeben und zählen nur elf.",
+        "en": "One moment please. The count is not complete: one abdominal swab is missing. We issued twelve and count only eleven.",
+        "my": "ခဏလေးပါ။ ရေတွက်စစ်ဆေးမှု မပြည့်စုံသေးပါဘူး၊ Bauchtuch တစ်ခု ပျောက်နေပါတယ်။ ဆယ့်နှစ်ခု ထုတ်ပေးခဲ့ပေမယ့် ဆယ့်တစ်ခုပဲ ရေတွက်လို့ရပါတယ်။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "Ich habe den Abwurf und den Boden schon zweimal kontrolliert, dort ist es nicht.",
+        "en": "I have checked the discard bin and the floor twice; it is not there.",
+        "my": "အမှိုက်ပုံးနဲ့ ကြမ်းပြင်ကို နှစ်ခါစစ်ပြီးပြီ၊ အဲဒီမှာ မရှိပါဘူး။"
+      },
+      {
+        "speaker": "Operateur",
+        "de": "Ich bin mir eigentlich sicher, dass alles draußen ist.",
+        "en": "I'm actually sure everything is out.",
+        "my": "အားလုံး ထုတ်ပြီးပြီလို့ ကျွန်တော် သေချာပါတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ich verstehe, aber solange die Zahl nicht stimmt, bitte ich Sie, den Situs noch einmal systematisch abzusuchen.",
+        "en": "I understand, but as long as the number does not match, I ask you to search the operative field systematically once more.",
+        "my": "နားလည်ပါတယ်၊ ဒါပေမဲ့ အရေအတွက်မကိုက်သေးသရွေ့ ခွဲစိတ်နေရာကို စနစ်တကျ ထပ်ရှာပေးဖို့ မေတ္တာရပ်ခံပါတယ်။"
+      },
+      {
+        "speaker": "Operateur",
+        "de": "In Ordnung, ich schaue noch einmal nach.",
+        "en": "All right, I'll look again.",
+        "my": "ကောင်းပြီ၊ ထပ်ကြည့်လိုက်မယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Falls wir es nicht finden, sollten wir laut Standard eine Röntgenkontrolle machen, bevor der Patient ausgeleitet wird.",
+        "en": "If we do not find it, according to the standard we should do an X-ray check before the patient is woken up.",
+        "my": "မတွေ့ခဲ့ရင် လူနာကို မနှိုးခင် Standard အရ ဓာတ်မှန်ရိုက်စစ်သင့်ပါတယ်။"
+      },
+      {
+        "speaker": "Operateur",
+        "de": "Hier ist es, unter der Leber. Gut, dass Sie darauf bestanden haben.",
+        "en": "Here it is, under the liver. Good that you insisted.",
+        "my": "ဟော ဒီမှာ၊ အသည်းအောက်မှာ။ သင် တောင်းဆိုခဲ့တာ ကောင်းပါတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Dann sind es zwölf von zwölf, die Zählung ist vollständig. Ich trage das ins Zählprotokoll ein.",
+        "en": "Then it is twelve of twelve; the count is complete. I'll enter it in the count record.",
+        "my": "ဒါဆို ဆယ့်နှစ်ခုထဲက ဆယ့်နှစ်ခု ပြည့်ပါပြီ၊ ရေတွက်မှု ပြည့်စုံပါပြီ။ ရေတွက်မှတ်တမ်းထဲ ထည့်ရေးလိုက်ပါမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich bitte Sie, den Situs noch einmal systematisch abzusuchen.",
+      "informal": "Kannst du bitte noch mal überall nachschauen? Uns fehlt eins."
+    },
+    "alternatives": [
+      "Die Zählung stimmt nicht überein.",
+      "Bitte noch nicht verschließen, die Zählung ist offen."
+    ],
+    "common_mistakes": "Giving in to time pressure ('Wird schon passen'). A count discrepancy is always reported, searched for and documented; the X-ray step follows your hospital's standard. 'Situs' = operative field (jargon).",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-014",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Handover to the Recovery Room",
+    "title_de": "Übergabe an den Aufwachraum",
+    "situation": "You bring fictional patient Herr Becker (58) to the recovery room after a laparoscopic cholecystectomy and hand him over to the recovery-room nurse.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Ich übergebe Ihnen Herrn Becker",
+      "intraoperativ",
+      "Bitte achten Sie auf"
+    ],
+    "lines": [
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Hallo, ich übergebe Ihnen Herrn Becker, 58 Jahre, nach laparoskopischer Cholezystektomie.",
+        "en": "Hello, I am handing over Mr Becker, 58, after laparoscopic cholecystectomy.",
+        "my": "မင်္ဂလာပါ၊ ၅၈ နှစ်အရွယ် မစ္စတာဘက်ကာကို ဗိုက်မှန်ပြောင်းနဲ့ သည်းခြေအိတ်ထုတ်ပြီးနောက် လွှဲပြောင်းပေးပါတယ်။"
+      },
+      {
+        "speaker": "Aufwachraum-Pflegekraft",
+        "de": "Danke. Gab es Besonderheiten?",
+        "en": "Thank you. Was there anything special?",
+        "my": "ကျေးဇူးပါ။ ထူးခြားတာ ရှိခဲ့လား။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Intraoperativ war alles unauffällig. Er lag in Rückenlage, die Lagerung war ohne Druckstellen.",
+        "en": "Intraoperatively everything was unremarkable. He was supine and positioning left no pressure marks.",
+        "my": "ခွဲစိတ်နေစဉ် ထူးခြားတာ မရှိခဲ့ပါဘူး။ ပက်လက်အနေအထားမှာ ထားခဲ့ပြီး ဖိအားဒဏ်ရာ မရှိပါဘူး။"
+      },
+      {
+        "speaker": "Aufwachraum-Pflegekraft",
+        "de": "Hat er eine Drainage?",
+        "en": "Does he have a drain?",
+        "my": "Drainage ပိုက် ပါလား။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ja, eine Easy-Flow-Drainage rechts, bisher kaum gefördert. Die Wunden sind mit Pflastern versorgt und trocken.",
+        "en": "Yes, an Easy-Flow drain on the right, hardly any output so far. The wounds are covered with plasters and dry.",
+        "my": "ဟုတ်ကဲ့၊ ညာဘက်မှာ Easy-Flow drain တစ်ခုရှိပြီး အခုထိ အထွက်နည်းပါတယ်။ ဒဏ်ရာတွေကို ပလာစတာကပ်ထားပြီး ခြောက်နေပါတယ်။"
+      },
+      {
+        "speaker": "Aufwachraum-Pflegekraft",
+        "de": "Und die Schmerzmedikation?",
+        "en": "And the pain medication?",
+        "my": "နာကျင်မှုဆေးကရော။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Die Narkoseärztin übergibt Ihnen die Medikation gleich selbst. Bitte achten Sie auf Übelkeit, er hatte nach der letzten Narkose starkes Erbrechen.",
+        "en": "The anaesthetist will hand over the medication herself in a moment. Please watch for nausea; after his last anaesthetic he vomited a lot.",
+        "my": "ဆေးအကြောင်းကို မေ့ဆေးဆရာဝန်က ခဏနေရင် ကိုယ်တိုင်လွှဲပေးပါလိမ့်မယ်။ ပျို့အန်ခြင်းကို သတိထားပေးပါ၊ အရင်တစ်ခါ မေ့ဆေးပြီးနောက် အများကြီး အန်ခဲ့လို့ပါ။"
+      },
+      {
+        "speaker": "Aufwachraum-Pflegekraft",
+        "de": "Alles klar, danke für die Übergabe.",
+        "en": "All clear, thanks for the handover.",
+        "my": "ရှင်းပါပြီ၊ လွှဲပြောင်းပေးတဲ့အတွက် ကျေးဇူးပါ။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Intraoperativ gab es keine Besonderheiten.",
+      "informal": "Lief alles glatt, nix Besonderes."
+    },
+    "alternatives": [
+      "Er hat die OP gut überstanden.",
+      "Wichtig für Sie ist noch, dass …"
+    ],
+    "common_mistakes": "Mixing up roles: drugs and anaesthesia details are handed over by the anaesthesia team; the OR nurse covers positioning, drains, wounds, specimens and special events. No doses here on purpose.",
+    "reviewed": false
   }
 ]

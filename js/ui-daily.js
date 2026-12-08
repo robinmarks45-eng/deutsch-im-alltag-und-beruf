@@ -166,7 +166,7 @@ export function renderDaily(container, ctx) {
   if (D.tab === 'today') {
     const rerender = () => { renderDaily(container, ctx); window.scrollTo(0, 0); };
     const add = () => {
-      const got = addBatch(progress, batches.length, today);
+      const got = addBatch(progress, batches, today);
       if (got.state === 'new') {
         saveProgress(progress);
         D.todaySel = 'b' + got.index;

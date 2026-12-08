@@ -33,13 +33,14 @@
     "notes": "Standardbegriff in der deutschen Pflegedokumentation und Übergabe, besonders in der Geriatrie und Unfallchirurgie.",
     "common_mistake": "Nicht 'Gehunsicherheit' sagen; der korrekte Fachbegriff ist 'Gangunsicherheit'.",
     "tier": "specialist",
-    "study_order": 6268,
+    "study_order": 7926,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-772",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.41
   },
   {
     "type": "noun",
@@ -75,14 +76,15 @@
     "notes": "Fachbegriff: Tremor. Ursachen reichen von Parkinson und Alkoholentzug bis zu Kälte, Angst oder Hypoglykämie.",
     "common_mistake": "Substantiviertes Verb: immer 'das Zittern', ohne Plural.",
     "tier": "common",
-    "study_order": 1824,
+    "study_order": 975,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-773",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.8
   },
   {
     "type": "noun",
@@ -123,13 +125,14 @@
     "notes": "Auf chirurgischen Stationen sind besonders Schutzreflexe (Schluck-, Würge-, Hustenreflex) nach Narkosen relevant.",
     "common_mistake": "Artikel ist maskulin ('der Reflex'), Plural 'die Reflexe'.",
     "tier": "specialist",
-    "study_order": 6271,
+    "study_order": 1316,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-774",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.61
   },
   {
     "type": "noun",
@@ -170,13 +173,14 @@
     "notes": "Merksatz für die Doku: Größe (eng/mittelweit/weit), Form (rund), Seitengleichheit (isokor/anisokor) und Lichtreaktion (prompt/träge/lichtstarr).",
     "common_mistake": "Ausgesprochen 'Pu-pil-le' mit Betonung auf der zweiten Silbe.",
     "tier": "specialist",
-    "study_order": 6273,
+    "study_order": 2272,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-775",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.17
   },
   {
     "type": "noun",
@@ -216,13 +220,14 @@
     "notes": "In der Pflege auf Antriebslosigkeit, Schlafstörungen, Appetitverlust und mögliche Suizidgedanken achten.",
     "common_mistake": "Eine klinische Depression ist eine ernsthafte Erkrankung, nicht bloß 'schlechte Laune'.",
     "tier": "common",
-    "study_order": 1827,
+    "study_order": 420,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-776",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.27
   },
   {
     "type": "noun",
@@ -258,12 +263,13 @@
     "notes": "Ruhige Ansprache, klare Struktur und das Vermeiden von Hektik helfen Patienten mit Angststörungen auf der Station sehr.",
     "common_mistake": "Kein Fugen-s: Angststörung (nicht 'Angstsstörung').",
     "tier": "specialist",
-    "study_order": 6275,
+    "study_order": 2578,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-777",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.06
   },
   {
     "type": "noun",
@@ -299,12 +305,13 @@
     "notes": "Auf chirurgischen Stationen immer zuerst organische Ursachen (z. B. Lungenembolie, Herzinfarkt, Hypoxie) per Vitalzeichen ausschließen!",
     "common_mistake": "Im Deutschen mit 'ck' geschrieben: Panikattacke.",
     "tier": "specialist",
-    "study_order": 6278,
+    "study_order": 2308,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-778",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.16
   },
   {
     "type": "noun",
@@ -341,14 +348,15 @@
     "notes": "Vor der Gabe von Schlafmitteln immer prüfen, ob Schmerzen, Harndrang, Lärm oder Angst die Ursache sind.",
     "common_mistake": "Meist im Plural gebraucht: 'unter Schlafstörungen leiden'.",
     "tier": "common",
-    "study_order": 1829,
+    "study_order": 5559,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-779",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.18
   },
   {
     "type": "noun",
@@ -384,12 +392,13 @@
     "notes": "Nicht-medikamentöse Maßnahmen (Lüften, Licht dämpfen, Schmerztherapie prüfen) immer zuerst anbieten.",
     "common_mistake": "Nicht mit 'Durchschlafstörung' verwechseln: 'ein-' = Beginn des Schlafes.",
     "tier": "specialist",
-    "study_order": 6280,
+    "study_order": 8564,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-780",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.18
   },
   {
     "type": "noun",
@@ -426,13 +435,14 @@
     "notes": "Häufiges Symptom bei Depressionen, aber auch bei nachlassender Analgesie in der Nacht.",
     "common_mistake": "In Kombination verkürzt man oft zu 'Ein- und Durchschlafstörungen'.",
     "tier": "specialist",
-    "study_order": 6282,
+    "study_order": 8561,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-781",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.18
   },
   {
     "type": "noun",
@@ -468,13 +478,14 @@
     "notes": "Professioneller und weniger stigmatisierend als 'Sucht'. Wichtig für Narkoseplanung, Schmerztherapie und Entzugsprophylaxe.",
     "common_mistake": "Nie abwertend über 'Süchtige' sprechen; korrekt ist 'Patient mit einer Suchterkrankung'.",
     "tier": "specialist",
-    "study_order": 6285,
+    "study_order": 5031,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-782",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.33
   },
   {
     "type": "noun",
@@ -511,19 +522,20 @@
     "notes": "Tritt oft 12–72 Stunden nach Aufnahme auf der chirurgischen Station auf (Schwitzen, Zittern, Tachykardie, Hypertonie).",
     "common_mistake": "Artikel ist maskulin ('der Entzug', Genitiv 'des Alkoholentzugs').",
     "tier": "specialist",
-    "study_order": 6287,
+    "study_order": 6649,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-783",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.87
   },
   {
     "type": "noun",
     "de": "Entzugsdelir",
     "article": "das",
-    "plural": "Entzugsdelirien",
+    "plural": "Entzugsdelire",
     "cefr": "C1",
     "domain": "medical",
     "topic": "Psychiatry & Psychosomatics",
@@ -553,13 +565,15 @@
     "notes": "Fachbegriff: Delirium tremens. Typisch sind vegetative Entgleisung, starkes Zittern, Desorientiertheit und optische Halluzinationen.",
     "common_mistake": "Artikel ist neutral ('das Entzugsdelir'), Plural 'die Entzugsdelirien'.",
     "tier": "specialist",
-    "study_order": 7716,
+    "study_order": 9165,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-784",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "plural_note": "also: Entzugsdelirien (plural of Delirium)",
+    "zipf": 0.66
   },
   {
     "type": "noun",
@@ -596,13 +610,14 @@
     "notes": "Wird fast immer im Plural verwendet ('Entzugserscheinungen'). Wichtig bei Alkohol, Benzodiazepinen und Opioiden.",
     "common_mistake": "Fugen-s nicht vergessen: Entzug-s-erscheinung.",
     "tier": "specialist",
-    "study_order": 6289,
+    "study_order": 4094,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-785",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.6
   },
   {
     "type": "noun",
@@ -638,14 +653,15 @@
     "notes": "Jede Äußerung von Lebensmüdigkeit ernst nehmen, ruhig bleiben, direkte Aufsicht sichern und psychiatrisches Konsil veranlassen.",
     "common_mistake": "Kein Plural; im Alltagssprachgebrauch spricht man auch von 'Suizidgedanken'.",
     "tier": "specialist",
-    "study_order": 7718,
+    "study_order": 4978,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-786",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.35
   },
   {
     "type": "noun",
@@ -681,13 +697,14 @@
     "notes": "Tritt unmittelbar nach traumatischen Ereignissen (Unfall, Not-OP, schlechte Diagnose) auf und klingt oft innerhalb von Tagen ab.",
     "common_mistake": "Nicht mit chronischem Alltagsstress verwechseln; klinisch bezeichnet es eine Reaktion auf ein außergewöhnliches Ereignis.",
     "tier": "specialist",
-    "study_order": 7721,
+    "study_order": 6956,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-787",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.77
   },
   {
     "type": "noun",
@@ -723,12 +740,13 @@
     "notes": "Betrifft nicht nur Todesfälle, sondern auch den Verlust von Organen, Mobilität oder Selbstständigkeit nach chirurgischen Eingriffen.",
     "common_mistake": "Kein Fugen-n: Trauerreaktion (nicht 'Trauernreaktion').",
     "tier": "specialist",
-    "study_order": 6292,
+    "study_order": 8900,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-788",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 1.05
   },
   {
     "type": "noun",
@@ -764,14 +782,15 @@
     "notes": "Hilfreich in der Gesprächsführung: Gefühle anerkennen ('Ich sehe, wie belastend das gerade für Sie ist'), ohne falsche Versprechungen zu machen.",
     "common_mistake": "Hat keinen Plural; verwandtes Adjektiv ist 'verzweifelt'.",
     "tier": "specialist",
-    "study_order": 6294,
+    "study_order": 806,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-789",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.93
   },
   {
     "type": "noun",
@@ -807,13 +826,14 @@
     "notes": "Guter neutraler Dokumentationsbegriff, wenn man eine gedrückte Stimmung beschreiben möchte, ohne selbst eine Diagnose ('Depression') zu stellen.",
     "common_mistake": "Kein Plural; Adjektiv: 'niedergeschlagen'.",
     "tier": "specialist",
-    "study_order": 6296,
+    "study_order": 4766,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-790",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.41
   },
   {
     "type": "noun",
@@ -849,13 +869,14 @@
     "notes": "Kann psychisch (Depression) oder körperlich bedingt sein (z. B. Anämie, Schilddrüsenunterfunktion, Elektrolytstörung).",
     "common_mistake": "Kein Plural; verwandtes Adjektiv: 'antriebslos'.",
     "tier": "specialist",
-    "study_order": 6299,
+    "study_order": 5053,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-791",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.32
   },
   {
     "type": "noun",
@@ -892,12 +913,13 @@
     "notes": "Tritt im Krankenhaus häufig bei Entzugsdelir, postoperativem Delir, hohem Fieber oder bestimmten Medikamenten (z. B. Opioiden, Parkinson-Mitteln) auf.",
     "common_mistake": "Doppel-l beachten: Halluzination (nicht 'Haluzination').",
     "tier": "specialist",
-    "study_order": 6301,
+    "study_order": 2274,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-792",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.17
   },
   {
     "type": "noun",
@@ -933,13 +955,14 @@
     "notes": "Unterschied zur Halluzination: Eine Wahnvorstellung ist eine falsche, unkorrigierbare Überzeugung; eine Halluzination ist eine Sinnestäuschung.",
     "common_mistake": "Nicht mit 'Halluzination' gleichsetzen — beides genau getrennt dokumentieren.",
     "tier": "specialist",
-    "study_order": 7723,
+    "study_order": 2346,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-793",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.14
   },
   {
     "type": "noun",
@@ -975,13 +998,14 @@
     "notes": "Eigenschutz geht immer vor! Bei drohender Eskalation frühzeitig Kolleginnen, Ärzte oder den Sicherheitsdienst hinzuziehen.",
     "common_mistake": "Doppel-g und Doppel-s beachten: Aggression.",
     "tier": "specialist",
-    "study_order": 6303,
+    "study_order": 1057,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-794",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.77
   },
   {
     "type": "noun",
@@ -1017,14 +1041,15 @@
     "notes": "Rechtlich wichtig in Hessen/Deutschland: Freiheitsentziehende Maßnahmen (z. B. Bettgitter hoch gegen den Willen) bedürfen grundsätzlich einer richterlichen Genehmigung!",
     "common_mistake": "Im modernen Pflegekontext spricht man alternativ oft von 'Hinlauftendenz' (Drang, irgendwohin zu gehen).",
     "tier": "specialist",
-    "study_order": 6306,
+    "study_order": 9318,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-795",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -1061,13 +1086,14 @@
     "notes": "Meist einseitig, oft begleitet von Druckgefühl im Ohr oder Tinnitus. Häufig mit hochdosiertem Kortison behandelt (Blutzucker kontrollieren!).",
     "common_mistake": "Artikel ist maskulin ('der Sturz' → 'der Hörsturz').",
     "tier": "specialist",
-    "study_order": 6308,
+    "study_order": 4942,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-796",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.36
   },
   {
     "type": "noun",
@@ -1103,14 +1129,15 @@
     "notes": "Auch 'Ohrgeräusche'. Patienten beschreiben es als Pfeifen, Piepen, Brummen oder Rauschen.",
     "common_mistake": "Hat im Deutschen keinen gebräuchlichen Plural; immer 'der Tinnitus'.",
     "tier": "specialist",
-    "study_order": 6310,
+    "study_order": 2810,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-797",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.97
   },
   {
     "type": "noun",
@@ -1146,13 +1173,14 @@
     "notes": "Wichtig: Ohrentropfen niemals ohne ärztliche Prüfung des Trommelfells geben (Kontraindikation bei Trommelfellperforation!).",
     "common_mistake": "Kein Fugen-n: Mittelohr-entzündung (nicht 'Mittelohrenentzündung').",
     "tier": "common",
-    "study_order": 1831,
+    "study_order": 4240,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-798",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.55
   },
   {
     "type": "noun",
@@ -1188,13 +1216,14 @@
     "notes": "Fachbegriff: Epistaxis. Wichtig: Kopf NICHT in den Nacken legen (Aspirations- und Erbrechensgefahr durch verschlucktes Blut!).",
     "common_mistake": "Immer 'das Nasenbluten' (Singular, kein Plural).",
     "tier": "common",
-    "study_order": 1834,
+    "study_order": 2756,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-799",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.98
   },
   {
     "type": "noun",
@@ -1230,13 +1259,14 @@
     "notes": "Fachbegriff: Larynx. Auch nach Intubationen oder allergischen Reaktionen auf Stridor (pfeifendes Atemgeräusch) achten!",
     "common_mistake": "Nicht mit 'Rachen' (Pharynx) oder 'Luftröhre' (Trachea) verwechseln.",
     "tier": "specialist",
-    "study_order": 6313,
+    "study_order": 3336,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-800",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.8
   },
   {
     "type": "noun",
@@ -1272,13 +1302,14 @@
     "notes": "Chirurgisches Kernwissen: Nach Schilddrüsen-, Hals- oder Thorax-OPs immer Stimmqualität prüfen und dokumentieren.",
     "common_mistake": "Kein Plural; Adjektiv: 'heiser' (nicht 'heißer'!).",
     "tier": "specialist",
-    "study_order": 6315,
+    "study_order": 4886,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-801",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.38
   },
   {
     "type": "noun",
@@ -1314,13 +1345,15 @@
     "notes": "Fachbegriff: Dysphagie. Hohe Aspirationsgefahr! Bei Verdacht Logopädie anfordern und Kostform anpassen (z. B. passiert, angedickte Flüssigkeiten).",
     "common_mistake": "Wird fast ausschließlich im Plural gebraucht ('die Schluckbeschwerden').",
     "tier": "common",
-    "study_order": 1836,
+    "study_order": 5513,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-802",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "plural_note": "plural only",
+    "zipf": 2.19
   },
   {
     "type": "noun",
@@ -1357,12 +1390,13 @@
     "notes": "Nach einer Tonsillektomie (Mandel-OP) auf der Station streng auf Nachblutungen (häufiges Schlucken, hellrotes Blut) achten!",
     "common_mistake": "Kein Fugen-n: Mandel-entzündung (nicht 'Mandelnentzündung').",
     "tier": "common",
-    "study_order": 1838,
+    "study_order": 4526,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-803",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -1398,13 +1432,14 @@
     "notes": "Fachbegriff: Sinusitis. Im Klinikalltag wird oft einfach 'Sinusitis' gesagt, weil das deutsche Wort sehr lang ist.",
     "common_mistake": "Achten Sie auf die Wortteile: Nasen-neben-höhlen-entzündung.",
     "tier": "specialist",
-    "study_order": 6317,
+    "study_order": 7418,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-804",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.6
   },
   {
     "type": "noun",
@@ -1440,13 +1475,14 @@
     "notes": "Adenoviren (Keratoconjunctivitis epidemica) sind extrem ansteckend! Strenge Hygiene und patientengebundene Augentropfen verwenden.",
     "common_mistake": "Augentropfen immer von außen nach innen (oder sauber mit sterilem Tupfer von außen nach innen reinigen) streng nach Hygienestandard anwenden.",
     "tier": "specialist",
-    "study_order": 6320,
+    "study_order": 4710,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-805",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.43
   },
   {
     "type": "noun",
@@ -1483,14 +1519,15 @@
     "notes": "Fachbegriff: Katarakt. Häufige Nebendiagnose bei geriatrischen chirurgischen Patienten — Sturzrisiko beachten!",
     "common_mistake": "Nicht mit 'Grüner Star' (Glaukom = erhöhter Augeninnendruck) verwechseln! Merkhilfe: Grau = graue, trübe Linse.",
     "tier": "specialist",
-    "study_order": 6322,
+    "study_order": 1549,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-806",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.48
   },
   {
     "type": "noun",
@@ -1527,7 +1564,7 @@
     "notes": "Fachbegriff: Glaukom. Wichtige Kontraindikation im OP/auf Station: Bestimmte Medikamente (z. B. Atropin, Buscopan) können bei Engwinkelglaukom einen akuten Anfall auslösen!",
     "common_mistake": "Nicht mit 'Grauer Star' (Katarakt) verwechseln; die Augentropfen dürfen im Krankenhaus nicht vergessen werden.",
     "tier": "specialist",
-    "study_order": 6324,
+    "study_order": 827,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-807",
@@ -1535,7 +1572,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.91
   },
   {
     "type": "noun",
@@ -1571,13 +1609,14 @@
     "notes": "Augenärztlicher Notfall! Unbehandelt droht dauerhafte Erblindung auf dem betroffenen Auge.",
     "common_mistake": "Zusammensetzung aus 'Netzhaut' (Retina) + 'Ablösung'.",
     "tier": "specialist",
-    "study_order": 7725,
+    "study_order": 5739,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-808",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.13
   },
   {
     "type": "noun",
@@ -1613,13 +1652,14 @@
     "notes": "Tritt bei Migräne, Meningitis, Augenentzündungen oder nach pupillenerweiternden Augentropfen auf.",
     "common_mistake": "Kein Plural; Adjektiv: 'lichtempfindlich'.",
     "tier": "specialist",
-    "study_order": 6327,
+    "study_order": 4770,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-809",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.41
   },
   {
     "type": "noun",
@@ -1655,14 +1695,15 @@
     "notes": "Fachbegriff: Exanthem. Immer genau dokumentieren: Lokalisation, Ausbreitung, Farbe, erhaben/flach, Juckreiz und Zusammenhang mit Medikamenten oder Pflastern.",
     "common_mistake": "Artikel ist maskulin ('der Ausschlag' → 'der Hautausschlag').",
     "tier": "common",
-    "study_order": 1841,
+    "study_order": 3792,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-810",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.67
   },
   {
     "type": "noun",
@@ -1698,14 +1739,15 @@
     "notes": "Auch 'die Nesselsucht' oder fachsprachlich 'die Urtikaria'. Wichtig: Kann erstes Zeichen einer Anaphylaxie sein!",
     "common_mistake": "Trotz des Wortteils '-fieber' hat Nesselfieber meist KEINE erhöhte Körpertemperatur.",
     "tier": "specialist",
-    "study_order": 6329,
+    "study_order": 8383,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-811",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.24
   },
   {
     "type": "noun",
@@ -1742,13 +1784,14 @@
     "notes": "Nicht ansteckend! Auf Station besonders häufig als Kontaktekzem (Pflaster, Desinfektionsmittel) oder Stauungsekzem am Unterschenkel.",
     "common_mistake": "Artikel ist neutral ('das Ekzem'), Aussprache 'Ek-zem'.",
     "tier": "specialist",
-    "study_order": 6331,
+    "study_order": 3264,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-812",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.82
   },
   {
     "type": "noun",
@@ -1784,12 +1827,13 @@
     "notes": "Chronisch-entzündliche, NICHT ansteckende Autoimmunerkrankung. Chirurgisch relevant: Immunsuppressiva können die Wundheilung verzögern.",
     "common_mistake": "Im Singular verwendet ('er hat Schuppenflechte').",
     "tier": "specialist",
-    "study_order": 6334,
+    "study_order": 5003,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-813",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.34
   },
   {
     "type": "noun",
@@ -1825,13 +1869,14 @@
     "notes": "Fachbegriff: Dermatitis solaris. Nach Operationen sollten frische Narben mindestens 6–12 Monate vor direkter Sonne geschützt werden.",
     "common_mistake": "Artikel ist maskulin ('der Brand' → 'der Sonnenbrand').",
     "tier": "common",
-    "study_order": 1843,
+    "study_order": 2257,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-814",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.17
   },
   {
     "type": "noun",
@@ -1867,13 +1912,14 @@
     "notes": "Fachbegriff: Mykose (z. B. Soor im Mund, Fußpilz). Hautfalten nach dem Waschen immer gründlich trocken tupfen!",
     "common_mistake": "Einmal-Waschlappen verwenden und betroffene Stellen zuletzt waschen, um Verschleppung zu vermeiden.",
     "tier": "specialist",
-    "study_order": 6336,
+    "study_order": 4852,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-815",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.39
   },
   {
     "type": "noun",
@@ -1909,13 +1955,14 @@
     "notes": "Fachbegriff: Herpes zoster. Typisch ist die streng einseitige Ausbreitung entlang eines Dermatoms mit starken Nervenschmerzen. Hygienemaßnahmen beachten!",
     "common_mistake": "Nicht mit 'Wundrose' (bakterielles Erysipel) verwechseln! Gürtelrose ist viral (Varizella-Zoster-Virus).",
     "tier": "specialist",
-    "study_order": 6338,
+    "study_order": 5266,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-816",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.25
   },
   {
     "type": "noun",
@@ -1951,13 +1998,14 @@
     "notes": "Sehr häufig auf chirurgischen Stationen! Typisch: scharf begrenzte, überwärmte, schmerzhafte Rötung mit Fieber und Schüttelfrost. Immer Ränder mit Datum/Uhrzeit markieren!",
     "common_mistake": "Nicht mit 'Gürtelrose' verwechseln; die Wundrose wird meist durch Streptokokken verursacht.",
     "tier": "specialist",
-    "study_order": 6341,
+    "study_order": 7607,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-817",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.53
   },
   {
     "type": "noun",
@@ -1993,13 +2041,14 @@
     "notes": "Achtung Doppelbedeutung: 'die Blase' bedeutet in der Dermatologie Hautblase (Bulla/Vesikula), in der Urologie aber Harnblase!",
     "common_mistake": "Kleine Bläschen (z. B. bei Herpes) nennt man 'Bläschen', größere 'Blasen'.",
     "tier": "common",
-    "study_order": 1845,
+    "study_order": 342,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-818",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.37
   },
   {
     "type": "noun",
@@ -2036,13 +2085,14 @@
     "notes": "Fachbegriff: Urtica. Sieht aus wie nach Kontakt mit einer Brennnessel. Auch bei intrakutanen Injektionen spricht man vom 'Quaddeln'.",
     "common_mistake": "Artikel ist feminin ('die Quaddel'), Plural 'die Quaddeln'.",
     "tier": "specialist",
-    "study_order": 7728,
+    "study_order": 5974,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-819",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.06
   },
   {
     "type": "noun",
@@ -2079,13 +2129,14 @@
     "notes": "In der Hautinspektion dokumentiert man z. B. 'schuppige, trockene Haut' (Pergamenthaut bei älteren Patienten besonders vorsichtig pflegen).",
     "common_mistake": "Im medizinischen Kontext meist im Plural ('Schuppen') verwendet.",
     "tier": "specialist",
-    "study_order": 6343,
+    "study_order": 4830,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-820",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.39
   },
   {
     "type": "noun",
@@ -2121,13 +2172,14 @@
     "notes": "Auch 'der Schorf'. Honiggelbe Krusten im Gesicht sind ein klassisches Zeichen für Impetigo contagiosa (ansteckend!).",
     "common_mistake": "Artikel ist feminin ('die Kruste'), nicht mit 'Narbe' (scar) verwechseln.",
     "tier": "specialist",
-    "study_order": 6345,
+    "study_order": 1962,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-821",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.29
   },
   {
     "type": "noun",
@@ -2164,13 +2216,14 @@
     "notes": "Sehr wichtiger, neutraler Oberbegriff in der Pflegedokumentation (Effloreszenzen), bevor eine ärztliche Diagnose feststeht.",
     "common_mistake": "Besser 'Hautveränderung' schreiben als eine ungesicherte Diagnose zu vermuten.",
     "tier": "specialist",
-    "study_order": 6348,
+    "study_order": 4469,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-822",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.49
   },
   {
     "type": "noun",
@@ -2206,13 +2259,14 @@
     "notes": "Auch 'der Leberfleck' oder fachsprachlich 'der Nävus'. Bei der Beurteilung gilt die ABCDE-Regel (Asymmetrie, Begrenzung, Colorit, Durchmesser, Erhabenheit).",
     "common_mistake": "Artikel ist neutral ('das Muttermal'), Plural 'die Muttermale' (auch 'Muttermäler' existiert, ist aber selten).",
     "tier": "common",
-    "study_order": 1848,
+    "study_order": 4005,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-823",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.62
   },
   {
     "type": "verb",
@@ -2253,13 +2307,14 @@
     "notes": "Im Krankenhaus sehr häufig im Zustandspassiv verwendet: 'Der Arm ist gelähmt.'",
     "common_mistake": "Auf das Dehnungs-h achten: lähmen, gelähmt.",
     "tier": "specialist",
-    "study_order": 5953,
+    "study_order": 1531,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-824",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.49
   },
   {
     "type": "verb",
@@ -2300,13 +2355,14 @@
     "notes": "Tritt bei Blutdruckschwankungen, Kreislaufproblemen, Migräne-Aura oder Unterzuckerung auf. Auch im Wort 'Vorhofflimmern' (atrial fibrillation) enthalten!",
     "common_mistake": "Im Satz meist unpersönlich mit 'es': 'Es flimmert mir vor den Augen.'",
     "tier": "specialist",
-    "study_order": 5956,
+    "study_order": 3198,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-825",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.84
   },
   {
     "type": "verb",
@@ -2347,13 +2403,14 @@
     "notes": "Patienten beschreiben pulssynchrones Rauschen häufig bei Bluthochdruck oder Kreislaufschwäche.",
     "common_mistake": "Nicht mit 'rauchen' (to smoke) verwechseln — auf das 'sch' achten!",
     "tier": "specialist",
-    "study_order": 5958,
+    "study_order": 1176,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-826",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.69
   },
   {
     "type": "verb",
@@ -2394,12 +2451,13 @@
     "notes": "Im Krankenhaus doppelt nützlich: beschreibt sowohl hochfrequenten Tinnitus ('Piepen im Ohr') als auch Gerätealarme.",
     "common_mistake": "Lang ausgesprochenes 'ie': piepen.",
     "tier": "common",
-    "study_order": 1589,
+    "study_order": 3521,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-827",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.75
   },
   {
     "type": "verb",
@@ -2439,12 +2497,13 @@
     "notes": "Verben auf '-ieren' bilden das Partizip II ohne 'ge-': halluziniert.",
     "common_mistake": "Nicht 'gehalluziniert', sondern 'halluziniert'.",
     "tier": "specialist",
-    "study_order": 5960,
+    "study_order": 5198,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-828",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.27
   },
   {
     "type": "verb",
@@ -2485,12 +2544,13 @@
     "notes": "Im Pflegealltag wichtig für empathische Begleitung und wertfreie Dokumentation ('Patientin weinte nach Befundmitteilung').",
     "common_mistake": "Regelmäßiges Verb: weinte, hat geweint.",
     "tier": "common",
-    "study_order": 1591,
+    "study_order": 281,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-829",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 4.45
   },
   {
     "type": "verb",
@@ -2531,12 +2591,13 @@
     "notes": "In der Schmerzanamnese sehr häufig für ausstrahlende Nervenschmerzen (z. B. Ischialgie) oder Narbenspannung verwendet.",
     "common_mistake": "Unregelmäßiges Verb: ziehen – zog – hat gezogen (bei Ortswechsel auch mit 'sein').",
     "tier": "common",
-    "study_order": 1593,
+    "study_order": 6,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-830",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 5.34
   },
   {
     "type": "verb",
@@ -2576,13 +2637,14 @@
     "notes": "Kratzspuren (Exkoriationen) immer dokumentieren und Ursache des Juckreizes (Allergie, trockene Haut, Cholestase, Opioide) klären.",
     "common_mistake": "Auch im Hals möglich: 'Es kratzt im Hals' (scratchy throat).",
     "tier": "common",
-    "study_order": 1596,
+    "study_order": 1127,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-831",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.72
   },
   {
     "type": "verb",
@@ -2623,12 +2685,13 @@
     "notes": "Bei trockener, schuppender Haut pH-neutrale Waschlotionen und rückfettende Pflegeprodukte einsetzen.",
     "common_mistake": "Für Haut immer reflexiv verwenden: 'Die Haut schuppt sich.'",
     "tier": "specialist",
-    "study_order": 5963,
+    "study_order": 951,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-832",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 3.81
   },
   {
     "type": "adj",
@@ -2667,13 +2730,14 @@
     "notes": "Nicht steigerbar. Kernwort in jeder Übergabe bei Kopfverletzungen, Wirbelsäulen-OPs oder Schlaganfallverdacht.",
     "common_mistake": "Im Deutschen kleingeschrieben als Adjektiv ('neurologisch'), groß nur in Eigennamen ('Neurologische Klinik').",
     "tier": "specialist",
-    "study_order": 7162,
+    "study_order": 1592,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-833",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.46
   },
   {
     "type": "adj",
@@ -2713,13 +2777,14 @@
     "notes": "Das 'M' in der chirurgischen Routinekontrolle DMS (Durchblutung, Motorik, Sensibilität).",
     "common_mistake": "Nicht mit 'sensorisch' (Empfindung/Gefühl) verwechseln: motorisch = Bewegung/Kraft.",
     "tier": "specialist",
-    "study_order": 7163,
+    "study_order": 1822,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-834",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.37
   },
   {
     "type": "adj",
@@ -2755,13 +2820,14 @@
     "notes": "Betrifft Sinneswahrnehmungen und Reizweiterleitung zum Gehirn (Tastsinn, Schmerz, Temperatur, Sehen, Hören).",
     "common_mistake": "Neben 'sensorisch' wird für die Hautempfindung im Deutschen auch sehr oft 'sensibel' (Sensibilität) verwendet.",
     "tier": "specialist",
-    "study_order": 8474,
+    "study_order": 2667,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-835",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.02
   },
   {
     "type": "adj",
@@ -2800,13 +2866,14 @@
     "notes": "Wichtiges Gegenwort zu 'somatisch' oder 'körperlich'.",
     "common_mistake": "Ausgesprochen mit 'ps' am Anfang (p-sü-chisch), anders als im Englischen.",
     "tier": "common",
-    "study_order": 2208,
+    "study_order": 254,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-836",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 4.49
   },
   {
     "type": "adj",
@@ -2841,14 +2908,15 @@
     "notes": "In Deutschland gibt es eigene Abteilungen für Psychosomatische Medizin. Niemals abwertend als 'eingebildet' bezeichnen!",
     "common_mistake": "Zusammengesetzt aus 'psycho-' (Seele) + 'somatisch' (Körper).",
     "tier": "specialist",
-    "study_order": 7164,
+    "study_order": 2144,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-837",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
     "common_mistake_lang": "de",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.22
   },
   {
     "type": "adj",
@@ -2883,13 +2951,14 @@
     "notes": "Wichtiger Fachbegriff für Pflegeberichte (z. B. Modul 2 der Pflegegrad-Begutachtung: Kognitive und kommunikative Fähigkeiten).",
     "common_mistake": "Im Deutschen mit 'k' am Anfang und 'v' am Ende: kognitiv.",
     "tier": "specialist",
-    "study_order": 7165,
+    "study_order": 994,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-838",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.8
   },
   {
     "type": "adj",
@@ -2926,12 +2995,13 @@
     "notes": "Kann ein wichtiges Zeichen für ein hypoaktives Delir, eine Sepsis, Exsikkose oder Überdosierung von Sedativa sein!",
     "common_mistake": "Mit 'th' geschrieben: apathisch (von griech. Apathie).",
     "tier": "specialist",
-    "study_order": 8475,
+    "study_order": 3442,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-839",
     "tier_basis": "ai_estimate",
-    "notes_lang": "de"
+    "notes_lang": "de",
+    "zipf": 2.78
   },
   {
     "type": "adj",
@@ -2968,13 +3038,14 @@
     "notes": "Standardbegriff in der Intensiv-, Aufwachraum- und Stationsdokumentation (z. B. RASS-Skala für Agitation und Sedierung).",
     "common_mistake": "Typische klinische Falle: Agitation nach OP hat oft eine körperliche Ursache (Hypoxie, Harnverhalt, Schmerz)!",
     "tier": "specialist",
-    "study_order": 8476,
+    "study_order": 4450,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-840",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.5
   },
   {
     "type": "adj",
@@ -3010,13 +3081,14 @@
     "notes": "Gilt sowohl für Patienten (Migräne, Meningitis, Augen-OP) als auch für bestimmte Medikamente/Infusionen, die Lichtschutz brauchen.",
     "common_mistake": "Zusammengeschrieben als ein Wort: lichtempfindlich.",
     "tier": "specialist",
-    "study_order": 7166,
+    "study_order": 3881,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-841",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.66
   },
   {
     "type": "adj",
@@ -3052,13 +3124,14 @@
     "notes": "Bei Venenverweilkanülen (Braunülen) ist Berührungsempfindlichkeit ein frühes Zeichen für eine Venenentzündung (Phlebitis) — Zugang prüfen!",
     "common_mistake": "Fugen-s nicht vergessen: Berührung-s-empfindlich.",
     "tier": "specialist",
-    "study_order": 7167,
+    "study_order": 6090,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-842",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.03
   },
   {
     "type": "phrase",
@@ -3098,13 +3171,14 @@
     "notes": "Standardformulierung nach Kopfverletzungen, Stürzen oder neurochirurgischen Eingriffen. Eine neu auftretende Seitendifferenz ist ein sofortiger Notfall.",
     "common_mistake": "Immer auch die Lichtreaktion mit angeben, nicht nur die Größe.",
     "tier": "specialist",
-    "study_order": 5764,
+    "study_order": 4705,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-843",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 2.99
   },
   {
     "type": "phrase",
@@ -3144,13 +3218,14 @@
     "notes": "Chirurgischer Tipp: Nach Schilddrüsen-OPs ist Kribbeln in Fingern oder Lippen ein Leitsymptom für Kalziummangel (Hypokalzämie); bei Gipsverbänden ein Warnzeichen für zu engen Sitz!",
     "common_mistake": "'in den Fingern' steht im Dativ Plural.",
     "tier": "common",
-    "study_order": 1460,
+    "study_order": 4162,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-844",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 3.13
   },
   {
     "type": "phrase",
@@ -3190,13 +3265,14 @@
     "notes": "'klagen über + Akk.' ist die wichtigste klinische Standardwendung für subjektive Patientensymptome (wertfrei, nicht negativ gemeint!).",
     "common_mistake": "Im klinischen Deutsch bedeutet 'klagen über' einfach 'ein Symptom angeben' — nicht 'sich beschweren/meckern'.",
     "tier": "specialist",
-    "study_order": 5767,
+    "study_order": 7989,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Neuro, Psych & Sensory Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-845",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "common_mistake_lang": "de"
+    "common_mistake_lang": "de",
+    "zipf": 1.8
   },
   {
     "type": "noun",
@@ -3236,13 +3312,14 @@
     "notes": "In German charts, gestational age is abbreviated as SSW (Schwangerschaftswoche), e.g., 32+4 SSW.",
     "common_mistake": "Using 'der' instead of 'die'; all nouns ending in -schaft are feminine.",
     "tier": "common",
-    "study_order": 1850,
+    "study_order": 558,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-846",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.1
   },
   {
     "type": "noun",
@@ -3282,13 +3359,14 @@
     "notes": "More clinical than 'Geburt'; standard in hospital documentation and obstetric handovers.",
     "common_mistake": "Confusing 'Entbindung' (delivery) with 'Schweigepflichtentbindung' (release from confidentiality).",
     "tier": "specialist",
-    "study_order": 6350,
+    "study_order": 2486,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-847",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.09
   },
   {
     "type": "noun",
@@ -3328,13 +3406,14 @@
     "notes": "Used with both patients and clinicians. In obstetric history, 'Gravida/Para' records pregnancies and births.",
     "common_mistake": "Confusing 'Geburt' (birth) with 'Geburtstag' (birthday).",
     "tier": "common",
-    "study_order": 1852,
+    "study_order": 226,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-848",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.54
   },
   {
     "type": "noun",
@@ -3374,13 +3453,16 @@
     "notes": "Almost exclusively used in the plural ('die Wehen'). Distinguishes 'Vorwehen' (Braxton Hicks/false labor) from 'Eröffnungswehen' and 'Presswehen'.",
     "common_mistake": "Using singular 'eine Wehe' when asking about ongoing labor; ask 'Haben Sie Wehen?'.",
     "tier": "specialist",
-    "study_order": 6352,
+    "study_order": 1210,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-849",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "singular": "die Wehe",
+    "zipf": 3.67
   },
   {
     "type": "noun",
@@ -3416,13 +3498,14 @@
     "notes": "Always document the exact time of rupture and the color of 'Fruchtwasser' (klar vs. grünlich/mekoniumhaltig).",
     "common_mistake": "Confusing 'Fruchtblase' (amniotic sac) with 'Harnblase' (urinary bladder).",
     "tier": "specialist",
-    "study_order": 6355,
+    "study_order": 5035,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-850",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.33
   },
   {
     "type": "noun",
@@ -3458,13 +3541,14 @@
     "notes": "Lay-friendly German equivalent of 'die Plazenta'. Both terms are widely used in delivery rooms.",
     "common_mistake": "Translating literally as 'mother cake' in English instead of 'placenta'.",
     "tier": "specialist",
-    "study_order": 6357,
+    "study_order": 6575,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-851",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.9
   },
   {
     "type": "noun",
@@ -3504,13 +3588,14 @@
     "notes": "A 'Nabelschnurvorfall' is an acute emergency requiring immediate surgical delivery.",
     "common_mistake": "Forming the plural as 'Nabelschnuren' instead of 'Nabelschnüre'.",
     "tier": "specialist",
-    "study_order": 6359,
+    "study_order": 3208,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-852",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.84
   },
   {
     "type": "noun",
@@ -3550,13 +3635,14 @@
     "notes": "In Germany, health insurance covers home visits by a midwife ('Nachsorgehebamme') throughout the Wochenbett.",
     "common_mistake": "Thinking 'Wochenbett' means a physical hospital bed rather than the 6–8 week postpartum recovery phase.",
     "tier": "specialist",
-    "study_order": 6362,
+    "study_order": 4536,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-853",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.47
   },
   {
     "type": "noun",
@@ -3592,13 +3678,14 @@
     "notes": "In German hospitals, clinicians often check 'Embryotox' (Charité database) for medication safety during 'Schwangerschaft und Stillzeit'.",
     "common_mistake": "Confusing 'Stillzeit' (breastfeeding period) with 'Stille' (silence).",
     "tier": "common",
-    "study_order": 1855,
+    "study_order": 4490,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-854",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.48
   },
   {
     "type": "noun",
@@ -3638,13 +3725,14 @@
     "notes": "In Germany, midwives have legally protected autonomy ('Hinzuziehungspflicht'): a midwife must be present at every birth.",
     "common_mistake": "Calling a midwife 'Krankenschwester'; in Germany, Hebammen have a separate university degree (Hebammenwissenschaft).",
     "tier": "common",
-    "study_order": 1857,
+    "study_order": 1156,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-855",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.7
   },
   {
     "type": "noun",
@@ -3680,13 +3768,14 @@
     "notes": "Spelled with 'ß' (from old German 'kreißen' = to be in labor), NOT 'Kreissaal' (circle room).",
     "common_mistake": "Spelling it 'Kreissaal' with 'ss' instead of 'Kreißsaal' with 'ß'.",
     "tier": "specialist",
-    "study_order": 6364,
+    "study_order": 3638,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-856",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.72
   },
   {
     "type": "noun",
@@ -3722,13 +3811,14 @@
     "notes": "Medical synonym is 'der Abort' (e.g., Spontanabort). Use 'Fehlgeburt' when speaking sensitively with patients.",
     "common_mistake": "Using 'Abtreibung' (induced abortion) when meaning 'Fehlgeburt' (miscarriage).",
     "tier": "specialist",
-    "study_order": 6366,
+    "study_order": 2459,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-857",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.1
   },
   {
     "type": "noun",
@@ -3764,13 +3854,14 @@
     "notes": "Defined in Germany as birth before completed 37+0 SSW. The premature baby itself is called 'das Frühgeborene' (colloquially 'Frühchen').",
     "common_mistake": "Confusing 'Frühgeburt' (premature birth) with 'Fehlgeburt' (miscarriage).",
     "tier": "specialist",
-    "study_order": 6369,
+    "study_order": 3750,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-858",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.69
   },
   {
     "type": "noun",
@@ -3806,13 +3897,14 @@
     "notes": "Abbreviated in charts as EUG (Extrauteringravidität). Classic surgical emergency with acute abdomen and intra-abdominal bleeding.",
     "common_mistake": "Forgetting that 'Eileiter' is the fallopian tube, not the ovary ('Eierstock').",
     "tier": "specialist",
-    "study_order": 7730,
+    "study_order": 7619,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-859",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.53
   },
   {
     "type": "noun",
@@ -3852,14 +3944,15 @@
     "notes": "Medical term: 'das Mammakarzinom'. Never measure blood pressure or draw blood on the arm where axillary lymph nodes were removed!",
     "common_mistake": "Taking blood pressure on the operated side after axillary lymph node dissection.",
     "tier": "common",
-    "study_order": 1859,
+    "study_order": 1896,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-860",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.33
   },
   {
     "type": "noun",
@@ -3895,14 +3988,15 @@
     "notes": "Medical term: 'das Zervixkarzinom'. Pap smear is called 'der Pap-Abstrich'.",
     "common_mistake": "Confusing 'Gebärmutterhalskrebs' (cervical cancer) with 'Gebärmutterkörperkrebs' (endometrial/uterine body cancer).",
     "tier": "specialist",
-    "study_order": 6371,
+    "study_order": 5325,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-861",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -3938,13 +4032,14 @@
     "notes": "Medical synonym: 'die Ovarialzyste'. Torsion ('Stieldrehung') is a surgical emergency.",
     "common_mistake": "Assuming every ovarian cyst is cancerous; most functional cysts are benign and resolve on their own.",
     "tier": "specialist",
-    "study_order": 7732,
+    "study_order": 7942,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-862",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.41
   },
   {
     "type": "noun",
@@ -3980,13 +4075,14 @@
     "notes": "Very common in gynecologic surgery (Myomenukleation or Hysterektomie).",
     "common_mistake": "Using 'die Myom' instead of neuter 'das Myom'.",
     "tier": "specialist",
-    "study_order": 7735,
+    "study_order": 5687,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-863",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.15
   },
   {
     "type": "noun",
@@ -4022,13 +4118,14 @@
     "notes": "Often requires interdisciplinary surgery when lesions infiltrate the bowel or bladder.",
     "common_mistake": "Confusing 'Endometriose' (ectopic endometrial tissue) with 'Endometritis' (inflammation of the uterine lining).",
     "tier": "specialist",
-    "study_order": 7737,
+    "study_order": 5100,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-864",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.3
   },
   {
     "type": "noun",
@@ -4064,13 +4161,15 @@
     "notes": "Always plural ('die Wechseljahre'). Medical term: 'das Klimakterium' / 'die Menopause'.",
     "common_mistake": "Using it in the singular ('das Wechseljahr'); it is always plural.",
     "tier": "specialist",
-    "study_order": 6373,
+    "study_order": 3502,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Wechseljahren",
     "id": "md-865",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "zipf": 2.76
   },
   {
     "type": "noun",
@@ -4106,13 +4205,14 @@
     "notes": "In everyday conversation with patients, 'die Periode' or 'die Regelblutung' is also very common.",
     "common_mistake": "Forgetting to ask for the FIRST day (not the last day) of the last period when calculating gestational age.",
     "tier": "common",
-    "study_order": 1862,
+    "study_order": 2676,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-866",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.01
   },
   {
     "type": "noun",
@@ -4148,13 +4248,14 @@
     "notes": "Medical term: 'die Kontrazeption'. Also used in 'Unfallverhütung' (accident prevention).",
     "common_mistake": "Forgetting to ask about the contraceptive pill ('die Pille') in preoperative medication history.",
     "tier": "specialist",
-    "study_order": 6376,
+    "study_order": 1588,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-867",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.46
   },
   {
     "type": "noun",
@@ -4190,12 +4291,13 @@
     "notes": "Female form: 'die Frauenärztin' (plural: 'Frauenärztinnen'). Clinical synonym: 'der Gynäkologe / die Gynäkologin'.",
     "common_mistake": "Forgetting the umlaut in the plural: 'Frauenärzte' (not 'Frauenarzte').",
     "tier": "common",
-    "study_order": 1864,
+    "study_order": 2289,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-868",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.16
   },
   {
     "type": "noun",
@@ -4231,13 +4333,14 @@
     "notes": "In hospital labs, serum beta-hCG ('Beta-HCG im Blut') is used when rapid urine tests are inconclusive.",
     "common_mistake": "Using 'die' because of 'Schwangerschaft'; compound nouns take the article of the last element ('der Test').",
     "tier": "common",
-    "study_order": 1866,
+    "study_order": 3616,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-869",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.72
   },
   {
     "type": "noun",
@@ -4277,13 +4380,14 @@
     "notes": "Standard clinical term; scrotum is 'der Hodensack' (medical: 'das Skrotum').",
     "common_mistake": "Confusing 'Hoden' (testicle) with 'Hüfte' (hip) when listening quickly.",
     "tier": "common",
-    "study_order": 1869,
+    "study_order": 1344,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-870",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.59
   },
   {
     "type": "noun",
@@ -4319,13 +4423,14 @@
     "notes": "Time-critical ('Zeitfenster ca. 4–6 Stunden') to prevent testicular necrosis; keep the patient NPO ('nüchtern') immediately.",
     "common_mistake": "Delaying surgical prep by waiting for non-urgent tests; testicular torsion has top OR priority.",
     "tier": "specialist",
-    "study_order": 7739,
+    "study_order": 8281,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-871",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.28
   },
   {
     "type": "noun",
@@ -4361,14 +4466,15 @@
     "notes": "Medical term: 'das Prostatakarzinom'. Most common cancer in men in Germany.",
     "common_mistake": "Using 'die Prostatakrebs' instead of masculine 'der Prostatakrebs'.",
     "tier": "specialist",
-    "study_order": 6378,
+    "study_order": 3300,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-872",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.81
   },
   {
     "type": "noun",
@@ -4404,13 +4510,14 @@
     "notes": "Medical terms: 'die Zystitis' or 'der Harnwegsinfekt (HWI)'.",
     "common_mistake": "Confusing 'Blasenentzündung' (UTI/cystitis) with 'Gallenblasenentzündung' (cholecystitis).",
     "tier": "common",
-    "study_order": 1871,
+    "study_order": 4196,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-873",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.56
   },
   {
     "type": "noun",
@@ -4446,13 +4553,14 @@
     "notes": "Medical term: 'die Zystolithiasis'. Distinguish from 'Nierenstein' (kidney stone) and 'Gallenstein' (gallstone).",
     "common_mistake": "Confusing 'Blasenstein' (bladder stone) with 'Gallenstein' (gallstone).",
     "tier": "specialist",
-    "study_order": 6380,
+    "study_order": 6235,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-874",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -4488,13 +4596,14 @@
     "notes": "Medical term: 'die Pyelonephritis'. Can quickly escalate to 'Urosepsis' if untreated.",
     "common_mistake": "Downplaying flank pain with fever as a simple 'Blasenentzündung'; it requires prompt medical evaluation.",
     "tier": "specialist",
-    "study_order": 7742,
+    "study_order": 7707,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-875",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.49
   },
   {
     "type": "noun",
@@ -4530,12 +4639,13 @@
     "notes": "Measured objectively via 'Uroflowmetrie' (Harnstrahlmessung).",
     "common_mistake": "Using 'Urinfluss' instead of the standard urological term 'Harnstrahl'.",
     "tier": "specialist",
-    "study_order": 6383,
+    "study_order": 8436,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-876",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.22
   },
   {
     "type": "noun",
@@ -4575,14 +4685,15 @@
     "notes": "Routine postoperative check after catheter removal ('DK ex') using a BladderScan ('Blasenscanner').",
     "common_mistake": "Measuring Restharn BEFORE the patient tries to void; it must be measured immediately after voiding.",
     "tier": "specialist",
-    "study_order": 7744,
+    "study_order": 8684,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-877",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.14
   },
   {
     "type": "noun",
@@ -4618,13 +4729,14 @@
     "notes": "Abbreviated 'U-Status' in charts. Often paired with 'Urinkultur' (urine culture) before starting antibiotics.",
     "common_mistake": "Saying 'die Urinstatus' instead of masculine 'der Urinstatus'.",
     "tier": "specialist",
-    "study_order": 6385,
+    "study_order": 9020,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-878",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.01
   },
   {
     "type": "noun",
@@ -4660,13 +4772,14 @@
     "notes": "Crucial surgical nursing skill: always balance irrigation fluid in vs. fluid out ('Spülbilanz') to detect catheter occlusion early.",
     "common_mistake": "Forgetting to subtract the irrigation solution volume when calculating true urine output.",
     "tier": "specialist",
-    "study_order": 7746,
+    "study_order": 6156,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-879",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.01
   },
   {
     "type": "noun",
@@ -4702,13 +4815,14 @@
     "notes": "Standard after TUR-P (transurethral resection of the prostate) or TUR-B (bladder tumor resection) to prevent tamponade.",
     "common_mistake": "Letting the 3-liter irrigation bag run dry, which allows blood clots to form in the bladder.",
     "tier": "specialist",
-    "study_order": 7749,
+    "study_order": 6161,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-880",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.01
   },
   {
     "type": "noun",
@@ -4744,13 +4858,14 @@
     "notes": "Weak masculine noun (n-Declension): 'den/dem/des Urologen'. Female form: 'die Urologin'.",
     "common_mistake": "Forgetting the -n ending in accusative/dative singular ('ich rufe den Urologen', not 'den Urologe').",
     "tier": "common",
-    "study_order": 1873,
+    "study_order": 2795,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Urologen",
     "id": "md-881",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.97
   },
   {
     "type": "noun",
@@ -4786,13 +4901,14 @@
     "notes": "In Germany, delivering the initial 'Krebsdiagnose' is strictly a physician's responsibility ('ärztliche Aufgabe').",
     "common_mistake": "Telling a patient their biopsy is malignant before the doctor has held the formal disclosure conversation.",
     "tier": "specialist",
-    "study_order": 6387,
+    "study_order": 5958,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-882",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.06
   },
   {
     "type": "noun",
@@ -4828,13 +4944,14 @@
     "notes": "More empathetic and formal than bare 'Krebs' when speaking with patients and relatives.",
     "common_mistake": "Overusing blunt 'Krebs' in sensitive conversations when 'Krebserkrankung' sounds gentler.",
     "tier": "specialist",
-    "study_order": 6390,
+    "study_order": 2016,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-883",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.27
   },
   {
     "type": "noun",
@@ -4870,13 +4987,14 @@
     "notes": "German native word for neoplasm/mass; often used by older patients instead of 'Neoplasie' or 'Raumforderung'.",
     "common_mistake": "Confusing 'die Geschwulst' (growth/neoplasm) with 'die Schwellung' (inflammatory swelling/edema).",
     "tier": "specialist",
-    "study_order": 7751,
+    "study_order": 4637,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-884",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.45
   },
   {
     "type": "noun",
@@ -4912,13 +5030,14 @@
     "notes": "Essential for pathology handoffs ('Histologie') and deciding between surgery, systemic therapy, or targeted agents.",
     "common_mistake": "Using 'das Gewebetyp' instead of masculine 'der Gewebetyp' ('der Typ').",
     "tier": "specialist",
-    "study_order": 7753,
+    "study_order": 7445,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-885",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.59
   },
   {
     "type": "noun",
@@ -4954,13 +5073,14 @@
     "notes": "Distinguish 'Vollremission / komplette Remission' (CR) from 'Teilremission / partielle Remission' (PR). Remission does not automatically mean permanent cure ('Heilung').",
     "common_mistake": "Equating 'Remission' with guaranteed permanent 'Heilung' (cure).",
     "tier": "specialist",
-    "study_order": 7756,
+    "study_order": 4445,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-886",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.5
   },
   {
     "type": "noun",
@@ -4996,13 +5116,14 @@
     "notes": "Patient-friendly German equivalent for cancer recurrence (also used in addiction medicine and psychiatry).",
     "common_mistake": "Forgetting the umlaut in plural: 'Rückfälle' (not 'Rückfalle').",
     "tier": "specialist",
-    "study_order": 6392,
+    "study_order": 1967,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-887",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.29
   },
   {
     "type": "noun",
@@ -5038,14 +5159,15 @@
     "notes": "Medical term: 'die Alopezie'. In Germany, doctors can write a prescription ('Rezept für Zweithaar') for a medical wig.",
     "common_mistake": "Using 'die Haarausfall'; it is masculine ('der Ausfall').",
     "tier": "common",
-    "study_order": 1876,
+    "study_order": 2441,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-888",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.1
   },
   {
     "type": "noun",
@@ -5081,13 +5203,14 @@
     "notes": "Medical term: 'die Mukositis'. Very common side effect in oncology nursing; avoid alcohol-based mouthwashes.",
     "common_mistake": "Giving acidic juices or alcohol mouthwash to patients with oral mucositis, which causes severe burning.",
     "tier": "specialist",
-    "study_order": 7758,
+    "study_order": 6603,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-889",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.89
   },
   {
     "type": "noun",
@@ -5123,13 +5246,14 @@
     "notes": "Key concept in neutropenia ('Neutropenie'). Fever >= 38.0–38.3 °C in neutropenic patients is a medical emergency!",
     "common_mistake": "Confusing 'Infektanfälligkeit' (susceptibility to getting infected) with 'Ansteckungsgefahr' (risk of infecting others).",
     "tier": "specialist",
-    "study_order": 7760,
+    "study_order": 7198,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-890",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.69
   },
   {
     "type": "noun",
@@ -5165,13 +5289,14 @@
     "notes": "Requires an EDTA tube (usually red or lavender cap depending on German hospital system — Sarstedt vs. Vacutainer).",
     "common_mistake": "Using a serum tube instead of an EDTA tube for a blood count ('Blutbild').",
     "tier": "specialist",
-    "study_order": 6394,
+    "study_order": 6438,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-891",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.93
   },
   {
     "type": "noun",
@@ -5207,13 +5332,14 @@
     "notes": "Always use a special non-coring Huber needle ('Hubernadel'), NEVER a standard hypodermic needle, which destroys the silicone membrane.",
     "common_mistake": "Puncturing a port with a regular cannula instead of a special 'Portnadel' (Huber needle).",
     "tier": "specialist",
-    "study_order": 7763,
+    "study_order": 3353,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-892",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.8
   },
   {
     "type": "noun",
@@ -5249,13 +5375,14 @@
     "notes": "Unlike a hospice, a 'Palliativstation' is part of a hospital and often aims to stabilize symptoms for discharge home or to a hospice.",
     "common_mistake": "Assuming every patient transferred to a Palliativstation dies there immediately; many are stabilized and discharged.",
     "tier": "specialist",
-    "study_order": 6397,
+    "study_order": 5202,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-893",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.27
   },
   {
     "type": "noun",
@@ -5291,13 +5418,14 @@
     "notes": "In Germany, inpatient hospice stays are largely covered by health and nursing care insurance ('Kranken- und Pflegekasse') plus donations.",
     "common_mistake": "Using 'der Hospiz' instead of neuter 'das Hospiz'.",
     "tier": "specialist",
-    "study_order": 6399,
+    "study_order": 1945,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-894",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.3
   },
   {
     "type": "noun",
@@ -5333,14 +5461,15 @@
     "notes": "Core principle of German medical ethics and law (BGB). Declines with -n/-ns: 'des Patientenwillens', 'den Patientenwillen'.",
     "common_mistake": "Forgetting the -n in accusative/dative ('den Patientenwillen achten', not 'den Patientenwille').",
     "tier": "specialist",
-    "study_order": 7765,
+    "study_order": 8766,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-895",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.11
   },
   {
     "type": "noun",
@@ -5376,13 +5505,14 @@
     "notes": "In Germany, spouses or adult children cannot automatically make long-term medical decisions without a 'Vorsorgevollmacht' (except limited emergency 'Ehegattennotvertretungsrecht').",
     "common_mistake": "Confusing 'Vorsorgevollmacht' (naming a decision-maker) with a living will (stating desired/refused treatments).",
     "tier": "specialist",
-    "study_order": 7767,
+    "study_order": 3693,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-896",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.71
   },
   {
     "type": "noun",
@@ -5418,14 +5548,15 @@
     "notes": "Always check the 'Betreuerausweis' to confirm that 'Gesundheitssorge' (healthcare) is included in the guardian's scope.",
     "common_mistake": "Assuming a Betreuer can sign surgical consent when their appointment only covers 'Vermögenssorge' (finances).",
     "tier": "specialist",
-    "study_order": 6401,
+    "study_order": 1071,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-897",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.76
   },
   {
     "type": "noun",
@@ -5461,13 +5592,14 @@
     "notes": "Focus shifts completely to comfort: pain control, moistening the mouth, calm atmosphere, and supporting relatives.",
     "common_mistake": "Continuing routine vital sign checks every 2 hours during the active dying phase when comfort is the only goal.",
     "tier": "specialist",
-    "study_order": 7770,
+    "study_order": 8486,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-898",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.21
   },
   {
     "type": "noun",
@@ -5503,13 +5635,14 @@
     "notes": "Key concept in German nursing exams (Kenntnisprüfung) and interdisciplinary ethical discussions.",
     "common_mistake": "Using 'Lebensqualität' in plural in normal speech; it is almost always singular.",
     "tier": "specialist",
-    "study_order": 6404,
+    "study_order": 831,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-899",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.91
   },
   {
     "type": "noun",
@@ -5545,13 +5678,14 @@
     "notes": "Central pillar of oncology and end-of-life care alongside psychosocial support.",
     "common_mistake": "Translating 'Kontrolle' here as 'inspection/check' rather than 'management/relief'.",
     "tier": "specialist",
-    "study_order": 7772,
+    "study_order": 7944,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-900",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.41
   },
   {
     "type": "noun",
@@ -5587,13 +5721,14 @@
     "notes": "Most German hospitals have a quiet, tastefully furnished 'Abschiedsraum' near the mortuary or palliative ward.",
     "common_mistake": "Confusing 'Abschiedsraum' (quiet room for family) with 'Pathologie' (pathology/autopsy department).",
     "tier": "specialist",
-    "study_order": 6406,
+    "study_order": 8727,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-901",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.12
   },
   {
     "type": "noun",
@@ -5629,13 +5764,14 @@
     "notes": "Regulated by state law (in Hessen: Hessisches Friedhofs- und Bestattungsgesetz). Leave catheters/tubes in place if the cause of death is unclear!",
     "common_mistake": "Removing IV lines or washing the body before the doctor has completed the Leichenschau when death is unexpected or unclear.",
     "tier": "specialist",
-    "study_order": 7774,
+    "study_order": 5506,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-902",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.2
   },
   {
     "type": "noun",
@@ -5671,13 +5807,14 @@
     "notes": "Official administrative name is 'die Todesbescheinigung'. The civil registry office ('Standesamt') later issues the 'Sterbeurkunde'.",
     "common_mistake": "Confusing 'Totenschein' (doctor's medical certificate) with 'Sterbeurkunde' (civil registry certificate).",
     "tier": "specialist",
-    "study_order": 6408,
+    "study_order": 4854,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-903",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.39
   },
   {
     "type": "noun",
@@ -5713,13 +5850,14 @@
     "notes": "Adjectival noun: 'ein Neugeborenes', 'das Neugeborene', 'die Neugeborenen'. Applies to the first 28 days of life (Neonatalperiode).",
     "common_mistake": "Saying 'das Neugeborenes' instead of 'das Neugeborene' (with definite article).",
     "tier": "common",
-    "study_order": 1878,
+    "study_order": 1737,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-904",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.4
   },
   {
     "type": "noun",
@@ -5755,13 +5893,14 @@
     "notes": "Medically covers day 29 up to the end of the 12th month of life. Always place infants on their back ('Rückenlage') to sleep.",
     "common_mistake": "Using 'Säugling' for a 2-year-old child; from age 1 onward, use 'Kleinkind'.",
     "tier": "common",
-    "study_order": 1880,
+    "study_order": 1492,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-905",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.51
   },
   {
     "type": "noun",
@@ -5797,13 +5936,14 @@
     "notes": "In pediatrics, pain in toddlers is assessed with behavioral scales such as the KUSS (Kindliche Unbehagens- und Schmerzskala).",
     "common_mistake": "Confusing 'Kleinkind' (toddler, 1–3 years) with 'Säugling' (infant under 1 year).",
     "tier": "common",
-    "study_order": 1883,
+    "study_order": 872,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-906",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.85
   },
   {
     "type": "noun",
@@ -5839,13 +5979,14 @@
     "notes": "Rooming-in ('Mitaufnahme eines Elternteils') is standard practice on German pediatric wards.",
     "common_mistake": "Using 'in der Kinderstation' instead of 'auf der Kinderstation' (hospital wards take 'auf').",
     "tier": "common",
-    "study_order": 1885,
+    "study_order": 5113,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-907",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.29
   },
   {
     "type": "noun",
@@ -5881,13 +6022,14 @@
     "notes": "In Hessen, major pediatric centers include Frankfurt, Gießen, Marburg, Kassel, and Wiesbaden.",
     "common_mistake": "Confusing 'Kinderklinik' (full children's hospital/department) with 'Kinderarztpraxis' (outpatient pediatrician's office).",
     "tier": "common",
-    "study_order": 1887,
+    "study_order": 2631,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-908",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.03
   },
   {
     "type": "noun",
@@ -5923,13 +6065,14 @@
     "notes": "Typically occurs in children aged 6 months to 5 years during rapid temperature rise. Keep airway clear; do not restrain the child.",
     "common_mistake": "Trying to put something into the child's mouth during a febrile seizure; this risks injury and aspiration.",
     "tier": "specialist",
-    "study_order": 7777,
+    "study_order": 7021,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-909",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.75
   },
   {
     "type": "noun",
@@ -5965,13 +6108,14 @@
     "notes": "In Germany, the STIKO (Ständige Impfkommission at the RKI) publishes the official national 'Impfkalender'.",
     "common_mistake": "Confusing 'Impfkalender' (the recommended schedule) with the patient's personal vaccination booklet.",
     "tier": "specialist",
-    "study_order": 6411,
+    "study_order": 8265,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-910",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.28
   },
   {
     "type": "noun",
@@ -6007,14 +6151,15 @@
     "notes": "Despite the name, adults can catch them too—especially important for pregnant staff and immunocompromised patients.",
     "common_mistake": "Assuming 'Kinderkrankheiten' are always mild; measles or pertussis can cause severe complications.",
     "tier": "common",
-    "study_order": 1890,
+    "study_order": 3011,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "cloze": "Kinderkrankheiten",
     "id": "md-911",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.9
   },
   {
     "type": "noun",
@@ -6050,13 +6195,15 @@
     "notes": "Always plural ('die Masern'). Under the 'Masernschutzgesetz', healthcare staff born after 1970 must prove 2 MMR vaccinations or immunity. Notifiable ('meldepflichtig').",
     "common_mistake": "Using singular 'die Masern ist'; the verb must be plural ('Masern sind hochansteckend').",
     "tier": "specialist",
-    "study_order": 6413,
+    "study_order": 1644,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-912",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "zipf": 3.44
   },
   {
     "type": "noun",
@@ -6092,13 +6239,15 @@
     "notes": "Always plural ('die Windpocken'). Medical term: 'die Varizellen'. Same virus causes shingles ('Gürtelrose') later in life.",
     "common_mistake": "Confusing 'Windpocken' (varicella/chickenpox) with 'Pocken' (smallpox, eradicated).",
     "tier": "specialist",
-    "study_order": 6415,
+    "study_order": 4077,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-913",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "zipf": 2.61
   },
   {
     "type": "noun",
@@ -6134,13 +6283,14 @@
     "notes": "Medical term: 'Parotitis epidemica'. Also called 'Ziegenpeter' colloquially. Notifiable under German infection law (IfSG).",
     "common_mistake": "Treating 'Mumps' as plural; it is masculine singular ('der Mumps').",
     "tier": "specialist",
-    "study_order": 6418,
+    "study_order": 4111,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-914",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.6
   },
   {
     "type": "noun",
@@ -6176,13 +6326,15 @@
     "notes": "Always plural ('die Röteln'). Medical term: 'Rubella'. Part of the standard MMR vaccine.",
     "common_mistake": "Confusing 'Röteln' (rubella) with 'Rötung' (redness of the skin).",
     "tier": "specialist",
-    "study_order": 6420,
+    "study_order": 4134,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-915",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "zipf": 2.58
   },
   {
     "type": "noun",
@@ -6218,14 +6370,15 @@
     "notes": "Medical term: 'die Pertussis'. Requires droplet isolation ('Tröpfchenisolation') in the hospital.",
     "common_mistake": "Thinking pertussis only affects children; adults with chronic cough often transmit it to newborns.",
     "tier": "specialist",
-    "study_order": 6422,
+    "study_order": 3684,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-916",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.71
   },
   {
     "type": "noun",
@@ -6261,14 +6414,15 @@
     "notes": "Caused by group A streptococci; no vaccine exists, but it responds well to penicillin/amoxicillin.",
     "common_mistake": "Confusing 'Scharlach' (bacterial, needs antibiotics) with viral rashes like measles or rubella.",
     "tier": "specialist",
-    "study_order": 6425,
+    "study_order": 4115,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-917",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.6
   },
   {
     "type": "noun",
@@ -6304,14 +6458,15 @@
     "notes": "Distinguish from true diphtheria ('echter Krupp') and life-threatening acute epiglottitis (do NOT inspect throat with tongue depressor if epiglottitis is suspected!).",
     "common_mistake": "Panicking or agitating the child, which worsens airway swelling and stridor.",
     "tier": "specialist",
-    "study_order": 7779,
+    "study_order": 7640,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-918",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.52
   },
   {
     "type": "noun",
@@ -6347,14 +6502,15 @@
     "notes": "Medical term: 'Exanthema subitum' (caused by HHV-6/7). Very common between 6 months and 2 years.",
     "common_mistake": "Mistaking the rash appearing after fever resolution for a penicillin allergy.",
     "tier": "specialist",
-    "study_order": 7781,
+    "study_order": 9502,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-919",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.0
   },
   {
     "type": "noun",
@@ -6390,13 +6546,14 @@
     "notes": "In Hessen, attendance at U-Untersuchungen is tracked via a state reminder system ('Kindervorsorgezentrum Hessen').",
     "common_mistake": "Forgetting to ask parents to bring the yellow 'U-Heft' (Gelbes Heft) on pediatric admission.",
     "tier": "specialist",
-    "study_order": 6427,
+    "study_order": 98,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-920",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.78
   },
   {
     "type": "noun",
@@ -6432,13 +6589,14 @@
     "notes": "Also called 'die Perzentilenkurve'. Found in the back of Germany's yellow 'U-Heft'.",
     "common_mistake": "Looking only at a single measurement instead of the trend along the growth curve.",
     "tier": "specialist",
-    "study_order": 6429,
+    "study_order": 7162,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-921",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.7
   },
   {
     "type": "noun",
@@ -6474,13 +6632,14 @@
     "notes": "Many German maternity and pediatric units employ IBCLC-certified nurses or midwives for 'Still- und Laktationsberatung'.",
     "common_mistake": "Pressuring mothers who cannot or choose not to breastfeed; modern Stillberatung is supportive and non-judgmental.",
     "tier": "specialist",
-    "study_order": 6432,
+    "study_order": 8096,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-922",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.35
   },
   {
     "type": "noun",
@@ -6516,13 +6675,14 @@
     "notes": "Falls from the 'Wickeltisch' are one of the most common causes of pediatric head trauma ('Schädel-Hirn-Trauma') in emergency rooms.",
     "common_mistake": "Turning away to grab a diaper without keeping one hand on the baby at all times.",
     "tier": "common",
-    "study_order": 1892,
+    "study_order": 4529,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-923",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.47
   },
   {
     "type": "verb",
@@ -6563,13 +6723,14 @@
     "notes": "Irregular verb: sie gebiert (or gebärt), sie gebar, sie hat geboren. Passive 'geboren werden' means 'to be born'.",
     "common_mistake": "Confusing active 'sie hat ein Kind geboren' (she gave birth) with passive 'sie wurde 1990 geboren' (she was born).",
     "tier": "specialist",
-    "study_order": 5965,
+    "study_order": 65,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-924",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.83
   },
   {
     "type": "verb",
@@ -6609,13 +6770,14 @@
     "notes": "Inseparable prefix 'ver-' (no 'ge-' in Partizip II: 'verhütet'). Important when giving teratogenic drugs.",
     "common_mistake": "Saying 'geverhütet' instead of 'verhütet'.",
     "tier": "specialist",
-    "study_order": 5967,
+    "study_order": 2338,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-925",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.14
   },
   {
     "type": "verb",
@@ -6656,13 +6818,14 @@
     "notes": "Inseparable verb ('be-'). Participial adjective 'befruchtet' (fertilized) is very frequent in anatomy/OB texts.",
     "common_mistake": "Confusing 'befruchten' (to fertilize) with 'schwängern' (to impregnate, colloquial/informal).",
     "tier": "specialist",
-    "study_order": 7420,
+    "study_order": 2498,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-926",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.09
   },
   {
     "type": "verb",
@@ -6703,13 +6866,14 @@
     "notes": "Takes auxiliary 'sein' (change of state) and preposition 'an + Dativ'. Standard verb in medical histories ('Anamnese').",
     "common_mistake": "Using 'haben' instead of 'sein' ('sie ist erkrankt', NOT 'sie hat erkrankt').",
     "tier": "common",
-    "study_order": 1598,
+    "study_order": 611,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-927",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.07
   },
   {
     "type": "verb",
@@ -6749,13 +6913,14 @@
     "notes": "Takes 'sein' ('ist genesen'). Related noun: 'die Genesung' (recovery), used in 'Gute Genesung!'",
     "common_mistake": "Using 'gegenesen' as Partizip II; the Partizip II is simply 'genesen'.",
     "tier": "specialist",
-    "study_order": 5970,
+    "study_order": 2179,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-928",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.21
   },
   {
     "type": "verb",
@@ -6796,13 +6961,14 @@
     "notes": "Distinguish 'vererben' (pass down to children) from 'erben' (receive/inherit from parents).",
     "common_mistake": "Confusing 'erben' (to inherit from parents) with 'vererben' (to pass down to offspring).",
     "tier": "specialist",
-    "study_order": 5972,
+    "study_order": 1442,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-929",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.54
   },
   {
     "type": "verb",
@@ -6843,13 +7009,14 @@
     "notes": "Everyday patient-friendly verb for 'metastasieren'. Literally means 'to scatter/sprinkle' in general German.",
     "common_mistake": "Not recognizing 'streuen' in oncology conversations when patients ask 'Hat der Krebs gestreut?'.",
     "tier": "specialist",
-    "study_order": 7422,
+    "study_order": 1234,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-930",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.66
   },
   {
     "type": "verb",
@@ -6890,13 +7057,14 @@
     "notes": "Preferred polite/professional clinical alternative to 'sterben' in handovers, charts, and conversations with grieving relatives.",
     "common_mistake": "Using 'sterben' bluntly with grieving family members instead of the gentler 'versterben'.",
     "tier": "specialist",
-    "study_order": 5974,
+    "study_order": 632,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-931",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.06
   },
   {
     "type": "verb",
@@ -6937,13 +7105,14 @@
     "notes": "One of the most frequent verbs in German nursing handovers ('Übergabe') and documentation.",
     "common_mistake": "Confusing 'betreuen' (to care for/supervise) with 'vertrauen' (to trust).",
     "tier": "common",
-    "study_order": 1600,
+    "study_order": 402,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-932",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.28
   },
   {
     "type": "adj",
@@ -6978,13 +7147,14 @@
     "notes": "In Germany, the 'Mutterschutzgesetz' (Maternity Protection Act) strictly protects pregnant healthcare workers from hazardous duties and night shifts.",
     "common_mistake": "Trying to form comparative/superlative ('schwangerer'); it is a non-gradable adjective.",
     "tier": "common",
-    "study_order": 2210,
+    "study_order": 345,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-933",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.36
   },
   {
     "type": "adj",
@@ -7019,13 +7189,14 @@
     "notes": "Medical synonyms: 'steril' or 'infertil'. Sensitive topic—always use empathetic wording.",
     "common_mistake": "Using 'steril' with patients without context; in hospitals 'steril' usually refers to germ-free instruments/dressings.",
     "tier": "specialist",
-    "study_order": 7168,
+    "study_order": 2468,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-934",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.1
   },
   {
     "type": "adj",
@@ -7061,13 +7232,14 @@
     "notes": "Medical synonym: 'hereditär' or 'genetisch bedingt'.",
     "common_mistake": "Confusing 'erblich' (hereditary) with 'angeboren' (congenital — present at birth, not necessarily inherited).",
     "tier": "specialist",
-    "study_order": 7169,
+    "study_order": 1765,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-935",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.39
   },
   {
     "type": "adj",
@@ -7102,13 +7274,14 @@
     "notes": "Medical synonym: 'inkurabel'. Never say 'Wir können nichts mehr tun' — in German nursing ethics, we always emphasize symptom relief and presence.",
     "common_mistake": "Confusing 'unheilbar' (incurable) with 'unbehandelbar' (untreatable); incurable diseases can still be treated for symptoms.",
     "tier": "specialist",
-    "study_order": 7170,
+    "study_order": 1935,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-936",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.31
   },
   {
     "type": "adj",
@@ -7143,13 +7316,14 @@
     "notes": "Standard respectful term in German palliative and pediatric hospice care (also 'lebenslimitierend').",
     "common_mistake": "Confusing 'lebensverkürzend' (life-limiting) with 'lebensbedrohlich' (acutely life-threatening).",
     "tier": "specialist",
-    "study_order": 8477,
+    "study_order": 7562,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-937",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.55
   },
   {
     "type": "adj",
@@ -7187,13 +7361,14 @@
     "notes": "Anchored in Article 1 of the German Basic Law ('Die Würde des Menschen ist unantastbar') and German nursing ethics.",
     "common_mistake": "Pronouncing 'ü' like 'u'; keep the rounded front vowel 'ü' clearly distinct.",
     "tier": "specialist",
-    "study_order": 7171,
+    "study_order": 2064,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-938",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.25
   },
   {
     "type": "adj",
@@ -7229,13 +7404,14 @@
     "notes": "Very useful term in pediatric rotations and German nursing exams when describing communication with young patients.",
     "common_mistake": "Spelling it 'kindergerecht' (less standard); the established medical/educational adjective is 'kindgerecht'.",
     "tier": "specialist",
-    "study_order": 7172,
+    "study_order": 2365,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-939",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.13
   },
   {
     "type": "adj",
@@ -7271,13 +7447,14 @@
     "notes": "Used in both pediatrics (developmental milestones) and geriatrics ('altersgerechtes Wohnen').",
     "common_mistake": "Confusing 'altersgerecht' (appropriate for any specific age, e.g., toddler vs. teen) with 'seniorengerecht' (specifically for seniors).",
     "tier": "specialist",
-    "study_order": 7173,
+    "study_order": 2873,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-940",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.95
   },
   {
     "type": "phrase",
@@ -7317,13 +7494,14 @@
     "notes": "Warm, natural phrasing widely used in German hospitals when speaking with mothers and families.",
     "common_mistake": "Saying 'auf die Welt bringen' instead of the standard 'zur Welt bringen' (note: 'auf die Welt kommen' is for the baby).",
     "tier": "common",
-    "study_order": 1463,
+    "study_order": 146,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-941",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.88
   },
   {
     "type": "phrase",
@@ -7363,13 +7541,14 @@
     "notes": "Used in clinical handovers and charts; with families, softer phrasing like 'weit fortgeschritten' is often gentler.",
     "common_mistake": "Using 'im Endstadium' casually in front of a patient who has not yet been informed of their prognosis by the physician.",
     "tier": "specialist",
-    "study_order": 5769,
+    "study_order": 5047,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-942",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.88
   },
   {
     "type": "phrase",
@@ -7409,13 +7588,14 @@
     "notes": "Critical pre-op checklist item in German surgical wards: if the patient lacks decision-making capacity ('Einwilligungsfähigkeit'), the guardian must sign consent.",
     "common_mistake": "Assuming that having a legal guardian automatically means the patient cannot decide for themselves; if the patient is currently lucid and capable, their own consent still counts!",
     "tier": "specialist",
-    "study_order": 5771,
+    "study_order": 2672,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-943",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.63
   },
   {
     "type": "phrase",
@@ -7454,13 +7634,14 @@
     "notes": "Replaced the outdated term 'Entmündigung' in Germany. Always limited to specific tasks ('Aufgabenkreise'), e.g., Gesundheitssorge or Aufenthaltsbestimmung.",
     "common_mistake": "Using the obsolete and stigmatizing word 'Entmündigung' instead of 'gesetzliche / rechtliche Betreuung'.",
     "tier": "specialist",
-    "study_order": 7235,
+    "study_order": 1738,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 OB/GYN, Onco & Peds Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-944",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.88
   },
   {
     "type": "noun",
@@ -7500,14 +7681,15 @@
     "notes": "On German surgical wards, staff almost always say 'der Hb' or 'der Hb-Wert' in spoken handovers, while 'das Hämoglobin' appears in written lab reports.",
     "common_mistake": "Confusing the gender: 'das Hämoglobin' (neuter), but the short form 'der Hb-Wert' is masculine.",
     "tier": "core",
-    "study_order": 1273,
+    "study_order": 3762,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-945",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.68
   },
   {
     "type": "noun",
@@ -7547,13 +7729,16 @@
     "notes": "Almost always used in the plural (singular: der Leukozyt). In spoken German hospital slang, nurses often shorten it to 'die Leukos'.",
     "common_mistake": "Using singular verb agreement with 'Leukozyten' — it is plural ('die Leukozyten sind erhöht').",
     "tier": "core",
-    "study_order": 1275,
+    "study_order": 4610,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-946",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "singular": "der Leukozyt",
+    "zipf": 2.45
   },
   {
     "type": "noun",
@@ -7593,13 +7778,16 @@
     "notes": "Singular is 'der Thrombozyt', rarely used. Crucial on surgical wards when monitoring patients on heparin for HIT (heparin-induced thrombocytopenia). Colloquially shortened to 'die Thrombos'.",
     "common_mistake": "Confusing 'Thrombozyten' (platelets) with 'Thrombose' (blood clot/thrombosis).",
     "tier": "core",
-    "study_order": 1277,
+    "study_order": 4571,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-947",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "singular": "der Thrombozyt",
+    "zipf": 2.46
   },
   {
     "type": "noun",
@@ -7639,13 +7827,16 @@
     "notes": "Singular: der Erythrozyt. Shortened in ward speech to 'Erys'. Often seen together with Hb and Hämatokrit.",
     "common_mistake": "Spelling 'Erythrozyten' with 'i' instead of 'y' or omitting the 'h' in 'thro'.",
     "tier": "common",
-    "study_order": 3853,
+    "study_order": 4062,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-948",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "singular": "der Erythrozyt",
+    "zipf": 2.61
   },
   {
     "type": "noun",
@@ -7685,14 +7876,15 @@
     "notes": "Abbreviated 'Hkt' or 'Hct' on German lab printouts. Measures the percentage of blood volume occupied by red blood cells.",
     "common_mistake": "Using 'das' instead of 'der' — unlike 'das Hämoglobin', 'Hämatokrit' is masculine.",
     "tier": "specialist",
-    "study_order": 7784,
+    "study_order": 6787,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-949",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.83
   },
   {
     "type": "noun",
@@ -7732,13 +7924,14 @@
     "notes": "One of the most frequently mentioned lab parameters on surgical wards in Germany to monitor postoperative inflammation or wound infections.",
     "common_mistake": "Forgetting the hyphen in compound words with abbreviations ('CRP-Wert', not 'CRPWert').",
     "tier": "core",
-    "study_order": 1278,
+    "study_order": 4423,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-950",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.5
   },
   {
     "type": "noun",
@@ -7778,14 +7971,15 @@
     "notes": "Abbreviated 'PCT'. Unlike CRP, which rises after any surgery, PCT is much more specific for bacterial infections and sepsis.",
     "common_mistake": "Confusing 'Procalcitonin' with 'Kalzium' (calcium) because of the similar root.",
     "tier": "specialist",
-    "study_order": 7786,
+    "study_order": 9172,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-951",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.63
   },
   {
     "type": "noun",
@@ -7825,7 +8019,7 @@
     "notes": "Shortened to 'Krea' in daily hospital communication. Always checked together with GFR before contrast imaging or nephrotoxic medications.",
     "common_mistake": "Forgetting to check creatinine before scheduling contrast-enhanced CT scans — a classic clinical safety point.",
     "tier": "core",
-    "study_order": 1280,
+    "study_order": 5310,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-952",
@@ -7833,7 +8027,8 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -7873,14 +8068,15 @@
     "notes": "Unlike English lab panels that report BUN (blood urea nitrogen), German labs report 'Harnstoff' (urea) directly.",
     "common_mistake": "Confusing 'Harnstoff' (urea, masculine) with 'Harnsäure' (uric acid, feminine, linked to gout).",
     "tier": "common",
-    "study_order": 3856,
+    "study_order": 3529,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-953",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.75
   },
   {
     "type": "noun",
@@ -7920,14 +8116,15 @@
     "notes": "Key parameter on visceral surgery wards (gallbladder, bile ducts, liver, pancreas). Shortened to 'Bili' in spoken German.",
     "common_mistake": "Forgetting that 'Bilirubin' is neuter ('das Bilirubin'), just like 'das Kreatinin' and 'das Hämoglobin'.",
     "tier": "common",
-    "study_order": 3858,
+    "study_order": 6001,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-954",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.05
   },
   {
     "type": "noun",
@@ -7967,13 +8164,14 @@
     "notes": "Usually used in the plural ('die Leberwerte') to refer collectively to GOT/AST, GPT/ALT, Gamma-GT, AP, and Bilirubin. Easily understood by patients.",
     "common_mistake": "Using the singular 'der Leberwert' when referring to the full panel — plural 'die Leberwerte' is standard.",
     "tier": "core",
-    "study_order": 675,
+    "study_order": 2877,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-955",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.95
   },
   {
     "type": "noun",
@@ -8013,13 +8211,14 @@
     "notes": "In Germany, older abbreviations GOT (AST) and GPT (ALT) are still very widely used alongside AST/ALT.",
     "common_mistake": "Using 'Transaminasen' with patients without explanation; with patients, say 'Leberwerte'.",
     "tier": "specialist",
-    "study_order": 7788,
+    "study_order": 6822,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-956",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.81
   },
   {
     "type": "noun",
@@ -8059,13 +8258,14 @@
     "notes": "Essential lab parameter on visceral surgery wards; more specific for acute pancreatitis than amylase.",
     "common_mistake": "Confusing 'Lipase' (pancreatic enzyme) with 'Lipide' (blood fats/cholesterol).",
     "tier": "common",
-    "study_order": 3860,
+    "study_order": 5810,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-957",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.1
   },
   {
     "type": "noun",
@@ -8105,13 +8305,14 @@
     "notes": "In visceral surgery, testing amylase in abdominal drain fluid is standard to detect a postoperative pancreatic fistula.",
     "common_mistake": "Mispronouncing the stress: in German, 'AmyLAse' is stressed on the third syllable.",
     "tier": "specialist",
-    "study_order": 7791,
+    "study_order": 5863,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-958",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.09
   },
   {
     "type": "noun",
@@ -8151,14 +8352,15 @@
     "notes": "Critical emergency marker for myocardial infarction (Herzinfarkt). Often shortened to 'Trop' in German ERs and wards.",
     "common_mistake": "Forgetting that a single normal troponin early on does not rule out a heart attack — a serial follow-up ('Verlaufskontrolle') is required.",
     "tier": "core",
-    "study_order": 1282,
+    "study_order": 6964,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-959",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.76
   },
   {
     "type": "noun",
@@ -8198,13 +8400,16 @@
     "notes": "Almost always plural ('die D-Dimere'; singular: das D-Dimer). Requires a coagulation (citrate) tube filled precisely to the mark.",
     "common_mistake": "Using a serum tube instead of a coagulation (citrate) tube when drawing blood for D-dimers.",
     "tier": "common",
-    "study_order": 3863,
+    "study_order": 7301,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-960",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "plural_note": "plural only",
+    "singular": "das D-Dimer",
+    "zipf": 1.64
   },
   {
     "type": "noun",
@@ -8244,13 +8449,14 @@
     "notes": "Very widely used in Germany (normal ~70–130%). Remember the inverse relationship: a LOWER Quick means THINNER blood (higher INR).",
     "common_mistake": "Mixing up direction: a low Quick value means prolonged clotting (high bleeding risk), opposite to INR.",
     "tier": "core",
-    "study_order": 1283,
+    "study_order": 1188,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-961",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.68
   },
   {
     "type": "noun",
@@ -8290,13 +8496,14 @@
     "notes": "Standardized international coagulation value (normal ~0.9–1.2; therapeutic under Marcumar usually 2.0–3.0). In German, decimals use a comma ('2,5').",
     "common_mistake": "Confusing INR with Quick: a HIGHER INR means slower clotting (increased bleeding risk).",
     "tier": "core",
-    "study_order": 1285,
+    "study_order": 4342,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-962",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.52
   },
   {
     "type": "noun",
@@ -8336,14 +8543,15 @@
     "notes": "Typically encompasses Quick/INR, aPTT, and sometimes fibrinogen/thrombocytes.",
     "common_mistake": "Using a plural form like 'Gerinnungsstatusse' — the word is almost always used in the singular.",
     "tier": "common",
-    "study_order": 3865,
+    "study_order": 8329,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-963",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.26
   },
   {
     "type": "noun",
@@ -8383,13 +8591,14 @@
     "notes": "Universally abbreviated 'die BGA' on German hospital wards. Measures pH, pO2, pCO2, bicarbonate, base excess, lactate, Hb, and electrolytes.",
     "common_mistake": "Leaving air bubbles in the heparinized BGA syringe, which falsifies oxygen and CO2 readings.",
     "tier": "core",
-    "study_order": 1287,
+    "study_order": 7134,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-964",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.71
   },
   {
     "type": "noun",
@@ -8429,14 +8638,15 @@
     "notes": "Abbreviated 'pO2' or 'paO2' (arterial). Measured in mmHg on German BGA printouts.",
     "common_mistake": "Confusing 'Sauerstoffpartialdruck' (pO2 in mmHg) with 'Sauerstoffsättigung' (SpO2 in %).",
     "tier": "specialist",
-    "study_order": 7793,
+    "study_order": 7660,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-965",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.51
   },
   {
     "type": "noun",
@@ -8476,14 +8686,15 @@
     "notes": "Abbreviated 'pCO2' or 'paCO2'. Crucial when monitoring postoperative patients who received opioids or have COPD.",
     "common_mistake": "Over-oxygenating a chronic COPD patient without checking pCO2, which can worsen CO2 retention.",
     "tier": "specialist",
-    "study_order": 7795,
+    "study_order": 9053,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-966",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 0.99
   },
   {
     "type": "noun",
@@ -8523,14 +8734,15 @@
     "notes": "Vital marker in surgical emergencies (sepsis, shock, mesenteric ischemia). Also note: prolonged tourniquet application ('langes Stauen') can falsely elevate venous lactate.",
     "common_mistake": "Drawing a venous lactate sample after leaving the tourniquet on too long, causing a false-high result.",
     "tier": "common",
-    "study_order": 3867,
+    "study_order": 5389,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-967",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.22
   },
   {
     "type": "noun",
@@ -8570,18 +8782,19 @@
     "notes": "Lowercase 'p', uppercase 'H', always hyphenated: 'pH-Wert'. Relevant for both blood gas analysis and checking nasogastric tube placement.",
     "common_mistake": "Capitalizing the 'p' ('PH-Wert') instead of 'pH-Wert'.",
     "tier": "core",
-    "study_order": 1288,
+    "study_order": 583,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-968",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 4.09
   },
   {
     "type": "noun",
     "de": "Elektrolyt",
-    "article": "das",
+    "article": "der",
     "plural": "Elektrolyte",
     "cefr": "B2",
     "domain": "medical",
@@ -8613,16 +8826,17 @@
       }
     ],
     "register": "formal",
-    "notes": "Almost always used in the plural ('die Elektrolyte') to refer to sodium, potassium, calcium, magnesium, and chloride.",
+    "notes": "Almost always used in the plural ('die Elektrolyte') to refer to sodium, potassium, calcium, magnesium, and chloride. Standard (Duden): der Elektrolyt, Pl. die Elektrolyte; on the ward you will also hear 'das Elektrolyt'.",
     "common_mistake": "Forgetting the neuter singular article ('das Elektrolyt', though 'der Elektrolyt' also exists in chemistry, 'das' is standard in German medicine).",
     "tier": "core",
-    "study_order": 1290,
+    "study_order": 3177,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-969",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.84
   },
   {
     "type": "noun",
@@ -8662,14 +8876,15 @@
     "notes": "High-alert electrolyte on surgical wards. Never inject potassium chloride as an undiluted bolus — always dilute or give via Perfusor as ordered.",
     "common_mistake": "Treating a falsely high ('hämolytisch') potassium without verifying with a fresh blood draw or BGA first.",
     "tier": "core",
-    "study_order": 676,
+    "study_order": 2204,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-970",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.19
   },
   {
     "type": "noun",
@@ -8709,14 +8924,15 @@
     "notes": "Normal serum sodium is ~135–145 mmol/l. Crucial in fluid balance and neuro/delirium assessment.",
     "common_mistake": "Confusing 'Natrium' (sodium, Na) with 'Kalium' (potassium, K) — German uses the Latin-derived element names.",
     "tier": "core",
-    "study_order": 678,
+    "study_order": 2154,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-971",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.21
   },
   {
     "type": "noun",
@@ -8756,14 +8972,15 @@
     "notes": "Also spelled 'Calcium' in medical reports. Post-thyroidectomy hypocalcemia is a classic surgical nursing check.",
     "common_mistake": "Confusing 'Kalzium' (calcium) with 'Kalium' (potassium) when reading orders quickly — always double-check!",
     "tier": "core",
-    "study_order": 1292,
+    "study_order": 2751,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-972",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.98
   },
   {
     "type": "noun",
@@ -8803,14 +9020,15 @@
     "notes": "Low magnesium often prevents low potassium from normalizing until magnesium is replaced too.",
     "common_mistake": "Forgetting that 'Magnesium' is neuter ('das Magnesium') and has no plural.",
     "tier": "common",
-    "study_order": 3870,
+    "study_order": 1799,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-973",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.37
   },
   {
     "type": "noun",
@@ -8850,13 +9068,14 @@
     "notes": "In German, blood type O is called 'Blutgruppe Null' (0), never the letter 'O'!",
     "common_mistake": "Saying 'Blutgruppe O' instead of 'Blutgruppe Null' in German.",
     "tier": "core",
-    "study_order": 680,
+    "study_order": 2974,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-974",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.91
   },
   {
     "type": "noun",
@@ -8896,13 +9115,14 @@
     "notes": "Abbreviated 'Rh+' or 'Rh-' on blood bank forms and transfusion protocols.",
     "common_mistake": "Dropping the 'h' in spelling ('Rhesusfaktor', not 'Resusfaktor').",
     "tier": "common",
-    "study_order": 3872,
+    "study_order": 7405,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-975",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.6
   },
   {
     "type": "noun",
@@ -8942,13 +9162,14 @@
     "notes": "Abbreviated 'AKS' in German hospitals. Always requires strict patient identification and a signed blood bank request form.",
     "common_mistake": "Forgetting that a positive AKS requires early notification of the blood bank well before surgery.",
     "tier": "specialist",
-    "study_order": 7798,
+    "study_order": 8999,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-976",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.02
   },
   {
     "type": "noun",
@@ -8988,13 +9209,14 @@
     "notes": "Very common daily ward term (also spelled 'Urin-Stix' or formally 'Urinteststreifen'). Read the color fields after the exact manufacturer wait time (usually 60–120 seconds).",
     "common_mistake": "Reading the nitrite/leukocyte pads too early or too late, which leads to inaccurate results.",
     "tier": "core",
-    "study_order": 681,
+    "study_order": 8288,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-977",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.27
   },
   {
     "type": "noun",
@@ -9034,13 +9256,14 @@
     "notes": "Microscopic examination of centrifuged urine; should be sent fresh so cells and casts do not break down.",
     "common_mistake": "Letting the urine sample sit at room temperature for hours before sending it for sediment analysis.",
     "tier": "specialist",
-    "study_order": 7800,
+    "study_order": 7024,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-978",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.75
   },
   {
     "type": "noun",
@@ -9080,13 +9303,14 @@
     "notes": "Used for antigen tests (COVID-19, RSV, Influenza), urine tests, and strep tests. Faster than PCR, though less sensitive.",
     "common_mistake": "Assuming a negative rapid test completely excludes an infection when clinical symptoms are strong.",
     "tier": "core",
-    "study_order": 683,
+    "study_order": 3714,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-979",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.69
   },
   {
     "type": "noun",
@@ -9126,13 +9350,14 @@
     "notes": "High-sensitivity molecular test used for respiratory viruses, MRSA screening, Clostridioides difficile, etc.",
     "common_mistake": "Omitting the hyphen ('PCR-Test', masculine).",
     "tier": "core",
-    "study_order": 685,
+    "study_order": 2042,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-980",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.25
   },
   {
     "type": "noun",
@@ -9172,13 +9397,14 @@
     "notes": "Lists tested antibiotics as S (sensibel = susceptible), I (intermediär/erhöhte Exposition), or R (resistent = resistant).",
     "common_mistake": "Confusing 'sensibel' (the bacteria are killed by the drug = good!) with patient allergy/sensitivity.",
     "tier": "specialist",
-    "study_order": 7802,
+    "study_order": 8040,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-981",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.38
   },
   {
     "type": "noun",
@@ -9218,14 +9444,15 @@
     "notes": "More precise than 'Normbereich' because reference ranges depend on the lab's assay method, patient age, and sex.",
     "common_mistake": "Using 'im Referenzbereich sein' instead of the idiomatic 'im Referenzbereich liegen'.",
     "tier": "common",
-    "study_order": 3874,
+    "study_order": 7430,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-982",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.59
   },
   {
     "type": "noun",
@@ -9265,13 +9492,14 @@
     "notes": "Used both for lab cut-offs (upper/lower limits) and radiation safety limits in radiology.",
     "common_mistake": "Confusing 'Grenzwert' (the limit itself) with 'grenzwertig' (adjective meaning borderline).",
     "tier": "common",
-    "study_order": 3877,
+    "study_order": 1117,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-983",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.73
   },
   {
     "type": "noun",
@@ -9311,13 +9539,14 @@
     "notes": "Everyday term used both among nurses and when explaining lab results clearly to patients.",
     "common_mistake": "Saying 'Normalwert' — while understood, 'Normwert' is the standard German medical term.",
     "tier": "core",
-    "study_order": 686,
+    "study_order": 5803,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-984",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.1
   },
   {
     "type": "noun",
@@ -9357,13 +9586,14 @@
     "notes": "Abbreviated 'LZ-EKG'. Patients cannot shower while wearing the recorder.",
     "common_mistake": "Forgetting to tell the patient to note the exact time of palpitations or dizziness in the accompanying diary.",
     "tier": "specialist",
-    "study_order": 6434,
+    "study_order": 2997,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-985",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.91
   },
   {
     "type": "noun",
@@ -9403,13 +9633,14 @@
     "notes": "In Germany, stress ECGs are typically performed on a stationary bicycle (Fahrradergometer) rather than a treadmill.",
     "common_mistake": "Not checking whether beta-blockers should be paused prior to the test (always clarify with the doctor).",
     "tier": "specialist",
-    "study_order": 6436,
+    "study_order": 4965,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-986",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.35
   },
   {
     "type": "noun",
@@ -9449,13 +9680,14 @@
     "notes": "Often abbreviated 'LZ-RR' or 'ABDM' on German wards. Measures blood pressure every 15 minutes during the day and every 30 minutes at night.",
     "common_mistake": "Choosing the wrong cuff size, which systematically skews all 24-hour readings.",
     "tier": "specialist",
-    "study_order": 6439,
+    "study_order": 5329,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-987",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.23
   },
   {
     "type": "noun",
@@ -9495,13 +9727,14 @@
     "notes": "Shortened to 'das Echo' or 'Herzecho'. Distinguish TTE (external, no fasting needed) from TEE ('Schluckecho', requires fasting and sedation).",
     "common_mistake": "Confusing TTE with TEE — patients need to be fasting ('nüchtern') for a TEE, not for a standard TTE.",
     "tier": "specialist",
-    "study_order": 6441,
+    "study_order": 6772,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-988",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.83
   },
   {
     "type": "noun",
@@ -9541,13 +9774,14 @@
     "notes": "Key part of preoperative risk assessment in thoracic and upper-abdominal surgery; measures FEV1 and vital capacity.",
     "common_mistake": "Not checking whether bronchodilator inhalers should be withheld beforehand.",
     "tier": "specialist",
-    "study_order": 7805,
+    "study_order": 7558,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-989",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.55
   },
   {
     "type": "noun",
@@ -9587,13 +9821,14 @@
     "notes": "Everyday patient-friendly term for spirometry / body plethysmography; nurses shorten it to 'die LuFu'.",
     "common_mistake": "Confusing 'der Lungenfunktionstest' (masculine, the test) with 'die Lungenfunktion' (feminine, lung function itself).",
     "tier": "specialist",
-    "study_order": 6443,
+    "study_order": 8439,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-990",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.22
   },
   {
     "type": "noun",
@@ -9633,13 +9868,14 @@
     "notes": "Very common on vascular surgery wards. Post-procedure nursing checks: puncture site hematoma, pressure bandage, distal pulses, and bed rest duration.",
     "common_mistake": "Forgetting to check both the puncture site ('Punktionsstelle') and peripheral pulses ('Fußpulse') after femoral angiography.",
     "tier": "specialist",
-    "study_order": 7807,
+    "study_order": 7063,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-991",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.74
   },
   {
     "type": "noun",
@@ -9679,13 +9915,14 @@
     "notes": "Performed in Nuklearmedizin using a small radioactive tracer. Nurses often coordinate transport and hydration instructions.",
     "common_mistake": "Misspelling 'Szintigrafie' — in German it starts with 'Sz', not 'Sc'.",
     "tier": "specialist",
-    "study_order": 7809,
+    "study_order": 8043,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-992",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.38
   },
   {
     "type": "noun",
@@ -9725,13 +9962,14 @@
     "notes": "Standard breast imaging using low-dose X-rays; also spelled 'Mammographie'.",
     "common_mistake": "Writing only one 'm' ('Mamografie') instead of double 'm' ('Mammografie').",
     "tier": "specialist",
-    "study_order": 6446,
+    "study_order": 6239,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-993",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -9771,13 +10009,14 @@
     "notes": "Combines endoscopy with ultrasound (shortened to 'Endosono' or 'EUS'). Frequently used on visceral surgery wards for staging esophageal, gastric, pancreatic, or rectal tumors.",
     "common_mistake": "Treating it like a regular external ultrasound — patients need fasting, a venous line, and post-sedation monitoring.",
     "tier": "specialist",
-    "study_order": 7812,
+    "study_order": 8949,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-994",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.04
   },
   {
     "type": "noun",
@@ -9817,14 +10056,15 @@
     "notes": "Often reversed in spoken German to 'Röntgen-Thorax' (abbreviated 'Rö-Thorax'). Essential after central line placement or chest tube removal.",
     "common_mistake": "Forgetting to remove necklaces or ECG cables with metal snaps from the chest area before the X-ray.",
     "tier": "specialist",
-    "study_order": 6448,
+    "study_order": 6103,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-995",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.02
   },
   {
     "type": "noun",
@@ -9864,13 +10104,14 @@
     "notes": "'Leer-' literally means 'empty', i.e. without contrast dye. Classic emergency imaging in visceral surgery for ileus or perforation.",
     "common_mistake": "Translating 'Leeraufnahme' literally as 'blank image' — it means a plain (non-contrast) X-ray.",
     "tier": "specialist",
-    "study_order": 7814,
+    "study_order": 1337,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-996",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.6
   },
   {
     "type": "noun",
@@ -9910,13 +10151,14 @@
     "notes": "Remember: nurses in Germany do NOT deliver major diagnostic results (like cancer findings on a CT) to patients — that is strictly the physician's role.",
     "common_mistake": "Forgetting the hyphen ('CT-Befund', masculine).",
     "tier": "core",
-    "study_order": 1293,
+    "study_order": 1302,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-997",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.61
   },
   {
     "type": "noun",
@@ -9956,13 +10198,14 @@
     "notes": "In Germany, MRI is always called 'MRT' (Magnetresonanztomografie), never 'MRI'.",
     "common_mistake": "Saying 'MRI-Befund' in German instead of 'MRT-Befund'.",
     "tier": "common",
-    "study_order": 3879,
+    "study_order": 1602,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-998",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.45
   },
   {
     "type": "noun",
@@ -10002,13 +10245,14 @@
     "notes": "Everyday term understood by both staff and patients. In German hospitals, X-rays are viewed digitally in PACS, not on film.",
     "common_mistake": "Using 'in dem Röntgenbild' instead of 'auf dem Röntgenbild' (we see things ON an X-ray image in German).",
     "tier": "common",
-    "study_order": 1894,
+    "study_order": 2509,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-999",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.08
   },
   {
     "type": "noun",
@@ -10048,13 +10292,14 @@
     "notes": "Umbrella clinical term covering X-ray, CT, MRI, ultrasound, and nuclear medicine. Extremely common in ward rounds and doctor's letters.",
     "common_mistake": "Translating 'imaging' word-for-word as 'Bilder' instead of the medical noun 'Bildgebung'.",
     "tier": "specialist",
-    "study_order": 6450,
+    "study_order": 4079,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1000",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.61
   },
   {
     "type": "noun",
@@ -10094,13 +10339,14 @@
     "notes": "Important both for patient counseling (e.g., pregnancy checks before X-ray/CT) and for occupational safety in orthopedic/trauma ORs.",
     "common_mistake": "Saying 'Strahlenbelastung' for MRI — MRI ('MRT') has zero ionizing radiation ('strahlenfrei').",
     "tier": "specialist",
-    "study_order": 6453,
+    "study_order": 3270,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1001",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.82
   },
   {
     "type": "noun",
@@ -10140,13 +10386,14 @@
     "notes": "Never fold a lead apron — folding creates micro-cracks in the protective layer. Always hang it flat on its rack.",
     "common_mistake": "Forgetting to wear a thyroid shield ('Schilddrüsenschutz') in addition to the apron when assisting in the OR.",
     "tier": "specialist",
-    "study_order": 6455,
+    "study_order": 5410,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1002",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.22
   },
   {
     "type": "noun",
@@ -10186,13 +10433,14 @@
     "notes": "Legally required in Germany (Strahlenschutzverordnung) for staff regularly working in radiation control areas (e.g., trauma/vascular ORs).",
     "common_mistake": "Forgetting to take off your dosimeter when you are the patient getting a personal X-ray — it only measures occupational exposure!",
     "tier": "specialist",
-    "study_order": 7816,
+    "study_order": 6872,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1003",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.79
   },
   {
     "type": "noun",
@@ -10232,13 +10480,14 @@
     "notes": "Can refer either to a doctor-patient meeting or an interdisciplinary case review (e.g., with radiology).",
     "common_mistake": "Using 'Befundbesprechung' for routine shift handover — shift handover is 'Übergabe' or 'Dienstübergabe'.",
     "tier": "common",
-    "study_order": 3881,
+    "study_order": 4405,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1004",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.51
   },
   {
     "type": "noun",
@@ -10278,13 +10527,14 @@
     "notes": "One of the most frequent words in German hospital orders and discharge letters (Arztbriefe).",
     "common_mistake": "Confusing 'Verlaufskontrolle' (tracking a value/condition over time) with 'Erstuntersuchung' (initial exam).",
     "tier": "core",
-    "study_order": 1295,
+    "study_order": 6377,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1005",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.95
   },
   {
     "type": "noun",
@@ -10324,13 +10574,14 @@
     "notes": "Very clear and patient-friendly term used during discharge teaching (Entlassmanagement).",
     "common_mistake": "Forgetting the feminine gender ('die Kontrolluntersuchung', all '-ung' nouns are feminine).",
     "tier": "core",
-    "study_order": 688,
+    "study_order": 4925,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1006",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.36
   },
   {
     "type": "noun",
@@ -10370,13 +10621,14 @@
     "notes": "Shorter and very idiomatic in spoken German hospital communication alongside 'Kontrolluntersuchung'.",
     "common_mistake": "Confusing 'Nachkontrolle' (follow-up check) with 'Nachsorge' (broader long-term aftercare, e.g., oncology follow-up).",
     "tier": "common",
-    "study_order": 3884,
+    "study_order": 5485,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1007",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.2
   },
   {
     "type": "noun",
@@ -10416,13 +10668,14 @@
     "notes": "In German surgical clinics, pre-op workups are often done in a dedicated 'prästationäre Sprechstunde' (pre-admission clinic).",
     "common_mistake": "Confusing 'Voruntersuchung' (preliminary exam) with 'Vorbefund' (prior diagnostic report from an earlier visit).",
     "tier": "core",
-    "study_order": 690,
+    "study_order": 3172,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1008",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.84
   },
   {
     "type": "noun",
@@ -10462,13 +10715,14 @@
     "notes": "In Germany, patients insured under statutory health insurance (GKV) have a formal legal right to a 'Zweitmeinungsverfahren' before many elective surgeries.",
     "common_mistake": "Using 'nehmen' instead of 'einholen' — the idiomatic German verb is 'eine Zweitmeinung einholen'.",
     "tier": "common",
-    "study_order": 3886,
+    "study_order": 5046,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1009",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.32
   },
   {
     "type": "noun",
@@ -10508,13 +10762,14 @@
     "notes": "Standard term when explaining to patients what happens to a surgical specimen after removal.",
     "common_mistake": "Confusing 'Gewebeschnitt' (histological section) with 'Hautschnittt' (surgical skin incision).",
     "tier": "specialist",
-    "study_order": 7819,
+    "study_order": 3145,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1010",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.86
   },
   {
     "type": "noun",
@@ -10554,14 +10809,15 @@
     "notes": "Unlike histology (which examines intact tissue architecture), cytology examines individual cells from fluids (ascites, pleural fluid, urine) or smears.",
     "common_mistake": "Confusing 'Zytologie' (single-cell fluid/smear analysis) with 'Histologie' (solid tissue analysis).",
     "tier": "specialist",
-    "study_order": 7821,
+    "study_order": 6256,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1011",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.99
   },
   {
     "type": "noun",
@@ -10601,13 +10857,14 @@
     "notes": "Every '-chen' diminutive in German is automatically neuter ('das Abstrichröhrchen') with identical singular and plural forms.",
     "common_mistake": "Forgetting to specify the anatomical site (e.g., 'Wunde rechter Unterschenkel') on the microbiology request.",
     "tier": "common",
-    "study_order": 3888,
+    "study_order": 7222,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1012",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.68
   },
   {
     "type": "noun",
@@ -10647,14 +10904,15 @@
     "notes": "In Germany, tube cap color codes differ between Sarstedt (S-Monovette: red=EDTA, green=citrate, brown/white=serum) and BD Vacutainer (lavender=EDTA, light blue=citrate). Always check your hospital's system!",
     "common_mistake": "Shaking tubes vigorously (causes hemolysis!) or under-filling citrate tubes (invalidates Quick/INR).",
     "tier": "common",
-    "study_order": 3891,
+    "study_order": 7041,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1013",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.74
   },
   {
     "type": "noun",
@@ -10694,13 +10952,14 @@
     "notes": "Leaving the Stauschlauch on for more than 1 minute causes hemoconcentration and falsely elevated potassium, calcium, and lactate.",
     "common_mistake": "Forgetting to release the tourniquet BEFORE pulling out the needle (causes a painful hematoma!).",
     "tier": "common",
-    "study_order": 1897,
+    "study_order": 3655,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1014",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.71
   },
   {
     "type": "noun",
@@ -10740,13 +10999,14 @@
     "notes": "In spoken German, nurses often just say 'der Butterfly' or 'die Butterfly-Kanüle' (formal: Flügelkanüle). Always discard directly into the sharps container ('Abwurfbehälter').",
     "common_mistake": "Drawing a citrate coagulation tube first through a butterfly tubing without a discard tube — the dead-space air causes under-filling!",
     "tier": "common",
-    "study_order": 3893,
+    "study_order": 4013,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1015",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.62
   },
   {
     "type": "noun",
@@ -10786,13 +11046,14 @@
     "notes": "Always verify patient name and date of birth against the wristband before attaching the Probenetikett at the bedside.",
     "common_mistake": "Wrapping the barcode label horizontally around the tube — automated lab scanners can only read lengthwise barcodes.",
     "tier": "common",
-    "study_order": 3895,
+    "study_order": 4875,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1016",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 2.38
   },
   {
     "type": "verb",
@@ -10837,13 +11098,14 @@
     "notes": "Verbs ending in '-ieren' never take 'ge-' in the Partizip II ('zentrifugiert', NOT 'gezentrifugiert').",
     "common_mistake": "Adding 'ge-' to the past participle ('gezentrifugiert' is incorrect).",
     "tier": "specialist",
-    "study_order": 7424,
+    "study_order": 6617,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1017",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 1.88
   },
   {
     "type": "verb",
@@ -10888,13 +11150,14 @@
     "notes": "Regular verb derived from 'der Befund' (NOT related to 'finden/gefunden'!). Hence Partizip II is 'befundet', NOT 'befunden'.",
     "common_mistake": "Confusing 'befunden' (to report a scan: er befundet, hat befundet) with 'sich befinden' (to be located: er befindet sich, hat sich befunden).",
     "tier": "specialist",
-    "study_order": 7427,
+    "study_order": 936,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1018",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.82
   },
   {
     "type": "adj",
@@ -10933,14 +11196,15 @@
     "notes": "Non-gradable clinical adjective (no comparative/superlative). Very concise and professional in nursing documentation and handovers.",
     "common_mistake": "Trying to form a comparative like 'normwertiger' — a value is either within normal range or not.",
     "tier": "core",
-    "study_order": 1342,
+    "study_order": 8363,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1019",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 1.25
   },
   {
     "type": "adj",
@@ -10981,14 +11245,15 @@
     "notes": "Extremely useful in clinical handovers when a value is right on the edge of the reference range and needs watching.",
     "common_mistake": "Confusing 'grenzwertig' (borderline) with 'kritisch' (critically abnormal / urgent).",
     "tier": "core",
-    "study_order": 1343,
+    "study_order": 2437,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1020",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "clinical_note": true
+    "clinical_note": true,
+    "zipf": 3.1
   },
   {
     "type": "adj",
@@ -11028,12 +11293,13 @@
     "notes": "Memorize the abbreviation 'o. p. B.' (= ohne pathologischen Befund, 'no pathological findings'), which appears in almost every German chart.",
     "common_mistake": "Using 'pathologisch' directly with anxious patients without explaining it — with patients, say 'auffällig' or 'verändert'.",
     "tier": "core",
-    "study_order": 1344,
+    "study_order": 1771,
     "reviewed": false,
     "source_note": "AI-drafted by Gemini (B1-C1 Lab & Diagnostics Expansion). Not yet checked by a native speaker or a dictionary.",
     "id": "md-1021",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "common_mistake_lang": "en"
+    "common_mistake_lang": "en",
+    "zipf": 3.38
   }
 ]
