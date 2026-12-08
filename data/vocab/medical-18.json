@@ -37,7 +37,7 @@
     "plural": "Wunden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 475,
+    "study_order": 353,
     "zipf": 4.28,
     "textbooks": [
       "b1b2",
@@ -85,7 +85,7 @@
     "plural": "Verletzungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 229,
+    "study_order": 181,
     "zipf": 4.57,
     "textbooks": [
       "b1b2",
@@ -133,7 +133,7 @@
     "plural": "Notfälle",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 594,
+    "study_order": 457,
     "zipf": 4.16,
     "textbooks": [
       "b1b2",
@@ -181,7 +181,7 @@
     "plural": "Infektionen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 566,
+    "study_order": 448,
     "zipf": 4.19,
     "textbooks": [
       "b1b2",
@@ -229,7 +229,7 @@
     "plural": "Flüssigkeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 658,
+    "study_order": 393,
     "zipf": 4.1,
     "textbooks": [
       "b1b2",
@@ -276,7 +276,7 @@
     "plural": "Untersuchungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 87,
+    "study_order": 48,
     "zipf": 4.82,
     "textbooks": [
       "b1b2",
@@ -323,7 +323,7 @@
     "plural": "Entlassungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 791,
+    "study_order": 505,
     "zipf": 4.0,
     "textbooks": [
       "b1b2",
@@ -365,7 +365,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 689,
+    "study_order": 516,
     "zipf": 4.08,
     "textbooks": [
       "b1b2",
@@ -415,7 +415,7 @@
     "valency": "etwas (Akk) reinigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 661,
+    "study_order": 499,
     "zipf": 4.1,
     "textbooks": [
       "b1b2",
@@ -463,7 +463,7 @@
     "valency": "etwas (Akk) verharmlosen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 1895,
+    "study_order": 3964,
     "zipf": 3.45
   }
 ]

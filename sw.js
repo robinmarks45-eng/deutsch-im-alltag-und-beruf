@@ -96,7 +96,6 @@ const CORE_ASSETS = [
   './data/speaking.json',
   './data/roleplays.json',
   './data/daily.json',
-  './data/daily-legacy-1.json',
   './data/texts.json'
 ];
 const NETWORK_TIMEOUT_MS = 4000;

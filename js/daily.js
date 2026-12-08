@@ -70,6 +70,8 @@ export function handedIds(progress, data) {
 // dated the day it was added. Then days start again for the new layout. SRS, notes, genus and reports are
 // stored per word id and are not touched. Backups from an older layout that are merged in later wait in
 // progress.daily.pending and are converted the same way.
+// If daily.json says `fresh_start: true`, the old batches are not kept as sets: all words go back into the new
+// order (word progress per id is kept). migrateDaily then returns minus the number of old-order sets removed.
 
 function jobsOf(progress, data) {
   const d = (progress && progress.daily) || {};
@@ -87,6 +89,7 @@ export function needsDailyMigration(progress, data) {
 /** Old layouts whose batch list is needed to migrate (handed-out batches without a saved word list). */
 export function legacyLayoutsNeeded(progress, data) {
   const out = new Set();
+  if (data && data.fresh_start) return [];
   jobsOf(progress, data).forEach((j) => {
     if (Object.values(j.days).flatMap(indexesOf).some((i) => !Array.isArray(j.got[i]))) out.add(j.layout);
   });
@@ -105,7 +108,15 @@ export function migrateDaily(progress, data, legacyByLayout = {}) {
   if ((Number.isInteger(d.layout) ? d.layout : 1) !== target) { d.days = {}; d.got = {}; }
   d.pending = [];
   d.layout = target;
-  const sets = setsOf(progress);
+  let sets = setsOf(progress);
+  if (data && data.fresh_start && jobs.length) {
+    // A full re-sort: the batches of every older order are dropped (also the "Batch N (old order)" sets made by an
+    // earlier re-sort); the words go back into the queue. Level sets the learner picked stay. Progress per word stays.
+    const before = sets.length;
+    sets = sets.filter((s) => !/^old\d+-/.test(String(s.id)));
+    d.sets = sets;
+    return -(before - sets.length) || 0;
+  }
   const inSets = new Set(sets.flatMap((s) => s.ids || []));
   const haveSet = new Set(sets.map((s) => s.id));
   let moved = 0;
