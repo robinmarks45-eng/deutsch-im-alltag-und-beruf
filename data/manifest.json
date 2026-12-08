@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "vocab_files": [
     "./data/vocab/everyday.json",
     "./data/vocab/everyday-2.json",
@@ -54,12 +54,14 @@
     "./data/vocab/medical-17.json",
     "./data/vocab/medical-18.json",
     "./data/vocab/medical-19.json",
-    "./data/vocab/c1-1.json"
+    "./data/vocab/c1-1.json",
+    "./data/vocab/c1-2.json"
   ],
   "dialogues_files": [
     "./data/dialogues.json"
   ],
   "speaking_file": "./data/speaking.json",
   "roleplays_file": "./data/roleplays.json",
-  "daily_file": "./data/daily.json"
+  "daily_file": "./data/daily.json",
+  "texts_file": "./data/texts.json"
 }

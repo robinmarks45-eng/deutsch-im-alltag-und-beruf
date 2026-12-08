@@ -3,6 +3,7 @@ import { esc } from './text.js';
 import { mergeDays, mergeSets, mergeGot } from './daily.js';
 import { mergeGenus } from './genus.js';
 import { mergeReports } from './reports.js';
+import { mergeTexts } from './texts.js';
 export { esc };
 
 export const STORAGE_KEY = 'dab_progress_v1';
@@ -39,6 +40,7 @@ export function defaultProgress() {
     dialogues: {},            // id -> {count, last}
     roleplay: {},             // id -> {count, last, best}
     genus: {},                // Der·Die·Das drill: id -> {a:[right,wrong], p:[right,wrong], t}
+    texts: {},                // Listening / Reading / Writing: id -> {best:[right,total], draft, t}
     reports: {},              // mistake reports: id -> {fields:[], fix, note, t}
     streak: { current: 0, lastActiveDate: null },
     lastExport: 0
@@ -73,6 +75,7 @@ function mergeWithDefaults(parsed) {
     roleplay: p.roleplay && typeof p.roleplay === 'object' ? p.roleplay : {},
     genus: p.genus && typeof p.genus === 'object' ? p.genus : {},
     reports: p.reports && typeof p.reports === 'object' && !Array.isArray(p.reports) ? p.reports : {},
+    texts: p.texts && typeof p.texts === 'object' && !Array.isArray(p.texts) ? p.texts : {},
     streak: p.streak && typeof p.streak === 'object' ? { ...def.streak, ...p.streak } : def.streak
   };
 }
@@ -197,6 +200,7 @@ export function validateAndImportProgress(rawText, currentProg, mode = 'merge') 
   out.daily.sets = mergeSets(out.daily.sets, incoming.daily.sets);
   out.genus = mergeGenus(out.genus, incoming.genus);
   out.reports = mergeReports(out.reports, incoming.reports);
+  out.texts = mergeTexts(out.texts, incoming.texts);
   if ((incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) out.streak = incoming.streak;
   saveProgress(out);
   return out;

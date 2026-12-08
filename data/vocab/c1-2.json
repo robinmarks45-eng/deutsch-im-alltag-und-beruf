@@ -1,0 +1,956 @@
+[
+  {
+    "type": "phrase",
+    "de": "Passt schon.",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "It's fine / no problem.",
+    "meaning_my": "ရပါတယ်၊ ကိစ္စမရှိပါဘူး။",
+    "example_de": "– Tut mir leid, dass ich zu spät bin. – Passt schon, wir haben eh noch nicht angefangen.",
+    "example_en": "– Sorry I'm late. – It's fine, we haven't started anyway.",
+    "example_my": "– နောက်ကျလို့ တောင်းပန်ပါတယ်။ – ရပါတယ်၊ ဘာမှ မစရသေးပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "Passt schon!",
+        "note": "reply to an apology or thanks"
+      }
+    ],
+    "register": "informal",
+    "notes": "Very common in southern and central Germany (also Hessen). Means \"it's OK\", not \"it fits\".",
+    "tier": "common",
+    "study_order": 1442,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Passt schon",
+    "id": "ev-4406",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.99
+  },
+  {
+    "type": "phrase",
+    "de": "Mach dir keinen Kopf.",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Don't worry about it.",
+    "meaning_my": "စိတ်မပူပါနဲ့။",
+    "example_de": "Mach dir keinen Kopf wegen der Übergabe, das kläre ich mit der Spätschicht.",
+    "example_en": "Don't worry about the handover, I'll sort it out with the late shift.",
+    "example_my": "လွှဲပြောင်းတာကိစ္စ စိတ်မပူနဲ့၊ ညနေဂျူတီနဲ့ ကျွန်မ ရှင်းလိုက်မယ်။",
+    "collocations": [
+      {
+        "phrase": "sich keinen Kopf machen",
+        "note": "not to worry"
+      }
+    ],
+    "register": "informal",
+    "notes": "Colleagues say this to calm you down. Polite form: \"Machen Sie sich keine Sorgen.\"",
+    "tier": "common",
+    "study_order": 2262,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "keinen Kopf",
+    "id": "ev-4407",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.78
+  },
+  {
+    "type": "phrase",
+    "de": "Das kriegen wir schon hin.",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "We'll manage it somehow.",
+    "meaning_my": "ဒါကို ကျွန်တော်တို့ တတ်နိုင်သလို ဖြေရှင်းနိုင်မှာပါ။",
+    "example_de": "Zwei Kollegen sind krank, aber das kriegen wir schon hin.",
+    "example_en": "Two colleagues are sick, but we'll manage.",
+    "example_my": "လုပ်ဖော်ကိုင်ဖက် နှစ်ယောက် ဖျားနေပေမယ့် ဒါကို ဖြေရှင်းနိုင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas hinkriegen",
+        "note": "colloquial: to manage something"
+      }
+    ],
+    "register": "informal",
+    "notes": "\"kriegen\" = colloquial \"bekommen/schaffen\". Typical on busy shifts.",
+    "tier": "common",
+    "study_order": 3179,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "kriegen",
+    "id": "ev-4408",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.56
+  },
+  {
+    "type": "phrase",
+    "de": "Na ja, …",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Well, … (hesitation / mild doubt)",
+    "meaning_my": "အင်း … (မသေချာ၊ နည်းနည်းသံသယ)",
+    "example_de": "– War der Dienst gut? – Na ja, es ging so.",
+    "example_en": "– Was the shift good? – Well, so-so.",
+    "example_my": "– ဂျူတီ အဆင်ပြေလား။ – အင်း၊ သိပ်တော့ မဆိုးပါဘူး။",
+    "collocations": [
+      {
+        "phrase": "Na ja, es geht.",
+        "note": "so-so"
+      }
+    ],
+    "register": "informal",
+    "notes": "Listen to the tone: often signals \"not really\". Answer with a follow-up question.",
+    "tier": "common",
+    "study_order": 1072,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Na ja",
+    "id": "ev-4409",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.12
+  },
+  {
+    "type": "phrase",
+    "de": "Ach so!",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Oh, I see!",
+    "meaning_my": "အော်၊ ဒီလိုကိုး။",
+    "example_de": "– Der Patient ist schon im OP. – Ach so, dann brauche ich das Bett nicht mehr vorzubereiten.",
+    "example_en": "– The patient is already in the OR. – Oh I see, then I don't need to prepare the bed.",
+    "example_my": "– လူနာ ခွဲစိတ်ခန်းထဲ ရောက်နေပြီ။ – အော်၊ ဒီလိုကိုး၊ ဒါဆို ကုတင်ပြင်စရာမလိုတော့ဘူး။",
+    "collocations": [
+      {
+        "phrase": "Ach so ist das!",
+        "note": "now I understand"
+      }
+    ],
+    "register": "informal",
+    "notes": "Shows you understood new information. Not rude.",
+    "tier": "common",
+    "study_order": 1019,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Ach so",
+    "id": "ev-4410",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.14
+  },
+  {
+    "type": "phrase",
+    "de": "Echt jetzt?",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Seriously? / Really?",
+    "meaning_my": "တကယ်လား။",
+    "example_de": "– Wir müssen schon wieder einspringen. – Echt jetzt? Das ist diese Woche das dritte Mal.",
+    "example_en": "– We have to stand in again. – Seriously? That's the third time this week.",
+    "example_my": "– ကျွန်တော်တို့ ထပ်အစားဝင်ရမယ်။ – တကယ်လား။ ဒီတစ်ပတ်ထဲ သုံးခါမြောက်ပဲ။",
+    "collocations": [
+      {
+        "phrase": "Echt?",
+        "note": "really?"
+      }
+    ],
+    "register": "informal",
+    "notes": "Surprise or annoyance among colleagues; not with patients.",
+    "tier": "common",
+    "study_order": 596,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Echt jetzt",
+    "id": "ev-4411",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.29
+  },
+  {
+    "type": "phrase",
+    "de": "Ich bin gleich bei Ihnen.",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "I'll be with you in a moment.",
+    "meaning_my": "ခဏနေ လာခဲ့ပါမယ်။",
+    "example_de": "Ich bin gleich bei Ihnen, Frau Schmidt, ich muss nur kurz die Infusion wechseln.",
+    "example_en": "I'll be with you in a moment, Mrs Schmidt, I just have to change the infusion.",
+    "example_my": "မစ္စရှမစ်၊ ခဏနေ လာခဲ့ပါမယ်၊ ဆေးသွင်းအိတ်ကို ခဏလဲရဦးမယ်။",
+    "collocations": [
+      {
+        "phrase": "Ich komme gleich.",
+        "note": "I'm coming right away"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Patients hear \"gleich\" as minutes; come back or say why it takes longer.",
+    "tier": "common",
+    "study_order": 21,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "gleich bei Ihnen",
+    "id": "wk-1795",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.26
+  },
+  {
+    "type": "phrase",
+    "de": "Was ist denn los?",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "What's the matter?",
+    "meaning_my": "ဘာဖြစ်လို့လဲ။",
+    "example_de": "Sie sehen besorgt aus. Was ist denn los?",
+    "example_en": "You look worried. What's the matter?",
+    "example_my": "စိတ်ပူနေတဲ့ပုံပဲ။ ဘာဖြစ်လို့လဲ။",
+    "collocations": [
+      {
+        "phrase": "Was ist los?",
+        "note": "neutral"
+      },
+      {
+        "phrase": "Was ist denn los?",
+        "note": "with \"denn\": softer, interested"
+      }
+    ],
+    "register": "neutral",
+    "notes": "\"denn\" in questions makes them sound interested and friendly.",
+    "tier": "common",
+    "study_order": 930,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "los",
+    "id": "ev-4412",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.16
+  },
+  {
+    "type": "phrase",
+    "de": "Geht klar.",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Will do. / OK, sure.",
+    "meaning_my": "ရပါတယ်၊ လုပ်ပေးပါမယ်။",
+    "example_de": "– Kannst du nachher Zimmer 5 übernehmen? – Geht klar.",
+    "example_en": "– Can you take room 5 later? – Sure.",
+    "example_my": "– ပြီးရင် အခန်း ၅ ကို ယူပေးနိုင်မလား။ – ရပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Geht klar!",
+        "note": "casual yes"
+      }
+    ],
+    "register": "informal",
+    "notes": "Casual \"yes, I'll do it\" among colleagues.",
+    "tier": "common",
+    "study_order": 437,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Geht klar",
+    "id": "ev-4413",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.43
+  },
+  {
+    "type": "phrase",
+    "de": "Ich hab's eilig.",
+    "cefr": "B1",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "I'm in a hurry.",
+    "meaning_my": "ကျွန်မ အလျင်လိုနေတယ်။",
+    "example_de": "Sorry, ich hab's eilig, die Bahn fährt in fünf Minuten.",
+    "example_en": "Sorry, I'm in a hurry, the train leaves in five minutes.",
+    "example_my": "တောင်းပန်ပါတယ်၊ အလျင်လိုနေတယ်၊ ရထား ငါးမိနစ်နေရင် ထွက်မယ်။",
+    "collocations": [
+      {
+        "phrase": "es eilig haben",
+        "note": "to be in a hurry"
+      }
+    ],
+    "register": "informal",
+    "notes": "In speech \"hab's\" = \"habe es\"; you will rarely hear the full form.",
+    "tier": "common",
+    "study_order": 7181,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "eilig",
+    "id": "ev-4414",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 3.54
+  },
+  {
+    "type": "phrase",
+    "de": "Kein Ding.",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "No problem / you're welcome.",
+    "meaning_my": "ကိစ္စမရှိပါဘူး။",
+    "example_de": "– Danke fürs Einspringen! – Kein Ding, das nächste Mal hilfst du mir.",
+    "example_en": "– Thanks for standing in! – No problem, next time you help me.",
+    "example_my": "– အစားဝင်ပေးလို့ ကျေးဇူးပဲ။ – ကိစ္စမရှိပါဘူး၊ နောက်တစ်ခါ မင်းကူပေး။",
+    "collocations": [
+      {
+        "phrase": "Kein Problem.",
+        "note": "neutral alternative"
+      }
+    ],
+    "register": "informal",
+    "notes": "Young/colloquial. Neutral: \"Gern geschehen.\"",
+    "tier": "common",
+    "study_order": 2281,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Kein Ding",
+    "id": "ev-4415",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.77
+  },
+  {
+    "type": "phrase",
+    "de": "Das ist mir zu blöd.",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "I can't be bothered with that / that's too silly for me.",
+    "meaning_my": "အဲဒါ ကျွန်မအတွက် အလကားပဲ၊ မလုပ်ချင်တော့ဘူး။",
+    "example_de": "Ich soll für jede Kleinigkeit drei Formulare ausfüllen? Das ist mir zu blöd.",
+    "example_en": "I'm supposed to fill in three forms for every little thing? I can't be bothered.",
+    "example_my": "သေးသေးမွှားမွှား ကိစ္စတိုင်းအတွက် ဖောင်သုံးခု ဖြည့်ရမလား။ ကျွန်မ မလုပ်ချင်တော့ဘူး။",
+    "collocations": [
+      {
+        "phrase": "Das ist mir zu blöd.",
+        "note": "annoyed"
+      }
+    ],
+    "register": "informal",
+    "notes": "Shows frustration. Do not use with superiors or patients.",
+    "tier": "common",
+    "study_order": 3682,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zu blöd",
+    "id": "ev-4416",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.45
+  },
+  {
+    "type": "phrase",
+    "de": "Mir ist schwummrig.",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "I feel dizzy / woozy.",
+    "meaning_my": "ကျွန်တော် မူးနောက်နောက် ဖြစ်နေတယ်။",
+    "example_de": "Schwester, mir ist ganz schwummrig, wenn ich aufstehe.",
+    "example_en": "Nurse, I feel really woozy when I stand up.",
+    "example_my": "ဆရာမ၊ ထရပ်ရင် အရမ်းမူးနောက်နောက် ဖြစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Mir ist schwindelig.",
+        "note": "standard"
+      },
+      {
+        "phrase": "Mir ist schwarz vor Augen.",
+        "note": "vision goes black"
+      }
+    ],
+    "register": "informal",
+    "notes": "Patients often describe dizziness with colloquial words. Ask: \"Dreht sich alles, oder wird Ihnen schwarz vor Augen?\"",
+    "tier": "common",
+    "study_order": 8945,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "schwummrig",
+    "id": "md-3510",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 1.46
+  },
+  {
+    "type": "phrase",
+    "de": "Mir ist schwarz vor Augen geworden.",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Everything went black (near-fainting).",
+    "meaning_my": "မျက်လုံးထဲ မှောင်သွားတယ် (မူးလဲလုနီးပါး)။",
+    "example_de": "Beim Duschen ist mir plötzlich schwarz vor Augen geworden.",
+    "example_en": "In the shower everything suddenly went black.",
+    "example_my": "ရေချိုးနေတုန်း ရုတ်တရက် မျက်လုံးထဲ မှောင်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "jdm. wird schwarz vor Augen",
+        "note": "near-syncope"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Typical patient description of orthostatic problems; document as \"Schwarzwerden vor Augen\".",
+    "tier": "common",
+    "study_order": 334,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "schwarz vor Augen",
+    "id": "md-3511",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.65
+  },
+  {
+    "type": "phrase",
+    "de": "Ich muss mal.",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "I need the toilet.",
+    "meaning_my": "အိမ်သာ သွားချင်တယ်။",
+    "example_de": "Schwester, ich muss mal, können Sie mir helfen?",
+    "example_en": "Nurse, I need the toilet, can you help me?",
+    "example_my": "ဆရာမ၊ အိမ်သာသွားချင်တယ်၊ ကူညီပေးနိုင်မလား။",
+    "collocations": [
+      {
+        "phrase": "Ich muss mal (aufs Klo).",
+        "note": "colloquial"
+      }
+    ],
+    "register": "informal",
+    "notes": "Patients rarely say \"urinieren\". React quickly: fall risk.",
+    "tier": "common",
+    "study_order": 7,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "muss mal",
+    "id": "md-3512",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.87
+  },
+  {
+    "type": "phrase",
+    "de": "Gell?",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Right? Isn't it? (Hessian/southern tag)",
+    "meaning_my": "မဟုတ်ဘူးလား (ဟက်ဆန်ဒေသသုံး)",
+    "example_de": "Heut ist es aber kalt, gell?",
+    "example_en": "It's cold today, isn't it?",
+    "example_my": "ဒီနေ့ အေးလိုက်တာ၊ မဟုတ်ဘူးလား။",
+    "collocations": [
+      {
+        "phrase": "…, gell?",
+        "note": "= …, oder? / …, nicht wahr?"
+      }
+    ],
+    "register": "informal",
+    "notes": "Very common in Hessen, also from older patients. Answer simply: \"Ja, stimmt.\"",
+    "tier": "common",
+    "study_order": 7427,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "gell",
+    "id": "ev-4417",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 3.42
+  },
+  {
+    "type": "phrase",
+    "de": "Ei gude, wie?",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Hi, how are you? (Hessian)",
+    "meaning_my": "ဟိုင်း၊ နေကောင်းလား (ဟက်ဆန်ဒေသသုံး)",
+    "example_de": "Ei gude, wie? Lang nicht gesehen!",
+    "example_en": "Hey, how are you? Long time no see!",
+    "example_my": "ဟိုင်း၊ နေကောင်းလား။ မတွေ့တာ ကြာပြီ။",
+    "collocations": [
+      {
+        "phrase": "Gude!",
+        "note": "hi (Hessian)"
+      },
+      {
+        "phrase": "Ei gude, wie?",
+        "note": "hi, how are you?"
+      }
+    ],
+    "register": "informal",
+    "notes": "Typical Hessian greeting; you only need to understand it. Reply: \"Gut, und dir?\"",
+    "tier": "common",
+    "study_order": 8504,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "gude",
+    "id": "ev-4418",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 2.83
+  },
+  {
+    "type": "phrase",
+    "de": "Kannst du mal kurz rüberkommen?",
+    "cefr": "B1",
+    "domain": "work",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "Can you come over for a moment?",
+    "meaning_my": "ခဏလောက် ဒီဘက်လာနိုင်မလား။",
+    "example_de": "Kannst du mal kurz rüberkommen? Ich brauche Hilfe beim Umlagern.",
+    "example_en": "Can you come over for a moment? I need help repositioning.",
+    "example_my": "ခဏလောက် လာနိုင်မလား။ လူနာကို နေရာပြောင်းဖို့ အကူအညီလိုတယ်။",
+    "collocations": [
+      {
+        "phrase": "rüber = herüber",
+        "note": "colloquial"
+      }
+    ],
+    "register": "informal",
+    "notes": "\"mal kurz\" softens the request; you will hear it constantly.",
+    "tier": "common",
+    "study_order": 4933,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "rüberkommen",
+    "id": "wk-1796",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 3.04
+  },
+  {
+    "type": "phrase",
+    "de": "Ich versteh nur Bahnhof.",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Spoken German you will hear",
+    "meaning_en": "It's all Greek to me.",
+    "meaning_my": "ဘာမှ နားမလည်ဘူး။",
+    "example_de": "Bei dem Dialekt von Herrn K. verstehe ich manchmal nur Bahnhof.",
+    "example_en": "With Mr K.'s dialect it's sometimes all Greek to me.",
+    "example_my": "မစ္စတာ K ရဲ့ ဒေသိယစကားကို တခါတလေ ဘာမှ နားမလည်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "nur Bahnhof verstehen",
+        "note": "to understand nothing"
+      }
+    ],
+    "register": "informal",
+    "notes": "Humorous and safe to use about yourself.",
+    "tier": "common",
+    "study_order": 5083,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Bahnhof",
+    "id": "ev-4419",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.14
+  },
+  {
+    "type": "noun",
+    "de": "Schlagzeile",
+    "article": "die",
+    "plural": "Schlagzeilen",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "headline",
+    "meaning_my": "သတင်းခေါင်းစဉ်",
+    "example_de": "Die Schlagzeile über den Pflegestreik stand heute auf jeder Titelseite.",
+    "example_en": "The headline about the nursing strike was on every front page today.",
+    "example_my": "သူနာပြုသပိတ်အကြောင်း သတင်းခေါင်းစဉ်က ဒီနေ့ မျက်နှာဖုံးတိုင်းမှာ ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Schlagzeilen machen",
+        "note": "to make headlines"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Plural: die Schlagzeilen.",
+    "tier": "common",
+    "study_order": 4542,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Schlagzeile",
+    "id": "ev-4420",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.12
+  },
+  {
+    "type": "phrase",
+    "de": "laut + Dativ / Genitiv",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "according to",
+    "meaning_my": "… အရ",
+    "example_de": "Laut Dienstplan habe ich am Sonntag frei.",
+    "example_en": "According to the roster I am off on Sunday.",
+    "example_my": "ဂျူတီဇယားအရ တနင်္ဂနွေနေ့ ကျွန်မ နားရတယ်။",
+    "collocations": [
+      {
+        "phrase": "laut Arzt",
+        "note": "according to the doctor"
+      },
+      {
+        "phrase": "laut Gesetz",
+        "note": "according to the law"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Very common in reports and news. Often without article: \"laut Anordnung\".",
+    "tier": "common",
+    "study_order": 8468,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Laut",
+    "id": "ev-4421",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 2.88
+  },
+  {
+    "type": "phrase",
+    "de": "zufolge",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "according to (placed after the noun)",
+    "meaning_my": "… အရ (နာမ်နောက်မှာထား)",
+    "example_de": "Dem Bericht zufolge fehlen in Hessen mehrere tausend Pflegekräfte.",
+    "example_en": "According to the report, several thousand nurses are missing in Hessen.",
+    "example_my": "အစီရင်ခံစာအရ ဟက်ဆန်မှာ သူနာပြု ထောင်ချီ လိုအပ်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "dem Bericht zufolge",
+        "note": "Dative + zufolge"
+      }
+    ],
+    "register": "formal",
+    "notes": "A postposition: it comes AFTER the noun in the Dative. Written style.",
+    "tier": "common",
+    "study_order": 4006,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "zufolge",
+    "id": "ev-4422",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.4
+  },
+  {
+    "type": "phrase",
+    "de": "Es ist davon auszugehen, dass …",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "It can be assumed that …",
+    "meaning_my": "… လို့ ယူဆနိုင်ပါတယ်",
+    "example_de": "Es ist davon auszugehen, dass die Wartezeiten im Winter steigen.",
+    "example_en": "It can be assumed that waiting times will rise in winter.",
+    "example_my": "ဆောင်းရာသီမှာ စောင့်ချိန်တွေ တိုးလာမယ်လို့ ယူဆနိုင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "davon ausgehen, dass …",
+        "note": "to assume that"
+      }
+    ],
+    "register": "formal",
+    "notes": "Impersonal written style (reports, news). In speech: \"Ich gehe davon aus, dass …\".",
+    "tier": "common",
+    "study_order": 6308,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "davon auszugehen",
+    "id": "ev-4423",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 3.85
+  },
+  {
+    "type": "noun",
+    "de": "Maßnahmenpaket",
+    "article": "das",
+    "plural": "Maßnahmenpakete",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "package of measures",
+    "meaning_my": "လုပ်ဆောင်ချက်အစုံ",
+    "example_de": "Die Landesregierung hat ein Maßnahmenpaket gegen den Personalmangel beschlossen.",
+    "example_en": "The state government has adopted a package of measures against the staff shortage.",
+    "example_my": "ပြည်နယ်အစိုးရက ဝန်ထမ်းရှားပါးမှုကို ဖြေရှင်းဖို့ လုပ်ဆောင်ချက်အစုံကို ဆုံးဖြတ်ခဲ့တယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Maßnahmenpaket beschließen",
+        "note": "to adopt"
+      }
+    ],
+    "register": "formal",
+    "notes": "News vocabulary; read as Maßnahmen + Paket.",
+    "tier": "common",
+    "study_order": 9084,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Maßnahmenpaket",
+    "id": "ev-4424",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 2.6
+  },
+  {
+    "type": "noun",
+    "de": "Anstieg",
+    "article": "der",
+    "plural": "Anstiege",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "rise, increase",
+    "meaning_my": "မြင့်တက်မှု",
+    "example_de": "Experten rechnen mit einem Anstieg der Grippefälle im Januar.",
+    "example_en": "Experts expect a rise in flu cases in January.",
+    "example_my": "ကျွမ်းကျင်သူတွေက ဇန်နဝါရီမှာ တုပ်ကွေးလူနာ မြင့်တက်လာမယ်လို့ မျှော်လင့်ထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Anstieg der Kosten",
+        "note": "of costs"
+      },
+      {
+        "phrase": "ein deutlicher Anstieg",
+        "note": "clear rise"
+      }
+    ],
+    "register": "formal",
+    "notes": "Verb: ansteigen (ist angestiegen).",
+    "tier": "common",
+    "study_order": 4106,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Anstieg",
+    "id": "ev-4425",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.21
+  },
+  {
+    "type": "phrase",
+    "de": "im Vergleich zum Vorjahr",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "compared with the previous year",
+    "meaning_my": "ယမန်နှစ်နဲ့ နှိုင်းယှဉ်ရင်",
+    "example_de": "Im Vergleich zum Vorjahr gab es deutlich weniger Stürze auf der Station.",
+    "example_en": "Compared with the previous year there were clearly fewer falls on the ward.",
+    "example_my": "ယမန်နှစ်နဲ့ နှိုင်းယှဉ်ရင် ဆောင်ထဲမှာ လဲကျမှု သိသိသာသာ နည်းသွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "im Vergleich zu + Dat.",
+        "note": "compared with"
+      }
+    ],
+    "register": "formal",
+    "notes": "Statistics language (C1 graph description).",
+    "tier": "common",
+    "study_order": 5516,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Vergleich",
+    "id": "ev-4426",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.02
+  },
+  {
+    "type": "phrase",
+    "de": "Kritiker bemängeln, dass …",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "Critics complain that …",
+    "meaning_my": "ဝေဖန်သူတွေက … လို့ အပြစ်ပြောကြတယ်",
+    "example_de": "Kritiker bemängeln, dass die Reform die Arbeitsbelastung nicht senkt.",
+    "example_en": "Critics complain that the reform does not reduce the workload.",
+    "example_my": "ဝေဖန်သူတွေက ပြုပြင်ပြောင်းလဲမှုက အလုပ်ဝန်ကို မလျှော့ချဘူးလို့ အပြစ်ပြောကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "etwas bemängeln",
+        "note": "to criticise a shortcoming"
+      }
+    ],
+    "register": "formal",
+    "notes": "News pattern to present an opposing view; useful for C1 summaries.",
+    "tier": "common",
+    "study_order": 8009,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "bemängeln",
+    "id": "ev-4427",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 3.12
+  },
+  {
+    "type": "phrase",
+    "de": "Befürworter argumentieren, dass …",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "Supporters argue that …",
+    "meaning_my": "ထောက်ခံသူတွေက … လို့ ငြင်းခုံကြတယ်",
+    "example_de": "Befürworter argumentieren, dass die Pflegekammer den Beruf aufwertet.",
+    "example_en": "Supporters argue that the nursing chamber raises the status of the profession.",
+    "example_my": "ထောက်ခံသူတွေက သူနာပြုကောင်စီက အလုပ်ရဲ့ အဆင့်အတန်းကို မြှင့်တင်ပေးတယ်လို့ ငြင်းကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "Befürworter und Gegner",
+        "note": "supporters and opponents"
+      }
+    ],
+    "register": "formal",
+    "notes": "Pair with \"Kritiker bemängeln\" for a balanced summary.",
+    "tier": "common",
+    "study_order": 7463,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "argumentieren",
+    "id": "ev-4428",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 3.4
+  },
+  {
+    "type": "phrase",
+    "de": "Wie bereits erwähnt, …",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "As already mentioned, …",
+    "meaning_my": "အထက်မှာ ပြောခဲ့သလို …",
+    "example_de": "Wie bereits erwähnt, beginnt die Fortbildung um acht Uhr.",
+    "example_en": "As already mentioned, the training starts at eight.",
+    "example_my": "အထက်မှာ ပြောခဲ့သလို သင်တန်းက ရှစ်နာရီမှာ စမယ်။",
+    "collocations": [
+      {
+        "phrase": "wie oben erwähnt",
+        "note": "in writing"
+      }
+    ],
+    "register": "formal",
+    "notes": "Links back in e-mails and presentations.",
+    "tier": "common",
+    "study_order": 2341,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "bereits erwähnt",
+    "id": "ev-4429",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.76
+  },
+  {
+    "type": "phrase",
+    "de": "Es handelt sich um …",
+    "cefr": "B2",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "It is about … / It concerns …",
+    "meaning_my": "… ဖြစ်ပါတယ်",
+    "example_de": "Bei dem Schreiben handelt es sich um eine Mahnung.",
+    "example_en": "The letter is a payment reminder.",
+    "example_my": "ဒီစာက ငွေတောင်းခံသတိပေးစာ ဖြစ်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Es handelt sich um + Akk.",
+        "note": "no other subject than \"es\""
+      }
+    ],
+    "register": "formal",
+    "notes": "Subject is always \"es\": not \"Der Brief handelt sich um\".",
+    "tier": "common",
+    "study_order": 1318,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "handelt es sich",
+    "id": "ev-4430",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 5.04
+  },
+  {
+    "type": "phrase",
+    "de": "Daraus folgt, dass …",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "It follows from this that …",
+    "meaning_my": "ဒါကြောင့် … ဆိုတာ ထွက်ပေါ်လာတယ်",
+    "example_de": "Die Werte sind stabil; daraus folgt, dass wir die Kontrollen reduzieren können.",
+    "example_en": "The values are stable; it follows that we can reduce the checks.",
+    "example_my": "တန်ဖိုးတွေ တည်ငြိမ်တယ်၊ ဒါကြောင့် စစ်ဆေးမှုတွေကို လျှော့နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "daraus folgt",
+        "note": "logical conclusion"
+      }
+    ],
+    "register": "formal",
+    "notes": "Conclusion marker in argumentative writing.",
+    "tier": "common",
+    "study_order": 3134,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Daraus folgt",
+    "id": "ev-4431",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 4.57
+  },
+  {
+    "type": "phrase",
+    "de": "Abschließend möchte ich betonen, dass …",
+    "cefr": "C1",
+    "domain": "everyday",
+    "topic": "Written & news German",
+    "meaning_en": "Finally, I would like to emphasise that …",
+    "meaning_my": "နိဂုံးအနေနဲ့ … ကို အလေးပေးပြောချင်ပါတယ်",
+    "example_de": "Abschließend möchte ich betonen, dass gute Kommunikation Fehler verhindert.",
+    "example_en": "Finally, I would like to emphasise that good communication prevents errors.",
+    "example_my": "နိဂုံးအနေနဲ့ ကောင်းမွန်တဲ့ ဆက်သွယ်ပြောဆိုမှုက အမှားတွေကို ကာကွယ်ပေးတယ်ဆိုတာ အလေးပေးပြောချင်ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "abschließend",
+        "note": "finally, in conclusion"
+      }
+    ],
+    "register": "formal",
+    "notes": "Last sentence of a C1 text or talk.",
+    "tier": "common",
+    "study_order": 6891,
+    "reviewed": false,
+    "source_note": "AI-drafted by Claude (spoken and written German for listening/reading, December 2026). Not yet checked by a native speaker or a dictionary.",
+    "cloze": "Abschließend",
+    "id": "ev-4432",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "zipf": 3.66
+  }
+]

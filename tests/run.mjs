@@ -11,6 +11,7 @@ import { isDrillable, hasPlural, genusPool, recordGenus, mergeGenus, pluralChoic
 import { saveReport, removeReport, mergeReports, reportList, reportsText } from '../js/reports.js';
 import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel, migrateDaily, needsDailyMigration, legacyLayoutsNeeded, layoutOf, handedIds } from '../js/daily.js';
 import { validateAndImportProgress, defaultProgress } from '../js/store.js';
+import { buildLookup, lookupWord, splitSentences, wordCount, chunkHits, recordQuiz, saveDraft, mergeTexts } from '../js/texts.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -396,7 +397,7 @@ const sw = readFileSync(path.join(root, 'sw.js'), 'utf8');
 const listed = [...sw.matchAll(/'\.\/([^']*)'/g)].map((m) => m[1]).filter((p) => p && p !== '');
 t('sw precache files exist', () => listed.forEach((p) => ok(existsSync(path.join(root, p)), 'missing ' + p)));
 t('every js/data file is precached', () => {
-  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', 'js/reports.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2)];
+  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', 'js/reports.js', 'js/texts.js', 'js/ui-texts.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2), manifest.texts_file.slice(2)];
   need.forEach((p) => ok(listed.includes(p), 'not precached: ' + p));
 });
 
@@ -474,6 +475,44 @@ t('speaking: every phrase has Burmese and an example; prompts have chunks', () =
 t('dialogues: ids unique, every line has Burmese', () => {
   const s = new Set();
   dlg.forEach((d) => { ok(!s.has(d.id), d.id); s.add(d.id); d.lines.forEach((l) => ok(l.de && l.en && l.my, d.id + ' line')); });
+});
+
+// ---- Listening / Reading / Writing ----
+t('texts: lookup finds inflected forms in the word list', () => {
+  const map = buildLookup(vocab);
+  ok(lookupWord(map, 'Patienten'), 'Patienten');
+  ok(lookupWord(map, 'Vitalzeichen'), 'Vitalzeichen');
+  ok(lookupWord(map, 'beschlossen'), 'Partizip II beschlossen');
+  eq(lookupWord(map, 'Xyzzyq'), null);
+});
+t('texts: sentences, word count, phrase check', () => {
+  eq(splitSentences('Guten Tag. Wie geht es Ihnen? Gut!'), ['Guten Tag.', 'Wie geht es Ihnen?', 'Gut!']);
+  eq(wordCount('Ich habe den Dienst getauscht.'), 5);
+  eq(chunkHits('Meines Erachtens ist das gut, zwar teuer, aber gut.', ['Meines Erachtens', 'zwar … aber', 'Ich schlage vor']).map((h) => h.hit), [true, true, false]);
+});
+t('texts: quiz keeps the best score, drafts and merge keep the newer record', () => {
+  const p = {};
+  recordQuiz(p, 'rt-01', 2, 3, 10); recordQuiz(p, 'rt-01', 1, 3, 20);
+  eq(p.texts['rt-01'].best, [2, 3]);
+  saveDraft(p, 'wt-01', 'Hallo', 30);
+  eq(mergeTexts({ a: { t: 5, draft: 'alt' } }, { a: { t: 9, draft: 'neu' } }).a.draft, 'neu');
+});
+t('data: reading texts and writing tasks are complete', () => {
+  const tx = J(manifest.texts_file);
+  ok(tx.reading.length >= 8 && tx.writing.length >= 6, 'counts');
+  const seen = new Set();
+  tx.reading.forEach((r) => {
+    ok(!seen.has(r.id), r.id); seen.add(r.id);
+    ok(r.title && r.title_my && r.paragraphs.length && r.summary_my && r.glossary.length, r.id + ' fields');
+    r.questions.forEach((q) => ok(q.q && q.options.length >= 2 && q.answer >= 0 && q.answer < q.options.length && q.explain_my, r.id + ' question'));
+    r.glossary.forEach((g) => ok(g.de && g.en && g.my, r.id + ' glossary'));
+  });
+  tx.writing.forEach((w) => {
+    ok(!seen.has(w.id), w.id); seen.add(w.id);
+    ok(w.task && w.model && w.chunks.length && w.words[0] < w.words[1], w.id + ' fields');
+    ok(chunkHits(w.model, w.chunks).every((h) => h.hit), w.id + ': model text must use every target phrase');
+    const n = wordCount(w.model); ok(n >= w.words[0] * 0.8 && n <= w.words[1] * 1.3, w.id + ' model length ' + n);
+  });
 });
 
 console.log(`${pass} passed, ${fail} failed`);

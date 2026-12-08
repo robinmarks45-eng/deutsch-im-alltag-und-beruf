@@ -37,7 +37,7 @@
     "plural": "Wunden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 410,
+    "study_order": 411,
     "zipf": 4.28
   },
   {
@@ -78,7 +78,7 @@
     "plural": "Verletzungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 208,
+    "study_order": 209,
     "zipf": 4.57
   },
   {
@@ -119,7 +119,7 @@
     "plural": "Notfälle",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 523,
+    "study_order": 524,
     "zipf": 4.16
   },
   {
@@ -160,7 +160,7 @@
     "plural": "Infektionen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 492,
+    "study_order": 493,
     "zipf": 4.19
   },
   {
@@ -201,7 +201,7 @@
     "plural": "Flüssigkeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 577,
+    "study_order": 578,
     "zipf": 4.1
   },
   {
@@ -242,7 +242,7 @@
     "plural": "Untersuchungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 76,
+    "study_order": 77,
     "zipf": 4.82
   },
   {
@@ -283,7 +283,7 @@
     "plural": "Entlassungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 696,
+    "study_order": 698,
     "zipf": 4.0
   },
   {
@@ -320,7 +320,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 604,
+    "study_order": 607,
     "zipf": 4.08
   },
   {
@@ -365,7 +365,7 @@
     "valency": "etwas (Akk) reinigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 579,
+    "study_order": 581,
     "zipf": 4.1
   },
   {
@@ -406,7 +406,7 @@
     "valency": "etwas (Akk) verharmlosen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 1620,
+    "study_order": 1625,
     "zipf": 3.45
   }
 ]
