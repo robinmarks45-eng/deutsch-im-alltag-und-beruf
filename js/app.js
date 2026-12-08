@@ -19,6 +19,7 @@ const state = {
   dialogues: [],
   speaking: { discourse: [], repair: [], prompts: [] },
   roleplays: [],
+  texts: { reading: [], writing: [] },
   progress: loadProgress(),
   ready: false
 };
@@ -110,6 +111,7 @@ function makeCtx() {
     dialogues: state.dialogues,
     speaking: state.speaking,
     roleplays: state.roleplays,
+    texts: state.texts,
     progress: state.progress,
     navigate,
     refresh: renderCurrentView,
@@ -224,6 +226,10 @@ async function loadData() {
   state.dialogues = dlgBatches.flat();
   state.speaking = await fetchJSON(manifest.speaking_file);
   state.roleplays = await fetchJSON(manifest.roleplays_file);
+  // Listening / Reading / Writing texts are optional, like the Daily list.
+  if (manifest.texts_file) {
+    try { state.texts = await fetchJSON(manifest.texts_file); } catch (e) { console.warn('Texts not loaded:', e); }
+  }
   // The Daily 30 list is optional: a missing or broken file must not stop the rest of the app.
   if (manifest.daily_file) {
     try { state.daily = await fetchJSON(manifest.daily_file); } catch (e) { console.warn('Daily list not loaded:', e); }

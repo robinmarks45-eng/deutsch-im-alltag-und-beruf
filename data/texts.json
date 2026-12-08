@@ -1,0 +1,670 @@
+{
+  "reading": [
+    {
+      "id": "rt-01",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Hausmitteilung: Neue Regeln zur Händehygiene",
+      "title_my": "ဆေးရုံတွင်းကြေညာချက် – လက်သန့်ရှင်းရေး စည်းမျဉ်းသစ်",
+      "paragraphs": [
+        "Liebe Kolleginnen und Kollegen,",
+        "ab dem 1. Februar gilt auf allen chirurgischen Stationen eine überarbeitete Verfahrensanweisung zur Händehygiene. Anlass sind die Ergebnisse der letzten Hygienebegehung, bei der die Compliance vor allem vor aseptischen Tätigkeiten unter dem Zielwert lag.",
+        "Neu ist, dass an jedem Patientenbett ein Spender mit Händedesinfektionsmittel angebracht wird. Außerdem werden die Stationen einmal im Quartal unangekündigt beobachtet; die Ergebnisse werden anonymisiert in der Teambesprechung vorgestellt.",
+        "Schmuck an Händen und Unterarmen sowie künstliche Fingernägel bleiben weiterhin untersagt. Bei Fragen wenden Sie sich bitte an die Hygienefachkraft Ihres Bereichs.",
+        "Mit freundlichen Grüßen\nIhre Krankenhaushygiene"
+      ],
+      "summary_my": "ဖေဖော်ဝါရီ ၁ ရက်ကစပြီး ခွဲစိတ်ဆောင်တွေမှာ လက်သန့်ရှင်းရေး လုပ်ထုံးလုပ်နည်းအသစ် သုံးမယ်။ အကြောင်းရင်းက နောက်ဆုံး hygiene စစ်ဆေးမှုမှာ aseptic လုပ်ငန်းမလုပ်ခင် လိုက်နာမှု နည်းနေလို့ပါ။ ကုတင်တိုင်းမှာ ပိုးသတ်ဆေးဘူးတပ်မယ်၊ သုံးလတစ်ခါ ကြိုမပြောဘဲ စောင့်ကြည့်မယ်၊ ရလဒ်ကို နာမည်မပါဘဲ အစည်းအဝေးမှာ ပြမယ်။ လက်ဝတ်လက်စားနဲ့ လက်သည်းအတု ဆက်တားမြစ်ထားတယ်။",
+      "glossary": [
+        {
+          "de": "die Verfahrensanweisung",
+          "en": "standard operating procedure",
+          "my": "လုပ်ထုံးလုပ်နည်း ညွှန်ကြားချက်"
+        },
+        {
+          "de": "die Begehung",
+          "en": "inspection walk-through",
+          "my": "နေရာလှည့်စစ်ဆေးခြင်း"
+        },
+        {
+          "de": "unangekündigt",
+          "en": "unannounced",
+          "my": "ကြိုမကြေညာဘဲ"
+        },
+        {
+          "de": "untersagt",
+          "en": "prohibited",
+          "my": "တားမြစ်ထားသော"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum wird die Verfahrensanweisung geändert?",
+          "options": [
+            "Weil neue Desinfektionsmittel gekauft wurden.",
+            "Weil die Händehygiene vor aseptischen Tätigkeiten zu selten war.",
+            "Weil Patienten sich beschwert haben."
+          ],
+          "answer": 1,
+          "explain_my": "Hygienebegehung မှာ aseptic လုပ်ငန်းမတိုင်ခင် compliance နည်းခဲ့လို့ပါ။"
+        },
+        {
+          "q": "Was passiert mit den Ergebnissen der Beobachtungen?",
+          "options": [
+            "Sie werden anonym im Team besprochen.",
+            "Sie kommen in die Personalakte.",
+            "Sie werden nicht veröffentlicht."
+          ],
+          "answer": 0,
+          "explain_my": "\"anonymisiert in der Teambesprechung vorgestellt\" – နာမည်မပါဘဲ အစည်းအဝေးမှာ ပြမယ်။"
+        },
+        {
+          "q": "Was ist weiterhin verboten?",
+          "options": [
+            "Handschuhe auf dem Flur",
+            "Schmuck an Händen und künstliche Nägel",
+            "Desinfektion am Patientenbett"
+          ],
+          "answer": 1,
+          "explain_my": "\"bleiben weiterhin untersagt\" – ဆက်တားမြစ်ထားတာ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-02",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Patienteninformation: Was Sie vor Ihrer Operation wissen sollten",
+      "title_my": "လူနာအတွက် အသိပေးစာ – ခွဲစိတ်မခံခင် သိထားသင့်တာ",
+      "paragraphs": [
+        "Damit Ihre Operation sicher verläuft, bitten wir Sie, einige Hinweise zu beachten.",
+        "Ab Mitternacht vor dem Eingriff dürfen Sie nichts mehr essen. Klare Flüssigkeiten wie Wasser oder Tee ohne Milch sind in der Regel bis zwei Stunden vorher erlaubt, sofern Ihr Narkosearzt nichts anderes festlegt.",
+        "Bitte entfernen Sie Schmuck, Piercings, Make-up und Nagellack. Zahnprothesen und Hörgeräte geben Sie kurz vor dem Transport in den OP bei der Pflege ab; sie werden beschriftet und sicher aufbewahrt.",
+        "Nach dem Eingriff werden Sie zunächst im Aufwachraum überwacht. Melden Sie sich bitte, wenn Sie Schmerzen haben oder Ihnen übel ist – dagegen können wir etwas tun. Sie müssen nicht tapfer sein."
+      ],
+      "summary_my": "ခွဲစိတ်မခံခင် ညသန်းခေါင်ကစပြီး ဘာမှမစားရ။ ရေ၊ နို့မပါတဲ့လက်ဖက်ရည်လို အရည်ကြည်တွေကို မေ့ဆေးဆရာဝန်က တခြားမပြောရင် နှစ်နာရီအလိုအထိ သောက်လို့ရတယ်။ လက်ဝတ်လက်စား၊ make-up၊ လက်သည်းဆိုးဆေး ဖယ်ရမယ်။ သွားတုနဲ့ နားကြားကိရိယာကို သူနာပြုဆီ အပ်ရမယ်။ ခွဲပြီးရင် Aufwachraum မှာ စောင့်ကြည့်မယ်၊ နာရင်/ပျို့ရင် ပြောပါ။",
+      "glossary": [
+        {
+          "de": "der Eingriff",
+          "en": "procedure, operation",
+          "my": "ခွဲစိတ်ကုသမှု"
+        },
+        {
+          "de": "festlegen",
+          "en": "to stipulate, decide",
+          "my": "သတ်မှတ်သည်"
+        },
+        {
+          "de": "aufbewahren",
+          "en": "to keep safe",
+          "my": "သိမ်းထားသည်"
+        },
+        {
+          "de": "tapfer",
+          "en": "brave",
+          "my": "သတ္တိရှိသော"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Bis wann darf man normalerweise noch Wasser trinken?",
+          "options": [
+            "Bis Mitternacht",
+            "Bis zwei Stunden vor dem Eingriff",
+            "Bis direkt vor der OP"
+          ],
+          "answer": 1,
+          "explain_my": "အရည်ကြည်ကို နှစ်နာရီအလိုအထိ (မေ့ဆေးဆရာဝန် တခြားမပြောရင်)။"
+        },
+        {
+          "q": "Was passiert mit der Zahnprothese?",
+          "options": [
+            "Der Patient behält sie im Mund.",
+            "Sie wird beschriftet und aufbewahrt.",
+            "Sie bleibt im Patientenzimmer."
+          ],
+          "answer": 1,
+          "explain_my": "\"beschriftet und sicher aufbewahrt\""
+        },
+        {
+          "q": "Was bedeutet „Sie müssen nicht tapfer sein“ hier?",
+          "options": [
+            "Man soll Schmerzen und Übelkeit melden.",
+            "Man soll keine Angst haben.",
+            "Man darf nicht weinen."
+          ],
+          "answer": 0,
+          "explain_my": "နာတာ၊ ပျို့တာကို သည်းမခံနဲ့၊ ပြောပါ ဆိုလိုတာ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-03",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Kommentar: Warum gute Einarbeitung kein Luxus ist",
+      "title_my": "အမြင်ဆောင်းပါး – ကောင်းမွန်တဲ့ Einarbeitung က ဇိမ်ခံပစ္စည်းမဟုတ်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Wer eine neue Stelle antritt, braucht Zeit, um Abläufe, Ansprechpartner und ungeschriebene Regeln kennenzulernen. Gerade in der Pflege wird diese Zeit jedoch häufig gekürzt, weil der Dienstplan keine Luft lässt.",
+        "Das ist kurzsichtig. Neue Kolleginnen, die schon in der zweiten Woche wie erfahrene Kräfte eingeplant werden, fühlen sich schnell überfordert. Manche kündigen noch in der Probezeit – und die Suche beginnt von vorn, mit allen Kosten, die damit verbunden sind.",
+        "Hinzu kommt: Wer aus dem Ausland kommt, muss nicht nur die Station, sondern oft auch das deutsche Gesundheitssystem, die Dokumentation und die Fachsprache gleichzeitig lernen. Ein fester Mentor, klare Lernziele und regelmäßige Feedbackgespräche kosten zwar Zeit, zahlen sich aber mittelfristig aus.",
+        "Einarbeitung ist also keine freundliche Geste, sondern eine Investition in Patientensicherheit und in die Bindung von Fachkräften."
+      ],
+      "summary_my": "သူနာပြုလုပ်ငန်းမှာ အလုပ်သစ်ဝင်သူအတွက် လေ့လာချိန်ကို ဂျူတီဇယားကြောင့် မကြာခဏ ဖြတ်တောက်တယ်။ ဒါက အမြင်တိုတယ်၊ ဝန်ထမ်းသစ်တွေ ဖိအားများပြီး probation ထဲမှာတင် ထွက်သွားတတ်တယ်။ နိုင်ငံခြားကလာသူတွေက စနစ်၊ မှတ်တမ်းနဲ့ ဘာသာစကားကို တစ်ပြိုင်နက် သင်ရတယ်။ Mentor၊ ရည်မှန်းချက်၊ feedback တွေက အချိန်ကုန်ပေမယ့် အကျိုးရှိတယ်။ Einarbeitung က လူနာဘေးကင်းရေးနဲ့ ဝန်ထမ်းထိန်းထားရေးအတွက် ရင်းနှီးမြှုပ်နှံမှုပါ။",
+      "glossary": [
+        {
+          "de": "kurzsichtig",
+          "en": "short-sighted",
+          "my": "အမြင်တိုသော"
+        },
+        {
+          "de": "die Probezeit",
+          "en": "probation period",
+          "my": "အစမ်းခန့်ကာလ"
+        },
+        {
+          "de": "sich auszahlen",
+          "en": "to pay off",
+          "my": "အကျိုးရှိသည်"
+        },
+        {
+          "de": "die Bindung",
+          "en": "retention, bond",
+          "my": "ထိန်းထားမှု"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welche Haltung vertritt der Autor?",
+          "options": [
+            "Einarbeitung ist ein Luxus, den man sich nicht leisten kann.",
+            "Einarbeitung ist eine lohnende Investition.",
+            "Einarbeitung ist nur für ausländische Kräfte nötig."
+          ],
+          "answer": 1,
+          "explain_my": "နောက်ဆုံးစာပိုဒ် – \"eine Investition\"."
+        },
+        {
+          "q": "Was ist laut Text eine Folge zu kurzer Einarbeitung?",
+          "options": [
+            "Neue Kräfte kündigen manchmal schon in der Probezeit.",
+            "Die Patienten werden schneller entlassen.",
+            "Der Dienstplan wird flexibler."
+          ],
+          "answer": 0,
+          "explain_my": "\"Manche kündigen noch in der Probezeit\"."
+        },
+        {
+          "q": "Was bedeutet „der Dienstplan lässt keine Luft“?",
+          "options": [
+            "Es gibt keine Pausen an der frischen Luft.",
+            "Es gibt keinen zeitlichen Spielraum.",
+            "Die Station ist schlecht belüftet."
+          ],
+          "answer": 1,
+          "explain_my": "အချိန်ချောင်ချောင် မရှိဘူးလို့ ဆိုလိုတဲ့ idiom ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-04",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Brief der Krankenkasse: Bonusprogramm",
+      "title_my": "ကျန်းမာရေးအာမခံကုမ္ပဏီက စာ – Bonus အစီအစဉ်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Sehr geehrte Frau Ei,",
+        "wir freuen uns, Ihnen mitteilen zu können, dass Sie im vergangenen Jahr genügend Punkte in unserem Bonusprogramm gesammelt haben. Berücksichtigt wurden Ihre Zahnvorsorge, eine Grippeschutzimpfung sowie die Teilnahme an einem Rückenkurs.",
+        "Ihre Prämie in Höhe von 60 Euro überweisen wir innerhalb von vier Wochen auf das bei uns hinterlegte Konto. Sollte sich Ihre Bankverbindung geändert haben, teilen Sie uns dies bitte bis zum 31. März über unser Online-Portal mit.",
+        "Für das laufende Jahr können Sie erneut teilnehmen. Bitte beachten Sie, dass Nachweise spätestens bis zum Ende des Kalenderjahres eingereicht werden müssen."
+      ],
+      "summary_my": "ပြီးခဲ့တဲ့နှစ်က Bonus အမှတ်လုံလောက်လို့ ယူရိုခြောက်ဆယ် ဆုငွေရမယ်။ သွားစစ်ဆေးမှု၊ တုပ်ကွေးကာကွယ်ဆေး၊ ကျောသင်တန်း ထည့်တွက်ထားတယ်။ လေးပတ်အတွင်း ဘဏ်စာရင်းထဲ လွှဲမယ်။ ဘဏ်အချက်အလက်ပြောင်းရင် မတ်လ ၃၁ ရက်အထိ portal ကနေ ပြောရမယ်။ ဒီနှစ်လည်း ပြန်ပါလို့ရတယ်၊ အထောက်အထားကို နှစ်ကုန်အထိ တင်ရမယ်။",
+      "glossary": [
+        {
+          "de": "die Prämie",
+          "en": "bonus payment",
+          "my": "ဆုငွေ"
+        },
+        {
+          "de": "hinterlegt",
+          "en": "on file",
+          "my": "မှတ်ပုံတင်ထားသော"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "proof",
+          "my": "အထောက်အထား"
+        },
+        {
+          "de": "einreichen",
+          "en": "to submit",
+          "my": "တင်သွင်းသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wofür bekommt Frau Ei Geld?",
+          "options": [
+            "Für gesammelte Punkte im Bonusprogramm",
+            "Für eine Beschwerde",
+            "Für einen neuen Vertrag"
+          ],
+          "answer": 0,
+          "explain_my": "Bonus အမှတ်တွေအတွက်ပါ။"
+        },
+        {
+          "q": "Was muss sie tun, wenn sie ein neues Konto hat?",
+          "options": [
+            "Nichts",
+            "Es bis 31. März im Online-Portal mitteilen",
+            "Die Krankenkasse anrufen und kündigen"
+          ],
+          "answer": 1,
+          "explain_my": "\"bis zum 31. März über unser Online-Portal mitteilen\"."
+        },
+        {
+          "q": "Bis wann müssen Nachweise für dieses Jahr eingereicht werden?",
+          "options": [
+            "Bis 31. März",
+            "Innerhalb von vier Wochen",
+            "Bis zum Ende des Kalenderjahres"
+          ],
+          "answer": 2,
+          "explain_my": "\"spätestens bis zum Ende des Kalenderjahres\"."
+        }
+      ]
+    },
+    {
+      "id": "rt-05",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Hausordnung: Ruhezeiten und Mülltrennung",
+      "title_my": "အိမ်ခြံဝင်းစည်းကမ်း – အငြိမ်နေချိန်နဲ့ အမှိုက်ခွဲခြင်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Im Interesse eines guten Zusammenlebens bitten wir alle Mieterinnen und Mieter, folgende Regeln einzuhalten.",
+        "Die Nachtruhe gilt von 22 bis 6 Uhr, an Sonn- und Feiertagen ganztägig. In dieser Zeit sind laute Tätigkeiten wie Bohren oder Staubsaugen zu unterlassen. Wer im Schichtdienst arbeitet, darf um Rücksicht bitten – sollte aber selbst ebenfalls auf die Nachbarn achten.",
+        "Der Müll ist zu trennen: Papier kommt in die blaue Tonne, Verpackungen in den gelben Sack, Bioabfälle in die braune Tonne. Glas wird an den Containern am Parkplatz entsorgt, und zwar nur werktags zwischen 7 und 20 Uhr.",
+        "Fahrräder dürfen nicht im Treppenhaus abgestellt werden, da sie im Brandfall den Fluchtweg versperren."
+      ],
+      "summary_my": "ညအငြိမ်နေချိန်က ၂၂ နာရီကနေ ၆ နာရီ၊ တနင်္ဂနွေနဲ့ ရုံးပိတ်ရက်တွေမှာ တစ်နေကုန်။ အဲဒီအချိန် လွန်ခွဲတာ၊ ဖုန်စုပ်တာ မလုပ်ရ။ အမှိုက်ခွဲရမယ်: စက္ကူ အပြာ၊ ထုပ်ပိုးပစ္စည်း အဝါအိတ်၊ Bio အညို။ ဖန်ကို ကားပါကင်က container မှာ အလုပ်ရက် ၇ ကနေ ၂၀ နာရီကြားပဲ ပစ်ရမယ်။ စက်ဘီးကို လှေကားထဲ မထားရ – မီးလောင်ရင် ထွက်ပေါက်ပိတ်လို့။",
+      "glossary": [
+        {
+          "de": "unterlassen",
+          "en": "to refrain from",
+          "my": "ရှောင်ကြဉ်သည်"
+        },
+        {
+          "de": "die Tonne",
+          "en": "bin",
+          "my": "အမှိုက်ပုံး"
+        },
+        {
+          "de": "entsorgen",
+          "en": "to dispose of",
+          "my": "စွန့်ပစ်သည်"
+        },
+        {
+          "de": "versperren",
+          "en": "to block",
+          "my": "ပိတ်ဆို့သည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann darf man sonntags staubsaugen?",
+          "options": [
+            "Zwischen 7 und 20 Uhr",
+            "Gar nicht",
+            "Nur vormittags"
+          ],
+          "answer": 1,
+          "explain_my": "တနင်္ဂနွေက တစ်နေကုန် အငြိမ်နေချိန်။"
+        },
+        {
+          "q": "Wohin gehören Verpackungen?",
+          "options": [
+            "In die blaue Tonne",
+            "In den gelben Sack",
+            "In die braune Tonne"
+          ],
+          "answer": 1,
+          "explain_my": "\"Verpackungen in den gelben Sack\"."
+        },
+        {
+          "q": "Warum dürfen Fahrräder nicht im Treppenhaus stehen?",
+          "options": [
+            "Weil sie schmutzig sind",
+            "Weil sie den Fluchtweg versperren",
+            "Weil sie gestohlen werden"
+          ],
+          "answer": 1,
+          "explain_my": "မီးလောင်ရင် ထွက်ပေါက်ပိတ်လို့။"
+        }
+      ]
+    },
+    {
+      "id": "rt-06",
+      "domain": "medical",
+      "cefr": "C1",
+      "title": "Pflegebericht (Auszug): Postoperativer Verlauf",
+      "title_my": "သူနာပြုမှတ်တမ်း (အပိုင်း) – ခွဲစိတ်ပြီးနောက် အခြေအနေ",
+      "paragraphs": [
+        "Übungstext (fiktiv). 1. postoperativer Tag nach Hemikolektomie rechts. Pat. in der Nacht zeitweise unruhig, zur Person und Situation orientiert, zeitlich nicht sicher. Vitalzeichen im Normbereich, afebril.",
+        "Schmerzen bei Bewegung laut NRS 5, in Ruhe 2; nach Bedarfsmedikation laut Anordnung Besserung auf NRS 3. Verband trocken und reizlos, Drainage hat wenig serös gefördert.",
+        "Mobilisation an die Bettkante mit Unterstützung zweier Pflegekräfte, Kreislauf stabil. Pat. äußert Angst vor dem Aufstehen; ausführliches Gespräch geführt, Patientin wünscht Beteiligung der Tochter.",
+        "Spontanmiktion nach DK-Entfernung um 10 Uhr noch nicht erfolgt; Kontrolle der Restharnmenge im Spätdienst vorgesehen. Information an Stationsarzt erfolgt."
+      ],
+      "summary_my": "ညာဘက်အူမကြီးတစ်ပိုင်းဖြတ်ပြီး ပထမနေ့။ ညမှာ ခဏခဏ မငြိမ်ဘူး၊ လူနဲ့အခြေအနေကို သိပေမယ့် အချိန်ကို မသေချာဘူး။ Vital signs ပုံမှန်၊ အဖျားမရှိ။ လှုပ်ရင် နာကျင်မှု ၅၊ ငြိမ်နေရင် ၂၊ ဆေးပြီး ၃။ ပတ်တီးခြောက်၊ drainage နည်းနည်းထွက်။ ကုတင်ဘေးထိ နှစ်ယောက်နဲ့ ထူတယ်၊ ထရမှာကြောက်လို့ စကားပြောပေးခဲ့ပြီး သမီးကို ပါစေချင်တယ်။ ဆီးပိုက်ဖြုတ်ပြီး ဆီးမသွားရသေးလို့ ညနေဂျူတီမှာ ကျန်ဆီးပမာဏ စစ်မယ်၊ ဆရာဝန်ကို အကြောင်းကြားပြီး။",
+      "glossary": [
+        {
+          "de": "zeitlich nicht sicher (orientiert)",
+          "en": "not reliably oriented to time",
+          "my": "အချိန်ကို သေချာမသိ"
+        },
+        {
+          "de": "afebril",
+          "en": "without fever",
+          "my": "အဖျားမရှိ"
+        },
+        {
+          "de": "reizlos",
+          "en": "without signs of irritation",
+          "my": "ရောင်ရမ်းခြင်းမရှိ"
+        },
+        {
+          "de": "die Spontanmiktion",
+          "en": "passing urine spontaneously",
+          "my": "ကိုယ်တိုင်ဆီးသွားခြင်း"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie war die Patientin orientiert?",
+          "options": [
+            "Voll orientiert",
+            "Zur Person und Situation, zeitlich unsicher",
+            "Desorientiert"
+          ],
+          "answer": 1,
+          "explain_my": "Person နဲ့ Situation သိ၊ အချိန်ကို မသေချာ။"
+        },
+        {
+          "q": "Was ist für den Spätdienst geplant?",
+          "options": [
+            "Entfernung der Drainage",
+            "Kontrolle der Restharnmenge",
+            "Verlegung auf Intensiv"
+          ],
+          "answer": 1,
+          "explain_my": "\"Kontrolle der Restharnmenge im Spätdienst\"."
+        },
+        {
+          "q": "Wie hat die Pflege auf die Angst der Patientin reagiert?",
+          "options": [
+            "Mobilisation abgebrochen",
+            "Ausführliches Gespräch, Tochter soll einbezogen werden",
+            "Beruhigungsmittel gegeben"
+          ],
+          "answer": 1,
+          "explain_my": "စကားအကျယ်တဝင့်ပြော၊ သမီးကို ပါဝင်စေချင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-07",
+      "domain": "everyday",
+      "cefr": "C1",
+      "title": "Kolumne: Die Kunst, Nein zu sagen",
+      "title_my": "ကော်လံ – \"မလုပ်နိုင်ဘူး\" လို့ ပြောတတ်ခြင်း အနုပညာ",
+      "paragraphs": [
+        "Übungstext (fiktiv). „Kannst du am Samstag einspringen?“ Wer im Krankenhaus arbeitet, kennt diese Frage nur zu gut. Und viele sagen Ja, obwohl sie eigentlich erschöpft sind – aus Loyalität, aus schlechtem Gewissen oder weil sie nicht als unkollegial gelten wollen.",
+        "Dabei ist ein begründetes Nein kein Zeichen von Gleichgültigkeit. Wer dauerhaft über die eigenen Grenzen geht, fällt früher oder später selbst aus – und dann fehlt dem Team eine Kraft für Wochen statt für einen Tag.",
+        "Hilfreich ist es, nicht sofort zu antworten („Ich sage dir in einer Stunde Bescheid“) und ein Nein mit einem Gegenangebot zu verbinden: „Samstag schaffe ich nicht, aber Sonntagnachmittag könnte ich kommen.“ So bleibt man kollegial, ohne sich selbst aufzugeben."
+      ],
+      "summary_my": "ဆေးရုံမှာ \"စနေနေ့ အစားဝင်ပေးနိုင်မလား\" ဆိုတာ မကြာခဏကြားရတယ်။ မောနေတာတောင် သစ္စာ၊ အားနာမှုကြောင့် ဟုတ်ကဲ့ပြောကြတယ်။ ဒါပေမဲ့ အကြောင်းပြချက်နဲ့ \"မရဘူး\" ပြောတာ ဂရုမစိုက်လို့မဟုတ်ဘူး။ ကိုယ့်အကန့်အသတ်ကို အမြဲကျော်ရင် ကိုယ်တိုင်ဖျားပြီး အဖွဲ့က ရက်သတ္တပတ်တွေ လူလိုသွားမယ်။ ချက်ချင်းမဖြေဘဲ နောက်မှပြောမယ်လို့ ဆိုတာ၊ \"မရဘူး\" နဲ့အတူ အစားထိုးကမ်းလှမ်းချက်ပေးတာ အထောက်အကူဖြစ်တယ်။",
+      "glossary": [
+        {
+          "de": "einspringen",
+          "en": "to stand in (for someone)",
+          "my": "အစားဝင်လုပ်ပေးသည်"
+        },
+        {
+          "de": "unkollegial",
+          "en": "not team-spirited",
+          "my": "လုပ်ဖော်ကိုင်ဖက်စိတ်မရှိ"
+        },
+        {
+          "de": "die Gleichgültigkeit",
+          "en": "indifference",
+          "my": "ဂရုမစိုက်ခြင်း"
+        },
+        {
+          "de": "das Gegenangebot",
+          "en": "counter-offer",
+          "my": "အစားထိုးကမ်းလှမ်းချက်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum sagen viele trotz Erschöpfung Ja?",
+          "options": [
+            "Weil sie mehr Geld wollen",
+            "Aus Loyalität oder schlechtem Gewissen",
+            "Weil sie gern arbeiten"
+          ],
+          "answer": 1,
+          "explain_my": "သစ္စာ၊ အားနာစိတ်ကြောင့်။"
+        },
+        {
+          "q": "Was ist laut Autorin die Gefahr, wenn man nie Nein sagt?",
+          "options": [
+            "Man wird befördert.",
+            "Man fällt irgendwann selbst länger aus.",
+            "Man verliert die Kollegen."
+          ],
+          "answer": 1,
+          "explain_my": "\"fällt früher oder später selbst aus\"."
+        },
+        {
+          "q": "Welche Strategie empfiehlt der Text?",
+          "options": [
+            "Sofort Nein sagen",
+            "Nein mit einem Gegenangebot verbinden",
+            "Nicht ans Telefon gehen"
+          ],
+          "answer": 1,
+          "explain_my": "\"mit einem Gegenangebot verbinden\"."
+        }
+      ]
+    },
+    {
+      "id": "rt-08",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "E-Mail der Stationsleitung: Dienstplan Dezember",
+      "title_my": "ဆောင်တာဝန်ခံရဲ့ E-Mail – ဒီဇင်ဘာ ဂျူတီဇယား",
+      "paragraphs": [
+        "Übungstext (fiktiv). Hallo zusammen,",
+        "der Dienstplan für Dezember hängt ab heute im Stationszimmer und ist auch im Intranet freigegeben. Wegen zweier Langzeitausfälle ist der Plan an einigen Tagen knapp besetzt. Ich bitte euch daher, Tauschwünsche nur untereinander abzusprechen und mir anschließend Bescheid zu geben, damit ich sie eintragen kann.",
+        "Urlaubsanträge für Januar und Februar reicht bitte bis zum 15. Dezember ein. Für die Feiertage habe ich versucht, alle Wünsche zu berücksichtigen; wer Weihnachten arbeitet, hat Silvester frei, und umgekehrt.",
+        "Danke für euren Einsatz in den letzten Wochen – mir ist bewusst, dass es anstrengend war.",
+        "Viele Grüße\nSabine"
+      ],
+      "summary_my": "ဒီဇင်ဘာ ဂျူတီဇယားကို ဆောင်ရုံးခန်းနဲ့ Intranet မှာ တင်ပြီ။ ရေရှည်ခွင့် နှစ်ယောက်ကြောင့် တချို့ရက် လူနည်းတယ်။ ဂျူတီလဲချင်ရင် အချင်းချင်း ညှိပြီး သူ့ကို ပြောပါ။ ဇန်နဝါရီ/ဖေဖော်ဝါရီ ခွင့်လျှောက်လွှာကို ဒီဇင်ဘာ ၁၅ အထိ တင်ပါ။ ခရစ္စမတ် အလုပ်ဆင်းသူက နှစ်ကုန်ည နားရမယ်၊ ပြောင်းပြန်လည်း အတူတူ။ ကြိုးစားမှုအတွက် ကျေးဇူးတင်တယ်။",
+      "glossary": [
+        {
+          "de": "knapp besetzt",
+          "en": "short-staffed",
+          "my": "ဝန်ထမ်းနည်းသော"
+        },
+        {
+          "de": "der Langzeitausfall",
+          "en": "long-term absence",
+          "my": "ရေရှည်ပျက်ကွက်ခြင်း"
+        },
+        {
+          "de": "absprechen",
+          "en": "to agree among themselves",
+          "my": "ညှိနှိုင်းသည်"
+        },
+        {
+          "de": "umgekehrt",
+          "en": "vice versa",
+          "my": "ပြောင်းပြန်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie sollen Dienste getauscht werden?",
+          "options": [
+            "Nur über die Stationsleitung",
+            "Untereinander absprechen und dann Bescheid geben",
+            "Gar nicht im Dezember"
+          ],
+          "answer": 1,
+          "explain_my": "အချင်းချင်းညှိပြီး ပြောပါ။"
+        },
+        {
+          "q": "Bis wann muss man Urlaub für Januar beantragen?",
+          "options": [
+            "Bis 15. Dezember",
+            "Bis Weihnachten",
+            "Bis Ende Januar"
+          ],
+          "answer": 0,
+          "explain_my": "ဒီဇင်ဘာ ၁၅။"
+        },
+        {
+          "q": "Wer Weihnachten arbeitet, …",
+          "options": [
+            "… arbeitet auch Silvester.",
+            "… hat Silvester frei.",
+            "… bekommt mehr Urlaub."
+          ],
+          "answer": 1,
+          "explain_my": "\"hat Silvester frei, und umgekehrt\"."
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "wt-01",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "E-Mail an die Stationsleitung: Diensttausch",
+      "title_my": "ဆောင်တာဝန်ခံထံ E-Mail – ဂျူတီလဲချင်ကြောင်း",
+      "task": "Write an e-mail to your ward manager: you have swapped your early shift on 14 Dec with a colleague (name her), give the reason briefly, and ask her to update the roster.",
+      "words": [
+        60,
+        100
+      ],
+      "chunks": [
+        "ich möchte Ihnen mitteilen",
+        "getauscht",
+        "Könnten Sie bitte",
+        "Vielen Dank im Voraus"
+      ],
+      "model": "Liebe Frau Weber,\n\nich möchte Ihnen mitteilen, dass ich meinen Frühdienst am 14. Dezember mit Frau Klein getauscht habe. Ich habe an diesem Tag einen Termin bei der Ausländerbehörde, den ich nicht verschieben kann. Frau Klein übernimmt meinen Frühdienst, und ich arbeite dafür am 18. Dezember ihren Spätdienst.\n\nKönnten Sie bitte den Dienstplan entsprechend ändern? Vielen Dank im Voraus.\n\nViele Grüße\nYamin Ei"
+    },
+    {
+      "id": "wt-02",
+      "domain": "medical",
+      "cefr": "C1",
+      "title": "Pflegebericht: Sturz eines Patienten",
+      "title_my": "သူနာပြုမှတ်တမ်း – လူနာလဲကျခြင်း",
+      "task": "Write a short, factual nursing report: a fictional patient fell at night on the way to the toilet. Describe what you found, what you did, who you informed. Facts only, no guessing.",
+      "words": [
+        60,
+        110
+      ],
+      "chunks": [
+        "aufgefunden",
+        "Vitalzeichen",
+        "keine sichtbaren Verletzungen",
+        "informiert",
+        "Sturzprotokoll"
+      ],
+      "model": "Pat. um 02:40 Uhr neben dem Bett sitzend aufgefunden, wollte nach eigener Aussage allein zur Toilette gehen. Pat. wach, orientiert, gibt Schmerzen an der linken Hüfte an (NRS 3). Vitalzeichen stabil, keine sichtbaren Verletzungen, Bewegung beider Beine möglich. Mit zwei Pflegekräften ins Bett mobilisiert. Diensthabender Arzt um 02:50 Uhr informiert, Untersuchung erfolgt. Klingel in Reichweite gelegt, Pat. erneut auf Klingel hingewiesen. Sturzprotokoll ausgefüllt."
+    },
+    {
+      "id": "wt-03",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Beschwerde an die Hausverwaltung",
+      "title_my": "အိမ်စီမံခန့်ခွဲရေးထံ တိုင်ကြားစာ",
+      "task": "Write a formal complaint: the heating in your flat has failed several times. Describe the problem with dates, set a deadline for repair, and mention a rent reduction politely.",
+      "words": [
+        80,
+        130
+      ],
+      "chunks": [
+        "Sehr geehrte Damen und Herren",
+        "bereits mehrfach",
+        "Ich bitte Sie",
+        "bis spätestens",
+        "Mietminderung",
+        "Mit freundlichen Grüßen"
+      ],
+      "model": "Sehr geehrte Damen und Herren,\n\nin meiner Wohnung (Bahnhofstraße 12, 2. OG links) ist die Heizung bereits mehrfach ausgefallen, zuletzt am 2. und am 6. Dezember. Seit gestern Abend ist die Wohnung wieder kalt; die Raumtemperatur liegt bei etwa 15 Grad.\n\nIch bitte Sie, den Schaden bis spätestens 12. Dezember dauerhaft beheben zu lassen. Sollte die Heizung bis dahin nicht zuverlässig funktionieren, behalte ich mir eine Mietminderung vor.\n\nFür eine kurze Bestätigung bin ich Ihnen dankbar.\n\nMit freundlichen Grüßen\nYamin Ei"
+    },
+    {
+      "id": "wt-04",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Stellungnahme im Team-Chat: Übergabe am Bett",
+      "title_my": "အဖွဲ့ chat မှာ အမြင်ပေးခြင်း – ကုတင်ဘေး လွှဲပြောင်းမှု",
+      "task": "Your team is discussing whether to introduce bedside handover. Write your opinion: one argument for, one against, and a concrete proposal.",
+      "words": [
+        80,
+        130
+      ],
+      "chunks": [
+        "Meines Erachtens",
+        "Dafür spricht",
+        "Dagegen spricht allerdings",
+        "Ich schlage … vor"
+      ],
+      "model": "Meines Erachtens sollten wir die Übergabe am Bett zumindest ausprobieren. Dafür spricht vor allem, dass wir den Patienten direkt sehen und Fragen sofort klären können; außerdem fühlen sich die Patienten einbezogen. Dagegen spricht allerdings, dass in Mehrbettzimmern nicht alles vor anderen besprochen werden kann. Ich schlage deshalb vor, die Übergabe vier Wochen lang am Bett zu machen und sensible Informationen weiterhin kurz im Stationszimmer zu ergänzen. Danach könnten wir gemeinsam auswerten, ob es sich bewährt hat."
+    },
+    {
+      "id": "wt-05",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Nachricht an eine Kollegin: Absage und Gegenvorschlag",
+      "title_my": "လုပ်ဖော်ကိုင်ဖက်ထံ မက်ဆေ့ – ငြင်းပြီး အစားထိုးအကြံပေး",
+      "task": "A colleague asks you to work her Saturday shift. You are exhausted. Say no in a friendly way, give a reason, and offer an alternative.",
+      "words": [
+        40,
+        80
+      ],
+      "chunks": [
+        "Leider",
+        "schaffe ich … nicht",
+        "aber",
+        "Ich hoffe, du findest"
+      ],
+      "model": "Hallo Anna, danke, dass du an mich gedacht hast! Samstag schaffe ich leider nicht, ich hatte jetzt sechs Dienste am Stück und brauche dringend einen freien Tag. Aber Sonntagnachmittag könnte ich kommen, falls dir das hilft. Ich hoffe, du findest jemanden für Samstag! Liebe Grüße, Yamin"
+    },
+    {
+      "id": "wt-06",
+      "domain": "everyday",
+      "cefr": "C1",
+      "title": "Forumsbeitrag: Leben als Pflegekraft in Deutschland",
+      "title_my": "Forum ပို့စ် – ဂျာမနီမှာ သူနာပြုဘဝ",
+      "task": "Someone in an online forum for nurses abroad asks what life in a German hospital is really like. Write a balanced answer from your experience: positive points, difficulties, and advice.",
+      "words": [
+        120,
+        180
+      ],
+      "chunks": [
+        "Meiner Erfahrung nach",
+        "zwar",
+        "aber",
+        "Was mir geholfen hat",
+        "Mein Rat"
+      ],
+      "model": "Meiner Erfahrung nach ist die Arbeit als Pflegekraft in Deutschland fachlich sehr gut organisiert: Es gibt klare Standards, moderne Geräte und regelmäßige Fortbildungen. Zwar war der Anfang schwer, vor allem wegen der Fachsprache und der vielen Dokumentation, aber nach einigen Monaten wurde vieles zur Routine. Schwierig finde ich bis heute den Personalmangel, der manchmal zu sehr anstrengenden Diensten führt, und den Dialekt mancher Patienten. Was mir geholfen hat, war eine feste Ansprechpartnerin im Team und ein Sprachkurs speziell für Pflege. Mein Rat: Lerne vor der Ausreise so viel Deutsch wie möglich, frage im Dienst ohne Scheu nach und suche dir Kontakte außerhalb der Arbeit."
+    }
+  ],
+  "note": "Practice texts written by Claude in December 2026 (fictional, marked Übungstext). Not checked by a native speaker."
+}

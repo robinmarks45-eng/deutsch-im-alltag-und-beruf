@@ -6,10 +6,11 @@ import { renderDialogues } from './ui-dialogues.js';
 import { renderSpeaking, cleanupSpeaking } from './ui-speaking.js';
 import { renderRoleplay } from './ui-roleplay.js';
 import { renderGenus, cleanupGenus } from './ui-genus.js';
+import { renderListening, renderReading, renderWriting, cleanupTexts } from './ui-texts.js';
 
-export const PRACTICE_TABS = ['genus', 'dialogues', 'speaking', 'roleplay'];
-const LABELS = { genus: 'Der · Die · Das', dialogues: 'Dialogues', speaking: 'Speaking', roleplay: 'Roleplay' };
-const RENDERERS = { genus: renderGenus, dialogues: renderDialogues, speaking: renderSpeaking, roleplay: renderRoleplay };
+export const PRACTICE_TABS = ['genus', 'listening', 'reading', 'writing', 'dialogues', 'speaking', 'roleplay'];
+const LABELS = { genus: 'Der · Die · Das', listening: 'Listening', reading: 'Reading', writing: 'Writing', dialogues: 'Dialogues', speaking: 'Speaking', roleplay: 'Roleplay' };
+const RENDERERS = { genus: renderGenus, listening: renderListening, reading: renderReading, writing: renderWriting, dialogues: renderDialogues, speaking: renderSpeaking, roleplay: renderRoleplay };
 
 export function renderPractice(container, ctx, tab) {
   const active = PRACTICE_TABS.includes(tab) ? tab : 'genus';
@@ -24,4 +25,4 @@ export function renderPractice(container, ctx, tab) {
   RENDERERS[active](container.querySelector('#practice-body'), ctx);
 }
 
-export function cleanupPractice() { cleanupSpeaking(); cleanupGenus(); }
+export function cleanupPractice() { cleanupSpeaking(); cleanupGenus(); cleanupTexts(); }

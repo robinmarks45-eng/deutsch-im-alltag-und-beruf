@@ -37,7 +37,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3763,
+    "study_order": 3772,
     "plural_note": "plural only",
     "singular": "der Zins",
     "zipf": 4.28
@@ -80,7 +80,7 @@
     "plural": "Zahlungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3581,
+    "study_order": 3589,
     "zipf": 4.31
   },
   {
@@ -121,7 +121,7 @@
     "plural": "Beträge",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 3036,
+    "study_order": 3043,
     "zipf": 4.42
   },
   {
@@ -162,7 +162,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4548,
+    "study_order": 4566,
     "zipf": 4.11
   },
   {
@@ -203,7 +203,7 @@
     "plural": "Einkommen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 3359,
+    "study_order": 3367,
     "zipf": 4.36
   },
   {
@@ -244,7 +244,7 @@
     "plural": "Einnahmen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2981,
+    "study_order": 2988,
     "zipf": 4.43
   },
   {
@@ -281,7 +281,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6981,
+    "study_order": 7003,
     "zipf": 3.51
   },
   {
@@ -322,7 +322,7 @@
     "plural": "Renten",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 2761,
+    "study_order": 2769,
     "zipf": 4.48
   },
   {
@@ -363,7 +363,7 @@
     "plural": "Ermäßigungen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8007,
+    "study_order": 8032,
     "zipf": 3.15
   },
   {
@@ -404,7 +404,7 @@
     "plural": "Urkunden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3685,
+    "study_order": 3695,
     "zipf": 4.29
   },
   {
@@ -445,7 +445,7 @@
     "plural": "Angaben",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 800,
+    "study_order": 802,
     "zipf": 4.95
   },
   {
@@ -482,7 +482,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 7513,
+    "study_order": 7537,
     "plural_note": "plural only",
     "zipf": 3.34
   },
@@ -516,7 +516,7 @@
     "plural": "–",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8812,
+    "study_order": 8838,
     "zipf": 2.77
   },
   {
@@ -557,7 +557,7 @@
     "plural": "Aufenthalte",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3765,
+    "study_order": 3775,
     "zipf": 4.28
   },
   {
@@ -594,7 +594,7 @@
     "plural": "Stempel",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5911,
+    "study_order": 5931,
     "zipf": 3.79
   },
   {
@@ -631,7 +631,7 @@
     "plural": "Broschüren",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5558,
+    "study_order": 5576,
     "zipf": 3.87
   },
   {
@@ -668,7 +668,7 @@
     "plural": "Rufnummern",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 7079,
+    "study_order": 7104,
     "zipf": 3.48
   },
   {
@@ -705,7 +705,7 @@
     "plural": "Durchsagen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 7177,
+    "study_order": 7199,
     "zipf": 3.45
   },
   {
@@ -742,7 +742,7 @@
     "plural": "Anreden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 7039,
+    "study_order": 7062,
     "zipf": 3.49
   },
   {
@@ -779,7 +779,7 @@
     "plural": "Einzelheiten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 9250,
+    "study_order": 9281,
     "zipf": 2.42
   },
   {
@@ -820,7 +820,7 @@
     "plural": "Vermieter",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4712,
+    "study_order": 4730,
     "zipf": 4.07
   },
   {
@@ -857,7 +857,7 @@
     "plural": "Grundstücke",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2922,
+    "study_order": 2930,
     "zipf": 4.44
   },
   {
@@ -894,7 +894,7 @@
     "plural": "Vororte",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6516,
+    "study_order": 6537,
     "zipf": 3.65
   },
   {
@@ -931,7 +931,7 @@
     "plural": "–",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7919,
+    "study_order": 7944,
     "zipf": 3.19
   },
   {
@@ -968,7 +968,7 @@
     "plural": "Einfahrten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6358,
+    "study_order": 6379,
     "zipf": 3.68
   },
   {
@@ -1009,7 +1009,7 @@
     "plural": "Pannen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6028,
+    "study_order": 6048,
     "zipf": 3.76
   },
   {
@@ -1050,7 +1050,7 @@
     "plural": "–",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 7203,
+    "study_order": 7226,
     "zipf": 3.44
   },
   {
@@ -1087,7 +1087,7 @@
     "plural": "Fahrbahnen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5505,
+    "study_order": 5523,
     "zipf": 3.88
   },
   {
@@ -1128,7 +1128,7 @@
     "plural": "Streiks",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4683,
+    "study_order": 4699,
     "zipf": 4.08
   },
   {
@@ -1169,7 +1169,7 @@
     "plural": "Mitglieder",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 263,
+    "study_order": 264,
     "zipf": 5.22
   },
   {
@@ -1210,7 +1210,7 @@
     "plural": "Störungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2839,
+    "study_order": 2844,
     "zipf": 4.46
   },
   {
@@ -1251,7 +1251,7 @@
     "plural": "Beratungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 2920,
+    "study_order": 2927,
     "zipf": 4.44
   },
   {
@@ -1288,7 +1288,7 @@
     "plural": "Entfernungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 3107,
+    "study_order": 3115,
     "zipf": 4.41
   },
   {
@@ -1325,7 +1325,7 @@
     "plural": "Durchschnitte",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 3539,
+    "study_order": 3548,
     "zipf": 4.32
   },
   {
@@ -1366,7 +1366,7 @@
     "plural": "Anbieter",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 2979,
+    "study_order": 2986,
     "zipf": 4.43
   },
   {
@@ -1403,7 +1403,7 @@
     "plural": "Umfragen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 2431,
+    "study_order": 2437,
     "zipf": 4.54
   },
   {
@@ -1440,7 +1440,7 @@
     "plural": "Begründungen",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 2697,
+    "study_order": 2704,
     "zipf": 4.49
   },
   {
@@ -1481,7 +1481,7 @@
     "plural": "Verhältnisse",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 1294,
+    "study_order": 1297,
     "zipf": 4.81
   },
   {
@@ -1518,7 +1518,7 @@
     "article": "die",
     "plural": "–",
     "tier_basis": "ai_estimate",
-    "study_order": 662,
+    "study_order": 664,
     "zipf": 5.0
   },
   {
@@ -1555,7 +1555,7 @@
     "plural": "Bewohner",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 2523,
+    "study_order": 2528,
     "zipf": 4.53
   },
   {
@@ -1596,7 +1596,7 @@
     "plural": "Urteile",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 1447,
+    "study_order": 1450,
     "zipf": 4.77
   },
   {
@@ -1633,7 +1633,7 @@
     "plural": "Waren",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3710,
+    "study_order": 3718,
     "zipf": 4.28
   },
   {
@@ -1670,7 +1670,7 @@
     "plural": "Gebrauchsanweisungen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8577,
+    "study_order": 8604,
     "zipf": 2.89
   },
   {
@@ -1711,7 +1711,7 @@
     "plural": "Mahlzeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4642,
+    "study_order": 4659,
     "zipf": 4.09
   },
   {
@@ -1748,7 +1748,7 @@
     "plural": "Nahrungsmittel",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5914,
+    "study_order": 5934,
     "zipf": 3.79
   },
   {
@@ -1789,7 +1789,7 @@
     "plural": "Flecken",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3630,
+    "study_order": 3640,
     "zipf": 4.3
   },
   {
@@ -1826,7 +1826,7 @@
     "plural": "Neuigkeiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4552,
+    "study_order": 4568,
     "zipf": 4.11
   },
   {
@@ -1867,7 +1867,7 @@
     "valency": "etwas (Akk) finanzieren",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2435,
+    "study_order": 2440,
     "zipf": 4.54
   },
   {
@@ -1908,7 +1908,7 @@
     "valency": "jemandem (Dat) fällt etwas ein",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3996,
+    "study_order": 4005,
     "zipf": 4.23
   },
   {
@@ -1949,7 +1949,7 @@
     "valency": "sich für etwas (Akk) eignen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2024,
+    "study_order": 2031,
     "zipf": 4.63
   },
   {
@@ -1990,7 +1990,7 @@
     "valency": "etwas (Akk) herausfinden",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4188,
+    "study_order": 4202,
     "zipf": 4.19
   },
   {
@@ -2031,7 +2031,7 @@
     "valency": "jemandem (Dat) genügen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3583,
+    "study_order": 3592,
     "zipf": 4.31
   },
   {
@@ -2072,7 +2072,7 @@
     "valency": "etwas (Akk) auf etwas (Akk) beschränken",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2649,
+    "study_order": 2654,
     "zipf": 4.5
   },
   {
@@ -2117,7 +2117,7 @@
     "valency": "jemanden (Akk) beleidigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3279,
+    "study_order": 3288,
     "zipf": 4.37
   },
   {
@@ -2158,7 +2158,7 @@
     "valency": "jemandem (Dat) nützen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5768,
+    "study_order": 5787,
     "zipf": 3.82
   },
   {
@@ -2199,7 +2199,7 @@
     "valency": "etwas (Akk) unterlassen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6423,
+    "study_order": 6444,
     "zipf": 3.67
   },
   {
@@ -2240,7 +2240,7 @@
     "valency": "etwas (Akk) ankündigen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3397,
+    "study_order": 3405,
     "zipf": 4.35
   },
   {
@@ -2281,7 +2281,7 @@
     "valency": "etwas (Akk) auf etwas (Akk) einzahlen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 6983,
+    "study_order": 7007,
     "zipf": 3.51
   },
   {
@@ -2322,7 +2322,7 @@
     "valency": "etwas (Akk) abonnieren",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5917,
+    "study_order": 5937,
     "zipf": 3.79
   },
   {
@@ -2363,7 +2363,7 @@
     "valency": "jemanden (Akk) duzen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7958,
+    "study_order": 7981,
     "zipf": 3.17
   },
   {
@@ -2404,7 +2404,7 @@
     "valency": "jemanden (Akk) siezen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8516,
+    "study_order": 8542,
     "zipf": 2.93
   },
   {
@@ -2445,7 +2445,7 @@
     "valency": "etwas steht fest",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8551,
+    "study_order": 8576,
     "zipf": 2.91
   },
   {
@@ -2490,7 +2490,7 @@
     "valency": "jemanden (Akk) zu etwas (Dat) zwingen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 1540,
+    "study_order": 1544,
     "zipf": 4.75
   },
   {
@@ -2527,7 +2527,7 @@
     "superlative": "am zugänglichsten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3110,
+    "study_order": 3118,
     "zipf": 4.41
   },
   {
@@ -2564,7 +2564,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3819,
+    "study_order": 3829,
     "zipf": 4.27
   },
   {
@@ -2601,7 +2601,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4080,
+    "study_order": 4091,
     "zipf": 4.21
   },
   {
@@ -2634,7 +2634,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 3487,
+    "study_order": 3495,
     "zipf": 4.33
   },
   {
@@ -2671,7 +2671,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2294,
+    "study_order": 2299,
     "zipf": 4.57
   },
   {
@@ -2708,7 +2708,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 1625,
+    "study_order": 1628,
     "zipf": 4.73
   },
   {
@@ -2745,7 +2745,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 1186,
+    "study_order": 1189,
     "zipf": 4.84
   },
   {
@@ -2782,7 +2782,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 2153,
+    "study_order": 2159,
     "zipf": 4.6
   },
   {
@@ -2819,7 +2819,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4896,
+    "study_order": 4914,
     "zipf": 4.03
   },
   {
@@ -2860,7 +2860,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4899,
+    "study_order": 4917,
     "zipf": 4.03
   },
   {
@@ -2897,7 +2897,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5282,
+    "study_order": 5301,
     "zipf": 3.94
   },
   {
@@ -2934,7 +2934,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5467,
+    "study_order": 5485,
     "zipf": 3.89
   },
   {
@@ -2971,7 +2971,7 @@
     "superlative": "am schädlichsten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 4947,
+    "study_order": 4964,
     "zipf": 4.02
   },
   {
@@ -3045,7 +3045,7 @@
     "superlative": "am haltbarsten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6124,
+    "study_order": 6145,
     "zipf": 3.74
   },
   {
@@ -3082,7 +3082,7 @@
     "superlative": "am sparsamsten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 5864,
+    "study_order": 5884,
     "zipf": 3.8
   },
   {
@@ -3119,7 +3119,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6618,
+    "study_order": 6640,
     "zipf": 3.62
   },
   {
@@ -3156,7 +3156,7 @@
     "superlative": "—",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 3484,
+    "study_order": 3492,
     "zipf": 4.33
   },
   {
@@ -3193,7 +3193,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6155,
+    "study_order": 6177,
     "zipf": 3.73
   },
   {
@@ -3230,7 +3230,7 @@
     "superlative": "—",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 607,
+    "study_order": 608,
     "zipf": 5.03
   },
   {
@@ -3267,7 +3267,7 @@
     "superlative": "—",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 1229,
+    "study_order": 1233,
     "zipf": 4.83
   },
   {
@@ -3304,7 +3304,7 @@
     "superlative": "—",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 3277,
+    "study_order": 3284,
     "zipf": 4.37
   },
   {
@@ -3341,7 +3341,7 @@
     "superlative": "am geeignetsten",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 1449,
+    "study_order": 1453,
     "zipf": 4.77
   },
   {
@@ -3376,7 +3376,7 @@
     "cloze": "Bescheid",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 3777,
+    "study_order": 3822,
     "zipf": 4.43
   },
   {
@@ -3411,7 +3411,7 @@
     "cloze": "gefallen lassen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 1711,
+    "study_order": 1741,
     "zipf": 4.91
   },
   {
@@ -3444,7 +3444,7 @@
     "plural": "Gratwanderungen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8803,
+    "study_order": 8829,
     "zipf": 2.78
   },
   {
@@ -3477,7 +3477,7 @@
     "plural": "Zwickmühlen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8198,
+    "study_order": 8224,
     "zipf": 3.07
   },
   {
@@ -3514,7 +3514,7 @@
     "plural": "Spagate",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7941,
+    "study_order": 7965,
     "zipf": 3.18
   },
   {
@@ -3551,7 +3551,7 @@
     "plural": "Gepflogenheiten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7864,
+    "study_order": 7888,
     "zipf": 3.21
   },
   {
@@ -3588,7 +3588,7 @@
     "plural": "Floskeln",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7666,
+    "study_order": 7689,
     "zipf": 3.29
   },
   {
@@ -3625,7 +3625,7 @@
     "plural": "Unterstellungen",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 7043,
+    "study_order": 7066,
     "zipf": 3.49
   },
   {
@@ -3662,7 +3662,7 @@
     "plural": "–",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7717,
+    "study_order": 7741,
     "zipf": 3.27
   },
   {
@@ -3699,7 +3699,7 @@
     "plural": "Zumutungen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7580,
+    "study_order": 7603,
     "zipf": 3.32
   },
   {
@@ -3736,7 +3736,7 @@
     "plural": "Hemmschwellen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8255,
+    "study_order": 8281,
     "zipf": 3.05
   },
   {
@@ -3773,7 +3773,7 @@
     "plural": "Vorwände",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6265,
+    "study_order": 6286,
     "zipf": 3.7
   },
   {
@@ -3810,7 +3810,7 @@
     "plural": "Andeutungen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7448,
+    "study_order": 7473,
     "zipf": 3.37
   },
   {
@@ -3847,7 +3847,7 @@
     "plural": "Gewissheiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6060,
+    "study_order": 6081,
     "zipf": 3.75
   },
   {
@@ -3888,7 +3888,7 @@
     "valency": "etwas (Akk) relativieren",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 6542,
+    "study_order": 6563,
     "zipf": 3.64
   },
   {
@@ -3929,7 +3929,7 @@
     "valency": "etwas (Akk) beschönigen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8371,
+    "study_order": 8395,
     "zipf": 3.01
   },
   {
@@ -3970,7 +3970,7 @@
     "valency": "sich (mit etwas) zurückhalten",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6030,
+    "study_order": 6050,
     "zipf": 3.76
   },
   {
@@ -4011,7 +4011,7 @@
     "valency": "etwas (Akk) bagatellisieren",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 9099,
+    "study_order": 9130,
     "zipf": 2.56
   },
   {
@@ -4048,7 +4048,7 @@
     "superlative": "am zwiespältigsten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 8423,
+    "study_order": 8448,
     "zipf": 2.98
   },
   {
@@ -4085,7 +4085,7 @@
     "superlative": "am taktvollsten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 9162,
+    "study_order": 9193,
     "zipf": 2.52
   },
   {
@@ -4122,7 +4122,7 @@
     "superlative": "am voreiligsten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
-    "study_order": 7291,
+    "study_order": 7315,
     "zipf": 3.42
   },
   {
@@ -4159,7 +4159,7 @@
     "superlative": "—",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 2702,
+    "study_order": 2706,
     "zipf": 4.49
   },
   {
@@ -4196,7 +4196,7 @@
     "superlative": "—",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 797,
+    "study_order": 799,
     "zipf": 4.95
   },
   {
@@ -4233,7 +4233,7 @@
     "superlative": "—",
     "tier": "common",
     "tier_basis": "ai_estimate",
-    "study_order": 6459,
+    "study_order": 6481,
     "zipf": 3.66
   },
   {
@@ -4270,7 +4270,7 @@
     "article": "das",
     "plural": "Regierungspräsidien",
     "tier_basis": "ai_estimate",
-    "study_order": 8223,
+    "study_order": 8249,
     "zipf": 3.06
   },
   {
@@ -4311,7 +4311,7 @@
     "article": "der",
     "plural": "Landkreise",
     "tier_basis": "ai_estimate",
-    "study_order": 1566,
+    "study_order": 1570,
     "zipf": 4.74
   },
   {
@@ -4352,7 +4352,7 @@
     "article": "der",
     "plural": "–",
     "tier_basis": "ai_estimate",
-    "study_order": 8290,
+    "study_order": 8317,
     "zipf": 3.04
   },
   {
@@ -4389,7 +4389,7 @@
     "article": "der",
     "plural": "Rufbusse",
     "tier_basis": "ai_estimate",
-    "study_order": 9525,
+    "study_order": 9557,
     "zipf": 2.01
   },
   {
@@ -4426,7 +4426,7 @@
     "article": "der",
     "plural": "–",
     "tier_basis": "ai_estimate",
-    "study_order": 8856,
+    "study_order": 8882,
     "zipf": 2.74
   },
   {
@@ -4463,7 +4463,7 @@
     "article": "der",
     "plural": "Hessentage",
     "tier_basis": "ai_estimate",
-    "study_order": 9247,
+    "study_order": 9277,
     "zipf": 2.43
   },
   {
@@ -4504,7 +4504,7 @@
     "article": "der",
     "plural": "Apfelweine",
     "tier_basis": "ai_estimate",
-    "study_order": 8782,
+    "study_order": 8809,
     "zipf": 2.79
   },
   {
@@ -4541,7 +4541,7 @@
     "article": "die",
     "plural": "–",
     "tier_basis": "ai_estimate",
-    "study_order": 6268,
+    "study_order": 6288,
     "zipf": 3.7
   },
   {
@@ -4576,7 +4576,7 @@
     "cloze": "Gude",
     "tier": "core",
     "tier_basis": "ai_estimate",
-    "study_order": 8448,
+    "study_order": 8494,
     "zipf": 2.84
   },
   {
@@ -4617,7 +4617,7 @@
     "reflexive": false,
     "valency": "(mit jemandem) babbeln",
     "tier_basis": "ai_estimate",
-    "study_order": 9610,
+    "study_order": 9642,
     "zipf": 1.76
   },
   {
@@ -4654,7 +4654,7 @@
     "article": "die",
     "plural": "Ummeldungen",
     "tier_basis": "ai_estimate",
-    "study_order": 9451,
+    "study_order": 9483,
     "zipf": 2.15
   },
   {
@@ -4691,7 +4691,7 @@
     "article": "der",
     "plural": "Integrationskurse",
     "tier_basis": "ai_estimate",
-    "study_order": 8696,
+    "study_order": 8724,
     "zipf": 2.84
   },
   {
@@ -4728,7 +4728,7 @@
     "article": "der",
     "plural": "Einbürgerungstests",
     "tier_basis": "ai_estimate",
-    "study_order": 9326,
+    "study_order": 9356,
     "zipf": 2.35
   },
   {
@@ -4765,7 +4765,7 @@
     "article": "die",
     "plural": "Aufenthaltserlaubnisse",
     "tier_basis": "ai_estimate",
-    "study_order": 8513,
+    "study_order": 8540,
     "zipf": 2.93
   },
   {
@@ -4802,7 +4802,7 @@
     "article": "der",
     "plural": "Personalausweise",
     "tier_basis": "ai_estimate",
-    "study_order": 7288,
+    "study_order": 7311,
     "zipf": 3.42
   }
 ]

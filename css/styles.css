@@ -434,3 +434,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 .report-field input { margin-top: 0.2rem; }
 .report-item { border-top: 1px solid var(--border, #ccc); padding: 0.5rem 0; }
 .report-item:first-child { border-top: none; }
+
+/* Listening / Reading: tappable words and the sentence being read */
+.tw { cursor: pointer; }
+.tw-known { text-decoration: underline dotted; text-underline-offset: 3px; }
+.ls-now { background: color-mix(in srgb, var(--accent, #0f766e) 14%, transparent); border-radius: 6px; }
+.reading-text p { line-height: 1.65; }
