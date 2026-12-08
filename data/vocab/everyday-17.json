@@ -39,7 +39,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3343",
-    "study_order": 494,
+    "study_order": 502,
     "zipf": 5.08
   },
   {
@@ -82,7 +82,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3344",
-    "study_order": 4439,
+    "study_order": 4509,
     "zipf": 4.13
   },
   {
@@ -125,7 +125,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3345",
-    "study_order": 7610,
+    "study_order": 7730,
     "zipf": 3.31
   },
   {
@@ -168,7 +168,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3346",
-    "study_order": 7990,
+    "study_order": 8117,
     "zipf": 3.16
   },
   {
@@ -211,8 +211,11 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3347",
-    "study_order": 6728,
-    "zipf": 3.59
+    "study_order": 6834,
+    "zipf": 3.59,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -254,8 +257,11 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3348",
-    "study_order": 7797,
-    "zipf": 3.25
+    "study_order": 7920,
+    "zipf": 3.25,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -297,7 +303,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3349",
-    "study_order": 7581,
+    "study_order": 7701,
     "zipf": 3.32
   },
   {
@@ -340,7 +346,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3350",
-    "study_order": 7333,
+    "study_order": 7449,
     "zipf": 3.41
   },
   {
@@ -384,7 +390,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3351",
-    "study_order": 5650,
+    "study_order": 5739,
     "zipf": 3.85
   },
   {
@@ -428,7 +434,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3352",
-    "study_order": 7085,
+    "study_order": 7197,
     "zipf": 3.48
   },
   {
@@ -472,7 +478,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3353",
-    "study_order": 8055,
+    "study_order": 8183,
     "zipf": 3.14
   },
   {
@@ -519,7 +525,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3354",
-    "study_order": 8082,
+    "study_order": 8210,
     "zipf": 3.12
   },
   {
@@ -566,7 +572,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3355",
-    "study_order": 7482,
+    "study_order": 7600,
     "zipf": 3.36
   },
   {
@@ -614,7 +620,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3356",
-    "study_order": 7082,
+    "study_order": 7195,
     "zipf": 3.48
   },
   {
@@ -662,7 +668,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3357",
-    "study_order": 5993,
+    "study_order": 6088,
     "zipf": 3.77
   },
   {
@@ -709,7 +715,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3358",
-    "study_order": 7485,
+    "study_order": 7603,
     "zipf": 3.36
   },
   {
@@ -756,7 +762,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3359",
-    "study_order": 8110,
+    "study_order": 8238,
     "zipf": 3.11
   },
   {
@@ -804,7 +810,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "ummelden",
     "id": "ev-3360",
-    "study_order": 9303,
+    "study_order": 9450,
     "zipf": 2.4
   },
   {
@@ -852,7 +858,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3361",
-    "study_order": 7433,
+    "study_order": 7550,
     "zipf": 3.38
   },
   {
@@ -900,8 +906,11 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3362",
-    "study_order": 5067,
-    "zipf": 3.99
+    "study_order": 5147,
+    "zipf": 3.99,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -947,8 +956,11 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3363",
-    "study_order": 3193,
-    "zipf": 4.39
+    "study_order": 3244,
+    "zipf": 4.39,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -994,7 +1006,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3364",
-    "study_order": 92,
+    "study_order": 93,
     "zipf": 5.4
   },
   {
@@ -1041,7 +1053,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3365",
-    "study_order": 5210,
+    "study_order": 5292,
     "zipf": 3.96
   },
   {
@@ -1088,7 +1100,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3366",
-    "study_order": 8004,
+    "study_order": 8130,
     "zipf": 3.16
   },
   {
@@ -1135,7 +1147,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3367",
-    "study_order": 8210,
+    "study_order": 8340,
     "zipf": 3.07
   },
   {
@@ -1182,7 +1194,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3368",
-    "study_order": 6653,
+    "study_order": 6759,
     "zipf": 3.73
   },
   {
@@ -1229,7 +1241,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3369",
-    "study_order": 7436,
+    "study_order": 7554,
     "zipf": 3.41
   },
   {
@@ -1275,7 +1287,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3370",
-    "study_order": 4908,
+    "study_order": 4985,
     "zipf": 4.17
   },
   {
@@ -1322,7 +1334,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3371",
-    "study_order": 4660,
+    "study_order": 4734,
     "zipf": 4.23
   },
   {
@@ -1369,7 +1381,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3372",
-    "study_order": 7930,
+    "study_order": 8056,
     "zipf": 3.15
   },
   {
@@ -1416,7 +1428,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3373",
-    "study_order": 6732,
+    "study_order": 6838,
     "zipf": 3.71
   },
   {
@@ -1463,7 +1475,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3374",
-    "study_order": 4201,
+    "study_order": 4268,
     "zipf": 4.34
   },
   {
@@ -1510,7 +1522,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3375",
-    "study_order": 6052,
+    "study_order": 6148,
     "zipf": 3.89
   },
   {
@@ -1557,7 +1569,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3376",
-    "study_order": 7057,
+    "study_order": 7169,
     "zipf": 3.57
   },
   {
@@ -1604,7 +1616,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3377",
-    "study_order": 5259,
+    "study_order": 5342,
     "zipf": 4.08
   },
   {
@@ -1651,7 +1663,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "Könnten Sie mir eine Terminbestätigung schicken",
     "id": "ev-3378",
-    "study_order": 7976,
+    "study_order": 8102,
     "zipf": 3.14
   },
   {
@@ -1698,7 +1710,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3379",
-    "study_order": 5118,
+    "study_order": 5199,
     "zipf": 4.13
   },
   {
@@ -1745,7 +1757,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3380",
-    "study_order": 6019,
+    "study_order": 6114,
     "zipf": 3.91
   },
   {
@@ -1792,7 +1804,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3381",
-    "study_order": 2703,
+    "study_order": 2746,
     "zipf": 4.65
   },
   {
@@ -1839,7 +1851,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3382",
-    "study_order": 4130,
+    "study_order": 4196,
     "zipf": 4.37
   },
   {
@@ -1886,7 +1898,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3383",
-    "study_order": 2711,
+    "study_order": 2754,
     "zipf": 4.64
   },
   {
@@ -1933,7 +1945,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3384",
-    "study_order": 9182,
+    "study_order": 9327,
     "zipf": 2.3
   },
   {
@@ -1980,7 +1992,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3385",
-    "study_order": 5267,
+    "study_order": 5351,
     "zipf": 4.08
   },
   {
@@ -2027,7 +2039,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3386",
-    "study_order": 3814,
+    "study_order": 3874,
     "zipf": 4.43
   },
   {
@@ -2074,7 +2086,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3387",
-    "study_order": 6758,
+    "study_order": 6865,
     "zipf": 3.71
   },
   {
@@ -2121,7 +2133,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3388",
-    "study_order": 8689,
+    "study_order": 8826,
     "zipf": 2.72
   },
   {
@@ -2168,7 +2180,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3389",
-    "study_order": 9446,
+    "study_order": 9596,
     "zipf": 1.87
   },
   {
@@ -2215,7 +2227,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3390",
-    "study_order": 9499,
+    "study_order": 9650,
     "zipf": 1.82
   },
   {
@@ -2262,7 +2274,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3391",
-    "study_order": 6282,
+    "study_order": 6381,
     "zipf": 3.85
   },
   {
@@ -2309,7 +2321,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3392",
-    "study_order": 7781,
+    "study_order": 7904,
     "zipf": 3.2
   },
   {
@@ -2356,7 +2368,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3393",
-    "study_order": 6538,
+    "study_order": 6641,
     "zipf": 3.77
   },
   {
@@ -2403,7 +2415,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "Wie war Ihr Name noch gleich",
     "id": "ev-3394",
-    "study_order": 1591,
+    "study_order": 1616,
     "zipf": 4.95
   },
   {
@@ -2450,7 +2462,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3395",
-    "study_order": 7365,
+    "study_order": 7482,
     "zipf": 3.45
   },
   {
@@ -2497,7 +2509,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3396",
-    "study_order": 9641,
+    "study_order": 9793,
     "zipf": 1.3
   },
   {
@@ -2544,7 +2556,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3397",
-    "study_order": 7622,
+    "study_order": 7743,
     "zipf": 3.28
   },
   {
@@ -2591,7 +2603,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3398",
-    "study_order": 8831,
+    "study_order": 8970,
     "zipf": 2.62
   },
   {
@@ -2637,7 +2649,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3399",
-    "study_order": 5912,
+    "study_order": 6005,
     "zipf": 3.93
   },
   {
@@ -2684,7 +2696,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3400",
-    "study_order": 8636,
+    "study_order": 8773,
     "zipf": 2.75
   },
   {
@@ -2730,7 +2742,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3401",
-    "study_order": 7162,
+    "study_order": 7276,
     "zipf": 3.54
   },
   {
@@ -2777,7 +2789,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3402",
-    "study_order": 6785,
+    "study_order": 6892,
     "zipf": 3.7
   },
   {
@@ -2824,7 +2836,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3403",
-    "study_order": 6070,
+    "study_order": 6166,
     "zipf": 3.89
   },
   {
@@ -2871,7 +2883,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3404",
-    "study_order": 5965,
+    "study_order": 6059,
     "zipf": 3.92
   },
   {
@@ -2918,7 +2930,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3405",
-    "study_order": 5320,
+    "study_order": 5405,
     "zipf": 4.05
   },
   {
@@ -2965,7 +2977,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3406",
-    "study_order": 4422,
+    "study_order": 4492,
     "zipf": 4.28
   },
   {
@@ -3012,7 +3024,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "Entschuldigung, ich glaube, Sie sitzen auf meinem reservierten Platz",
     "id": "ev-3407",
-    "study_order": 8698,
+    "study_order": 8836,
     "zipf": 2.72
   },
   {
@@ -3058,7 +3070,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3408",
-    "study_order": 7711,
+    "study_order": 7833,
     "zipf": 3.25
   },
   {
@@ -3105,7 +3117,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3409",
-    "study_order": 9129,
+    "study_order": 9273,
     "zipf": 2.36
   },
   {
@@ -3152,7 +3164,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3410",
-    "study_order": 9191,
+    "study_order": 9337,
     "zipf": 2.3
   },
   {
@@ -3199,7 +3211,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3411",
-    "study_order": 6352,
+    "study_order": 6452,
     "zipf": 3.83
   },
   {
@@ -3246,7 +3258,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3412",
-    "study_order": 9711,
+    "study_order": 9864,
     "zipf": 1.07
   },
   {
@@ -3293,7 +3305,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3413",
-    "study_order": 6608,
+    "study_order": 6712,
     "zipf": 3.74
   },
   {
@@ -3339,7 +3351,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3414",
-    "study_order": 7658,
+    "study_order": 7779,
     "zipf": 3.27
   },
   {
@@ -3385,7 +3397,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3415",
-    "study_order": 9227,
+    "study_order": 9373,
     "zipf": 2.28
   },
   {
@@ -3432,7 +3444,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "Dieser Zugteil wird in Hamm abgekoppelt",
     "id": "ev-3416",
-    "study_order": 9376,
+    "study_order": 9525,
     "zipf": 2.06
   },
   {
@@ -3479,7 +3491,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3417",
-    "study_order": 8486,
+    "study_order": 8620,
     "zipf": 2.85
   },
   {
@@ -3526,7 +3538,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3418",
-    "study_order": 5471,
+    "study_order": 5557,
     "zipf": 4.02
   },
   {
@@ -3573,7 +3585,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3419",
-    "study_order": 7525,
+    "study_order": 7644,
     "zipf": 3.36
   },
   {
@@ -3619,7 +3631,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3420",
-    "study_order": 9069,
+    "study_order": 9212,
     "zipf": 2.42
   },
   {
@@ -3666,7 +3678,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3421",
-    "study_order": 9385,
+    "study_order": 9533,
     "zipf": 2.01
   },
   {
@@ -3713,7 +3725,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3422",
-    "study_order": 9465,
+    "study_order": 9615,
     "zipf": 1.85
   },
   {
@@ -3760,7 +3772,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3423",
-    "study_order": 9570,
+    "study_order": 9721,
     "zipf": 1.54
   },
   {
@@ -3807,7 +3819,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3424",
-    "study_order": 8725,
+    "study_order": 8863,
     "zipf": 2.71
   },
   {
@@ -3854,7 +3866,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3425",
-    "study_order": 7243,
+    "study_order": 7357,
     "zipf": 3.52
   },
   {
@@ -3901,7 +3913,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3426",
-    "study_order": 1160,
+    "study_order": 1179,
     "zipf": 5.09
   },
   {
@@ -3948,7 +3960,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3427",
-    "study_order": 9297,
+    "study_order": 9444,
     "zipf": 2.16
   },
   {
@@ -3994,7 +4006,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3428",
-    "study_order": 7225,
+    "study_order": 7339,
     "zipf": 3.52
   },
   {
@@ -4041,7 +4053,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3429",
-    "study_order": 7798,
+    "study_order": 7921,
     "zipf": 3.2
   },
   {
@@ -4087,7 +4099,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3430",
-    "study_order": 9393,
+    "study_order": 9542,
     "zipf": 1.98
   },
   {
@@ -4134,7 +4146,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3431",
-    "study_order": 9420,
+    "study_order": 9569,
     "zipf": 1.93
   },
   {
@@ -4181,7 +4193,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3432",
-    "study_order": 5674,
+    "study_order": 5763,
     "zipf": 3.98
   },
   {
@@ -4228,7 +4240,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3433",
-    "study_order": 9016,
+    "study_order": 9158,
     "zipf": 2.47
   },
   {
@@ -4274,7 +4286,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3434",
-    "study_order": 6776,
+    "study_order": 6883,
     "zipf": 3.7
   },
   {
@@ -4321,7 +4333,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3435",
-    "study_order": 5920,
+    "study_order": 6014,
     "zipf": 3.93
   },
   {
@@ -4368,7 +4380,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3436",
-    "study_order": 6819,
+    "study_order": 6927,
     "zipf": 3.69
   },
   {
@@ -4415,7 +4427,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3437",
-    "study_order": 137,
+    "study_order": 140,
     "zipf": 5.77
   },
   {
@@ -4462,7 +4474,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3438",
-    "study_order": 7940,
+    "study_order": 8065,
     "zipf": 3.15
   },
   {
@@ -4509,7 +4521,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3439",
-    "study_order": 8971,
+    "study_order": 9113,
     "zipf": 2.52
   },
   {
@@ -4556,7 +4568,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3440",
-    "study_order": 6714,
+    "study_order": 6820,
     "zipf": 3.72
   },
   {
@@ -4603,7 +4615,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3441",
-    "study_order": 8891,
+    "study_order": 9032,
     "zipf": 2.59
   },
   {
@@ -4650,7 +4662,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3442",
-    "study_order": 9694,
+    "study_order": 9847,
     "zipf": 1.12
   },
   {
@@ -4697,7 +4709,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3443",
-    "study_order": 9509,
+    "study_order": 9659,
     "zipf": 1.8
   },
   {
@@ -4744,7 +4756,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3444",
-    "study_order": 5047,
+    "study_order": 5127,
     "zipf": 4.14
   },
   {
@@ -4791,7 +4803,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3445",
-    "study_order": 9350,
+    "study_order": 9498,
     "zipf": 2.07
   },
   {
@@ -4838,7 +4850,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3446",
-    "study_order": 9086,
+    "study_order": 9229,
     "zipf": 2.4
   },
   {
@@ -4885,7 +4897,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3447",
-    "study_order": 8398,
+    "study_order": 8531,
     "zipf": 2.92
   },
   {
@@ -4931,7 +4943,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3448",
-    "study_order": 7922,
+    "study_order": 8047,
     "zipf": 3.16
   },
   {
@@ -4978,7 +4990,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3449",
-    "study_order": 6723,
+    "study_order": 6829,
     "zipf": 3.72
   },
   {
@@ -5024,7 +5036,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3450",
-    "study_order": 6802,
+    "study_order": 6910,
     "zipf": 3.7
   },
   {
@@ -5071,7 +5083,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3451",
-    "study_order": 9208,
+    "study_order": 9354,
     "zipf": 2.3
   },
   {
@@ -5118,7 +5130,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3452",
-    "study_order": 8600,
+    "study_order": 8736,
     "zipf": 2.76
   },
   {
@@ -5165,7 +5177,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3453",
-    "study_order": 9544,
+    "study_order": 9695,
     "zipf": 1.57
   },
   {
@@ -5212,7 +5224,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3454",
-    "study_order": 7719,
+    "study_order": 7841,
     "zipf": 3.24
   },
   {
@@ -5259,7 +5271,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3455",
-    "study_order": 8858,
+    "study_order": 8998,
     "zipf": 2.61
   },
   {
@@ -5306,7 +5318,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3456",
-    "study_order": 8028,
+    "study_order": 8155,
     "zipf": 3.11
   },
   {
@@ -5352,7 +5364,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3457",
-    "study_order": 9412,
+    "study_order": 9561,
     "zipf": 1.93
   },
   {
@@ -5399,7 +5411,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3458",
-    "study_order": 9077,
+    "study_order": 9221,
     "zipf": 2.41
   },
   {
@@ -5446,7 +5458,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "Hiermit erteile ich Ihnen ein SEPA-Lastschriftmandat",
     "id": "ev-3459",
-    "study_order": 9597,
+    "study_order": 9748,
     "zipf": 1.52
   },
   {
@@ -5493,7 +5505,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3460",
-    "study_order": 8539,
+    "study_order": 8674,
     "zipf": 2.79
   },
   {
@@ -5540,7 +5552,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "Gehen Sie geradeaus und biegen Sie an der zweiten Ampel links ab",
     "id": "ev-3461",
-    "study_order": 7851,
+    "study_order": 7975,
     "zipf": 3.18
   },
   {
@@ -5587,7 +5599,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3462",
-    "study_order": 6706,
+    "study_order": 6812,
     "zipf": 3.72
   },
   {
@@ -5633,7 +5645,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3463",
-    "study_order": 7331,
+    "study_order": 7447,
     "zipf": 3.47
   },
   {
@@ -5679,7 +5691,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3464",
-    "study_order": 5012,
+    "study_order": 5092,
     "zipf": 4.15
   },
   {
@@ -5726,7 +5738,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3465",
-    "study_order": 6361,
+    "study_order": 6462,
     "zipf": 3.83
   },
   {
@@ -5773,7 +5785,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3466",
-    "study_order": 9236,
+    "study_order": 9382,
     "zipf": 2.27
   },
   {
@@ -5820,7 +5832,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3467",
-    "study_order": 9703,
+    "study_order": 9857,
     "zipf": 1.1
   },
   {
@@ -5866,7 +5878,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3468",
-    "study_order": 8804,
+    "study_order": 8943,
     "zipf": 2.64
   },
   {
@@ -5913,7 +5925,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3469",
-    "study_order": 6529,
+    "study_order": 6632,
     "zipf": 3.77
   },
   {
@@ -5960,7 +5972,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3470",
-    "study_order": 9218,
+    "study_order": 9364,
     "zipf": 2.29
   },
   {
@@ -6006,7 +6018,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3471",
-    "study_order": 9482,
+    "study_order": 9632,
     "zipf": 1.85
   },
   {
@@ -6053,7 +6065,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3472",
-    "study_order": 7877,
+    "study_order": 8002,
     "zipf": 3.17
   },
   {
@@ -6100,7 +6112,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3473",
-    "study_order": 8309,
+    "study_order": 8441,
     "zipf": 2.96
   },
   {
@@ -6147,7 +6159,7 @@
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "cloze": "Nehmen Sie auf der Autobahn die Ausfahrt Richtung Flughafen",
     "id": "ev-3474",
-    "study_order": 7084,
+    "study_order": 7196,
     "zipf": 3.56
   },
   {
@@ -6194,7 +6206,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3475",
-    "study_order": 8786,
+    "study_order": 8925,
     "zipf": 2.66
   },
   {
@@ -6240,7 +6252,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3476",
-    "study_order": 9148,
+    "study_order": 9293,
     "zipf": 2.36
   },
   {
@@ -6287,7 +6299,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3477",
-    "study_order": 7410,
+    "study_order": 7527,
     "zipf": 3.43
   },
   {
@@ -6334,7 +6346,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3478",
-    "study_order": 8733,
+    "study_order": 8871,
     "zipf": 2.71
   },
   {
@@ -6381,7 +6393,7 @@
     "reviewed": false,
     "source_note": "Pack 12 – Mobility, phone calls, appointments & German authorities (v1.5)",
     "id": "ev-3479",
-    "study_order": 7824,
+    "study_order": 7948,
     "zipf": 3.19
   }
 ]

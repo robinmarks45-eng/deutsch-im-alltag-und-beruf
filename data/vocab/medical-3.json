@@ -33,13 +33,17 @@
     "notes": "The nurse's first talk on arrival; the doctor holds a separate Aufnahmegespräch (history, examination).",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 6852,
+    "study_order": 7109,
     "id": "md-039",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 1.8
+    "zipf": 1.8,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -75,13 +79,17 @@
     "notes": "Often asked together with the Vorsorgevollmacht (power of attorney for health decisions).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 2510,
+    "study_order": 2734,
     "id": "md-040",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.09
+    "zipf": 3.09,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -118,13 +126,16 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 49063,
-    "study_order": 4115,
+    "study_order": 4362,
     "id": "md-041",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.6
+    "zipf": 2.6,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -165,7 +176,7 @@
     "common_mistake": "",
     "tier": "specialist",
     "freq_rank": 17609,
-    "study_order": 1252,
+    "study_order": 1379,
     "id": "md-042",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -211,13 +222,16 @@
     "notes": "Umbrella term for Rollator, Gehstock and Unterarmgehstützen.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4411,
+    "study_order": 4665,
     "id": "md-043",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.51
+    "zipf": 2.51,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -253,13 +267,16 @@
     "notes": "Plural is Rollatoren (stress on -a-). Brakes: Bremsen; feststellen = to lock.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2457,
+    "study_order": 2680,
     "id": "md-044",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.1
+    "zipf": 3.1,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -295,13 +312,16 @@
     "notes": "Everyday short forms: Krücken or Gehstützen. Usually used in the plural.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 9245,
+    "study_order": 9414,
     "id": "md-045",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 0.0
+    "zipf": 0.0,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -341,7 +361,7 @@
     "notes": "'Es besteht Sturzgefahr' is a standard ward phrase; no plural in use.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6603,
+    "study_order": 6866,
     "id": "md-046",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -388,14 +408,17 @@
     "notes": "Level of help: Teilwäsche (partial wash), Ganzwäsche (full wash).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2616,
+    "study_order": 2837,
     "id": "md-047",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.04
+    "zipf": 3.04,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -436,7 +459,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 28689,
-    "study_order": 3780,
+    "study_order": 4036,
     "id": "md-048",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -483,7 +506,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 20707,
-    "study_order": 4533,
+    "study_order": 4787,
     "id": "md-049",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -530,7 +553,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 36352,
-    "study_order": 2303,
+    "study_order": 2512,
     "id": "md-050",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -578,7 +601,7 @@
     "common_mistake": "Mixing up dolmetschen (spoken) and übersetzen (written).",
     "tier": "common",
     "freq_rank": 16818,
-    "study_order": 1561,
+    "study_order": 1696,
     "id": "md-051",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -626,7 +649,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 5682,
-    "study_order": 755,
+    "study_order": 801,
     "id": "md-052",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -639,7 +662,7 @@
     "type": "noun",
     "de": "Schamgefühl",
     "article": "das",
-    "plural": "–",
+    "plural": "Schamgefühle",
     "cefr": "C1",
     "domain": "medical",
     "topic": "Culture-Sensitive Care",
@@ -674,14 +697,17 @@
     "common_mistake": "",
     "tier": "specialist",
     "freq_rank": 30238,
-    "study_order": 3574,
+    "study_order": 3666,
     "id": "md-053",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
+    "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary. Plural added from the nursing textbook word list (December 2026).",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.74
+    "zipf": 2.79,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -721,13 +747,16 @@
     "notes": "Always feminine, even for a man. Not the same as 'Angehörige' (relatives by blood or marriage).",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 2439,
+    "study_order": 2653,
     "id": "md-054",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.11
+    "zipf": 3.11,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -767,14 +796,17 @@
     "notes": "Offer it politely, never assume a faith. Person: der Seelsorger / die Seelsorgerin.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 1859,
+    "study_order": 2022,
     "id": "md-055",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.35
+    "zipf": 3.35,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -815,13 +847,16 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 25115,
-    "study_order": 2140,
+    "study_order": 2342,
     "id": "md-056",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.22
+    "zipf": 3.22,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -861,13 +896,16 @@
     "notes": "Also: Nachtstuhl. 'Umsetzen' = transfer from bed to chair.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8254,
+    "study_order": 8462,
     "id": "md-057",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 1.3
+    "zipf": 1.3,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -911,7 +949,7 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich (Akk) waschen / sich (Dat) etwas (Akk) waschen",
-    "study_order": 357,
+    "study_order": 371,
     "id": "md-058",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -962,7 +1000,7 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich (Akk) aufsetzen",
-    "study_order": 794,
+    "study_order": 839,
     "id": "md-059",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1013,13 +1051,17 @@
     "separable": true,
     "reflexive": false,
     "valency": "jemanden (Akk) auf etwas (Akk) umlagern",
-    "study_order": 4924,
+    "study_order": 5180,
     "id": "md-060",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.37
+    "zipf": 2.37,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -1063,7 +1105,7 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich (Akk) an etwas (Dat) festhalten",
-    "study_order": 318,
+    "study_order": 331,
     "id": "md-061",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1113,7 +1155,7 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich (Akk) schonen / etwas (Akk) schonen",
-    "study_order": 947,
+    "study_order": 1024,
     "id": "md-062",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1164,7 +1206,7 @@
     "reflexive": false,
     "valency": "jemandem (Dat) zureden, etwas zu tun",
     "freq_rank": 41227,
-    "study_order": 3206,
+    "study_order": 3455,
     "id": "md-063",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1216,13 +1258,17 @@
     "reflexive": false,
     "valency": "jemanden (Akk) beruhigen / sich (Akk) beruhigen",
     "freq_rank": 1835,
-    "study_order": 350,
+    "study_order": 364,
     "id": "md-064",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 4.35
+    "zipf": 4.35,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -1267,7 +1313,7 @@
     "reflexive": false,
     "valency": "jemanden (Akk) zu etwas (Dat) ermutigen",
     "freq_rank": 15359,
-    "study_order": 1068,
+    "study_order": 1153,
     "id": "md-065",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1317,13 +1363,16 @@
     "separable": true,
     "reflexive": false,
     "valency": "jemanden (Akk) zu etwas (Dat) / bei etwas (Dat) anleiten",
-    "study_order": 2546,
+    "study_order": 2768,
     "id": "md-066",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.07
+    "zipf": 3.07,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -1368,7 +1417,7 @@
     "reflexive": false,
     "valency": "jemandem (Dat) etwas (Akk) vormachen",
     "freq_rank": 10368,
-    "study_order": 1746,
+    "study_order": 1890,
     "id": "md-067",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1419,7 +1468,7 @@
     "reflexive": false,
     "valency": "in etwas (Akk) einwilligen",
     "freq_rank": 29292,
-    "study_order": 2371,
+    "study_order": 2588,
     "id": "md-068",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1471,7 +1520,7 @@
     "reflexive": false,
     "valency": "jemanden (Akk) irgendwohin begleiten",
     "freq_rank": 2177,
-    "study_order": 112,
+    "study_order": 108,
     "id": "md-069",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1521,7 +1570,7 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich weigern, etwas zu tun",
-    "study_order": 1149,
+    "study_order": 1256,
     "id": "md-070",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1572,14 +1621,17 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich (Akk) bei jemandem melden",
-    "study_order": 59,
+    "study_order": 56,
     "id": "md-071",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 4.85
+    "zipf": 4.85,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -1624,12 +1676,15 @@
     "reflexive": false,
     "valency": "(irgendwie) durchschlafen",
     "freq_rank": 44492,
-    "study_order": 3784,
+    "study_order": 4040,
     "id": "md-072",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "zipf": 2.68
+    "zipf": 2.68,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -1674,13 +1729,17 @@
     "reflexive": false,
     "valency": "jemanden (Akk) trösten",
     "freq_rank": 8194,
-    "study_order": 1227,
+    "study_order": 1352,
     "id": "md-073",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 3.66
+    "zipf": 3.66,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -1725,7 +1784,7 @@
     "reflexive": false,
     "valency": "jemanden (Akk) von etwas (Dat) ablenken",
     "freq_rank": 5588,
-    "study_order": 751,
+    "study_order": 797,
     "id": "md-074",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1775,7 +1834,7 @@
     "separable": true,
     "reflexive": true,
     "valency": "sich (Akk) in/an/auf etwas (Dat) eingewöhnen",
-    "study_order": 4225,
+    "study_order": 4476,
     "id": "md-075",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1825,7 +1884,7 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich (Akk) mit jemandem (Dat) (auf etwas Akk) verständigen",
-    "study_order": 919,
+    "study_order": 986,
     "id": "md-076",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1873,14 +1932,18 @@
     "superlative": "am verwirrtesten",
     "opposite": "orientiert",
     "freq_rank": 2468,
-    "study_order": 375,
+    "study_order": 388,
     "id": "md-077",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 4.31
+    "zipf": 4.31,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "adj",
@@ -1920,7 +1983,7 @@
     "tier": "common",
     "opposite": "gut hörend",
     "freq_rank": 21917,
-    "study_order": 2847,
+    "study_order": 3093,
     "id": "md-078",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -1967,13 +2030,16 @@
     "tier": "common",
     "opposite": "mobil",
     "freq_rank": 46724,
-    "study_order": 3973,
+    "study_order": 4223,
     "id": "md-079",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.64
+    "zipf": 2.64,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -2011,13 +2077,16 @@
     "notes": "Ward jargon, common in handovers; compound of Sturz + gefährdet.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2705,
+    "study_order": 2933,
     "id": "md-080",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.01
+    "zipf": 3.01,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -2056,13 +2125,16 @@
     "common_mistake": "",
     "tier": "common",
     "opposite": "selbstständig",
-    "study_order": 1754,
+    "study_order": 1897,
     "id": "md-081",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.4
+    "zipf": 3.4,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -2104,7 +2176,7 @@
     "superlative": "am unruhigsten",
     "opposite": "ruhig",
     "freq_rank": 8789,
-    "study_order": 1029,
+    "study_order": 1109,
     "id": "md-082",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2149,7 +2221,7 @@
     "common_mistake": "",
     "tier": "common",
     "opposite": "dumpf",
-    "study_order": 2580,
+    "study_order": 2803,
     "id": "md-083",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2195,7 +2267,7 @@
     "tier": "common",
     "opposite": "stechend",
     "freq_rank": 36443,
-    "study_order": 1465,
+    "study_order": 1594,
     "id": "md-084",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2238,7 +2310,7 @@
     "notes": "Standard welcome chunk. 'auf Ihr Zimmer' = direction (Akk).",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 1383,
+    "study_order": 1405,
     "id": "md-085",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2281,7 +2353,7 @@
     "notes": "'dabeihaben' = to have with you; 'Haben Sie … dabei?' is very common.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 7847,
+    "study_order": 7971,
     "id": "md-086",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2325,7 +2397,7 @@
     "notes": "'seit' + Dativ for something still going on: 'seit zwei Tagen'.",
     "common_mistake": "Saying 'für zwei Tage' instead of 'seit zwei Tagen' for ongoing duration.",
     "tier": "common",
-    "study_order": 1155,
+    "study_order": 1174,
     "id": "md-087",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2370,7 +2442,7 @@
     "notes": "'als ob' + Konjunktiv II; in speech indicative is common. Helps patients describe pain by image.",
     "common_mistake": "Using 'wenn' instead of 'als ob': 'Es fühlt sich an, wenn …'.",
     "tier": "common",
-    "study_order": 234,
+    "study_order": 237,
     "id": "md-088",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2415,7 +2487,7 @@
     "notes": "Patient speech; 'aushalten' = to endure. Take it seriously and ask for the pain scale.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3391,
+    "study_order": 3444,
     "id": "md-089",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2459,7 +2531,7 @@
     "notes": "helfen + Dativ + 'bei' + noun: 'beim' = bei + dem (nominalised verb).",
     "common_mistake": "Saying 'Ich helfe Sie': helfen takes the Dativ, so 'Ich helfe Ihnen'.",
     "tier": "common",
-    "study_order": 2443,
+    "study_order": 2482,
     "id": "md-090",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2504,7 +2576,7 @@
     "notes": "Call button: Klingel or Rufknopf. Say it kindly; patients should not feel a burden.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2910,
+    "study_order": 2956,
     "id": "md-091",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2548,7 +2620,7 @@
     "notes": "'lieber' offers a choice and keeps the patient's independence.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1307,
+    "study_order": 1328,
     "id": "md-092",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2592,7 +2664,7 @@
     "notes": "Culture-sensitive care: ask, never assume. Konjunktiv II keeps it polite.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1167,
+    "study_order": 1185,
     "id": "md-093",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2636,7 +2708,7 @@
     "notes": "Patient speech. Also: 'Mir ist der Appetit vergangen' (lost my appetite).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1824,
+    "study_order": 1853,
     "id": "md-094",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2679,7 +2751,7 @@
     "notes": "No 'gehen' needed: 'Ich muss auf die Toilette.' Informal: 'Ich muss mal.'",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1496,
+    "study_order": 1520,
     "id": "md-095",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2722,7 +2794,7 @@
     "notes": "Idiom (zutun, zugetan). Patient speech; do not translate word for word.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5018,
+    "study_order": 5098,
     "id": "md-096",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2766,7 +2838,7 @@
     "notes": "Reassures without making promises. 'es geht jemandem so' = same for others.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 247,
+    "study_order": 251,
     "id": "md-097",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2810,7 +2882,7 @@
     "notes": "Reassures anxious patients when you leave the room; say when you return.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 18,
+    "study_order": 19,
     "id": "md-098",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2854,7 +2926,7 @@
     "notes": "Patient speech; a warning sign for communication. Opposite: 'sich gut aufgehoben fühlen'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 928,
+    "study_order": 943,
     "id": "md-099",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2898,7 +2970,7 @@
     "notes": "Common among older patients; answer kindly. 'fallen' takes the Dativ here.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1572,
+    "study_order": 1596,
     "id": "md-100",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2942,7 +3014,7 @@
     "notes": "'peinlich' + Dativ person. False friend: it means embarrassing, not painful (schmerzhaft).",
     "common_mistake": "Thinking 'peinlich' means painful; it means embarrassing.",
     "tier": "common",
-    "study_order": 777,
+    "study_order": 789,
     "id": "md-101",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -2987,7 +3059,7 @@
     "notes": "'schiefgehen' is one word, with sein: 'ist schiefgegangen'. Invite the patient to talk.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 5411,
+    "study_order": 5497,
     "id": "md-102",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3031,7 +3103,7 @@
     "notes": "Reflexive with Dativ: 'ich überlege mir'. A patient asking for time is entitled to it.",
     "common_mistake": "Using Akkusativ: 'ich überlege mich' instead of 'ich überlege mir'.",
     "tier": "common",
-    "study_order": 461,
+    "study_order": 468,
     "id": "md-103",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3076,7 +3148,7 @@
     "notes": "Formal register; 'zurückziehen' also works. State it calmly, it is the patient's right.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 4046,
+    "study_order": 4110,
     "id": "md-104",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3120,7 +3192,7 @@
     "notes": "'einverstanden sein mit + Dativ'. Never press; offer time and questions first.",
     "common_mistake": "Using 'von' or 'zu' with einverstanden: it is 'mit' + Dativ.",
     "tier": "common",
-    "study_order": 1699,
+    "study_order": 1726,
     "id": "md-105",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3165,7 +3237,7 @@
     "notes": "Also works between colleagues. 'Bescheid' is a capitalised noun here; add the Dativ: 'Sagen Sie mir Bescheid'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 663,
+    "study_order": 673,
     "id": "md-106",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3209,7 +3281,7 @@
     "notes": "benachrichtigen + Akk. Ask first, so the patient decides who is informed.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3870,
+    "study_order": 3931,
     "id": "md-107",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3253,7 +3325,7 @@
     "notes": "'Entschuldigen Sie + Akk' without 'für'. Acknowledge the complaint before explaining.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2834,
+    "study_order": 2879,
     "id": "md-108",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3297,7 +3369,7 @@
     "notes": "Patient speech. 'Es zieht' needs no subject noun; 'Zugluft' is the noun.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 146,
+    "study_order": 148,
     "id": "md-109",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3341,7 +3413,7 @@
     "notes": "Announce the change instead of suddenly shouting; speaking clearly helps more than volume.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2152,
+    "study_order": 2186,
     "id": "md-110",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3385,7 +3457,7 @@
     "notes": "Gentle orientation question; answer calmly if the patient does not know, do not quiz.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 44,
+    "study_order": 45,
     "id": "md-111",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3429,7 +3501,7 @@
     "notes": "Short, calm sentences for frightened or confused patients; repeat if needed.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 82,
+    "study_order": 83,
     "id": "md-112",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3473,7 +3545,7 @@
     "notes": "Ask neutrally; also 'aus kulturellen Gründen' or 'wegen Unverträglichkeiten'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2291,
+    "study_order": 2328,
     "id": "md-113",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3517,7 +3589,7 @@
     "notes": "Discharge talk. Relative clause with 'der' (nominative: jemand kann helfen).",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 184,
+    "study_order": 186,
     "id": "md-114",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3561,7 +3633,7 @@
     "notes": "'nach Hause' = direction, 'zu Hause' = place. 'dürfen' needs no 'gehen'.",
     "common_mistake": "Mixing zu Hause (where) and nach Hause (where to).",
     "tier": "core",
-    "study_order": 210,
+    "study_order": 213,
     "id": "md-115",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3608,13 +3680,16 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 45171,
-    "study_order": 1113,
+    "study_order": 1216,
     "id": "md-116",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.73
+    "zipf": 3.73,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -3655,7 +3730,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 44954,
-    "study_order": 5584,
+    "study_order": 5842,
     "id": "md-117",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3701,7 +3776,7 @@
     "notes": "Used as a mass noun; for single items say 'ein Faden' or 'eine Naht'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 7591,
+    "study_order": 7823,
     "id": "md-118",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3748,13 +3823,16 @@
     "notes": "Usually plural in documentation.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 5396,
+    "study_order": 5654,
     "id": "md-119",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.23
+    "zipf": 2.23,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -3794,13 +3872,16 @@
     "notes": "When describing it, give amount, colour and smell.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 7700,
+    "study_order": 7928,
     "id": "md-120",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 1.5
+    "zipf": 1.5,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -3840,7 +3921,7 @@
     "notes": "Often just 'Klammern' on the ward; stitches are 'Fäden'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 4798,
+    "study_order": 5050,
     "id": "md-121",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3886,7 +3967,7 @@
     "notes": "Mass noun, no plural in practice. Abbreviation: ZSVA = central sterile supply department.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5914,
+    "study_order": 6190,
     "id": "md-122",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3933,7 +4014,7 @@
     "notes": "Also seen as 'Instrumentiertisch'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 2070,
+    "study_order": 2263,
     "id": "md-123",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -3980,7 +4061,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 12522,
-    "study_order": 510,
+    "study_order": 539,
     "id": "md-124",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4026,7 +4107,7 @@
     "notes": "Short form: 'Zählung'. Tupfer = small swabs, Kompressen = gauze pads.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6038,
+    "study_order": 6310,
     "id": "md-125",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4071,7 +4152,7 @@
     "notes": "'Blutung' alone is more general. Verb: nachbluten.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6120,
+    "study_order": 6388,
     "id": "md-126",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4117,19 +4198,22 @@
     "notes": "Prevention is a hospital topic: Hygiene, Händedesinfektion, steriles Arbeiten.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5683,
+    "study_order": 5946,
     "id": "md-127",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.15
+    "zipf": 2.15,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "noun",
     "de": "Thromboseprophylaxe",
     "article": "die",
-    "plural": "–",
+    "plural": "Thromboseprophylaxen",
     "cefr": "B2",
     "domain": "medical",
     "topic": "Prevention & Aids",
@@ -4163,14 +4247,17 @@
     "notes": "Often shortened to 'Thrombo-Prophylaxe'. One of the classic Prophylaxen in German nursing.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 7239,
+    "study_order": 7481,
     "id": "md-128",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
+    "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary. Plural added from the nursing textbook word list (December 2026).",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 1.68
+    "zipf": 1.68,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -4210,13 +4297,17 @@
     "notes": "After surgery you also hear 'Thrombosestrumpf' or 'MTS'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6018,
+    "study_order": 6289,
     "id": "md-129",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.05
+    "zipf": 2.05,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -4256,7 +4347,7 @@
     "notes": "Orthese supports a body part; a Prothese replaces one.",
     "common_mistake": "Mixing up Orthese (support) and Prothese (replacement of a body part).",
     "tier": "specialist",
-    "study_order": 5880,
+    "study_order": 6154,
     "id": "md-130",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4303,7 +4394,7 @@
     "notes": "Hospitals in Germany are legally obliged to plan discharge; Sozialdienst and nursing usually work together.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8227,
+    "study_order": 8435,
     "id": "md-131",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4350,13 +4441,17 @@
     "notes": "Verband = whole dressing; Wundauflage = pad on the wound; Pflaster = adhesive plaster.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6057,
+    "study_order": 6327,
     "id": "md-132",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.04
+    "zipf": 2.04,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -4396,7 +4491,7 @@
     "notes": "Mass noun. Synonym: Verbandstoffe.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 5495,
+    "study_order": 5753,
     "id": "md-133",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4443,13 +4538,16 @@
     "common_mistake": "",
     "tier": "core",
     "freq_rank": 18961,
-    "study_order": 2196,
+    "study_order": 2398,
     "id": "md-134",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.2
+    "zipf": 3.2,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -4490,13 +4588,17 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 8771,
-    "study_order": 471,
+    "study_order": 494,
     "id": "md-135",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 4.21
+    "zipf": 4.21,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -4537,7 +4639,7 @@
     "common_mistake": "",
     "tier": "specialist",
     "freq_rank": 21947,
-    "study_order": 1128,
+    "study_order": 1229,
     "id": "md-136",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4584,7 +4686,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 37069,
-    "study_order": 3326,
+    "study_order": 3570,
     "id": "md-137",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4635,13 +4737,16 @@
     "reflexive": false,
     "valency": "jemanden (Akk) an etwas (Dat)",
     "freq_rank": 5412,
-    "study_order": 680,
+    "study_order": 723,
     "id": "md-138",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 4.01
+    "zipf": 4.01,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -4685,7 +4790,7 @@
     "separable": true,
     "reflexive": false,
     "valency": "etwas (Akk)",
-    "study_order": 7160,
+    "study_order": 7407,
     "id": "md-139",
     "cloze": "lagern",
     "reviewed": false,
@@ -4736,13 +4841,16 @@
     "reflexive": false,
     "valency": "etwas (Akk) mit etwas (Dat)",
     "freq_rank": 16993,
-    "study_order": 769,
+    "study_order": 816,
     "id": "md-140",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "de",
-    "zipf": 3.95
+    "zipf": 3.95,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -4787,14 +4895,17 @@
     "reflexive": false,
     "valency": "etwas (Akk) mit etwas (Dat)",
     "freq_rank": 27519,
-    "study_order": 2171,
+    "study_order": 2373,
     "id": "md-141",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.21
+    "zipf": 3.21,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -4838,7 +4949,7 @@
     "separable": false,
     "reflexive": false,
     "valency": "bei etwas (Dat)",
-    "study_order": 5109,
+    "study_order": 5368,
     "id": "md-142",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4888,13 +4999,16 @@
     "separable": true,
     "reflexive": false,
     "valency": "jemandem (Dat) etwas (Akk)",
-    "study_order": 7268,
+    "study_order": 7509,
     "id": "md-143",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 1.67
+    "zipf": 1.67,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -4938,7 +5052,7 @@
     "separable": true,
     "reflexive": false,
     "valency": "etwas (Akk)",
-    "study_order": 3060,
+    "study_order": 3308,
     "id": "md-144",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -4989,7 +5103,7 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "freq_rank": 7947,
-    "study_order": 742,
+    "study_order": 787,
     "id": "md-145",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5040,13 +5154,17 @@
     "reflexive": false,
     "valency": "etwas (Akk) mit etwas (Dat)",
     "freq_rank": 3600,
-    "study_order": 25,
+    "study_order": 22,
     "id": "md-146",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 5.06
+    "zipf": 5.06,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -5091,12 +5209,15 @@
     "reflexive": false,
     "valency": "etwas (Akk) mit etwas (Dat)",
     "freq_rank": 13167,
-    "study_order": 1111,
+    "study_order": 1211,
     "id": "md-147",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "zipf": 3.73
+    "zipf": 3.73,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -5141,7 +5262,7 @@
     "reflexive": false,
     "valency": "jemanden (Akk) in etwas (Akk)",
     "freq_rank": 31952,
-    "study_order": 2563,
+    "study_order": 2786,
     "id": "md-148",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5192,13 +5313,17 @@
     "reflexive": false,
     "valency": "jemanden (Akk) auf/in etwas (Akk)",
     "freq_rank": 4681,
-    "study_order": 243,
+    "study_order": 248,
     "id": "md-149",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "common_mistake_lang": "en",
-    "zipf": 4.5
+    "zipf": 4.5,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -5242,7 +5367,7 @@
     "separable": true,
     "reflexive": false,
     "valency": "etwas (Akk)",
-    "study_order": 4547,
+    "study_order": 4800,
     "id": "md-150",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5293,7 +5418,7 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "freq_rank": 18469,
-    "study_order": 1359,
+    "study_order": 1480,
     "id": "md-151",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5343,7 +5468,7 @@
     "separable": true,
     "reflexive": false,
     "valency": "-",
-    "study_order": 9430,
+    "study_order": 9592,
     "id": "md-152",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5392,7 +5517,7 @@
     "separable": false,
     "reflexive": true,
     "valency": "(an etwas (Dat))",
-    "study_order": 1199,
+    "study_order": 1314,
     "id": "md-153",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5442,7 +5567,7 @@
     "separable": false,
     "reflexive": false,
     "valency": "-",
-    "study_order": 3283,
+    "study_order": 3530,
     "id": "md-154",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5493,14 +5618,17 @@
     "reflexive": false,
     "valency": "-",
     "freq_rank": 32581,
-    "study_order": 2367,
+    "study_order": 2584,
     "id": "md-155",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.13
+    "zipf": 3.13,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -5545,7 +5673,7 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "freq_rank": 7840,
-    "study_order": 386,
+    "study_order": 399,
     "id": "md-156",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5595,13 +5723,16 @@
     "reflexive": false,
     "valency": "jemandem (Dat) etwas (Akk)",
     "freq_rank": 4616,
-    "study_order": 212,
+    "study_order": 210,
     "id": "md-157",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 4.56
+    "zipf": 4.56,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -5651,7 +5782,10 @@
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "zipf": 5.08
+    "zipf": 5.08,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -5696,7 +5830,7 @@
     "reflexive": false,
     "valency": "etwas (Akk) bei jemandem (Dat)",
     "freq_rank": 16632,
-    "study_order": 1141,
+    "study_order": 1248,
     "id": "md-159",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5747,7 +5881,7 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "freq_rank": 28601,
-    "study_order": 847,
+    "study_order": 897,
     "id": "md-160",
     "cloze": "stellen",
     "reviewed": false,
@@ -5794,14 +5928,18 @@
     "tier": "common",
     "opposite": "unsteril",
     "freq_rank": 26122,
-    "study_order": 1726,
+    "study_order": 1870,
     "id": "md-161",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.41
+    "zipf": 3.41,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "adj",
@@ -5840,7 +5978,7 @@
     "common_mistake": "",
     "tier": "common",
     "opposite": "postoperativ",
-    "study_order": 5619,
+    "study_order": 5879,
     "id": "md-162",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5884,7 +6022,7 @@
     "common_mistake": "",
     "tier": "specialist",
     "opposite": "präoperativ",
-    "study_order": 5769,
+    "study_order": 6033,
     "id": "md-163",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -5929,13 +6067,16 @@
     "common_mistake": "",
     "tier": "core",
     "opposite": "reizlos",
-    "study_order": 3230,
+    "study_order": 3478,
     "id": "md-164",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.83
+    "zipf": 2.83,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -5973,12 +6114,15 @@
     "notes": "Noun: Eiter (der). Verb: eitern.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3638,
+    "study_order": 3886,
     "id": "md-165",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "zipf": 2.72
+    "zipf": 2.72,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "adj",
@@ -6016,7 +6160,7 @@
     "notes": "Documentation term; pronounced 'se-RÖS'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 6296,
+    "study_order": 6563,
     "id": "md-166",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6060,7 +6204,7 @@
     "common_mistake": "",
     "tier": "specialist",
     "opposite": "trocken",
-    "study_order": 7105,
+    "study_order": 7351,
     "id": "md-167",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6105,7 +6249,7 @@
     "common_mistake": "",
     "tier": "common",
     "opposite": "gerötet",
-    "study_order": 6756,
+    "study_order": 7017,
     "id": "md-168",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6150,7 +6294,7 @@
     "tier": "common",
     "opposite": "steril",
     "freq_rank": 23047,
-    "study_order": 2183,
+    "study_order": 2383,
     "id": "md-169",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6195,7 +6339,7 @@
     "tier": "common",
     "opposite": "haltbar",
     "freq_rank": 6854,
-    "study_order": 696,
+    "study_order": 736,
     "id": "md-170",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6241,12 +6385,15 @@
     "tier": "common",
     "opposite": "nicht ansprechbar",
     "freq_rank": 30991,
-    "study_order": 2321,
+    "study_order": 2537,
     "id": "md-171",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "zipf": 3.15
+    "zipf": 3.15,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "adj",
@@ -6285,7 +6432,7 @@
     "common_mistake": "",
     "tier": "specialist",
     "opposite": "kreislaufinstabil",
-    "study_order": 3159,
+    "study_order": 3407,
     "id": "md-172",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6330,7 +6477,7 @@
     "common_mistake": "",
     "tier": "common",
     "opposite": "mit Komplikationen",
-    "study_order": 6223,
+    "study_order": 6491,
     "id": "md-173",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6374,7 +6521,7 @@
     "notes": "Colloquial: 'Braunüle'. Formal: 'Venenverweilkanüle'.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 651,
+    "study_order": 661,
     "id": "md-174",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6417,7 +6564,7 @@
     "notes": "Colloquial and standard on wards. Formal: Fadenentfernung.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2204,
+    "study_order": 2239,
     "id": "md-175",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6461,7 +6608,7 @@
     "notes": "Perfect with 'sein': ist aufgewacht. 'erwachen' is more formal.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4248,
+    "study_order": 4316,
     "id": "md-176",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6505,7 +6652,7 @@
     "notes": "Opposite: unsteril arbeiten. Often paired with 'aseptisch'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4412,
+    "study_order": 4481,
     "id": "md-177",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6549,7 +6696,7 @@
     "notes": "Separable: 'bereitet ... vor'. Noun: OP-Vorbereitung.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1547,
+    "study_order": 1571,
     "id": "md-178",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6592,7 +6739,7 @@
     "notes": "'der OP' = the theatre, 'die OP' = the operation.",
     "common_mistake": "Mixing up der OP (room) and die OP (operation): 'in den OP' vs 'nach der OP'.",
     "tier": "common",
-    "study_order": 525,
+    "study_order": 533,
     "id": "md-179",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6637,7 +6784,7 @@
     "notes": "Part of the WHO surgical safety checklist; also just 'Time-out'. Separable: 'führt ... durch'.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 2114,
+    "study_order": 2148,
     "id": "md-180",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6681,7 +6828,7 @@
     "notes": "'durchfeuchtet' = fluid, 'durchnässt' = very wet. Often followed by 'Bescheid sagen'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 8465,
+    "study_order": 8599,
     "id": "md-181",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6725,7 +6872,7 @@
     "notes": "Also used in shops. Negative form: 'nicht mehr auf Lager'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 360,
+    "study_order": 366,
     "id": "md-182",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6769,7 +6916,7 @@
     "notes": "Separable: 'stellt ... sicher'. Formal register; used in discharge letters.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 9538,
+    "study_order": 9689,
     "id": "md-183",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6813,7 +6960,7 @@
     "notes": "Separable: 'schaltet ... ein'. 'einschalten' also means to switch on.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 5385,
+    "study_order": 5470,
     "id": "md-184",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6857,7 +7004,7 @@
     "notes": "Short: AHB. Everyday: 'Reha'. Separable: 'leitet ... ein'. Needs approval by the insurer.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 8843,
+    "study_order": 8983,
     "id": "md-185",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6901,7 +7048,7 @@
     "notes": "A Sanitätshaus sells aids (stockings, braces, crutches); the doctor prescribes them as Hilfsmittel.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 9613,
+    "study_order": 9765,
     "id": "md-186",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6945,7 +7092,7 @@
     "notes": "Typical formal chunk: prüfen/kontrollieren + auf + Akk.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2823,
+    "study_order": 2867,
     "id": "md-187",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -6989,7 +7136,7 @@
     "notes": "Separable: 'hält ... ein'. 'beachten' is a close synonym.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 6381,
+    "study_order": 6482,
     "id": "md-188",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7036,13 +7183,17 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 17877,
-    "study_order": 2169,
+    "study_order": 2370,
     "id": "md-189",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.21
+    "zipf": 3.21,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -7083,13 +7234,16 @@
     "common_mistake": "",
     "tier": "core",
     "freq_rank": 10295,
-    "study_order": 1093,
+    "study_order": 1188,
     "id": "md-190",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.74
+    "zipf": 3.74,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -7134,7 +7288,7 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "freq_rank": 11752,
-    "study_order": 819,
+    "study_order": 862,
     "id": "md-191",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7178,7 +7332,7 @@
     "notes": "Noun: Verbandswechsel. 'wechseln' takes Akk.",
     "common_mistake": "",
     "tier": "core",
-    "study_order": 1079,
+    "study_order": 1096,
     "id": "md-192",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7223,14 +7377,17 @@
     "notes": "Part of the Pflegeprozess; the plan is usually kept in the digital patient file.",
     "common_mistake": "Not 'Pflegeplan' for the process: Pflegeplanung is the activity, Pflegeplan the document.",
     "tier": "common",
-    "study_order": 6692,
+    "study_order": 6952,
     "id": "md-193",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 1.86
+    "zipf": 1.86,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -7270,13 +7427,16 @@
     "notes": "Entries should be factual and neutral; avoid judgements like 'unfreundlich'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 9010,
+    "study_order": 9189,
     "id": "md-194",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 1.02
+    "zipf": 1.02,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -7320,7 +7480,7 @@
     "separable": true,
     "reflexive": false,
     "valency": "etwas (Akk)",
-    "study_order": 2647,
+    "study_order": 2871,
     "id": "md-195",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7366,7 +7526,7 @@
     "notes": "Also 'Standard' or 'SOP' in hospitals. It is the document, not a doctor's order (that is 'Anordnung').",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 7462,
+    "study_order": 7696,
     "id": "md-196",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7413,14 +7573,17 @@
     "common_mistake": "",
     "tier": "core",
     "freq_rank": 14325,
-    "study_order": 1546,
+    "study_order": 1679,
     "id": "md-197",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.48
+    "zipf": 3.48,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -7461,7 +7624,7 @@
     "common_mistake": "Saying 'Ich habe schwindelig'; correct are 'Mir ist schwindelig' or 'Ich habe Schwindel'.",
     "tier": "core",
     "freq_rank": 7519,
-    "study_order": 1303,
+    "study_order": 1426,
     "id": "md-198",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7469,7 +7632,10 @@
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.61
+    "zipf": 3.61,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -7510,7 +7676,7 @@
     "common_mistake": "",
     "tier": "core",
     "freq_rank": 32082,
-    "study_order": 2480,
+    "study_order": 2707,
     "id": "md-199",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7558,7 +7724,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 43042,
-    "study_order": 3385,
+    "study_order": 3633,
     "id": "md-200",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7571,7 +7737,7 @@
     "type": "noun",
     "de": "Juckreiz",
     "article": "der",
-    "plural": "–",
+    "plural": "Juckreize",
     "cefr": "B2",
     "domain": "medical",
     "topic": "Symptoms",
@@ -7606,13 +7772,17 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 38056,
-    "study_order": 3025,
+    "study_order": 3270,
     "id": "md-201",
     "reviewed": false,
-    "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
+    "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary. Plural added from the nursing textbook word list (December 2026).",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "zipf": 2.9
+    "zipf": 2.9,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -7652,14 +7822,18 @@
     "notes": "Everyday: 'Er hat keinen Appetit'. Medical note: 'Inappetenz'. Do not confuse with Anorexia nervosa.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 4161,
+    "study_order": 4412,
     "id": "md-202",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.58
+    "zipf": 2.58,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -7700,7 +7874,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 22981,
-    "study_order": 2214,
+    "study_order": 2420,
     "id": "md-203",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7748,7 +7922,7 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 21089,
-    "study_order": 2627,
+    "study_order": 2847,
     "id": "md-204",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -7796,12 +7970,15 @@
     "common_mistake": "",
     "tier": "core",
     "freq_rank": 13607,
-    "study_order": 1255,
+    "study_order": 1382,
     "id": "md-205",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "zipf": 3.64
+    "zipf": 3.64,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -7842,12 +8019,15 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 39112,
-    "study_order": 1202,
+    "study_order": 1317,
     "id": "md-206",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "zipf": 3.67
+    "zipf": 3.67,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -7888,12 +8068,16 @@
     "common_mistake": "",
     "tier": "specialist",
     "freq_rank": 32492,
-    "study_order": 2978,
+    "study_order": 3226,
     "id": "md-207",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "zipf": 2.92
+    "zipf": 2.92,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -7934,13 +8118,16 @@
     "common_mistake": "",
     "tier": "specialist",
     "freq_rank": 42959,
-    "study_order": 2224,
+    "study_order": 2429,
     "id": "md-208",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.19
+    "zipf": 3.19,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -7981,13 +8168,16 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 18473,
-    "study_order": 2993,
+    "study_order": 3240,
     "id": "md-209",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.91
+    "zipf": 2.91,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8028,13 +8218,17 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 36331,
-    "study_order": 3713,
+    "study_order": 3960,
     "id": "md-210",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.7
+    "zipf": 2.7,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -8074,12 +8268,15 @@
     "notes": "Also 'Blutentnahme' (more formal). The action: 'Blut abnehmen'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4185,
+    "study_order": 4439,
     "id": "md-211",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "zipf": 2.57
+    "zipf": 2.57,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8120,14 +8317,18 @@
     "common_mistake": "Using 'Befund' when you mean 'Diagnose'.",
     "tier": "common",
     "freq_rank": 17354,
-    "study_order": 982,
+    "study_order": 1057,
     "id": "md-212",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.8
+    "zipf": 3.8,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -8167,7 +8368,7 @@
     "notes": "Short forms: 'das Röntgen', 'das Röntgenbild'. The machine: 'Röntgengerät'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3027,
+    "study_order": 3275,
     "id": "md-213",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -8213,14 +8414,17 @@
     "common_mistake": "Saying 'Allergie zu' (like 'allergy to'); correct is 'Allergie gegen'.",
     "tier": "common",
     "freq_rank": 15092,
-    "study_order": 1157,
+    "study_order": 1262,
     "id": "md-214",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.7
+    "zipf": 3.7,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8260,13 +8464,16 @@
     "notes": "Intolerance is not an allergy (no immune reaction). Related: Laktoseintoleranz. Verb: vertragen.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 3224,
+    "study_order": 3473,
     "id": "md-215",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.84
+    "zipf": 2.84,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8307,13 +8514,16 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 7927,
-    "study_order": 929,
+    "study_order": 1000,
     "id": "md-216",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 3.82
+    "zipf": 3.82,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8354,14 +8564,17 @@
     "common_mistake": "Mixing it up with 'Herzstillstand' (cardiac arrest) or 'Herzschwäche' (heart failure).",
     "tier": "core",
     "freq_rank": 4588,
-    "study_order": 922,
+    "study_order": 992,
     "id": "md-217",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "de",
     "common_mistake_lang": "en",
-    "zipf": 3.82
+    "zipf": 3.82,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8402,13 +8615,16 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 5350,
-    "study_order": 972,
+    "study_order": 1048,
     "id": "md-218",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 3.8
+    "zipf": 3.8,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8449,13 +8665,16 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 10557,
-    "study_order": 862,
+    "study_order": 924,
     "id": "md-219",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 3.87
+    "zipf": 3.87,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8496,12 +8715,15 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 13166,
-    "study_order": 1720,
+    "study_order": 1867,
     "id": "md-220",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
-    "zipf": 3.41
+    "zipf": 3.41,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8541,14 +8763,17 @@
     "notes": "Patients say 'Zuckerkrankheit' or 'Zucker'. Notes and letters: 'Diabetes mellitus (DM)'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 4516,
+    "study_order": 4771,
     "id": "md-221",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 2.48
+    "zipf": 2.48,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "noun",
@@ -8589,13 +8814,17 @@
     "common_mistake": "",
     "tier": "common",
     "freq_rank": 31442,
-    "study_order": 2356,
+    "study_order": 2574,
     "id": "md-222",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "plural_note": "no plural",
     "tier_basis": "ai_estimate",
-    "zipf": 3.13
+    "zipf": 3.13,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "noun",
@@ -8636,7 +8865,7 @@
     "common_mistake": "",
     "tier": "specialist",
     "freq_rank": 47228,
-    "study_order": 4740,
+    "study_order": 4988,
     "id": "md-223",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -8682,7 +8911,7 @@
     "notes": "Everyday term; medical: Gastroenteritis. It is not influenza. Colleagues also say 'Magen-Darm-Infekt'.",
     "common_mistake": "Thinking it is real flu; 'Grippe' alone is influenza, this illness is a different infection.",
     "tier": "common",
-    "study_order": 1675,
+    "study_order": 1820,
     "id": "md-224",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -8735,7 +8964,7 @@
     "reflexive": true,
     "valency": "sich (Akk)",
     "freq_rank": 2644,
-    "study_order": 332,
+    "study_order": 347,
     "id": "md-225",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -8787,14 +9016,17 @@
     "reflexive": false,
     "valency": "(etwas (Akk))",
     "freq_rank": 18546,
-    "study_order": 1423,
+    "study_order": 1552,
     "id": "md-226",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.55
+    "zipf": 3.55,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -8839,13 +9071,16 @@
     "reflexive": false,
     "valency": "(vor etwas (Dat))",
     "freq_rank": 8372,
-    "study_order": 909,
+    "study_order": 976,
     "id": "md-227",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 3.83
+    "zipf": 3.83,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -8890,7 +9125,7 @@
     "reflexive": false,
     "valency": "vor etwas (Dat)",
     "freq_rank": 7073,
-    "study_order": 845,
+    "study_order": 895,
     "id": "md-228",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -8941,7 +9176,7 @@
     "reflexive": false,
     "valency": "(an etwas (Dat))",
     "freq_rank": 38418,
-    "study_order": 2336,
+    "study_order": 2550,
     "id": "md-229",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -8993,14 +9228,18 @@
     "reflexive": false,
     "valency": "es juckt (jemanden/jemandem)",
     "freq_rank": 17127,
-    "study_order": 1667,
+    "study_order": 1812,
     "id": "md-230",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.43
+    "zipf": 3.43,
+    "textbooks": [
+      "fokus",
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -9045,7 +9284,7 @@
     "reflexive": false,
     "valency": "(es brennt …)",
     "freq_rank": 3993,
-    "study_order": 354,
+    "study_order": 367,
     "id": "md-231",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9096,14 +9335,17 @@
     "reflexive": false,
     "valency": "(es sticht + place)",
     "freq_rank": 7263,
-    "study_order": 564,
+    "study_order": 596,
     "id": "md-232",
     "cloze": "sticht",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "common_mistake_lang": "en",
-    "zipf": 4.1
+    "zipf": 4.1,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "verb",
@@ -9148,7 +9390,7 @@
     "reflexive": false,
     "valency": "(auf etwas (Akk))",
     "freq_rank": 25098,
-    "study_order": 1703,
+    "study_order": 1849,
     "id": "md-233",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9199,7 +9441,7 @@
     "reflexive": false,
     "valency": "",
     "freq_rank": 30133,
-    "study_order": 2066,
+    "study_order": 2259,
     "id": "md-234",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9250,13 +9492,16 @@
     "reflexive": true,
     "valency": "sich (Akk) an etwas (Dat)",
     "freq_rank": 32970,
-    "study_order": 1433,
+    "study_order": 1562,
     "id": "md-235",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 3.54
+    "zipf": 3.54,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -9300,7 +9545,7 @@
     "separable": false,
     "reflexive": true,
     "valency": "sich (Dat) etwas (Akk)",
-    "study_order": 4605,
+    "study_order": 4858,
     "id": "md-236",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9352,7 +9597,7 @@
     "reflexive": true,
     "valency": "sich (Akk)",
     "freq_rank": 20282,
-    "study_order": 2084,
+    "study_order": 2281,
     "id": "md-237",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9404,7 +9649,7 @@
     "reflexive": false,
     "valency": "jemanden / jemandem etwas (Akk)",
     "freq_rank": 14276,
-    "study_order": 1355,
+    "study_order": 1477,
     "id": "md-238",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9455,7 +9700,7 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "freq_rank": 36382,
-    "study_order": 2801,
+    "study_order": 3035,
     "id": "md-239",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9506,7 +9751,7 @@
     "reflexive": false,
     "valency": "etwas (Akk)",
     "freq_rank": 15066,
-    "study_order": 1603,
+    "study_order": 1745,
     "id": "md-240",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9557,7 +9802,7 @@
     "reflexive": false,
     "valency": "jemanden / etwas (Akk)",
     "freq_rank": 15754,
-    "study_order": 1285,
+    "study_order": 1409,
     "id": "md-241",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9606,12 +9851,15 @@
     "separable": false,
     "reflexive": false,
     "valency": "jemanden (Akk)",
-    "study_order": 3067,
+    "study_order": 3314,
     "id": "md-242",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
-    "zipf": 2.89
+    "zipf": 2.89,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -9656,14 +9904,17 @@
     "reflexive": false,
     "valency": "über etwas (Akk)",
     "freq_rank": 6054,
-    "study_order": 336,
+    "study_order": 350,
     "id": "md-243",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 4.38
+    "zipf": 4.38,
+    "textbooks": [
+      "mib"
+    ]
   },
   {
     "type": "verb",
@@ -9708,14 +9959,17 @@
     "reflexive": false,
     "valency": "an etwas (Dat) / unter etwas (Dat)",
     "freq_rank": 1594,
-    "study_order": 94,
+    "study_order": 91,
     "id": "md-244",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 4.78
+    "zipf": 4.78,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -9754,14 +10008,17 @@
     "common_mistake": "Saying 'Ich bin schwindelig'; correct is 'Mir ist schwindelig'.",
     "tier": "core",
     "freq_rank": 9517,
-    "study_order": 2229,
+    "study_order": 2434,
     "id": "md-245",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 3.18
+    "zipf": 3.18,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -9803,13 +10060,16 @@
     "superlative": "am blassesten",
     "opposite": "gerötet",
     "freq_rank": 7196,
-    "study_order": 827,
+    "study_order": 872,
     "id": "md-246",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "frequency",
     "notes_lang": "en",
-    "zipf": 3.91
+    "zipf": 3.91,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -9847,7 +10107,7 @@
     "notes": "Milder than Atemnot; patients say 'außer Atem' or 'Ich komme schnell aus der Puste' (informal).",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 5098,
+    "study_order": 5357,
     "id": "md-247",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9893,7 +10153,7 @@
     "tier": "common",
     "comparative": "Burmese rendering is descriptive; please check.",
     "freq_rank": 6946,
-    "study_order": 1841,
+    "study_order": 2004,
     "id": "md-248",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9940,7 +10200,7 @@
     "tier": "core",
     "opposite": "bei Bewusstsein",
     "freq_rank": 4397,
-    "study_order": 1344,
+    "study_order": 1467,
     "id": "md-249",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -9987,7 +10247,7 @@
     "tier": "common",
     "opposite": "abgeschwollen",
     "freq_rank": 15290,
-    "study_order": 1767,
+    "study_order": 1911,
     "id": "md-250",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10034,7 +10294,7 @@
     "tier": "common",
     "opposite": "kräftig",
     "freq_rank": 13269,
-    "study_order": 1106,
+    "study_order": 1201,
     "id": "md-251",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10079,7 +10339,7 @@
     "common_mistake": "Saying 'allergisch zu' (like 'allergic to'); use 'gegen'.",
     "tier": "common",
     "freq_rank": 7149,
-    "study_order": 1290,
+    "study_order": 1416,
     "id": "md-252",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10126,13 +10386,16 @@
     "tier": "common",
     "opposite": "akut",
     "freq_rank": 38941,
-    "study_order": 534,
+    "study_order": 566,
     "id": "md-253",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "zipf": 4.14
+    "zipf": 4.14,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -10172,14 +10435,17 @@
     "tier": "common",
     "opposite": "chronisch",
     "freq_rank": 48966,
-    "study_order": 520,
+    "study_order": 549,
     "id": "md-254",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
     "common_mistake_lang": "en",
-    "zipf": 4.16
+    "zipf": 4.16,
+    "textbooks": [
+      "fokus"
+    ]
   },
   {
     "type": "adj",
@@ -10219,7 +10485,7 @@
     "tier": "common",
     "opposite": "gutartig",
     "freq_rank": 13525,
-    "study_order": 1171,
+    "study_order": 1275,
     "id": "md-255",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10263,7 +10529,7 @@
     "notes": "Report language; patients say 'Es tut weh, wenn man drückt'. Noun: Druckschmerz.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 3371,
+    "study_order": 3615,
     "id": "md-256",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10306,7 +10572,7 @@
     "notes": "Person is in the Dativ: mir, dir, ihm, ihr. Say 'Mir ist schlecht' for the same meaning.",
     "common_mistake": "Saying 'Ich bin übel'; this means 'I am nasty'. Use 'Mir ist übel'.",
     "tier": "core",
-    "study_order": 638,
+    "study_order": 648,
     "id": "md-257",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10351,7 +10617,7 @@
     "notes": "Idiom for a brief faint feeling on standing. Dativ: 'Mir/Ihr wird schwarz vor Augen'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 196,
+    "study_order": 199,
     "id": "md-258",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10395,7 +10661,7 @@
     "notes": "Patient version of 'Atemnot'. 'keine Luft bekommen' sounds more urgent.",
     "common_mistake": "Saying 'Ich habe schlechte Luft'; this means 'the air is bad'.",
     "tier": "core",
-    "study_order": 739,
+    "study_order": 751,
     "id": "md-259",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10440,7 +10706,7 @@
     "notes": "Lay term for Ödeme (medical). 'Wasser in der Lunge' = Lungenödem.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1206,
+    "study_order": 1225,
     "id": "md-260",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10484,7 +10750,7 @@
     "notes": "Person in Dativ, blood in Akkusativ. Passive: 'Blut wird abgenommen'. Noun: Blutabnahme.",
     "common_mistake": "Saying 'Blut nehmen'; you need the prefix: 'Blut abnehmen'.",
     "tier": "common",
-    "study_order": 1257,
+    "study_order": 1277,
     "id": "md-261",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10529,7 +10795,7 @@
     "notes": "Polite everyday wording; medical: urinieren / Miktion. Informal: 'pinkeln'. Strong verb: ließ, gelassen.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 56,
+    "study_order": 57,
     "id": "md-262",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10572,7 +10838,7 @@
     "notes": "'reagieren auf' + Akkusativ. For the allergy itself: 'Allergie gegen'.",
     "common_mistake": "Saying 'reagieren zu' or 'reagieren für' instead of 'reagieren auf'.",
     "tier": "common",
-    "study_order": 3453,
+    "study_order": 3508,
     "id": "md-263",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10617,7 +10883,7 @@
     "notes": "Use 'rufen' (rufen, rief, gerufen) with the person or service: 'den Arzt rufen'. The call itself: 'den Notruf wählen'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3189,
+    "study_order": 3239,
     "id": "md-264",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10661,7 +10927,7 @@
     "notes": "Alarm sentences are short: subject, place, problem. Noun for the event: Atemstillstand.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 3301,
+    "study_order": 3353,
     "id": "md-265",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10705,7 +10971,7 @@
     "notes": "Report chunk. In plain speech: 'Er antwortet nicht.' Noun 'die Ansprache' here means addressing someone.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 2948,
+    "study_order": 2995,
     "id": "md-266",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10749,7 +11015,7 @@
     "notes": "Spoken alarm is short: 'Notfall in Zimmer 8!'. Not the same as 'Notaufnahme' (emergency department).",
     "common_mistake": "Mixing up 'Notfall' (emergency) with 'Notaufnahme' (emergency department).",
     "tier": "common",
-    "study_order": 1396,
+    "study_order": 1418,
     "id": "md-267",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10794,7 +11060,7 @@
     "notes": "Everyday for a mild, short upset from food. Neutral word: 'Magenverstimmung'. Strong verb: verdarb, verdorben.",
     "common_mistake": "Treating 'verderben' as regular ('verderbt'); the participle is 'verdorben'.",
     "tier": "common",
-    "study_order": 3517,
+    "study_order": 3573,
     "id": "md-268",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10839,7 +11105,7 @@
     "notes": "Also a fixed pattern with Dativ: 'Mir ist der Fuß eingeschlafen'. 'einschlafen' takes 'sein'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 2255,
+    "study_order": 2290,
     "id": "md-269",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10883,7 +11149,7 @@
     "notes": "Both physical (feeling of a lump) and emotional (too moved to speak). Medical: Globusgefühl.",
     "common_mistake": "",
     "tier": "specialist",
-    "study_order": 4703,
+    "study_order": 4778,
     "id": "md-270",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
@@ -10927,7 +11193,7 @@
     "notes": "Literal (food) and figurative (worry). In records: 'Völlegefühl'.",
     "common_mistake": "",
     "tier": "common",
-    "study_order": 1094,
+    "study_order": 1111,
     "id": "md-271",
     "reviewed": false,
     "source_note": "AI-drafted by Claude (bulk batch, picked with a word-frequency list). Not checked by a native speaker or a dictionary.",
