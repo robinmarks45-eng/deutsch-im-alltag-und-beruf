@@ -1310,5 +1310,317 @@
     ],
     "common_mistakes": "Labelling the container after it leaves the room, or not repeating orientation markings back to the surgeon. Read back (closed loop), label at the point of removal and check the request form. Marking conventions differ between hospitals; follow your SOP.",
     "reviewed": false
+  },
+  {
+    "id": "dlg-021",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Repositioning an Older Patient with a Hip Fracture",
+    "title_de": "Umlagerung einer älteren Patientin mit Hüftfraktur",
+    "situation": "Trauma surgery OR. Fictional patient Frau Albrecht (84) with a femoral neck fracture is awake under spinal anaesthesia preparation and must be moved onto the OR table. She is in pain and frightened. You coordinate the move with a colleague.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Wir bewegen Sie jetzt",
+      "auf drei",
+      "Sagen Sie sofort, wenn",
+      "Ich polstere"
+    ],
+    "lines": [
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Frau Albrecht, wir bewegen Sie jetzt vom Bett auf den OP-Tisch. Das kann kurz wehtun, wir machen es so vorsichtig wie möglich.",
+        "en": "Mrs Albrecht, we're now moving you from the bed onto the operating table. It may hurt briefly; we'll be as careful as possible.",
+        "my": "ဖရောင်အယ်လ်ဘရက်ချ်၊ အခု ကုတင်ကနေ ခွဲစိတ်စားပွဲပေါ် ရွှေ့ပါမယ်။ ခဏ နာနိုင်ပေမယ့် တတ်နိုင်သမျှ ဂရုစိုက်ပြီး ရွှေ့ပါမယ်။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Oh nein, mein Bein tut so weh.",
+        "en": "Oh no, my leg hurts so much.",
+        "my": "အို၊ ခြေထောက် အရမ်းနာတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Das glaube ich Ihnen. Sagen Sie sofort, wenn es zu stark wird. Bitte legen Sie die Arme auf die Brust.",
+        "en": "I believe you. Tell me immediately if it gets too bad. Please put your arms on your chest.",
+        "my": "ယုံပါတယ်။ အရမ်းနာလာရင် ချက်ချင်း ပြောပါ။ လက်နှစ်ဖက်ကို ရင်ဘတ်ပေါ် တင်ထားပေးပါ။"
+      },
+      {
+        "speaker": "Kollege",
+        "de": "Ich halte das Bein, du nimmst den Oberkörper mit dem Rutschbrett.",
+        "en": "I'll hold the leg, you take the upper body with the slide board.",
+        "my": "ငါ ခြေထောက်ကို ကိုင်ထားမယ်၊ နင် ချော်ပြားနဲ့ ကိုယ်အပေါ်ပိုင်းကို ယူ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Gut. Wir bewegen auf drei: eins, zwei, drei.",
+        "en": "Good. We move on three: one, two, three.",
+        "my": "ကောင်းပြီ။ သုံးမှာ ရွှေ့မယ်၊ တစ်၊ နှစ်၊ သုံး။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Au! … Geht schon wieder.",
+        "en": "Ouch! … It's okay again.",
+        "my": "အား … ရပြီ ပြန်သက်သာသွားပြီ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Geschafft, Sie liegen jetzt auf dem Tisch. Ich polstere noch Ihre Fersen und den Ellenbogen, damit nichts drückt. Ist Ihnen kalt?",
+        "en": "Done, you're on the table now. I'll pad your heels and elbow so nothing presses. Are you cold?",
+        "my": "ပြီးပါပြီ၊ အခု စားပွဲပေါ် ရောက်ပါပြီ။ ဘာမှ မဖိမိအောင် ဖနောင့်နဲ့ တံတောင်ဆစ်ကို အုံ့ထားပေးပါမယ်။ ချမ်းလား။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Ein bisschen.",
+        "en": "A little.",
+        "my": "နည်းနည်း။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Dann bekommen Sie gleich eine Wärmedecke. Der Narkosearzt kommt jetzt zu Ihnen und erklärt den nächsten Schritt.",
+        "en": "Then you'll get a warming blanket right away. The anaesthetist is coming to you now and will explain the next step.",
+        "my": "ဒါဆို အနွေးစောင် ချက်ချင်း ယူပေးပါမယ်။ မေ့ဆေးဆရာဝန် အခု လာပြီး နောက်တစ်ဆင့်ကို ရှင်းပြပါလိမ့်မယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Wir lagern Sie jetzt gemeinsam um.",
+      "informal": "(zum Kollegen) Auf drei – eins, zwei, drei."
+    },
+    "alternatives": [
+      "Wir machen das ganz langsam.",
+      "Halten Sie sich bitte nicht am Rand fest."
+    ],
+    "common_mistakes": "Moving without announcing it, or counting differently from your colleague. Agree who counts and on which number you move. Pain relief before moving is the anaesthetist's decision; ask them if the patient is in severe pain.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-022",
+    "domain": "medical",
+    "cefr": "C1",
+    "title": "Preparing the OR for an Emergency Caesarean",
+    "title_de": "Saal für eine Notsectio vorbereiten",
+    "situation": "The phone rings: an emergency caesarean section is coming in about ten minutes. You (instrumenting nurse) and the circulating nurse split tasks quickly. Fictional scenario.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Ich übernehme",
+      "Kannst du bitte",
+      "Wir brauchen noch",
+      "Ist das Kinderreanimationsteam informiert"
+    ],
+    "lines": [
+      {
+        "speaker": "Springerin",
+        "de": "Notsectio, Kreißsaal, in zehn Minuten hier!",
+        "en": "Emergency C-section, delivery room, here in ten minutes!",
+        "my": "အရေးပေါ် ဗိုက်ခွဲမီးဖွား၊ မီးဖွားခန်းကနေ ဆယ်မိနစ်အတွင်း ရောက်မယ်!"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Okay. Ich übernehme den Tisch und wasche mich gleich. Kannst du bitte das Sectio-Sieb und die Kittel öffnen?",
+        "en": "Okay. I'll take the table and scrub right away. Can you please open the C-section tray and the gowns?",
+        "my": "ရပြီ။ စားပွဲကို ကျွန်မ ယူမယ်၊ ချက်ချင်း လက်ဆေးမယ်။ Sectio-Sieb နဲ့ ဝတ်ရုံတွေ ဖွင့်ပေးပါလား။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "Mach ich. Wärmebett für das Kind schalte ich auch an.",
+        "en": "Will do. I'll also switch on the infant warmer.",
+        "my": "လုပ်မယ်။ ကလေးအတွက် အနွေးကုတင်ကိုလည်း ဖွင့်ထားမယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Wir brauchen noch Bauchtücher und den Zählbogen. Zählen wir zusammen, sobald ich steril bin?",
+        "en": "We still need abdominal swabs and the count sheet. Shall we count together as soon as I'm sterile?",
+        "my": "Bauchtücher နဲ့ ရေတွက်စာရွက် လိုသေးတယ်။ ကျွန်မ sterile ဖြစ်တာနဲ့ အတူ ရေကြမလား။"
+      },
+      {
+        "speaker": "Springerin",
+        "de": "Ja, auch wenn es schnell gehen muss.",
+        "en": "Yes, even if it has to be quick.",
+        "my": "ဟုတ်တယ်၊ မြန်ရမယ်ဆိုရင်တောင်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ist das Kinderreanimationsteam informiert?",
+        "en": "Has the neonatal resuscitation team been informed?",
+        "my": "ကလေး အသက်ကယ်အဖွဲ့ကို အကြောင်းကြားပြီးပြီလား။"
+      },
+      {
+        "speaker": "Anästhesistin",
+        "de": "Ja, die Pädiatrie ist unterwegs. Die Patientin hat eine Spinalanästhesie abgelehnt, wir machen Vollnarkose.",
+        "en": "Yes, paediatrics is on the way. The patient declined spinal anaesthesia; we're doing general anaesthesia.",
+        "my": "ဟုတ်တယ်၊ ကလေးဆရာဝန်တွေ လာနေပြီ။ လူနာက Spinal မေ့ဆေး ငြင်းလို့ အပြည့်မေ့ဆေး ပေးမယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Verstanden. Dann bin ich in zwei Minuten fertig zum Zählen. Team-Time-out machen wir kurz, aber vollständig.",
+        "en": "Understood. Then I'll be ready to count in two minutes. We'll do the Team Time Out briefly, but completely.",
+        "my": "နားလည်ပါပြီ။ ဒါဆို နှစ်မိနစ်အတွင်း ရေတွက်ဖို့ အသင့်ဖြစ်မယ်။ Team-Time-out ကို တိုတိုနဲ့ ပြည့်ပြည့်စုံစုံ လုပ်ကြမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich übernehme die Instrumentation.",
+      "informal": "Ich wasch mich, du machst auf."
+    },
+    "alternatives": [
+      "Wer ruft die Pädiatrie an?",
+      "Was fehlt noch?"
+    ],
+    "common_mistakes": "Skipping the count or the Team Time Out under time pressure. In emergencies the checks become shorter, not optional. Split tasks out loud so nobody does the same thing twice.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-023",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "A Patient Who Speaks Little German",
+    "title_de": "Mit einem Patienten mit wenig Deutschkenntnissen sprechen",
+    "situation": "In the holding area, fictional patient Herr Haddad (52) speaks only a little German. You use short sentences, check understanding and arrange an interpreter for important questions.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Ich spreche langsam",
+      "Haben Sie das verstanden",
+      "Zeigen Sie mir bitte",
+      "einen Dolmetscher"
+    ],
+    "lines": [
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Guten Tag, Herr Haddad. Ich bin Yamin, Pflege im OP. Ich spreche langsam. Okay?",
+        "en": "Hello, Mr Haddad. I'm Yamin, OR nurse. I'll speak slowly. Okay?",
+        "my": "မင်္ဂလာပါ မစ္စတာဟဒ်ဒတ်။ ကျွန်မ ယမင်း၊ OP သူနာပြုပါ။ ဖြည်းဖြည်း ပြောပါမယ်။ ရလား။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Ja … bisschen Deutsch.",
+        "en": "Yes … a little German.",
+        "my": "ဟုတ် … ဂျာမန် နည်းနည်းပဲ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Kein Problem. Heute: Operation am Knie. Zeigen Sie mir bitte: welches Knie?",
+        "en": "No problem. Today: operation on the knee. Please show me: which knee?",
+        "my": "ကိစ္စမရှိပါဘူး။ ဒီနေ့ ဒူးခွဲစိတ်မယ်။ ဘယ်ဒူးလဲ ပြပေးပါ။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Dieses. Links.",
+        "en": "This one. Left.",
+        "my": "ဒီဟာ။ ဘယ်ဘက်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Danke. Links, richtig. Haben Sie heute etwas gegessen? Essen, Brot?",
+        "en": "Thank you. Left, correct. Have you eaten anything today? Food, bread?",
+        "my": "ကျေးဇူးပါ။ ဘယ်ဘက်၊ မှန်ပါတယ်။ ဒီနေ့ တစ်ခုခု စားခဲ့လား။ အစား၊ ပေါင်မုန့်?"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Nein. Nichts. Nur gestern.",
+        "en": "No. Nothing. Only yesterday.",
+        "my": "မစားဘူး။ ဘာမှမစားဘူး။ မနေ့ကပဲ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Gut. Haben Sie das verstanden: Gleich kommt der Narkosearzt. Er hat Fragen.",
+        "en": "Good. Did you understand: the anaesthetist is coming soon. He has questions.",
+        "my": "ကောင်းပါတယ်။ နားလည်လား၊ မေ့ဆေးဆရာဝန် ခဏနေ လာမယ်။ သူ့မှာ မေးစရာတွေ ရှိတယ်။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Ich … nicht alles verstehen. Arabisch besser.",
+        "en": "I … not understand everything. Arabic better.",
+        "my": "ကျွန်တော် … အားလုံး နားမလည်ဘူး။ အာရဗီ ပိုကောင်းတယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Ich verstehe. Für die wichtigen Fragen holen wir einen Dolmetscher, per Video oder Telefon. Einen Moment bitte.",
+        "en": "I understand. For the important questions we'll get an interpreter, by video or phone. One moment please.",
+        "my": "နားလည်ပါတယ်။ အရေးကြီးတဲ့ မေးခွန်းတွေအတွက် video ဒါမှမဟုတ် ဖုန်းနဲ့ စကားပြန် ခေါ်ပေးပါမယ်။ ခဏလေးနော်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Wir organisieren für Sie einen Dolmetscherdienst.",
+      "informal": "(zur Kollegin) Kannst du den Videodolmetscher holen? Er spricht Arabisch."
+    },
+    "alternatives": [
+      "Bitte sagen Sie es mit Ihren Worten.",
+      "Zeigen Sie mir, wo es wehtut."
+    ],
+    "common_mistakes": "Asking 'Verstehen Sie?' and accepting 'ja'. Ask the patient to show or repeat instead. Do not use relatives or children as interpreters for consent or medical questions; use a professional interpreter service according to your hospital's rules.",
+    "reviewed": false
+  },
+  {
+    "id": "dlg-024",
+    "domain": "work",
+    "cefr": "B2",
+    "title": "Calling the Ward About a Delay",
+    "title_de": "Die Station über eine Verzögerung informieren",
+    "situation": "The OR schedule is delayed by about two hours. You call the ward so that the next fictional patient, Herr Lange, is informed and does not stay nil by mouth longer than necessary.",
+    "learner_role": "OP-Pflegekraft",
+    "key_phrases": [
+      "Ich rufe an wegen",
+      "verschiebt sich",
+      "Darf er noch etwas trinken",
+      "Ich melde mich"
+    ],
+    "lines": [
+      {
+        "speaker": "Stationspflegekraft",
+        "de": "Station 4B, Müller.",
+        "en": "Ward 4B, Müller.",
+        "my": "4B ဆောင်က မူလာ ပါ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Hallo, hier ist Yamin aus dem Zentral-OP. Ich rufe an wegen Herrn Lange, Zimmer 12.",
+        "en": "Hello, this is Yamin from the central OR. I'm calling about Mr Lange, room 12.",
+        "my": "မင်္ဂလာပါ၊ Zentral-OP က ယမင်းပါ။ အခန်း ၁၂ က မစ္စတာလန်ဂေ့ အကြောင်း ဖုန်းဆက်တာပါ။"
+      },
+      {
+        "speaker": "Stationspflegekraft",
+        "de": "Ja, der wartet schon. Wann holt ihr ihn?",
+        "en": "Yes, he's already waiting. When are you picking him up?",
+        "my": "ဟုတ်ကဲ့၊ စောင့်နေပြီ။ ဘယ်တော့ လာခေါ်မလဲ။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Der Eingriff verschiebt sich wegen eines Notfalls um etwa zwei Stunden. Wir rufen ihn voraussichtlich gegen 13 Uhr ab.",
+        "en": "The procedure is delayed by about two hours because of an emergency. We expect to call for him around 1 pm.",
+        "my": "အရေးပေါ်လူနာကြောင့် ခွဲစိတ်ချိန် နှစ်နာရီလောက် ရွှေ့သွားတယ်။ နေ့လယ် ၁ နာရီလောက် ခေါ်မယ်လို့ ခန့်မှန်းပါတယ်။"
+      },
+      {
+        "speaker": "Stationspflegekraft",
+        "de": "Oje, er hat seit gestern Abend nichts getrunken. Darf er noch etwas trinken?",
+        "en": "Oh dear, he hasn't drunk anything since last night. Can he still drink something?",
+        "my": "အိုး၊ မနေ့ညကတည်းက ဘာမှ မသောက်ရသေးဘူး။ တစ်ခုခု သောက်လို့ရသေးလား။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Gute Frage. Darf er noch etwas trinken – das klärt die Anästhesie. Ich frage sofort nach und rufe zurück.",
+        "en": "Good question. Whether he may still drink is for anaesthesia to decide. I'll ask right away and call back.",
+        "my": "မေးခွန်းကောင်းပါ။ သောက်လို့ရမရကို Anästhesie က ဆုံးဖြတ်ပါတယ်။ ချက်ချင်း မေးပြီး ပြန်ဆက်ပါမယ်။"
+      },
+      {
+        "speaker": "Stationspflegekraft",
+        "de": "Danke. Ich sage ihm schon mal Bescheid wegen der Verzögerung.",
+        "en": "Thanks. I'll tell him about the delay in the meantime.",
+        "my": "ကျေးဇူး။ နောက်ကျမယ့်အကြောင်း သူ့ကို ကြိုပြောထားလိုက်မယ်။"
+      },
+      {
+        "speaker": "OP-Pflegekraft",
+        "de": "Prima. Ich melde mich in spätestens zehn Minuten wieder bei Ihnen.",
+        "en": "Great. I'll get back to you within ten minutes at the latest.",
+        "my": "ကောင်းပါတယ်။ အများဆုံး ဆယ်မိနစ်အတွင်း ပြန်ဆက်ပါမယ်။"
+      }
+    ],
+    "formal_vs_informal": {
+      "formal": "Ich möchte Sie über eine Verzögerung im OP-Programm informieren.",
+      "informal": "Bei uns dauert's noch, so zwei Stunden."
+    },
+    "alternatives": [
+      "Er ist voraussichtlich der nächste nach dem Notfall.",
+      "Bitte geben Sie uns Bescheid, wenn sich bei ihm etwas ändert."
+    ],
+    "common_mistakes": "Promising a fixed time ('um 13 Uhr') instead of 'voraussichtlich', or deciding about drinking yourself. Give an estimate, say who decides, and close the loop by calling back.",
+    "reviewed": false
   }
 ]

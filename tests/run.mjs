@@ -499,7 +499,7 @@ t('texts: quiz keeps the best score, drafts and merge keep the newer record', ()
 });
 t('data: reading texts and writing tasks are complete', () => {
   const tx = J(manifest.texts_file);
-  ok(tx.reading.length >= 40 && tx.writing.length >= 6, 'counts');
+  ok(tx.reading.length >= 40 && tx.writing.length >= 16, 'counts');
   ok(new Set(tx.reading.map((r) => r.domain)).size === 3, 'all three domains');
   ok(tx.reading.every((r) => r.questions.length >= 3 && r.glossary.length >= 4), 'each text: >= 3 questions, >= 4 glossary words');
   const seen = new Set();
@@ -521,8 +521,8 @@ t('data: outside-practice list and OR dialogues', () => {
   const tx = J(manifest.texts_file);
   ok(Array.isArray(tx.outside) && tx.outside.length >= 6, 'outside list');
   tx.outside.forEach((o) => { ok(o.name && o.kind && o.level && o.what_my && o.where, 'outside fields ' + o.name); ok(!o.url || /^https:\/\//.test(o.url), 'https only ' + o.name); });
-  ok(dlg.length >= 20, 'dialogue count');
-  ['dlg-015', 'dlg-016', 'dlg-017', 'dlg-018', 'dlg-019', 'dlg-020'].forEach((id) => ok(dlg.some((d) => d.id === id && d.domain === 'medical'), id));
+  ok(dlg.length >= 24, 'dialogue count');
+  ['dlg-015', 'dlg-016', 'dlg-017', 'dlg-018', 'dlg-019', 'dlg-020', 'dlg-021', 'dlg-022', 'dlg-023'].forEach((id) => ok(dlg.some((d) => d.id === id && d.domain === 'medical'), id));
 });
 
 console.log(`${pass} passed, ${fail} failed`);
