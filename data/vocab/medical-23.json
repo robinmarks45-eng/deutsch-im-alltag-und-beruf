@@ -1,0 +1,5709 @@
+[
+  {
+    "id": "md-4044",
+    "type": "noun",
+    "de": "Kopf",
+    "article": "der",
+    "plural": "Köpfe",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "head",
+    "meaning_my": "ခေါင်း",
+    "example_de": "Heben Sie bitte kurz den Kopf, ich lege das Kissen zurecht.",
+    "example_en": "Please lift your head briefly; I'll straighten the pillow.",
+    "example_my": "ခေါင်းကို ခဏ မပေးပါ၊ ခေါင်းအုံး ပြင်ပေးမယ်။",
+    "collocations": [
+      {
+        "phrase": "den Kopf heben",
+        "note": "lift the head"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Kopf",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 16,
+    "zipf": 5.33
+  },
+  {
+    "id": "md-4045",
+    "type": "noun",
+    "de": "Gesicht",
+    "article": "das",
+    "plural": "Gesichter",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "face",
+    "meaning_my": "မျက်နှာ",
+    "example_de": "Das Gesicht wäscht sie selbst, beim Rücken helfe ich.",
+    "example_en": "She washes her face herself; I help with the back.",
+    "example_my": "မျက်နှာကို သူမ ကိုယ်တိုင် သစ်တယ်၊ ကျောကို ကျွန်မ ကူတယ်။",
+    "collocations": [
+      {
+        "phrase": "das Gesicht waschen",
+        "note": "wash the face"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Gesicht",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 29,
+    "zipf": 5.1
+  },
+  {
+    "id": "md-4046",
+    "type": "noun",
+    "de": "Stirn",
+    "article": "die",
+    "plural": "Stirnen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "forehead",
+    "meaning_my": "နဖူး",
+    "example_de": "Die Stirn ist heiß, ich messe gleich Fieber.",
+    "example_en": "The forehead is hot; I'll take the temperature right away.",
+    "example_my": "နဖူး ပူနေတယ်၊ အဖျား ချက်ချင်း တိုင်းမယ်။",
+    "collocations": [
+      {
+        "phrase": "auf der Stirn",
+        "note": "on the forehead"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Stirn",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 541,
+    "zipf": 4.06
+  },
+  {
+    "id": "md-4047",
+    "type": "noun",
+    "de": "Auge",
+    "article": "das",
+    "plural": "Augen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "eye",
+    "meaning_my": "မျက်လုံး",
+    "example_de": "Die Augen reinigen wir von außen nach innen.",
+    "example_en": "We clean the eyes from the outside in.",
+    "example_my": "မျက်လုံးကို အပြင်ဘက်ကနေ အတွင်းဘက်ကို သန့်ရှင်းပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Augen reinigen",
+        "note": "clean the eyes"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Augen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 12,
+    "zipf": 5.39
+  },
+  {
+    "id": "md-4048",
+    "type": "noun",
+    "de": "Ohr",
+    "article": "das",
+    "plural": "Ohren",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "ear",
+    "meaning_my": "နား",
+    "example_de": "Hinter den Ohren entstehen durch die Sauerstoffbrille leicht Druckstellen.",
+    "example_en": "Pressure marks easily develop behind the ears from the nasal cannula.",
+    "example_my": "အောက်ဆီဂျင်ပြွန်ကြောင့် နားနောက်မှာ ဖိဒဏ်ရာ ဖြစ်လွယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "hinter den Ohren",
+        "note": "behind the ears"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus"
+    ],
+    "cloze": "Ohren",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 136,
+    "zipf": 4.72
+  },
+  {
+    "id": "md-4049",
+    "type": "noun",
+    "de": "Ohrläppchen",
+    "article": "das",
+    "plural": "Ohrläppchen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "earlobe",
+    "meaning_my": "နားရွက်ဖျား",
+    "example_de": "Das Pulsoxymeter kann man auch am Ohrläppchen anbringen.",
+    "example_en": "The pulse oximeter can also be attached to the earlobe.",
+    "example_my": "Pulsoxymeter ကို နားရွက်ဖျားမှာလည်း ညှပ်လို့ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "am Ohrläppchen",
+        "note": "on the earlobe"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Ohrläppchen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2452,
+    "zipf": 2.74,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4050",
+    "type": "noun",
+    "de": "Mund",
+    "article": "der",
+    "plural": "Münder",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "mouth",
+    "meaning_my": "ပါးစပ်",
+    "example_de": "Bitte öffnen Sie den Mund, ich schaue mir die Schleimhaut an.",
+    "example_en": "Please open your mouth; I'll look at the mucosa.",
+    "example_my": "ပါးစပ် ဖွင့်ပါ၊ အတွင်းအမြှေးကို ကြည့်မယ်။",
+    "collocations": [
+      {
+        "phrase": "den Mund ausspülen",
+        "note": "rinse the mouth"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Mund",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 132,
+    "zipf": 4.76
+  },
+  {
+    "id": "md-4051",
+    "type": "noun",
+    "de": "Mundhöhle",
+    "article": "die",
+    "plural": "Mundhöhlen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "oral cavity",
+    "meaning_my": "ပါးစပ်အတွင်း",
+    "example_de": "Mit der Taschenlampe kontrolliere ich die Mundhöhle auf Soor.",
+    "example_en": "With the torch I check the oral cavity for thrush.",
+    "example_my": "ဓာတ်မီးနဲ့ ပါးစပ်အတွင်းမှာ မှိုစွဲ ရှိမရှိ စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Mundhöhle inspizieren",
+        "note": "inspect the mouth"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Mundhöhle",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3547,
+    "zipf": 2.68,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4052",
+    "type": "noun",
+    "de": "Zunge",
+    "article": "die",
+    "plural": "Zungen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "tongue",
+    "meaning_my": "လျှာ",
+    "example_de": "Eine trockene, belegte Zunge kann auf Flüssigkeitsmangel hindeuten.",
+    "example_en": "A dry, coated tongue can indicate a lack of fluid.",
+    "example_my": "လျှာ ခြောက်ပြီး အဖုံးတက်နေရင် ရေဓာတ်နည်းနိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine belegte Zunge",
+        "note": "a coated tongue"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Zunge",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 333,
+    "zipf": 4.3,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4053",
+    "type": "noun",
+    "de": "Belag",
+    "article": "der",
+    "plural": "Beläge",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "coating (e.g. on the tongue), deposit",
+    "meaning_my": "အဖုံးအညစ်",
+    "example_de": "Die Beläge auf der Zunge entfernen wir vorsichtig mit einem Tupfer.",
+    "example_en": "We carefully remove the coating on the tongue with a swab.",
+    "example_my": "လျှာပေါ်က အဖုံးတွေကို ဂွမ်းစနဲ့ ဂရုတစိုက် ဖယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "weiße Beläge",
+        "note": "white coating"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Beläge",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1084,
+    "zipf": 3.46,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4054",
+    "type": "noun",
+    "de": "Zahn",
+    "article": "der",
+    "plural": "Zähne",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "tooth",
+    "meaning_my": "သွား",
+    "example_de": "Nach jeder Mahlzeit putzt er sich die Zähne.",
+    "example_en": "He brushes his teeth after every meal.",
+    "example_my": "စားပြီးတိုင်း သူ သွားတိုက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Zähne putzen",
+        "note": "brush the teeth"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus"
+    ],
+    "cloze": "Zähne",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 246,
+    "zipf": 4.48
+  },
+  {
+    "id": "md-4055",
+    "type": "noun",
+    "de": "Oberkiefer",
+    "article": "der",
+    "plural": "Oberkiefer",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "upper jaw",
+    "meaning_my": "အပေါ်မေးရိုး",
+    "example_de": "Die obere Prothese hält am Oberkiefer schlecht.",
+    "example_en": "The upper denture doesn't hold well on the upper jaw.",
+    "example_my": "အပေါ်သွားတုက အပေါ်မေးရိုးမှာ မမြဲဘူး။",
+    "collocations": [
+      {
+        "phrase": "im Oberkiefer",
+        "note": "in the upper jaw"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Oberkiefer",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3080,
+    "zipf": 2.9
+  },
+  {
+    "id": "md-4056",
+    "type": "noun",
+    "de": "Mandeln",
+    "article": "die",
+    "plural": "Mandeln",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "tonsils",
+    "meaning_my": "အာသီး",
+    "example_de": "Bei einer Mandelentzündung sind die Mandeln geschwollen und rot.",
+    "example_en": "With tonsillitis the tonsils are swollen and red.",
+    "example_my": "အာသီးရောင်ရင် အာသီး ရောင်ပြီး နီနေတယ်။",
+    "collocations": [
+      {
+        "phrase": "geschwollene Mandeln",
+        "note": "swollen tonsils"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Mandeln",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1320,
+    "zipf": 3.41,
+    "plural_note": "plural only",
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4057",
+    "type": "noun",
+    "de": "Hals",
+    "article": "der",
+    "plural": "Hälse",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "neck; throat",
+    "meaning_my": "လည်ပင်း၊ လည်ချောင်း",
+    "example_de": "Haben Sie Schmerzen im Hals beim Schlucken?",
+    "example_en": "Does your throat hurt when you swallow?",
+    "example_my": "မျိုတဲ့အခါ လည်ချောင်း နာလား။",
+    "collocations": [
+      {
+        "phrase": "Halsschmerzen haben",
+        "note": "have a sore throat"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Hals",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 255,
+    "zipf": 4.47
+  },
+  {
+    "id": "md-4058",
+    "type": "noun",
+    "de": "Halsschmerzen",
+    "article": "die",
+    "plural": "Halsschmerzen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "sore throat",
+    "meaning_my": "လည်ချောင်းနာ",
+    "example_de": "Nach der Intubation sind leichte Halsschmerzen normal.",
+    "example_en": "Mild sore throat is normal after intubation.",
+    "example_my": "ပြွန်သွင်းပြီးရင် လည်ချောင်း နည်းနည်းနာတာ ပုံမှန်ပဲ။",
+    "collocations": [
+      {
+        "phrase": "Halsschmerzen haben",
+        "note": "have a sore throat"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Halsschmerzen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2103,
+    "zipf": 2.93,
+    "plural_note": "plural only",
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4059",
+    "type": "noun",
+    "de": "Arm",
+    "article": "der",
+    "plural": "Arme",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "arm",
+    "meaning_my": "လက်မောင်း",
+    "example_de": "Bitte den Arm ganz locker auf das Kissen legen.",
+    "example_en": "Please rest the arm loosely on the pillow.",
+    "example_my": "လက်မောင်းကို ခေါင်းအုံးပေါ် လျှော့ပြီး တင်ထားပါ။",
+    "collocations": [
+      {
+        "phrase": "den Arm hochlagern",
+        "note": "elevate the arm"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus"
+    ],
+    "cloze": "Arm",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 49,
+    "zipf": 5.03
+  },
+  {
+    "id": "md-4060",
+    "type": "noun",
+    "de": "Hand",
+    "article": "die",
+    "plural": "Hände",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "hand",
+    "meaning_my": "လက်",
+    "example_de": "Drücken Sie bitte meine Hand, so fest Sie können.",
+    "example_en": "Please squeeze my hand as hard as you can.",
+    "example_my": "ကျွန်မလက်ကို အားရှိသလောက် ညှစ်ပါ။",
+    "collocations": [
+      {
+        "phrase": "die Hand drücken",
+        "note": "squeeze the hand"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Hand",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8,
+    "zipf": 5.41,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4061",
+    "type": "noun",
+    "de": "Fingernagel",
+    "article": "der",
+    "plural": "Fingernägel",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "fingernail",
+    "meaning_my": "လက်သည်း",
+    "example_de": "Für die Sättigungsmessung sollten die Fingernägel ohne Nagellack sein.",
+    "example_en": "For oxygen saturation the fingernails should be free of nail polish.",
+    "example_my": "Sättigung တိုင်းဖို့ လက်သည်းမှာ ဆိုးဆေး မရှိသင့်ဘူး။",
+    "collocations": [
+      {
+        "phrase": "die Fingernägel schneiden",
+        "note": "cut the fingernails"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus"
+    ],
+    "cloze": "Fingernägel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1357,
+    "zipf": 3.37
+  },
+  {
+    "id": "md-4062",
+    "type": "noun",
+    "de": "Nagellack",
+    "article": "der",
+    "plural": "Nagellacke",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "nail polish",
+    "meaning_my": "လက်သည်းဆိုးဆေး",
+    "example_de": "Vor der OP muss der Nagellack entfernt werden.",
+    "example_en": "Nail polish must be removed before surgery.",
+    "example_my": "ခွဲစိတ်မခင် လက်သည်းဆိုးဆေးကို ဖျက်ရမယ်။",
+    "collocations": [
+      {
+        "phrase": "Nagellack entfernen",
+        "note": "remove nail polish"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Nagellack",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 899,
+    "zipf": 3.16,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4063",
+    "type": "noun",
+    "de": "Achselhöhle",
+    "article": "die",
+    "plural": "Achselhöhlen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "armpit, axilla",
+    "meaning_my": "ချိုင်း",
+    "example_de": "Die Temperatur in der Achselhöhle ist etwas niedriger als im Ohr.",
+    "example_en": "The temperature in the armpit is a little lower than in the ear.",
+    "example_my": "ချိုင်းကတိုင်တဲ့ အပူချိန်က နားကထက် နည်းနည်းနိမ့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "in der Achselhöhle messen",
+        "note": "measure in the armpit"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Achselhöhle",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3282,
+    "zipf": 2.79,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4064",
+    "type": "noun",
+    "de": "Bauch",
+    "article": "der",
+    "plural": "Bäuche",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "belly, abdomen",
+    "meaning_my": "ဗိုက်",
+    "example_de": "Der Bauch ist weich und nicht druckschmerzhaft.",
+    "example_en": "The abdomen is soft and not tender.",
+    "example_my": "ဗိုက်က ပျော့ပြီး ဖိရင် မနာဘူး။",
+    "collocations": [
+      {
+        "phrase": "auf dem Bauch liegen",
+        "note": "lie on one's stomach"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Bauch",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 303,
+    "zipf": 4.38,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4065",
+    "type": "noun",
+    "de": "Bauchnabel",
+    "article": "der",
+    "plural": "Bauchnabel",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "navel, belly button",
+    "meaning_my": "ချက်",
+    "example_de": "Die Heparinspritze setzen wir zwei Finger breit neben dem Bauchnabel.",
+    "example_en": "We give the heparin injection two finger-widths beside the navel.",
+    "example_my": "Heparin ကို ချက်ဘေး လက်နှစ်ချောင်းအကွာမှာ ထိုးတယ်။",
+    "collocations": [
+      {
+        "phrase": "neben dem Bauchnabel",
+        "note": "beside the navel"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Plural usually Bauchnabel (like Nabel); Bauchnäbel is rare.",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Bauchnabel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2006,
+    "zipf": 2.97
+  },
+  {
+    "id": "md-4066",
+    "type": "noun",
+    "de": "Leiste",
+    "article": "die",
+    "plural": "Leisten",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "groin",
+    "meaning_my": "ပေါင်ခြံ",
+    "example_de": "Nach dem Herzkatheter kontrollieren wir die Punktionsstelle in der Leiste.",
+    "example_en": "After cardiac catheterisation we check the puncture site in the groin.",
+    "example_my": "နှလုံးပြွန်သွင်းပြီးရင် ပေါင်ခြံက ထိုးပေါက်ကို စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "in der Leiste",
+        "note": "in the groin"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Leiste",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 963,
+    "zipf": 3.64,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4067",
+    "type": "noun",
+    "de": "Lende",
+    "article": "die",
+    "plural": "Lenden",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "loin, lumbar region",
+    "meaning_my": "ခါး (နောက်ဘက်)",
+    "example_de": "Schmerzen in der Lende können von der Niere kommen.",
+    "example_en": "Pain in the loin can come from the kidney.",
+    "example_my": "ခါးနောက်ဘက် နာတာ ကျောက်ကပ်ကနေ ဖြစ်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "in der Lende",
+        "note": "in the loin"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Lende",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3167,
+    "zipf": 2.85,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4068",
+    "type": "noun",
+    "de": "Steiß",
+    "article": "der",
+    "plural": "Steiße",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "tailbone area, coccyx",
+    "meaning_my": "အမြီးရိုး",
+    "example_de": "Am Steiß ist die Haut gerötet, wir lagern sie sofort um.",
+    "example_en": "The skin over the coccyx is red; we reposition her immediately.",
+    "example_my": "အမြီးရိုးမှာ အရေပြား နီနေလို့ ချက်ချင်း ကိုယ်နေဟန် ပြောင်းပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "am Steiß",
+        "note": "over the coccyx"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Steiß",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4554,
+    "zipf": 2.11,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4069",
+    "type": "noun",
+    "de": "Fuß",
+    "article": "der",
+    "plural": "Füße",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "foot",
+    "meaning_my": "ခြေထောက်",
+    "example_de": "Bei Diabetikern schauen wir uns täglich die Füße an.",
+    "example_en": "With diabetics we look at the feet daily.",
+    "example_my": "ဆီးချိုလူနာတွေရဲ့ ခြေထောက်ကို နေ့တိုင်း ကြည့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "kalte Füße",
+        "note": "cold feet"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Nursing word chosen while comparing the app with nursing textbooks; meaning, example and Burmese written by Claude. Not yet checked by a native speaker.",
+    "cloze": "Füße",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 62,
+    "zipf": 4.96
+  },
+  {
+    "id": "md-4070",
+    "type": "noun",
+    "de": "Fußgelenk",
+    "article": "das",
+    "plural": "Fußgelenke",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "ankle",
+    "meaning_my": "ခြေကျင်းဝတ်",
+    "example_de": "Bitte bewegen Sie die Fußgelenke im Bett regelmäßig.",
+    "example_en": "Please move your ankles regularly in bed.",
+    "example_my": "အိပ်ရာပေါ်မှာ ခြေကျင်းဝတ်ကို ပုံမှန် လှုပ်ပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "das Fußgelenk bewegen",
+        "note": "move the ankle"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Fußgelenke",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2631,
+    "zipf": 2.66,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4071",
+    "type": "noun",
+    "de": "Achillessehne",
+    "article": "die",
+    "plural": "Achillessehnen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "Achilles tendon",
+    "meaning_my": "ဖနောင့်အရွတ်",
+    "example_de": "Er hat sich beim Sport die Achillessehne gerissen.",
+    "example_en": "He tore his Achilles tendon playing sport.",
+    "example_my": "အားကစားလုပ်တုန်း သူ့ဖနောင့်အရွတ် ပြတ်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Achillessehne",
+        "note": "the Achilles tendon"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Achillessehne",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3125,
+    "zipf": 2.88,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4072",
+    "type": "noun",
+    "de": "Kreuzband",
+    "article": "das",
+    "plural": "Kreuzbänder",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "cruciate ligament",
+    "meaning_my": "ဒူးကြက်ခြေအရွတ်",
+    "example_de": "Morgen wird ihr vorderes Kreuzband operiert.",
+    "example_en": "Her anterior cruciate ligament will be operated on tomorrow.",
+    "example_my": "မနက်ဖြန် သူမရဲ့ ရှေ့ကြက်ခြေအရွတ်ကို ခွဲမယ်။",
+    "collocations": [
+      {
+        "phrase": "das vordere Kreuzband",
+        "note": "the ACL"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Kreuzband",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3428,
+    "zipf": 2.74,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4073",
+    "type": "noun",
+    "de": "Ader",
+    "article": "die",
+    "plural": "Adern",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "blood vessel, vein (lay)",
+    "meaning_my": "သွေးကြော",
+    "example_de": "Ihre Adern sind sehr dünn, ich hole Hilfe für den Zugang.",
+    "example_en": "Your veins are very thin; I'll get help for the line.",
+    "example_my": "သွေးကြောတွေ အရမ်းသေးလို့ ဆေးပိုက်ထည့်ဖို့ အကူ ခေါ်မယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Ader finden",
+        "note": "find a vein"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Adern",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 936,
+    "zipf": 3.67,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4074",
+    "type": "noun",
+    "de": "Haar",
+    "article": "das",
+    "plural": "Haare",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "hair",
+    "meaning_my": "ဆံပင်",
+    "example_de": "Die Haare kämmen wir vorsichtig, sie verfilzen leicht.",
+    "example_en": "We comb the hair gently; it mats easily.",
+    "example_my": "ဆံပင်က ငြိလွယ်လို့ ဂရုတစိုက် ဖြီးတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Haare waschen",
+        "note": "wash the hair"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Haare",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 96,
+    "zipf": 4.82,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4075",
+    "type": "noun",
+    "de": "Gliedmaße",
+    "article": "die",
+    "plural": "Gliedmaßen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Anatomy & Body",
+    "meaning_en": "limb",
+    "meaning_my": "ခြေလက်",
+    "example_de": "Nach dem Schlaganfall kontrollieren wir die Kraft in allen Gliedmaßen.",
+    "example_en": "After the stroke we check the strength in all limbs.",
+    "example_my": "လေဖြတ်ပြီးနောက် ခြေလက်အားလုံးရဲ့ အားကို စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die oberen Gliedmaßen",
+        "note": "the upper limbs"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Gliedmaßen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4891,
+    "zipf": 1.95,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4076",
+    "type": "noun",
+    "de": "Waschung",
+    "article": "die",
+    "plural": "Waschungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "wash, washing (care procedure)",
+    "meaning_my": "ဆေးကြောခြင်း",
+    "example_de": "Eine belebende Waschung regt den Kreislauf an.",
+    "example_en": "A stimulating wash activates the circulation.",
+    "example_my": "လန်းဆန်းစေတဲ့ ဆေးကြောမှုက သွေးလည်ပတ်မှုကို နှိုးဆွတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine beruhigende Waschung",
+        "note": "a calming wash"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Waschung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1845,
+    "zipf": 2.73,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4077",
+    "type": "noun",
+    "de": "Wäsche",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "laundry, linen",
+    "meaning_my": "အဝတ်",
+    "example_de": "Die schmutzige Wäsche kommt in den Wäscheabwurf.",
+    "example_en": "The dirty linen goes in the laundry chute.",
+    "example_my": "ညစ်ပေနေတဲ့ အဝတ်တွေကို လျှော်အိတ်ထဲ ထည့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Wäsche wechseln",
+        "note": "change the linen"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Wäsche",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 243,
+    "zipf": 4.04
+  },
+  {
+    "id": "md-4078",
+    "type": "noun",
+    "de": "Kleidung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
+    "meaning_en": "clothing",
+    "meaning_my": "အဝတ်အစား",
+    "example_de": "Die Kleidung legen wir in der Reihenfolge des Anziehens bereit.",
+    "example_en": "We lay out the clothes in the order they are put on.",
+    "example_my": "အဝတ်တွေကို ဝတ်ရမယ့် အစဉ်အတိုင်း ပြင်ထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "bequeme Kleidung",
+        "note": "comfortable clothes"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Kleidung",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 73,
+    "zipf": 4.46
+  },
+  {
+    "id": "md-4079",
+    "type": "noun",
+    "de": "Nachthemd",
+    "article": "das",
+    "plural": "Nachthemden",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
+    "meaning_en": "nightdress, nightshirt",
+    "meaning_my": "ညဝတ်ဂါဝန်",
+    "example_de": "Sie möchte lieber ihr eigenes Nachthemd tragen.",
+    "example_en": "She would rather wear her own nightdress.",
+    "example_my": "သူမ ကိုယ်ပိုင် ညဝတ်ဂါဝန်ကိုပဲ ဝတ်ချင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "ein frisches Nachthemd",
+        "note": "a fresh nightdress"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Nachthemd",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1150,
+    "zipf": 2.92
+  },
+  {
+    "id": "md-4080",
+    "type": "noun",
+    "de": "Netzhose",
+    "article": "die",
+    "plural": "Netzhosen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Toileting & Continence",
+    "meaning_en": "mesh pants (to hold pads)",
+    "meaning_my": "ပိုက်ကွန်ဘောင်းဘီ",
+    "example_de": "Die Vorlage wird mit einer Netzhose fixiert.",
+    "example_en": "The pad is held in place with mesh pants.",
+    "example_my": "ခံပြားကို ပိုက်ကွန်ဘောင်းဘီနဲ့ ထိန်းထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Netzhose",
+        "note": "mesh pants"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Netzhose",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1122,
+    "zipf": 3.44,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4081",
+    "type": "noun",
+    "de": "Inkontinenzeinlage",
+    "article": "die",
+    "plural": "Inkontinenzeinlagen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Toileting & Continence",
+    "meaning_en": "incontinence pad",
+    "meaning_my": "ဆီးခံပြား",
+    "example_de": "Die Inkontinenzeinlage wird nach jedem Einnässen gewechselt.",
+    "example_en": "The incontinence pad is changed every time it's wet.",
+    "example_my": "စိုတိုင်း ဆီးခံပြားကို လဲတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Inkontinenzeinlage wechseln",
+        "note": "change the pad"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "linie1"
+    ],
+    "cloze": "Inkontinenzeinlage",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2959,
+    "zipf": 1.78
+  },
+  {
+    "id": "md-4082",
+    "type": "noun",
+    "de": "Betteinlage",
+    "article": "die",
+    "plural": "Betteinlagen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Toileting & Continence",
+    "meaning_en": "bed pad, underpad",
+    "meaning_my": "အိပ်ရာခံပြား",
+    "example_de": "Eine Betteinlage schützt die Matratze.",
+    "example_en": "A bed pad protects the mattress.",
+    "example_my": "အိပ်ရာခံပြားက မွေ့ရာကို ကာကွယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Betteinlage unterlegen",
+        "note": "put down a bed pad"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Betteinlage",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2434,
+    "zipf": 2.3,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4083",
+    "type": "noun",
+    "de": "Schutzunterlage",
+    "article": "die",
+    "plural": "Schutzunterlagen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "protective underpad",
+    "meaning_my": "ကာကွယ်ခံပြား",
+    "example_de": "Vor dem Verbandswechsel lege ich eine Schutzunterlage unter das Bein.",
+    "example_en": "Before the dressing change I put a protective pad under the leg.",
+    "example_my": "ပတ်တီးမလဲခင် ခြေထောက်အောက်မှာ ကာကွယ်ခံပြား ခင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Schutzunterlage",
+        "note": "a protective pad"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Schutzunterlage",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2553,
+    "zipf": 2.19,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4084",
+    "type": "noun",
+    "de": "Bettzeug",
+    "article": "das",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "bedding",
+    "meaning_my": "အိပ်ရာပစ္စည်း",
+    "example_de": "Das Bettzeug wird bei Isolation täglich gewechselt.",
+    "example_en": "Bedding is changed daily in isolation.",
+    "example_my": "သီးခြားထားရင် အိပ်ရာပစ္စည်းကို နေ့တိုင်း လဲတယ်။",
+    "collocations": [
+      {
+        "phrase": "frisches Bettzeug",
+        "note": "fresh bedding"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Bettzeug",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1439,
+    "zipf": 2.61,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4085",
+    "type": "noun",
+    "de": "Kissenbezug",
+    "article": "der",
+    "plural": "Kissenbezüge",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "pillowcase",
+    "meaning_my": "ခေါင်းအုံးစွပ်",
+    "example_de": "Der Kissenbezug ist nass geschwitzt, ich wechsle ihn.",
+    "example_en": "The pillowcase is soaked with sweat; I'll change it.",
+    "example_my": "ခေါင်းအုံးစွပ် ချွေးစိုနေလို့ လဲပေးမယ်။",
+    "collocations": [
+      {
+        "phrase": "den Kissenbezug wechseln",
+        "note": "change the pillowcase"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Kissenbezug",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1779,
+    "zipf": 2.28
+  },
+  {
+    "id": "md-4086",
+    "type": "noun",
+    "de": "Krankenbett",
+    "article": "das",
+    "plural": "Krankenbetten",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "hospital bed",
+    "meaning_my": "လူနာကုတင်",
+    "example_de": "Das Krankenbett lässt sich elektrisch in der Höhe verstellen.",
+    "example_en": "The hospital bed can be adjusted in height electrically.",
+    "example_my": "လူနာကုတင်ကို လျှပ်စစ်နဲ့ အမြင့်ညှိလို့ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "das Krankenbett verstellen",
+        "note": "adjust the bed"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Krankenbett",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1097,
+    "zipf": 2.95,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4087",
+    "type": "noun",
+    "de": "Wäschewagen",
+    "article": "der",
+    "plural": "Wäschewagen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "linen trolley",
+    "meaning_my": "အဝတ်တွန်းလှည်း",
+    "example_de": "Holst du bitte frische Laken vom Wäschewagen?",
+    "example_en": "Could you get fresh sheets from the linen trolley?",
+    "example_my": "အဝတ်လှည်းကနေ အိပ်ရာခင်း အသစ် ယူပေးမလား။",
+    "collocations": [
+      {
+        "phrase": "vom Wäschewagen",
+        "note": "from the linen trolley"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Wäschewagen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3143,
+    "zipf": 1.09
+  },
+  {
+    "id": "md-4088",
+    "type": "noun",
+    "de": "Zellstoff",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "cellulose wadding",
+    "meaning_my": "ဆဲလူလို့စ်ဂွမ်း",
+    "example_de": "Mit etwas Zellstoff fange ich das Wundsekret auf.",
+    "example_en": "I catch the wound fluid with a bit of cellulose wadding.",
+    "example_my": "အနာရည်ကို ဆဲလူလို့စ်ဂွမ်း နည်းနည်းနဲ့ ခံတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Stück Zellstoff",
+        "note": "a piece of wadding"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Zellstoff",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1976,
+    "zipf": 2.68,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4089",
+    "type": "noun",
+    "de": "Watte",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "cotton wool",
+    "meaning_my": "ဂွမ်း",
+    "example_de": "Vor dem Waschen entferne ich die Watte aus dem Ohr.",
+    "example_en": "Before washing I remove the cotton wool from the ear.",
+    "example_my": "မဆေးခင် နားထဲက ဂွမ်းကို ထုတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Stück Watte",
+        "note": "a piece of cotton wool"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Watte",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1016,
+    "zipf": 3.01
+  },
+  {
+    "id": "md-4090",
+    "type": "noun",
+    "de": "Creme",
+    "article": "die",
+    "plural": "Cremes",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "cream",
+    "meaning_my": "ခရင်မ်",
+    "example_de": "Diese Creme schützt die Haut vor Urin und Stuhl.",
+    "example_en": "This cream protects the skin from urine and stool.",
+    "example_my": "ဒီခရင်မ်က အရေပြားကို ဆီးနဲ့ ဝမ်းကနေ ကာကွယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Creme auftragen",
+        "note": "apply a cream"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Creme",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 374,
+    "zipf": 3.77
+  },
+  {
+    "id": "md-4091",
+    "type": "noun",
+    "de": "Hautschutz",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "skin protection (barrier product)",
+    "meaning_my": "အရေပြားကာကွယ်ဆေး",
+    "example_de": "Bei Inkontinenz tragen wir Hautschutz im Intimbereich auf.",
+    "example_en": "With incontinence we apply skin barrier in the genital area.",
+    "example_my": "ဆီးမထိန်းနိုင်ရင် လျှို့ဝှက်နေရာမှာ အရေပြားကာကွယ်ဆေး လိမ်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "Hautschutz auftragen",
+        "note": "apply skin barrier"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Hautschutz",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3211,
+    "zipf": 1.48,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4092",
+    "type": "noun",
+    "de": "Hautstelle",
+    "article": "die",
+    "plural": "Hautstellen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "area of skin, skin spot",
+    "meaning_my": "အရေပြားနေရာ",
+    "example_de": "Gerötete Hautstellen werden im Wundbogen dokumentiert.",
+    "example_en": "Reddened areas of skin are documented in the wound sheet.",
+    "example_my": "နီနေတဲ့ အရေပြားနေရာတွေကို အနာမှတ်တမ်းထဲ ရေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "gerötete Hautstellen",
+        "note": "reddened skin areas"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Hautstellen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2344,
+    "zipf": 2.39,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4093",
+    "type": "noun",
+    "de": "Wundliegen",
+    "article": "das",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "bedsores, getting sore from lying (lay term)",
+    "meaning_my": "အိပ်ရာနာဖြစ်ခြင်း",
+    "example_de": "Regelmäßiges Umlagern schützt vor dem Wundliegen.",
+    "example_en": "Regular repositioning protects against bedsores.",
+    "example_my": "အိပ်ရာနာ မဖြစ်အောင် ပုံမှန် လှည့်ပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "Wundliegen vorbeugen",
+        "note": "prevent bedsores"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Wundliegen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3288,
+    "zipf": 1.33,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4094",
+    "type": "noun",
+    "de": "Lagewechsel",
+    "article": "der",
+    "plural": "Lagewechsel",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "change of position (= Positionswechsel)",
+    "meaning_my": "ကိုယ်နေဟန်ပြောင်းခြင်း",
+    "example_de": "Der nächste Lagewechsel ist um vierzehn Uhr.",
+    "example_en": "The next position change is at 2 pm.",
+    "example_my": "နောက်တစ်ခါ ကိုယ်နေဟန်ပြောင်းမှာ နှစ်နာရီ။",
+    "collocations": [
+      {
+        "phrase": "regelmäßiger Lagewechsel",
+        "note": "regular repositioning"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Lagewechsel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 952,
+    "zipf": 3.59,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4095",
+    "type": "noun",
+    "de": "Mobilisierung",
+    "article": "die",
+    "plural": "Mobilisierungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "mobilisation (= Mobilisation)",
+    "meaning_my": "လှုပ်ရှားစေခြင်း",
+    "example_de": "Zur Mobilisierung setzen wir ihn zweimal täglich in den Sessel.",
+    "example_en": "For mobilisation we sit him in the armchair twice a day.",
+    "example_my": "လှုပ်ရှားစေဖို့ တစ်နေ့နှစ်ခါ ထိုင်ခုံပေါ် ထိုင်ခိုင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Mobilisierung",
+        "note": "mobilisation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Mobilisierung",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1215,
+    "zipf": 3.29,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4096",
+    "type": "noun",
+    "de": "Kinästhetik",
+    "article": "die",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "kinaesthetics (movement-based handling concept)",
+    "meaning_my": "ကိုယ်ခန္ဓာလှုပ်ရှားမှုအခြေခံကိုင်တွယ်နည်း",
+    "example_de": "Mit Kinästhetik bewegen wir Patienten ohne schweres Heben.",
+    "example_en": "With kinaesthetics we move patients without heavy lifting.",
+    "example_my": "Kinästhetik နဲ့ဆို လူနာကို အလေးမမဘဲ ရွှေ့နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "nach Kinästhetik",
+        "note": "using kinaesthetics"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Kinästhetik",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3550,
+    "zipf": 1.62,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4097",
+    "type": "noun",
+    "de": "Kontaktatmung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "ICU, Ventilation & Airway",
+    "meaning_en": "contact breathing (hands-on breathing exercise)",
+    "meaning_my": "လက်ထိအသက်ရှူလေ့ကျင့်ခန်း",
+    "example_de": "Bei der Kontaktatmung legt die Pflegekraft die Hände auf den Brustkorb.",
+    "example_en": "In contact breathing the nurse places her hands on the chest.",
+    "example_my": "လက်ထိအသက်ရှူမှာ သူနာပြုက လက်ကို ရင်ဘတ်ပေါ် တင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Kontaktatmung durchführen",
+        "note": "do contact breathing"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Kontaktatmung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8096,
+    "zipf": 2.5,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4098",
+    "type": "noun",
+    "de": "Speichelfluss",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "salivation, flow of saliva",
+    "meaning_my": "တံတွေးထွက်ခြင်း",
+    "example_de": "Ein starker Speichelfluss kann ein Zeichen für eine Schluckstörung sein.",
+    "example_en": "Heavy salivation can be a sign of a swallowing disorder.",
+    "example_my": "တံတွေး အများကြီးထွက်တာ မျိုရခက်တဲ့ လက္ခဏာ ဖြစ်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "vermehrter Speichelfluss",
+        "note": "increased salivation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Speichelfluss",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4428,
+    "zipf": 2.18,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4099",
+    "type": "noun",
+    "de": "Würgereiz",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "gag reflex, urge to retch",
+    "meaning_my": "အော့ချင်စိတ်",
+    "example_de": "Bei der Mundpflege löst der Tupfer bei ihr einen Würgereiz aus.",
+    "example_en": "During mouth care the swab makes her gag.",
+    "example_my": "ပါးစပ်သန့်ရှင်းရေးလုပ်တဲ့အခါ ဂွမ်းစက သူမကို အော့ချင်စေတယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Würgereiz auslösen",
+        "note": "trigger the gag reflex"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Würgereiz",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4736,
+    "zipf": 2.03,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4100",
+    "type": "noun",
+    "de": "Mundpflegelösung",
+    "article": "die",
+    "plural": "Mundpflegelösungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "mouth-care solution",
+    "meaning_my": "ပါးစပ်ဆေးရည်",
+    "example_de": "Die Mundpflegelösung riecht nach Salbei.",
+    "example_en": "The mouth-care solution smells of sage.",
+    "example_my": "ပါးစပ်ဆေးရည်က ဆေးပင်နံ့ ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit Mundpflegelösung",
+        "note": "with mouth-care solution"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Mundpflegelösung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3525,
+    "zipf": 0.8,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4101",
+    "type": "noun",
+    "de": "Taschenlampe",
+    "article": "die",
+    "plural": "Taschenlampen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "torch, flashlight",
+    "meaning_my": "လက်နှိပ်ဓာတ်မီး",
+    "example_de": "Mit der Taschenlampe prüft der Arzt die Pupillenreaktion.",
+    "example_en": "With the torch the doctor checks the pupil reaction.",
+    "example_my": "ဆရာဝန်က ဓာတ်မီးနဲ့ မျက်ဆံ တုံ့ပြန်မှုကို စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "mit der Taschenlampe",
+        "note": "with a torch"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "mib"
+    ],
+    "cloze": "Taschenlampe",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 929,
+    "zipf": 3.54
+  },
+  {
+    "id": "md-4102",
+    "type": "noun",
+    "de": "Serviette",
+    "article": "die",
+    "plural": "Servietten",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "napkin",
+    "meaning_my": "လက်သုတ်ပုဝါ",
+    "example_de": "Ich lege Ihnen eine Serviette auf die Brust.",
+    "example_en": "I'll put a napkin on your chest.",
+    "example_my": "ရင်ဘတ်ပေါ်မှာ လက်သုတ်ပုဝါ ခင်းပေးမယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Serviette",
+        "note": "a napkin"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Serviette",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 873,
+    "zipf": 3.19,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4103",
+    "type": "noun",
+    "de": "Durst",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "thirst",
+    "meaning_my": "ရေငတ်ခြင်း",
+    "example_de": "Ältere Menschen haben oft wenig Durst und trinken zu wenig.",
+    "example_en": "Older people often feel little thirst and drink too little.",
+    "example_my": "သက်ကြီးတွေက ရေမငတ်လို့ ရေနည်းနည်းပဲ သောက်တတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Durst haben",
+        "note": "be thirsty"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "mib"
+    ],
+    "cloze": "Durst",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 414,
+    "zipf": 3.75
+  },
+  {
+    "id": "md-4104",
+    "type": "noun",
+    "de": "Verpflegung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "meals, catering",
+    "meaning_my": "အစားအသောက်ပံ့ပိုးမှု",
+    "example_de": "Die Verpflegung ist im Preis enthalten.",
+    "example_en": "Meals are included in the price.",
+    "example_my": "အစားအသောက်က ဈေးနှုန်းထဲ ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Unterkunft und Verpflegung",
+        "note": "board and lodging"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Verpflegung",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 427,
+    "zipf": 3.7
+  },
+  {
+    "id": "md-4105",
+    "type": "noun",
+    "de": "Speisesaal",
+    "article": "der",
+    "plural": "Speisesäle",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "dining room (care home)",
+    "meaning_my": "ထမင်းစားခန်းမ",
+    "example_de": "Wer kann, isst mittags im Speisesaal.",
+    "example_en": "Those who can eat lunch in the dining room.",
+    "example_my": "လာနိုင်သူတွေက နေ့လယ်စာကို ထမင်းစားခန်းမမှာ စားတယ်။",
+    "collocations": [
+      {
+        "phrase": "im Speisesaal",
+        "note": "in the dining room"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Speisesaal",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 845,
+    "zipf": 3.21,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4106",
+    "type": "noun",
+    "de": "Kachexie",
+    "article": "die",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "cachexia (severe wasting)",
+    "meaning_my": "အလွန်ပိန်လှီခြင်း",
+    "example_de": "Bei Kachexie ist das Dekubitusrisiko stark erhöht.",
+    "example_en": "With cachexia the pressure-ulcer risk is greatly increased.",
+    "example_my": "အလွန်ပိန်လှီရင် အိပ်ရာနာဖြစ်နိုင်ခြေ အများကြီး မြင့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Kachexie",
+        "note": "cachexia"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Kachexie",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6402,
+    "zipf": 1.62,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4107",
+    "type": "noun",
+    "de": "Müdigkeit",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "tiredness, fatigue",
+    "meaning_my": "ပင်ပန်းခြင်း",
+    "example_de": "Seit der Chemo klagt sie über starke Müdigkeit.",
+    "example_en": "Since chemo she has complained of severe fatigue.",
+    "example_my": "ဓာတုကုထုံးကစပြီး သူမ အရမ်းပင်ပန်းတယ်လို့ ညည်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "starke Müdigkeit",
+        "note": "severe fatigue"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "kik",
+      "linie1",
+      "mib"
+    ],
+    "cloze": "Müdigkeit",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 982,
+    "zipf": 3.63
+  },
+  {
+    "id": "md-4108",
+    "type": "noun",
+    "de": "Ausschlag",
+    "article": "der",
+    "plural": "Ausschläge",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "rash",
+    "meaning_my": "အဖုအပိမ့်",
+    "example_de": "Nach dem Antibiotikum hat er einen Ausschlag am Oberkörper.",
+    "example_en": "After the antibiotic he has a rash on his upper body.",
+    "example_my": "ပဋိဇီဝဆေးပြီးနောက် သူ့ကိုယ်အပေါ်ပိုင်းမှာ အဖုအပိမ့် ထွက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Ausschlag bekommen",
+        "note": "get a rash"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Ausschlag",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 985,
+    "zipf": 3.63,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4109",
+    "type": "noun",
+    "de": "Krampf",
+    "article": "der",
+    "plural": "Krämpfe",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "cramp, spasm",
+    "meaning_my": "ကြွက်တက်ခြင်း",
+    "example_de": "Nachts hat sie oft Krämpfe in den Waden.",
+    "example_en": "At night she often has cramps in her calves.",
+    "example_my": "ညဘက် သူမ ခြေသလုံးမှာ ကြွက်တက်တတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Krampf haben",
+        "note": "have a cramp"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "linie1"
+    ],
+    "cloze": "Krämpfe",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1041,
+    "zipf": 3.59
+  },
+  {
+    "id": "md-4110",
+    "type": "noun",
+    "de": "Gelenkversteifung",
+    "article": "die",
+    "plural": "Gelenkversteifungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "joint stiffening, contracture",
+    "meaning_my": "အဆစ်တောင့်ခြင်း",
+    "example_de": "Bewegungsübungen beugen einer Gelenkversteifung vor.",
+    "example_en": "Movement exercises prevent joint stiffening.",
+    "example_my": "လှုပ်ရှားလေ့ကျင့်ခန်းက အဆစ်တောင့်တာကို ကာကွယ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einer Gelenkversteifung vorbeugen",
+        "note": "prevent contracture"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Gelenkversteifung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3433,
+    "zipf": 1.03,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4111",
+    "type": "noun",
+    "de": "Eisbeutel",
+    "article": "der",
+    "plural": "Eisbeutel",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "ice pack",
+    "meaning_my": "ရေခဲအိတ်",
+    "example_de": "Den Eisbeutel wickeln wir immer in ein Tuch.",
+    "example_en": "We always wrap the ice pack in a cloth.",
+    "example_my": "ရေခဲအိတ်ကို အဝတ်နဲ့ အမြဲ ပတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Eisbeutel auflegen",
+        "note": "apply an ice pack"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Eisbeutel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2081,
+    "zipf": 2.13,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4112",
+    "type": "noun",
+    "de": "Wärmflasche",
+    "article": "die",
+    "plural": "Wärmflaschen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "hot-water bottle",
+    "meaning_my": "ရေနွေးအိတ်",
+    "example_de": "Bei Diabetikern keine Wärmflasche an die Füße, Verbrennungsgefahr!",
+    "example_en": "No hot-water bottle on diabetics' feet; risk of burns!",
+    "example_my": "ဆီးချိုလူနာ ခြေထောက်ကို ရေနွေးအိတ် မကပ်ရ၊ မီးလောင်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Wärmflasche",
+        "note": "a hot-water bottle"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Wärmflasche",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1280,
+    "zipf": 2.71
+  },
+  {
+    "id": "md-4113",
+    "type": "noun",
+    "de": "Pflegeutensilien",
+    "article": "die",
+    "plural": "Pflegeutensilien",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "care supplies",
+    "meaning_my": "ပြုစုရေးပစ္စည်း",
+    "example_de": "Die Pflegeutensilien stehen griffbereit auf dem Wagen.",
+    "example_en": "The care supplies are ready to hand on the trolley.",
+    "example_my": "ပြုစုရေးပစ္စည်းတွေက လှည်းပေါ်မှာ အသင့်ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "Pflegeutensilien vorbereiten",
+        "note": "prepare care supplies"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Pflegeutensilien",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2607,
+    "zipf": 2.15,
+    "plural_note": "plural only",
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4114",
+    "type": "noun",
+    "de": "Beaufsichtigung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "supervision",
+    "meaning_my": "ကြီးကြပ်စောင့်ကြည့်ခြင်း",
+    "example_de": "Beim Duschen braucht er noch Beaufsichtigung.",
+    "example_en": "He still needs supervision when showering.",
+    "example_my": "ရေချိုးတဲ့အခါ သူ့ကို စောင့်ကြည့်ပေးဖို့ လိုသေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "unter Beaufsichtigung",
+        "note": "under supervision"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "mib"
+    ],
+    "cloze": "Beaufsichtigung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2094,
+    "zipf": 2.61
+  },
+  {
+    "id": "md-4115",
+    "type": "noun",
+    "de": "Pflegebedürftige",
+    "article": "die",
+    "plural": "Pflegebedürftigen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "person in need of care",
+    "meaning_my": "ပြုစုမှုလိုအပ်သူ",
+    "example_de": "Viele Pflegebedürftige werden zu Hause von Angehörigen versorgt.",
+    "example_en": "Many people in need of care are looked after at home by relatives.",
+    "example_my": "ပြုစုမှုလိုအပ်သူ အများအပြားကို အိမ်မှာ မိသားစုက ပြုစုကြတယ်။",
+    "collocations": [
+      {
+        "phrase": "Pflegebedürftige versorgen",
+        "note": "care for dependent people"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Adjectival noun: die Pflegebedürftige (woman / plural die Pflegebedürftigen), der Pflegebedürftige, ein Pflegebedürftiger (man).",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "linie1"
+    ],
+    "cloze": "Pflegebedürftige",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1201,
+    "zipf": 3.3
+  },
+  {
+    "id": "md-4116",
+    "type": "noun",
+    "de": "Pflegefall",
+    "article": "der",
+    "plural": "Pflegefälle",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "person needing long-term care",
+    "meaning_my": "နာတာရှည်ပြုစုမှုလိုသူ",
+    "example_de": "Nach dem Schlaganfall ist er ein Pflegefall geworden.",
+    "example_en": "After the stroke he has become dependent on care.",
+    "example_my": "လေဖြတ်ပြီးနောက် သူ နာတာရှည်ပြုစုမှုလိုသူ ဖြစ်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Pflegefall werden",
+        "note": "become dependent on care"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Pflegefall",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1686,
+    "zipf": 2.82,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4117",
+    "type": "noun",
+    "de": "Hausnotruf",
+    "article": "der",
+    "plural": "Hausnotrufe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Admission, Discharge & Home Care",
+    "meaning_en": "home emergency call system",
+    "meaning_my": "အိမ်အရေးပေါ်ခေါ်စနစ်",
+    "example_de": "Für zu Hause empfehlen wir einen Hausnotruf.",
+    "example_en": "For home we recommend an emergency call system.",
+    "example_my": "အိမ်အတွက် အရေးပေါ်ခေါ်စနစ်ကို အကြံပြုတယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Hausnotruf beantragen",
+        "note": "apply for a home alarm"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Hausnotruf",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6390,
+    "zipf": 2.18,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4118",
+    "type": "noun",
+    "de": "Sturz",
+    "article": "der",
+    "plural": "Stürze",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
+    "meaning_en": "fall",
+    "meaning_my": "လဲကျခြင်း",
+    "example_de": "Nach dem Sturz klagt sie über Schmerzen in der Hüfte.",
+    "example_en": "After the fall she complains of hip pain.",
+    "example_my": "လဲပြီးနောက် သူမ တင်ပါးဆုံ နာတယ်လို့ ပြောတယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Sturz verhindern",
+        "note": "prevent a fall"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Sturz",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 230,
+    "zipf": 4.07
+  },
+  {
+    "id": "md-4119",
+    "type": "noun",
+    "de": "Durchführungsnachweis",
+    "article": "der",
+    "plural": "Durchführungsnachweise",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nursing Documentation",
+    "meaning_en": "record of care delivered (sign-off sheet)",
+    "meaning_my": "လုပ်ဆောင်ပြီးမှတ်တမ်း",
+    "example_de": "Jede Maßnahme zeichne ich im Durchführungsnachweis ab.",
+    "example_en": "I sign off every intervention in the care record.",
+    "example_my": "လုပ်ဆောင်ချက်တိုင်းကို လုပ်ဆောင်ပြီးမှတ်တမ်းမှာ လက်မှတ်ထိုးတယ်။",
+    "collocations": [
+      {
+        "phrase": "im Durchführungsnachweis abzeichnen",
+        "note": "sign off in the record"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Durchführungsnachweis",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2698,
+    "zipf": 3.11,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4120",
+    "type": "noun",
+    "de": "Pflegeverlauf",
+    "article": "der",
+    "plural": "Pflegeverläufe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nursing Documentation",
+    "meaning_en": "course of care, care progress",
+    "meaning_my": "ပြုစုမှုတိုးတက်မှု",
+    "example_de": "Im Pflegeverlauf ist eine deutliche Verbesserung dokumentiert.",
+    "example_en": "A clear improvement is documented in the care progress notes.",
+    "example_my": "ပြုစုမှုမှတ်တမ်းမှာ သိသာတဲ့ တိုးတက်မှု ရေးထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Pflegeverlauf",
+        "note": "the care progress"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Pflegeverlauf",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1947,
+    "zipf": 3.49,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4121",
+    "type": "noun",
+    "de": "Wunddokumentationsbogen",
+    "article": "der",
+    "plural": "Wunddokumentationsbögen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nursing Documentation",
+    "meaning_en": "wound documentation sheet",
+    "meaning_my": "အနာမှတ်တမ်းစာရွက်",
+    "example_de": "Größe und Aussehen der Wunde trage ich in den Wunddokumentationsbogen ein.",
+    "example_en": "I enter the size and appearance of the wound on the wound sheet.",
+    "example_my": "အနာရဲ့ အရွယ်နဲ့ ပုံစံကို အနာမှတ်တမ်းစာရွက်ထဲ ရေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Wunddokumentationsbogen",
+        "note": "the wound sheet"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Wunddokumentationsbogen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6778,
+    "zipf": 0.0,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4122",
+    "type": "noun",
+    "de": "Bilanzblatt",
+    "article": "das",
+    "plural": "Bilanzblätter",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nursing Documentation",
+    "meaning_en": "fluid balance chart",
+    "meaning_my": "ရေဓာတ်စာရင်းစာရွက်",
+    "example_de": "Ein- und Ausfuhr werden auf dem Bilanzblatt eingetragen.",
+    "example_en": "Intake and output are entered on the balance chart.",
+    "example_my": "ဝင်ရေနဲ့ ထွက်ရေကို ရေဓာတ်စာရင်းစာရွက်မှာ ရေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "auf dem Bilanzblatt",
+        "note": "on the balance chart"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Bilanzblatt",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2602,
+    "zipf": 3.17,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4123",
+    "type": "noun",
+    "de": "Miktionsprotokoll",
+    "article": "das",
+    "plural": "Miktionsprotokolle",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nursing Documentation",
+    "meaning_en": "bladder diary, voiding chart",
+    "meaning_my": "ဆီးသွားမှတ်တမ်း",
+    "example_de": "Drei Tage lang führen wir ein Miktionsprotokoll.",
+    "example_en": "We keep a voiding chart for three days.",
+    "example_my": "သုံးရက်ကြာ ဆီးသွားမှတ်တမ်း ရေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Miktionsprotokoll führen",
+        "note": "keep a bladder diary"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Miktionsprotokoll",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6481,
+    "zipf": 0.51,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4124",
+    "type": "noun",
+    "de": "Harnmenge",
+    "article": "die",
+    "plural": "Harnmengen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Vital Signs & Monitoring",
+    "meaning_en": "urine volume",
+    "meaning_my": "ဆီးပမာဏ",
+    "example_de": "Die Harnmenge lag in den letzten sechs Stunden unter 200 Millilitern.",
+    "example_en": "Urine volume was under 200 ml in the last six hours.",
+    "example_my": "နောက်ဆုံး ခြောက်နာရီမှာ ဆီးပမာဏ ၂၀၀ ml အောက် ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Harnmenge messen",
+        "note": "measure urine output"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Harnmenge",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6049,
+    "zipf": 1.06,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4125",
+    "type": "noun",
+    "de": "Blutdruckwert",
+    "article": "der",
+    "plural": "Blutdruckwerte",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Vital Signs & Monitoring",
+    "meaning_en": "blood-pressure reading",
+    "meaning_my": "သွေးပေါင်တန်ဖိုး",
+    "example_de": "Den Blutdruckwert trage ich sofort in die Kurve ein.",
+    "example_en": "I enter the blood-pressure reading in the chart immediately.",
+    "example_my": "သွေးပေါင်တန်ဖိုးကို ဇယားထဲ ချက်ချင်း ရေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein hoher Blutdruckwert",
+        "note": "a high reading"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Blutdruckwert",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5379,
+    "zipf": 1.08,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4126",
+    "type": "noun",
+    "de": "Darmentleerung",
+    "article": "die",
+    "plural": "Darmentleerungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Toileting & Continence",
+    "meaning_en": "bowel evacuation",
+    "meaning_my": "ဝမ်းသွားခြင်း",
+    "example_de": "Vor der Darmspiegelung ist eine vollständige Darmentleerung nötig.",
+    "example_en": "Before colonoscopy complete bowel evacuation is needed.",
+    "example_my": "အူမကြည့်စစ်မခင် ဝမ်းအကုန်သွားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "die Darmentleerung",
+        "note": "bowel evacuation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Darmentleerung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2974,
+    "zipf": 1.77,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4127",
+    "type": "noun",
+    "de": "Abführtropfen",
+    "article": "die",
+    "plural": "Abführtropfen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "laxative drops",
+    "meaning_my": "ဝမ်းနုတ်ဆေးစက်",
+    "example_de": "Die Abführtropfen gebe ich abends in etwas Wasser.",
+    "example_en": "I give the laxative drops in a little water in the evening.",
+    "example_my": "ဝမ်းနုတ်ဆေးစက်ကို ညနေ ရေနည်းနည်းထဲ ထည့်ပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "Abführtropfen geben",
+        "note": "give laxative drops"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Abführtropfen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6781,
+    "zipf": 0.0,
+    "plural_note": "plural only",
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4128",
+    "type": "noun",
+    "de": "Urinrückstau",
+    "article": "der",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Drains, Catheters & Stoma",
+    "meaning_en": "urinary retention, urine backflow",
+    "meaning_my": "ဆီးပိတ်ခြင်း",
+    "example_de": "Der Beutel muss unter Blasenniveau hängen, sonst droht ein Urinrückstau.",
+    "example_en": "The bag must hang below bladder level, otherwise urine can flow back.",
+    "example_my": "ဆီးအိတ်ကို ဆီးအိမ်အောက်မှာ ချိတ်ရမယ်၊ မဟုတ်ရင် ဆီးပြန်စီးနိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Urinrückstau vermeiden",
+        "note": "avoid backflow"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Urinrückstau",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6335,
+    "zipf": 1.72,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4129",
+    "type": "noun",
+    "de": "Blasendauerkatheter",
+    "article": "der",
+    "plural": "Blasendauerkatheter",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Drains, Catheters & Stoma",
+    "meaning_en": "indwelling urinary catheter",
+    "meaning_my": "ဆီးအိမ်အမြဲထားပိုက်",
+    "example_de": "Der Blasendauerkatheter wird so früh wie möglich entfernt.",
+    "example_en": "The indwelling catheter is removed as early as possible.",
+    "example_my": "ဆီးအိမ်ပိုက်ကို တတ်နိုင်သမျှ စောစော ဖြုတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "einen Blasendauerkatheter legen",
+        "note": "insert an indwelling catheter"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "linie1",
+      "mib"
+    ],
+    "cloze": "Blasendauerkatheter",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6786,
+    "zipf": 0.0
+  },
+  {
+    "id": "md-4130",
+    "type": "noun",
+    "de": "Urinauffangsystem",
+    "article": "das",
+    "plural": "Urinauffangsysteme",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Drains, Catheters & Stoma",
+    "meaning_en": "urine drainage bag system",
+    "meaning_my": "ဆီးခံအိတ်စနစ်",
+    "example_de": "Das Urinauffangsystem bleibt immer geschlossen.",
+    "example_en": "The urine drainage system always stays closed.",
+    "example_my": "ဆီးခံအိတ်စနစ်ကို အမြဲ ပိတ်ထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein geschlossenes Urinauffangsystem",
+        "note": "a closed drainage system"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Urinauffangsystem",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6789,
+    "zipf": 0.0,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4131",
+    "type": "noun",
+    "de": "Katheterisierung",
+    "article": "die",
+    "plural": "Katheterisierungen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Drains, Catheters & Stoma",
+    "meaning_en": "catheterisation",
+    "meaning_my": "ပိုက်သွင်းခြင်း",
+    "example_de": "Für die Katheterisierung brauche ich steriles Gleitgel.",
+    "example_en": "For catheterisation I need sterile lubricant gel.",
+    "example_my": "ပိုက်သွင်းဖို့ ပိုးမွှားကင်း ချောဆီ လိုတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Katheterisierung",
+        "note": "a catheterisation"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Katheterisierung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6551,
+    "zipf": 1.4,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4132",
+    "type": "noun",
+    "de": "Gleitgel",
+    "article": "das",
+    "plural": "Gleitgele",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Drains, Catheters & Stoma",
+    "meaning_en": "lubricant gel",
+    "meaning_my": "ချောဆီ",
+    "example_de": "Das Gleitgel enthält ein lokales Betäubungsmittel.",
+    "example_en": "The lubricant gel contains a local anaesthetic.",
+    "example_my": "ချောဆီထဲမှာ ထုံဆေး ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "steriles Gleitgel",
+        "note": "sterile lubricant"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Gleitgel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3315,
+    "zipf": 2.78,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4133",
+    "type": "noun",
+    "de": "Enterostoma",
+    "article": "das",
+    "plural": "Enterostomata",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Internal Medicine & Metabolism",
+    "meaning_en": "intestinal stoma",
+    "meaning_my": "အူပေါက်",
+    "example_de": "Nach der Darmoperation hat er vorübergehend ein Enterostoma.",
+    "example_en": "After the bowel operation he has a temporary intestinal stoma.",
+    "example_my": "အူခွဲပြီးနောက် သူ့မှာ ယာယီ အူပေါက် ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Enterostoma anlegen",
+        "note": "create a stoma"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Enterostoma",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 10239,
+    "zipf": 0.62,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4134",
+    "type": "noun",
+    "de": "Stomapflege",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Internal Medicine & Metabolism",
+    "meaning_en": "stoma care",
+    "meaning_my": "အူပေါက်ပြုစုခြင်း",
+    "example_de": "Die Stomapflege übt sie vor der Entlassung mit der Stomatherapeutin.",
+    "example_en": "She practises stoma care with the stoma nurse before discharge.",
+    "example_my": "ဆေးရုံမဆင်းခင် အူပေါက်ပြုစုနည်းကို stoma သူနာပြုနဲ့ လေ့ကျင့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Stomapflege",
+        "note": "stoma care"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Stomapflege",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9102,
+    "zipf": 1.04,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4135",
+    "type": "noun",
+    "de": "Gastrostomie",
+    "article": "die",
+    "plural": "Gastrostomien",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Internal Medicine & Metabolism",
+    "meaning_en": "gastrostomy (e.g. PEG)",
+    "meaning_my": "အစာအိမ်ပေါက်",
+    "example_de": "Über die Gastrostomie bekommt er Sondenkost.",
+    "example_en": "He gets tube feed via the gastrostomy.",
+    "example_my": "အစာအိမ်ပေါက်ကနေ သူ ပိုက်အစာ ရတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine perkutane Gastrostomie",
+        "note": "a percutaneous gastrostomy"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Gastrostomie",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9954,
+    "zipf": 1.17,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4136",
+    "type": "noun",
+    "de": "Lagekontrolle",
+    "article": "die",
+    "plural": "Lagekontrollen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Internal Medicine & Metabolism",
+    "meaning_en": "position check (tube, catheter)",
+    "meaning_my": "နေရာစစ်ဆေးခြင်း",
+    "example_de": "Vor jeder Sondengabe erfolgt eine Lagekontrolle.",
+    "example_en": "A position check is done before every tube feed.",
+    "example_my": "ပိုက်အစာ မပေးခင်တိုင်း ပိုက်နေရာ စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Lagekontrolle durchführen",
+        "note": "check the position"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Lagekontrolle",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8479,
+    "zipf": 1.33,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4137",
+    "type": "noun",
+    "de": "Infusionsbesteck",
+    "article": "das",
+    "plural": "Infusionsbestecke",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "infusion set, giving set",
+    "meaning_my": "ဆေးသွင်းပိုက်အစုံ",
+    "example_de": "Das Infusionsbesteck wird alle 24 Stunden gewechselt.",
+    "example_en": "The infusion set is changed every 24 hours.",
+    "example_my": "ဆေးသွင်းပိုက်ကို ၂၄ နာရီတိုင်း လဲတယ်။",
+    "collocations": [
+      {
+        "phrase": "das Infusionsbesteck entlüften",
+        "note": "prime the giving set"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Infusionsbesteck",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4696,
+    "zipf": 2.05,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4138",
+    "type": "noun",
+    "de": "Tropf",
+    "article": "der",
+    "plural": "Tropfe",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "drip (IV infusion, colloquial)",
+    "meaning_my": "ဆေးပုလင်း (drip)",
+    "example_de": "Er hängt noch am Tropf.",
+    "example_en": "He is still on the drip.",
+    "example_my": "သူ ဆေးပုလင်း ချိတ်ထားတုန်းပဲ။",
+    "collocations": [
+      {
+        "phrase": "am Tropf hängen",
+        "note": "be on a drip"
+      }
+    ],
+    "register": "neutral",
+    "notes": "Plural for the infusion: die Tropfe. (Tröpfe is used for \"armer Tropf\" = poor fellow.)",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Tropf",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1776,
+    "zipf": 3.1
+  },
+  {
+    "id": "md-4139",
+    "type": "noun",
+    "de": "Ringerlösung",
+    "article": "die",
+    "plural": "Ringerlösungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "Ringer's solution",
+    "meaning_my": "Ringer ဆားရည်",
+    "example_de": "Hängen Sie bitte 500 Milliliter Ringerlösung an.",
+    "example_en": "Please hang up 500 ml of Ringer's solution.",
+    "example_my": "Ringer ဆားရည် ၅၀၀ ml ချိတ်ပေးပါ။",
+    "collocations": [
+      {
+        "phrase": "Ringerlösung anhängen",
+        "note": "hang Ringer's"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "mib"
+    ],
+    "cloze": "Ringerlösung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5543,
+    "zipf": 1.45
+  },
+  {
+    "id": "md-4140",
+    "type": "noun",
+    "de": "Belüftungsventil",
+    "article": "das",
+    "plural": "Belüftungsventile",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "air vent (on infusion set)",
+    "meaning_my": "လေဝင်အဆို့",
+    "example_de": "Bei Glasflaschen muss das Belüftungsventil geöffnet sein.",
+    "example_en": "With glass bottles the air vent must be open.",
+    "example_my": "ဖန်ပုလင်းဆိုရင် လေဝင်အဆို့ကို ဖွင့်ထားရမယ်။",
+    "collocations": [
+      {
+        "phrase": "das Belüftungsventil öffnen",
+        "note": "open the air vent"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Belüftungsventil",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6191,
+    "zipf": 1.96,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4141",
+    "type": "noun",
+    "de": "Überleitungskanüle",
+    "article": "die",
+    "plural": "Überleitungskanülen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "transfer needle (for mixing drugs)",
+    "meaning_my": "ဆေးလွှဲအပ်",
+    "example_de": "Mit der Überleitungskanüle löse ich das Pulver im Lösungsmittel.",
+    "example_en": "With the transfer needle I dissolve the powder in the solvent.",
+    "example_my": "ဆေးလွှဲအပ်နဲ့ အမှုန့်ကို ဖျော်ရည်ထဲ ဖျော်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Überleitungskanüle",
+        "note": "a transfer needle"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Überleitungskanüle",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6515,
+    "zipf": 1.48,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4142",
+    "type": "noun",
+    "de": "Injektionskanüle",
+    "article": "die",
+    "plural": "Injektionskanülen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "injection needle",
+    "meaning_my": "ဆေးထိုးအပ်",
+    "example_de": "Die gebrauchte Injektionskanüle kommt sofort in den Abwurfbehälter.",
+    "example_en": "The used needle goes straight into the sharps bin.",
+    "example_my": "သုံးပြီးသား ဆေးထိုးအပ်ကို ချက်ချင်း အပ်စွန့်ပုံးထဲ ထည့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Injektionskanüle",
+        "note": "the needle"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Injektionskanüle",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5509,
+    "zipf": 1.48,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4143",
+    "type": "noun",
+    "de": "Kanülenkappe",
+    "article": "die",
+    "plural": "Kanülenkappen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "needle cap",
+    "meaning_my": "အပ်အဖုံး",
+    "example_de": "Die Kanülenkappe wird nicht wieder aufgesetzt.",
+    "example_en": "The needle cap is not put back on.",
+    "example_my": "အပ်အဖုံးကို ပြန်မဖုံးရဘူး။",
+    "collocations": [
+      {
+        "phrase": "die Kanülenkappe aufsetzen",
+        "note": "recap the needle"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Kanülenkappe",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5515,
+    "zipf": 1.48,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4144",
+    "type": "noun",
+    "de": "Einmalspritze",
+    "article": "die",
+    "plural": "Einmalspritzen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "disposable syringe",
+    "meaning_my": "တစ်ခါသုံးဆေးထိုးပြွန်",
+    "example_de": "Für die Spülung nehme ich eine 10-ml-Einmalspritze.",
+    "example_en": "For the flush I take a 10 ml disposable syringe.",
+    "example_my": "ဆေးဖို့ 10 ml တစ်ခါသုံးပြွန် သုံးတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Einmalspritze",
+        "note": "a disposable syringe"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Einmalspritze",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2755,
+    "zipf": 2.58
+  },
+  {
+    "id": "md-4145",
+    "type": "noun",
+    "de": "Tablettenschälchen",
+    "article": "das",
+    "plural": "Tablettenschälchen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "small pill dish",
+    "meaning_my": "ဆေးပြားခွက်ငယ်",
+    "example_de": "Die Tabletten liegen im Tablettenschälchen auf dem Tablett.",
+    "example_en": "The tablets are in the pill dish on the tray.",
+    "example_my": "ဆေးပြားတွေက ဗန်းပေါ်က ဆေးခွက်ငယ်ထဲမှာ ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "im Tablettenschälchen",
+        "note": "in the pill dish"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Tablettenschälchen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5008,
+    "zipf": 1.86,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4146",
+    "type": "noun",
+    "de": "Tropfenbecher",
+    "article": "der",
+    "plural": "Tropfenbecher",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "dropper cup (for liquid drops)",
+    "meaning_my": "ဆေးစက်ခွက်",
+    "example_de": "Die Schmerztropfen zähle ich in den Tropfenbecher.",
+    "example_en": "I count the pain drops into the dropper cup.",
+    "example_my": "နာကျင်ပျောက်ဆေးစက်ကို ဆေးစက်ခွက်ထဲ ရေတွက်ထည့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "im Tropfenbecher",
+        "note": "in the dropper cup"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Tropfenbecher",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3039,
+    "zipf": 2.93,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4147",
+    "type": "noun",
+    "de": "Dosieraerosol",
+    "article": "das",
+    "plural": "Dosieraerosole",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "metered-dose inhaler",
+    "meaning_my": "ရှူဆေးဘူး",
+    "example_de": "Nach dem Dosieraerosol mit Kortison spülen Sie bitte den Mund.",
+    "example_en": "After the cortisone inhaler please rinse your mouth.",
+    "example_my": "ကော်တီဆုန်းရှူဆေးပြီးရင် ပါးစပ် ဆေးပါ။",
+    "collocations": [
+      {
+        "phrase": "das Dosieraerosol benutzen",
+        "note": "use the inhaler"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Dosieraerosol",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6109,
+    "zipf": 1.04
+  },
+  {
+    "id": "md-4148",
+    "type": "noun",
+    "de": "Dragee",
+    "article": "das",
+    "plural": "Dragees",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "coated tablet",
+    "meaning_my": "အပေါ်ယံအုပ်ဆေးပြား",
+    "example_de": "Dragees darf man nicht zerkleinern.",
+    "example_en": "Coated tablets must not be crushed.",
+    "example_my": "အပေါ်ယံအုပ်ဆေးပြားကို မကြိတ်ရဘူး။",
+    "collocations": [
+      {
+        "phrase": "ein Dragee schlucken",
+        "note": "swallow a coated tablet"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Dragees",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4285,
+    "zipf": 2.24,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4149",
+    "type": "noun",
+    "de": "Verabreichung",
+    "article": "die",
+    "plural": "Verabreichungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Medication & Infusions",
+    "meaning_en": "administration (of a drug)",
+    "meaning_my": "ဆေးပေးခြင်း",
+    "example_de": "Die Verabreichung erfolgt intravenös über zehn Minuten.",
+    "example_en": "It is given intravenously over ten minutes.",
+    "example_my": "သွေးကြောထဲကို ဆယ်မိနစ်ကြာ ပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Verabreichung von Medikamenten",
+        "note": "administration of drugs"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Verabreichung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2971,
+    "zipf": 2.97,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4150",
+    "type": "noun",
+    "de": "Teststreifen",
+    "article": "der",
+    "plural": "Teststreifen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "test strip",
+    "meaning_my": "စစ်ဆေးပြား",
+    "example_de": "Die Teststreifen für das Blutzuckergerät sind fast leer.",
+    "example_en": "The test strips for the glucose meter are almost used up.",
+    "example_my": "သွေးချိုစက်ရဲ့ စစ်ဆေးပြားတွေ ကုန်ခါနီးပြီ။",
+    "collocations": [
+      {
+        "phrase": "ein Teststreifen",
+        "note": "a test strip"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "linie1"
+    ],
+    "cloze": "Teststreifen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3751,
+    "zipf": 2.35
+  },
+  {
+    "id": "md-4151",
+    "type": "noun",
+    "de": "Lanzette",
+    "article": "die",
+    "plural": "Lanzetten",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "lancet",
+    "meaning_my": "သွေးဖောက်အပ်",
+    "example_de": "Mit der Lanzette steche ich seitlich in die Fingerkuppe.",
+    "example_en": "With the lancet I prick the side of the fingertip.",
+    "example_my": "သွေးဖောက်အပ်နဲ့ လက်ချောင်းထိပ်ဘေးကို ဖောက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "die Lanzette",
+        "note": "the lancet"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Lanzette",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7251,
+    "zipf": 1.9
+  },
+  {
+    "id": "md-4152",
+    "type": "noun",
+    "de": "Kugeltupfer",
+    "article": "der",
+    "plural": "Kugeltupfer",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Wounds & Dressings",
+    "meaning_en": "gauze ball, swab",
+    "meaning_my": "ဂွမ်းလုံး",
+    "example_de": "Die Wunde reinige ich mit sterilen Kugeltupfern.",
+    "example_en": "I clean the wound with sterile gauze balls.",
+    "example_my": "အနာကို ပိုးမွှားကင်း ဂွမ်းလုံးတွေနဲ့ သန့်ရှင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "sterile Kugeltupfer",
+        "note": "sterile swabs"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Kugeltupfern",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5531,
+    "zipf": 1.46,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4153",
+    "type": "noun",
+    "de": "Wundverband",
+    "article": "der",
+    "plural": "Wundverbände",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Wounds & Dressings",
+    "meaning_en": "wound dressing",
+    "meaning_my": "အနာပတ်တီး",
+    "example_de": "Der Wundverband ist trocken und sauber.",
+    "example_en": "The wound dressing is dry and clean.",
+    "example_my": "အနာပတ်တီးက ခြောက်ပြီး သန့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "den Wundverband wechseln",
+        "note": "change the dressing"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1",
+      "mib"
+    ],
+    "cloze": "Wundverband",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4289,
+    "zipf": 1.74
+  },
+  {
+    "id": "md-4154",
+    "type": "noun",
+    "de": "Schutzkappe",
+    "article": "die",
+    "plural": "Schutzkappen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "protective cap",
+    "meaning_my": "ကာကွယ်အဖုံး",
+    "example_de": "Den Dreiwegehahn verschließen wir mit einer sterilen Schutzkappe.",
+    "example_en": "We close the three-way tap with a sterile cap.",
+    "example_my": "သုံးလမ်းခလုတ်ကို ပိုးမွှားကင်း အဖုံးနဲ့ ပိတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine sterile Schutzkappe",
+        "note": "a sterile cap"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Schutzkappe",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4950,
+    "zipf": 1.91,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4155",
+    "type": "noun",
+    "de": "Hygienemaßnahme",
+    "article": "die",
+    "plural": "Hygienemaßnahmen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "hygiene measure",
+    "meaning_my": "သန့်ရှင်းရေးအစီအမံ",
+    "example_de": "Bei Noroviren gelten besondere Hygienemaßnahmen.",
+    "example_en": "Special hygiene measures apply for norovirus.",
+    "example_my": "Norovirus ဆိုရင် အထူးသန့်ရှင်းရေးအစီအမံတွေ လိုက်နာရတယ်။",
+    "collocations": [
+      {
+        "phrase": "Hygienemaßnahmen einhalten",
+        "note": "follow hygiene measures"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "linie1"
+    ],
+    "cloze": "Hygienemaßnahmen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3204,
+    "zipf": 2.83
+  },
+  {
+    "id": "md-4156",
+    "type": "noun",
+    "de": "Desinfektionsplan",
+    "article": "der",
+    "plural": "Desinfektionspläne",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "disinfection plan",
+    "meaning_my": "ပိုးသတ်အစီအစဉ်",
+    "example_de": "Laut Desinfektionsplan wird der Nachttisch täglich gewischt.",
+    "example_en": "According to the disinfection plan the bedside table is wiped daily.",
+    "example_my": "ပိုးသတ်အစီအစဉ်အရ ဘေးစားပွဲကို နေ့တိုင်း သုတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "laut Desinfektionsplan",
+        "note": "per the disinfection plan"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Desinfektionsplan",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4895,
+    "zipf": 1.95,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4157",
+    "type": "noun",
+    "de": "Kontaktinfektion",
+    "article": "die",
+    "plural": "Kontaktinfektionen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "contact infection",
+    "meaning_my": "ထိတွေ့ကူးစက်မှု",
+    "example_de": "MRSA wird meist als Kontaktinfektion über die Hände übertragen.",
+    "example_en": "MRSA is mostly spread by contact via the hands.",
+    "example_my": "MRSA က အများအားဖြင့် လက်ကနေ ထိတွေ့ကူးစက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Kontaktinfektion",
+        "note": "a contact infection"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Kontaktinfektion",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5960,
+    "zipf": 1.15,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4158",
+    "type": "noun",
+    "de": "Infektionsweg",
+    "article": "der",
+    "plural": "Infektionswege",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "route of infection",
+    "meaning_my": "ကူးစက်လမ်းကြောင်း",
+    "example_de": "Wir unterbrechen den Infektionsweg durch Händedesinfektion.",
+    "example_en": "We interrupt the route of infection with hand disinfection.",
+    "example_my": "လက်ပိုးသတ်ခြင်းနဲ့ ကူးစက်လမ်းကြောင်းကို ဖြတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "den Infektionsweg unterbrechen",
+        "note": "break the chain of infection"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Infektionsweg",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4959,
+    "zipf": 1.9
+  },
+  {
+    "id": "md-4159",
+    "type": "noun",
+    "de": "Ansteckung",
+    "article": "die",
+    "plural": "Ansteckungen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "infection, contagion",
+    "meaning_my": "ကူးစက်ခြင်း",
+    "example_de": "Zum Schutz vor Ansteckung tragen Besucher einen Mundschutz.",
+    "example_en": "Visitors wear a mask for protection against infection.",
+    "example_my": "မကူးစက်အောင် ဧည့်သည်တွေ မျက်နှာဖုံး ဝတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Gefahr der Ansteckung",
+        "note": "risk of contagion"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "linie1"
+    ],
+    "cloze": "Ansteckung",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1655,
+    "zipf": 3.18
+  },
+  {
+    "id": "md-4160",
+    "type": "noun",
+    "de": "Fäkalien",
+    "article": "die",
+    "plural": "Fäkalien",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "faeces, excrement",
+    "meaning_my": "မစင်",
+    "example_de": "Beim Umgang mit Fäkalien tragen wir Handschuhe und Schürze.",
+    "example_en": "When handling faeces we wear gloves and an apron.",
+    "example_my": "မစင်ကိုင်တွယ်တဲ့အခါ လက်အိတ်နဲ့ ရှေ့ဖုံး ဝတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Umgang mit Fäkalien",
+        "note": "handling faeces"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus"
+    ],
+    "cloze": "Fäkalien",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3044,
+    "zipf": 2.93,
+    "plural_note": "plural only"
+  },
+  {
+    "id": "md-4161",
+    "type": "noun",
+    "de": "Überschuhe",
+    "article": "die",
+    "plural": "Überschuhe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "shoe covers",
+    "meaning_my": "ဖိနပ်စွပ်",
+    "example_de": "Im Isolationszimmer sind Überschuhe nicht nötig.",
+    "example_en": "Shoe covers aren't needed in the isolation room.",
+    "example_my": "သီးခြားခန်းထဲမှာ ဖိနပ်စွပ် မလိုဘူး။",
+    "collocations": [
+      {
+        "phrase": "Überschuhe anziehen",
+        "note": "put on shoe covers"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Überschuhe",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5186,
+    "zipf": 1.73,
+    "plural_note": "plural only",
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4162",
+    "type": "noun",
+    "de": "Arbeitskleidung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Hygiene & Infection Control",
+    "meaning_en": "work clothes, uniform",
+    "meaning_my": "အလုပ်ဝတ်စုံ",
+    "example_de": "Die Arbeitskleidung wird jeden Tag gewechselt.",
+    "example_en": "Work clothes are changed every day.",
+    "example_my": "အလုပ်ဝတ်စုံကို နေ့တိုင်း လဲတယ်။",
+    "collocations": [
+      {
+        "phrase": "saubere Arbeitskleidung",
+        "note": "clean work clothes"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Arbeitskleidung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2245,
+    "zipf": 2.86,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4163",
+    "type": "noun",
+    "de": "Feuerlöscher",
+    "article": "der",
+    "plural": "Feuerlöscher",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "fire extinguisher",
+    "meaning_my": "မီးသတ်ဘူး",
+    "example_de": "Wo hängt der nächste Feuerlöscher?",
+    "example_en": "Where is the nearest fire extinguisher?",
+    "example_my": "အနီးဆုံး မီးသတ်ဘူး ဘယ်မှာ ချိတ်ထားလဲ။",
+    "collocations": [
+      {
+        "phrase": "den Feuerlöscher benutzen",
+        "note": "use the extinguisher"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Feuerlöscher",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1610,
+    "zipf": 3.21,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4164",
+    "type": "noun",
+    "de": "Aufzug",
+    "article": "der",
+    "plural": "Aufzüge",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "lift, elevator",
+    "meaning_my": "ဓာတ်လှေကား",
+    "example_de": "Mit dem Bett fahren wir den Bettenaufzug in den OP.",
+    "example_en": "We take the bed lift to the OR.",
+    "example_my": "ကုတင်နဲ့အတူ ကုတင်ဓာတ်လှေကားနဲ့ ခွဲစိတ်ခန်း သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit dem Aufzug fahren",
+        "note": "take the lift"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Bettenaufzug",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 656,
+    "zipf": 3.93
+  },
+  {
+    "id": "md-4165",
+    "type": "noun",
+    "de": "Geräteraum",
+    "article": "der",
+    "plural": "Geräteräume",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "equipment room",
+    "meaning_my": "ပစ္စည်းခန်း",
+    "example_de": "Der Lifter steht im Geräteraum.",
+    "example_en": "The hoist is in the equipment room.",
+    "example_my": "လူနာမစက်က ပစ္စည်းခန်းထဲမှာ ရှိတယ်။",
+    "collocations": [
+      {
+        "phrase": "im Geräteraum",
+        "note": "in the equipment room"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Geräteraum",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3779,
+    "zipf": 2.08
+  },
+  {
+    "id": "md-4166",
+    "type": "noun",
+    "de": "Lagerraum",
+    "article": "der",
+    "plural": "Lagerräume",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "storeroom",
+    "meaning_my": "သိုလှောင်ခန်း",
+    "example_de": "Die Verbandsmaterialien holst du aus dem Lagerraum.",
+    "example_en": "Get the dressing materials from the storeroom.",
+    "example_my": "ပတ်တီးပစ္စည်းတွေကို သိုလှောင်ခန်းကနေ ယူပါ။",
+    "collocations": [
+      {
+        "phrase": "im Lagerraum",
+        "note": "in the storeroom"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Lagerraum",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1482,
+    "zipf": 3.3,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4167",
+    "type": "noun",
+    "de": "Untersuchungszimmer",
+    "article": "das",
+    "plural": "Untersuchungszimmer",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "examination room",
+    "meaning_my": "စစ်ဆေးခန်း",
+    "example_de": "Bitte warten Sie, bis Sie ins Untersuchungszimmer gerufen werden.",
+    "example_en": "Please wait until you are called into the examination room.",
+    "example_my": "စစ်ဆေးခန်းထဲ ခေါ်တဲ့အထိ စောင့်ပါ။",
+    "collocations": [
+      {
+        "phrase": "im Untersuchungszimmer",
+        "note": "in the exam room"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Untersuchungszimmer",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4509,
+    "zipf": 1.64,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4168",
+    "type": "noun",
+    "de": "Aufnahmebogen",
+    "article": "der",
+    "plural": "Aufnahmebögen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nursing Documentation",
+    "meaning_en": "admission form",
+    "meaning_my": "လူနာလက်ခံပုံစံ",
+    "example_de": "Den Aufnahmebogen fülle ich mit der Patientin zusammen aus.",
+    "example_en": "I fill in the admission form together with the patient.",
+    "example_my": "လက်ခံပုံစံကို လူနာနဲ့အတူ ဖြည့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "den Aufnahmebogen ausfüllen",
+        "note": "fill in the admission form"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Aufnahmebogen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2542,
+    "zipf": 3.19,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4169",
+    "type": "noun",
+    "de": "Biografiebericht",
+    "article": "der",
+    "plural": "Biografieberichte",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Geriatrics, Psychiatry & Dementia",
+    "meaning_en": "biography report (life history)",
+    "meaning_my": "ဘဝရာဇဝင်မှတ်တမ်း",
+    "example_de": "Im Biografiebericht steht, dass er früher Bäcker war.",
+    "example_en": "The life-history report says he used to be a baker.",
+    "example_my": "ဘဝရာဇဝင်မှတ်တမ်းမှာ သူ အရင်က မုန့်ဖုတ်သမား ဖြစ်ခဲ့တယ်လို့ ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Biografiebericht",
+        "note": "the life-history report"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik",
+      "linie1",
+      "mib"
+    ],
+    "cloze": "Biografiebericht",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4235,
+    "zipf": 2.7
+  },
+  {
+    "id": "md-4170",
+    "type": "noun",
+    "de": "Verlegungsbrief",
+    "article": "der",
+    "plural": "Verlegungsbriefe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Admission, Discharge & Home Care",
+    "meaning_en": "transfer letter",
+    "meaning_my": "ပြောင်းရွှေ့စာ",
+    "example_de": "Der Verlegungsbrief geht mit dem Patienten auf die Reha.",
+    "example_en": "The transfer letter goes with the patient to rehab.",
+    "example_my": "ပြောင်းရွှေ့စာက လူနာနဲ့အတူ Reha ကို လိုက်သွားတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Verlegungsbrief",
+        "note": "the transfer letter"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Verlegungsbrief",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3983,
+    "zipf": 2.79,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4171",
+    "type": "noun",
+    "de": "Namenskürzel",
+    "article": "das",
+    "plural": "Namenskürzel",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Nursing Documentation",
+    "meaning_en": "initials (sign-off)",
+    "meaning_my": "အမည်အတိုကောက်",
+    "example_de": "Jede Eintragung wird mit Namenskürzel abgezeichnet.",
+    "example_en": "Every entry is signed with initials.",
+    "example_my": "မှတ်တမ်းတိုင်းကို အမည်အတိုကောက်နဲ့ လက်မှတ်ထိုးတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit Namenskürzel",
+        "note": "with initials"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Namenskürzel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5342,
+    "zipf": 1.6,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4172",
+    "type": "noun",
+    "de": "Übergabegespräch",
+    "article": "das",
+    "plural": "Übergabegespräche",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "handover conversation",
+    "meaning_my": "တာဝန်လွှဲစကားပြော",
+    "example_de": "Das Übergabegespräch findet am Bett statt.",
+    "example_en": "The handover takes place at the bedside.",
+    "example_my": "တာဝန်လွှဲစကားပြောကို ကုတင်ဘေးမှာ လုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Übergabegespräch führen",
+        "note": "hold a handover"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus"
+    ],
+    "cloze": "Übergabegespräch",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3103,
+    "zipf": 2.89
+  },
+  {
+    "id": "md-4173",
+    "type": "noun",
+    "de": "Patientenübergabe",
+    "article": "die",
+    "plural": "Patientenübergaben",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "patient handover",
+    "meaning_my": "လူနာလွှဲပြောင်းခြင်း",
+    "example_de": "Bei der Patientenübergabe im OP nennen wir Allergien und Nüchternzeit.",
+    "example_en": "At handover in the OR we state allergies and fasting time.",
+    "example_my": "ခွဲစိတ်ခန်းမှာ လူနာလွှဲတဲ့အခါ ဓာတ်မတည့်မှုနဲ့ အစာရှောင်ချိန်ကို ပြောတယ်။",
+    "collocations": [
+      {
+        "phrase": "die Patientenübergabe",
+        "note": "patient handover"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Patientenübergabe",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3107,
+    "zipf": 2.89,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4174",
+    "type": "noun",
+    "de": "Personalschlüssel",
+    "article": "der",
+    "plural": "Personalschlüssel",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "staffing ratio",
+    "meaning_my": "ဝန်ထမ်းအချိုး",
+    "example_de": "Der Personalschlüssel auf Intensiv ist besser als auf Normalstation.",
+    "example_en": "The staffing ratio in ICU is better than on the general ward.",
+    "example_my": "ICU ရဲ့ ဝန်ထမ်းအချိုးက သာမန်ဆောင်ထက် ကောင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Personalschlüssel",
+        "note": "the staffing ratio"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Personalschlüssel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5935,
+    "zipf": 2.16,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4175",
+    "type": "noun",
+    "de": "Pflegehilfskraft",
+    "article": "die",
+    "plural": "Pflegehilfskräfte",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Ward Organisation & Handover",
+    "meaning_en": "nursing assistant",
+    "meaning_my": "သူနာပြုအကူ",
+    "example_de": "Die Pflegehilfskraft übernimmt Essen austeilen und Betten machen.",
+    "example_en": "The nursing assistant hands out meals and makes beds.",
+    "example_my": "သူနာပြုအကူက အစားဝေတာနဲ့ အိပ်ရာခင်းတာ လုပ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "als Pflegehilfskraft arbeiten",
+        "note": "work as a nursing assistant"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus"
+    ],
+    "cloze": "Pflegehilfskraft",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5419,
+    "zipf": 1.56
+  },
+  {
+    "id": "md-4176",
+    "type": "noun",
+    "de": "Betreuungsverfügung",
+    "article": "die",
+    "plural": "Betreuungsverfügungen",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Patient Safety & Consent",
+    "meaning_en": "advance directive naming a legal guardian",
+    "meaning_my": "အုပ်ထိန်းသူသတ်မှတ်စာ",
+    "example_de": "Mit einer Betreuungsverfügung bestimmt man, wer im Notfall Betreuer wird.",
+    "example_en": "With this directive you decide who becomes your guardian in an emergency.",
+    "example_my": "ဒီစာနဲ့ အရေးပေါ်မှာ ဘယ်သူ အုပ်ထိန်းသူ ဖြစ်မလဲ သတ်မှတ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Betreuungsverfügung",
+        "note": "a guardianship directive"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus"
+    ],
+    "cloze": "Betreuungsverfügung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9244,
+    "zipf": 1.98
+  },
+  {
+    "id": "md-4177",
+    "type": "noun",
+    "de": "Patientenrecht",
+    "article": "das",
+    "plural": "Patientenrechte",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Patient Safety & Consent",
+    "meaning_en": "patient right",
+    "meaning_my": "လူနာအခွင့်အရေး",
+    "example_de": "Zu den Patientenrechten gehört die Einsicht in die eigene Akte.",
+    "example_en": "Patient rights include access to one's own records.",
+    "example_my": "ကိုယ့်မှတ်တမ်းကို ကြည့်ခွင့်က လူနာအခွင့်အရေးထဲ ပါတယ်။",
+    "collocations": [
+      {
+        "phrase": "Patientenrechte achten",
+        "note": "respect patient rights"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Patientenrechten",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7376,
+    "zipf": 1.84
+  },
+  {
+    "id": "md-4178",
+    "type": "noun",
+    "de": "Behandlungsfehler",
+    "article": "der",
+    "plural": "Behandlungsfehler",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Patient Safety & Consent",
+    "meaning_en": "medical error, malpractice",
+    "meaning_my": "ကုသမှုအမှား",
+    "example_de": "Ein Behandlungsfehler muss offen besprochen werden.",
+    "example_en": "A treatment error must be discussed openly.",
+    "example_my": "ကုသမှုအမှားကို ပွင့်ပွင့်လင်းလင်း ဆွေးနွေးရမယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Behandlungsfehler",
+        "note": "a treatment error"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Behandlungsfehler",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4615,
+    "zipf": 2.63,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4179",
+    "type": "noun",
+    "de": "Qualitätssicherung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Patient Safety & Consent",
+    "meaning_en": "quality assurance",
+    "meaning_my": "အရည်အသွေးအာမခံ",
+    "example_de": "Die Sturzstatistik dient der Qualitätssicherung.",
+    "example_en": "The falls statistics serve quality assurance.",
+    "example_my": "လဲကျမှုစာရင်းက အရည်အသွေးအာမခံရေးအတွက်ပဲ။",
+    "collocations": [
+      {
+        "phrase": "zur Qualitätssicherung",
+        "note": "for quality assurance"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Qualitätssicherung",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2097,
+    "zipf": 3.36,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4180",
+    "type": "noun",
+    "de": "Lebensgefahr",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Emergency & Resuscitation",
+    "meaning_en": "danger to life",
+    "meaning_my": "အသက်အန္တရာယ်",
+    "example_de": "Der Patient ist außer Lebensgefahr.",
+    "example_en": "The patient is out of danger.",
+    "example_my": "လူနာ အသက်အန္တရာယ်က လွတ်ပြီ။",
+    "collocations": [
+      {
+        "phrase": "außer Lebensgefahr",
+        "note": "out of danger"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Lebensgefahr",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1068,
+    "zipf": 3.57,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4181",
+    "type": "noun",
+    "de": "Genesung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Admission, Discharge & Home Care",
+    "meaning_en": "recovery",
+    "meaning_my": "ပြန်လည်ကျန်းမာခြင်း",
+    "example_de": "Wir wünschen Ihnen eine gute Genesung!",
+    "example_en": "We wish you a good recovery!",
+    "example_my": "မြန်မြန် ကျန်းမာပါစေ!",
+    "collocations": [
+      {
+        "phrase": "gute Genesung",
+        "note": "get well soon"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Genesung",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1633,
+    "zipf": 3.59,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4182",
+    "type": "noun",
+    "de": "Behinderung",
+    "article": "die",
+    "plural": "Behinderungen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "disability",
+    "meaning_my": "မသန်စွမ်းမှု",
+    "example_de": "Wegen ihrer Behinderung braucht sie einen barrierefreien Zugang.",
+    "example_en": "Because of her disability she needs step-free access.",
+    "example_my": "မသန်စွမ်းမှုကြောင့် သူမအတွက် အတားအဆီးမဲ့ လမ်း လိုတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine körperliche Behinderung",
+        "note": "a physical disability"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Behinderung",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 411,
+    "zipf": 4.22
+  },
+  {
+    "id": "md-4183",
+    "type": "noun",
+    "de": "Grippe",
+    "article": "die",
+    "plural": "Grippen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "flu, influenza",
+    "meaning_my": "တုပ်ကွေး",
+    "example_de": "Mitarbeiter sollten sich jedes Jahr gegen Grippe impfen lassen.",
+    "example_en": "Staff should get a flu jab every year.",
+    "example_my": "ဝန်ထမ်းတွေ နှစ်တိုင်း တုပ်ကွေးကာကွယ်ဆေး ထိုးသင့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Grippe haben",
+        "note": "have the flu"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Grippe",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 854,
+    "zipf": 3.73,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4184",
+    "type": "noun",
+    "de": "Herzschwäche",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "heart failure (lay)",
+    "meaning_my": "နှလုံးအားနည်းခြင်း",
+    "example_de": "Bei Herzschwäche wiegen wir den Patienten täglich.",
+    "example_en": "With heart failure we weigh the patient daily.",
+    "example_my": "နှလုံးအားနည်းရင် လူနာကို နေ့တိုင်း ချိန်တယ်။",
+    "collocations": [
+      {
+        "phrase": "an Herzschwäche leiden",
+        "note": "have heart failure"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Herzschwäche",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2520,
+    "zipf": 2.71
+  },
+  {
+    "id": "md-4185",
+    "type": "noun",
+    "de": "Arterienverkalkung",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Symptoms & Observation",
+    "meaning_en": "hardening of the arteries (lay)",
+    "meaning_my": "သွေးကြောမာခြင်း",
+    "example_de": "Arterienverkalkung ist ein Risiko für Herzinfarkt und Schlaganfall.",
+    "example_en": "Hardening of the arteries is a risk for heart attack and stroke.",
+    "example_my": "သွေးကြောမာတာက နှလုံးဖောက်နဲ့ လေဖြတ်ဖို့ အန္တရာယ်ပဲ။",
+    "collocations": [
+      {
+        "phrase": "Arterienverkalkung",
+        "note": "arteriosclerosis"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Arterienverkalkung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5106,
+    "zipf": 1.8,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4186",
+    "type": "noun",
+    "de": "Apoplex",
+    "article": "der",
+    "plural": "Apoplexe",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Neurology",
+    "meaning_en": "stroke (medical term)",
+    "meaning_my": "လေဖြတ်ခြင်း (ဆေးဝေါဟာရ)",
+    "example_de": "Der Patient wurde mit Verdacht auf Apoplex auf die Stroke Unit gebracht.",
+    "example_en": "The patient was taken to the stroke unit with suspected stroke.",
+    "example_my": "လေဖြတ်တယ်လို့ သံသယရှိလို့ လူနာကို Stroke Unit ပို့တယ်။",
+    "collocations": [
+      {
+        "phrase": "Verdacht auf Apoplex",
+        "note": "suspected stroke"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Apoplex",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9680,
+    "zipf": 1.47
+  },
+  {
+    "id": "md-4187",
+    "type": "noun",
+    "de": "Gedächtnisverlust",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Neurology",
+    "meaning_en": "memory loss",
+    "meaning_my": "မှတ်ဉာဏ်ပျောက်ခြင်း",
+    "example_de": "Nach dem Sturz zeigt er einen kurzen Gedächtnisverlust.",
+    "example_en": "After the fall he shows brief memory loss.",
+    "example_my": "လဲပြီးနောက် သူ ခဏ မှတ်ဉာဏ်ပျောက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "kurzer Gedächtnisverlust",
+        "note": "brief memory loss"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Gedächtnisverlust",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5759,
+    "zipf": 2.35,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4188",
+    "type": "noun",
+    "de": "Gelenkentzündung",
+    "article": "die",
+    "plural": "Gelenkentzündungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Trauma & Orthopaedics",
+    "meaning_en": "joint inflammation, arthritis",
+    "meaning_my": "အဆစ်ရောင်ခြင်း",
+    "example_de": "Bei einer Gelenkentzündung ist das Gelenk warm und geschwollen.",
+    "example_en": "With arthritis the joint is warm and swollen.",
+    "example_my": "အဆစ်ရောင်ရင် အဆစ်က ပူပြီး ရောင်နေတယ်။",
+    "collocations": [
+      {
+        "phrase": "eine Gelenkentzündung",
+        "note": "arthritis"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Gelenkentzündung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 6683,
+    "zipf": 2.08,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4189",
+    "type": "noun",
+    "de": "Nierenentzündung",
+    "article": "die",
+    "plural": "Nierenentzündungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Internal Medicine & Metabolism",
+    "meaning_en": "kidney inflammation, nephritis",
+    "meaning_my": "ကျောက်ကပ်ရောင်",
+    "example_de": "Fieber und Flankenschmerzen sprechen für eine Nierenentzündung.",
+    "example_en": "Fever and flank pain suggest a kidney infection.",
+    "example_my": "အဖျားနဲ့ ခါးဘေးနာတာ ကျောက်ကပ်ရောင်တဲ့ လက္ခဏာ။",
+    "collocations": [
+      {
+        "phrase": "eine Nierenentzündung",
+        "note": "a kidney infection"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Nierenentzündung",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7705,
+    "zipf": 1.71,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4190",
+    "type": "noun",
+    "de": "Unterzucker",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Internal Medicine & Metabolism",
+    "meaning_en": "low blood sugar (lay)",
+    "meaning_my": "သွေးချိုကျခြင်း",
+    "example_de": "Bei Unterzucker geben wir sofort Traubenzucker.",
+    "example_en": "With low blood sugar we give glucose straight away.",
+    "example_my": "သွေးချိုကျရင် ဂလူးကို့စ် ချက်ချင်း ပေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "Unterzucker haben",
+        "note": "be hypo"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt); Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Unterzucker",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5332,
+    "zipf": 1.94,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4191",
+    "type": "noun",
+    "de": "Überzucker",
+    "article": "der",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Internal Medicine & Metabolism",
+    "meaning_en": "high blood sugar (lay)",
+    "meaning_my": "သွေးချိုတက်ခြင်း",
+    "example_de": "Starker Durst kann ein Zeichen für Überzucker sein.",
+    "example_en": "Severe thirst can be a sign of high blood sugar.",
+    "example_my": "အရမ်းရေငတ်တာ သွေးချိုတက်တဲ့ လက္ခဏာ ဖြစ်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "Überzucker haben",
+        "note": "have high blood sugar"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Ward word added in the Grundpflege review. Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Überzucker",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1038,
+    "zipf": 3.43
+  },
+  {
+    "id": "md-4192",
+    "type": "noun",
+    "de": "Halskrawatte",
+    "article": "die",
+    "plural": "Halskrawatten",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Trauma & Orthopaedics",
+    "meaning_en": "cervical collar",
+    "meaning_my": "လည်ပင်းထောက်",
+    "example_de": "Bis zum Röntgen bleibt die Halskrawatte dran.",
+    "example_en": "The cervical collar stays on until the X-ray.",
+    "example_my": "ဓာတ်မှန်မရိုက်မချင်း လည်ပင်းထောက်ကို မဖြုတ်ရဘူး။",
+    "collocations": [
+      {
+        "phrase": "eine Halskrawatte anlegen",
+        "note": "apply a cervical collar"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Halskrawatte",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 4875,
+    "zipf": 2.56,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4193",
+    "type": "noun",
+    "de": "Endoskop",
+    "article": "das",
+    "plural": "Endoskope",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "endoscope",
+    "meaning_my": "ကင်မရာပြွန်",
+    "example_de": "Das Endoskop wird nach jeder Untersuchung aufbereitet.",
+    "example_en": "The endoscope is reprocessed after every examination.",
+    "example_my": "စစ်ပြီးတိုင်း ကင်မရာပြွန်ကို ပြန်သန့်စင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "das Endoskop aufbereiten",
+        "note": "reprocess the endoscope"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "textbooks": [
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Endoskop",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 5885,
+    "zipf": 2.3
+  },
+  {
+    "id": "md-4194",
+    "type": "noun",
+    "de": "Ohrenspiegel",
+    "article": "der",
+    "plural": "Ohrenspiegel",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "otoscope",
+    "meaning_my": "နားကြည့်မှန်",
+    "example_de": "Mit dem Ohrenspiegel schaut die Ärztin ins Ohr.",
+    "example_en": "The doctor looks into the ear with the otoscope.",
+    "example_my": "ဆရာဝန်မက နားကြည့်မှန်နဲ့ နားထဲ ကြည့်တယ်။",
+    "collocations": [
+      {
+        "phrase": "mit dem Ohrenspiegel",
+        "note": "with the otoscope"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Ohrenspiegel",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1805,
+    "zipf": 3.47,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4195",
+    "type": "noun",
+    "de": "Reflexhammer",
+    "article": "der",
+    "plural": "Reflexhämmer",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "reflex hammer",
+    "meaning_my": "တုံ့ပြန်မှုတူ",
+    "example_de": "Mit dem Reflexhammer prüft der Neurologe die Reflexe.",
+    "example_en": "The neurologist tests reflexes with the reflex hammer.",
+    "example_my": "အာရုံကြောဆရာဝန်က တုံ့ပြန်မှုတူနဲ့ reflex စစ်တယ်။",
+    "collocations": [
+      {
+        "phrase": "der Reflexhammer",
+        "note": "the reflex hammer"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Reflexhammer",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 9107,
+    "zipf": 1.04,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4196",
+    "type": "noun",
+    "de": "Maßband",
+    "article": "das",
+    "plural": "Maßbänder",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Diagnostics & Lab",
+    "meaning_en": "tape measure",
+    "meaning_my": "ပေကြိုး",
+    "example_de": "Den Bauchumfang messen wir mit dem Maßband.",
+    "example_en": "We measure the abdominal girth with the tape measure.",
+    "example_my": "ဗိုက်လုံးပတ်ကို ပေကြိုးနဲ့ တိုင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit dem Maßband messen",
+        "note": "measure with a tape"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Kommunikation im Krankenhaus (Langenscheidt). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Maßband",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2779,
+    "zipf": 2.62,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4197",
+    "type": "noun",
+    "de": "Infrarotlicht",
+    "article": "das",
+    "plural": "–",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
+    "meaning_en": "infrared light (heat lamp)",
+    "meaning_my": "အနီအောက်ရောင်ခြည်မီး",
+    "example_de": "Infrarotlicht wärmt und lockert die Muskulatur.",
+    "example_en": "Infrared light warms and loosens the muscles.",
+    "example_my": "အနီအောက်ရောင်ခြည်က ကြွက်သားကို နွေးပြီး ပြေစေတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit Infrarotlicht",
+        "note": "with infrared"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Infrarotlicht",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2867,
+    "zipf": 1.89,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4198",
+    "type": "noun",
+    "de": "Gewebstod",
+    "article": "der",
+    "plural": "–",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Wounds & Dressings",
+    "meaning_en": "tissue death, necrosis",
+    "meaning_my": "တစ်ရှူးသေခြင်း",
+    "example_de": "Ein Dekubitus Grad 4 geht mit tiefem Gewebstod einher.",
+    "example_en": "A grade-4 pressure ulcer involves deep tissue death.",
+    "example_my": "အဆင့် ၄ အိပ်ရာနာမှာ တစ်ရှူး နက်နက် သေတယ်။",
+    "collocations": [
+      {
+        "phrase": "der Gewebstod",
+        "note": "tissue death"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Gewebstod",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 7076,
+    "zipf": 0.0,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4199",
+    "type": "noun",
+    "de": "Schmerzäußerung",
+    "article": "die",
+    "plural": "Schmerzäußerungen",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Pain",
+    "meaning_en": "expression of pain",
+    "meaning_my": "နာကျင်မှုဖော်ပြခြင်း",
+    "example_de": "Bei Demenz achten wir auf nonverbale Schmerzäußerungen.",
+    "example_en": "With dementia we watch for non-verbal expressions of pain.",
+    "example_my": "စိတ်ဖောက်ရောဂါရှိရင် စကားမဟုတ်တဲ့ နာကျင်မှုလက္ခဏာတွေကို သတိထားတယ်။",
+    "collocations": [
+      {
+        "phrase": "nonverbale Schmerzäußerungen",
+        "note": "non-verbal pain cues"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Schmerzäußerungen",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3375,
+    "zipf": 2.76,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4200",
+    "type": "noun",
+    "de": "Schmerzverlauf",
+    "article": "der",
+    "plural": "Schmerzverläufe",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "Pain",
+    "meaning_en": "pain course over time",
+    "meaning_my": "နာကျင်မှုပြောင်းလဲပုံ",
+    "example_de": "Den Schmerzverlauf dokumentieren wir mit der Skala von 0 bis 10.",
+    "example_en": "We document the pain course with the 0–10 scale.",
+    "example_my": "နာကျင်မှုပြောင်းလဲပုံကို ၀ ကနေ ၁၀ စကေးနဲ့ မှတ်တမ်းတင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "den Schmerzverlauf beobachten",
+        "note": "monitor pain over time"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the nursing textbook(s): Deutsch B1/B2 in der Pflege (Elsevier, scanned, read by OCR). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
+    "cloze": "Schmerzverlauf",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 2236,
+    "zipf": 3.37,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4201",
+    "type": "noun",
+    "de": "Pflege",
+    "article": "die",
+    "plural": "–",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
+    "meaning_en": "care, nursing",
+    "meaning_my": "ပြုစုစောင့်ရှောက်မှု",
+    "example_de": "Nach der Entlassung braucht sie zu Hause noch Hilfe bei der Pflege.",
+    "example_en": "After discharge she still needs help with care at home.",
+    "example_my": "ဆေးရုံဆင်းပြီး အိမ်မှာ ပြုစုမှုအတွက် အကူအညီ လိုသေးတယ်။",
+    "collocations": [
+      {
+        "phrase": "in der Pflege arbeiten",
+        "note": "work in nursing"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik",
+      "linie1"
+    ],
+    "cloze": "Pflege",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 60,
+    "zipf": 4.49
+  },
+  {
+    "id": "md-4202",
+    "type": "noun",
+    "de": "Frühstück",
+    "article": "das",
+    "plural": "Frühstücke",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "breakfast",
+    "meaning_my": "မနက်စာ",
+    "example_de": "Vor der Blutabnahme gibt es kein Frühstück.",
+    "example_en": "No breakfast before the blood test.",
+    "example_my": "သွေးမဖောက်ခင် မနက်စာ မစားရဘူး။",
+    "collocations": [
+      {
+        "phrase": "das Frühstück austeilen",
+        "note": "hand out breakfast"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "cloze": "Frühstück",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 45,
+    "zipf": 4.51,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4203",
+    "type": "noun",
+    "de": "Mittagessen",
+    "article": "das",
+    "plural": "Mittagessen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "lunch",
+    "meaning_my": "နေ့လယ်စာ",
+    "example_de": "Das Mittagessen kommt um halb zwölf auf Station.",
+    "example_en": "Lunch arrives on the ward at half past eleven.",
+    "example_my": "နေ့လယ်စာက ဆယ့်တစ်နာရီခွဲမှာ ဆောင်ကို ရောက်တယ်။",
+    "collocations": [
+      {
+        "phrase": "beim Mittagessen helfen",
+        "note": "help with lunch"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Mittagessen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 190,
+    "zipf": 4.14
+  },
+  {
+    "id": "md-4204",
+    "type": "noun",
+    "de": "Abendessen",
+    "article": "das",
+    "plural": "Abendessen",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "dinner, supper",
+    "meaning_my": "ညစာ",
+    "example_de": "Nach dem Abendessen messe ich noch einmal den Blutzucker.",
+    "example_en": "After dinner I measure the blood sugar once more.",
+    "example_my": "ညစာပြီးရင် သွေးချို နောက်တစ်ခါ တိုင်းတယ်။",
+    "collocations": [
+      {
+        "phrase": "das Abendessen",
+        "note": "dinner"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "kik"
+    ],
+    "cloze": "Abendessen",
+    "tier": "common",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 203,
+    "zipf": 4.14
+  },
+  {
+    "id": "md-4205",
+    "type": "noun",
+    "de": "Einhandfrühstücksbrett",
+    "article": "das",
+    "plural": "Einhandfrühstücksbretter",
+    "cefr": "C1",
+    "domain": "medical",
+    "topic": "Grundpflege: Eating & Drinking",
+    "meaning_en": "one-handed breakfast board",
+    "meaning_my": "လက်တစ်ဖက်သုံး မုန့်လှီးပျဉ်",
+    "example_de": "Mit dem Einhandfrühstücksbrett kann sie ihr Brot nach dem Schlaganfall selbst schmieren.",
+    "example_en": "With the one-handed board she can butter her bread herself after the stroke.",
+    "example_my": "လက်တစ်ဖက်သုံးပျဉ်နဲ့ လေဖြတ်ပြီးနောက် ပေါင်မုန့်ကို ကိုယ်တိုင် ထောပတ်သုတ်နိုင်တယ်။",
+    "collocations": [
+      {
+        "phrase": "ein Einhandfrühstücksbrett",
+        "note": "a one-handed board"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR). Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "cloze": "Einhandfrühstücksbrett",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 3787,
+    "zipf": 0.0
+  },
+  {
+    "id": "md-4206",
+    "type": "noun",
+    "de": "Rasierapparat",
+    "article": "der",
+    "plural": "Rasierapparate",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Grundpflege: Washing & Body Care",
+    "meaning_en": "electric shaver",
+    "meaning_my": "လျှပ်စစ်မုတ်ဆိတ်ရိတ်စက်",
+    "example_de": "Bei Blutverdünnung nehmen wir lieber den Rasierapparat.",
+    "example_en": "With blood thinners we prefer the electric shaver.",
+    "example_my": "သွေးကျဲဆေးသောက်ရင် လျှပ်စစ်ရိတ်စက်ကို ပိုသုံးတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit dem Rasierapparat",
+        "note": "with the shaver"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "cloze": "Rasierapparat",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1912,
+    "zipf": 2.22,
+    "textbooks": [
+      "kik"
+    ]
+  },
+  {
+    "id": "md-4207",
+    "type": "noun",
+    "de": "Inhalationsgerät",
+    "article": "das",
+    "plural": "Inhalationsgeräte",
+    "cefr": "B2",
+    "domain": "medical",
+    "topic": "ICU, Ventilation & Airway",
+    "meaning_en": "nebuliser",
+    "meaning_my": "ရှူဆေးစက်",
+    "example_de": "Das Inhalationsgerät wird nach jeder Anwendung gereinigt und getrocknet.",
+    "example_en": "The nebuliser is cleaned and dried after each use.",
+    "example_my": "ရှူဆေးစက်ကို သုံးပြီးတိုင်း ဆေးပြီး အခြောက်ခံတယ်။",
+    "collocations": [
+      {
+        "phrase": "mit dem Inhalationsgerät inhalieren",
+        "note": "inhale with the nebuliser"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "cloze": "Inhalationsgerät",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 8134,
+    "zipf": 1.49,
+    "textbooks": [
+      "b1b2"
+    ]
+  },
+  {
+    "id": "md-4208",
+    "type": "noun",
+    "de": "Physiotherapeut",
+    "article": "der",
+    "plural": "Physiotherapeuten",
+    "cefr": "B1",
+    "domain": "medical",
+    "topic": "Rehab & Physiotherapy",
+    "meaning_en": "physiotherapist",
+    "meaning_my": "ကိုယ်ကာယကုထုံးပညာရှင်",
+    "example_de": "Der Physiotherapeut kommt heute Nachmittag zum Gehtraining.",
+    "example_en": "The physiotherapist is coming this afternoon for walking practice.",
+    "example_my": "ကိုယ်ကာယကုထုံးပညာရှင်က ဒီနေ့ညနေ လမ်းလျှောက်လေ့ကျင့်ဖို့ လာမယ်။",
+    "collocations": [
+      {
+        "phrase": "der Physiotherapeut",
+        "note": "the physio"
+      }
+    ],
+    "register": "neutral",
+    "notes": "",
+    "reviewed": false,
+    "source_note": "Headword found in the Pflege-Bildwörterbuch (picture dictionary, read by OCR) and in the textbooks shown in the badge. Meaning, example and Burmese written by Claude (original sentences). Not yet checked by a native speaker.",
+    "textbooks": [
+      "b1b2",
+      "fokus",
+      "linie1"
+    ],
+    "cloze": "Physiotherapeut",
+    "tier": "specialist",
+    "tier_basis": "ai_estimate",
+    "notes_lang": "en",
+    "study_order": 1513,
+    "zipf": 3.17
+  }
+]

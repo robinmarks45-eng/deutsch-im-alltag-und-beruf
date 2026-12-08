@@ -9,7 +9,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "I will present the case at the radiology conference this afternoon.",
     "meaning_my": "ဒီနေ့မွန်းလွဲပိုင်း ဓာတ်မှန်ဆွေးနွေးပွဲ (Röntgenbesprechung) မှာ ဒီလူနာအကြောင်း တင်ပြဆွေးနွေးပါမယ်။",
     "example_de": "Um den Befund genau einzuordnen, stelle ich den Fall heute Nachmittag in der Röntgenbesprechung vor.",
@@ -43,7 +43,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "stelle ich den Fall heute Nachmittag in der Röntgenbesprechung vor",
     "id": "md-3304",
-    "study_order": 7023,
+    "study_order": 5049,
     "zipf": 2.41
   },
   {
@@ -56,7 +56,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We are temporarily pausing the blood thinner for the procedure.",
     "meaning_my": "လုပ်ထုံးလုပ်နည်း (Procedure) အတွက် သွေးကျဲဆေးကို ခဏတာ ရပ်နားထားပါမယ်။",
     "example_de": "Um Blutungen zu vermeiden, pausieren wir die Blutverdünnung vorübergehend für den Eingriff.",
@@ -90,7 +90,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "pausieren wir die Blutverdünnung vorübergehend für den Eingriff",
     "id": "md-3305",
-    "study_order": 8873,
+    "study_order": 6081,
     "zipf": 1.66
   },
   {
@@ -103,7 +103,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Can we reduce the medication on a trial basis today?",
     "meaning_my": "ဒီနေ့ ဒီဆေးကို စမ်းသပ်တဲ့အနေနဲ့ လျှော့ကြည့်လို့ ရမလား။",
     "example_de": "Die Werte sind sehr niedrig – können wir das Medikament heute probeweise reduzieren?",
@@ -136,7 +136,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3306",
-    "study_order": 5719,
+    "study_order": 4240,
     "zipf": 2.78
   },
   {
@@ -149,7 +149,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Please strictly observe the prescribed bed rest.",
     "meaning_my": "ညွှန်ကြားထားတဲ့ အိပ်ရာထဲအနားယူရမယ့်အချိန် (Bettruhe) ကို မဖြစ်မနေ လိုက်နာပေးပါ။",
     "example_de": "Nach dem Eingriff gilt: Bitte halten Sie die verordnete Bettruhe unbedingt ein.",
@@ -182,7 +182,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3307",
-    "study_order": 6598,
+    "study_order": 4762,
     "zipf": 2.53
   },
   {
@@ -195,7 +195,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will recheck the course in the lab tomorrow morning.",
     "meaning_my": "မနက်ဖြန်မနက်မှာ တိုးတက်မှုအခြေအနေသိရအောင် သွေးစစ်ချက် ထပ်မံစစ်ဆေးပါမယ်။",
     "example_de": "Die Entzündungswerte fallen bereits; wir kontrollieren den Verlauf morgen früh im Labor noch einmal.",
@@ -228,7 +228,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3308",
-    "study_order": 2309,
+    "study_order": 2215,
     "zipf": 3.75
   },
   {
@@ -241,7 +241,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "The relatives are requesting a brief conversation this afternoon.",
     "meaning_my": "လူနာမိသားစုဝင်တွေက ဒီနေ့မွန်းလွဲပိုင်းမှာ ခဏလောက် တွေ့ဆုံဆွေးနွေးချင်နေပါတယ်။",
     "example_de": "Die Angehörigen wünschen heute Nachmittag ein kurzes Gespräch – dürfen wir sie über Ihre Befunde informieren?",
@@ -275,7 +275,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Angehörigen wünschen heute Nachmittag ein kurzes Gespräch",
     "id": "md-3309",
-    "study_order": 2949,
+    "study_order": 2514,
     "zipf": 3.61
   },
   {
@@ -288,7 +288,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will first rule out an acute threat/danger.",
     "meaning_my": "ပထမဆုံးအနေနဲ့ အရေးပေါ်အန္တရာယ်ရှိနိုင်တဲ့ အခြေအနေမျိုး မဟုတ်ကြောင်း စစ်ဆေးဖယ်ထုတ်ပါမယ်။",
     "example_de": "Bei Brustschmerzen gilt: Wir schließen eine akute Gefährdung zunächst aus, bevor wir weitersehen.",
@@ -322,7 +322,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Wir schließen eine akute Gefährdung zunächst aus",
     "id": "md-3310",
-    "study_order": 3615,
+    "study_order": 3126,
     "zipf": 3.37
   },
   {
@@ -335,7 +335,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "When there is a discrepancy between clinical presentation and lab results, we must critically question the finding.",
     "meaning_my": "လူနာရဲ့ လက်တွေ့အခြေအနေနဲ့ ဓာတ်ခွဲခန်းအဖြေ မကိုက်ညီတဲ့အခါ အဖြေကို သေချာပြန်လည်ဆန်းစစ်ဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Bei Diskrepanz zwischen Klinik und Labor müssen wir den Befund kritisch hinterfragen und eine Kontrollabnahme erwägen.",
@@ -369,7 +369,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei Diskrepanz zwischen Klinik und Labor müssen wir den Befund kritisch hinterfragen",
     "id": "md-3311",
-    "study_order": 5145,
+    "study_order": 5726,
     "zipf": 2.94
   },
   {
@@ -382,7 +382,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "From our perspective, there is currently no mandatory indication for surgery.",
     "meaning_my": "ကျွန်တော်တို့ရဲ့ သုံးသပ်ချက်အရ လောလောဆယ် မဖြစ်မနေ ခွဲစိတ်ရမယ့် လိုအပ်ချက် မရှိသေးပါဘူး။",
     "example_de": "Aus unserer Sicht besteht aktuell keine zwingende Operationsindikation, weshalb wir engmaschig konservativ beobachten.",
@@ -416,7 +416,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Aus unserer Sicht besteht aktuell keine zwingende Operationsindikation",
     "id": "md-3312",
-    "study_order": 9977,
+    "study_order": 7033,
     "zipf": 1.15
   },
   {
@@ -429,7 +429,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Let us also consider rarer causes in our differential diagnosis.",
     "meaning_my": "ရောဂါခွဲခြားသတ်မှတ်ရာ (Differential diagnosis) မှာ ရှားပါးတဲ့ အကြောင်းရင်းတွေကိုပါ ထည့်သွင်းစဉ်းစားကြရအောင်။",
     "example_de": "Die Standarddiagnostik war unauffällig – lassen Sie uns differenzialdiagnostisch auch seltenere Ursachen in Betracht ziehen.",
@@ -462,7 +462,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3313",
-    "study_order": 9660,
+    "study_order": 6954,
     "zipf": 1.34
   },
   {
@@ -475,7 +475,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We are aiming for a timely transfer to early rehabilitation.",
     "meaning_my": "အစောပိုင်းပြန်လည်ထူထောင်ရေးဌာန (Frührehabilitation) ကို အချိန်မီပြောင်းရွှေ့နိုင်ဖို့ ရည်မှန်းဆောင်ရွက်နေပါတယ်။",
     "example_de": "Nach dem Schlaganfall streben wir eine zeitnahe Verlegung in die Frührehabilitation an.",
@@ -509,7 +509,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "streben wir eine zeitnahe Verlegung in die Frührehabilitation an",
     "id": "md-3314",
-    "study_order": 8714,
+    "study_order": 6811,
     "zipf": 1.71
   },
   {
@@ -522,7 +522,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "The indication for continuing antibiotic therapy is reviewed daily.",
     "meaning_my": "ပဋိဇီဝဆေးကုသမှုကို ဆက်လက်ပေးဖို့ လိုအပ်ချက်ရှိမရှိ နေ့စဉ်ပြန်လည်စစ်ဆေးသုံးသပ်ပါတယ်။",
     "example_de": "Im Sinne der Patientensicherheit wird die Indikation zur Fortführung der Antibiotikatherapie täglich überprüft.",
@@ -556,7 +556,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "wird die Indikation zur Fortführung der Antibiotikatherapie täglich überprüft",
     "id": "md-3315",
-    "study_order": 8342,
+    "study_order": 6759,
     "zipf": 1.85
   },
   {
@@ -569,7 +569,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will first clarify whether outpatient follow-up treatment is sufficient.",
     "meaning_my": "ပြင်ပလူနာအနေနဲ့ ဆက်လက်ကုသမှုခံယူရုံနဲ့ လုံလောက်မှုရှိမရှိ အရင်ဆုံး စစ်ဆေးဆုံးဖြတ်ပါမယ်။",
     "example_de": "Nach dem heutigen Ultraschall klären wir zunächst ab, ob eine ambulante Weiterbehandlung ausreicht.",
@@ -603,7 +603,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "klären wir zunächst ab, ob eine ambulante Weiterbehandlung ausreicht",
     "id": "md-3316",
-    "study_order": 7702,
+    "study_order": 5400,
     "zipf": 2.13
   },
   {
@@ -616,7 +616,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Your blood values show a clear inflammation in the body.",
     "meaning_my": "သင့်ရဲ့ သွေးစစ်ချက်အဖြေတွေမှာ ခန္ဓာကိုယ်အတွင်း သိသာထင်ရှားတဲ့ ရောင်ရမ်းမှု (Inflammation) ရှိနေတာကို ပြသနေပါတယ်။",
     "example_de": "Ihre Blutwerte zeigen eine deutliche Entzündung im Körper, weshalb wir jetzt mit einem Antibiotikum beginnen.",
@@ -650,7 +650,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ihre Blutwerte zeigen eine deutliche Entzündung im Körper",
     "id": "md-3317",
-    "study_order": 5944,
+    "study_order": 3439,
     "zipf": 2.69
   },
   {
@@ -663,7 +663,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Fortunately, the ECG is completely unremarkable (normal).",
     "meaning_my": "ဝမ်းသာစရာကောင်းတာက နှလုံးစက် (ECG) အဖြေမှာ ဘာထူးခြားချက်မှမရှိဘဲ လုံးဝပုံမှန်ဖြစ်နေပါတယ်။",
     "example_de": "Ich kann Sie beruhigen: Das EKG ist zum Glück völlig unauffällig.",
@@ -696,7 +696,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3318",
-    "study_order": 4454,
+    "study_order": 2487,
     "zipf": 3.12
   },
   {
@@ -709,7 +709,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "On the X-ray image we see a mild pneumonia.",
     "meaning_my": "ဓာတ်မှန်ပုံမှာ အဆုတ်ရောင်ရောဂါ အပျော့စားရှိနေတာကို တွေ့ရပါတယ်။",
     "example_de": "Auf dem Röntgenbild sehen wir eine leichte Lungenentzündung auf der rechten Seite.",
@@ -743,7 +743,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Auf dem Röntgenbild sehen wir eine leichte Lungenentzündung",
     "id": "md-3319",
-    "study_order": 5771,
+    "study_order": 3340,
     "zipf": 2.76
   },
   {
@@ -756,7 +756,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "For this examination, please remain fasting (nothing to eat or drink).",
     "meaning_my": "ဒီစစ်ဆေးမှုအတွက် အစားအသောက်မစားဘဲ ဗိုက်အလွတ် (Fasting) နေပေးဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Morgen früh machen wir eine Magenspiegelung – für diese Untersuchung müssen Sie bitte nüchtern bleiben.",
@@ -789,7 +789,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3320",
-    "study_order": 2150,
+    "study_order": 1247,
     "zipf": 3.79
   },
   {
@@ -802,7 +802,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The ultrasound is painless and without radiation exposure.",
     "meaning_my": "အာထရာဆောင်းစစ်ဆေးမှုက နာကျင်မှုမရှိသလို ဓာတ်ရောင်ခြည်သင့်မှုလည်း မရှိပါဘူး။",
     "example_de": "Sie brauchen keine Angst zu haben: Der Ultraschall ist schmerzfrei und ohne Strahlenbelastung.",
@@ -835,7 +835,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3321",
-    "study_order": 6556,
+    "study_order": 3781,
     "zipf": 2.54
   },
   {
@@ -848,7 +848,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "For the CT scan, we inject a contrast agent into the vein.",
     "meaning_my": "CT စကင်န်ရိုက်ဖို့အတွက် သွေးပြန်ကြောထဲကို ပုံရိပ်ထင်ရှားစေတဲ့ဆေး (Contrast agent) ထိုးသွင်းပါမယ်။",
     "example_de": "Für das CT spritzen wir ein Kontrastmittel in die Vene; dabei kann kurz ein Wärmegefühl entstehen.",
@@ -882,7 +882,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Für das CT spritzen wir ein Kontrastmittel in die Vene",
     "id": "md-3322",
-    "study_order": 6930,
+    "study_order": 3978,
     "zipf": 2.44
   },
   {
@@ -895,7 +895,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "During the gastroscopy, you can receive a brief sedative injection if you wish.",
     "meaning_my": "အစာအိမ်မှန်ပြောင်းကြည့်တဲ့အခါ သင်ဆန္ဒရှိရင် ခဏတာအိပ်ပျော်စေတဲ့ ထိုးဆေး (Sedation) ထိုးပေးလို့ရပါတယ်။",
     "example_de": "Viele Patienten sind nervös, aber bei der Magenspiegelung bekommen Sie auf Wunsch eine kurze Schlafspritze.",
@@ -928,7 +928,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3323",
-    "study_order": 8168,
+    "study_order": 5022,
     "zipf": 1.94
   },
   {
@@ -941,7 +941,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The tissue sample is now being examined closely in the laboratory.",
     "meaning_my": "ထုတ်ယူထားတဲ့ အသားစနမူနာ (Biopsy) ကို အခု ဓာတ်ခွဲခန်းမှာ အသေးစိတ်စစ်ဆေးနေပါတယ်။",
     "example_de": "Die Entnahme verlief ohne Komplikationen; die Gewebeprobe wird nun im Labor genau untersucht.",
@@ -974,7 +974,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3324",
-    "study_order": 8035,
+    "study_order": 4892,
     "zipf": 1.99
   },
   {
@@ -987,7 +987,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Your kidney values are slightly elevated, which is often due to a lack of fluids.",
     "meaning_my": "သင့်ရဲ့ ကျောက်ကပ်စစ်ဆေးချက်တန်ဖိုးတွေ နည်းနည်းမြင့်နေပါတယ်၊ ဒါက အရည်ဓာတ်နည်းပါးခြင်းကြောင့် ဖြစ်လေ့ရှိပါတယ်။",
     "example_de": "Ihre Nierenwerte sind leicht erhöht, was oft an Flüssigkeitsmangel liegt – deshalb geben wir Ihnen heute Flüssigkeit über die Vene.",
@@ -1021,7 +1021,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ihre Nierenwerte sind leicht erhöht, was oft an Flüssigkeitsmangel liegt",
     "id": "md-3325",
-    "study_order": 9606,
+    "study_order": 6471,
     "zipf": 1.37
   },
   {
@@ -1034,7 +1034,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The cardiac marker in the blood is unremarkable, so an acute heart attack is very unlikely.",
     "meaning_my": "သွေးထဲက နှလုံးအင်ဇိုင်းတန်ဖိုး ပုံမှန်ဖြစ်နေတဲ့အတွက် ရုတ်တရက်နှလုံးသွေးကြောပိတ် (Heart attack) ဖြစ်နိုင်ခြေ အလွန်နည်းပါတယ်။",
     "example_de": "Der Herzmarker im Blut ist unauffällig, sodass ein akuter Herzinfarkt sehr unwahrscheinlich ist.",
@@ -1067,7 +1067,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3326",
-    "study_order": 7715,
+    "study_order": 5414,
     "zipf": 2.13
   },
   {
@@ -1080,7 +1080,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "With the Holter ECG, we want to see whether temporary arrhythmias occur.",
     "meaning_my": "၂၄ နာရီ နှလုံးခုန်နှုန်းမှတ်တမ်းတင်စက် (Holter ECG) နဲ့ ခဏတာဖြစ်ပေါ်တတ်တဲ့ နှလုံးခုန်မမှန်တာတွေ ရှိမရှိ စစ်ဆေးကြည့်ချင်ပါတယ်။",
     "example_de": "Im Langzeit-EKG wollen wir sehen, ob vorübergehende Rhythmusstörungen auftreten, die Ihren Schwindel erklären.",
@@ -1114,7 +1114,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Im Langzeit-EKG wollen wir sehen, ob vorübergehende Rhythmusstörungen auftreten",
     "id": "md-3327",
-    "study_order": 8088,
+    "study_order": 5662,
     "zipf": 1.97
   },
   {
@@ -1127,7 +1127,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "During the MRI, loud knocking noises occur, which is why you will receive hearing protection.",
     "meaning_my": "MRT (MRI) ရိုက်တဲ့အခါ ကျယ်လောင်တဲ့ ခေါက်သံတွေ ထွက်ပေါ်တတ်လို့ နားအကာအကွယ် (Ear protection) တပ်ပေးပါမယ်။",
     "example_de": "Bei der MRT entstehen laute Klopfgeräusche, weshalb Sie einen Gehörschutz erhalten und jederzeit den Notfallknopf drücken können.",
@@ -1161,7 +1161,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei der MRT entstehen laute Klopfgeräusche, weshalb Sie einen Gehörschutz erhalten",
     "id": "md-3328",
-    "study_order": 9072,
+    "study_order": 6224,
     "zipf": 1.56
   },
   {
@@ -1174,7 +1174,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "For the colonoscopy, thorough bowel cleansing on the day before is necessary.",
     "meaning_my": "အူမကြီးမှန်ပြောင်းကြည့်ဖို့အတွက် တစ်ရက်အလိုမှာ ဝမ်းသန့်စင်ဆေးသောက်ပြီး အူလမ်းကြောင်းသေချာရှင်းလင်းဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Für die Darmspiegelung ist eine gründliche Abführmaßnahme am Vortag notwendig, damit wir jeden Polypen erkennen können.",
@@ -1208,7 +1208,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Für die Darmspiegelung ist eine gründliche Abführmaßnahme am Vortag notwendig",
     "id": "md-3329",
-    "study_order": 6571,
+    "study_order": 4735,
     "zipf": 2.54
   },
   {
@@ -1221,7 +1221,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "For the puncture/biopsy, we numb the skin locally beforehand.",
     "meaning_my": "အရည်ထုတ်/အသားစယူ (Puncture) မလုပ်ခင် အရေပြားကို ကြိုတင်ပြီး ထုံဆေးထိုးပေးပါမယ်။",
     "example_de": "Bei der Punktion betäuben wir die Haut vorher lokal, sodass Sie danach nur noch ein leichtes Druckgefühl merken.",
@@ -1255,7 +1255,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei der Punktion betäuben wir die Haut vorher lokal",
     "id": "md-3330",
-    "study_order": 7395,
+    "study_order": 5245,
     "zipf": 2.24
   },
   {
@@ -1268,7 +1268,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The blood cultures still need some time before a result is available.",
     "meaning_my": "သွေးပိုးမွေးစစ်ဆေးချက် (Blood cultures) အဖြေထွက်ဖို့ အချိန်နည်းနည်း ထပ်စောင့်ဖို့ လိုပါသေးတယ်။",
     "example_de": "Die Blutkulturen brauchen noch etwas Zeit, bis ein Ergebnis vorliegt, aber wir haben die Behandlung bereits begonnen.",
@@ -1302,7 +1302,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Blutkulturen brauchen noch etwas Zeit, bis ein Ergebnis vorliegt",
     "id": "md-3331",
-    "study_order": 8608,
+    "study_order": 5988,
     "zipf": 1.73
   },
   {
@@ -1315,7 +1315,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Your liver values have risen, which we should investigate further.",
     "meaning_my": "သင့်ရဲ့ အသည်းစစ်ဆေးချက်တန်ဖိုးတွေ မြင့်တက်နေလို့ အကြောင်းရင်းကို ဆက်လက်စစ်ဆေးရှာဖွေသင့်ပါတယ်။",
     "example_de": "Ihre Leberwerte sind angestiegen, was wir weiter abklären sollten, unter anderem anhand Ihrer Medikamentenliste.",
@@ -1349,7 +1349,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ihre Leberwerte sind angestiegen, was wir weiter abklären sollten",
     "id": "md-3332",
-    "study_order": 7743,
+    "study_order": 5427,
     "zipf": 2.12
   },
   {
@@ -1362,7 +1362,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "A single borderline lab value on its own is not yet a cause for concern.",
     "meaning_my": "ဓာတ်ခွဲခန်းအဖြေတန်ဖိုးတစ်ခုတည်း အစွန်းအဖျားရောက်နေရုံနဲ့တော့ စိုးရိမ်စရာအကြောင်း မရှိသေးပါဘူး။",
     "example_de": "Ein einzelner grenzwertiger Laborwert ist für sich genommen noch kein Grund zur Sorge; entscheidend ist der Verlauf.",
@@ -1396,7 +1396,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ein einzelner grenzwertiger Laborwert ist für sich genommen noch kein Grund zur Sorge",
     "id": "md-3333",
-    "study_order": 10206,
+    "study_order": 6733,
     "zipf": 0.93
   },
   {
@@ -1409,7 +1409,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Your blood clotting is currently slightly slowed, which we are keeping an eye on.",
     "meaning_my": "လောလောဆယ် သင့်ရဲ့ သွေးခဲမှုဖြစ်စဉ် နည်းနည်းနှေးနေပါတယ်၊ ဒါကို ကျွန်တော်တို့ သေချာစောင့်ကြည့်နေပါတယ်။",
     "example_de": "Ihre Blutgerinnung ist derzeit leicht verlangsamt, was wir im Blick behalten, insbesondere vor einer Punktion.",
@@ -1443,7 +1443,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ihre Blutgerinnung ist derzeit leicht verlangsamt, was wir im Blick behalten",
     "id": "md-3334",
-    "study_order": 6638,
+    "study_order": 4815,
     "zipf": 2.52
   },
   {
@@ -1456,7 +1456,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The blood gas analysis shows that your body is taking in sufficient oxygen.",
     "meaning_my": "သွေးတွင်းဓာတ်ငွေ့စစ်ဆေးချက် (Blood gas analysis) အရ သင့်ခန္ဓာကိုယ်က အောက်ဆီဂျင် လုံလုံလောက်လောက် ရရှိနေတာကို ပြသနေပါတယ်။",
     "example_de": "Die Blutgasanalyse zeigt, dass Ihr Körper ausreichend Sauerstoff aufnimmt, sodass wir die Sauerstoffbrille bald abnehmen können.",
@@ -1490,7 +1490,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Blutgasanalyse zeigt, dass Ihr Körper ausreichend Sauerstoff aufnimmt",
     "id": "md-3335",
-    "study_order": 8741,
+    "study_order": 6002,
     "zipf": 1.7
   },
   {
@@ -1503,7 +1503,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The imaging revealed an unclear incidental finding that we need to investigate further.",
     "meaning_my": "ပုံရိပ်ဖော်စစ်ဆေးမှုမှာ အကြောင်းရင်းမရှင်းလင်းတဲ့ မမျှော်လင့်ထားတဲ့တွေ့ရှိချက် (Incidental finding) တစ်ခု တွေ့ရလို့ ဆက်လက်စစ်ဆေးဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Die Bildgebung ergab einen unklaren Zufallsbefund an der Nebenniere, den wir weiter abklären müssen.",
@@ -1537,7 +1537,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "den wir weiter abklären müssen",
     "id": "md-3336",
-    "study_order": 9299,
+    "study_order": 6915,
     "zipf": 1.5
   },
   {
@@ -1550,7 +1550,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The formal radiology report is still pending, but the preliminary assessment is reassuring.",
     "meaning_my": "ဓာတ်မှန်အထူးကုရဲ့ တရားဝင်အစီရင်ခံစာ မထွက်သေးပေမယ့် ကနဦးသုံးသပ်ချက်အရတော့ စိတ်အေးရပါတယ်။",
     "example_de": "Die radiologische Befundung steht noch aus, die vorläufige Einschätzung ist jedoch beruhigend.",
@@ -1583,7 +1583,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3337",
-    "study_order": 8753,
+    "study_order": 6837,
     "zipf": 1.7
   },
   {
@@ -1596,7 +1596,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Taking the tissue sample allows us to make a reliable histological diagnosis.",
     "meaning_my": "အသားစနမူနာထုတ်ယူစစ်ဆေးခြင်းက တိကျသေချာတဲ့ တစ်ရှူးဆဲလ်အဆင့် ရောဂါအမည်တပ်မှု (Histological diagnosis) ကို ပြုလုပ်နိုင်စေပါတယ်။",
     "example_de": "Ein CT allein reicht hier nicht aus: Die Entnahme der Gewebeprobe erlaubt uns eine sichere feingewebliche Diagnose.",
@@ -1629,7 +1629,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3338",
-    "study_order": 9738,
+    "study_order": 6967,
     "zipf": 1.32
   },
   {
@@ -1642,7 +1642,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Given this finding, prompt further diagnostic workup is indicated.",
     "meaning_my": "ဒီတွေ့ရှိချက်အရ မကြာမီအချိန်အတွင်း နောက်ထပ်အသေးစိတ်ရောဂါရှာဖွေစစ်ဆေးမှုတွေ ဆက်လုပ်ဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Bei diesem Befund ist eine zeitnahe weiterführende Diagnostik angezeigt, die wir noch stationär einleiten.",
@@ -1676,7 +1676,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei diesem Befund ist eine zeitnahe weiterführende Diagnostik angezeigt",
     "id": "md-3339",
-    "study_order": 5971,
+    "study_order": 6027,
     "zipf": 2.69
   },
   {
@@ -1689,7 +1689,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Transesophageal echocardiography provides particularly detailed images of the heart valves.",
     "meaning_my": "အစာရေမျိုပြွန်မှတစ်ဆင့် နှလုံးအာထရာဆောင်းရိုက်ခြင်း (TEE) က နှလုံးအဆို့ရှင်တွေရဲ့ အလွန်တိကျကြည်လင်တဲ့ပုံရိပ်တွေကို ပေးစွမ်းပါတယ်။",
     "example_de": "Die transösophageale Echokardiografie liefert besonders genaue Bilder der Herzklappen, sodass wir auch kleinste Auflagerungen erkennen.",
@@ -1723,7 +1723,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die transösophageale Echokardiografie liefert besonders genaue Bilder der Herzklappen",
     "id": "md-3340",
-    "study_order": 10111,
+    "study_order": 7071,
     "zipf": 1.07
   },
   {
@@ -1736,7 +1736,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The inflammatory markers are already clearly decreasing under the therapy.",
     "meaning_my": "လက်ရှိကုသမှုအောက်မှာ ရောင်ရမ်းမှုပြကိန်း (Inflammatory markers) တွေ သိသိသာသာ ကျဆင်းလာနေပါပြီ။",
     "example_de": "Die Entzündungswerte gehen unter der Therapie bereits deutlich zurück, sodass wir auf dem richtigen Weg sind.",
@@ -1770,7 +1770,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Entzündungswerte gehen unter der Therapie bereits deutlich zurück",
     "id": "md-3341",
-    "study_order": 9566,
+    "study_order": 6445,
     "zipf": 1.38
   },
   {
@@ -1816,7 +1816,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3342",
-    "study_order": 6409,
+    "study_order": 5675,
     "zipf": 2.57
   },
   {
@@ -1862,7 +1862,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3343",
-    "study_order": 3787,
+    "study_order": 3084,
     "zipf": 3.32
   },
   {
@@ -1909,7 +1909,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Welche Medikamente nehmen Sie zu Hause regelmäßig ein",
     "id": "md-3344",
-    "study_order": 1311,
+    "study_order": 1205,
     "zipf": 4.09
   },
   {
@@ -1956,7 +1956,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ich möchte Sie jetzt in Ruhe über den geplanten Eingriff aufklären",
     "id": "md-3345",
-    "study_order": 3309,
+    "study_order": 4274,
     "zipf": 3.47
   },
   {
@@ -2002,7 +2002,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3346",
-    "study_order": 1778,
+    "study_order": 1676,
     "zipf": 3.91
   },
   {
@@ -2048,7 +2048,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3347",
-    "study_order": 7143,
+    "study_order": 6483,
     "zipf": 2.37
   },
   {
@@ -2094,7 +2094,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3348",
-    "study_order": 1751,
+    "study_order": 2674,
     "zipf": 3.93
   },
   {
@@ -2140,7 +2140,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3349",
-    "study_order": 9446,
+    "study_order": 8701,
     "zipf": 1.45
   },
   {
@@ -2187,7 +2187,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Jeder Eingriff birgt gewisse Risiken, auch wenn schwere Komplikationen selten sind",
     "id": "md-3350",
-    "study_order": 4108,
+    "study_order": 5082,
     "zipf": 3.21
   },
   {
@@ -2233,7 +2233,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3351",
-    "study_order": 4534,
+    "study_order": 5461,
     "zipf": 3.11
   },
   {
@@ -2279,7 +2279,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3352",
-    "study_order": 2763,
+    "study_order": 2205,
     "zipf": 3.65
   },
   {
@@ -2325,7 +2325,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3353",
-    "study_order": 8221,
+    "study_order": 8738,
     "zipf": 1.93
   },
   {
@@ -2372,7 +2372,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Wir führen vor dem Eingriff gemeinsam ein kurzes Sicherheits-Timeout durch",
     "id": "md-3354",
-    "study_order": 6437,
+    "study_order": 7372,
     "zipf": 2.57
   },
   {
@@ -2419,7 +2419,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Haben Sie die geplante Seite gemeinsam mit mir noch einmal überprüft",
     "id": "md-3355",
-    "study_order": 1898,
+    "study_order": 2909,
     "zipf": 3.86
   },
   {
@@ -2465,7 +2465,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3356",
-    "study_order": 4693,
+    "study_order": 5567,
     "zipf": 3.07
   },
   {
@@ -2511,7 +2511,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3357",
-    "study_order": 8473,
+    "study_order": 8997,
     "zipf": 1.78
   },
   {
@@ -2557,7 +2557,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3358",
-    "study_order": 4201,
+    "study_order": 5298,
     "zipf": 3.19
   },
   {
@@ -2603,7 +2603,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3359",
-    "study_order": 9885,
+    "study_order": 9923,
     "zipf": 1.23
   },
   {
@@ -2650,7 +2650,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "klären wir die Einwilligungsfähigkeit vorab sorgfältig ab",
     "id": "md-3360",
-    "study_order": 8979,
+    "study_order": 10224,
     "zipf": 1.59
   },
   {
@@ -2697,7 +2697,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Eine Entlassung gegen ärztlichen Rat erfordert eine ausführliche Dokumentation der Risiken",
     "id": "md-3361",
-    "study_order": 4214,
+    "study_order": 8075,
     "zipf": 3.19
   },
   {
@@ -2743,7 +2743,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3362",
-    "study_order": 8966,
+    "study_order": 10196,
     "zipf": 1.62
   },
   {
@@ -2790,7 +2790,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Wir besprechen auch Behandlungsalternativen sowie die Folgen eines Verzichts auf den Eingriff",
     "id": "md-3363",
-    "study_order": 9779,
+    "study_order": 10278,
     "zipf": 1.29
   },
   {
@@ -2836,7 +2836,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3364",
-    "study_order": 5172,
+    "study_order": 6215,
     "zipf": 2.92
   },
   {
@@ -2882,7 +2882,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3365",
-    "study_order": 9127,
+    "study_order": 9511,
     "zipf": 1.54
   },
   {
@@ -2928,7 +2928,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3366",
-    "study_order": 951,
+    "study_order": 853,
     "zipf": 4.3
   },
   {
@@ -2974,7 +2974,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3367",
-    "study_order": 566,
+    "study_order": 501,
     "zipf": 4.45
   },
   {
@@ -3020,7 +3020,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3368",
-    "study_order": 5932,
+    "study_order": 5190,
     "zipf": 2.7
   },
   {
@@ -3067,7 +3067,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Aus hygienischen Gründen müssen wir Sie vorübergehend in einem Einzelzimmer isolieren",
     "id": "md-3369",
-    "study_order": 6077,
+    "study_order": 7261,
     "zipf": 2.66
   },
   {
@@ -3113,7 +3113,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3370",
-    "study_order": 7237,
+    "study_order": 6753,
     "zipf": 2.32
   },
   {
@@ -3159,7 +3159,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3371",
-    "study_order": 6370,
+    "study_order": 5513,
     "zipf": 2.58
   },
   {
@@ -3205,7 +3205,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3372",
-    "study_order": 9233,
+    "study_order": 9566,
     "zipf": 1.51
   },
   {
@@ -3252,7 +3252,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bitte legen Sie vor dem Betreten des Isolationszimmers Schutzkleidung an",
     "id": "md-3373",
-    "study_order": 7809,
+    "study_order": 8444,
     "zipf": 2.08
   },
   {
@@ -3299,7 +3299,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei diesem Erreger müssen wir die Hände zusätzlich mit Wasser und Seife waschen",
     "id": "md-3374",
-    "study_order": 4015,
+    "study_order": 4922,
     "zipf": 3.24
   },
   {
@@ -3345,7 +3345,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3375",
-    "study_order": 9112,
+    "study_order": 9484,
     "zipf": 1.55
   },
   {
@@ -3391,7 +3391,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3376",
-    "study_order": 3721,
+    "study_order": 4597,
     "zipf": 3.34
   },
   {
@@ -3438,7 +3438,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "lagern wir Sie regelmäßig um, damit keine Druckstellen entstehen",
     "id": "md-3377",
-    "study_order": 7249,
+    "study_order": 6859,
     "zipf": 2.31
   },
   {
@@ -3485,7 +3485,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Solange Sie weniger mobil sind, erhalten Sie eine tägliche Thrombosespritze",
     "id": "md-3378",
-    "study_order": 8247,
+    "study_order": 7667,
     "zipf": 1.92
   },
   {
@@ -3531,7 +3531,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3379",
-    "study_order": 8487,
+    "study_order": 9035,
     "zipf": 1.78
   },
   {
@@ -3577,7 +3577,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3380",
-    "study_order": 9965,
+    "study_order": 9951,
     "zipf": 1.15
   },
   {
@@ -3624,7 +3624,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei Verdacht auf eine meldepflichtige Infektion wie offene Tuberkulose informieren wir umgehend das Gesundheitsamt",
     "id": "md-3381",
-    "study_order": 7622,
+    "study_order": 8258,
     "zipf": 2.16
   },
   {
@@ -3670,7 +3670,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3382",
-    "study_order": 8821,
+    "study_order": 9330,
     "zipf": 1.67
   },
   {
@@ -3717,7 +3717,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei neu aufgetretener Verwirrtheit prüfen wir zuerst umkehrbare organische Ursachen",
     "id": "md-3383",
-    "study_order": 9725,
+    "study_order": 9840,
     "zipf": 1.32
   },
   {
@@ -3764,7 +3764,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Achten Sie bitte auf Anzeichen einer Venenentzündung an der Einstichstelle",
     "id": "md-3384",
-    "study_order": 9260,
+    "study_order": 8591,
     "zipf": 1.5
   },
   {
@@ -3810,7 +3810,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3385",
-    "study_order": 9791,
+    "study_order": 10306,
     "zipf": 1.28
   },
   {
@@ -3857,7 +3857,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei Verdacht auf eine Nadelstichverletzung leiten wir sofort das D-Arzt-Verfahren ein",
     "id": "md-3386",
-    "study_order": 10085,
+    "study_order": 10389,
     "zipf": 1.09
   },
   {
@@ -3904,7 +3904,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Aufhebung der Isolation erfolgt erst nach Vorliegen negativer Kontrollabstriche",
     "id": "md-3387",
-    "study_order": 7980,
+    "study_order": 10032,
     "zipf": 2.01
   },
   {
@@ -3951,7 +3951,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei komplexer Polypharmazie und Verdacht auf eine Arzneimittelwechselwirkung ziehen wir die Stationsapotheke hinzu",
     "id": "md-3388",
-    "study_order": 7369,
+    "study_order": 9895,
     "zipf": 2.26
   },
   {
@@ -3997,7 +3997,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3389",
-    "study_order": 4613,
+    "study_order": 8406,
     "zipf": 3.09
   },
   {
@@ -4044,7 +4044,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "dokumentieren wir jede allergische Reaktion samt Auslöser und Symptomen im System",
     "id": "md-3390",
-    "study_order": 5864,
+    "study_order": 7113,
     "zipf": 2.73
   },
   {
@@ -4057,7 +4057,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "When can the gastroenterology colleagues see the patient today?",
     "meaning_my": "ဒီနေ့ အစာအိမ်နှင့်အူလမ်းကြောင်းအထူးကုဌာနက ဆရာဝန်တွေ လူနာကို ဘယ်အချိန်လာကြည့်နိုင်မလဲ။",
     "example_de": "Wann können die Kollegen der Gastroenterologie den Patienten heute sehen, damit wir ihn rechtzeitig nüchtern lassen?",
@@ -4091,7 +4091,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Wann können die Kollegen der Gastroenterologie den Patienten heute sehen",
     "id": "md-3391",
-    "study_order": 6491,
+    "study_order": 3766,
     "zipf": 2.55
   },
   {
@@ -4104,7 +4104,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "May I briefly present a patient to you for a neurology consultation?",
     "meaning_my": "ဦးနှောက်နှင့်အာရုံကြော တိုင်ပင်စစ်ဆေးမှု (Neurology consult) အတွက် လူနာတစ်ဦးအကြောင်း ခဏတင်ပြခွင့်ပြုပါသလား။",
     "example_de": "Guten Tag, hier ist die Station zwei – darf ich Ihnen kurz einen Patienten für ein neurologisches Konsil vorstellen?",
@@ -4137,7 +4137,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3392",
-    "study_order": 9419,
+    "study_order": 5700,
     "zipf": 1.46
   },
   {
@@ -4150,7 +4150,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Which prior findings/records do you still need for your assessment?",
     "meaning_my": "သင့်ရဲ့ သုံးသပ်ချက်အတွက် အရင်စစ်ဆေးချက်မှတ်တမ်း (Prior findings) ဘာတွေထပ်လိုအပ်ပါသေးသလဲ။",
     "example_de": "Wir haben das aktuelle CT hochgeladen – welche Vorbefunde benötigen Sie für Ihre Beurteilung noch?",
@@ -4183,7 +4183,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3393",
-    "study_order": 6863,
+    "study_order": 4944,
     "zipf": 2.46
   },
   {
@@ -4196,7 +4196,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will enter the recommended therapy adjustment directly into the chart.",
     "meaning_my": "အကြံပြုထားတဲ့ ကုသမှုပြောင်းလဲချက်ကို လူနာမှတ်တမ်းဇယားထဲ တိုက်ရိုက်ထည့်သွင်းဆောင်ရွက်ပါမယ်။",
     "example_de": "Vielen Dank für die schnelle Mitbeurteilung – wir übernehmen die empfohlene Therapieanpassung direkt in die Kurve.",
@@ -4229,7 +4229,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3394",
-    "study_order": 5731,
+    "study_order": 4253,
     "zipf": 2.78
   },
   {
@@ -4242,7 +4242,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "From your specialty's perspective, do you see any further need for diagnostic action?",
     "meaning_my": "သင့်ရဲ့ အထူးကုဘာသာရပ်ရှုထောင့်ကနေ နောက်ထပ်ရောဂါရှာဖွေစစ်ဆေးဖို့ လိုအပ်ချက် ရှိပါသေးသလား။",
     "example_de": "Die Akutphase ist stabil – sehen Sie aus Ihrer Fachrichtung noch weiteren diagnostischen Handlungsbedarf?",
@@ -4275,7 +4275,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3395",
-    "study_order": 6250,
+    "study_order": 4579,
     "zipf": 2.63
   },
   {
@@ -4288,7 +4288,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Given this finding, a short-term follow-up check is recommended.",
     "meaning_my": "ဒီတွေ့ရှိချက်အရ မကြာခင်ရက်ပိုင်းအတွင်း ပြန်လည်စစ်ဆေးကြည့်ရှု (Follow-up) ဖို့ အကြံပြုပါတယ်။",
     "example_de": "Die Zyste wirkt unauffällig, dennoch empfiehlt sich bei diesem Befund eine kurzfristige Verlaufskontrolle per Ultraschall.",
@@ -4322,7 +4322,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "dennoch empfiehlt sich bei diesem Befund eine kurzfristige Verlaufskontrolle",
     "id": "md-3396",
-    "study_order": 8421,
+    "study_order": 5872,
     "zipf": 1.81
   },
   {
@@ -4335,7 +4335,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will request the external report in writing from the previous hospital.",
     "meaning_my": "အရင်တက်ခဲ့တဲ့ဆေးရုံက စစ်ဆေးချက်မှတ်တမ်းတွေကို စာနဲ့တရားဝင် တောင်းယူပါမယ်။",
     "example_de": "Um unnötige Doppeluntersuchungen zu vermeiden, fordern wir den auswärtigen Befund schriftlich aus der Vorklinik an.",
@@ -4369,7 +4369,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "fordern wir den auswärtigen Befund schriftlich aus der Vorklinik an",
     "id": "md-3397",
-    "study_order": 8914,
+    "study_order": 6105,
     "zipf": 1.63
   },
   {
@@ -4382,7 +4382,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Palliative medicine can already provide support alongside ongoing treatment.",
     "meaning_my": "သက်သာရာရစေသောကုသမှုဌာန (Palliative medicine) က လက်ရှိကုသမှုနဲ့အတူ ပူးတွဲပြီး ကူညီပံ့ပိုးပေးနိုင်ပါတယ်။",
     "example_de": "Viele denken dabei nur an die letzte Lebensphase, aber die Palliativmedizin kann bereits parallel zur laufenden Behandlung unterstützen.",
@@ -4415,7 +4415,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3398",
-    "study_order": 5918,
+    "study_order": 4343,
     "zipf": 2.71
   },
   {
@@ -4428,7 +4428,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "If uncertainty persists, we will discuss the case at the multidisciplinary board.",
     "meaning_my": "အကြောင်းရင်းမရှင်းလင်းမှု ဆက်ရှိနေရင် ဘာသာရပ်ပေါင်းစုံအထူးကုအဖွဲ့ (Multidisciplinary board) မှာ တင်ပြဆွေးနွေးပါမယ်။",
     "example_de": "Bei anhaltender Unklarheit besprechen wir den Fall im interdisziplinären Board aus Innerer, Radiologie und Chirurgie.",
@@ -4462,7 +4462,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bei anhaltender Unklarheit besprechen wir den Fall im interdisziplinären Board",
     "id": "md-3399",
-    "study_order": 6611,
+    "study_order": 6249,
     "zipf": 2.52
   },
   {
@@ -4475,7 +4475,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "A transfer/takeover to our specialty department is possible after completion of the acute diagnostics.",
     "meaning_my": "အရေးပေါ်ရောဂါရှာဖွေစစ်ဆေးမှုတွေ ပြီးဆုံးသွားရင် ကျွန်တော်တို့ရဲ့ အထူးကုဌာနကို လွှဲပြောင်းလက်ခံ (Takeover) နိုင်ပါတယ်။",
     "example_de": "Eine Übernahme auf unsere Fachabteilung ist nach Abschluss der Akutdiagnostik möglich, sofern der Kreislauf stabil bleibt.",
@@ -4509,7 +4509,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Eine Übernahme auf unsere Fachabteilung ist nach Abschluss der Akutdiagnostik möglich",
     "id": "md-3400",
-    "study_order": 7184,
+    "study_order": 6498,
     "zipf": 2.34
   },
   {
@@ -4522,7 +4522,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will forward pending histological reports to your primary care practice immediately upon receipt.",
     "meaning_my": "မထွက်သေးတဲ့ အသားစစစ်ဆေးချက်အဖြေတွေ ရရှိတာနဲ့ မိသားစုဆရာဝန်ဆေးခန်းဆီ ချက်ချင်းဆက်လက်ပေးပို့ပေးပါမယ်။",
     "example_de": "Sie müssen nicht wegen eines einzelnen Ergebnisses bleiben: Ausstehende histologische Befunde leiten wir nach Erhalt umgehend an die Hausarztpraxis weiter.",
@@ -4555,7 +4555,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3401",
-    "study_order": 8367,
+    "study_order": 6772,
     "zipf": 1.84
   },
   {
@@ -4568,7 +4568,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I will call the colleague from radiology to coordinate the urgency directly.",
     "meaning_my": "အရေးကြီးမှုအတိုင်းအတာကို တိုက်ရိုက်ညှိနှိုင်းဖို့ ဓာတ်မှန်ဌာနက ဆရာဝန်ကို ဖုန်းဆက်ပြောပါမယ်။",
     "example_de": "Die Atemnot hat zugenommen – ich rufe die Kollegin aus der Radiologie an, um die Dringlichkeit direkt abzustimmen.",
@@ -4601,7 +4601,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3402",
-    "study_order": 6265,
+    "study_order": 4591,
     "zipf": 2.63
   },
   {
@@ -4614,7 +4614,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The urine sample indicates an uncomplicated urinary tract infection.",
     "meaning_my": "ဆီးစစ်ချက်နမူနာမှာ ရိုးရှင်းတဲ့ ဆီးလမ်းကြောင်းပိုးဝင်ခြင်း (UTI) ရှိနေတာကို ပြသနေပါတယ်။",
     "example_de": "Die Urinprobe weist auf einen unkomplizierten Harnwegsinfekt hin, den wir gut mit Tabletten behandeln können.",
@@ -4648,7 +4648,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Urinprobe weist auf einen unkomplizierten Harnwegsinfekt hin",
     "id": "md-3403",
-    "study_order": 9100,
+    "study_order": 5519,
     "zipf": 1.55
   },
   {
@@ -4661,7 +4661,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The electrolytes in your blood have fallen slightly out of balance.",
     "meaning_my": "သွေးထဲက ဓာတ်ဆားဓာတ် (Electrolytes) တွေ နည်းနည်း မညီမျှဖြစ်နေပါတယ်။",
     "example_de": "Durch das starke Erbrechen sind die Elektrolyte im Blut etwas aus dem Gleichgewicht geraten.",
@@ -4695,7 +4695,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Durch das starke Erbrechen sind die Elektrolyte im Blut etwas aus dem Gleichgewicht geraten",
     "id": "md-3404",
-    "study_order": 6478,
+    "study_order": 4671,
     "zipf": 2.56
   },
   {
@@ -4708,7 +4708,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The lung function test shows a mild narrowing of the airways.",
     "meaning_my": "အဆုတ်လုပ်ဆောင်ချက်စစ်ဆေးမှု (Lung function test) မှာ လေပြွန်လမ်းကြောင်း အနည်းငယ်ကျဉ်းနေတာကို ပြသနေပါတယ်။",
     "example_de": "Die Lungenfunktionsprüfung zeigt eine leichte Verengung der Atemwege, die auf das Spray gut anspricht.",
@@ -4742,7 +4742,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Lungenfunktionsprüfung zeigt eine leichte Verengung der Atemwege",
     "id": "md-3405",
-    "study_order": 9872,
+    "study_order": 6602,
     "zipf": 1.23
   },
   {
@@ -4756,7 +4756,7 @@
     "valency": "etw. (Akk.) deeskalieren",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "to de-escalate (e.g., antibiotic spectrum or tense situations)",
     "meaning_my": "ကုသမှုအဆင့်လျှော့ချသည် / တင်းမာမှုလျှော့ချသည်",
     "example_de": "Nach Eingang des Antibiogramms können wir die Antibiotikatherapie gezielt deeskalieren.",
@@ -4789,7 +4789,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3406",
-    "study_order": 5884,
+    "study_order": 5800,
     "zipf": 2.24
   },
   {
@@ -4803,7 +4803,7 @@
     "valency": "jdn./etw. (Akk.) mitbeurteilen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "to co-evaluate, provide a specialist consult opinion on",
     "meaning_my": "အထူးကုအနေဖြင့် ဝိုင်းဝန်းစစ်ဆေးသုံးသပ်သည်",
     "example_de": "Die Nephrologie wird den Patienten heute wegen des Kreatininanstiegs mitbeurteilen.",
@@ -4836,7 +4836,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3407",
-    "study_order": 10019,
+    "study_order": 6912,
     "zipf": 0.0
   },
   {
@@ -4850,7 +4850,7 @@
     "valency": "etw./jdn. (Akk.) betäuben",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to numb, anesthetize",
     "meaning_my": "ထုံဆေး/မေ့ဆေးပေးသည်",
     "example_de": "Vor dem kleinen Schnitt betäuben wir die Stelle örtlich, damit Sie keinen Schmerz spüren.",
@@ -4883,8 +4883,11 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3408",
-    "study_order": 1847,
-    "zipf": 3.44
+    "study_order": 1261,
+    "zipf": 3.44,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "verb",
@@ -4897,7 +4900,7 @@
     "valency": "etw. (Akk.) plausibilisieren",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to check for plausibility, verify whether a result makes clinical sense",
     "meaning_my": "အဖြေတန်ဖိုး ယုတ္တိရှိမရှိ ပြန်လည်ဆန်းစစ်အတည်ပြုသည်",
     "example_de": "Der ungewöhnlich hohe Kaliumwert muss wegen möglicher Hämolyse zunächst plausibilisiert werden.",
@@ -4931,7 +4934,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3409",
-    "study_order": 8024,
+    "study_order": 6399,
     "zipf": 1.62
   },
   {
@@ -4978,7 +4981,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3410",
-    "study_order": 10022,
+    "study_order": 10311,
     "zipf": 0.0
   },
   {
@@ -5025,7 +5028,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3411",
-    "study_order": 10024,
+    "study_order": 10316,
     "zipf": 0.0
   },
   {
@@ -5035,7 +5038,7 @@
     "plural": "Konsile",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "specialist consultation (inpatient)",
     "meaning_my": "အခြားအထူးကုဌာနနှင့် တိုင်ပင်စစ်ဆေးမှု (Consult)",
     "example_de": "Wir haben ein neurologisches Konsil angefordert, um das Taubheitsgefühl abzuklären.",
@@ -5068,7 +5071,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3412",
-    "study_order": 8114,
+    "study_order": 5367,
     "zipf": 1.58,
     "textbooks": [
       "linie1",
@@ -5082,7 +5085,7 @@
     "plural": "Patientenkurven",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "inpatient bedside chart / electronic flowsheet",
     "meaning_my": "လူနာမှတ်တမ်းဇယား (Bedside chart)",
     "example_de": "Alle Medikamente und Vitalzeichen werden übersichtlich in der elektronischen Patientenkurve geführt.",
@@ -5115,10 +5118,12 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3413",
-    "study_order": 2869,
+    "study_order": 2750,
     "zipf": 3.08,
     "textbooks": [
-      "fwt"
+      "b1b2",
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -5161,7 +5166,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3414",
-    "study_order": 8098,
+    "study_order": 9576,
     "zipf": 1.59
   },
   {
@@ -5171,7 +5176,7 @@
     "plural": "Therapiezieländerungen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "change in goals of care (e.g., from curative to palliative)",
     "meaning_my": "ကုသမှုရည်မှန်းချက်ပြောင်းလဲခြင်း (Change in goals of care)",
     "example_de": "Nach ausführlichem Gespräch mit Patient und Familie beschloss das Team eine Therapiezieländerung hin zur reinen Symptomlinderung.",
@@ -5204,7 +5209,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3415",
-    "study_order": 9735,
+    "study_order": 6822,
     "zipf": 0.72
   },
   {
@@ -5214,7 +5219,7 @@
     "plural": "Punktionen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "puncture, tap, needle aspiration",
     "meaning_my": "အပ်ဖြင့်ဖောက်ထုတ်စစ်ဆေးခြင်း (Puncture/Tap)",
     "example_de": "Nach der Punktion legen wir einen Druckverband an und kontrollieren die Einstichstelle.",
@@ -5247,7 +5252,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3416",
-    "study_order": 5224,
+    "study_order": 4011,
     "zipf": 2.43
   },
   {
@@ -5290,7 +5295,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3417",
-    "study_order": 3023,
+    "study_order": 3030,
     "zipf": 3.03,
     "textbooks": [
       "fwt"
@@ -5303,7 +5308,7 @@
     "plural": "Abstriche",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "swab (microbiological sample)",
     "meaning_my": "တို့ဖတ်နမူနာ (Swab)",
     "example_de": "Bei der Aufnahme nehmen wir routinemäßig einen Nasen- und Rachenabstrich als Screening-Abstrich ab.",
@@ -5336,9 +5341,10 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3418",
-    "study_order": 2091,
+    "study_order": 2253,
     "zipf": 3.35,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -5383,7 +5389,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3419",
-    "study_order": 5557,
+    "study_order": 8463,
     "zipf": 2.34
   },
   {
@@ -5393,7 +5399,7 @@
     "plural": "Entlassbriefe",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "discharge letter / discharge summary",
     "meaning_my": "ဆေးရုံဆင်းလွှာ / ဆေးမှတ်တမ်းအကျဉ်းချုပ် (Discharge summary)",
     "example_de": "Bei Ihrer Entlassung erhalten Sie einen vorläufigen Entlassbrief für Ihre Hausarztpraxis.",
@@ -5426,7 +5432,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3420",
-    "study_order": 9726,
+    "study_order": 5767,
     "zipf": 0.77
   },
   {
@@ -5469,7 +5475,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3421",
-    "study_order": 4388,
+    "study_order": 4496,
     "zipf": 2.65
   },
   {
@@ -5512,8 +5518,11 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3422",
-    "study_order": 4479,
-    "zipf": 2.63
+    "study_order": 7840,
+    "zipf": 2.63,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "adj",
@@ -5557,9 +5566,10 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3423",
-    "study_order": 6515,
+    "study_order": 6698,
     "zipf": 2.07,
     "textbooks": [
+      "b1b2",
       "fokus"
     ]
   },
@@ -5604,8 +5614,11 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3424",
-    "study_order": 6175,
-    "zipf": 2.17
+    "study_order": 6406,
+    "zipf": 2.17,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "adj",
@@ -5615,7 +5628,7 @@
     "opposite": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "consultative, by specialist consultation",
     "meaning_my": "အထူးကုတိုင်ပင်စစ်ဆေးမှုအနေဖြင့် (Consultative)",
     "example_de": "Die Kollegin aus der Dermatologie hat den Hautausschlag konsiliarisch mitbeurteilt.",
@@ -5648,7 +5661,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3425",
-    "study_order": 10237,
+    "study_order": 7063,
     "zipf": 0.0
   },
   {
@@ -5659,7 +5672,7 @@
     "opposite": "makroskopisch",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Diagnostics & Labs",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "histological, microscopic tissue-level",
     "meaning_my": "တစ်ရှူးဆဲလ်အဆင့် စစ်ဆေးသော (Histological)",
     "example_de": "Erst die feingewebliche Untersuchung der Biopsie bringt endgültige diagnostische Sicherheit.",
@@ -5693,7 +5706,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3426",
-    "study_order": 7495,
+    "study_order": 6259,
     "zipf": 1.8
   }
 ]

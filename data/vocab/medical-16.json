@@ -10,7 +10,7 @@
     "valency": "+ Akk (+ in + Akk)",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "to bring in / deliver (a patient to the ER by ambulance)",
     "meaning_my": "လူနာကို အရေးပေါ်ဌာနသို့ ပို့ဆောင်တင်သွင်းသည်",
     "example_de": "Der bewusstlose Mann wurde vom Rettungsdienst mit Blaulicht in die Notaufnahme eingeliefert.",
@@ -44,9 +44,10 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "eingeliefert",
     "id": "md-3054",
-    "study_order": 1794,
+    "study_order": 2009,
     "zipf": 3.46,
     "textbooks": [
+      "b1b2",
       "fokus"
     ]
   },
@@ -58,7 +59,7 @@
     "opposite": "fieberfrei",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "febrile / feverish",
     "meaning_my": "အဖျားရှိသော / ဖျားနေသော",
     "example_de": "Der Patient stellte sich mit einem fieberhaften Harnwegsinfekt und Flankenschmerzen vor.",
@@ -92,7 +93,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "fieberhaften",
     "id": "md-3055",
-    "study_order": 3206,
+    "study_order": 1822,
     "zipf": 2.97
   },
   {
@@ -103,7 +104,7 @@
     "opposite": "aseptisch",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "septic",
     "meaning_my": "သွေးဆိပ်တက်နေသော",
     "example_de": "Die Patientin wirkte klinisch schwer septisch mit marmorierten Knien und flacher Atmung.",
@@ -136,10 +137,11 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3056",
-    "study_order": 5544,
+    "study_order": 5774,
     "zipf": 2.34,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -150,7 +152,7 @@
     "opposite": "weitmaschig",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "close / tight / frequent (monitoring or follow-up)",
     "meaning_my": "အနီးကပ် စေ့စေ့စပ်စပ်ဖြစ်သော / မကြာခဏစစ်ဆေးသော",
     "example_de": "Bei ausgeprägter Hyponatriämie müssen die Elektrolyte in kurzen Abständen engmaschig kontrolliert werden.",
@@ -183,7 +185,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3057",
-    "study_order": 3926,
+    "study_order": 3360,
     "zipf": 2.76,
     "textbooks": [
       "fwt",
@@ -198,7 +200,7 @@
     "opposite": "irreversibel",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "reversible",
     "meaning_my": "ပြန်လည်ကောင်းမွန် ပြုပြင်နိုင်သော",
     "example_de": "Während einer Reanimation denkt das Team systematisch alle reversiblen Ursachen eines Herzstillstands durch.",
@@ -232,7 +234,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "reversiblen",
     "id": "md-3058",
-    "study_order": 4516,
+    "study_order": 3682,
     "zipf": 2.62
   },
   {
@@ -243,7 +245,7 @@
     "opposite": "therapieempfindlich",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "refractory to treatment / unresponsive to therapy",
     "meaning_my": "ပုံမှန်ကုသမှုများဖြင့် မသက်သာသော",
     "example_de": "Bei therapierefraktärer Hypotonie trotz Volumengabe wurde eine Katecholamintherapie gestartet.",
@@ -277,7 +279,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "therapierefraktärer",
     "id": "md-3059",
-    "study_order": 9285,
+    "study_order": 6651,
     "zipf": 1.15
   },
   {
@@ -288,7 +290,7 @@
     "opposite": "gezielt",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "empiric / calculated (antibiotic therapy before culture results)",
     "meaning_my": "ပိုးမွေးအဖြေမထွက်မီ ဖြစ်နိုင်ခြေအပေါ် တွက်ချက်ပေးသော",
     "example_de": "Unmittelbar nach Abnahme der Blutkulturen begannen wir eine kalkulierte Breitspektrum-Antibiose.",
@@ -322,7 +324,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "kalkulierte",
     "id": "md-3060",
-    "study_order": 1834,
+    "study_order": 5268,
     "zipf": 3.45
   },
   {
@@ -333,7 +335,7 @@
     "opposite": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "hemodynamic (relating to blood flow and pressure)",
     "meaning_my": "သွေးလည်ပတ်မှုနှင့် သွေးဖိအားဆိုင်ရာ",
     "example_de": "Zum Zeitpunkt der Übergabe präsentierte sich der Patient unter laufender Therapie hämodynamisch stabil.",
@@ -366,7 +368,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3061",
-    "study_order": 7665,
+    "study_order": 6309,
     "zipf": 1.75
   },
   {
@@ -377,7 +379,7 @@
     "opposite": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "respiratory",
     "meaning_my": "အသက်ရှူလမ်းကြောင်း/အသက်ရှူစနစ်ဆိုင်ရာ",
     "example_de": "Die Patientin war bei der Aufnahme unter Raumluft respiratorisch kompensiert und ohne Zyanose.",
@@ -410,7 +412,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3062",
-    "study_order": 5715,
+    "study_order": 4216,
     "zipf": 2.28
   },
   {
@@ -421,7 +423,7 @@
     "opposite": "bewusstseinsgetrübt",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "fully alert / lucid / clear-headed",
     "meaning_my": "သတိအပြည့်အဝ ကြည်လင်နေသော",
     "example_de": "Nach rascher Korrektur der Unterzuckerung war der Patient innerhalb weniger Minuten wieder bewusstseinsklar.",
@@ -454,8 +456,11 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3063",
-    "study_order": 2248,
-    "zipf": 3.29
+    "study_order": 2345,
+    "zipf": 3.29,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "phrase",
@@ -467,7 +472,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "Since when have the symptoms been present?",
     "meaning_my": "ရောဂါလက္ခဏာတွေ စဖြစ်နေတာ ဘယ်အချိန်ကတည်းကလဲ။",
     "example_de": "Um das Zeitfenster für eine Lyse zu prüfen, fragte der Arzt sofort: Seit wann bestehen die Beschwerden?",
@@ -500,7 +505,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3064",
-    "study_order": 1432,
+    "study_order": 749,
     "zipf": 4.06
   },
   {
@@ -513,7 +518,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "Please breathe in and out deeply through your open mouth.",
     "meaning_my": "ပါးစပ်ဟပြီး အသက်ကို ပြင်းပြင်း ရှူသွင်းရှူထုတ် လုပ်ပေးပါ။",
     "example_de": "Während der Lungenauskultation bat die Ärztin: Atmen Sie bitte tief durch den offenen Mund ein und aus.",
@@ -546,7 +551,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3065",
-    "study_order": 2044,
+    "study_order": 1130,
     "zipf": 3.81
   },
   {
@@ -559,7 +564,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "Let me know immediately if it hurts anywhere.",
     "meaning_my": "တစ်နေရာရာက နာလာရင် ကျွန်တော့်ကို ချက်ချင်းပြောပါ။",
     "example_de": "Vor der Bauchpalpation erklärte der Arzt ruhig: Sagen Sie mir sofort Bescheid, wenn es irgendwo schmerzt.",
@@ -592,7 +597,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3066",
-    "study_order": 3134,
+    "study_order": 1745,
     "zipf": 3.54
   },
   {
@@ -605,7 +610,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "Are you having shortness of breath, dizziness, or a racing heart?",
     "meaning_my": "အသက်ရှူကျပ်တာ၊ မူးဝေတာ ဒါမှမဟုတ် ရင်တုန်မြန်တာမျိုး ဖြစ်နေလား။",
     "example_de": "Zur raschen Einschätzung begleitender Warnzeichen fragte die Pflegekraft: Haben Sie Luftnot, Schwindel oder Herzrasen?",
@@ -638,7 +643,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3067",
-    "study_order": 7835,
+    "study_order": 4710,
     "zipf": 2.05
   },
   {
@@ -651,7 +656,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "Do you regularly take blood thinners?",
     "meaning_my": "သွေးကျဲဆေးတွေ ပုံမှန်သောက်နေရသလား။",
     "example_de": "Vor der Beurteilung des Blutungsrisikos fragte die Ärztin gezielt: Nehmen Sie regelmäßig Blutverdünner ein?",
@@ -684,7 +689,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3068",
-    "study_order": 7581,
+    "study_order": 4408,
     "zipf": 2.18
   },
   {
@@ -697,7 +702,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "Do you have any known allergies or intolerances?",
     "meaning_my": "သင့်မှာ ဓာတ်မတည့်တာ ဒါမှမဟုတ် မတည့်တဲ့ဆေးဝါးတွေ ရှိပါသလား။",
     "example_de": "Vor der ersten Medikamentengabe klärt man stets: Sind bei Ihnen Allergien oder Unverträglichkeiten bekannt?",
@@ -730,7 +735,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3069",
-    "study_order": 7328,
+    "study_order": 6968,
     "zipf": 2.27
   },
   {
@@ -743,7 +748,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "We are going to record an ECG right away.",
     "meaning_my": "ကျွန်တော်တို့ အခုချက်ချင်း EKG ရိုက်စစ်ဆေးပါမယ်။",
     "example_de": "Um den unruhigen Patienten zu beruhigen, sagte die Ärztin klar: Wir schreiben jetzt sofort ein EKG.",
@@ -776,7 +781,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3070",
-    "study_order": 3961,
+    "study_order": 2228,
     "zipf": 3.25
   },
   {
@@ -789,7 +794,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "We are going to place an IV line for you now.",
     "meaning_my": "အခု ခင်ဗျားလက်မောင်းမှာ အကြောဆေးသွင်းပိုက် ထည့်ပေးပါမယ်။",
     "example_de": "Vor dem kleinen Pieks kündigte der Pfleger an: Wir legen Ihnen jetzt einen venösen Zugang.",
@@ -822,7 +827,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3071",
-    "study_order": 6091,
+    "study_order": 3481,
     "zipf": 2.66
   },
   {
@@ -835,7 +840,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "The patient is hemodynamically and respiratorily stable.",
     "meaning_my": "လူနာ၏ သွေးလည်ပတ်မှုနှင့် အသက်ရှူမှုအခြေအနေ တည်ငြိမ်နေပါသည်။",
     "example_de": "Zu Beginn der Stationsübergabe fasste der Dienstarzt zusammen: Der Patient ist hämodynamisch und respiratorisch stabil.",
@@ -868,7 +873,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3072",
-    "study_order": 9831,
+    "study_order": 6589,
     "zipf": 1.27
   },
   {
@@ -881,7 +886,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "There is a strong suspicion of...",
     "meaning_my": "...ဖြစ်နိုင်ခြေ အလွန်မြင့်မားကြောင်း သံသယရှိပါသည်။",
     "example_de": "Nach dem Befund meldete die Ärztin dem Oberarzt: Es besteht der dringende Verdacht auf eine Lungenembolie.",
@@ -915,7 +920,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "Es besteht der dringende Verdacht auf",
     "id": "md-3073",
-    "study_order": 3561,
+    "study_order": 4491,
     "zipf": 3.38
   },
   {
@@ -928,7 +933,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "To rule out acute bleeding...",
     "meaning_my": "ရုတ်တရက် သွေးယိုခြင်း မရှိကြောင်း စစ်ဆေးဖယ်ထုတ်ရန်...",
     "example_de": "Zum Ausschluss einer akuten Blutung wurde unverzüglich eine native Schädel-CT angefordert.",
@@ -962,7 +967,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "Zum Ausschluss einer akuten Blutung",
     "id": "md-3074",
-    "study_order": 4520,
+    "study_order": 3583,
     "zipf": 3.11
   },
   {
@@ -975,7 +980,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "Please call the resuscitation team immediately!",
     "meaning_my": "အသက်ကယ်အဖွဲ့ကို ချက်ချင်းခေါ်ပေးပါ။",
     "example_de": "Als der Patient keinen Puls mehr hatte, rief die Ärztin laut: Bitte rufen Sie sofort das Reanimationsteam!",
@@ -1008,7 +1013,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3075",
-    "study_order": 8593,
+    "study_order": 5975,
     "zipf": 1.74
   },
   {
@@ -1021,7 +1026,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "We are starting chest compressions immediately.",
     "meaning_my": "ကျွန်တော်တို့ ရင်ဘတ်ဖိနှိပ်ခြင်းကို ချက်ချင်းစတင်ပါမယ်။",
     "example_de": "Nach zehn Sekunden ohne normale Atmung entschied der Teamleiter: Wir beginnen sofort mit der Herzdruckmassage.",
@@ -1054,7 +1059,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3076",
-    "study_order": 7076,
+    "study_order": 4043,
     "zipf": 2.39
   },
   {
@@ -1067,7 +1072,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "Everybody clear of the patient – delivering shock!",
     "meaning_my": "လူနာနားက အားလုံးဖယ်ပါ – လျှပ်စစ်ရှော့ခ် ရိုက်တော့မယ်။",
     "example_de": "Nach kurzer Sichtkontrolle rief der Arzt klar: Alle weg vom Patienten – Schock wird ausgelöst!",
@@ -1100,7 +1105,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3077",
-    "study_order": 1964,
+    "study_order": 2045,
     "zipf": 3.83
   },
   {
@@ -1113,7 +1118,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "The patient has a spontaneous circulation again (ROSC).",
     "meaning_my": "လူနာရဲ့ နှလုံးသွေးလည်ပတ်မှု ပြန်လည်စတင်လာပါပြီ။",
     "example_de": "Bei der Rhythmuskontrolle ertastete die Ärztin einen kräftigen Puls und sagte: Der Patient hat wieder einen eigenen Kreislauf.",
@@ -1146,7 +1151,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3078",
-    "study_order": 2550,
+    "study_order": 2313,
     "zipf": 3.69
   },
   {
@@ -1159,7 +1164,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "We need to monitor the condition closely.",
     "meaning_my": "အခြေအနေကို အနီးကပ် စေ့စေ့စပ်စပ် စောင့်ကြည့်နေဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Nach der ersten Stabilisierung erklärte die Ärztin den Angehörigen: Wir müssen den Zustand engmaschig überwachen.",
@@ -1192,7 +1197,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3079",
-    "study_order": 7689,
+    "study_order": 5386,
     "zipf": 2.13
   },
   {
@@ -1205,7 +1210,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "Could you please provide a specialist consultation?",
     "meaning_my": "ကျေးဇူးပြု၍ သက်ဆိုင်ရာအထူးကုအနေနဲ့ ပူးတွဲစစ်ဆေးအကြံပြုပေးလို့ ရမလား။",
     "example_de": "Bei unklarem akutem Abdomen rief der Internist die Chirurgie an: Könnten Sie bitte konsiliarisch mitbeurteilen?",
@@ -1238,7 +1243,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3080",
-    "study_order": 4387,
+    "study_order": 8294,
     "zipf": 3.14
   },
   {
@@ -1251,7 +1256,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "The diagnosis could not be confirmed so far.",
     "meaning_my": "လက်ရှိအချိန်အထိ ရောဂါအမည်ကို အတိအကျ အတည်မပြုနိုင်သေးပါ။",
     "example_de": "Im vorläufigen Arztbrief hielt die Assistenzärztin fest: Die Diagnose konnte bislang nicht gesichert werden.",
@@ -1284,7 +1289,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3081",
-    "study_order": 1937,
+    "study_order": 6646,
     "zipf": 3.84
   },
   {
@@ -1297,7 +1302,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "Compared to the prior finding, there is clear improvement.",
     "meaning_my": "ယခင်စစ်ဆေးချက်နှင့် နှိုင်းယှဉ်ပါက သိသိသာသာ တိုးတက်ကောင်းမွန်လာသည်ကို တွေ့ရသည်။",
     "example_de": "Bei der Röntgenbesprechung betonte der Radiologe: Im Vergleich zum Vorbefund zeigt sich eine deutliche Besserung.",
@@ -1330,7 +1335,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3082",
-    "study_order": 6757,
+    "study_order": 7557,
     "zipf": 2.49
   },
   {
@@ -1343,7 +1348,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "We recommend inpatient admission for further evaluation.",
     "meaning_my": "ဆက်လက်စစ်ဆေးကုသမှုခံယူရန် ဆေးရုံတက်ဖို့ ကျွန်တော်တို့ အကြံပြုပါတယ်။",
     "example_de": "Aufgrund der unklaren Synkope sagte die Ärztin: Wir empfehlen eine stationäre Aufnahme zur weiteren Abklärung.",
@@ -1376,7 +1381,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3083",
-    "study_order": 5811,
+    "study_order": 7075,
     "zipf": 2.75
   },
   {
@@ -1389,7 +1394,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "If symptoms recur, please present again immediately.",
     "meaning_my": "ရောဂါလက္ခဏာတွေ ပြန်ပေါ်လာရင် ကျေးဇူးပြုပြီး ချက်ချင်းပြန်လာပြပါ။",
     "example_de": "Bei der ambulanten Entlassung gab der Arzt klare Warnhinweise: Bei erneuten Beschwerden stellen Sie sich bitte sofort wieder vor.",
@@ -1422,7 +1427,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3084",
-    "study_order": 2497,
+    "study_order": 1431,
     "zipf": 3.7
   },
   {
@@ -1435,7 +1440,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "The vital signs are currently within the normal range.",
     "meaning_my": "အသက်ရှင်သန်မှုပြ လက္ခဏာတန်ဖိုးများသည် လက်ရှိတွင် ပုံမှန်အတိုင်းအတာအတွင်း ရှိနေပါသည်။",
     "example_de": "Nach der Erstmessung berichtete die Pflegekraft kurz: Die Vitalparameter liegen derzeit im Normbereich.",
@@ -1468,7 +1473,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3085",
-    "study_order": 9273,
+    "study_order": 6315,
     "zipf": 1.5
   },
   {
@@ -1481,7 +1486,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "Is there any known pre-existing heart or lung disease?",
     "meaning_my": "နှလုံး ဒါမှမဟုတ် အဆုတ်နဲ့ပတ်သက်တဲ့ နဂိုရောဂါအခံ ရှိပါသလား။",
     "example_de": "Bei akuter Atemnot fragte die Ärztin rasch: Besteht eine bekannte Vorerkrankung von Herz oder Lunge?",
@@ -1514,7 +1519,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3086",
-    "study_order": 7728,
+    "study_order": 4605,
     "zipf": 2.12
   },
   {
@@ -1527,7 +1532,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "We will discuss the next steps together with the attending physician.",
     "meaning_my": "နောက်ထပ်ကုသမှုအဆင့်တွေကို အထူးကုဆရာဝန်ကြီးနဲ့ အတူတိုင်ပင်ဆွေးနွေးပါမယ်။",
     "example_de": "Bei komplexem Befund informierte die Assistenzärztin transparent: Wir besprechen das weitere Vorgehen gemeinsam mit dem Oberarzt.",
@@ -1560,7 +1565,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3087",
-    "study_order": 3987,
+    "study_order": 4869,
     "zipf": 3.24
   },
   {
@@ -1573,7 +1578,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We saw a small finding that we would like to investigate further.",
     "meaning_my": "ထပ်ပြီးအသေးစိတ်စစ်ဆေးချင်တဲ့ အချက်လေးတစ်ခုကို တွေ့ထားပါတယ်။",
     "example_de": "Im Ultraschall der Schilddrüse haben wir einen kleinen Befund gesehen, den wir weiter abklären möchten.",
@@ -1607,7 +1612,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3088",
-    "study_order": 5412,
+    "study_order": 5806,
     "zipf": 2.87
   },
   {
@@ -1620,7 +1625,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll take a watchful-waiting approach for now.",
     "meaning_my": "လောလောဆယ် အခြေအနေဘယ်လိုပြောင်းလဲမလဲဆိုတာကို စောင့်ကြည့်သွားပါမယ်။",
     "example_de": "Da die Beschwerden sehr mild sind, beobachten wir den Verlauf erst einmal abwartend.",
@@ -1654,7 +1659,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3089",
-    "study_order": 6384,
+    "study_order": 6171,
     "zipf": 2.58
   },
   {
@@ -1667,7 +1672,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It's completely normal to need a moment to catch your breath after such a scare.",
     "meaning_my": "ဒီလိုထိတ်လန့်စရာအဖြစ်အပျက်မျိုးပြီးရင် ခဏလောက် အသက်ဝအောင်ရှူပြီး စိတ်ငြိမ်အောင်လုပ်ဖို့ လိုတာ ပုံမှန်ပါပဲ။",
     "example_de": "Trinken Sie erst einen Schluck Wasser – es ist völlig normal, dass man nach so einem Schreck erst einmal durchatmen muss.",
@@ -1701,7 +1706,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3090",
-    "study_order": 4120,
+    "study_order": 5271,
     "zipf": 3.21
   },
   {
@@ -1714,7 +1719,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We have identified the exact pathogen and can treat it in a targeted way.",
     "meaning_my": "ရောဂါပိုးအမျိုးအစားကို အတိအကျသိရပြီဖြစ်လို့ တိတိကျကျ ထိထိရောက်ရောက် ကုသပေးနိုင်ပါပြီ။",
     "example_de": "Die Urinkultur ist da: Wir haben den Erreger genau bestimmt und können gezielt behandeln.",
@@ -1748,7 +1753,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3091",
-    "study_order": 3441,
+    "study_order": 4982,
     "zipf": 3.44
   },
   {
@@ -1761,7 +1766,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "This is a functional complaint – organically everything is healthy.",
     "meaning_my": "ဒါက ကိုယ်တွင်းအင်္ဂါတွေပျက်စီးလို့မဟုတ်ဘဲ လုပ်ဆောင်ချက်ပိုင်းဆိုင်ရာ ဝေဒနာဖြစ်ပြီး အင်္ဂါအစိတ်အပိုင်းအားလုံး ကျန်းမာနေပါတယ်။",
     "example_de": "Beim Reizdarm handelt es sich um eine funktionelle Beschwerde – organisch ist alles gesund, aber der Darm reagiert sehr sensibel.",
@@ -1795,7 +1800,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3092",
-    "study_order": 5426,
+    "study_order": 5818,
     "zipf": 2.87
   },
   {
@@ -1808,7 +1813,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The symptoms occur in flare-ups / bouts.",
     "meaning_my": "ရောဂါလက္ခဏာတွေက တစ်ခါတစ်ရံပြန်ထလိုက်၊ ပြန်ငြိမ်လိုက်နဲ့ ဖြစ်တတ်ပါတယ်။",
     "example_de": "Bei dieser chronischen Darmentzündung treten die Beschwerden typischerweise schubweise auf.",
@@ -1842,7 +1847,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3093",
-    "study_order": 7463,
+    "study_order": 6616,
     "zipf": 2.21
   },
   {
@@ -1855,7 +1860,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll keep a close eye on the finding.",
     "meaning_my": "ဒီစစ်ဆေးချက်အခြေအနေကို အနီးကပ်စောင့်ကြည့်ပေးသွားပါမယ်။",
     "example_de": "Im Moment müssen wir nicht operieren, aber wir behalten den Befund engmaschig im Blick.",
@@ -1889,7 +1894,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3094",
-    "study_order": 7768,
+    "study_order": 6667,
     "zipf": 2.12
   },
   {
@@ -1902,7 +1907,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "My stomach feels queasy / unsettled.",
     "meaning_my": "ကျွန်တော့်ဗိုက်ထဲမှာ မအီမသာဖြစ်ပြီး ပျို့ချင်သလို ဖြစ်နေပါတယ်။",
     "example_de": "Seit dem Frühstück ist mir ganz flau im Magen, aber ich musste mich nicht übergeben.",
@@ -1936,7 +1941,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3095",
-    "study_order": 6956,
+    "study_order": 6106,
     "zipf": 2.43
   },
   {
@@ -1949,7 +1954,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "Everything is spinning around me.",
     "meaning_my": "ပတ်ဝန်းကျင်တစ်ခုလုံး ချာချာလည်နေသလို ခံစားရပါတယ်။",
     "example_de": "Sobald ich den Kopf nach rechts drehe, dreht sich alles bei mir.",
@@ -1983,7 +1988,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3096",
-    "study_order": 633,
+    "study_order": 559,
     "zipf": 4.42
   },
   {
@@ -1996,7 +2001,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "The pain pulls/radiates all the way down into my leg.",
     "meaning_my": "နာကျင်မှုက ခြေထောက်ထဲအထိ ဆွဲပြီး ဖြာဆင်းသွားပါတယ်။",
     "example_de": "Die Rückenschmerzen sind nicht nur unten, es zieht mir bis ins Bein.",
@@ -2030,7 +2035,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3097",
-    "study_order": 1086,
+    "study_order": 549,
     "zipf": 4.2
   },
   {
@@ -2077,7 +2082,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3098",
-    "study_order": 7489,
+    "study_order": 7188,
     "zipf": 2.19
   },
   {
@@ -2090,7 +2095,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "I have a lump in my throat.",
     "meaning_my": "လည်ချောင်းထဲမှာ တစ်ခုခုဆို့နေသလို ခံစားရပါတယ်။",
     "example_de": "Wenn ich unter Stress stehe, habe ich oft tagelang einen Kloß im Hals.",
@@ -2124,7 +2129,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3099",
-    "study_order": 4946,
+    "study_order": 3848,
     "zipf": 2.99
   },
   {
@@ -2137,7 +2142,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "My head is pounding / throbbing.",
     "meaning_my": "ကျွန်တော့်ခေါင်းတစ်ခုလုံး အုံခဲပြီး ထိုးကိုက်နေပါတယ်။",
     "example_de": "Nach der langen Schicht hat mir gestern Abend richtig der Schädel gebrummt.",
@@ -2171,7 +2176,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3100",
-    "study_order": 4188,
+    "study_order": 5244,
     "zipf": 3.19
   },
   {
@@ -2184,7 +2189,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "I have a stabbing pain in my side.",
     "meaning_my": "ကျွန်တော့်ဘေးနံရိုးဘက်မှာ ထိုးပြီး အောင့်နေပါတယ်။",
     "example_de": "Immer wenn ich tief einatme, sticht es mir in der rechten Seite.",
@@ -2218,7 +2223,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3101",
-    "study_order": 2856,
+    "study_order": 1632,
     "zipf": 3.62
   },
   {
@@ -2231,7 +2236,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "My leg has gone to sleep / feels numb.",
     "meaning_my": "ကျွန်တော့်ခြေထောက် ထုံကျဉ်သွားပါတယ်။",
     "example_de": "Nach zehn Minuten Sitzen ist mir sofort das rechte Bein eingeschlafen.",
@@ -2265,7 +2270,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3102",
-    "study_order": 2749,
+    "study_order": 1618,
     "zipf": 3.65
   },
   {
@@ -2312,7 +2317,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3103",
-    "study_order": 474,
+    "study_order": 441,
     "zipf": 4.53
   },
   {
@@ -2325,7 +2330,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "I have a frog in my throat (hoarse/raspy voice).",
     "meaning_my": "လည်ချောင်းထဲမှာ သလိပ်ကပ်နေသလို အသံဝင်ပြီး အက်နေပါတယ်။",
     "example_de": "Entschuldigung, ich habe heute Morgen einen richtigen Frosch im Hals.",
@@ -2359,7 +2364,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3104",
-    "study_order": 2643,
+    "study_order": 3615,
     "zipf": 3.68
   },
   {
@@ -2406,7 +2411,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3105",
-    "study_order": 3895,
+    "study_order": 4759,
     "zipf": 3.29
   },
   {
@@ -2419,7 +2424,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "My knees feel weak / wobbly.",
     "meaning_my": "ကျွန်တော့်ဒူးတွေ ညွှတ်ခွေချင်သလို အားပျော့နေပါတယ်။",
     "example_de": "Nach dem Fieber habe ich beim Aufstehen noch ganz weiche Knie.",
@@ -2453,7 +2458,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3106",
-    "study_order": 2350,
+    "study_order": 1332,
     "zipf": 3.73
   },
   {
@@ -2466,7 +2471,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "My heart is racing like crazy.",
     "meaning_my": "ကျွန်တော့်နှလုံးက အရမ်းကို အရှိန်ပြင်းပြင်း ခုန်နေပါတယ်။",
     "example_de": "Gestern Abend auf dem Sofa fing mein Herz plötzlich an zu rasen wie verrückt.",
@@ -2500,7 +2505,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3107",
-    "study_order": 2817,
+    "study_order": 2262,
     "zipf": 3.63
   },
   {
@@ -2513,7 +2518,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "My heart sometimes skips a beat.",
     "meaning_my": "ကျွန်တော့်နှလုံးခုန်တာ တစ်ခါတလေ တစ်ချက်လွတ်သွားသလို ဖြစ်တတ်ပါတယ်။",
     "example_de": "Besonders abends im Bett merke ich, dass mein Herz manchmal Aussetzer macht.",
@@ -2547,7 +2552,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3108",
-    "study_order": 5332,
+    "study_order": 6376,
     "zipf": 2.88
   },
   {
@@ -2594,7 +2599,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3109",
-    "study_order": 1180,
+    "study_order": 1026,
     "zipf": 4.17
   },
   {
@@ -2641,7 +2646,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3110",
-    "study_order": 6996,
+    "study_order": 7631,
     "zipf": 2.42
   },
   {
@@ -2688,7 +2693,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3111",
-    "study_order": 434,
+    "study_order": 383,
     "zipf": 4.58
   },
   {
@@ -2735,7 +2740,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3112",
-    "study_order": 2391,
+    "study_order": 3320,
     "zipf": 3.72
   },
   {
@@ -2782,7 +2787,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3113",
-    "study_order": 6970,
+    "study_order": 6160,
     "zipf": 2.43
   },
   {
@@ -2829,7 +2834,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3114",
-    "study_order": 4441,
+    "study_order": 3844,
     "zipf": 3.12
   },
   {
@@ -2876,7 +2881,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3115",
-    "study_order": 140,
+    "study_order": 616,
     "zipf": 4.9
   },
   {
@@ -2923,7 +2928,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3116",
-    "study_order": 846,
+    "study_order": 735,
     "zipf": 4.32
   },
   {
@@ -2970,7 +2975,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3117",
-    "study_order": 2829,
+    "study_order": 2322,
     "zipf": 3.63
   },
   {
@@ -2983,7 +2988,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "I feel completely battered / exhausted in the morning.",
     "meaning_my": "မနက်အိပ်ရာနိုးရင် တစ်ကိုယ်လုံး နုံးချိပြီး အားမရှိသလို ခံစားရပါတယ်။",
     "example_de": "Selbst nach acht Stunden Schlaf bin ich morgens wie gerädert.",
@@ -3017,7 +3022,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3118",
-    "study_order": 7036,
+    "study_order": 7704,
     "zipf": 2.4
   },
   {
@@ -3064,7 +3069,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3119",
-    "study_order": 7422,
+    "study_order": 7963,
     "zipf": 2.23
   },
   {
@@ -3077,7 +3082,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "I get ice-cold chills running down my spine.",
     "meaning_my": "ကျောရိုးတစ်လျှောက် ရေခဲလို အေးစိမ့်ပြီး ချမ်းတုန်လာပါတယ်။",
     "example_de": "Gestern Abend lief es mir plötzlich eiskalt den Rücken runter, und danach kam das Fieber.",
@@ -3111,7 +3116,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3120",
-    "study_order": 2776,
+    "study_order": 2371,
     "zipf": 3.65
   },
   {
@@ -3158,7 +3163,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3121",
-    "study_order": 4041,
+    "study_order": 3377,
     "zipf": 3.22
   },
   {
@@ -3205,7 +3210,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3122",
-    "study_order": 2922,
+    "study_order": 2379,
     "zipf": 3.61
   },
   {
@@ -3218,7 +3223,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "That spot is really tender to the touch.",
     "meaning_my": "အဲဒီနေရာက နည်းနည်းလေးဖိလိုက်တာနဲ့ အရမ်းနာပါတယ်။",
     "example_de": "Au, bitte vorsichtig, die Stelle am Rippenbogen ist total druckempfindlich.",
@@ -3252,7 +3257,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3123",
-    "study_order": 8766,
+    "study_order": 6041,
     "zipf": 1.69
   },
   {
@@ -3265,7 +3270,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "It feels like a tight band around my chest.",
     "meaning_my": "ရင်ဘတ်ကို ကြိုးနဲ့ တင်းတင်းစည်းထားသလို ခံစားရပါတယ်။",
     "example_de": "Beim schnellen Gehen in der Kälte fühlt es sich an wie ein Band um die Brust.",
@@ -3299,7 +3304,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3124",
-    "study_order": 1165,
+    "study_order": 1544,
     "zipf": 4.17
   },
   {
@@ -3312,7 +3317,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "I can barely keep my eyes open even standing up.",
     "meaning_my": "မတ်တပ်ရပ်နေရင်းတောင် မျက်လုံးမှေးစင်းပြီး အိပ်ငိုက်လာပါတယ်။",
     "example_de": "Seit ich die neuen Tabletten nehme, fallen mir nachmittags fast im Stehen die Augen zu.",
@@ -3346,7 +3351,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3125",
-    "study_order": 393,
+    "study_order": 1145,
     "zipf": 4.63
   },
   {
@@ -3359,7 +3364,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "My joint cracks and grinds.",
     "meaning_my": "အဆစ်ထဲမှာ ဂျွတ်ဂျွတ်နဲ့ မြည်ပြီး ပွတ်တိုက်သလို ဖြစ်နေပါတယ်။",
     "example_de": "Jedes Mal, wenn ich in die Hocke gehe, knackt und knirscht es im rechten Knie.",
@@ -3393,7 +3398,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3126",
-    "study_order": 6796,
+    "study_order": 4917,
     "zipf": 2.48
   },
   {
@@ -3406,7 +3411,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "My knee sometimes suddenly gives way.",
     "meaning_my": "ကျွန်တော့်ဒူးက တစ်ခါတလေ ရုတ်တရက် ခွေကျသွားတတ်ပါတယ်။",
     "example_de": "Beim Bergabgehen gibt mein linkes Knie manchmal plötzlich nach.",
@@ -3440,7 +3445,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3127",
-    "study_order": 1126,
+    "study_order": 1403,
     "zipf": 4.2
   },
   {
@@ -3487,7 +3492,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3128",
-    "study_order": 992,
+    "study_order": 971,
     "zipf": 4.25
   },
   {
@@ -3500,7 +3505,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "There is a constant whistling/ringing in my ear.",
     "meaning_my": "ကျွန်တော့်နားထဲမှာ အမြဲတမ်း တဝီဝီ မြည်နေပါတယ်။",
     "example_de": "Seit dem Konzert am Wochenende pfeift es mir ständig im linken Ohr.",
@@ -3534,7 +3539,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3129",
-    "study_order": 3335,
+    "study_order": 1830,
     "zipf": 3.46
   },
   {
@@ -3547,7 +3552,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "Everything sounds muffled in one ear, as if through cotton wool.",
     "meaning_my": "နားတစ်ဖက်က ဂွမ်းဆို့ထားသလို အသံတွေ အုပ်ပြီး ကြားနေရပါတယ်။",
     "example_de": "Heute Morgen bin ich aufgewacht und höre auf dem rechten Ohr wie durch Watte.",
@@ -3581,7 +3586,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3130",
-    "study_order": 5027,
+    "study_order": 3886,
     "zipf": 2.98
   },
   {
@@ -3594,7 +3599,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "My vision is flickering / shimmering.",
     "meaning_my": "ကျွန်တော့်မျက်စိရှေ့မှာ အလင်းတန်းတွေ တဖျတ်ဖျတ်လက်နေသလို ဖြစ်နေပါတယ်။",
     "example_de": "Bevor die Migräne losgeht, flimmert es mir fast immer zwanzig Minuten lang vor den Augen.",
@@ -3628,7 +3633,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3131",
-    "study_order": 7223,
+    "study_order": 5179,
     "zipf": 2.32
   },
   {
@@ -3675,7 +3680,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3132",
-    "study_order": 1990,
+    "study_order": 1732,
     "zipf": 3.82
   },
   {
@@ -3688,7 +3693,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "My legs feel heavy as lead in the evening.",
     "meaning_my": "ညနေပိုင်းတွေဆို ကျွန်တော့်ခြေထောက်တွေ ခဲဆွဲထားသလို လေးလံနေပါတယ်။",
     "example_de": "Nach langem Stehen im Geschäft fühlen sich meine Beine abends bleischwer an.",
@@ -3722,7 +3727,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3133",
-    "study_order": 9020,
+    "study_order": 6184,
     "zipf": 1.58
   },
   {
@@ -3769,7 +3774,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3134",
-    "study_order": 5093,
+    "study_order": 5945,
     "zipf": 2.97
   },
   {
@@ -3782,7 +3787,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "Every bone in my body aches.",
     "meaning_my": "ကျွန်တော့်တစ်ကိုယ်လုံး အရိုးအဆစ်တွေ ကိုက်ခဲနေပါတယ်။",
     "example_de": "Ich glaube, ich bekomme eine Grippe – mir tun heute alle Knochen weh.",
@@ -3816,7 +3821,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3135",
-    "study_order": 1351,
+    "study_order": 1324,
     "zipf": 4.07
   },
   {
@@ -3863,7 +3868,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3136",
-    "study_order": 2443,
+    "study_order": 3437,
     "zipf": 3.7
   },
   {
@@ -3876,7 +3881,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "A sudden pain shot into my lower back (my back went out).",
     "meaning_my": "ခါးထဲကို ရုတ်တရက် စူးခနဲ နာကျင်မှု ဝင်သွားပါတယ်။",
     "example_de": "Beim Bücken nach der Einkaufstasche hat es mir plötzlich ins Kreuz geschossen.",
@@ -3910,7 +3915,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3137",
-    "study_order": 1564,
+    "study_order": 2438,
     "zipf": 4.01
   },
   {
@@ -3957,7 +3962,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3138",
-    "study_order": 6064,
+    "study_order": 5407,
     "zipf": 2.66
   },
   {
@@ -4004,7 +4009,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3139",
-    "study_order": 5265,
+    "study_order": 4437,
     "zipf": 2.89
   },
   {
@@ -4017,7 +4022,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "This will just be a tiny pinch for a second.",
     "meaning_my": "ခဏလေးပဲ နည်းနည်းစူးခနဲ ဖြစ်သွားပါမယ်နော်။",
     "example_de": "Bitte halten Sie den Arm ganz locker – das piekst jetzt nur ganz kurz.",
@@ -4051,7 +4056,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3140",
-    "study_order": 7661,
+    "study_order": 4553,
     "zipf": 2.14
   },
   {
@@ -4064,7 +4069,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "All your test values are in the normal range.",
     "meaning_my": "လူကြီးမင်းရဲ့ စစ်ဆေးမှုအဖြေတွေအားလုံး ပုံမှန်အတိုင်းအတာထဲမှာ ရှိနေပါတယ်။",
     "example_de": "Gute Nachricht: Ihre Werte liegen alle im grünen Bereich, es gibt keine Entzündungszeichen.",
@@ -4098,7 +4103,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3141",
-    "study_order": 766,
+    "study_order": 364,
     "zipf": 4.36
   },
   {
@@ -4111,7 +4116,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Nothing unusual/abnormal can be seen on the scan.",
     "meaning_my": "ပုံရိပ်စစ်ဆေးချက်ထဲမှာ ပုံမှန်မဟုတ်တာ ဘာမှမတွေ့ရပါဘူး။",
     "example_de": "Wir haben das Röntgenbild angesehen – auf dem Bild sieht man nichts Auffälliges.",
@@ -4145,7 +4150,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3142",
-    "study_order": 4772,
+    "study_order": 2757,
     "zipf": 3.05
   },
   {
@@ -4158,7 +4163,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll keep you overnight just to be on the safe side.",
     "meaning_my": "စိတ်ချရအောင် ဒီညတစ်ညတော့ ဆေးရုံမှာ စောင့်ကြည့်ထားပါမယ်။",
     "example_de": "Nach der Gehirnerschütterung behalten wir Sie zur Sicherheit über Nacht da.",
@@ -4192,7 +4197,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3143",
-    "study_order": 646,
+    "study_order": 277,
     "zipf": 4.41
   },
   {
@@ -4205,7 +4210,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "You must fast (not eat or drink) before the examination.",
     "meaning_my": "စစ်ဆေးမှုမတိုင်ခင် အစာမစားဘဲ ဗိုက်ဟောင်းလောင်းနဲ့ နေပေးရပါမယ်။",
     "example_de": "Für die Magenspiegelung morgen früh müssen Sie vor der Untersuchung nüchtern bleiben.",
@@ -4239,7 +4244,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3144",
-    "study_order": 2097,
+    "study_order": 1204,
     "zipf": 3.8
   },
   {
@@ -4252,7 +4257,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "First of all, we want to rule out anything serious.",
     "meaning_my": "အရင်ဆုံး စိုးရိမ်ရတဲ့ရောဂါမျိုး မဟုတ်ဘူးဆိုတာ သေချာအောင် စစ်ဆေးချင်ပါတယ်။",
     "example_de": "Das EKG machen wir vor allem, weil wir erst einmal etwas Ernstes ausschließen wollen.",
@@ -4286,7 +4291,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3145",
-    "study_order": 3150,
+    "study_order": 2770,
     "zipf": 3.54
   },
   {
@@ -4299,7 +4304,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Fortunately, the finding is benign.",
     "meaning_my": "ကံကောင်းစွာနဲ့ပဲ စစ်ဆေးချက်အဖြေက ကင်ဆာမဟုတ်တဲ့ အကျိတ်ကောင်းဖြစ်ပါတယ်။",
     "example_de": "Die Ergebnisse aus dem Labor sind da: Der Befund ist zum Glück gutartig.",
@@ -4333,7 +4338,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3146",
-    "study_order": 7131,
+    "study_order": 4097,
     "zipf": 2.37
   },
   {
@@ -4346,7 +4351,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The wound is healing cleanly without irritation.",
     "meaning_my": "အနာက ရောင်ရမ်းတာမရှိဘဲ သန့်သန့်ရှင်းရှင်း ကျက်နေပါတယ်။",
     "example_de": "Ich habe den Verband gewechselt – die Wunde heilt reizlos ab.",
@@ -4380,7 +4385,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3147",
-    "study_order": 8580,
+    "study_order": 5961,
     "zipf": 1.74
   },
   {
@@ -4393,7 +4398,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "This remedy relieves the symptoms, but doesn't cure the underlying cause.",
     "meaning_my": "ဒီဆေးက ရောဂါလက္ခဏာတွေကို သက်သာစေပေမယ့် အရင်းခံအကြောင်းရင်းကိုတော့ အမြစ်ပြတ်မကုသနိုင်ပါဘူး။",
     "example_de": "Wichtig zu wissen: Das Mittel lindert die Beschwerden, heilt aber nicht die Ursache.",
@@ -4427,7 +4432,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3148",
-    "study_order": 5785,
+    "study_order": 4279,
     "zipf": 2.76
   },
   {
@@ -4440,7 +4445,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Antibiotics only help against bacteria, not against viruses.",
     "meaning_my": "ပဋိဇီဝဆေးတွေက ဘက်တီးရီးယားပိုးအတွက်ပဲ အလုပ်လုပ်တာပါ၊ ဗိုင်းရပ်စ်ပိုးအတွက် မထိရောက်ပါဘူး။",
     "example_de": "Ihre Erkältung ist viral bedingt, und Antibiotika helfen nur gegen Bakterien, nicht gegen Viren.",
@@ -4474,7 +4479,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3149",
-    "study_order": 3627,
+    "study_order": 1999,
     "zipf": 3.36
   },
   {
@@ -4487,7 +4492,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Contact us immediately if it gets worse.",
     "meaning_my": "အခြေအနေပိုဆိုးလာရင် ချက်ချင်း ပြန်ဆက်သွယ်ပေးပါ။",
     "example_de": "Schonen Sie sich zu Hause und melden Sie sich sofort, wenn es schlimmer wird.",
@@ -4521,7 +4526,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3150",
-    "study_order": 873,
+    "study_order": 407,
     "zipf": 4.31
   },
   {
@@ -4534,7 +4539,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please do not stop taking the medication on your own.",
     "meaning_my": "ကျေးဇူးပြုပြီး ဆေးကို မိမိသဘောနဲ့ ရပ်မပစ်ပါနဲ့။",
     "example_de": "Auch wenn es Ihnen besser geht, setzen Sie das Medikament bitte nicht eigenmächtig ab.",
@@ -4568,7 +4573,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3151",
-    "study_order": 5067,
+    "study_order": 3900,
     "zipf": 2.97
   },
   {
@@ -4581,7 +4586,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It can take a few days before the effect kicks in.",
     "meaning_my": "ဆေးအာနိသင်စပြဖို့ ရက်အနည်းငယ်လောက် ကြာနိုင်ပါတယ်။",
     "example_de": "Bitte nehmen Sie die Tabletten regelmäßig weiter – es kann ein paar Tage dauern, bis die Wirkung einsetzt.",
@@ -4615,7 +4620,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3152",
-    "study_order": 2456,
+    "study_order": 1417,
     "zipf": 3.7
   },
   {
@@ -4628,7 +4633,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "That is a common, but harmless side effect.",
     "meaning_my": "အဲဒါက ဖြစ်လေ့ဖြစ်ထရှိပေမယ့် အန္တရာယ်မရှိတဲ့ ဘေးထွက်ဆိုးကျိုးတစ်ခုပါ။",
     "example_de": "Dass der Stuhl sich dunkel färbt, ist eine häufige, aber harmlose Nebenwirkung von Eisen.",
@@ -4662,7 +4667,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3153",
-    "study_order": 5532,
+    "study_order": 4147,
     "zipf": 2.83
   },
   {
@@ -4675,7 +4680,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll explain everything to you step by step.",
     "meaning_my": "လူကြီးမင်းကို အားလုံး တစ်ဆင့်ချင်းစီ ရှင်းပြပေးပါမယ်။",
     "example_de": "Keine Sorge vor der Untersuchung, wir erklären Ihnen alles Schritt für Schritt.",
@@ -4709,7 +4714,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3154",
-    "study_order": 594,
+    "study_order": 250,
     "zipf": 4.44
   },
   {
@@ -4722,7 +4727,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Did I explain that clearly?",
     "meaning_my": "ကျွန်တော်ရှင်းပြတာ နားလည်လွယ်ရဲ့လားခင်ဗျာ။",
     "example_de": "Das waren jetzt viele Informationen – habe ich das verständlich erklärt?",
@@ -4756,7 +4761,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3155",
-    "study_order": 1020,
+    "study_order": 463,
     "zipf": 4.23
   },
   {
@@ -4769,7 +4774,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "In plain German, that means ...",
     "meaning_my": "ရိုးရိုးရှင်းရှင်းပြောရရင် ဒါက ... လို့ ဆိုလိုတာပါ။",
     "example_de": "Im Bericht steht Hypertonie – auf gut Deutsch heißt das, Ihr Blutdruck ist dauerhaft zu hoch.",
@@ -4803,7 +4808,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3156",
-    "study_order": 100,
+    "study_order": 208,
     "zipf": 5.0
   },
   {
@@ -4816,7 +4821,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The blood vessel is narrowed in one spot.",
     "meaning_my": "သွေးကြောက တစ်နေရာမှာ ကျဉ်းနေပါတယ်။",
     "example_de": "Im Ultraschall sieht man, dass das Gefäß am Hals an einer Stelle verengt ist.",
@@ -4850,7 +4855,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3157",
-    "study_order": 5280,
+    "study_order": 4031,
     "zipf": 2.89
   },
   {
@@ -4863,7 +4868,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The pumping strength of the heart is somewhat weakened.",
     "meaning_my": "နှလုံးရဲ့ သွေးညှစ်ထုတ်နိုင်စွမ်းက နည်းနည်းအားနည်းနေပါတယ်။",
     "example_de": "Im Herzultraschall zeigt sich, dass die Pumpleistung des Herzens etwas geschwächt ist.",
@@ -4897,7 +4902,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3158",
-    "study_order": 8328,
+    "study_order": 5844,
     "zipf": 1.86
   },
   {
@@ -4910,7 +4915,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Your body is currently retaining too much fluid.",
     "meaning_my": "လူကြီးမင်းရဲ့ခန္ဓာကိုယ်ထဲမှာ အခုလောလောဆယ် ရေဓာတ်တွေ ပိုလျှံပြီး စုနေပါတယ်။",
     "example_de": "Dass Sie in drei Tagen zwei Kilo zugenommen haben, zeigt: Ihr Körper lagert gerade zu viel Wasser ein.",
@@ -4944,7 +4949,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3159",
-    "study_order": 4054,
+    "study_order": 2286,
     "zipf": 3.22
   },
   {
@@ -4957,7 +4962,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The bone is only cracked, not broken all the way through.",
     "meaning_my": "အရိုးက နည်းနည်းပဲ အက်သွားတာပါ၊ လုံးဝကျိုးသွားတာ မဟုတ်ပါဘူး။",
     "example_de": "Eine Operation brauchen wir nicht – der Knochen ist nur angeknackst, nicht durch.",
@@ -4991,7 +4996,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3160",
-    "study_order": 7968,
+    "study_order": 5584,
     "zipf": 2.01
   },
   {
@@ -5004,7 +5009,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll immobilize the joint for now.",
     "meaning_my": "အဆစ်ကို လောလောဆယ် မလှုပ်ရှားအောင် ငြိမ်အောင်ထိန်းထားပေးပါမယ်။",
     "example_de": "Damit die Bänder heilen können, legen wir das Gelenk erst einmal ruhig.",
@@ -5038,7 +5043,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3161",
-    "study_order": 3908,
+    "study_order": 3298,
     "zipf": 3.29
   },
   {
@@ -5051,7 +5056,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please don't put full weight on the leg at first.",
     "meaning_my": "လောလောဆယ် ဒီခြေထောက်ပေါ်ကို ကိုယ်အလေးချိန်အပြည့် မတင်ပါနဲ့ဦး။",
     "example_de": "In den ersten zwei Wochen belasten Sie das Bein bitte zunächst nicht voll.",
@@ -5085,7 +5090,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3162",
-    "study_order": 2510,
+    "study_order": 2299,
     "zipf": 3.7
   },
   {
@@ -5098,7 +5103,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Cool the area, but place a cloth in between.",
     "meaning_my": "အဲဒီနေရာကို ရေခဲကပ်ပေးပါ၊ ဒါပေမယ့် အဝတ်တစ်ထည်တော့ ကြားခံထားပေးပါ။",
     "example_de": "Gegen die Schwellung kühlen Sie die Stelle bitte regelmäßig, aber legen Sie ein Tuch dazwischen.",
@@ -5132,7 +5137,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3163",
-    "study_order": 3469,
+    "study_order": 1888,
     "zipf": 3.41
   },
   {
@@ -5145,7 +5150,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Drink plenty today, ideally water or unsweetened tea.",
     "meaning_my": "ဒီနေ့ အရည်များများသောက်ပေးပါ၊ ရေ ဒါမှမဟုတ် သကြားမပါတဲ့ လက်ဖက်ရည်ကြမ်းဆို အကောင်းဆုံးပါပဲ။",
     "example_de": "Bei Fieber verliert der Körper viel Flüssigkeit – trinken Sie heute reichlich, am besten Wasser oder ungesüßten Tee.",
@@ -5179,7 +5184,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3164",
-    "study_order": 9007,
+    "study_order": 5479,
     "zipf": 1.58
   },
   {
@@ -5192,7 +5197,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "You'll get a mild sedative for the examination.",
     "meaning_my": "စစ်ဆေးမှုလုပ်နေတုန်း အိပ်ပျော်နေအောင် အပျော့စားအိပ်ဆေးလေး ပေးပါမယ်။",
     "example_de": "Von der Darmspiegelung merken Sie nichts – Sie bekommen ein leichtes Schlafmittel für die Untersuchung.",
@@ -5226,7 +5231,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3165",
-    "study_order": 5838,
+    "study_order": 3353,
     "zipf": 2.74
   },
   {
@@ -5239,7 +5244,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll only numb the area locally.",
     "meaning_my": "အဲဒီနေရာတစ်ဝိုက်ကိုပဲ ထုံဆေးထိုးပေးမှာပါ။",
     "example_de": "Für das Nähen der Wunde betäuben wir die Stelle nur örtlich.",
@@ -5273,7 +5278,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3166",
-    "study_order": 5745,
+    "study_order": 3312,
     "zipf": 2.77
   },
   {
@@ -5286,7 +5291,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "You may feel a warm sensation spreading through your body.",
     "meaning_my": "ဆေးသွင်းလိုက်ချိန်မှာ ခန္ဓာကိုယ်ထဲ နွေးခနဲ ခံစားရနိုင်ပါတယ်။",
     "example_de": "Gleich spritzen wir das Kontrastmittel – Sie können dabei ein warmes Gefühl im Körper spüren.",
@@ -5320,7 +5325,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3167",
-    "study_order": 3003,
+    "study_order": 2613,
     "zipf": 3.59
   },
   {
@@ -5333,7 +5338,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The machine makes loud knocking noises; that's completely normal.",
     "meaning_my": "စက်ကနေ တဒုန်းဒုန်းနဲ့ အသံကျယ်ကျယ်မြည်တတ်ပါတယ်၊ အဲဒါ ပုံမှန်ပါပဲ။",
     "example_de": "Hier sind Kopfhörer für Sie: Das Gerät macht laute Klopfgeräusche, das ist ganz normal.",
@@ -5367,7 +5372,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3168",
-    "study_order": 8940,
+    "study_order": 5440,
     "zipf": 1.62
   },
   {
@@ -5380,7 +5385,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It's better to get it checked one time too many than one time too few.",
     "meaning_my": "မစစ်မိဘဲ လွတ်သွားတာထက် တစ်ခါပိုပြီး စစ်ဆေးလိုက်တာက ပိုကောင်းပါတယ်။",
     "example_de": "Entschuldigen Sie sich bitte nicht – es ist besser, das einmal zu viel als einmal zu wenig abzuklären.",
@@ -5414,7 +5419,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3169",
-    "study_order": 6131,
+    "study_order": 4473,
     "zipf": 2.65
   },
   {
@@ -5427,7 +5432,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Your inflammation markers are clearly going down.",
     "meaning_my": "ရောင်ရမ်းမှုပြကိန်းဂဏန်းတွေ သိသိသာသာ ပြန်ကျလာပါပြီ။",
     "example_de": "Die Therapie schlägt gut an: Die Entzündungswerte sind deutlich rückläufig.",
@@ -5461,7 +5466,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3170",
-    "study_order": 9553,
+    "study_order": 6434,
     "zipf": 1.38
   },
   {
@@ -5474,7 +5479,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll take another follow-up blood sample today.",
     "meaning_my": "ဒီနေ့ စစ်ဆေးမှုအခြေအနေပြန်ကြည့်ဖို့ သွေးတစ်ခါထပ်ဖောက်ပါဦးမယ်။",
     "example_de": "Um zu sehen, wie gut das Antibiotikum wirkt, nehmen wir heute noch einmal Kontrollblut ab.",
@@ -5508,7 +5513,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3171",
-    "study_order": 7862,
+    "study_order": 4722,
     "zipf": 2.05
   },
   {
@@ -5521,7 +5526,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please take a deep breath in and hold your breath briefly.",
     "meaning_my": "ကျေးဇူးပြုပြီး အသက်ပြင်းပြင်းတစ်ချက်ရှူသွင်းပြီး ခဏလောက် အောင့်ထားပေးပါ။",
     "example_de": "Für das Röntgenbild atmen Sie bitte einmal tief ein und halten Sie kurz die Luft an.",
@@ -5555,7 +5560,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3172",
-    "study_order": 1831,
+    "study_order": 1019,
     "zipf": 3.88
   },
   {
@@ -5568,7 +5573,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please let your belly stay completely relaxed.",
     "meaning_my": "ကျေးဇူးပြုပြီး ဗိုက်ကို တောင့်မထားဘဲ လျှော့ထားပေးပါ။",
     "example_de": "Ich taste jetzt vorsichtig ab – lassen Sie den Bauch bitte ganz locker.",
@@ -5602,7 +5607,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3173",
-    "study_order": 1339,
+    "study_order": 691,
     "zipf": 4.08
   },
   {
@@ -5615,7 +5620,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "This is purely a precautionary measure.",
     "meaning_my": "ဒါက ကြိုတင်ကာကွယ်တဲ့အနေနဲ့ စိတ်ချရအောင် လုပ်တာသက်သက်ပါ။",
     "example_de": "Wir schließen Sie kurz an den Monitor an – das ist eine reine Vorsichtsmaßnahme.",
@@ -5649,7 +5654,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3174",
-    "study_order": 5824,
+    "study_order": 4293,
     "zipf": 2.75
   },
   {
@@ -5662,7 +5667,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The symptoms usually subside on their own.",
     "meaning_my": "ရောဂါလက္ခဏာတွေက အများအားဖြင့် သူ့အလိုလို ပြန်သက်သာသွားတတ်ပါတယ်။",
     "example_de": "Bei einer leichten Magenverstimmung klingen die Beschwerden meist von selbst wieder ab.",
@@ -5696,7 +5701,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3175",
-    "study_order": 1870,
+    "study_order": 1957,
     "zipf": 3.87
   },
   {
@@ -5706,7 +5711,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "pins-and-needles / crawling sensation (formication)",
     "meaning_my": "ပုရွက်ဆိတ်တက်သလို တရွရွကျဉ်ခြင်း",
     "example_de": "Viele Patienten beschreiben Nervenreizungen als ein lästiges Ameisenlaufen unter der Haut.",
@@ -5739,7 +5744,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3176",
-    "study_order": 4683,
+    "study_order": 7944,
     "zipf": 2.57
   },
   {
@@ -5782,7 +5787,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3177",
-    "study_order": 8465,
+    "study_order": 9693,
     "zipf": 1.46
   },
   {
@@ -5825,7 +5830,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3178",
-    "study_order": 9121,
+    "study_order": 9913,
     "zipf": 1.21
   },
   {
@@ -5835,7 +5840,7 @@
     "plural": "Zufallsbefunde",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "incidental finding",
     "meaning_my": "အခြားကိစ္စစစ်ဆေးရင်း မထင်မှတ်ဘဲတွေ့ရှိသောအဖြေ",
     "example_de": "Die kleine Nierenzyste ist ein harmloser Zufallsbefund aus dem Ultraschall.",
@@ -5868,7 +5873,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3179",
-    "study_order": 7829,
+    "study_order": 6348,
     "zipf": 1.69
   },
   {
@@ -5878,7 +5883,7 @@
     "plural": "Anlaufschmerzen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "start-up pain (pain on first movements after rest)",
     "meaning_my": "အနားယူပြီး စတင်လှုပ်ရှားချိန်တွင် ဖြစ်သောနာကျင်မှု",
     "example_de": "Typisch für eine Kniearthrose ist der sogenannte Anlaufschmerz bei den ersten Schritten.",
@@ -5911,7 +5916,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3180",
-    "study_order": 4086,
+    "study_order": 5194,
     "zipf": 2.72
   },
   {
@@ -5921,7 +5926,7 @@
     "plural": "Ruheschmerzen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "pain at rest",
     "meaning_my": "အနားယူနေချိန်တွင်ပင် ဖြစ်ပေါ်သောနာကျင်မှု",
     "example_de": "Nächtlicher Ruheschmerz in den Füßen bessert sich bei Durchblutungsstörungen oft durch Herunterhängenlassen.",
@@ -5954,7 +5959,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3181",
-    "study_order": 9576,
+    "study_order": 6692,
     "zipf": 1.03
   },
   {
@@ -5964,7 +5969,7 @@
     "plural": "Belastungsschmerzen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "pain on exertion / weight-bearing pain",
     "meaning_my": "အားစိုက်လှုပ်ရှားချိန်တွင် ဖြစ်ပေါ်သောနာကျင်မှု",
     "example_de": "Im frühen Stadium einer Arthrose tritt vor allem ein Belastungsschmerz beim Treppensteigen auf.",
@@ -5997,7 +6002,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3182",
-    "study_order": 2368,
+    "study_order": 4255,
     "zipf": 3.25
   },
   {
@@ -6007,7 +6012,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "lump-in-the-throat sensation (globus sensation)",
     "meaning_my": "လည်ချောင်းထဲတွင် တစ်ခုခုဆို့နေသလို ခံစားရခြင်း",
     "example_de": "Ein anhaltendes Kloßgefühl im Hals ohne Schluckstörung ist häufig stress- oder refluxbedingt.",
@@ -6040,7 +6045,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3183",
-    "study_order": 6778,
+    "study_order": 9183,
     "zipf": 2.01
   },
   {
@@ -6050,7 +6055,7 @@
     "plural": "Kälteschauer",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "cold shiver, wave of chills",
     "meaning_my": "ရုတ်တရက် ချမ်းစိမ့်တုန်လှုပ်ခြင်း",
     "example_de": "Immer wieder läuft mir ein unangenehmer Kälteschauer über die Schultern.",
@@ -6083,7 +6088,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3184",
-    "study_order": 4568,
+    "study_order": 5325,
     "zipf": 2.61
   },
   {
@@ -6126,7 +6131,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3185",
-    "study_order": 6430,
+    "study_order": 4764,
     "zipf": 2.09
   },
   {
@@ -6169,7 +6174,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3186",
-    "study_order": 3924,
+    "study_order": 4038,
     "zipf": 2.76
   },
   {
@@ -6179,7 +6184,7 @@
     "plural": "Blähbäuche",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "bloated belly, distended abdomen",
     "meaning_my": "လေပွပြီး ဖောင်းကားနေသောဗိုက်",
     "example_de": "Am späten Nachmittag entwickelt sich bei mir fast täglich ein schmerzhafter Blähbauch.",
@@ -6212,7 +6217,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3187",
-    "study_order": 8996,
+    "study_order": 8636,
     "zipf": 1.25
   },
   {
@@ -6222,7 +6227,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "stomach rumbling, mild tummy ache",
     "meaning_my": "ဗိုက်ထဲမှ တဂွီဂွီမြည်ခြင်း၊ ဗိုက်မအီမသာဖြစ်ခြင်း",
     "example_de": "Die Magen-Darm-Grippe begann bei mir mit leichtem Bauchgrummeln.",
@@ -6255,7 +6260,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3188",
-    "study_order": 8808,
+    "study_order": 7430,
     "zipf": 1.32
   },
   {
@@ -6298,7 +6303,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3189",
-    "study_order": 8722,
+    "study_order": 7342,
     "zipf": 1.36
   },
   {
@@ -6308,7 +6313,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "ringing/whooshing in the ears, tinnitus",
     "meaning_my": "နားအူခြင်း၊ နားထဲမှ တဝီဝီမြည်ခြင်း",
     "example_de": "Bei starkem Stress bekomme ich abends oft ein leises Ohrensausen.",
@@ -6341,7 +6346,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3190",
-    "study_order": 6351,
+    "study_order": 6572,
     "zipf": 2.12,
     "textbooks": [
       "fokus",
@@ -6355,7 +6360,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "visual flickering, shimmering vision",
     "meaning_my": "မျက်စိပြာခြင်း၊ အလင်းတန်းများ တဖျတ်ဖျတ်မြင်ခြင်း",
     "example_de": "Meine Migräne kündigt sich fast immer mit Augenflimmern an.",
@@ -6388,7 +6393,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3191",
-    "study_order": 7671,
+    "study_order": 5164,
     "zipf": 1.74
   },
   {
@@ -6431,8 +6436,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3192",
-    "study_order": 3424,
-    "zipf": 2.9
+    "study_order": 1952,
+    "zipf": 2.9,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "noun",
@@ -6474,8 +6482,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3193",
-    "study_order": 6957,
-    "zipf": 1.96
+    "study_order": 7038,
+    "zipf": 1.96,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "noun",
@@ -6517,7 +6528,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3194",
-    "study_order": 9001,
+    "study_order": 8642,
     "zipf": 1.25,
     "textbooks": [
       "fwt"
@@ -6563,7 +6574,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3195",
-    "study_order": 3292,
+    "study_order": 1908,
     "zipf": 2.94,
     "textbooks": [
       "fwt"
@@ -6609,7 +6620,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3196",
-    "study_order": 7038,
+    "study_order": 5395,
     "zipf": 1.93
   },
   {
@@ -6619,7 +6630,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "goosebumps",
     "meaning_my": "ကြက်သီးထခြင်း",
     "example_de": "Kurz bevor das Fieber steigt, bekomme ich immer am ganzen Körper Gänsehaut.",
@@ -6652,7 +6663,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3197",
-    "study_order": 1587,
+    "study_order": 1093,
     "zipf": 3.55
   },
   {
@@ -6695,7 +6706,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3198",
-    "study_order": 9306,
+    "study_order": 8864,
     "zipf": 1.13
   },
   {
@@ -6738,7 +6749,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3199",
-    "study_order": 7412,
+    "study_order": 7407,
     "zipf": 1.83
   },
   {
@@ -6748,7 +6759,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "heart palpitations, skipped/fluttering heartbeats",
     "meaning_my": "နှလုံးခုန်မမှန်သလို ခံစားရခြင်း၊ နှလုံးတစ်ချက်လွတ်သလို ဖြစ်ခြင်း",
     "example_de": "Abends im Bett spüre ich gelegentlich ein kurzes Herzstolpern.",
@@ -6781,8 +6792,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3200",
-    "study_order": 8757,
-    "zipf": 1.35
+    "study_order": 8447,
+    "zipf": 1.35,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "noun",
@@ -6791,7 +6805,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "stitch in the side, sharp side pain",
     "meaning_my": "ဘေးနံဘေးထိုးအောင့်ခြင်း",
     "example_de": "Beim schnellen Laufen bekomme ich oft heftiges Seitenstechen unter den Rippen.",
@@ -6824,7 +6838,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3201",
-    "study_order": 6313,
+    "study_order": 3667,
     "zipf": 2.13
   },
   {
@@ -6834,7 +6848,7 @@
     "plural": "Kreuzschmerzen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "lower back pain, lumbar pain",
     "meaning_my": "ခါးအောက်ပိုင်းနာကျင်ခြင်း",
     "example_de": "Nach stundenlanger Gartenarbeit habe ich heute deutliche Kreuzschmerzen.",
@@ -6868,7 +6882,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3202",
-    "study_order": 5865,
+    "study_order": 3434,
     "zipf": 2.24
   },
   {
@@ -6911,7 +6925,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3203",
-    "study_order": 2891,
+    "study_order": 1677,
     "zipf": 3.07,
     "textbooks": [
       "fwt"
@@ -6958,7 +6972,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3204",
-    "study_order": 5799,
+    "study_order": 4070,
     "zipf": 2.26
   },
   {
@@ -7001,7 +7015,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3205",
-    "study_order": 9441,
+    "study_order": 8983,
     "zipf": 1.08
   },
   {
@@ -7011,7 +7025,7 @@
     "plural": "Blutergüsse",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "bruise, hematoma",
     "meaning_my": "အညိုအမည်းစွဲခြင်း၊ အရေပြားအောက်သွေးခြေဥခြင်း",
     "example_de": "Nach dem Sturz auf dem Fahrrad hat sich am Oberschenkel ein großer Bluterguss gebildet.",
@@ -7044,10 +7058,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3206",
-    "study_order": 3114,
+    "study_order": 1951,
     "zipf": 2.99,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -7090,8 +7105,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3207",
-    "study_order": 3801,
-    "zipf": 2.79
+    "study_order": 2269,
+    "zipf": 2.79,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "noun",
@@ -7133,7 +7151,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3208",
-    "study_order": 8230,
+    "study_order": 8019,
     "zipf": 1.54
   },
   {
@@ -7176,10 +7194,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3209",
-    "study_order": 3651,
+    "study_order": 2150,
     "zipf": 2.83,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -7222,8 +7241,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3210",
-    "study_order": 8817,
-    "zipf": 1.32
+    "study_order": 8485,
+    "zipf": 1.32,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "noun",
@@ -7265,8 +7287,12 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3211",
-    "study_order": 5502,
-    "zipf": 2.35
+    "study_order": 5744,
+    "zipf": 2.35,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "type": "noun",
@@ -7309,7 +7335,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3212",
-    "study_order": 8641,
+    "study_order": 7267,
     "zipf": 1.39,
     "textbooks": [
       "fwt"
@@ -7322,7 +7348,7 @@
     "plural": "Darmkrämpfe",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "intestinal cramp, bowel cramp",
     "meaning_my": "အူလိမ်ပြီး ဗိုက်နာခြင်း",
     "example_de": "Kurz vor jedem Durchfall habe ich wellenartige Darmkrämpfe im Unterbauch.",
@@ -7356,7 +7382,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3213",
-    "study_order": 5429,
+    "study_order": 4074,
     "zipf": 2.38
   },
   {
@@ -7366,7 +7392,7 @@
     "plural": "Magenkrämpfe",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "stomach cramp",
     "meaning_my": "အစာအိမ်အောင့်၍ ကျုံ့နာခြင်း",
     "example_de": "Nach dem verdorbenen Essen bekam ich nachts heftige Magenkrämpfe.",
@@ -7400,7 +7426,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3214",
-    "study_order": 9607,
+    "study_order": 5469,
     "zipf": 1.01
   },
   {
@@ -7444,7 +7470,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3215",
-    "study_order": 9680,
+    "study_order": 8393,
     "zipf": 0.87
   },
   {
@@ -7488,7 +7514,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3216",
-    "study_order": 9852,
+    "study_order": 10114,
     "zipf": 0.0
   },
   {
@@ -7531,7 +7557,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3217",
-    "study_order": 8352,
+    "study_order": 8117,
     "zipf": 1.49
   },
   {
@@ -7574,7 +7600,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3218",
-    "study_order": 5906,
+    "study_order": 6082,
     "zipf": 2.23,
     "textbooks": [
       "fokus",
@@ -7588,7 +7614,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "drowsiness, lightheadedness, dazed feeling",
     "meaning_my": "ခေါင်းမူးဝေဝါးခြင်း၊ မူးနောက်နောက်ဖြစ်ခြင်း",
     "example_de": "Nach der Einnahme des neuen Mittels spürte ich eine leichte Benommenheit.",
@@ -7621,7 +7647,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3219",
-    "study_order": 5284,
+    "study_order": 4035,
     "zipf": 2.41
   },
   {
@@ -7631,7 +7657,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "weakness, lack of strength",
     "meaning_my": "အားအင်ချည့်နဲ့ခြင်း၊ ခွန်အားမရှိခြင်း",
     "example_de": "Seit gestern bemerke ich eine deutliche Kraftlosigkeit in der linken Hand.",
@@ -7664,7 +7690,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3220",
-    "study_order": 7017,
+    "study_order": 4887,
     "zipf": 1.95
   },
   {
@@ -7674,7 +7700,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "foreign-body sensation (feeling like something is stuck)",
     "meaning_my": "တစ်ခုခုဝင်နေသလို/ကပ်နေသလို ခံစားရခြင်း",
     "example_de": "Seit dem Wind heute Mittag habe ich ein unangenehmes Fremdkörpergefühl im linken Auge.",
@@ -7707,7 +7733,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3221",
-    "study_order": 8562,
+    "study_order": 5583,
     "zipf": 1.42
   },
   {
@@ -7717,7 +7743,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "feeling of pressure, heaviness",
     "meaning_my": "ဖိထားသလို/တင်းကျပ်နေသလို ခံစားချက်",
     "example_de": "Bei einer Nebenhöhlenentzündung spürt man beim Bücken oft ein starkes Druckgefühl im Gesicht.",
@@ -7750,8 +7776,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3222",
-    "study_order": 6706,
-    "zipf": 2.02
+    "study_order": 3877,
+    "zipf": 2.02,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "noun",
@@ -7760,7 +7789,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "feeling of tightness / tension",
     "meaning_my": "တင်းနေသောခံစားချက်",
     "example_de": "Durch die Schwellung nach der Operation entsteht ein deutliches Spannungsgefühl in der Wade.",
@@ -7793,7 +7822,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3223",
-    "study_order": 7746,
+    "study_order": 5220,
     "zipf": 1.72
   },
   {
@@ -7803,7 +7832,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "sensation of coldness",
     "meaning_my": "အေးစက်နေသောခံစားချက်",
     "example_de": "Ein plötzliches Kältegefühl in einem einzelnen Fuß kann auf eine Durchblutungsstörung hinweisen.",
@@ -7836,7 +7865,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3224",
-    "study_order": 7907,
+    "study_order": 4495,
     "zipf": 1.65
   },
   {
@@ -7846,7 +7875,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "sensation of warmth, warm flush",
     "meaning_my": "နွေးထွေးသောခံစားချက်",
     "example_de": "Während der Kontrastmittelgabe breitet sich kurz ein angenehmes Wärmegefühl im Körper aus.",
@@ -7879,7 +7908,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3225",
-    "study_order": 7979,
+    "study_order": 4513,
     "zipf": 1.63
   },
   {
@@ -7889,7 +7918,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "wound healing",
     "meaning_my": "အနာကျက်ခြင်း",
     "example_de": "Rauchen verschlechtert die Durchblutung und verzögert dadurch die Wundheilung.",
@@ -7922,9 +7951,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3226",
-    "study_order": 4231,
+    "study_order": 2579,
     "zipf": 2.68,
     "textbooks": [
+      "b1b2",
       "linie1"
     ]
   },
@@ -7935,7 +7965,7 @@
     "plural": "Entzündungszeichen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "sign of inflammation/infection",
     "meaning_my": "ရောင်ရမ်းခြင်းလက္ခဏာ",
     "example_de": "Achten Sie zu Hause auf Entzündungszeichen wie Rötung, Überwärmung oder Pochen.",
@@ -7968,7 +7998,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3227",
-    "study_order": 8130,
+    "study_order": 5376,
     "zipf": 1.58,
     "textbooks": [
       "fwt",
@@ -7982,7 +8012,7 @@
     "plural": "Begleiterscheinungen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "accompanying symptom, side effect",
     "meaning_my": "တွဲဖက်ဖြစ်ပေါ်သောလက္ခဏာ",
     "example_de": "Übelkeit und Lichtempfindlichkeit sind typische Begleiterscheinungen einer Migräne.",
@@ -8016,7 +8046,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3228",
-    "study_order": 3086,
+    "study_order": 2868,
     "zipf": 3.01
   },
   {
@@ -8026,7 +8056,7 @@
     "plural": "Heilungsprozesse",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "healing process, recovery process",
     "meaning_my": "အနာကျက်ခြင်း/ပြန်လည်ကျန်းမာလာခြင်း လုပ်ငန်းစဉ်",
     "example_de": "Ausreichend Schlaf und Bewegung an der frischen Luft fördern den Heilungsprozess.",
@@ -8059,9 +8089,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3229",
-    "study_order": 4259,
+    "study_order": 2608,
     "zipf": 2.67,
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ]
@@ -8073,7 +8104,7 @@
     "plural": "Auslöser",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "trigger, precipitating factor",
     "meaning_my": "ရောဂါထစေသော အကြောင်းရင်း",
     "example_de": "Schlafmangel und Stress sind häufige Auslöser für eine Migräneattacke.",
@@ -8106,10 +8137,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3230",
-    "study_order": 997,
+    "study_order": 1395,
     "zipf": 3.83,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -8119,7 +8151,7 @@
     "plural": "Schübe",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "flare-up, relapse, bout (of a chronic illness)",
     "meaning_my": "နာတာရှည်ရောဂါ ပြန်ထခြင်း၊ ရောဂါအရှိန်တက်ခြင်း",
     "example_de": "Bei Neurodermitis wechseln sich ruhige Phasen oft mit akuten Schüben ab.",
@@ -8153,7 +8185,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3231",
-    "study_order": 1633,
+    "study_order": 1879,
     "zipf": 3.54
   },
   {
@@ -8163,7 +8195,7 @@
     "plural": "Hausmittel",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "home remedy",
     "meaning_my": "အိမ်တွင်းကုထုံး၊ ရိုးရာအိမ်သုံးနည်းလမ်း",
     "example_de": "Bei leichtem Kratzen im Hals helfen oft einfache Hausmittel wie warmer Salbeitee.",
@@ -8196,8 +8228,12 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3232",
-    "study_order": 3296,
-    "zipf": 2.94
+    "study_order": 2066,
+    "zipf": 2.94,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "type": "verb",
@@ -8210,7 +8246,7 @@
     "valency": "etw. (Nom.) + flammt auf",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to flare up again",
     "meaning_my": "(ရောဂါ/ရောင်ရမ်းမှု) ပြန်ထလာသည်",
     "example_de": "Nach dem vorzeitigen Absetzen der Salbe ist das Ekzem sofort wieder aufgeflammt.",
@@ -8244,7 +8280,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3233",
-    "study_order": 4777,
+    "study_order": 5424,
     "zipf": 2.55
   },
   {
@@ -8258,7 +8294,7 @@
     "valency": "jmd. (Nom.) + röchelt",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "to rattle (when breathing), to breathe with a gurgling sound",
     "meaning_my": "သလိပ်သံတဂွီဂွီဖြင့် အသက်ရှူသည်",
     "example_de": "Beim Ausatmen röchelt es richtig in meiner Brust, als wäre viel Schleim darin.",
@@ -8292,7 +8328,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3234",
-    "study_order": 4779,
+    "study_order": 7998,
     "zipf": 2.55
   },
   {
@@ -8306,7 +8342,7 @@
     "valency": "jmd. (Nom.) + verschleppt etw. (Akk.)",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "to let an illness drag on / go untreated (by not resting)",
     "meaning_my": "သေချာမကုသဘဲ/အနားမယူဘဲ ရောဂါကို အချိန်ဆွဲပိုဆိုးစေသည်",
     "example_de": "Wenn man eine Erkältung verschleppt, kann im schlimmsten Fall eine Herzmuskelentzündung entstehen.",
@@ -8340,7 +8376,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3235",
-    "study_order": 1502,
+    "study_order": 4709,
     "zipf": 3.6
   },
   {
@@ -8354,7 +8390,7 @@
     "valency": "etw. (Nom.) + flaut ab",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to die down, to subside gradually (of pain or a wave of symptoms)",
     "meaning_my": "(နာကျင်မှု/ရောဂါအရှိန်) တဖြည်းဖြည်း လျော့ပါးငြိမ်သက်သွားသည်",
     "example_de": "Nach etwa zwanzig Minuten ist die Schmerzattacke langsam wieder abgeflaut.",
@@ -8388,7 +8424,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3236",
-    "study_order": 4877,
+    "study_order": 5455,
     "zipf": 2.52
   },
   {
@@ -8436,7 +8472,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3237",
-    "study_order": 6480,
+    "study_order": 6658,
     "zipf": 2.08
   },
   {
@@ -8484,7 +8520,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3238",
-    "study_order": 5023,
+    "study_order": 5166,
     "zipf": 2.48
   },
   {
@@ -8498,7 +8534,7 @@
     "valency": "jmd. (Nom.) + kippt um",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "to pass out, to faint, to collapse",
     "meaning_my": "မူးလဲကျသည်၊ သတိလစ်လဲကျသည်",
     "example_de": "In der vollen Straßenbahn ist mir plötzlich schwindelig geworden und ich bin fast umgekippt.",
@@ -8532,7 +8568,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3239",
-    "study_order": 2140,
+    "study_order": 1152,
     "zipf": 3.33
   },
   {
@@ -8580,7 +8616,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3240",
-    "study_order": 4584,
+    "study_order": 2838,
     "zipf": 2.6
   },
   {
@@ -8627,7 +8663,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3241",
-    "study_order": 4324,
+    "study_order": 4393,
     "zipf": 2.66
   },
   {
@@ -8674,7 +8710,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3242",
-    "study_order": 388,
+    "study_order": 244,
     "zipf": 4.34
   },
   {
@@ -8722,7 +8758,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3243",
-    "study_order": 2726,
+    "study_order": 2734,
     "zipf": 3.12
   },
   {
@@ -8769,7 +8805,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3244",
-    "study_order": 3744,
+    "study_order": 2244,
     "zipf": 2.8
   },
   {
@@ -8783,7 +8819,7 @@
     "valency": "jmd. (Nom.) + verrenkt sich (Dat.) etw. (Akk.)",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "to strain/twist awkwardly, to put out (neck, back, shoulder)",
     "meaning_my": "အကြောမျက်သွားသည်၊ လိမ်သွားသည်",
     "example_de": "Ich habe mir beim schnellen Umdrehen im Auto den Hals verrenkt.",
@@ -8817,7 +8853,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3245",
-    "study_order": 4667,
+    "study_order": 4820,
     "zipf": 2.57
   },
   {
@@ -8831,7 +8867,7 @@
     "valency": "etw. (Nom.) + heilt aus",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to heal completely, to clear up fully",
     "meaning_my": "လုံးဝအမြစ်ပြတ် ပျောက်ကင်းသည်",
     "example_de": "Lassen Sie die Bronchitis erst vollständig ausheilen, bevor Sie wieder joggen gehen.",
@@ -8864,7 +8900,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3246",
-    "study_order": 5348,
+    "study_order": 4044,
     "zipf": 2.4
   },
   {
@@ -8878,7 +8914,7 @@
     "valency": "jmd. (Nom.) + atmet durch",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to take a deep breath (in and out), to breathe freely",
     "meaning_my": "အသက်ဝအောင် ပြင်းပြင်းရှူသည်",
     "example_de": "Durch die verstopfte Nase kann ich nachts kaum richtig durchatmen.",
@@ -8911,7 +8947,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3247",
-    "study_order": 1842,
+    "study_order": 1256,
     "zipf": 3.44
   },
   {
@@ -8922,7 +8958,7 @@
     "opposite": "oberflächlich",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "boring, deep gnawing/drilling (of pain)",
     "meaning_my": "အတွင်းထဲသို့ ဖောက်ထွင်းနာကျင်သကဲ့သို့ဖြစ်သော",
     "example_de": "Bei einer Mittelohrentzündung klagen Patienten oft über einen tiefen, bohrenden Schmerz im Ohr.",
@@ -8956,7 +8992,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3248",
-    "study_order": 5196,
+    "study_order": 5552,
     "zipf": 2.44,
     "textbooks": [
       "fokus"
@@ -8970,7 +9006,7 @@
     "opposite": "dumpf",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "tearing, ripping (of severe pain)",
     "meaning_my": "ဆွဲဖြဲသကဲ့သို့ ပြင်းထန်စွာနာကျင်သော",
     "example_de": "Ein plötzlicher, reißender Schmerz zwischen den Schulterblättern ist ein absoluter Notfall.",
@@ -9004,7 +9040,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3249",
-    "study_order": 2995,
+    "study_order": 4702,
     "zipf": 3.04
   },
   {
@@ -9015,7 +9051,7 @@
     "opposite": "empfindlich",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "fuzzy, numb, cottony (of skin or tongue)",
     "meaning_my": "ထုံကျဉ်ပြီး အထိအတွေ့မရှင်းလင်းသော၊ လျှာဖန်ထုံနေသော",
     "example_de": "Nach der Zahnarztspritze fühlt sich meine Unterlippe noch ganz pelzig an.",
@@ -9048,7 +9084,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3250",
-    "study_order": 3522,
+    "study_order": 7282,
     "zipf": 2.88
   },
   {
@@ -9059,7 +9095,7 @@
     "opposite": "kühlend",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "burning (of pain, skin, or reflux)",
     "meaning_my": "ပူစပ်ပူလောင်ဖြစ်သော",
     "example_de": "Ein brennender Schmerz entlang der Rippen kann ein frühes Zeichen einer Gürtelrose sein.",
@@ -9093,11 +9129,13 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3251",
-    "study_order": 654,
+    "study_order": 523,
     "zipf": 4.07,
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -9108,7 +9146,7 @@
     "opposite": "stechend",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "pressing, oppressive, heavy (of pain)",
     "meaning_my": "ဖိထားသလိုလေးလံနာကျင်သော",
     "example_de": "Spannungskopfschmerzen fühlen sich meist wie ein drückender Helm um den Kopf an.",
@@ -9142,9 +9180,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3252",
-    "study_order": 2926,
+    "study_order": 1844,
     "zipf": 3.06,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -9156,7 +9195,7 @@
     "opposite": "empfindlich",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "numb (skin/limbs); deaf (ears)",
     "meaning_my": "ထုံနေသော / နားမကြားသော",
     "example_de": "Mein kleiner Finger und der Ringfinger sind seit heute Morgen fast völlig taub.",
@@ -9189,7 +9228,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3253",
-    "study_order": 476,
+    "study_order": 386,
     "zipf": 4.23,
     "textbooks": [
       "fwt",
@@ -9204,7 +9243,7 @@
     "opposite": "kräftig",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "queasy, faint, weak",
     "meaning_my": "မအီမသာဖြစ်သော၊ အားပျော့၍မူးချင်သလိုဖြစ်သော",
     "example_de": "Mir wurde nach der Blutabnahme kurz etwas flau, aber nach einem Glas Wasser ging es wieder.",
@@ -9237,7 +9276,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3254",
-    "study_order": 3766,
+    "study_order": 3920,
     "zipf": 2.8
   },
   {
@@ -9248,7 +9287,7 @@
     "opposite": "klar",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "woozy, lightheaded, dizzy (colloquial)",
     "meaning_my": "ခေါင်းမူးဝေဝါးဖြစ်သော (အရပ်သုံး)",
     "example_de": "Mir ist heute den ganzen Tag irgendwie duselig im Kopf.",
@@ -9281,7 +9320,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3255",
-    "study_order": 9485,
+    "study_order": 9042,
     "zipf": 1.06
   },
   {
@@ -9292,7 +9331,7 @@
     "opposite": "stabil",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "wobbly, unsteady, shaky",
     "meaning_my": "ယိုင်နဲ့နေသော၊ မတည်ငြိမ်သော",
     "example_de": "Nach drei Tagen im Bett bin ich beim ersten Aufstehen noch ziemlich wackelig auf den Beinen.",
@@ -9325,7 +9364,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3256",
-    "study_order": 2612,
+    "study_order": 1520,
     "zipf": 3.16,
     "textbooks": [
       "fokus"
@@ -9339,7 +9378,7 @@
     "opposite": "fit",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Lay Symptom Language",
+    "topic": "Everyday Health Complaints",
     "meaning_en": "limp, worn out, weak, run-down",
     "meaning_my": "နုံးချိအားပျော့နေသော",
     "example_de": "Ich habe kein Fieber mehr, fühle mich aber noch total schlapp.",
@@ -9372,7 +9411,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3257",
-    "study_order": 1423,
+    "study_order": 781,
     "zipf": 3.64,
     "textbooks": [
       "linie1"
@@ -9419,8 +9458,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3258",
-    "study_order": 2047,
-    "zipf": 3.37
+    "study_order": 2019,
+    "zipf": 3.37,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "adj",
@@ -9430,7 +9472,7 @@
     "opposite": "kräftig",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "weak, lacking strength",
     "meaning_my": "ခွန်အားမရှိသော၊ အားပျော့သော",
     "example_de": "Meine rechte Hand ist seit dem Unfall noch kraftlos, ich kann kaum eine Flasche öffnen.",
@@ -9463,9 +9505,10 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3259",
-    "study_order": 3264,
+    "study_order": 2048,
     "zipf": 2.95,
     "textbooks": [
+      "b1b2",
       "mib"
     ]
   },
@@ -9510,7 +9553,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3260",
-    "study_order": 2552,
+    "study_order": 1459,
     "zipf": 3.18
   },
   {
@@ -9554,7 +9597,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3261",
-    "study_order": 152,
+    "study_order": 358,
     "zipf": 4.65
   },
   {
@@ -9598,7 +9641,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3262",
-    "study_order": 8224,
+    "study_order": 8009,
     "zipf": 1.54
   },
   {
@@ -9642,7 +9685,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3263",
-    "study_order": 1677,
+    "study_order": 951,
     "zipf": 3.51
   },
   {
@@ -9686,7 +9729,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3264",
-    "study_order": 4026,
+    "study_order": 4126,
     "zipf": 2.73
   },
   {
@@ -9731,10 +9774,12 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3265",
-    "study_order": 4594,
+    "study_order": 4740,
     "zipf": 2.6,
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "mib"
     ]
   },
@@ -9746,7 +9791,7 @@
     "opposite": "gefährlich",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "harmless, benign, not dangerous",
     "meaning_my": "အန္တရာယ်မရှိသော",
     "example_de": "Gelegentliches Herzstolpern ohne weitere Beschwerden ist meistens völlig harmlos.",
@@ -9779,7 +9824,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3266",
-    "study_order": 539,
+    "study_order": 453,
     "zipf": 4.17
   },
   {
@@ -9790,7 +9835,7 @@
     "opposite": "unverträglich",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "well-tolerated, gentle (on the body/stomach)",
     "meaning_my": "တည့်သော၊ ခန္ဓာကိုယ်/အစာအိမ်နှင့် အဆင်ပြေသော",
     "example_de": "Dieses neuere Präparat ist deutlich besser verträglich als die älteren Tabletten.",
@@ -9823,7 +9868,7 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3267",
-    "study_order": 2251,
+    "study_order": 2350,
     "zipf": 3.29
   },
   {
@@ -9834,7 +9879,7 @@
     "opposite": "plötzlich",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Patient-Friendly Explanations",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "gradual, insidious, creeping (onset of illness)",
     "meaning_my": "တဖြည်းဖြည်းချင်း မသိမသာစတင်ဖြစ်ပေါ်သော",
     "example_de": "Die Atemnot kam nicht über Nacht, sondern entwickelte sich ganz schleichend über Monate.",
@@ -9867,8 +9912,11 @@
     "reviewed": false,
     "source_note": "Pack 03 – Lay symptom German & patient-friendly explanations (v1.5)",
     "id": "md-3268",
-    "study_order": 1758,
-    "zipf": 3.47
+    "study_order": 1993,
+    "zipf": 3.47,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "phrase",
@@ -9880,7 +9928,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "How did you sleep last night?",
     "meaning_my": "မနေ့ညက အိပ်ရေးဝပါရဲ့လား / ကောင်းကောင်းအိပ်ပျော်ပါသလား။",
     "example_de": "Guten Morgen, Frau Weber, wie haben Sie heute Nacht geschlafen?",
@@ -9913,7 +9961,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3269",
-    "study_order": 1005,
+    "study_order": 449,
     "zipf": 4.24
   },
   {
@@ -9926,7 +9974,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Have your symptoms improved since yesterday?",
     "meaning_my": "မနေ့ကထက် ရောဂါလက္ခဏာတွေ သက်သာလာပါသလား။",
     "example_de": "Haben sich Ihre Beschwerden seit gestern gebessert, oder fühlen Sie sich unverändert?",
@@ -9960,7 +10008,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Haben sich Ihre Beschwerden seit gestern gebessert",
     "id": "md-3270",
-    "study_order": 4294,
+    "study_order": 2401,
     "zipf": 3.15
   },
   {
@@ -9973,7 +10021,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "May I briefly listen to your lungs?",
     "meaning_my": "အဆုတ်ကို ခဏလောက် နားကြပ်နဲ့ နားထောင်စစ်ဆေးခွင့်ပြုပါသလား။",
     "example_de": "Darf ich kurz Ihre Lunge abhören? Atmen Sie dafür bitte tief durch den Mund ein und aus.",
@@ -10006,7 +10054,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3271",
-    "study_order": 4401,
+    "study_order": 2456,
     "zipf": 3.13
   },
   {
@@ -10019,7 +10067,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Could you please breathe deeply in and out once?",
     "meaning_my": "တစ်ခါလောက် အသက်ပြင်းပြင်း ရှူသွင်းပြီး ပြန်ရှူထုတ်ပေးနိုင်မလား။",
     "example_de": "Könnten Sie bitte einmal tief ein- und ausatmen, während ich den Rücken abhöre?",
@@ -10053,7 +10101,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Könnten Sie bitte einmal tief ein- und ausatmen",
     "id": "md-3272",
-    "study_order": 4546,
+    "study_order": 2541,
     "zipf": 3.11
   },
   {
@@ -10066,7 +10114,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Does it hurt when I press here?",
     "meaning_my": "ဒီနေရာကို ဖိကြည့်ရင် နာပါသလား။",
     "example_de": "Ich taste jetzt vorsichtig Ihren Bauch ab – tut es weh, wenn ich hier drücke?",
@@ -10099,7 +10147,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3273",
-    "study_order": 2522,
+    "study_order": 1446,
     "zipf": 3.69
   },
   {
@@ -10112,7 +10160,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "How well are you tolerating your current medications?",
     "meaning_my": "လက်ရှိသောက်နေတဲ့ ဆေးတွေနဲ့ ခန္ဓာကိုယ်က တည့်ပါရဲ့လား / ခံနိုင်ရည်ရှိပါသလား။",
     "example_de": "Wie gut vertragen Sie die aktuellen Medikamente, oder ist Ihnen davon übel geworden?",
@@ -10146,7 +10194,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Wie gut vertragen Sie die aktuellen Medikamente",
     "id": "md-3274",
-    "study_order": 2723,
+    "study_order": 1576,
     "zipf": 3.67
   },
   {
@@ -10159,7 +10207,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "I will take a quick look at your wound.",
     "meaning_my": "ဒဏ်ရာအခြေအနေကို ခဏလောက် ကြည့်ရှုစစ်ဆေးပါမယ်။",
     "example_de": "Ich werfe kurz einen Blick auf Ihre Wunde, um sicherzugehen, dass nichts gerötet ist.",
@@ -10193,7 +10241,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ich werfe kurz einen Blick auf Ihre Wunde",
     "id": "md-3275",
-    "study_order": 3402,
+    "study_order": 2970,
     "zipf": 3.45
   },
   {
@@ -10206,7 +10254,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "The wound looks calm (non-irritated) and dry today.",
     "meaning_my": "ဒီနေ့ ဒဏ်ရာက ရောင်ရမ်းနီရဲတာမရှိဘဲ ခြောက်သွေ့ကောင်းမွန်နေပါတယ်။",
     "example_de": "Die Wunde sieht heute reizlos und trocken aus, daher können wir das Pflaster bald weglassen.",
@@ -10240,7 +10288,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Die Wunde sieht heute reizlos und trocken aus",
     "id": "md-3276",
-    "study_order": 8567,
+    "study_order": 5950,
     "zipf": 1.75
   },
   {
@@ -10253,7 +10301,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Your vital signs are all within the normal range today.",
     "meaning_my": "ဒီနေ့ သင့်ရဲ့ အသက်ရှင်သန်မှုဆိုင်ရာ တိုင်းတာချက် (Vital signs) အားလုံး ပုံမှန်အတိုင်းအတာထဲမှာ ရှိနေပါတယ်။",
     "example_de": "Ihre Vitalzeichen sind heute alle im Normbereich, und das Fieber ist endlich gesunken.",
@@ -10287,7 +10335,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Ihre Vitalzeichen sind heute alle im Normbereich",
     "id": "md-3277",
-    "study_order": 9499,
+    "study_order": 6405,
     "zipf": 1.42
   },
   {
@@ -10300,7 +10348,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will keep you here for one more night to be on the safe side.",
     "meaning_my": "စိတ်ချရအောင် နောက်တစ်ည ထပ်ပြီး ဆေးရုံမှာ စောင့်ကြည့်ထားပါမယ်။",
     "example_de": "Es geht Ihnen zwar besser, aber wir behalten Sie zur Sicherheit noch eine Nacht hier.",
@@ -10333,7 +10381,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3278",
-    "study_order": 659,
+    "study_order": 990,
     "zipf": 4.41
   },
   {
@@ -10346,7 +10394,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Our plan for today looks as follows.",
     "meaning_my": "ဒီနေ့အတွက် ကျွန်တော်တို့ရဲ့ ကုသမှုအစီအစဉ်ကတော့ အောက်ပါအတိုင်း ဖြစ်ပါတယ်။",
     "example_de": "Unser Plan für heute sieht folgendermaßen aus: Zuerst machen wir den Ultraschall, danach besprechen wir das Ergebnis.",
@@ -10380,7 +10428,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Unser Plan für heute sieht folgendermaßen aus",
     "id": "md-3279",
-    "study_order": 3016,
+    "study_order": 2627,
     "zipf": 3.59
   },
   {
@@ -10393,7 +10441,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Today we are switching your therapy from IV infusion to tablets.",
     "meaning_my": "ဒီနေ့မှာ ကုသမှုကို အကြောဆေးသွင်းရာကနေ သောက်ဆေးပြားအဖြစ် ပြောင်းလဲပေးပါမယ်။",
     "example_de": "Da Sie wieder gut essen und trinken können, stellen wir die Therapie heute von Infusion auf Tabletten um.",
@@ -10427,7 +10475,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "stellen wir die Therapie heute von Infusion auf Tabletten um",
     "id": "md-3280",
-    "study_order": 5079,
+    "study_order": 3912,
     "zipf": 2.97
   },
   {
@@ -10440,7 +10488,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Can we remove the intravenous line today?",
     "meaning_my": "ဒီနေ့ အကြောဆေးသွင်းအပ် (IV cannula) ကို ဖြုတ်လို့ရပြီလား။",
     "example_de": "Die Infusionsbehandlung ist abgeschlossen – können wir den venösen Zugang heute ziehen?",
@@ -10473,7 +10521,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3281",
-    "study_order": 6105,
+    "study_order": 4447,
     "zipf": 2.66
   },
   {
@@ -10486,7 +10534,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Please ring the call bell immediately if you feel dizzy.",
     "meaning_my": "ခေါင်းမူးဝေလာရင် ချက်ချင်း ခေါင်းလောင်းတီးပြီး ခေါ်ပေးပါ။",
     "example_de": "Nach dem neuen Blutdruckmedikament gilt: Bitte klingeln Sie sofort, wenn Ihnen schwindelig wird.",
@@ -10519,7 +10567,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3282",
-    "study_order": 4720,
+    "study_order": 2715,
     "zipf": 3.06
   },
   {
@@ -10532,7 +10580,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Do you have any remaining questions for us?",
     "meaning_my": "ကျွန်တော်တို့ကို ထပ်မေးချင်တဲ့ မေးခွန်းတွေ ကျန်ပါသေးသလား။",
     "example_de": "Bevor wir weitergehen: Haben Sie noch offene Fragen an uns?",
@@ -10565,7 +10613,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3283",
-    "study_order": 605,
+    "study_order": 961,
     "zipf": 4.43
   },
   {
@@ -10578,7 +10626,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Shall we mobilize the patient along the hallway today?",
     "meaning_my": "ဒီနေ့ လူနာကို စင်္ကြံလမ်းတစ်လျှောက် လမ်းလျှောက်လေ့ကျင့် (mobilize) ပေးကြမလား။",
     "example_de": "Der Kreislauf ist stabil – wollen wir den Patienten heute über den Flur mobilisieren?",
@@ -10611,7 +10659,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3284",
-    "study_order": 3654,
+    "study_order": 3168,
     "zipf": 3.35
   },
   {
@@ -10624,7 +10672,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Let us record the fluid intake and output precisely today.",
     "meaning_my": "ဒီနေ့ အရည်အဝင်နဲ့ အထွက် (Intake and output) ကို တိတိကျကျ တွက်ချက်မှတ်တမ်းတင်ထားကြရအောင်။",
     "example_de": "Bei der Herzschwäche ist die Wassereinlagerung entscheidend: Lassen Sie uns die Ein- und Ausfuhr heute genau bilanzieren.",
@@ -10657,7 +10705,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3285",
-    "study_order": 7448,
+    "study_order": 5284,
     "zipf": 2.21
   },
   {
@@ -10670,7 +10718,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "The clinical trend is fortunately receding/improving.",
     "meaning_my": "ဝမ်းသာစရာကောင်းတာက လက်တွေ့ရောဂါလက္ခဏာတွေ လျော့ပါးသက်သာလာတဲ့ လားရာဘက်မှာ ရှိနေပါတယ်။",
     "example_de": "Fieber und Atemnot nehmen ab – die klinische Tendenz ist erfreulicherweise rückläufig.",
@@ -10703,7 +10751,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3286",
-    "study_order": 5665,
+    "study_order": 5897,
     "zipf": 2.8
   },
   {
@@ -10716,7 +10764,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Under the ongoing therapy, the condition unfortunately remains progressive (worsening).",
     "meaning_my": "လက်ရှိကုသမှုပေးနေပေမယ့် လူနာအခြေအနေက စိတ်မကောင်းစွာနဲ့ပဲ ပိုဆိုးလာနေပါတယ်။",
     "example_de": "Unter der laufenden Therapie bleibt der Zustand leider progredient, weshalb wir die Diagnostik ausweiten müssen.",
@@ -10750,7 +10798,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Unter der laufenden Therapie bleibt der Zustand leider progredient",
     "id": "md-3287",
-    "study_order": 9578,
+    "study_order": 6928,
     "zipf": 1.38
   },
   {
@@ -10763,7 +10811,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We need to reassess the goal of therapy as a team today.",
     "meaning_my": "ဒီနေ့ အဖွဲ့လိုက်တိုင်ပင်ပြီး ကုသမှုရည်မှန်းချက် (Goal of therapy) ကို ပြန်လည်သုံးသပ်ဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Angesichts der fortgeschrittenen Erkrankung müssen wir das Therapieziel heute im Team neu bewerten.",
@@ -10797,7 +10845,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "müssen wir das Therapieziel heute im Team neu bewerten",
     "id": "md-3288",
-    "study_order": 8660,
+    "study_order": 6797,
     "zipf": 1.72
   },
   {
@@ -10810,7 +10858,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "If there is further deterioration, we will evaluate a transfer to the monitoring unit (IMC).",
     "meaning_my": "အခြေအနေ ထပ်မံဆိုးရွားလာရင်တော့ အထူးစောင့်ကြည့်ကုသဆောင် (IMC/Monitoring unit) ကို ပြောင်းရွှေ့ဖို့ စဉ်းစားသုံးသပ်ပါမယ်။",
     "example_de": "Die Sauerstoffsättigung ist grenzwertig – bei weiterer Verschlechterung prüfen wir eine Verlegung auf die Überwachungsstation.",
@@ -10843,7 +10891,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3289",
-    "study_order": 9286,
+    "study_order": 6902,
     "zipf": 1.5
   },
   {
@@ -10856,7 +10904,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We will adjust your pain therapy today according to your needs.",
     "meaning_my": "ဒီနေ့ သင့်ရဲ့ လိုအပ်ချက်ပေါ်မူတည်ပြီး အကိုက်အခဲပျောက်ဆေးကုသမှုကို ချိန်ညှိပေးပါမယ်။",
     "example_de": "Niemand muss hier unnötig Schmerzen aushalten – wir passen die Schmerztherapie heute nach Ihrem Bedarf an.",
@@ -10889,7 +10937,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3290",
-    "study_order": 5493,
+    "study_order": 4121,
     "zipf": 2.84
   },
   {
@@ -10902,7 +10950,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Let us go through the inpatient chart together.",
     "meaning_my": "လူနာမှတ်တမ်းဇယား (Patientenkurve) ကို အတူတူ စစ်ဆေးကြည့်ကြရအောင်။",
     "example_de": "Bevor wir ins Zimmer gehen, lassen Sie uns die Kurve gemeinsam durchgehen.",
@@ -10935,7 +10983,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3291",
-    "study_order": 3095,
+    "study_order": 2699,
     "zipf": 3.57
   },
   {
@@ -10948,7 +10996,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "If everything remains stable, you can go home tomorrow.",
     "meaning_my": "အရာအားလုံး တည်ငြိမ်နေမယ်ဆိုရင် မနက်ဖြန် အိမ်ပြန် (ဆေးရုံဆင်း) လို့ရပါပြီ။",
     "example_de": "Die heutigen Werte sehen gut aus; wenn alles stabil bleibt, können Sie morgen nach Hause gehen.",
@@ -10981,7 +11029,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3292",
-    "study_order": 1366,
+    "study_order": 705,
     "zipf": 4.07
   },
   {
@@ -10994,7 +11042,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Is your care at home ensured?",
     "meaning_my": "အိမ်ပြန်ရောက်ရင် ပြုစုစောင့်ရှောက်ပေးမယ့် အစီအစဉ် သေချာပြီးပြီလား။",
     "example_de": "Bevor wir den Entlasstermin festlegen: Ist Ihre Versorgung zu Hause gesichert?",
@@ -11027,7 +11075,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3293",
-    "study_order": 1524,
+    "study_order": 805,
     "zipf": 4.01
   },
   {
@@ -11040,7 +11088,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Please follow up promptly with your primary care physician.",
     "meaning_my": "မကြာခင်အတွင်းမှာပဲ သင့်ရဲ့ မိသားစုဆရာဝန် (Hausärztin) ထံ ပြန်လည်ပြသပေးပါ။",
     "example_de": "Nehmen Sie den vorläufigen Arztbrief mit und stellen Sie sich bitte zeitnah bei Ihrer Hausärztin vor.",
@@ -11074,7 +11122,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Nehmen Sie den vorläufigen Arztbrief mit und stellen Sie sich bitte zeitnah bei Ihrer Hausärztin vor",
     "id": "md-3294",
-    "study_order": 6704,
+    "study_order": 3861,
     "zipf": 2.49
   },
   {
@@ -11087,7 +11135,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Please come to the emergency department immediately if a fever develops.",
     "meaning_my": "အဖျားတက်လာခဲ့ရင်တော့ အရေးပေါ်ဌာနကို ချက်ချင်းပြန်လာပြသပေးပါ။",
     "example_de": "Achten Sie zu Hause auf Warnzeichen: Kommen Sie bitte sofort in die Notaufnahme, falls Fieber auftritt.",
@@ -11120,7 +11168,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3295",
-    "study_order": 3549,
+    "study_order": 1931,
     "zipf": 3.39
   },
   {
@@ -11133,7 +11181,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Have you drunk enough today?",
     "meaning_my": "ဒီနေ့ ရေနဲ့ အရည် လုံလုံလောက်လောက် သောက်ပြီးပြီလား။",
     "example_de": "Ihre Schleimhäute wirken etwas trocken – haben Sie heute schon ausreichend getrunken?",
@@ -11166,7 +11214,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3296",
-    "study_order": 1538,
+    "study_order": 819,
     "zipf": 4.01
   },
   {
@@ -11179,7 +11227,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Do you have more trouble breathing when lying flat?",
     "meaning_my": "လှဲအိပ်လိုက်တဲ့အခါ အသက်ရှူရပိုကျပ်ပါသလား။",
     "example_de": "Bekommen Sie im Liegen schlechter Luft, oder können Sie flach schlafen?",
@@ -11213,7 +11261,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Bekommen Sie im Liegen schlechter Luft",
     "id": "md-3297",
-    "study_order": 885,
+    "study_order": 420,
     "zipf": 4.31
   },
   {
@@ -11226,7 +11274,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward Rounds (Visite) Phrases",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Are you still having chills/rigors or night sweats?",
     "meaning_my": "လောလောဆယ် ချမ်းတုန်တာ ဒါမှမဟုတ် ညဘက် ချွေးထွက်များတာ ရှိနေသေးလား။",
     "example_de": "Das Fieber ist gesunken, aber haben Sie aktuell noch Schüttelfrost oder Nachtschweiß?",
@@ -11259,7 +11307,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3298",
-    "study_order": 8514,
+    "study_order": 5204,
     "zipf": 1.77
   },
   {
@@ -11272,7 +11320,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "I will have your updated medication plan printed out for you shortly.",
     "meaning_my": "သင့်ရဲ့ လက်ရှိသောက်ရမယ့် ဆေးစာရင်း (Medikationsplan) အသစ်ကို ခဏနေ ပရင့်ထုတ်ပေးပါမယ်။",
     "example_de": "Wir haben zwei Tabletten geändert, daher lasse ich Ihnen gleich Ihren aktuellen Medikationsplan ausdrucken.",
@@ -11306,7 +11354,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "lasse ich Ihnen gleich Ihren aktuellen Medikationsplan ausdrucken",
     "id": "md-3299",
-    "study_order": 8620,
+    "study_order": 5257,
     "zipf": 1.72
   },
   {
@@ -11319,7 +11367,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We are ordering a cardiology consultation today.",
     "meaning_my": "ဒီနေ့ နှလုံးအထူးကုဌာနကို တိုင်ပင်စစ်ဆေးပေးဖို့ (Konsil) လွှဲအပ်တောင်းဆိုပါမယ်။",
     "example_de": "Wegen der neuen Herzrhythmusstörung melden wir heute ein kardiologisches Konsil an.",
@@ -11353,7 +11401,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "melden wir heute ein kardiologisches Konsil an",
     "id": "md-3300",
-    "study_order": 10165,
+    "study_order": 6720,
     "zipf": 1.0
   },
   {
@@ -11366,7 +11414,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Could you please co-evaluate the patient?",
     "meaning_my": "ဒီလူနာကို အထူးကုအနေနဲ့ ဝိုင်းဝန်းစစ်ဆေးသုံးသပ်ပေးနိုင်မလား။",
     "example_de": "Wir haben eine unklare Hautveränderung festgestellt – könnten Sie den Patienten bitte mitbeurteilen?",
@@ -11399,7 +11447,7 @@
     "reviewed": false,
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "id": "md-3301",
-    "study_order": 4373,
+    "study_order": 3511,
     "zipf": 3.14
   },
   {
@@ -11412,7 +11460,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "Our specific clinical question for you is as follows.",
     "meaning_my": "သင့်ထံ တိုင်ပင်လိုတဲ့ ကျွန်တော်တို့ရဲ့ တိကျတဲ့မေးခွန်းကတော့ အောက်ပါအတိုင်း ဖြစ်ပါတယ်။",
     "example_de": "Unsere konkrete Fragestellung an Sie lautet wie folgt: Besteht aktuell eine Indikation zur Endoskopie?",
@@ -11446,7 +11494,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "Unsere konkrete Fragestellung an Sie lautet wie folgt",
     "id": "md-3302",
-    "study_order": 3415,
+    "study_order": 2984,
     "zipf": 3.45
   },
   {
@@ -11459,7 +11507,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Consults & Follow-up",
+    "topic": "Ward Rounds & Doctors",
     "meaning_en": "We are keeping further management closely coordinated with surgery.",
     "meaning_my": "ရှေ့ဆက်လုပ်ဆောင်မယ့် ကုသမှုတွေကို ခွဲစိတ်ဌာနနဲ့ အနီးကပ်ညှိနှိုင်းဆောင်ရွက်နေပါတယ်။",
     "example_de": "Da sich der Bauchbefund ändern kann, halten wir das weitere Vorgehen eng mit der Chirurgie abgesprochen.",
@@ -11493,7 +11541,7 @@
     "source_note": "Pack 13 – Ward rounds, diagnostics explanations & patient safety (v1.5)",
     "cloze": "halten wir das weitere Vorgehen eng mit der Chirurgie abgesprochen",
     "id": "md-3303",
-    "study_order": 3856,
+    "study_order": 3270,
     "zipf": 3.3
   }
 ]

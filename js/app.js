@@ -183,7 +183,8 @@ function maybeMigrateDaily() {
     .then((pairs) => {
       const moved = migrateDaily(state.progress, state.daily, Object.fromEntries(pairs));
       saveProgress(state.progress);
-      if (moved) toast(`Daily list re-ordered by frequency. Your ${moved} earlier batch${moved === 1 ? '' : 'es'} are kept under Previous days.`);
+      if (state.daily && state.daily.fresh_start) toast('Daily list re-sorted from the start: ward words first, then by frequency. Your word progress is kept.');
+      else if (moved) toast(`Daily list re-ordered by frequency. Your ${moved} earlier batch${moved === 1 ? '' : 'es'} are kept under Previous days.`);
     })
     .catch((e) => { migrateFailed = true; console.warn('Daily migration failed:', e); })
     .finally(() => { migrating = false; renderCurrentView(); });

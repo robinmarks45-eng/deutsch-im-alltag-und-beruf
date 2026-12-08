@@ -454,10 +454,19 @@ t('genus: plural-only headwords (die Leukozyten, die Eltern) are not drilled as 
   eq(essentialForms({ type: 'noun', article: 'die', de: 'Leukozyten', plural: 'Leukozyten', plural_note: 'plural only', singular: 'der Leukozyt' }).map((f) => f.text), ['plural only', 'der Leukozyt']);
   vocab.filter((v) => v.type === 'noun' && v.article === 'die' && v.plural === v.de && !/\s/.test(v.de)).forEach((v) => ok(v.plural_note === 'plural only', v.id + ' headword equals plural but not marked plural only'));
 });
-t('data: daily.json is layout 2 (frequency order) and the old order is kept for migration', () => {
-  eq(dailyData.layout, 2);
-  const leg = J('data/daily-legacy-1.json');
-  eq(leg.layout, 1); ok(leg.batches.length === 322, 'legacy batches ' + leg.batches.length);
+t('data: daily.json is layout 3 (ward words first, then frequency), a fresh start', () => {
+  eq(dailyData.layout, 3); eq(dailyData.fresh_start, true);
+  const first = new Set(dailyData.batches.slice(0, 20).flatMap((b) => b.ids));
+  const gp = vocab.filter((v) => String(v.topic).startsWith('Grundpflege'));
+  ok(gp.filter((v) => first.has(v.id)).length >= 40, 'Grundpflege words in the first 20 batches');
+});
+t('layout: fresh_start drops old batches and "old order" sets, keeps level sets and word progress', () => {
+  const fs = { layout: 3, fresh_start: true, batch_size: 2, batches: [{ ids: ['v0', 'v1'] }, { ids: ['v2', 'v3'] }] };
+  const p = { daily: { layout: 2, days: { '2026-12-08': 0 }, got: { 0: ['v5', 'v6'] }, sets: [{ id: 'old1-0', ids: ['v4'] }, { id: 'sx1', ids: ['v7'] }] }, srs: { v5: { reps: 1 } } };
+  ok(needsDailyMigration(p, fs)); eq(legacyLayoutsNeeded(p, fs), []);
+  eq(migrateDaily(p, fs, {}), -1);
+  eq(p.daily.layout, 3); eq(p.daily.days, {}); eq(p.daily.sets.map((s) => s.id), ['sx1']); eq(p.srs, { v5: { reps: 1 } });
+  ok(!needsDailyMigration(p, fs));
 });
 t('data: study_order follows the daily order', () => {
   const order = (dailyData.batches || []).flatMap((b) => b.ids);
@@ -526,7 +535,7 @@ t('data: outside-practice list and OR dialogues', () => {
 });
 
 t('vocab: textbook tags well-formed, textbook additions present', () => {
-  vocab.forEach((v) => { if (v.textbooks !== undefined) ok(Array.isArray(v.textbooks) && v.textbooks.length && v.textbooks.every((b) => ['fokus', 'mib', 'linie1', 'fwt'].includes(b)), v.id + ' textbooks'); });
+  vocab.forEach((v) => { if (v.textbooks !== undefined) ok(Array.isArray(v.textbooks) && v.textbooks.length && v.textbooks.every((b) => ['fokus', 'mib', 'linie1', 'fwt', 'kik', 'b1b2'].includes(b)), v.id + ' textbooks'); });
   ok(vocab.filter((v) => (v.textbooks || []).length).length >= 900, 'textbook-tagged entries');
   ok(manifest.vocab_files.includes('./data/vocab/medical-20.json'), 'medical-20 in manifest');
 });

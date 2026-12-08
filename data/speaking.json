@@ -827,6 +827,294 @@
       "example_de": "Nach Umlagerung und Kühlung: Maßnahme zeigt Wirkung, Pat. gibt Schmerzen NRS 2 an.",
       "example_en": "After repositioning and cooling: the measure is taking effect, patient reports pain NRS 2.",
       "note": "Evaluation step of the nursing process."
+    },
+    {
+      "id": "sp-d70",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Darf ich Ihnen beim Waschen helfen?",
+      "en": "May I help you with washing?",
+      "my": "ရေချိုးဆေးကြောတာ ကူပေးရမလား။",
+      "example_de": "Guten Morgen, Frau Klein. Darf ich Ihnen beim Waschen helfen, oder möchten Sie heute alles selbst machen?",
+      "example_en": "Good morning, Mrs Klein. May I help you wash, or would you like to do everything yourself today?",
+      "note": "Always ask first and let the patient do what she can (Ressourcen fördern)."
+    },
+    {
+      "id": "sp-d71",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Was möchten Sie selbst machen?",
+      "en": "What would you like to do yourself?",
+      "my": "ဘာတွေ ကိုယ်တိုင် လုပ်ချင်လဲ။",
+      "example_de": "Das Gesicht und die Arme schaffen Sie bestimmt allein. Was möchten Sie selbst machen?",
+      "example_en": "You can surely manage your face and arms alone. What would you like to do yourself?",
+      "note": "Supports independence; it is also asked in care-planning talks."
+    },
+    {
+      "id": "sp-d72",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ist Ihnen das Wasser so recht?",
+      "en": "Is the water all right for you like this?",
+      "my": "ရေက ဒီလောက်ဆို အဆင်ပြေလား။",
+      "example_de": "Ich habe das Wasser schon eingelassen. Ist Ihnen das Wasser so recht, oder lieber etwas wärmer?",
+      "example_en": "I've run the water. Is it all right like this, or would you prefer it a bit warmer?",
+      "note": "Check the temperature with your forearm first."
+    },
+    {
+      "id": "sp-d73",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ich decke Sie wieder zu.",
+      "en": "I'll cover you up again.",
+      "my": "ပြန်ခြုံပေးမယ်။",
+      "example_de": "Den Rücken bin ich fertig, ich decke Sie wieder zu, damit Sie nicht frieren.",
+      "example_en": "I'm done with your back; I'll cover you up again so you don't get cold.",
+      "note": "Only uncover the part of the body you are washing (privacy and warmth)."
+    },
+    {
+      "id": "sp-d74",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Drehen Sie sich bitte zu mir.",
+      "en": "Please turn towards me.",
+      "my": "ကျွန်မဘက်ကို လှည့်ပေးပါ။",
+      "example_de": "Ich halte Sie an der Schulter und an der Hüfte. Drehen Sie sich bitte zu mir, auf drei: eins, zwei, drei.",
+      "example_en": "I'm holding your shoulder and hip. Please turn towards me, on three: one, two, three.",
+      "note": "Turning the patient towards you is safer than away from you."
+    },
+    {
+      "id": "sp-d75",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Sagen Sie Bescheid, wenn es wehtut.",
+      "en": "Tell me if it hurts.",
+      "my": "နာရင် ပြောပါ။",
+      "example_de": "Ich ziehe Sie jetzt mit dem Laken ein Stück nach oben. Sagen Sie Bescheid, wenn es wehtut.",
+      "example_en": "I'll now pull you up a little with the sheet. Tell me if it hurts.",
+      "note": "Use before any movement or care step."
+    },
+    {
+      "id": "sp-d76",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Liegen Sie so bequem?",
+      "en": "Are you lying comfortably like this?",
+      "my": "ဒီလိုလှဲရတာ အဆင်ပြေလား။",
+      "example_de": "Ich habe Ihnen ein Kissen unter die Knie gelegt. Liegen Sie so bequem?",
+      "example_en": "I've put a pillow under your knees. Are you lying comfortably like this?",
+      "note": "Ask after every repositioning."
+    },
+    {
+      "id": "sp-d77",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ich komme in zwei Stunden wieder und drehe Sie auf die andere Seite.",
+      "en": "I'll be back in two hours and turn you onto the other side.",
+      "my": "နှစ်နာရီကြာရင် ပြန်လာပြီး တစ်ဖက်ကို လှည့်ပေးမယ်။",
+      "example_de": "Jetzt liegen Sie auf der rechten Seite. Ich komme in zwei Stunden wieder und drehe Sie auf die andere Seite.",
+      "example_en": "You're on your right side now. I'll be back in two hours and turn you onto the other side.",
+      "note": "Explains the repositioning plan so the patient knows what to expect."
+    },
+    {
+      "id": "sp-d78",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Wir machen das ganz langsam.",
+      "en": "We'll do this very slowly.",
+      "my": "ဖြည်းဖြည်းချင်း လုပ်မယ်။",
+      "example_de": "Sie stehen heute zum ersten Mal auf. Wir machen das ganz langsam, erst sitzen, dann stehen.",
+      "example_en": "You're getting up for the first time today. We'll do it very slowly: first sitting, then standing.",
+      "note": "First mobilisation after surgery."
+    },
+    {
+      "id": "sp-d79",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ist Ihnen schwindelig?",
+      "en": "Do you feel dizzy?",
+      "my": "မူးလား။",
+      "example_de": "Sie sind etwas blass geworden. Ist Ihnen schwindelig? Dann setzen wir uns sofort wieder hin.",
+      "example_en": "You've gone a bit pale. Do you feel dizzy? Then we'll sit straight back down.",
+      "note": "Check circulation when sitting up and standing."
+    },
+    {
+      "id": "sp-d80",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Müssen Sie zur Toilette?",
+      "en": "Do you need to go to the toilet?",
+      "my": "အိမ်သာ သွားချင်လား။",
+      "example_de": "Bevor ich gehe: Müssen Sie zur Toilette? Dann begleite ich Sie gleich.",
+      "example_en": "Before I go: do you need to go to the toilet? Then I'll take you now.",
+      "note": "Ask proactively; many older patients do not like to ring."
+    },
+    {
+      "id": "sp-d81",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Klingeln Sie bitte, wenn Sie fertig sind.",
+      "en": "Please ring when you're finished.",
+      "my": "ပြီးရင် ခေါင်းလောင်း နှိပ်ပါ။",
+      "example_de": "Die Klingel ist hier rechts an der Wand. Klingeln Sie bitte, wenn Sie fertig sind, dann helfe ich Ihnen zurück ins Bett.",
+      "example_en": "The bell is here on the right. Please ring when you're finished; I'll help you back to bed.",
+      "note": "Toileting: give privacy, but make sure the bell is in reach."
+    },
+    {
+      "id": "sp-d82",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Das kann jedem passieren.",
+      "en": "That can happen to anyone.",
+      "my": "ဒါမျိုး ဘယ်သူ့မဆို ဖြစ်တတ်ပါတယ်။",
+      "example_de": "Machen Sie sich keine Gedanken, das kann jedem passieren. Ich ziehe Ihnen gleich frische Wäsche an.",
+      "example_en": "Don't worry, that can happen to anyone. I'll put fresh clothes on you right away.",
+      "note": "After incontinence: calm, matter-of-fact, no blame."
+    },
+    {
+      "id": "sp-d83",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Wann waren Sie zuletzt auf der Toilette?",
+      "en": "When did you last go to the toilet?",
+      "my": "နောက်ဆုံး အိမ်သာ ဘယ်တုန်းက သွားခဲ့လဲ။",
+      "example_de": "Wann waren Sie zuletzt auf der Toilette, ich meine, mit Stuhlgang?",
+      "example_en": "When did you last go to the toilet, I mean, for a bowel movement?",
+      "note": "Polite way to ask about stool; follow with consistency and colour."
+    },
+    {
+      "id": "sp-d84",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Haben Sie schon etwas getrunken?",
+      "en": "Have you had anything to drink yet?",
+      "my": "ရေ သောက်ပြီးပြီလား။",
+      "example_de": "Haben Sie heute schon etwas getrunken? Ihr Becher ist noch ganz voll.",
+      "example_en": "Have you had anything to drink yet today? Your cup is still full.",
+      "note": "Combine with a fluid-balance chart."
+    },
+    {
+      "id": "sp-d85",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Möchten Sie lieber Tee oder Wasser?",
+      "en": "Would you prefer tea or water?",
+      "my": "လက်ဖက်ရည် သောက်မလား ရေ သောက်မလား။",
+      "example_de": "Möchten Sie lieber Tee oder Wasser? Ich stelle es Ihnen hier hin, damit Sie es gut erreichen.",
+      "example_en": "Would you prefer tea or water? I'll put it here so you can reach it easily.",
+      "note": "Offering a choice raises fluid intake."
+    },
+    {
+      "id": "sp-d86",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ich setze Sie zum Essen auf.",
+      "en": "I'll sit you up for the meal.",
+      "my": "စားဖို့ ထထိုင်ခိုင်းမယ်။",
+      "example_de": "Das Mittagessen kommt gleich. Ich setze Sie zum Essen auf, dann verschlucken Sie sich nicht so leicht.",
+      "example_en": "Lunch is coming. I'll sit you up for the meal so you don't choke so easily.",
+      "note": "Upright position reduces aspiration risk."
+    },
+    {
+      "id": "sp-d87",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Soll ich Ihnen das Fleisch klein schneiden?",
+      "en": "Shall I cut the meat up for you?",
+      "my": "အသားကို သေးသေးလေး လှီးပေးရမလား။",
+      "example_de": "Mit der linken Hand ist das schwierig. Soll ich Ihnen das Fleisch klein schneiden?",
+      "example_en": "That's hard with your left hand. Shall I cut the meat up for you?",
+      "note": "Offer help without taking over (mundgerecht vorbereiten)."
+    },
+    {
+      "id": "sp-d88",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Lassen Sie sich Zeit.",
+      "en": "Take your time.",
+      "my": "အချိန်ယူပါ။",
+      "example_de": "Lassen Sie sich Zeit, wir haben keine Eile. Schlucken Sie erst, dann kommt der nächste Löffel.",
+      "example_en": "Take your time, there's no hurry. Swallow first, then the next spoonful.",
+      "note": "When helping with eating (Essen anreichen)."
+    },
+    {
+      "id": "sp-d89",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Wie viel haben Sie gegessen?",
+      "en": "How much did you eat?",
+      "my": "ဘယ်လောက် စားခဲ့လဲ။",
+      "example_de": "Wie viel haben Sie gegessen, ungefähr die Hälfte? Ich trage das ins Protokoll ein.",
+      "example_en": "How much did you eat, about half? I'll enter it in the chart.",
+      "note": "For the food chart: ein Viertel, die Hälfte, drei Viertel, alles."
+    },
+    {
+      "id": "sp-d90",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ich ziehe den Vorhang zu.",
+      "en": "I'll draw the curtain.",
+      "my": "လိုက်ကာ ဆွဲပိတ်ပေးမယ်။",
+      "example_de": "Ich ziehe den Vorhang zu, dann sieht Sie niemand beim Waschen.",
+      "example_en": "I'll draw the curtain so nobody sees you while washing.",
+      "note": "Privacy in a shared room."
+    },
+    {
+      "id": "sp-d91",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B2",
+      "register": "neutral",
+      "de": "Mir ist aufgefallen, dass …",
+      "en": "I've noticed that …",
+      "my": "… ဆိုတာ သတိထားမိတယ်။",
+      "example_de": "Mir ist beim Waschen aufgefallen, dass die Haut an der Ferse gerötet ist. Ich zeige es gleich der Kollegin.",
+      "example_en": "While washing I noticed the skin on the heel is red. I'll show it to my colleague.",
+      "note": "Reporting an observation made during basic care; good for handover."
+    },
+    {
+      "id": "sp-d92",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Haben Sie gut geschlafen?",
+      "en": "Did you sleep well?",
+      "my": "ကောင်းကောင်း အိပ်ပျော်ခဲ့လား။",
+      "example_de": "Guten Morgen! Haben Sie gut geschlafen, oder waren Sie nachts oft wach?",
+      "example_en": "Good morning! Did you sleep well, or were you awake a lot in the night?",
+      "note": "Opens the sleep assessment."
+    },
+    {
+      "id": "sp-d93",
+      "category": "Grundpflege at the bedside",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Brauchen Sie noch etwas für die Nacht?",
+      "en": "Do you need anything else for the night?",
+      "my": "ညအတွက် ဘာလိုသေးလဲ။",
+      "example_de": "Das Licht bleibt ein bisschen an, die Klingel liegt hier. Brauchen Sie noch etwas für die Nacht?",
+      "example_en": "The light stays on a little; the bell is here. Do you need anything else for the night?",
+      "note": "Evening round: bell, light, water, glasses, urinal within reach."
     }
   ],
   "repair": [
@@ -1292,6 +1580,34 @@
         "Ich kümmere mich darum"
       ],
       "model_answer": "Danke, dass Sie mich darauf ansprechen. Das tut mir leid, dass Ihr Vater so lange ohne Information warten musste. Es gab heute Morgen einen Notfall, und dadurch hat sich das Programm verschoben, aber Sie hätten trotzdem Bescheid bekommen müssen. Ich kümmere mich darum, dass das im Team besprochen wird, und melde mich bis heute Nachmittag bei Ihnen."
+    },
+    {
+      "id": "sp-p20",
+      "domain": "medical",
+      "cefr": "B1",
+      "seconds": 60,
+      "title": "Morning Care",
+      "instruction": "You start the morning wash with Herr Schulz (after a stroke, right side weak). Greet him, ask what he can do himself, protect his privacy, and say what you notice about his skin.",
+      "target_chunks": [
+        "Was möchten Sie selbst machen",
+        "Ich ziehe den Vorhang zu",
+        "Mir ist aufgefallen, dass"
+      ],
+      "model_answer": "Guten Morgen, Herr Schulz, ich bin Yamin. Ich würde Ihnen jetzt gern beim Waschen helfen. Was möchten Sie selbst machen? Das Gesicht und den linken Arm schaffen Sie bestimmt allein. Ich ziehe den Vorhang zu, damit niemand hereinschaut. Mir ist aufgefallen, dass die Haut an Ihrem Steiß etwas gerötet ist. Ich creme die Stelle ein und sage meiner Kollegin Bescheid, dann legen wir Sie öfter auf die Seite."
+    },
+    {
+      "id": "sp-p21",
+      "domain": "medical",
+      "cefr": "B1",
+      "seconds": 60,
+      "title": "Helping with a Meal",
+      "instruction": "Frau Berg (86, mild dementia) has hardly eaten. Sit her up, offer help in a respectful way, encourage drinking and say what you will document.",
+      "target_chunks": [
+        "Ich setze Sie zum Essen auf",
+        "Lassen Sie sich Zeit",
+        "Möchten Sie lieber Tee oder Wasser"
+      ],
+      "model_answer": "Frau Berg, das Mittagessen ist da. Ich setze Sie zum Essen auf, so können Sie besser schlucken. Heute gibt es Kartoffelbrei mit Gemüse. Soll ich Ihnen helfen, oder probieren Sie es erst allein? Lassen Sie sich Zeit, wir haben keine Eile. Möchten Sie lieber Tee oder Wasser dazu? Sie haben heute noch nicht viel getrunken. Ich schreibe nachher ins Protokoll, wie viel Sie gegessen und getrunken haben."
     }
   ]
 }
