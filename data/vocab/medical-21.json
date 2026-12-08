@@ -24,13 +24,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Durchblutung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3192,
+    "study_order": 3267,
     "zipf": 2.98
   },
   {
@@ -41,7 +42,7 @@
     "plural": "Frühschichten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "early shift",
     "meaning_my": "မနက်ဂျူတီ",
     "example_de": "Die Frühschicht beginnt bei uns im OP um halb sieben.",
@@ -58,13 +59,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Frühschicht",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3738,
+    "study_order": 3840,
     "zipf": 2.81
   },
   {
@@ -75,7 +77,7 @@
     "plural": "Stationsübergaben",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "ward handover",
     "meaning_my": "ဆောင်တာဝန်လွှဲပြောင်းခြင်း",
     "example_de": "Bei der Stationsübergabe werden nur die wichtigsten Informationen weitergegeben.",
@@ -98,7 +100,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3487,
+    "study_order": 3577,
     "zipf": 2.89
   },
   {
@@ -109,7 +111,7 @@
     "plural": "Übergabemodelle",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "handover model (e.g. SBAR)",
     "meaning_my": "လွှဲပြောင်းပုံစံ",
     "example_de": "Viele Kliniken nutzen SBAR als einheitliches Übergabemodell.",
@@ -132,7 +134,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3490,
+    "study_order": 3580,
     "zipf": 2.89
   },
   {
@@ -143,7 +145,7 @@
     "plural": "Leitlinien",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "(clinical) guideline",
     "meaning_my": "လမ်းညွှန်ချက်",
     "example_de": "Die Behandlung richtet sich nach der aktuellen Leitlinie.",
@@ -166,7 +168,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1539,
+    "study_order": 1584,
     "zipf": 3.59
   },
   {
@@ -177,7 +179,7 @@
     "plural": "Klinikstandards",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "hospital standard (SOP)",
     "meaning_my": "ဆေးရုံစံသတ်မှတ်ချက်",
     "example_de": "Laut Klinikstandard wird der Katheter nach drei Tagen überprüft.",
@@ -200,7 +202,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1880,
+    "study_order": 1938,
     "zipf": 3.44
   },
   {
@@ -234,7 +236,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9559,
+    "study_order": 9710,
     "zipf": 1.04
   },
   {
@@ -268,7 +270,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2857,
+    "study_order": 2939,
     "zipf": 3.09
   },
   {
@@ -302,7 +304,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3457,
+    "study_order": 3543,
     "zipf": 2.9
   },
   {
@@ -336,7 +338,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8604,
+    "study_order": 8759,
     "zipf": 1.41
   },
   {
@@ -370,7 +372,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6135,
+    "study_order": 6244,
     "zipf": 2.19
   },
   {
@@ -404,7 +406,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8243,
+    "study_order": 8386,
     "zipf": 1.54
   },
   {
@@ -412,7 +414,7 @@
     "type": "noun",
     "de": "Erstversorgung",
     "article": "die",
-    "plural": "–",
+    "plural": "Erstversorgungen",
     "cefr": "B2",
     "domain": "medical",
     "topic": "OR & Surgical Nursing",
@@ -438,7 +440,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4689,
+    "study_order": 4815,
     "zipf": 2.57
   },
   {
@@ -472,7 +474,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6734,
+    "study_order": 6857,
     "zipf": 2.02
   },
   {
@@ -483,7 +485,7 @@
     "plural": "Atemwege",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "airways (plural)",
     "meaning_my": "လေပြွန်လမ်းကြောင်း",
     "example_de": "Bei Bewusstlosigkeit müssen die Atemwege freigehalten werden.",
@@ -500,6 +502,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -507,7 +510,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2916,
+    "study_order": 2997,
     "zipf": 3.07,
     "plural_note": "plural only",
     "singular": "der Atemweg"
@@ -537,14 +540,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Sekret",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3798,
+    "study_order": 3898,
     "zipf": 2.8
   },
   {
@@ -572,6 +577,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -579,7 +585,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2198,
+    "study_order": 2262,
     "zipf": 3.32
   },
   {
@@ -610,8 +616,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5199,
-    "zipf": 2.44
+    "study_order": 5316,
+    "zipf": 2.44,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "id": "md-3685",
@@ -621,7 +631,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "metabolism",
     "meaning_my": "ဇီဝြဖစ်",
     "example_de": "Bei Fieber ist der Stoffwechsel gesteigert.",
@@ -644,7 +654,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1667,
+    "study_order": 1722,
     "zipf": 3.52
   },
   {
@@ -655,7 +665,7 @@
     "plural": "Rümpfe",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "trunk, torso",
     "meaning_my": "ကိုယ်ထည်",
     "example_de": "Bei der Lagerung muss der Rumpf stabil liegen.",
@@ -672,14 +682,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Rumpf",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1463,
+    "study_order": 1511,
     "zipf": 3.62
   },
   {
@@ -690,7 +702,7 @@
     "plural": "Extremitäten",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "limb, extremity",
     "meaning_my": "လက်ခြေ",
     "example_de": "Alle Extremitäten sind gut durchblutet und warm.",
@@ -707,14 +719,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Extremitäten",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2519,
+    "study_order": 2588,
     "zipf": 3.2
   },
   {
@@ -725,7 +739,7 @@
     "plural": "Wurmfortsätze",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "appendix",
     "meaning_my": "အူအတက်",
     "example_de": "Bei einer Blinddarmentzündung wird meist der Wurmfortsatz entfernt.",
@@ -749,7 +763,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6496,
+    "study_order": 6614,
     "zipf": 2.08
   },
   {
@@ -783,7 +797,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7929,
+    "study_order": 8067,
     "zipf": 1.65
   },
   {
@@ -817,7 +831,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10244,
+    "study_order": 10391,
     "zipf": 0.0
   },
   {
@@ -851,7 +865,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2784,
+    "study_order": 2864,
     "zipf": 3.11
   },
   {
@@ -885,7 +899,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8785,
+    "study_order": 8939,
     "zipf": 1.34
   },
   {
@@ -913,13 +927,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
+      "kik",
       "linie1"
     ],
     "cloze": "Schläuchen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 980,
+    "study_order": 1018,
     "zipf": 3.84
   },
   {
@@ -953,7 +969,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3230,
+    "study_order": 3303,
     "zipf": 2.97
   },
   {
@@ -987,7 +1003,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6640,
+    "study_order": 6759,
     "zipf": 2.05
   },
   {
@@ -1016,13 +1032,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Gips",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1768,
+    "study_order": 1823,
     "zipf": 3.47
   },
   {
@@ -1050,6 +1067,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1",
       "mib"
@@ -1058,7 +1076,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3879,
+    "study_order": 3982,
     "zipf": 2.78
   },
   {
@@ -1069,7 +1087,7 @@
     "plural": "Einstiche",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Care & Communication",
+    "topic": "Patient Communication",
     "meaning_en": "puncture, needle prick",
     "meaning_my": "အပ်ထိုးခြင်း",
     "example_de": "Sie spüren jetzt einen kleinen Einstich.",
@@ -1092,7 +1110,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4846,
+    "study_order": 4969,
     "zipf": 2.53
   },
   {
@@ -1126,7 +1144,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4090,
+    "study_order": 4203,
     "zipf": 2.72
   },
   {
@@ -1154,13 +1172,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Oberkörperhochlagerung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10247,
+    "study_order": 10394,
     "zipf": 0.0
   },
   {
@@ -1194,7 +1213,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4092,
+    "study_order": 4205,
     "zipf": 2.72
   },
   {
@@ -1228,7 +1247,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4096,
+    "study_order": 4207,
     "zipf": 2.72
   },
   {
@@ -1239,7 +1258,7 @@
     "plural": "Krankheitserreger",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "pathogen",
     "meaning_my": "ရောဂါပိုး",
     "example_de": "Über die Hände werden Krankheitserreger am häufigsten übertragen.",
@@ -1263,7 +1282,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3092,
+    "study_order": 3167,
     "zipf": 3.01
   },
   {
@@ -1274,7 +1293,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "antisepsis",
     "meaning_my": "ပိုးသတ်ခြင်း",
     "example_de": "Die Hautantisepsis vor der OP folgt einer festen Einwirkzeit.",
@@ -1297,7 +1316,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9093,
+    "study_order": 9241,
     "zipf": 1.22
   },
   {
@@ -1308,7 +1327,7 @@
     "plural": "Hygienevorschriften",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "hygiene regulation",
     "meaning_my": "သန့်ရှင်းရေးစည်းမျဉ်း",
     "example_de": "Die Hygienevorschriften gelten für alle, auch für Besucher.",
@@ -1332,7 +1351,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3980,
+    "study_order": 4087,
     "zipf": 2.75
   },
   {
@@ -1343,7 +1362,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Care & Communication",
+    "topic": "Patient Communication",
     "meaning_en": "privacy screen",
     "meaning_my": "ကာရံ",
     "example_de": "Stellen Sie bitte den Sichtschutz auf, bevor wir den Patienten waschen.",
@@ -1367,7 +1386,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3713,
+    "study_order": 3813,
     "zipf": 2.82
   },
   {
@@ -1378,7 +1397,7 @@
     "plural": "Spülräume",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "sluice room",
     "meaning_my": "ဆေးကြောခန်း",
     "example_de": "Die benutzte Bettpfanne kommt in den Spülraum.",
@@ -1401,7 +1420,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8537,
+    "study_order": 8695,
     "zipf": 1.43
   },
   {
@@ -1412,7 +1431,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "suspected infection",
     "meaning_my": "ပိုးဝင်သည်ဟု သံသယ",
     "example_de": "Bei Infektionsverdacht nehmen wir einen Abstrich.",
@@ -1435,7 +1454,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3258,
+    "study_order": 3337,
     "zipf": 2.96
   },
   {
@@ -1463,14 +1482,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Eiter",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3898,
+    "study_order": 4005,
     "zipf": 2.77
   },
   {
@@ -1498,13 +1519,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Koma",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1235,
+    "study_order": 1270,
     "zipf": 3.74
   },
   {
@@ -1532,13 +1554,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Trauma",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1006,
+    "study_order": 1043,
     "zipf": 3.83
   },
   {
@@ -1572,7 +1595,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4224,
+    "study_order": 4341,
     "zipf": 2.69
   },
   {
@@ -1606,7 +1629,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4099,
+    "study_order": 4212,
     "zipf": 2.72
   },
   {
@@ -1617,7 +1640,7 @@
     "plural": "Antibiotikaresistenzen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "antibiotic resistance",
     "meaning_my": "ပဋိဇီဝဆေးမတိုးခြင်း",
     "example_de": "Ungezielter Antibiotikaeinsatz fördert Antibiotikaresistenzen.",
@@ -1640,7 +1663,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5814,
+    "study_order": 5928,
     "zipf": 2.26
   },
   {
@@ -1668,14 +1691,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Medikation",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3051,
+    "study_order": 3128,
     "zipf": 3.02
   },
   {
@@ -1703,14 +1728,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Darreichungsform",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5697,
+    "study_order": 5810,
     "zipf": 2.29
   },
   {
@@ -1744,7 +1771,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7094,
+    "study_order": 7220,
     "zipf": 1.93
   },
   {
@@ -1778,7 +1805,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5595,
+    "study_order": 5706,
     "zipf": 2.33
   },
   {
@@ -1789,7 +1816,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "shift work",
     "meaning_my": "အလှည့်ကျအလုပ်",
     "example_de": "Schichtarbeit ist anstrengend, vor allem der Wechsel von Nacht- zu Frühdienst.",
@@ -1812,7 +1839,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4039,
+    "study_order": 4149,
     "zipf": 2.73
   },
   {
@@ -1823,7 +1850,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "part-time work",
     "meaning_my": "အချိန်ပိုင်းအလုပ်",
     "example_de": "Nach der Elternzeit möchte sie in Teilzeitarbeit zurückkehren.",
@@ -1846,7 +1873,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4155,
+    "study_order": 4264,
     "zipf": 2.71
   },
   {
@@ -1857,7 +1884,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "peak activity, rush",
     "meaning_my": "အလုပ်အရှုပ်ဆုံးအချိန်",
     "example_de": "Am Montagvormittag ist im OP immer Hochbetrieb.",
@@ -1880,7 +1907,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5960,
+    "study_order": 6071,
     "zipf": 2.23
   },
   {
@@ -1891,7 +1918,7 @@
     "plural": "Überlappungszeiten",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "shift overlap time",
     "meaning_my": "ဂျူတီထပ်ချိန်",
     "example_de": "Die Überlappungszeit zwischen Früh- und Spätdienst nutzen wir für die Übergabe.",
@@ -1914,7 +1941,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8274,
+    "study_order": 8417,
     "zipf": 1.53
   },
   {
@@ -1925,7 +1952,7 @@
     "plural": "Rettungsleitstellen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "emergency control centre",
     "meaning_my": "အရေးပေါ်ထိန်းချုပ်ရေးစင်တာ",
     "example_de": "Die Rettungsleitstelle kündigt einen Schwerverletzten an.",
@@ -1942,13 +1969,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
+      "kik",
       "linie1"
     ],
     "cloze": "Rettungsleitstelle",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5407,
+    "study_order": 5516,
     "zipf": 2.39
   },
   {
@@ -1959,7 +1988,7 @@
     "plural": "Seelsorger",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Care & Communication",
+    "topic": "Patient Communication",
     "meaning_en": "chaplain, pastoral carer",
     "meaning_my": "ဘာသာရေးစိတ်ဓာတ်ပံ့ပိုးသူ",
     "example_de": "Auf Wunsch kann die Familie mit einer Seelsorgerin sprechen.",
@@ -1983,7 +2012,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2241,
+    "study_order": 2305,
     "zipf": 3.3
   },
   {
@@ -1994,7 +2023,7 @@
     "plural": "Praxisanleiter",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "practical instructor, preceptor",
     "meaning_my": "လက်တွေ့သင်ကြားပေးသူ",
     "example_de": "Meine Praxisanleiterin hat mir die Instrumente Schritt für Schritt erklärt.",
@@ -2017,7 +2046,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8042,
+    "study_order": 8184,
     "zipf": 1.61
   },
   {
@@ -2028,7 +2057,7 @@
     "plural": "Debriefings",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "debriefing",
     "meaning_my": "ပြီးနောက် ပြန်လည်သုံးသပ်ခြင်း",
     "example_de": "Nach dem Notfall gab es ein kurzes Debriefing mit allen Beteiligten.",
@@ -2051,7 +2080,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7967,
+    "study_order": 8104,
     "zipf": 1.64
   },
   {
@@ -2062,7 +2091,7 @@
     "plural": "Funkrufe",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "pager call",
     "meaning_my": "pager ခေါ်ခြင်း",
     "example_de": "Ich erreiche den Oberarzt über seinen Funkruf.",
@@ -2085,7 +2114,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8788,
+    "study_order": 8941,
     "zipf": 1.34
   },
   {
@@ -2096,7 +2125,7 @@
     "plural": "Ereignishergänge",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "course of events",
     "meaning_my": "ဖြစ်စဉ်အစီအစဉ်",
     "example_de": "Schildern Sie den Ereignishergang bitte sachlich und ohne Schuldzuweisung.",
@@ -2116,7 +2145,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7254,
+    "study_order": 7387,
     "zipf": 1.88
   },
   {
@@ -2127,7 +2156,7 @@
     "plural": "Vorgesetzten",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "superior, line manager (adjectival noun)",
     "meaning_my": "အထက်လူကြီး",
     "example_de": "Bei Sicherheitsbedenken wenden Sie sich bitte an Ihre Vorgesetzte.",
@@ -2150,7 +2179,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 792,
+    "study_order": 834,
     "zipf": 3.97
   },
   {
@@ -2188,7 +2217,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2967,
+    "study_order": 3045,
     "zipf": 3.05
   },
   {
@@ -2203,7 +2232,7 @@
     "valency": "",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Care & Communication",
+    "topic": "Patient Communication",
     "meaning_en": "to dab, to blot",
     "meaning_my": "ဖိသုတ်သည်",
     "example_de": "Die Haut nach dem Waschen nur vorsichtig abtupfen, nicht reiben.",
@@ -2226,7 +2255,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6689,
+    "study_order": 6811,
     "zipf": 2.04
   },
   {
@@ -2241,7 +2270,7 @@
     "valency": "",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "to become infected",
     "meaning_my": "ပိုးကူးစက်ခံရသည်",
     "example_de": "Sie hat sich vermutlich im Krankenhaus infiziert.",
@@ -2264,7 +2293,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 952,
+    "study_order": 991,
     "zipf": 3.86
   },
   {
@@ -2299,7 +2328,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5567,
+    "study_order": 5679,
     "zipf": 2.34,
     "textbooks": [
       "fwt"
@@ -2340,7 +2369,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3094,
+    "study_order": 3170,
     "zipf": 3.01
   },
   {
@@ -2355,7 +2384,7 @@
     "valency": "",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Care & Communication",
+    "topic": "Patient Communication",
     "meaning_en": "to offer condolences",
     "meaning_my": "ဝမ်းနည်းကြောင်း ပြောသည်",
     "example_de": "Wir kondolieren den Angehörigen und geben ihnen Zeit zum Abschied.",
@@ -2375,7 +2404,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6787,
+    "study_order": 6908,
     "zipf": 2.01
   },
   {
@@ -2407,13 +2436,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "geschwollen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1771,
+    "study_order": 1825,
     "zipf": 3.47
   },
   {
@@ -2424,7 +2454,7 @@
     "superlative": "—",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "hospital-acquired",
     "meaning_my": "ဆေးရုံတွင်းဖြစ်ပွားသော",
     "example_de": "Händedesinfektion ist die wichtigste Maßnahme gegen nosokomiale Infektionen.",
@@ -2441,6 +2471,7 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1",
       "mib"
     ],
@@ -2448,7 +2479,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6464,
+    "study_order": 6583,
     "zipf": 2.09
   },
   {
@@ -2459,7 +2490,7 @@
     "superlative": "—",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "infectious",
     "meaning_my": "ကူးစက်တတ်သော",
     "example_de": "Potenziell infektiöses Material wird in gelbe Säcke entsorgt.",
@@ -2482,7 +2513,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3196,
+    "study_order": 3270,
     "zipf": 2.98
   },
   {
@@ -2510,13 +2541,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "kik",
       "linie1"
     ],
     "cloze": "konservativ",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 260,
+    "study_order": 282,
     "zipf": 4.5
   },
   {
@@ -2550,7 +2582,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1348,
+    "study_order": 1386,
     "zipf": 3.68
   },
   {
@@ -2561,7 +2593,7 @@
     "superlative": "—",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Hygiene & Infection",
+    "topic": "Hygiene & Infection Control",
     "meaning_en": "immunocompromised",
     "meaning_my": "ကိုယ်ခံအားကျသော",
     "example_de": "Immungeschwächte Patienten werden besonders geschützt.",
@@ -2578,13 +2610,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Immungeschwächte",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7693,
+    "study_order": 7828,
     "zipf": 1.74
   },
   {
@@ -2612,13 +2645,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "prophylaktisch",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3419,
+    "study_order": 3507,
     "zipf": 2.91
   },
   {
@@ -2646,6 +2680,7 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -2653,7 +2688,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2373,
+    "study_order": 2441,
     "zipf": 3.25
   },
   {
@@ -2681,13 +2716,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "kik",
       "linie1"
     ],
     "cloze": "verheilt",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2948,
+    "study_order": 3027,
     "zipf": 3.06
   },
   {
@@ -2716,13 +2752,14 @@
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "mazeriert",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8666,
+    "study_order": 8822,
     "zipf": 1.39
   },
   {
@@ -2733,7 +2770,7 @@
     "superlative": "—",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "qualified (passed the state exam)",
     "meaning_my": "စာမေးပွဲအောင် လက်မှတ်ရ",
     "example_de": "Für diese Aufgabe brauchen wir eine examinierte Pflegefachkraft.",
@@ -2757,7 +2794,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4572,
+    "study_order": 4694,
     "zipf": 2.61
   },
   {
@@ -2768,7 +2805,7 @@
     "superlative": "—",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "alongside work, part-time (training)",
     "meaning_my": "အလုပ်လုပ်ရင်း",
     "example_de": "Die Fachweiterbildung läuft berufsbegleitend über zwei Jahre.",
@@ -2791,7 +2828,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2680,
+    "study_order": 2763,
     "zipf": 3.14
   }
 ]

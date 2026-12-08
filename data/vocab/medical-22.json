@@ -7,7 +7,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "basic nursing care (washing, dressing, eating, toileting, mobility)",
     "meaning_my": "အခြေခံသူနာပြုစောင့်ရှောက်မှု",
     "example_de": "Die Grundpflege übernehmen wir heute komplett, weil der Patient noch sehr schwach ist.",
@@ -24,6 +24,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "linie1"
     ],
@@ -31,7 +32,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7035,
+    "study_order": 7160,
     "zipf": 1.94
   },
   {
@@ -46,7 +47,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "to wash",
     "meaning_my": "ဆေးကြောသည်၊ ရေချိုးပေးသည်",
     "example_de": "Ich wasche Ihnen jetzt den Rücken, das Gesicht machen Sie bitte selbst.",
@@ -63,14 +64,16 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "wasche",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 369,
+    "study_order": 403,
     "zipf": 4.37
   },
   {
@@ -81,7 +84,7 @@
     "plural": "Ganzkörperwäschen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "full-body wash, bed bath",
     "meaning_my": "ခန္ဓာကိုယ်တစ်ခုလုံး ဆေးကြောခြင်း",
     "example_de": "Bei der Ganzkörperwäsche beobachten wir gleichzeitig die Haut.",
@@ -104,7 +107,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8135,
+    "study_order": 8279,
     "zipf": 1.58
   },
   {
@@ -115,7 +118,7 @@
     "plural": "Teilkörperwäschen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "partial wash",
     "meaning_my": "တစ်စိတ်တစ်ပိုင်း ဆေးကြောခြင်း",
     "example_de": "Heute reicht eine Teilkörperwäsche, morgen darf sie duschen.",
@@ -138,7 +141,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10250,
+    "study_order": 10399,
     "zipf": 0.0
   },
   {
@@ -149,7 +152,7 @@
     "plural": "Einmalwaschlappen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "disposable washcloth",
     "meaning_my": "တစ်ခါသုံး ပုဝါ",
     "example_de": "Für den Intimbereich nehmen wir einen Einmalwaschlappen.",
@@ -166,6 +169,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
       "linie1"
@@ -174,7 +178,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6590,
+    "study_order": 6710,
     "zipf": 2.06
   },
   {
@@ -185,7 +189,7 @@
     "plural": "Waschlotionen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "body wash lotion",
     "meaning_my": "ကိုယ်ဆေးလိုးရှင်း",
     "example_de": "Bei trockener Haut verwenden wir eine rückfettende Waschlotion.",
@@ -202,6 +206,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt"
     ],
@@ -209,7 +214,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9328,
+    "study_order": 9475,
     "zipf": 1.13
   },
   {
@@ -220,7 +225,7 @@
     "plural": "Hautcremes",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "skin cream",
     "meaning_my": "အရေပြားခရင်မ်",
     "example_de": "Nach dem Waschen creme ich die trockenen Stellen mit Hautcreme ein.",
@@ -237,13 +242,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "kik"
     ],
     "cloze": "Hautcreme",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5962,
+    "study_order": 6074,
     "zipf": 2.23
   },
   {
@@ -254,7 +260,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "dentures, dental prosthesis",
     "meaning_my": "သွားတု",
     "example_de": "Der Zahnersatz wird abends gereinigt und in einem Becher aufbewahrt.",
@@ -271,13 +277,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus"
     ],
     "cloze": "Zahnersatz",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3035,
+    "study_order": 3112,
     "zipf": 3.03
   },
   {
@@ -288,7 +295,7 @@
     "plural": "Haftcremes",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "denture adhesive",
     "meaning_my": "သွားတုကပ်ဆေး",
     "example_de": "Ohne Haftcreme sitzt ihre Prothese beim Essen nicht fest.",
@@ -311,7 +318,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8507,
+    "study_order": 8665,
     "zipf": 1.44
   },
   {
@@ -322,7 +329,7 @@
     "plural": "Mundpflegestäbchen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "mouth care swab",
     "meaning_my": "ပါးစပ်သန့်ရှင်းရေးတုတ်",
     "example_de": "Mit dem Mundpflegestäbchen befeuchte ich die Lippen und die Mundschleimhaut.",
@@ -346,7 +353,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9710,
+    "study_order": 9866,
     "zipf": 0.8
   },
   {
@@ -357,7 +364,7 @@
     "plural": "Nagelscheren",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "nail scissors",
     "meaning_my": "လက်သည်းညှပ်ကတ်ကြေး",
     "example_de": "Bei Diabetikern schneiden wir die Nägel nicht mit der Nagelschere.",
@@ -382,7 +389,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6239,
+    "study_order": 6353,
     "zipf": 2.16
   },
   {
@@ -393,7 +400,7 @@
     "plural": "Nagelfeilen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "nail file",
     "meaning_my": "လက်သည်းတိုက်ဖိုင်",
     "example_de": "Die Fußnägel werden vorsichtig mit der Nagelfeile gekürzt.",
@@ -418,7 +425,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6213,
+    "study_order": 6329,
     "zipf": 2.17
   },
   {
@@ -429,7 +436,7 @@
     "plural": "Kämme",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "comb",
     "meaning_my": "ဘီး",
     "example_de": "Darf ich Ihnen die Haare kämmen? Ihr Kamm liegt im Nachttisch.",
@@ -446,14 +453,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
+      "kik",
       "linie1"
     ],
     "cloze": "Kamm",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1350,
+    "study_order": 1389,
     "zipf": 3.68
   },
   {
@@ -464,7 +473,7 @@
     "plural": "Duschstühle",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "shower chair",
     "meaning_my": "ရေချိုးကုလားထိုင်",
     "example_de": "Zum Duschen setzen wir Sie sicher auf den Duschstuhl.",
@@ -487,7 +496,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7349,
+    "study_order": 7482,
     "zipf": 1.85
   },
   {
@@ -498,7 +507,7 @@
     "plural": "Waschbecken",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "washbasin",
     "meaning_my": "လက်ဆေးကန်",
     "example_de": "Möchten Sie sich am Waschbecken waschen? Ich helfe Ihnen beim Aufstehen.",
@@ -516,6 +525,7 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
+      "kik",
       "linie1",
       "mib"
     ],
@@ -523,7 +533,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1953,
+    "study_order": 2013,
     "zipf": 3.41
   },
   {
@@ -534,7 +544,7 @@
     "plural": "Bademäntel",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "bathrobe",
     "meaning_my": "ရေချိုးဝတ်ရုံ",
     "example_de": "Ziehen Sie bitte Ihren Bademantel an, auf dem Flur ist es kühl.",
@@ -551,13 +561,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "kik"
     ],
     "cloze": "Bademantel",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2267,
+    "study_order": 2336,
     "zipf": 3.29
   },
   {
@@ -568,7 +579,7 @@
     "plural": "Schlafanzüge",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "pyjamas",
     "meaning_my": "ညဝတ်အင်္ကျီ",
     "example_de": "Ihre Tochter bringt morgen einen frischen Schlafanzug mit.",
@@ -585,13 +596,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "b1b2",
+      "fokus",
+      "kik"
     ],
     "cloze": "Schlafanzug",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2454,
+    "study_order": 2520,
     "zipf": 3.22
   },
   {
@@ -602,7 +615,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "underwear",
     "meaning_my": "အတွင်းခံ",
     "example_de": "Vor der Operation bitte die Unterwäsche ausziehen.",
@@ -619,13 +632,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "kik"
     ],
     "cloze": "Unterwäsche",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1207,
+    "study_order": 1241,
     "zipf": 3.75
   },
   {
@@ -636,7 +650,7 @@
     "plural": "Anziehhilfen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "dressing aid",
     "meaning_my": "အဝတ်ဝတ်ကူကိရိယာ",
     "example_de": "Mit der Anziehhilfe kann er die Kompressionsstrümpfe selbst anziehen.",
@@ -659,7 +673,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9742,
+    "study_order": 9900,
     "zipf": 0.71
   },
   {
@@ -670,7 +684,7 @@
     "plural": "Schuhlöffel",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "shoehorn",
     "meaning_my": "ဖိနပ်စီးကူ",
     "example_de": "Nach der Hüft-OP benutzen Sie einen langen Schuhlöffel, damit Sie sich nicht bücken müssen.",
@@ -693,7 +707,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7761,
+    "study_order": 7898,
     "zipf": 1.72
   },
   {
@@ -708,7 +722,7 @@
     "valency": "",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "to dress (someone)",
     "meaning_my": "အဝတ်ဝတ်ပေးသည်",
     "example_de": "Beim Ankleiden fangen wir immer mit dem betroffenen Arm an.",
@@ -726,13 +740,14 @@
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Ankleiden",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4692,
+    "study_order": 4817,
     "zipf": 2.57
   },
   {
@@ -747,7 +762,7 @@
     "valency": "",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "to undress (someone)",
     "meaning_my": "အဝတ်ချွတ်ပေးသည်",
     "example_de": "Beim Auskleiden beginnt man mit dem gesunden Arm.",
@@ -770,7 +785,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3527,
+    "study_order": 3622,
     "zipf": 2.88
   },
   {
@@ -781,7 +796,7 @@
     "plural": "Bettdecken",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "duvet, blanket",
     "meaning_my": "စောင်",
     "example_de": "Ist Ihnen kalt? Ich hole Ihnen noch eine zweite Bettdecke.",
@@ -798,15 +813,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Bettdecke",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2538,
+    "study_order": 2607,
     "zipf": 3.19
   },
   {
@@ -817,7 +834,7 @@
     "plural": "Kopfkissen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "pillow",
     "meaning_my": "ခေါင်းအုံး",
     "example_de": "Ich lege Ihnen ein zweites Kopfkissen in den Rücken.",
@@ -834,14 +851,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Kopfkissen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2492,
+    "study_order": 2558,
     "zipf": 3.21
   },
   {
@@ -852,7 +871,7 @@
     "plural": "Bettlaken",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "bed sheet",
     "meaning_my": "အိပ်ရာခင်း",
     "example_de": "Das Bettlaken muss faltenfrei sein, sonst entstehen Druckstellen.",
@@ -869,6 +888,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt"
     ],
@@ -876,7 +896,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3609,
+    "study_order": 3706,
     "zipf": 2.85
   },
   {
@@ -887,7 +907,7 @@
     "plural": "Unterlagen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "underpad, incontinence pad (bed)",
     "meaning_my": "အိပ်ရာခံပြား",
     "example_de": "Wir legen eine saugfähige Unterlage ins Bett.",
@@ -904,15 +924,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "mib"
     ],
     "cloze": "Unterlage",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2540,
+    "study_order": 2608,
     "zipf": 3.19
   },
   {
@@ -927,7 +949,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "to make up (a bed), to put a cover on",
     "meaning_my": "အိပ်ရာခင်းလဲသည်",
     "example_de": "Das Bett wird nach der Entlassung frisch bezogen.",
@@ -944,14 +966,16 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "bezogen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 103,
+    "study_order": 120,
     "zipf": 4.77
   },
   {
@@ -966,7 +990,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "to shake up, to plump (pillow)",
     "meaning_my": "ခါပေးသည်",
     "example_de": "Soll ich Ihnen das Kissen aufschütteln?",
@@ -983,14 +1007,16 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
+      "kik",
       "linie1"
     ],
     "cloze": "aufschütteln",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7458,
+    "study_order": 7591,
     "zipf": 1.81
   },
   {
@@ -1005,7 +1031,7 @@
     "valency": "",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "to bed, to make the bed with the patient in it",
     "meaning_my": "လူနာကို အိပ်ရာပြင်ပေးသည်",
     "example_de": "Wir betten die Patientin zu zweit, damit es schnell geht.",
@@ -1025,8 +1051,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 738,
-    "zipf": 4.01
+    "study_order": 782,
+    "zipf": 4.01,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "id": "md-3777",
@@ -1036,7 +1066,7 @@
     "plural": "Nachttische",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "bedside table",
     "meaning_my": "ကုတင်ဘေးစားပွဲ",
     "example_de": "Ich stelle Ihnen das Wasser auf den Nachttisch, in Reichweite.",
@@ -1053,15 +1083,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Nachttisch",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3001,
+    "study_order": 3080,
     "zipf": 3.04
   },
   {
@@ -1072,7 +1104,7 @@
     "plural": "Aufrichtebügel",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "overhead trapeze (bed handle)",
     "meaning_my": "ကုတင်အပေါ်က လက်ကိုင်",
     "example_de": "Ziehen Sie sich am Aufrichtebügel hoch, ich helfe von unten.",
@@ -1095,7 +1127,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10253,
+    "study_order": 10401,
     "zipf": 0.0
   },
   {
@@ -1106,7 +1138,7 @@
     "plural": "Haltestangen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "grab bar",
     "meaning_my": "လက်ကိုင်တန်း",
     "example_de": "Halten Sie sich an der Haltestange neben der Toilette fest.",
@@ -1129,7 +1161,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6920,
+    "study_order": 7035,
     "zipf": 1.98
   },
   {
@@ -1140,7 +1172,7 @@
     "plural": "Gehstöcke",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "walking stick",
     "meaning_my": "တုတ်ကောက်",
     "example_de": "Den Gehstock nehmen Sie in die Hand auf der gesunden Seite.",
@@ -1157,15 +1189,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Gehstock",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4303,
+    "study_order": 4423,
     "zipf": 2.67
   },
   {
@@ -1176,7 +1210,7 @@
     "plural": "Gehwagen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "walking frame, walker",
     "meaning_my": "လမ်းလျှောက်ကူ",
     "example_de": "Die ersten Schritte machen Sie mit dem Gehwagen.",
@@ -1193,14 +1227,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
+      "kik",
       "linie1"
     ],
     "cloze": "Gehwagen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7716,
+    "study_order": 7851,
     "zipf": 1.73
   },
   {
@@ -1211,7 +1247,7 @@
     "plural": "Krücken",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "crutch",
     "meaning_my": "ချိုင်းထောက်",
     "example_de": "Nach der Knie-OP gehen Sie zunächst an zwei Krücken.",
@@ -1230,6 +1266,7 @@
     "textbooks": [
       "fokus",
       "fwt",
+      "kik",
       "linie1",
       "mib"
     ],
@@ -1237,7 +1274,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2167,
+    "study_order": 2233,
     "zipf": 3.33
   },
   {
@@ -1248,7 +1285,7 @@
     "plural": "Hüftprotektoren",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "hip protector",
     "meaning_my": "တင်ပါးဆုံကာကွယ်ပစ္စည်း",
     "example_de": "Wegen der hohen Sturzgefahr trägt sie einen Hüftprotektor.",
@@ -1272,7 +1309,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8105,
+    "study_order": 8250,
     "zipf": 1.59
   },
   {
@@ -1283,7 +1320,7 @@
     "plural": "Stolperfallen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "tripping hazard",
     "meaning_my": "ခလုတ်တိုက်နိုင်သည့်အရာ",
     "example_de": "Kabel auf dem Boden sind gefährliche Stolperfallen.",
@@ -1300,13 +1337,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus"
     ],
     "cloze": "Stolperfallen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5204,
+    "study_order": 5318,
     "zipf": 2.44
   },
   {
@@ -1317,7 +1355,7 @@
     "plural": "Bettpfannen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "bedpan",
     "meaning_my": "အိပ်ရာဆီးခွက်",
     "example_de": "Brauchen Sie die Bettpfanne oder schaffen Sie es zur Toilette?",
@@ -1334,15 +1372,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Bettpfanne",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7970,
+    "study_order": 8106,
     "zipf": 1.64
   },
   {
@@ -1353,7 +1393,7 @@
     "plural": "Toilettengänge",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "going to the toilet",
     "meaning_my": "အိမ်သာသွားခြင်း",
     "example_de": "Beim Toilettengang begleiten wir ihn, weil er unsicher geht.",
@@ -1370,15 +1410,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Toilettengang",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5009,
+    "study_order": 5129,
     "zipf": 2.49
   },
   {
@@ -1389,7 +1431,7 @@
     "plural": "Inkontinenzvorlagen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "incontinence pad",
     "meaning_my": "ဆီးမထိန်းနိုင်သူသုံး အောက်ခံ",
     "example_de": "Die Inkontinenzvorlage wird bei jedem Toilettengang kontrolliert.",
@@ -1406,6 +1448,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -1413,7 +1456,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7568,
+    "study_order": 7700,
     "zipf": 1.78
   },
   {
@@ -1428,7 +1471,7 @@
     "valency": "",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "to wet oneself",
     "meaning_my": "ဆီးထွက်သွားသည်",
     "example_de": "Die Patientin hat nachts eingenässt; wir beziehen das Bett und sprechen das sensibel an.",
@@ -1452,7 +1495,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6827,
+    "study_order": 6947,
     "zipf": 2.0
   },
   {
@@ -1463,7 +1506,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "passing urine",
     "meaning_my": "ဆီးသွားခြင်း",
     "example_de": "Haben Sie Schmerzen beim Wasserlassen?",
@@ -1480,14 +1523,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Wasserlassen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6090,
+    "study_order": 6201,
     "zipf": 2.2
   },
   {
@@ -1498,7 +1543,7 @@
     "plural": "Schnabelbecher",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "sippy cup (spouted cup)",
     "meaning_my": "နှုတ်သီးပါခွက်",
     "example_de": "Mit dem Schnabelbecher kann sie im Liegen trinken, ohne sich zu verschlucken.",
@@ -1515,14 +1560,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Schnabelbecher",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4451,
+    "study_order": 4570,
     "zipf": 2.64
   },
   {
@@ -1533,7 +1580,7 @@
     "plural": "Strohhalme",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "drinking straw",
     "meaning_my": "ပိုက်",
     "example_de": "Möchten Sie einen Strohhalm zum Trinken?",
@@ -1550,13 +1597,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "b1b2",
+      "fokus",
+      "kik"
     ],
     "cloze": "Strohhalm",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2104,
+    "study_order": 2171,
     "zipf": 3.35
   },
   {
@@ -1567,7 +1616,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "fluid intake",
     "meaning_my": "အရည်သောက်သုံးမှု",
     "example_de": "Die Flüssigkeitszufuhr dokumentieren wir im Trinkprotokoll.",
@@ -1590,7 +1639,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5526,
+    "study_order": 5633,
     "zipf": 2.35
   },
   {
@@ -1601,7 +1650,7 @@
     "plural": "Einfuhrpläne",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "fluid intake plan",
     "meaning_my": "အရည်သောက်အစီအစဉ်",
     "example_de": "Laut Einfuhrplan soll er bis mittags einen Liter trinken.",
@@ -1625,7 +1674,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5529,
+    "study_order": 5637,
     "zipf": 2.35
   },
   {
@@ -1636,7 +1685,7 @@
     "plural": "Zwischenmahlzeiten",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "snack between meals",
     "meaning_my": "အကြားစာ",
     "example_de": "Bei Diabetes kann eine Zwischenmahlzeit am Nachmittag sinnvoll sein.",
@@ -1659,7 +1708,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5858,
+    "study_order": 5970,
     "zipf": 2.25
   },
   {
@@ -1670,7 +1719,7 @@
     "plural": "Hauptmahlzeiten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "main meal",
     "meaning_my": "အဓိကထမင်းစား",
     "example_de": "Das Mittagessen ist im Krankenhaus die Hauptmahlzeit.",
@@ -1694,7 +1743,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5739,
+    "study_order": 5852,
     "zipf": 2.28
   },
   {
@@ -1705,7 +1754,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "diet, food (in hospital)",
     "meaning_my": "အစားအစာ",
     "example_de": "Nach der Darm-OP bekommt er zunächst leichte Kost.",
@@ -1722,13 +1771,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "b1b2",
+      "fokus",
+      "kik"
     ],
     "cloze": "Kost",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1416,
+    "study_order": 1456,
     "zipf": 3.65
   },
   {
@@ -1739,7 +1790,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "step-up diet (after surgery/illness)",
     "meaning_my": "တဖြည်းဖြည်း တိုးကျွေးသည့်အစာ",
     "example_de": "Ab morgen beginnt die Aufbaukost mit Tee und Zwieback.",
@@ -1758,13 +1809,14 @@
     "textbooks": [
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Aufbaukost",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4410,
+    "study_order": 4529,
     "zipf": 2.65
   },
   {
@@ -1775,7 +1827,7 @@
     "superlative": "—",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "bite-sized",
     "meaning_my": "တစ်ကိုက်စာ",
     "example_de": "Ich schneide Ihnen das Fleisch mundgerecht.",
@@ -1799,7 +1851,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5818,
+    "study_order": 5931,
     "zipf": 2.26
   },
   {
@@ -1810,7 +1862,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "food intake",
     "meaning_my": "အစာစားသုံးမှု",
     "example_de": "Die Nahrungsaufnahme ist seit Tagen reduziert, sie isst nur die Hälfte.",
@@ -1827,6 +1879,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1",
       "mib"
@@ -1835,7 +1888,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2875,
+    "study_order": 2958,
     "zipf": 3.08
   },
   {
@@ -1846,7 +1899,7 @@
     "plural": "Hilfestellungen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "assistance, support",
     "meaning_my": "အကူအညီ",
     "example_de": "Beim Essen braucht er nur etwas Hilfestellung, das Brot schneide ich ihm.",
@@ -1869,7 +1922,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1938,
+    "study_order": 1999,
     "zipf": 3.42
   },
   {
@@ -1880,7 +1933,7 @@
     "superlative": "—",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "dependent (not independent)",
     "meaning_my": "ကိုယ်တိုင် မလုပ်နိုင်သော",
     "example_de": "Seit dem Schlaganfall ist sie bei der Körperpflege unselbstständig.",
@@ -1903,7 +1956,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4887,
+    "study_order": 5009,
     "zipf": 2.52
   },
   {
@@ -1931,15 +1984,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Fieber",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 626,
+    "study_order": 663,
     "zipf": 4.1
   },
   {
@@ -1967,15 +2022,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Puls",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 761,
+    "study_order": 803,
     "zipf": 3.99
   },
   {
@@ -2003,15 +2060,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Blutdruck",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1170,
+    "study_order": 1201,
     "zipf": 3.77
   },
   {
@@ -2039,13 +2098,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
+      "kik",
       "linie1"
     ],
     "cloze": "Thermometer",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2107,
+    "study_order": 2175,
     "zipf": 3.35
   },
   {
@@ -2073,15 +2134,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Ohrthermometer",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5533,
+    "study_order": 5641,
     "zipf": 2.35
   },
   {
@@ -2109,13 +2172,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "b1b2",
+      "fokus",
+      "kik"
     ],
     "cloze": "Fieberkurve",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6831,
+    "study_order": 6951,
     "zipf": 2.0
   },
   {
@@ -2146,7 +2211,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1034,
+    "study_order": 1071,
     "zipf": 3.82
   },
   {
@@ -2177,8 +2242,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9801,
-    "zipf": 0.53
+    "study_order": 9960,
+    "zipf": 0.53,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-3810",
@@ -2205,13 +2273,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Blutdruckmessung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5780,
+    "study_order": 5896,
     "zipf": 2.27
   },
   {
@@ -2239,14 +2308,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
+      "kik",
       "linie1"
     ],
     "cloze": "Blutdruckmessgerät",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5965,
+    "study_order": 6076,
     "zipf": 2.23
   },
   {
@@ -2280,7 +2351,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8469,
+    "study_order": 8623,
     "zipf": 1.46
   },
   {
@@ -2288,10 +2359,10 @@
     "type": "noun",
     "de": "Hautzustand",
     "article": "der",
-    "plural": "–",
+    "plural": "Hautzustände",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "skin condition",
     "meaning_my": "အရေပြားအခြေအနေ",
     "example_de": "Den Hautzustand dokumentieren wir bei jeder Ganzkörperwäsche.",
@@ -2308,6 +2379,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "linie1"
     ],
@@ -2315,7 +2387,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9429,
+    "study_order": 9572,
     "zipf": 1.09
   },
   {
@@ -2326,7 +2398,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "skin observation",
     "meaning_my": "အရေပြားစောင့်ကြည့်ခြင်း",
     "example_de": "Bei der Hautbeobachtung fällt mir eine Rötung am Steißbein auf.",
@@ -2346,7 +2418,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2879,
+    "study_order": 2961,
     "zipf": 3.08
   },
   {
@@ -2357,7 +2429,7 @@
     "plural": "Intimbereiche",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "genital area",
     "meaning_my": "လျှို့ဝှက်အင်္ဂါနေရာ",
     "example_de": "Den Intimbereich möchte sie lieber selbst waschen.",
@@ -2374,14 +2446,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
+      "kik",
       "linie1"
     ],
     "cloze": "Intimbereich",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4229,
+    "study_order": 4344,
     "zipf": 2.69
   },
   {
@@ -2392,7 +2466,7 @@
     "plural": "Haarwäschen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "hair wash",
     "meaning_my": "ခေါင်းလျှော်ခြင်း",
     "example_de": "Eine Haarwäsche im Bett geht mit dem aufblasbaren Becken ganz gut.",
@@ -2412,8 +2486,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8277,
-    "zipf": 1.53
+    "study_order": 8419,
+    "zipf": 1.53,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-3817",
@@ -2423,7 +2500,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "foot care, chiropody",
     "meaning_my": "ခြေထောက်ထိန်းသိမ်းခြင်း",
     "example_de": "Bei Diabetikern übernimmt die Fußpflege eine Fachkraft.",
@@ -2443,8 +2520,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4576,
-    "zipf": 2.61
+    "study_order": 4696,
+    "zipf": 2.61,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "id": "md-3818",
@@ -2454,7 +2535,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "lip care",
     "meaning_my": "နှုတ်ခမ်းထိန်းသိမ်းခြင်း",
     "example_de": "Bei Sauerstoffgabe ist Lippenpflege wichtig, weil die Lippen schnell austrocknen.",
@@ -2474,7 +2555,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7227,
+    "study_order": 7358,
     "zipf": 1.89
   },
   {
@@ -2485,7 +2566,7 @@
     "plural": "Zahnpasten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "toothpaste",
     "meaning_my": "သွားတိုက်ဆေး",
     "example_de": "Haben Sie Zahnbürste und Zahnpasta dabei, oder soll ich Ihnen welche bringen?",
@@ -2505,8 +2586,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2170,
-    "zipf": 3.33
+    "study_order": 2236,
+    "zipf": 3.33,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-3820",
@@ -2516,7 +2600,7 @@
     "plural": "Mundspülungen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "mouthwash, mouth rinse",
     "meaning_my": "ပါးစပ်ဆေးရည်",
     "example_de": "Nach dem Erbrechen bieten wir eine Mundspülung an.",
@@ -2533,13 +2617,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "linie1"
     ],
     "cloze": "Mundspülung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5783,
+    "study_order": 5898,
     "zipf": 2.27
   },
   {
@@ -2550,7 +2635,7 @@
     "plural": "Rasierer",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "razor, shaver",
     "meaning_my": "မုတ်ဆိတ်ရိတ်စက်",
     "example_de": "Mit dem elektrischen Rasierer kann er sich wieder selbst rasieren.",
@@ -2568,13 +2653,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Rasierer",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2969,
+    "study_order": 3049,
     "zipf": 3.05
   },
   {
@@ -2585,7 +2671,7 @@
     "plural": "Haarbürsten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "hairbrush",
     "meaning_my": "ဆံပင်ဘီးဘရပ်ရှ်",
     "example_de": "Die Haarbürste liegt im Kulturbeutel.",
@@ -2605,8 +2691,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5273,
-    "zipf": 2.42
+    "study_order": 5386,
+    "zipf": 2.42,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-3823",
@@ -2616,7 +2705,7 @@
     "plural": "Duschgels",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "shower gel",
     "meaning_my": "ရေချိုးဂျယ်",
     "example_de": "Ihr eigenes Duschgel dürfen Sie natürlich gern benutzen.",
@@ -2639,7 +2728,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2825,
+    "study_order": 2906,
     "zipf": 3.1
   },
   {
@@ -2650,7 +2739,7 @@
     "plural": "Hygieneartikel",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "toiletries, hygiene item",
     "meaning_my": "တစ်ကိုယ်ရေသန့်ရှင်းရေးပစ္စည်း",
     "example_de": "Ihre Angehörigen können Ihnen Hygieneartikel von zu Hause mitbringen.",
@@ -2670,7 +2759,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4807,
+    "study_order": 4934,
     "zipf": 2.54
   },
   {
@@ -2681,7 +2770,7 @@
     "plural": "Duschen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "shower",
     "meaning_my": "ရေပန်း",
     "example_de": "Ich begleite Sie zur Dusche und warte vor der Tür.",
@@ -2701,8 +2790,11 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 309,
-    "zipf": 4.44
+    "study_order": 342,
+    "zipf": 4.44,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-3826",
@@ -2716,7 +2808,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "to shower",
     "meaning_my": "ရေချိုးသည်",
     "example_de": "Möchten Sie heute duschen oder lieber am Waschbecken waschen?",
@@ -2733,13 +2825,14 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "kik",
       "linie1"
     ],
     "cloze": "duschen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 601,
+    "study_order": 639,
     "zipf": 4.11
   },
   {
@@ -2754,7 +2847,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "to get up, stand up",
     "meaning_my": "ထသည်",
     "example_de": "Bitte stehen Sie heute nur mit Begleitung auf.",
@@ -2771,14 +2864,16 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "stehen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 397,
+    "study_order": 430,
     "zipf": 4.32
   },
   {
@@ -2793,7 +2888,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "to help (someone) up",
     "meaning_my": "ထူပေးသည်",
     "example_de": "Warten Sie, ich helfe Ihnen auf.",
@@ -2816,7 +2911,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5786,
+    "study_order": 5901,
     "zipf": 2.27
   },
   {
@@ -2831,7 +2926,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "to sit (someone) up",
     "meaning_my": "ထထိုင်စေသည်",
     "example_de": "Wir setzen den Patienten zum Essen im Bett auf.",
@@ -2848,6 +2943,7 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -2855,7 +2951,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 863,
+    "study_order": 900,
     "zipf": 3.94
   },
   {
@@ -2870,7 +2966,7 @@
     "valency": "",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "to bend down (sich bücken)",
     "meaning_my": "ကုန်းသည်",
     "example_de": "Nach der Hüftoperation sollten Sie sich nicht tief bücken.",
@@ -2893,7 +2989,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2340,
+    "study_order": 2408,
     "zipf": 3.26
   },
   {
@@ -2904,7 +3000,7 @@
     "plural": "Bettkanten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "edge of the bed",
     "meaning_my": "အိပ်ရာအစွန်း",
     "example_de": "Setzen Sie sich erst einmal an die Bettkante, damit der Kreislauf mitkommt.",
@@ -2924,8 +3020,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4578,
-    "zipf": 2.61
+    "study_order": 4698,
+    "zipf": 2.61,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "id": "md-3832",
@@ -2935,7 +3035,7 @@
     "plural": "Mobilisationen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "mobilisation (getting the patient moving)",
     "meaning_my": "လှုပ်ရှားစေခြင်း",
     "example_de": "Die erste Mobilisation nach der OP machen wir zu zweit.",
@@ -2952,14 +3052,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Mobilisation",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5821,
+    "study_order": 5935,
     "zipf": 2.26
   },
   {
@@ -2970,7 +3072,7 @@
     "superlative": "—",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "mobile, able to move",
     "meaning_my": "လှုပ်ရှားသွားလာနိုင်သော",
     "example_de": "Die Patientin ist mit Rollator auf Stationsebene mobil.",
@@ -2987,15 +3089,17 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "mobil",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 158,
+    "study_order": 180,
     "zipf": 4.65
   },
   {
@@ -3006,7 +3110,7 @@
     "superlative": "—",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "immobile",
     "meaning_my": "မလှုပ်ရှားနိုင်သော",
     "example_de": "Immobile Patienten werden mindestens alle zwei Stunden umgelagert.",
@@ -3023,6 +3127,7 @@
     "reviewed": false,
     "source_note": "Headword taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt"
     ],
@@ -3030,7 +3135,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3741,
+    "study_order": 3844,
     "zipf": 2.81
   },
   {
@@ -3041,7 +3146,7 @@
     "superlative": "—",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "with limited mobility",
     "meaning_my": "လှုပ်ရှားမှုကန့်သတ်ခံရသော",
     "example_de": "Er ist nach dem Schlaganfall rechts stark bewegungseingeschränkt.",
@@ -3064,7 +3169,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2640,
+    "study_order": 2720,
     "zipf": 3.16
   },
   {
@@ -3075,7 +3180,7 @@
     "plural": "Positionswechsel",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "change of position",
     "meaning_my": "ကိုယ်နေဟန်ပြောင်းခြင်း",
     "example_de": "Jeder Positionswechsel wird im Lagerungsplan eingetragen.",
@@ -3095,9 +3200,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6467,
+    "study_order": 6586,
     "zipf": 2.09,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -3109,7 +3215,7 @@
     "plural": "Lagerungsprotokolle",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "repositioning chart",
     "meaning_my": "ကိုယ်နေဟန်ပြောင်းမှတ်တမ်း",
     "example_de": "Laut Lagerungsprotokoll lag sie zuletzt um zehn Uhr auf der linken Seite.",
@@ -3133,7 +3239,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4102,
+    "study_order": 4214,
     "zipf": 2.72
   },
   {
@@ -3144,7 +3250,7 @@
     "plural": "Transfers",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "transfer (bed–chair etc.)",
     "meaning_my": "ရွှေ့ပြောင်းခြင်း",
     "example_de": "Den Transfer vom Bett in den Rollstuhl üben wir mit der Physiotherapie.",
@@ -3161,13 +3267,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus"
     ],
     "cloze": "Transfer",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 698,
+    "study_order": 739,
     "zipf": 4.05
   },
   {
@@ -3178,7 +3285,7 @@
     "plural": "Gangbilder",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "gait",
     "meaning_my": "လမ်းလျှောက်ပုံ",
     "example_de": "Das Gangbild ist heute deutlich sicherer als gestern.",
@@ -3201,7 +3308,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7864,
+    "study_order": 8004,
     "zipf": 1.68
   },
   {
@@ -3212,7 +3319,7 @@
     "plural": "Antirutschsocken",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "non-slip sock",
     "meaning_my": "ချော်မလဲခြေအိတ်",
     "example_de": "Ziehen Sie bitte nachts Antirutschsocken an, wenn Sie zur Toilette gehen.",
@@ -3232,7 +3339,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10255,
+    "study_order": 10403,
     "zipf": 0.0
   },
   {
@@ -3243,7 +3350,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "fall risk",
     "meaning_my": "လဲကျနိုင်ခြေ",
     "example_de": "Wegen erhöhter Sturzgefährdung bleibt das Bett in der niedrigsten Position.",
@@ -3266,7 +3373,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3682,
+    "study_order": 3779,
     "zipf": 2.83
   },
   {
@@ -3277,7 +3384,7 @@
     "plural": "Sturzberichte",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "fall report",
     "meaning_my": "လဲကျမှုအစီရင်ခံစာ",
     "example_de": "Nach jedem Sturz schreiben wir einen Sturzbericht.",
@@ -3300,7 +3407,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3098,
+    "study_order": 3173,
     "zipf": 3.01
   },
   {
@@ -3311,7 +3418,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "pressure-ulcer risk",
     "meaning_my": "အိပ်ရာနာဖြစ်နိုင်ခြေ",
     "example_de": "Die Dekubitusgefährdung schätzen wir mit der Braden-Skala ein.",
@@ -3334,7 +3441,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9476,
+    "study_order": 9623,
     "zipf": 1.07
   },
   {
@@ -3345,7 +3452,7 @@
     "plural": "Druckgeschwüre",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "pressure sore (= Dekubitus)",
     "meaning_my": "ဖိအားကြောင့်ဖြစ်သောအနာ",
     "example_de": "Ein Druckgeschwür entsteht oft schon nach wenigen Stunden ohne Positionswechsel.",
@@ -3362,15 +3469,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Druckgeschwür",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7097,
+    "study_order": 7223,
     "zipf": 1.93
   },
   {
@@ -3381,7 +3490,7 @@
     "plural": "Prophylaxen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "prevention, prophylaxis",
     "meaning_my": "ကြိုတင်ကာကွယ်ခြင်း",
     "example_de": "Die Prophylaxen werden bei der Übergabe kurz besprochen.",
@@ -3398,15 +3507,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Prophylaxen",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2606,
+    "study_order": 2681,
     "zipf": 3.17
   },
   {
@@ -3417,7 +3528,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "care needs",
     "meaning_my": "သူနာပြုလိုအပ်ချက်",
     "example_de": "Nach dem Sturz ist ihr Pflegebedarf deutlich gestiegen.",
@@ -3434,13 +3545,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus"
     ],
     "cloze": "Pflegebedarf",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6216,
+    "study_order": 6331,
     "zipf": 2.17
   },
   {
@@ -3451,7 +3563,7 @@
     "plural": "Pflegeprobleme",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "nursing problem (care planning)",
     "meaning_my": "သူနာပြုပြဿနာ",
     "example_de": "Im Pflegeplan steht zu jedem Pflegeproblem ein Ziel und eine Maßnahme.",
@@ -3468,6 +3580,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "linie1"
     ],
@@ -3475,7 +3588,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8509,
+    "study_order": 8669,
     "zipf": 1.44
   },
   {
@@ -3486,7 +3599,7 @@
     "plural": "Patientenzimmer",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "patient room",
     "meaning_my": "လူနာအခန်း",
     "example_de": "Das Patientenzimmer wird täglich gelüftet.",
@@ -3503,15 +3616,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Patientenzimmer",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7101,
+    "study_order": 7227,
     "zipf": 1.93
   },
   {
@@ -3522,7 +3637,7 @@
     "plural": "Mitpatienten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "fellow patient, roommate",
     "meaning_my": "တစ်ခန်းတည်းနေလူနာ",
     "example_de": "Ihr Mitpatient schläft schon, bitte machen Sie den Fernseher leiser.",
@@ -3545,7 +3660,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2494,
+    "study_order": 2560,
     "zipf": 3.21
   },
   {
@@ -3556,7 +3671,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "afternoon nap",
     "meaning_my": "နေ့လယ်အိပ်ခြင်း",
     "example_de": "Ein langer Mittagsschlaf kann den Nachtschlaf stören.",
@@ -3579,7 +3694,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3531,
+    "study_order": 3625,
     "zipf": 2.88
   },
   {
@@ -3590,7 +3705,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "day-night rhythm, sleep-wake cycle",
     "meaning_my": "နေ့ညစက်ဝန်း",
     "example_de": "Bei verwirrten Patienten hilft ein fester Tag-Nacht-Rhythmus.",
@@ -3613,7 +3728,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 764,
+    "study_order": 807,
     "zipf": 3.99
   },
   {
@@ -3624,7 +3739,7 @@
     "plural": "Krankenhaushemden",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "hospital gown",
     "meaning_my": "ဆေးရုံဝတ်စုံ",
     "example_de": "Bitte ziehen Sie das Krankenhaushemd an, der Schlitz kommt nach hinten.",
@@ -3642,13 +3757,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
+      "kik",
       "mib"
     ],
     "cloze": "Krankenhaushemd",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9604,
+    "study_order": 9763,
     "zipf": 1.02
   },
   {
@@ -3659,7 +3775,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "normal day clothes",
     "meaning_my": "အပြင်ဝတ်အဝတ်",
     "example_de": "Ab morgen darf sie tagsüber wieder Straßenkleidung tragen.",
@@ -3682,7 +3798,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7352,
+    "study_order": 7484,
     "zipf": 1.85
   },
   {
@@ -3693,7 +3809,7 @@
     "plural": "Stecklaken",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "draw sheet",
     "meaning_my": "အလယ်ခင်းအိပ်ရာခင်း",
     "example_de": "Mit dem Stecklaken ziehen wir den Patienten zu zweit im Bett hoch.",
@@ -3710,13 +3826,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
+      "kik",
       "linie1"
     ],
     "cloze": "Stecklaken",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6540,
+    "study_order": 6662,
     "zipf": 2.07
   },
   {
@@ -3727,7 +3845,7 @@
     "plural": "Pflegewagen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "nursing trolley",
     "meaning_my": "သူနာပြုတွန်းလှည်း",
     "example_de": "Am Pflegewagen fehlen Handschuhe in Größe M.",
@@ -3751,7 +3869,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1733,
+    "study_order": 1786,
     "zipf": 3.49
   },
   {
@@ -3762,7 +3880,7 @@
     "plural": "Nierenschalen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "kidney dish, emesis basin",
     "meaning_my": "ကျောက်ကပ်ပုံဇလုံ",
     "example_de": "Wenn Ihnen übel wird, liegt hier eine Nierenschale.",
@@ -3779,14 +3897,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "mib"
     ],
     "cloze": "Nierenschale",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4365,
+    "study_order": 4484,
     "zipf": 2.66
   },
   {
@@ -3797,7 +3917,7 @@
     "plural": "Spuckbeutel",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "sick bag, emesis bag",
     "meaning_my": "အန်အိတ်",
     "example_de": "Für die Fahrt nach Hause geben wir ihr einen Spuckbeutel mit.",
@@ -3814,13 +3934,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "kik",
       "linie1"
     ],
     "cloze": "Spuckbeutel",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8107,
+    "study_order": 8253,
     "zipf": 1.59
   },
   {
@@ -3831,7 +3952,7 @@
     "plural": "Inkontinenzhosen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "incontinence pants, adult diaper",
     "meaning_my": "အရွယ်ရောက်သုံးဆီးခံဘောင်းဘီ",
     "example_de": "Nachts trägt er eine Inkontinenzhose, tagsüber geht er zur Toilette.",
@@ -3854,7 +3975,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7572,
+    "study_order": 7702,
     "zipf": 1.78
   },
   {
@@ -3865,7 +3986,7 @@
     "plural": "Einlagen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "pad (incontinence), insert",
     "meaning_my": "ခံပြား",
     "example_de": "Die Einlage wechseln wir, sobald sie feucht ist.",
@@ -3883,13 +4004,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fokus",
+      "kik",
       "linie1"
     ],
     "cloze": "Einlage",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1210,
+    "study_order": 1244,
     "zipf": 3.75
   },
   {
@@ -3900,7 +4022,7 @@
     "plural": "Stühle",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "stool (faeces); also chair",
     "meaning_my": "ဝမ်း (မစင်); ကုလားထိုင်",
     "example_de": "Der Stuhl war heute weich und hell, das dokumentiere ich.",
@@ -3917,8 +4039,10 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1",
       "mib"
     ],
@@ -3926,7 +4050,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 341,
+    "study_order": 371,
     "zipf": 4.4
   },
   {
@@ -3937,7 +4061,7 @@
     "plural": "Trinkbecher",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "drinking cup (often with lid/spout)",
     "meaning_my": "သောက်ခွက်",
     "example_de": "Stellen Sie den Trinkbecher so hin, dass sie ihn selbst erreicht.",
@@ -3960,7 +4084,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5570,
+    "study_order": 5682,
     "zipf": 2.34
   },
   {
@@ -3971,7 +4095,7 @@
     "plural": "Flüssigkeitsdefizite",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "fluid deficit",
     "meaning_my": "ရေဓာတ်ချို့တဲ့မှု",
     "example_de": "Trockene Schleimhäute können auf ein Flüssigkeitsdefizit hinweisen.",
@@ -3994,7 +4118,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4930,
+    "study_order": 5051,
     "zipf": 2.51
   },
   {
@@ -4005,7 +4129,7 @@
     "plural": "Ernährungsprotokolle",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "food chart",
     "meaning_my": "အစားအသောက်မှတ်တမ်း",
     "example_de": "Im Ernährungsprotokoll steht, dass sie nur ein Viertel gegessen hat.",
@@ -4025,7 +4149,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2742,
+    "study_order": 2821,
     "zipf": 3.12
   },
   {
@@ -4036,7 +4160,7 @@
     "plural": "Essensbestellungen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "meal order",
     "meaning_my": "အစားအသောက်မှာယူခြင်း",
     "example_de": "Die Essensbestellung für morgen machen wir nach dem Mittagessen.",
@@ -4053,13 +4177,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "kik"
     ],
     "cloze": "Essensbestellung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8339,
+    "study_order": 8480,
     "zipf": 1.5
   },
   {
@@ -4070,7 +4195,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "food of choice (no diet restriction)",
     "meaning_my": "ကြိုက်ရာစား",
     "example_de": "Ab heute bekommt er wieder Wunschkost.",
@@ -4087,14 +4212,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Wunschkost",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4413,
+    "study_order": 4532,
     "zipf": 2.65
   },
   {
@@ -4105,7 +4232,7 @@
     "plural": "Armlehnen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "armrest",
     "meaning_my": "လက်တင်",
     "example_de": "Stützen Sie sich beim Aufstehen auf die Armlehnen.",
@@ -4128,7 +4255,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4105,
+    "study_order": 4217,
     "zipf": 2.72
   },
   {
@@ -4139,7 +4266,7 @@
     "plural": "Krankenhäuser",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "hospital",
     "meaning_my": "ဆေးရုံ",
     "example_de": "Sie bleiben voraussichtlich fünf Tage im Krankenhaus.",
@@ -4156,15 +4283,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Krankenhaus",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 81,
+    "study_order": 98,
     "zipf": 4.8
   },
   {
@@ -4175,7 +4304,7 @@
     "plural": "Betten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "bed",
     "meaning_my": "အိပ်ရာ၊ ကုတင်",
     "example_de": "Bitte bleiben Sie heute noch im Bett.",
@@ -4192,14 +4321,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Bett",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 38,
+    "study_order": 51,
     "zipf": 4.99
   },
   {
@@ -4210,7 +4341,7 @@
     "plural": "Matratzen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "mattress",
     "meaning_my": "မွေ့ရာ",
     "example_de": "Für ihn bestellen wir eine spezielle Matratze gegen Druckstellen.",
@@ -4230,10 +4361,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1097,
+    "study_order": 1132,
     "zipf": 3.8,
     "textbooks": [
-      "fwt"
+      "b1b2",
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -4244,7 +4377,7 @@
     "plural": "Kopfteile",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "head section (of the bed)",
     "meaning_my": "ကုတင်ခေါင်းပိုင်း",
     "example_de": "Ich stelle das Kopfteil etwas höher, dann bekommen Sie besser Luft.",
@@ -4264,10 +4397,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5598,
+    "study_order": 5709,
     "zipf": 2.33,
     "textbooks": [
-      "fwt"
+      "b1b2",
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -4278,7 +4413,7 @@
     "plural": "Fußteile",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "foot section (of the bed)",
     "meaning_my": "ကုတင်ခြေပိုင်း",
     "example_de": "Bei geschwollenen Beinen stellen wir das Fußteil hoch.",
@@ -4298,9 +4433,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7182,
+    "study_order": 7305,
     "zipf": 1.91,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -4312,7 +4448,7 @@
     "plural": "Toiletten",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "toilet",
     "meaning_my": "အိမ်သာ",
     "example_de": "Ich begleite Sie zur Toilette.",
@@ -4329,14 +4465,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Toilette",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 427,
+    "study_order": 456,
     "zipf": 4.3
   },
   {
@@ -4347,7 +4485,7 @@
     "plural": "Seifen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "soap",
     "meaning_my": "ဆပ်ပြာ",
     "example_de": "Bei trockener Haut nehmen wir nur wenig Seife.",
@@ -4367,9 +4505,10 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1151,
+    "study_order": 1182,
     "zipf": 3.78,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -4381,7 +4520,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "shaving foam",
     "meaning_my": "မုတ်ဆိတ်ရိတ်အမြှုပ်",
     "example_de": "Soll ich Ihnen Rasierschaum und einen neuen Rasierer holen?",
@@ -4405,7 +4544,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4889,
+    "study_order": 5011,
     "zipf": 2.52
   },
   {
@@ -4416,7 +4555,7 @@
     "plural": "Föhne",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "hair dryer",
     "meaning_my": "ဆံပင်အခြောက်ခံစက်",
     "example_de": "Nach der Haarwäsche trocknen wir die Haare mit dem Föhn.",
@@ -4436,7 +4575,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2707,
+    "study_order": 2789,
     "zipf": 3.13
   },
   {
@@ -4447,7 +4586,7 @@
     "plural": "Zahnputzbecher",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "tooth mug",
     "meaning_my": "သွားတိုက်ခွက်",
     "example_de": "Stellen Sie den Zahnputzbecher mit Wasser auf den Nachttisch.",
@@ -4464,6 +4603,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -4471,7 +4611,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7831,
+    "study_order": 7973,
     "zipf": 1.69
   },
   {
@@ -4482,7 +4622,7 @@
     "plural": "Waschutensilien",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "washing things, toiletries",
     "meaning_my": "ကိုယ်ဆေးအသုံးအဆောင်",
     "example_de": "Ich lege Ihnen die Waschutensilien ans Waschbecken.",
@@ -4502,7 +4642,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6282,
+    "study_order": 6398,
     "zipf": 2.15,
     "plural_note": "plural only",
     "textbooks": [
@@ -4517,7 +4657,7 @@
     "plural": "Haarwaschbecken",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "hair-washing basin (for bed use)",
     "meaning_my": "ခေါင်းလျှော်ဇလုံ",
     "example_de": "Mit dem Haarwaschbecken können wir die Haare im Bett waschen.",
@@ -4537,7 +4677,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5331,
+    "study_order": 5443,
     "zipf": 2.41
   },
   {
@@ -4548,7 +4688,7 @@
     "plural": "Mundpflegesets",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "mouth-care kit",
     "meaning_my": "ပါးစပ်သန့်ရှင်းရေးအစုံ",
     "example_de": "Das Mundpflegeset steht beim Patienten auf dem Nachttisch.",
@@ -4568,8 +4708,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9714,
-    "zipf": 0.8
+    "study_order": 9870,
+    "zipf": 0.8,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-3880",
@@ -4579,7 +4722,7 @@
     "plural": "Kinne",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "chin",
     "meaning_my": "မေးစေ့",
     "example_de": "Beim Rasieren am Kinn bitte vorsichtig, er nimmt Blutverdünner.",
@@ -4598,13 +4741,14 @@
     "textbooks": [
       "fokus",
       "fwt",
+      "kik",
       "mib"
     ],
     "cloze": "Kinn",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1487,
+    "study_order": 1530,
     "zipf": 3.61
   },
   {
@@ -4615,7 +4759,7 @@
     "plural": "Genitalbereiche",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Washing & Body Care",
     "meaning_en": "genital area",
     "meaning_my": "လိင်အင်္ဂါနေရာ",
     "example_de": "Den Genitalbereich waschen wir mit einem eigenen Waschlappen.",
@@ -4632,6 +4776,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -4639,7 +4784,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5247,
+    "study_order": 5360,
     "zipf": 2.43
   },
   {
@@ -4650,7 +4795,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "clothing protector (adult bib)",
     "meaning_my": "အဝတ်ကာ",
     "example_de": "Möchten Sie beim Essen einen Kleidungsschutz?",
@@ -4670,7 +4815,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1810,
+    "study_order": 1865,
     "zipf": 3.46
   },
   {
@@ -4681,7 +4826,7 @@
     "plural": "Tabletts",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "tray",
     "meaning_my": "ဗန်း",
     "example_de": "Ich stelle Ihnen das Tablett auf den Tisch und öffne den Joghurt.",
@@ -4698,13 +4843,15 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
+      "kik",
       "linie1"
     ],
     "cloze": "Tablett",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2173,
+    "study_order": 2238,
     "zipf": 3.33
   },
   {
@@ -4715,7 +4862,7 @@
     "plural": "Essenswagen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "meal trolley",
     "meaning_my": "အစားအသောက်တွန်းလှည်း",
     "example_de": "Der Essenswagen kommt um halb zwölf.",
@@ -4735,8 +4882,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 984,
-    "zipf": 3.84
+    "study_order": 1021,
+    "zipf": 3.84,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "id": "md-3885",
@@ -4746,7 +4896,7 @@
     "plural": "Warmhalteteller",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "heat-retaining plate",
     "meaning_my": "အပူထိန်းပန်းကန်",
     "example_de": "Für sie nehmen wir einen Warmhalteteller, weil sie langsam isst.",
@@ -4769,7 +4919,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10260,
+    "study_order": 10407,
     "zipf": 0.0
   },
   {
@@ -4780,7 +4930,7 @@
     "plural": "Trinkhalme",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "drinking straw (= Strohhalm)",
     "meaning_my": "သောက်ပြွန်",
     "example_de": "Mit dem Trinkhalm kann er im Liegen besser trinken.",
@@ -4804,7 +4954,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7625,
+    "study_order": 7760,
     "zipf": 1.76
   },
   {
@@ -4815,7 +4965,7 @@
     "plural": "Breie",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "mash, puree, porridge",
     "meaning_my": "ပြုတ်ကြေ၊ ဆန်ပြုတ်",
     "example_de": "Wegen der Schluckstörung bekommt sie Brei statt Brot.",
@@ -4835,7 +4985,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1555,
+    "study_order": 1608,
     "zipf": 3.58
   },
   {
@@ -4846,7 +4996,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "fluid intake",
     "meaning_my": "ရေဓာတ်ဝင်ရောက်မှု",
     "example_de": "Die Flüssigkeitsaufnahme lag gestern nur bei 800 Millilitern.",
@@ -4870,7 +5020,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6922,
+    "study_order": 7038,
     "zipf": 1.98
   },
   {
@@ -4881,7 +5031,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "eating habits",
     "meaning_my": "အစားအသောက်ပုံစံ",
     "example_de": "Im Aufnahmegespräch frage ich auch nach dem Ernährungsverhalten.",
@@ -4905,7 +5055,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7317,
+    "study_order": 7448,
     "zipf": 1.86
   },
   {
@@ -4916,7 +5066,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "reducing diet, low-calorie diet",
     "meaning_my": "ကယ်လိုရီလျှော့အစား",
     "example_de": "Der Arzt hat für sie eine Reduktionskost angeordnet.",
@@ -4933,15 +5083,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Reduktionskost",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4417,
+    "study_order": 4534,
     "zipf": 2.65
   },
   {
@@ -4952,7 +5104,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "halal food",
     "meaning_my": "ဟလာလ်အစားအစာ",
     "example_de": "Für den muslimischen Patienten bestellen wir Halal-Kost.",
@@ -4976,7 +5128,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3555,
+    "study_order": 3653,
     "zipf": 2.87
   },
   {
@@ -4987,7 +5139,7 @@
     "plural": "Nahrungsmittelunverträglichkeiten",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "food intolerance",
     "meaning_my": "အစားအစာမတည့်ခြင်း",
     "example_de": "Haben Sie eine Nahrungsmittelunverträglichkeit, zum Beispiel gegen Laktose?",
@@ -5011,7 +5163,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7628,
+    "study_order": 7764,
     "zipf": 1.76
   },
   {
@@ -5046,7 +5198,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4611,
+    "study_order": 4736,
     "zipf": 2.6
   },
   {
@@ -5077,7 +5229,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5492,
+    "study_order": 5601,
     "zipf": 2.36,
     "textbooks": [
       "fwt"
@@ -5115,7 +5267,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1774,
+    "study_order": 1829,
     "zipf": 3.47
   },
   {
@@ -5126,7 +5278,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "digestion",
     "meaning_my": "အစာချေခြင်း",
     "example_de": "Bewegung hilft auch der Verdauung.",
@@ -5143,6 +5295,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
       "linie1"
@@ -5151,7 +5304,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2201,
+    "study_order": 2265,
     "zipf": 3.32
   },
   {
@@ -5162,7 +5315,7 @@
     "plural": "Stuhlentleerungen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "bowel movement, defecation",
     "meaning_my": "ဝမ်းသွားခြင်း",
     "example_de": "Die letzte Stuhlentleerung war vor drei Tagen.",
@@ -5179,6 +5332,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "mib"
     ],
@@ -5186,7 +5340,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8824,
+    "study_order": 8982,
     "zipf": 1.32
   },
   {
@@ -5197,7 +5351,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "faecal incontinence",
     "meaning_my": "ဝမ်းမထိန်းနိုင်ခြင်း",
     "example_de": "Bei Darminkontinenz ist sorgfältige Hautpflege besonders wichtig.",
@@ -5217,7 +5371,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7575,
+    "study_order": 7707,
     "zipf": 1.78,
     "textbooks": [
       "fwt"
@@ -5231,7 +5385,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Toileting & Continence",
     "meaning_en": "weak bladder (lay term)",
     "meaning_my": "ဆီးအိမ်အားနည်းခြင်း",
     "example_de": "Viele Patientinnen sprechen nicht gern über ihre Blasenschwäche.",
@@ -5249,13 +5403,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Blasenschwäche",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6642,
+    "study_order": 6763,
     "zipf": 2.05
   },
   {
@@ -5266,7 +5421,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "pelvic floor muscles",
     "meaning_my": "တင်ပဆုံကြွက်သား",
     "example_de": "Mit Übungen für die Beckenbodenmuskulatur wird die Blasenschwäche oft besser.",
@@ -5286,7 +5441,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7904,
+    "study_order": 8043,
     "zipf": 1.66,
     "textbooks": [
       "fwt"
@@ -5300,7 +5455,7 @@
     "plural": "Schließmuskeln",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "sphincter",
     "meaning_my": "ပိတ်ကြွက်သား",
     "example_de": "Nach der Geburt war der Schließmuskel geschwächt.",
@@ -5320,9 +5475,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4488,
+    "study_order": 4604,
     "zipf": 2.63,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -5351,15 +5507,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Harn",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4490,
+    "study_order": 4609,
     "zipf": 2.63
   },
   {
@@ -5390,9 +5548,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9228,
+    "study_order": 9372,
     "zipf": 1.17,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -5424,10 +5583,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 10263,
+    "study_order": 10411,
     "zipf": 0.0,
     "textbooks": [
-      "fwt"
+      "b1b2",
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -5458,9 +5619,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4305,
+    "study_order": 4425,
     "zipf": 2.67,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -5492,7 +5654,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8073,
+    "study_order": 8216,
     "zipf": 1.6,
     "textbooks": [
       "fwt"
@@ -5526,10 +5688,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9451,
+    "study_order": 9596,
     "zipf": 1.08,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -5560,7 +5723,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2458,
+    "study_order": 2523,
     "zipf": 3.22,
     "textbooks": [
       "fwt"
@@ -5591,14 +5754,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Labor",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 588,
+    "study_order": 627,
     "zipf": 4.12
   },
   {
@@ -5629,7 +5794,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5041,
+    "study_order": 5160,
     "zipf": 2.48,
     "textbooks": [
       "fwt"
@@ -5663,7 +5828,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3459,
+    "study_order": 3546,
     "zipf": 2.9,
     "textbooks": [
       "fwt"
@@ -5697,7 +5862,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9402,
+    "study_order": 9548,
     "zipf": 1.1,
     "textbooks": [
       "fwt"
@@ -5731,9 +5896,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5275,
+    "study_order": 5388,
     "zipf": 2.42,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -5765,7 +5931,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5011,
+    "study_order": 5132,
     "zipf": 2.49,
     "textbooks": [
       "fwt"
@@ -5779,7 +5945,7 @@
     "plural": "Eiweiße",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Nutrition & Hydration",
+    "topic": "Grundpflege: Eating & Drinking",
     "meaning_en": "protein; egg white",
     "meaning_my": "ပရိုတိန်း၊ ကြက်ဥအကာ",
     "example_de": "Für die Wundheilung braucht er viel Eiweiß.",
@@ -5796,6 +5962,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt"
     ],
@@ -5803,7 +5970,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1383,
+    "study_order": 1419,
     "zipf": 3.67
   },
   {
@@ -5814,7 +5981,7 @@
     "plural": "Immunsysteme",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "immune system",
     "meaning_my": "ကိုယ်ခံအားစနစ်",
     "example_de": "Nach der Chemotherapie ist das Immunsystem geschwächt.",
@@ -5831,6 +5998,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1",
       "mib"
@@ -5839,7 +6007,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1606,
+    "study_order": 1659,
     "zipf": 3.55
   },
   {
@@ -5850,7 +6018,7 @@
     "plural": "Abwehrkräfte",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "body's defences",
     "meaning_my": "ကိုယ်ခံအား",
     "example_de": "Bei geschwächten Abwehrkräften achten wir besonders auf Hygiene.",
@@ -5870,7 +6038,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4739,
+    "study_order": 4863,
     "zipf": 2.56,
     "plural_note": "plural only",
     "textbooks": [
@@ -5905,7 +6073,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5335,
+    "study_order": 5446,
     "zipf": 2.41,
     "textbooks": [
       "fwt"
@@ -5919,7 +6087,7 @@
     "plural": "Röntgenabteilungen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "radiology department",
     "meaning_my": "ဓာတ်မှန်ဌာန",
     "example_de": "Der Patient ist gerade in der Röntgenabteilung.",
@@ -5938,13 +6106,14 @@
     "textbooks": [
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Röntgenabteilung",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7462,
+    "study_order": 7594,
     "zipf": 1.81
   },
   {
@@ -5980,7 +6149,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5251,
+    "study_order": 5364,
     "zipf": 2.43
   },
   {
@@ -6011,10 +6180,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7104,
+    "study_order": 7229,
     "zipf": 1.93,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -6049,7 +6219,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7697,
+    "study_order": 7830,
     "zipf": 1.74
   },
   {
@@ -6077,15 +6247,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Endoskopie",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4648,
+    "study_order": 4772,
     "zipf": 2.58
   },
   {
@@ -6116,7 +6288,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8636,
+    "study_order": 8789,
     "zipf": 1.4,
     "textbooks": [
       "fwt"
@@ -6130,7 +6302,7 @@
     "plural": "Vitalwerte",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hemodynamics & Monitoring",
+    "topic": "Vital Signs & Monitoring",
     "meaning_en": "vital-sign value",
     "meaning_my": "အသက်ရှင်လက္ခဏာတန်ဖိုး",
     "example_de": "Die Vitalwerte sind stabil.",
@@ -6147,6 +6319,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
       "linie1"
@@ -6155,7 +6328,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5790,
+    "study_order": 5903,
     "zipf": 2.27
   },
   {
@@ -6166,7 +6339,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hemodynamics & Monitoring",
+    "topic": "Vital Signs & Monitoring",
     "meaning_en": "normal body temperature",
     "meaning_my": "ပုံမှန်ကိုယ်အပူချိန်",
     "example_de": "Die Normaltemperatur liegt zwischen 36,3 und 37,4 Grad.",
@@ -6186,7 +6359,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7932,
+    "study_order": 8070,
     "zipf": 1.65,
     "textbooks": [
       "fwt"
@@ -6200,7 +6373,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hemodynamics & Monitoring",
+    "topic": "Vital Signs & Monitoring",
     "meaning_en": "hypothermia, low body temperature",
     "meaning_my": "ကိုယ်အပူချိန်နိမ့်ခြင်း",
     "example_de": "Nach der langen OP hat er Untertemperatur, wir decken ihn mit der Wärmedecke zu.",
@@ -6220,9 +6393,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8955,
+    "study_order": 9108,
     "zipf": 1.27,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -6234,7 +6408,7 @@
     "plural": "Pulsschläge",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Hemodynamics & Monitoring",
+    "topic": "Vital Signs & Monitoring",
     "meaning_en": "pulse beat",
     "meaning_my": "သွေးခုန်ချက်",
     "example_de": "Ich zähle den Pulsschlag eine volle Minute lang.",
@@ -6254,9 +6428,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4968,
+    "study_order": 5088,
     "zipf": 2.5,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -6268,7 +6443,7 @@
     "plural": "Herzschläge",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Hemodynamics & Monitoring",
+    "topic": "Vital Signs & Monitoring",
     "meaning_en": "heartbeat",
     "meaning_my": "နှလုံးခုန်သံ",
     "example_de": "Mit dem Stethoskop höre ich einen unregelmäßigen Herzschlag.",
@@ -6292,7 +6467,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1941,
+    "study_order": 2001,
     "zipf": 3.42
   },
   {
@@ -6303,7 +6478,7 @@
     "plural": "Systolen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "systole",
     "meaning_my": "နှလုံးကျုံ့ချိန်",
     "example_de": "Der obere Blutdruckwert entspricht der Systole.",
@@ -6323,7 +6498,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7836,
+    "study_order": 7977,
     "zipf": 1.69,
     "textbooks": [
       "fwt"
@@ -6337,7 +6512,7 @@
     "plural": "Diastolen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "diastole",
     "meaning_my": "နှလုံးပြန်ကျယ်ချိန်",
     "example_de": "In der Diastole füllen sich die Herzkammern mit Blut.",
@@ -6357,7 +6532,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8001,
+    "study_order": 8141,
     "zipf": 1.63,
     "textbooks": [
       "fwt"
@@ -6371,7 +6546,7 @@
     "plural": "Pulsuhren",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Hemodynamics & Monitoring",
+    "topic": "Vital Signs & Monitoring",
     "meaning_en": "watch with second hand (for counting pulse); heart-rate watch",
     "meaning_my": "သွေးခုန်တိုင်းနာရီ",
     "example_de": "Zum Pulszählen nehme ich die Pulsuhr an meinem Kittel.",
@@ -6388,13 +6563,14 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
-      "fokus"
+      "fokus",
+      "kik"
     ],
     "cloze": "Pulsuhr",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6241,
+    "study_order": 6356,
     "zipf": 2.16
   },
   {
@@ -6405,7 +6581,7 @@
     "plural": "Sauerstoffgeräte",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "ICU, Ventilation & Airway",
     "meaning_en": "oxygen concentrator/device",
     "meaning_my": "အောက်ဆီဂျင်စက်",
     "example_de": "Für zu Hause hat er ein eigenes Sauerstoffgerät.",
@@ -6425,8 +6601,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7230,
-    "zipf": 1.89
+    "study_order": 7360,
+    "zipf": 1.89,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-3934",
@@ -6436,7 +6615,7 @@
     "plural": "Beatmungsmasken",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ventilation & Airway",
+    "topic": "ICU, Ventilation & Airway",
     "meaning_en": "ventilation mask, bag-valve mask",
     "meaning_my": "အသက်ရှူပေးမျက်နှာဖုံး",
     "example_de": "Die Beatmungsmaske muss dicht auf Mund und Nase sitzen.",
@@ -6460,7 +6639,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9009,
+    "study_order": 9160,
     "zipf": 1.25
   },
   {
@@ -6471,7 +6650,7 @@
     "plural": "Atemtechniken",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ventilation & Airway",
+    "topic": "ICU, Ventilation & Airway",
     "meaning_en": "breathing technique",
     "meaning_my": "အသက်ရှူနည်း",
     "example_de": "Mit dieser Atemtechnik können Sie den Schleim leichter abhusten.",
@@ -6495,7 +6674,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5861,
+    "study_order": 5974,
     "zipf": 2.25
   },
   {
@@ -6530,7 +6709,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9667,
+    "study_order": 9824,
     "zipf": 0.91
   },
   {
@@ -6558,15 +6737,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Husten",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1057,
+    "study_order": 1091,
     "zipf": 3.81
   },
   {
@@ -6577,7 +6758,7 @@
     "plural": "Schmerzen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "pain",
     "meaning_my": "နာကျင်မှု",
     "example_de": "Wo genau ist der Schmerz, und strahlt er aus?",
@@ -6594,15 +6775,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Schmerz",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 115,
+    "study_order": 132,
     "zipf": 4.76
   },
   {
@@ -6613,7 +6796,7 @@
     "plural": "Bauchschmerzen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "abdominal pain, stomach ache",
     "meaning_my": "ဗိုက်နာခြင်း",
     "example_de": "Die Bauchschmerzen haben nach dem Essen angefangen.",
@@ -6633,11 +6816,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1694,
+    "study_order": 1746,
     "zipf": 3.51,
     "plural_note": "plural only",
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -6648,7 +6832,7 @@
     "plural": "Rückenschmerzen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "back pain",
     "meaning_my": "ကျောနာခြင်း",
     "example_de": "Gegen die Rückenschmerzen hilft ihr Wärme.",
@@ -6668,11 +6852,13 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1749,
+    "study_order": 1803,
     "zipf": 3.48,
     "plural_note": "plural only",
     "textbooks": [
-      "fwt"
+      "b1b2",
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -6683,7 +6869,7 @@
     "plural": "Wundschmerzen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "wound pain",
     "meaning_my": "အနာနာကျင်မှု",
     "example_de": "Bei starken Wundschmerzen bekommen Sie die Bedarfsmedikation.",
@@ -6700,14 +6886,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "mib"
     ],
     "cloze": "Wundschmerzen",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9175,
+    "study_order": 9321,
     "zipf": 1.19
   },
   {
@@ -6718,7 +6906,7 @@
     "plural": "Schmerzqualitäten",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "pain quality (character of pain)",
     "meaning_my": "နာကျင်မှုအမျိုးအစား",
     "example_de": "Zur Schmerzqualität frage ich: Ist der Schmerz brennend, stechend oder drückend?",
@@ -6738,7 +6926,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2073,
+    "study_order": 2133,
     "zipf": 3.37,
     "textbooks": [
       "fwt"
@@ -6752,7 +6940,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "pain intensity",
     "meaning_my": "နာကျင်မှုပြင်းအား",
     "example_de": "Die Schmerzstärke liegt laut Skala bei sechs.",
@@ -6772,7 +6960,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2075,
+    "study_order": 2136,
     "zipf": 3.37,
     "textbooks": [
       "fwt"
@@ -6786,7 +6974,7 @@
     "plural": "Schmerztherapien",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Body Sensations",
+    "topic": "Pain",
     "meaning_en": "pain management",
     "meaning_my": "နာကျင်မှုကုထုံး",
     "example_de": "Die Schmerztherapie wird nach der OP mit dem Anästhesisten abgesprochen.",
@@ -6810,7 +6998,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3559,
+    "study_order": 3655,
     "zipf": 2.87
   },
   {
@@ -6841,7 +7029,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4848,
+    "study_order": 4972,
     "zipf": 2.53,
     "textbooks": [
       "fwt"
@@ -6855,7 +7043,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "insomnia, sleeplessness",
     "meaning_my": "အိပ်မပျော်ခြင်း",
     "example_de": "Gegen Schlaflosigkeit hilft oft schon ein ruhiges Zimmer.",
@@ -6879,7 +7067,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2744,
+    "study_order": 2825,
     "zipf": 3.12
   },
   {
@@ -6890,7 +7078,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "sleep-wake cycle",
     "meaning_my": "အိပ်နိုးစက်ဝန်း",
     "example_de": "Auf der Intensivstation ist der Schlaf-Wach-Rhythmus oft gestört.",
@@ -6914,7 +7102,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1100,
+    "study_order": 1134,
     "zipf": 3.8
   },
   {
@@ -6925,7 +7113,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "immobility",
     "meaning_my": "မလှုပ်ရှားနိုင်ခြင်း",
     "example_de": "Längere Immobilität erhöht das Risiko für Thrombose und Pneumonie.",
@@ -6949,7 +7137,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7384,
+    "study_order": 7515,
     "zipf": 1.84
   },
   {
@@ -6960,7 +7148,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "mobility, range of movement",
     "meaning_my": "လှုပ်ရှားနိုင်မှု",
     "example_de": "Die Beweglichkeit im Knie wird jeden Tag besser.",
@@ -6984,7 +7172,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1904,
+    "study_order": 1963,
     "zipf": 3.43
   },
   {
@@ -6995,7 +7183,7 @@
     "plural": "Lagerungswürfel",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "positioning block (foam cube)",
     "meaning_my": "ကိုယ်နေဟန်ထိန်းအုံးတုံး",
     "example_de": "Mit einem Lagerungswürfel unter dem Unterschenkel liegt die Ferse frei.",
@@ -7015,7 +7203,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4109,
+    "study_order": 4220,
     "zipf": 2.72,
     "textbooks": [
       "fwt"
@@ -7029,7 +7217,7 @@
     "plural": "Körnerkissen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "grain/cherry-stone heat pack",
     "meaning_my": "အပူအုံး",
     "example_de": "Ein warmes Körnerkissen entspannt die Muskulatur.",
@@ -7049,7 +7237,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8005,
+    "study_order": 8143,
     "zipf": 1.63,
     "textbooks": [
       "fwt"
@@ -7063,7 +7251,7 @@
     "plural": "Warmkompressen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "warm compress",
     "meaning_my": "အပူကပ်ပုဝါ",
     "example_de": "Eine Warmkompresse auf dem Bauch kann bei Blähungen helfen.",
@@ -7083,7 +7271,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9304,
+    "study_order": 9451,
     "zipf": 1.14,
     "textbooks": [
       "fwt"
@@ -7097,7 +7285,7 @@
     "plural": "Entspannungsübungen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Prevention, Comfort & Care Planning",
     "meaning_en": "relaxation exercise",
     "meaning_my": "စိတ်ပြေလေ့ကျင့်ခန်း",
     "example_de": "Vor dem Einschlafen helfen ihr Entspannungsübungen.",
@@ -7122,7 +7310,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5823,
+    "study_order": 5937,
     "zipf": 2.26
   },
   {
@@ -7133,7 +7321,7 @@
     "plural": "Pflegeheime",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Home Care",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "nursing home",
     "meaning_my": "သူနာပြုစောင့်ရှောက်ရေးဂေဟာ",
     "example_de": "Nach der Entlassung geht sie zunächst in ein Pflegeheim.",
@@ -7150,15 +7338,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Pflegeheim",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1563,
+    "study_order": 1616,
     "zipf": 3.57
   },
   {
@@ -7169,7 +7359,7 @@
     "plural": "Hausärzte",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Home Care",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "GP, family doctor",
     "meaning_my": "မိသားစုဆရာဝန်",
     "example_de": "Den Arztbrief schicken wir auch an Ihren Hausarzt.",
@@ -7186,8 +7376,10 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1",
       "mib"
     ],
@@ -7195,7 +7387,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1438,
+    "study_order": 1476,
     "zipf": 3.64
   },
   {
@@ -7206,7 +7398,7 @@
     "plural": "Rehabilitationen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Home Care",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "rehabilitation",
     "meaning_my": "ပြန်လည်ထူထောင်ရေးကုထုံး",
     "example_de": "Nach der Knie-OP folgt eine dreiwöchige Rehabilitation.",
@@ -7223,6 +7415,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1",
       "mib"
@@ -7231,7 +7424,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1652,
+    "study_order": 1708,
     "zipf": 3.53
   },
   {
@@ -7267,7 +7460,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5464,
+    "study_order": 5574,
     "zipf": 2.37,
     "plural_note": "plural only"
   },
@@ -7296,6 +7489,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "mib"
     ],
@@ -7303,7 +7497,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5894,
+    "study_order": 6005,
     "zipf": 2.24
   },
   {
@@ -7314,7 +7508,7 @@
     "plural": "Patientenaufnahmen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "patient admission",
     "meaning_my": "လူနာလက်ခံခြင်း",
     "example_de": "Die Patientenaufnahme dauert etwa eine halbe Stunde.",
@@ -7331,14 +7525,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Patientenaufnahme",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8138,
+    "study_order": 8282,
     "zipf": 1.58
   },
   {
@@ -7373,7 +7569,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1260,
+    "study_order": 1294,
     "zipf": 3.73
   },
   {
@@ -7401,14 +7597,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "mib"
     ],
     "cloze": "Konfession",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1583,
+    "study_order": 1637,
     "zipf": 3.56
   },
   {
@@ -7419,7 +7617,7 @@
     "plural": "Wertsachen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "valuables",
     "meaning_my": "အဖိုးတန်ပစ္စည်း",
     "example_de": "Ihre Wertsachen können wir im Stationstresor aufbewahren.",
@@ -7439,7 +7637,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2881,
+    "study_order": 2964,
     "zipf": 3.08,
     "plural_note": "plural only",
     "textbooks": [
@@ -7454,7 +7652,7 @@
     "plural": "Patientenaufenthaltsräume",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "patients' day room",
     "meaning_my": "လူနာနားနေခန်း",
     "example_de": "Ihr Besuch kann gern im Patientenaufenthaltsraum warten.",
@@ -7478,7 +7676,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6891,
+    "study_order": 7009,
     "zipf": 1.99
   },
   {
@@ -7489,7 +7687,7 @@
     "plural": "Pflegearbeitsräume",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "clean utility room",
     "meaning_my": "သူနာပြုအလုပ်ခန်း",
     "example_de": "Die Infusionen bereite ich im Pflegearbeitsraum vor.",
@@ -7509,7 +7707,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8077,
+    "study_order": 8220,
     "zipf": 1.6,
     "textbooks": [
       "fwt"
@@ -7543,8 +7741,12 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7106,
-    "zipf": 1.93
+    "study_order": 7233,
+    "zipf": 1.93,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "id": "md-3966",
@@ -7554,7 +7756,7 @@
     "plural": "Bettplätze",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "bed space, bed (capacity)",
     "meaning_my": "ကုတင်နေရာ",
     "example_de": "Auf der Station ist heute kein Bettplatz mehr frei.",
@@ -7574,7 +7776,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 865,
+    "study_order": 904,
     "zipf": 3.94,
     "textbooks": [
       "fwt"
@@ -7588,7 +7790,7 @@
     "plural": "Alarmknöpfe",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "alarm button, call button",
     "meaning_my": "အရေးပေါ်ခလုတ်",
     "example_de": "Im Bad gibt es einen Alarmknopf neben der Toilette.",
@@ -7608,7 +7810,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6391,
+    "study_order": 6510,
     "zipf": 2.11,
     "textbooks": [
       "fwt"
@@ -7622,7 +7824,7 @@
     "plural": "Orientierungslichter",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "night light (orientation light)",
     "meaning_my": "ညမီးအသေး",
     "example_de": "Das Orientierungslicht bleibt nachts an, damit sie nicht stürzt.",
@@ -7642,7 +7844,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2746,
+    "study_order": 2827,
     "zipf": 3.12,
     "textbooks": [
       "fwt"
@@ -7656,7 +7858,7 @@
     "plural": "Lifter",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "patient hoist",
     "meaning_my": "လူနာမစက်",
     "example_de": "Für den Transfer in den Rollstuhl benutzen wir den Lifter.",
@@ -7676,7 +7878,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7974,
+    "study_order": 8109,
     "zipf": 1.64
   },
   {
@@ -7687,7 +7889,7 @@
     "plural": "Gehböcke",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "walking frame (without wheels)",
     "meaning_my": "ဘီးမပါလမ်းလျှောက်ကိရိယာ",
     "example_de": "Mit dem Gehbock geht er schon bis zum Bad.",
@@ -7707,7 +7909,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1812,
+    "study_order": 1869,
     "zipf": 3.46,
     "textbooks": [
       "fwt"
@@ -7721,7 +7923,7 @@
     "plural": "Stützkorsetts",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Bed, Positioning & Mobility",
     "meaning_en": "support brace, corset",
     "meaning_my": "ကျောထောက်ခါးပတ်",
     "example_de": "Das Stützkorsett wird im Liegen angelegt.",
@@ -7745,7 +7947,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8281,
+    "study_order": 8423,
     "zipf": 1.53
   },
   {
@@ -7756,7 +7958,7 @@
     "plural": "Sehhilfen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "visual aid (glasses, lenses)",
     "meaning_my": "မျက်မှန်စသည့်အမြင်ကူ",
     "example_de": "Braucht die Patientin eine Sehhilfe zum Lesen?",
@@ -7776,9 +7978,10 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5437,
+    "study_order": 5548,
     "zipf": 2.38,
     "textbooks": [
+      "b1b2",
       "fwt"
     ]
   },
@@ -7790,7 +7993,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "hearing impairment",
     "meaning_my": "နားလေးခြင်း",
     "example_de": "Wegen seiner Schwerhörigkeit spreche ich langsam und deutlich.",
@@ -7814,7 +8017,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4852,
+    "study_order": 4976,
     "zipf": 2.53
   },
   {
@@ -7825,7 +8028,7 @@
     "plural": "Augenprothesen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "artificial eye, ocular prosthesis",
     "meaning_my": "မျက်လုံးအတု",
     "example_de": "Die Augenprothese wird einmal täglich gereinigt.",
@@ -7845,7 +8048,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8638,
+    "study_order": 8793,
     "zipf": 1.4,
     "textbooks": [
       "fwt"
@@ -7859,7 +8062,7 @@
     "plural": "Beinprothesen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Basic Nursing Care (Grundpflege)",
+    "topic": "Grundpflege: Dressing, Sleep & Aids",
     "meaning_en": "leg prosthesis",
     "meaning_my": "ခြေတု",
     "example_de": "Die Beinprothese zieht er morgens selbst an.",
@@ -7883,7 +8086,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6499,
+    "study_order": 6617,
     "zipf": 2.08
   },
   {
@@ -7894,7 +8097,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Geriatrics & Dementia",
+    "topic": "Geriatrics, Psychiatry & Dementia",
     "meaning_en": "short-term memory",
     "meaning_my": "ရေတိုမှတ်ဉာဏ်",
     "example_de": "Bei Demenz lässt zuerst das Kurzzeitgedächtnis nach.",
@@ -7919,7 +8122,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4809,
+    "study_order": 4936,
     "zipf": 2.54
   },
   {
@@ -7947,14 +8150,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Krankheiten",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 106,
+    "study_order": 123,
     "zipf": 4.77
   },
   {
@@ -7982,6 +8187,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt"
     ],
@@ -7989,7 +8195,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 276,
+    "study_order": 296,
     "zipf": 4.49
   },
   {
@@ -8017,15 +8223,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Behandlung",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 109,
+    "study_order": 126,
     "zipf": 4.77
   },
   {
@@ -8053,6 +8261,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -8060,7 +8269,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2175,
+    "study_order": 2242,
     "zipf": 3.33
   },
   {
@@ -8091,7 +8300,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7718,
+    "study_order": 7855,
     "zipf": 1.73,
     "textbooks": [
       "fwt"
@@ -8125,7 +8334,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1273,
+    "study_order": 1311,
     "zipf": 3.72,
     "textbooks": [
       "fwt"
@@ -8159,10 +8368,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4006,
+    "study_order": 4110,
     "zipf": 2.74,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -8173,7 +8383,7 @@
     "plural": "Hautabschürfungen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Trauma & Injuries",
+    "topic": "Trauma & Orthopaedics",
     "meaning_en": "graze, abrasion",
     "meaning_my": "အရေပြားပွန်းခြင်း",
     "example_de": "Beim Sturz hat er sich eine Hautabschürfung am Ellenbogen zugezogen.",
@@ -8197,7 +8407,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7355,
+    "study_order": 7488,
     "zipf": 1.85
   },
   {
@@ -8208,7 +8418,7 @@
     "plural": "Stichwunden",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Trauma & Injuries",
+    "topic": "Trauma & Orthopaedics",
     "meaning_en": "stab wound, puncture wound",
     "meaning_my": "ထိုးဒဏ်ရာ",
     "example_de": "Die Stichwunde wird in der Notaufnahme genäht.",
@@ -8233,7 +8443,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4971,
+    "study_order": 5091,
     "zipf": 2.5
   },
   {
@@ -8244,7 +8454,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "epidermis",
     "meaning_my": "အပေါ်ယံအရေပြား",
     "example_de": "Bei einem Dekubitus Grad 1 ist die Oberhaut noch intakt.",
@@ -8268,7 +8478,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6423,
+    "study_order": 6544,
     "zipf": 2.1
   },
   {
@@ -8279,7 +8489,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "subcutis, subcutaneous tissue",
     "meaning_my": "အရေပြားအောက်တစ်ရှူး",
     "example_de": "Heparin wird in die Unterhaut gespritzt.",
@@ -8303,7 +8513,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6543,
+    "study_order": 6666,
     "zipf": 2.07
   },
   {
@@ -8314,7 +8524,7 @@
     "plural": "Armbeugen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "crook of the elbow",
     "meaning_my": "တံတောင်ကွေး",
     "example_de": "Das Blut nehmen wir meistens aus der Armbeuge ab.",
@@ -8334,7 +8544,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6546,
+    "study_order": 6668,
     "zipf": 2.07,
     "textbooks": [
       "fwt"
@@ -8348,7 +8558,7 @@
     "plural": "Handrücken",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "back of the hand",
     "meaning_my": "လက်ဖမိုး",
     "example_de": "Die Braunüle liegt am linken Handrücken.",
@@ -8368,7 +8578,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4008,
+    "study_order": 4114,
     "zipf": 2.74,
     "textbooks": [
       "fwt"
@@ -8382,7 +8592,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "oral cavity",
     "meaning_my": "ပါးစပ်အတွင်း",
     "example_de": "Bei der Mundpflege kontrolliere ich den Mundraum auf Beläge.",
@@ -8402,7 +8612,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6426,
+    "study_order": 6548,
     "zipf": 2.1,
     "textbooks": [
       "fwt"
@@ -8440,7 +8650,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8215,
+    "study_order": 8360,
     "zipf": 1.55
   },
   {
@@ -8451,7 +8661,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "saliva production",
     "meaning_my": "တံတွေးထွက်ခြင်း",
     "example_de": "Kaugummi regt die Speichelproduktion an.",
@@ -8475,7 +8685,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8842,
+    "study_order": 8999,
     "zipf": 1.31
   },
   {
@@ -8486,7 +8696,7 @@
     "plural": "Aortenklappen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "aortic valve",
     "meaning_my": "အေအိုတာအဆို့ရှင်",
     "example_de": "Die Aortenklappe wurde katheterbasiert ersetzt.",
@@ -8510,7 +8720,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6285,
+    "study_order": 6401,
     "zipf": 2.15
   },
   {
@@ -8521,7 +8731,7 @@
     "plural": "Mitralklappen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "mitral valve",
     "meaning_my": "မိုက်ထရယ်အဆို့ရှင်",
     "example_de": "Die Mitralklappe schließt nicht mehr richtig.",
@@ -8545,7 +8755,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6941,
+    "study_order": 7060,
     "zipf": 1.97
   },
   {
@@ -8556,7 +8766,7 @@
     "plural": "Herzmuskeln",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Anatomy",
+    "topic": "Anatomy & Body",
     "meaning_en": "heart muscle, myocardium",
     "meaning_my": "နှလုံးကြွက်သား",
     "example_de": "Beim Herzinfarkt wird ein Teil des Herzmuskels nicht mehr durchblutet.",
@@ -8576,7 +8786,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4974,
+    "study_order": 5094,
     "zipf": 2.5,
     "textbooks": [
       "fwt"
@@ -8590,7 +8800,7 @@
     "plural": "Stents",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Vascular Surgery & Diagnostics",
+    "topic": "Heart & Vessels",
     "meaning_en": "stent",
     "meaning_my": "သွေးကြောချဲ့ပိုက်",
     "example_de": "Im Herzkatheter wurde ihm ein Stent eingesetzt.",
@@ -8610,7 +8820,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4309,
+    "study_order": 4429,
     "zipf": 2.67,
     "textbooks": [
       "fwt"
@@ -8641,6 +8851,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -8648,7 +8859,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4043,
+    "study_order": 4153,
     "zipf": 2.73
   },
   {
@@ -8659,7 +8870,7 @@
     "plural": "Arzneimittel",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "medicine, drug (formal)",
     "meaning_my": "ဆေးဝါး",
     "example_de": "Bringen Sie bitte eine Liste aller Arzneimittel mit, die Sie nehmen.",
@@ -8679,10 +8890,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1320,
+    "study_order": 1355,
     "zipf": 3.7,
     "textbooks": [
-      "fwt"
+      "b1b2",
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -8693,7 +8906,7 @@
     "plural": "Medikamente",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "medication, drug",
     "meaning_my": "ဆေး",
     "example_de": "Haben Sie Ihre Medikamente heute schon genommen?",
@@ -8710,15 +8923,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Medikamente",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 360,
+    "study_order": 391,
     "zipf": 4.38
   },
   {
@@ -8729,7 +8944,7 @@
     "plural": "Medikamentengaben",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "medication administration",
     "meaning_my": "ဆေးပေးခြင်း",
     "example_de": "Bei der Medikamentengabe gilt die 6-R-Regel.",
@@ -8749,10 +8964,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7320,
+    "study_order": 7453,
     "zipf": 1.86,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -8763,7 +8979,7 @@
     "plural": "Medikamentenbecher",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "medicine cup",
     "meaning_my": "ဆေးခွက်",
     "example_de": "Ihre Abendtabletten sind im Medikamentenbecher.",
@@ -8783,7 +8999,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3354,
+    "study_order": 3430,
     "zipf": 2.93,
     "textbooks": [
       "fwt"
@@ -8797,7 +9013,7 @@
     "plural": "Tablettendispenser",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "pill organiser, dosette box",
     "meaning_my": "ဆေးခွဲထည့်ဘူး",
     "example_de": "Den Tablettendispenser stellen wir für den ganzen Tag.",
@@ -8814,14 +9030,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
-      "fwt"
+      "fwt",
+      "kik"
     ],
     "cloze": "Tablettendispenser",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9777,
+    "study_order": 9937,
     "zipf": 0.6
   },
   {
@@ -8832,7 +9050,7 @@
     "plural": "Tablettenteiler",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "pill splitter",
     "meaning_my": "ဆေးပြားခွဲကိရိယာ",
     "example_de": "Die halbe Tablette teile ich mit dem Tablettenteiler.",
@@ -8852,7 +9070,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6893,
+    "study_order": 7011,
     "zipf": 1.99,
     "textbooks": [
       "fwt"
@@ -8866,7 +9084,7 @@
     "plural": "Blister",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "blister pack",
     "meaning_my": "ဆေးကတ်",
     "example_de": "Die Tabletten bleiben bis zur Gabe im Blister.",
@@ -8886,7 +9104,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5793,
+    "study_order": 5907,
     "zipf": 2.27,
     "textbooks": [
       "fwt"
@@ -8900,7 +9118,7 @@
     "plural": "Packungsbeilagen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "package leaflet",
     "meaning_my": "ဆေးညွှန်းစာရွက်",
     "example_de": "Lesen Sie die Packungsbeilage, bevor Sie das Medikament nehmen.",
@@ -8920,10 +9138,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4614,
+    "study_order": 4739,
     "zipf": 2.6,
     "textbooks": [
-      "fwt"
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -8934,7 +9153,7 @@
     "plural": "Dosen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "dose",
     "meaning_my": "ဆေးပမာဏ",
     "example_de": "Die Dosis wird ab morgen halbiert.",
@@ -8954,10 +9173,12 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 517,
+    "study_order": 551,
     "zipf": 4.21,
     "textbooks": [
-      "fwt"
+      "b1b2",
+      "fwt",
+      "kik"
     ]
   },
   {
@@ -8968,7 +9189,7 @@
     "plural": "Augentropfen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "eye drops",
     "meaning_my": "မျက်စဉ်း",
     "example_de": "Die Augentropfen geben wir dreimal täglich in den Bindehautsack.",
@@ -8988,7 +9209,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4158,
+    "study_order": 4269,
     "zipf": 2.71,
     "plural_note": "plural only",
     "textbooks": [
@@ -9003,7 +9224,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "cortisone, corticosteroid",
     "meaning_my": "ကော်တီဆုန်း",
     "example_de": "Kortison sollte man morgens einnehmen.",
@@ -9023,7 +9244,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5441,
+    "study_order": 5552,
     "zipf": 2.38,
     "textbooks": [
       "fwt"
@@ -9037,7 +9258,7 @@
     "plural": "Salbenverbände",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Dressings & Compression",
+    "topic": "Wounds & Dressings",
     "meaning_en": "ointment dressing",
     "meaning_my": "လိမ်းဆေးပတ်တီး",
     "example_de": "Der Salbenverband wird täglich gewechselt.",
@@ -9057,7 +9278,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9454,
+    "study_order": 9600,
     "zipf": 1.08,
     "textbooks": [
       "fwt"
@@ -9071,7 +9292,7 @@
     "plural": "Katheter",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Urologie",
+    "topic": "Drains, Catheters & Stoma",
     "meaning_en": "catheter",
     "meaning_my": "ပိုက် (catheter)",
     "example_de": "Der Katheter kann morgen gezogen werden.",
@@ -9088,8 +9309,10 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1",
       "mib"
     ],
@@ -9097,7 +9320,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3356,
+    "study_order": 3434,
     "zipf": 2.93
   },
   {
@@ -9108,7 +9331,7 @@
     "plural": "Harnblasenkatheter",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Urologie",
+    "topic": "Drains, Catheters & Stoma",
     "meaning_en": "urinary catheter",
     "meaning_my": "ဆီးအိမ်ပိုက်",
     "example_de": "Den Harnblasenkatheter legen wir unter sterilen Bedingungen.",
@@ -9132,7 +9355,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8327,
+    "study_order": 8467,
     "zipf": 1.51
   },
   {
@@ -9143,7 +9366,7 @@
     "plural": "Blasenspritzen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Urologie",
+    "topic": "Drains, Catheters & Stoma",
     "meaning_en": "bladder syringe (irrigation)",
     "meaning_my": "ဆီးအိမ်ဆေးဆေးထိုးပြွန်",
     "example_de": "Mit der Blasenspritze spülen wir den Katheter.",
@@ -9167,7 +9390,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4651,
+    "study_order": 4774,
     "zipf": 2.58
   },
   {
@@ -9178,7 +9401,7 @@
     "plural": "Knopfkanülen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Medication Administration",
+    "topic": "Medication & Infusions",
     "meaning_en": "blunt (button) cannula",
     "meaning_my": "ထိပ်တုံးအပ်",
     "example_de": "Zum Aufziehen aus der Ampulle nehmen wir eine Knopfkanüle.",
@@ -9195,6 +9418,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "mib"
     ],
@@ -9202,7 +9426,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8425,
+    "study_order": 8565,
     "zipf": 1.48
   },
   {
@@ -9230,14 +9454,16 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Maske",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 455,
+    "study_order": 487,
     "zipf": 4.27
   },
   {
@@ -9272,7 +9498,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2132,
+    "study_order": 2199,
     "zipf": 3.34
   },
   {
@@ -9300,6 +9526,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fwt",
       "linie1"
     ],
@@ -9307,7 +9534,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2204,
+    "study_order": 2268,
     "zipf": 3.32
   },
   {
@@ -9336,13 +9563,14 @@
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
       "fwt",
+      "kik",
       "mib"
     ],
     "cloze": "Kopfhaube",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 8735,
+    "study_order": 8890,
     "zipf": 1.36
   },
   {
@@ -9373,7 +9601,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4257,
+    "study_order": 4372,
     "zipf": 2.68
   },
   {
@@ -9404,8 +9632,11 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 9022,
-    "zipf": 1.24
+    "study_order": 9171,
+    "zipf": 1.24,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "id": "md-4020",
@@ -9435,7 +9666,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6986,
+    "study_order": 7103,
     "zipf": 1.96,
     "textbooks": [
       "fwt"
@@ -9469,7 +9700,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3261,
+    "study_order": 3339,
     "zipf": 2.96,
     "textbooks": [
       "fwt"
@@ -9480,7 +9711,7 @@
     "type": "noun",
     "de": "Dekolonisierung",
     "article": "die",
-    "plural": "–",
+    "plural": "Dekolonisierungen",
     "cefr": "C1",
     "domain": "medical",
     "topic": "Hygiene & Infection Control",
@@ -9507,7 +9738,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7867,
+    "study_order": 8007,
     "zipf": 1.68
   },
   {
@@ -9542,7 +9773,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7935,
+    "study_order": 8074,
     "zipf": 1.65
   },
   {
@@ -9553,7 +9784,7 @@
     "plural": "Reinigungskräfte",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "cleaner",
     "meaning_my": "သန့်ရှင်းရေးဝန်ထမ်း",
     "example_de": "Die Reinigungskraft desinfiziert das Zimmer nach der Entlassung.",
@@ -9570,6 +9801,7 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt"
     ],
@@ -9577,7 +9809,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2919,
+    "study_order": 3001,
     "zipf": 3.07
   },
   {
@@ -9588,7 +9820,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "nursing staff",
     "meaning_my": "သူနာပြုဝန်ထမ်း",
     "example_de": "Am Wochenende ist weniger Pflegepersonal im Dienst.",
@@ -9605,15 +9837,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Pflegepersonal",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2685,
+    "study_order": 2766,
     "zipf": 3.14
   },
   {
@@ -9624,7 +9858,7 @@
     "plural": "Pflegekräfte",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "nurse, care worker",
     "meaning_my": "သူနာပြုဝန်ထမ်း",
     "example_de": "Pro Schicht ist eine Pflegekraft für acht Patienten zuständig.",
@@ -9641,15 +9875,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Pflegekraft",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1777,
+    "study_order": 1831,
     "zipf": 3.47
   },
   {
@@ -9660,7 +9896,7 @@
     "plural": "Pflegeteams",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "nursing team",
     "meaning_my": "သူနာပြုအဖွဲ့",
     "example_de": "Das Pflegeteam bespricht jeden Mittwoch schwierige Fälle.",
@@ -9677,6 +9913,8 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste); Menschen im Beruf – Pflege B1/B2 (Lernwortschatz). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
+      "kik",
       "linie1",
       "mib"
     ],
@@ -9684,7 +9922,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 7424,
+    "study_order": 7557,
     "zipf": 1.83
   },
   {
@@ -9695,7 +9933,7 @@
     "plural": "Nachtwachen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "night nurse; night shift",
     "meaning_my": "ညတာဝန်",
     "example_de": "Die Nachtwache übergibt um sechs Uhr an den Frühdienst.",
@@ -9715,7 +9953,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3314,
+    "study_order": 3395,
     "zipf": 2.94
   },
   {
@@ -9726,7 +9964,7 @@
     "plural": "Stationsärzte",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "ward doctor",
     "meaning_my": "ဆောင်တာဝန်ကျဆရာဝန်",
     "example_de": "Ich rufe kurz den Stationsarzt an.",
@@ -9743,15 +9981,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Stationsarzt",
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 6791,
+    "study_order": 6912,
     "zipf": 2.01
   },
   {
@@ -9762,7 +10002,7 @@
     "plural": "Notärzte",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "emergency doctor",
     "meaning_my": "အရေးပေါ်ဆရာဝန်",
     "example_de": "Der Notarzt hat ihn intubiert hergebracht.",
@@ -9779,15 +10019,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Notarzt",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1608,
+    "study_order": 1662,
     "zipf": 3.55
   },
   {
@@ -9798,7 +10040,7 @@
     "plural": "Stationshelfer",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "ward assistant",
     "meaning_my": "ဆောင်အကူ",
     "example_de": "Der Stationshelfer bringt die Patientin zum Röntgen.",
@@ -9818,7 +10060,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2543,
+    "study_order": 2611,
     "zipf": 3.19,
     "textbooks": [
       "fwt"
@@ -9832,7 +10074,7 @@
     "plural": "Ergotherapeuten",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "occupational therapist",
     "meaning_my": "အလုပ်ကုထုံးပညာရှင်",
     "example_de": "Der Ergotherapeut übt mit ihr das Anziehen.",
@@ -9856,7 +10098,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5409,
+    "study_order": 5518,
     "zipf": 2.39
   },
   {
@@ -9867,7 +10109,7 @@
     "plural": "Logopäden",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "speech and language therapist",
     "meaning_my": "စကားပြောကုထုံးပညာရှင်",
     "example_de": "Der Logopäde testet morgen das Schlucken.",
@@ -9887,7 +10129,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 5206,
+    "study_order": 5320,
     "zipf": 2.44,
     "textbooks": [
       "fwt"
@@ -9901,7 +10143,7 @@
     "plural": "Altenpfleger",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "geriatric nurse",
     "meaning_my": "သက်ကြီးသူနာပြု",
     "example_de": "Sie hat als Altenpflegerin angefangen und ist jetzt auf der Chirurgie.",
@@ -9918,15 +10160,17 @@
     "reviewed": false,
     "source_note": "Headword, article and plural taken from the nursing textbook word list(s): Fokus Deutsch – Erfolgreich in Pflegeberufen (Wortliste); Linie 1 Pflege (Wichtige Wörter und Wendungen / Wortliste). Meaning, example and Burmese written by Claude (original sentences, not copied from the books). Not yet checked by a native speaker.",
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ],
     "cloze": "Altenpflegerin",
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3053,
+    "study_order": 3130,
     "zipf": 3.02
   },
   {
@@ -9937,7 +10181,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "OB/GYN",
+    "topic": "Women, Birth & Children",
     "meaning_en": "gynaecology",
     "meaning_my": "မီးယပ်ပညာ",
     "example_de": "Die Patientin wird auf die Frauenheilkunde verlegt.",
@@ -9957,7 +10201,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4419,
+    "study_order": 4538,
     "zipf": 2.65,
     "textbooks": [
       "fwt"
@@ -9971,7 +10215,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "OB/GYN",
+    "topic": "Women, Birth & Children",
     "meaning_en": "obstetrics",
     "meaning_my": "သားဖွားပညာ",
     "example_de": "In der Geburtshilfe arbeiten Hebammen und Ärzte eng zusammen.",
@@ -9995,7 +10239,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 2135,
+    "study_order": 2203,
     "zipf": 3.34
   },
   {
@@ -10006,7 +10250,7 @@
     "plural": "Tagesordnungspunkte",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Ward & OR Organisation",
+    "topic": "Ward Organisation & Handover",
     "meaning_en": "agenda item",
     "meaning_my": "အစည်းအဝေးအစီအစဉ်အချက်",
     "example_de": "Der nächste Tagesordnungspunkt ist die Urlaubsplanung.",
@@ -10030,7 +10274,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3493,
+    "study_order": 3583,
     "zipf": 2.89
   },
   {
@@ -10066,7 +10310,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1238,
+    "study_order": 1273,
     "zipf": 3.74
   },
   {
@@ -10097,7 +10341,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4695,
+    "study_order": 4820,
     "zipf": 2.57,
     "textbooks": [
       "fwt"
@@ -10135,7 +10379,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3005,
+    "study_order": 3082,
     "zipf": 3.04
   },
   {
@@ -10170,7 +10414,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 4177,
+    "study_order": 4292,
     "zipf": 2.7
   },
   {
@@ -10201,7 +10445,7 @@
     "tier": "common",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 1569,
+    "study_order": 1618,
     "zipf": 3.57,
     "textbooks": [
       "fwt"
@@ -10235,7 +10479,7 @@
     "tier": "specialist",
     "tier_basis": "ai_estimate",
     "notes_lang": "en",
-    "study_order": 3391,
+    "study_order": 3477,
     "zipf": 2.92,
     "textbooks": [
       "fwt"

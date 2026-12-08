@@ -1,5 +1,5 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "vocab_files": [
     "./data/vocab/everyday.json",
     "./data/vocab/everyday-2.json",
@@ -57,6 +57,7 @@
     "./data/vocab/medical-20.json",
     "./data/vocab/medical-21.json",
     "./data/vocab/medical-22.json",
+    "./data/vocab/medical-23.json",
     "./data/vocab/c1-1.json",
     "./data/vocab/c1-2.json"
   ],

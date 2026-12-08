@@ -9,7 +9,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "May I come in for a moment?",
     "meaning_my": "ခဏလောက် ဝင်လာလို့ ရမလားခင်ဗျာ။",
     "example_de": "Guten Morgen, Frau Klein. Darf ich kurz hereinkommen?",
@@ -42,7 +42,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2804",
-    "study_order": 6318,
+    "study_order": 6419,
     "zipf": 2.6
   },
   {
@@ -55,7 +55,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "I am your ward physician in charge today.",
     "meaning_my": "ဒီနေ့ လူနာဆောင်မှာ တာဝန်ကျတဲ့ ဆရာဝန်က ကျွန်တော်ပါ။",
     "example_de": "Guten Tag, Herr Weber. Ich bin heute Ihr zuständiger Stationsarzt.",
@@ -88,7 +88,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2805",
-    "study_order": 8153,
+    "study_order": 8284,
     "zipf": 1.94
   },
   {
@@ -101,7 +101,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "How are you feeling this morning?",
     "meaning_my": "ဒီမနက် နေလို့ထိုင်လို့ ဘယ်လိုနေပါသလဲ။",
     "example_de": "Hallo Frau Sommer, wie geht es Ihnen heute Morgen?",
@@ -134,7 +134,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2806",
-    "study_order": 74,
+    "study_order": 76,
     "zipf": 5.09
   },
   {
@@ -147,7 +147,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Here is the call bell in case you need anything.",
     "meaning_my": "တစ်ခုခု လိုအပ်ရင် ခေါ်ဖို့ ခေါင်းလောင်းခလုတ်က ဒီမှာပါ။",
     "example_de": "Ich lege sie direkt neben Ihr Kissen: Hier ist die Klingel, falls Sie etwas brauchen.",
@@ -180,7 +180,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2807",
-    "study_order": 3602,
+    "study_order": 3660,
     "zipf": 3.37
   },
   {
@@ -193,7 +193,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Could you please tell me your name and date of birth?",
     "meaning_my": "ကျေးဇူးပြုပြီး နာမည်နဲ့ မွေးသက္ကရာဇ် ပြောပြပေးနိုင်မလားခင်ဗျာ။",
     "example_de": "Zur Sicherheit vor der Untersuchung: Können Sie mir bitte Ihren Namen und Ihr Geburtsdatum nennen?",
@@ -226,7 +226,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2808",
-    "study_order": 3749,
+    "study_order": 3809,
     "zipf": 3.33
   },
   {
@@ -239,7 +239,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Shall I raise the head of your bed a little?",
     "meaning_my": "ကုတင်ခေါင်းရင်းကို နည်းနည်း မြှင့်ပေးရမလားခင်ဗျာ။",
     "example_de": "Damit Sie besser atmen können: Soll ich Ihnen das Kopfteil etwas höher stellen?",
@@ -272,7 +272,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2809",
-    "study_order": 7302,
+    "study_order": 7419,
     "zipf": 2.29
   },
   {
@@ -285,7 +285,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Do you have any more questions before I go?",
     "meaning_my": "ကျွန်တော် မသွားခင် မေးချင်တာများ ရှိပါသေးသလား။",
     "example_de": "Das wäre für den Moment alles. Haben Sie noch Fragen, bevor ich gehe?",
@@ -318,7 +318,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2810",
-    "study_order": 327,
+    "study_order": 332,
     "zipf": 4.66
   },
   {
@@ -331,7 +331,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "The ward round will come by this morning.",
     "meaning_my": "ဒီမနက်ပိုင်းမှာ ဆရာဝန်အဖွဲ့ လူနာလှည့်ကြည့်ဖို့ လာပါလိမ့်မယ်။",
     "example_de": "Bleiben Sie bitte möglichst im Zimmer – die Visite kommt heute Vormittag vorbei.",
@@ -364,7 +364,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2811",
-    "study_order": 4933,
+    "study_order": 5013,
     "zipf": 2.99
   },
   {
@@ -377,7 +377,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "You need to remain fasting for the examination.",
     "meaning_my": "စစ်ဆေးမှုအတွက် အစာရှောင် (ဗိုက်အလွတ်) ထားရပါမယ်။",
     "example_de": "Ab Mitternacht bitte nichts mehr essen: Sie müssen für die Untersuchung nüchtern bleiben.",
@@ -410,7 +410,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2812",
-    "study_order": 2084,
+    "study_order": 2118,
     "zipf": 3.8
   },
   {
@@ -423,7 +423,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "I will check back in on you later.",
     "meaning_my": "နောက်ပိုင်းကျရင် ကျွန်တော် တစ်ခေါက် ထပ်လာကြည့်ပေးပါဦးမယ်။",
     "example_de": "Ruhen Sie sich jetzt erst einmal aus. Ich schaue später noch einmal nach Ihnen.",
@@ -456,7 +456,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2813",
-    "study_order": 1045,
+    "study_order": 1062,
     "zipf": 4.21
   },
   {
@@ -469,7 +469,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Sorry for the short wait.",
     "meaning_my": "ခဏစောင့်လိုက်ရတဲ့အတွက် တောင်းပန်ပါတယ်ခင်ဗျာ။",
     "example_de": "Guten Tag, Herr Berg. Entschuldigen Sie die kurze Wartezeit.",
@@ -502,7 +502,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2814",
-    "study_order": 3028,
+    "study_order": 3077,
     "zipf": 3.57
   },
   {
@@ -515,7 +515,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Are you warm enough, or should I get another blanket?",
     "meaning_my": "နွေးနွေးထွေးထွေး ရှိပါရဲ့လား၊ ဒါမှမဟုတ် စောင်တစ်ထည် ထပ်ယူပေးရမလား။",
     "example_de": "Sie zittern ein wenig – ist Ihnen warm genug, oder soll ich noch eine Decke holen?",
@@ -548,7 +548,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2815",
-    "study_order": 1512,
+    "study_order": 1536,
     "zipf": 4.01
   },
   {
@@ -561,7 +561,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Shall I tilt the window open for a moment?",
     "meaning_my": "လေဝင်လေထွက်ကောင်းအောင် ပြတင်းပေါက်ကို ခဏ ဟပေးရမလား။",
     "example_de": "Die Luft ist etwas stickig hier drin. Soll ich das Fenster kurz ankippen?",
@@ -594,7 +594,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2816",
-    "study_order": 10191,
+    "study_order": 10354,
     "zipf": 0.98
   },
   {
@@ -607,7 +607,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Do you have enough to drink within reach?",
     "meaning_my": "လက်တစ်ကမ်းမှာ သောက်စရာရေ လုံလုံလောက်လောက် ရှိပါသလား။",
     "example_de": "Ihre Flasche steht ganz hinten: Haben Sie genug zu trinken in Reichweite?",
@@ -640,7 +640,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2817",
-    "study_order": 1392,
+    "study_order": 1415,
     "zipf": 4.06
   },
   {
@@ -653,7 +653,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Do you have your glasses and hearing aid with you?",
     "meaning_my": "မျက်မှန်နဲ့ နားကြားကိရိယာ ပါလာပါသလားခင်ဗျာ။",
     "example_de": "Bevor wir das Aufklärungsgespräch beginnen: Haben Sie Ihre Brille und Ihr Hörgerät dabei?",
@@ -686,7 +686,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2818",
-    "study_order": 5558,
+    "study_order": 5647,
     "zipf": 2.82
   },
   {
@@ -699,7 +699,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Meals are handed out here around twelve o'clock.",
     "meaning_my": "ဒီမှာ နေ့လယ်စာကို ၁၂ နာရီဝန်းကျင်လောက်မှာ ဝေပေးပါတယ်။",
     "example_de": "Nur zur Orientierung: Das Essen wird hier gegen zwölf Uhr verteilt.",
@@ -732,7 +732,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2819",
-    "study_order": 1073,
+    "study_order": 1090,
     "zipf": 4.2
   },
   {
@@ -745,7 +745,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "If you would like to get up, please ring the bell first.",
     "meaning_my": "အိပ်ရာက ထချင်ရင် ကျေးဇူးပြုပြီး ခေါင်းလောင်းကို အရင်နှိပ်ပေးပါနော်။",
     "example_de": "Ihr Kreislauf ist noch etwas wackelig. Wenn Sie aufstehen möchten, klingeln Sie bitte zuerst.",
@@ -778,7 +778,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2820",
-    "study_order": 3162,
+    "study_order": 3213,
     "zipf": 3.53
   },
   {
@@ -791,7 +791,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "I'll be right back with you.",
     "meaning_my": "ကျွန်တော် ခဏနေ ပြန်လာခဲ့ပါမယ်နော်။",
     "example_de": "Ich hole nur schnell das Stethoskop – ich bin gleich wieder bei Ihnen.",
@@ -837,7 +837,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Our visiting hours are daily from 2 p.m. to 7 p.m.",
     "meaning_my": "ကျွန်တော်တို့ရဲ့ လူနာလာမေးချိန်က နေ့စဉ် မွန်းလွဲ ၂ နာရီကနေ ညနေ ၇ နာရီအထိပါ။",
     "example_de": "Ihre Familie kann gern vorbeikommen: Unsere Besuchszeiten sind täglich von vierzehn bis neunzehn Uhr.",
@@ -870,7 +870,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2822",
-    "study_order": 7928,
+    "study_order": 8056,
     "zipf": 2.03
   },
   {
@@ -883,7 +883,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "I'll sanitize my hands briefly, then we'll get started.",
     "meaning_my": "ကျွန်တော် လက်ပိုးသတ်ဆေး ခဏဆေးလိုက်ဦးမယ်၊ ပြီးရင် စလိုက်ကြမယ်နော်။",
     "example_de": "Einen Moment bitte: Ich desinfiziere mir kurz die Hände, dann legen wir los.",
@@ -916,7 +916,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2823",
-    "study_order": 10018,
+    "study_order": 10180,
     "zipf": 1.12
   },
   {
@@ -929,7 +929,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "We are currently still waiting for the lab results.",
     "meaning_my": "လောလောဆယ် ဓာတ်ခွဲခန်းအဖြေတွေကို စောင့်နေတုန်းပါပဲ။",
     "example_de": "Sobald die Werte da sind, komme ich wieder: Wir warten aktuell noch auf die Laborergebnisse.",
@@ -962,7 +962,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2824",
-    "study_order": 8101,
+    "study_order": 8232,
     "zipf": 1.96
   },
   {
@@ -975,7 +975,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Did you bring your own medications from home?",
     "meaning_my": "အိမ်ကနေ ပုံမှန်သောက်နေကျ ဆေးတွေ ယူလာခဲ့ပါသလား။",
     "example_de": "Für die Aufnahme wichtig: Haben Sie Ihre eigenen Medikamente von zu Hause mitgebracht?",
@@ -1008,7 +1008,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2825",
-    "study_order": 2136,
+    "study_order": 2170,
     "zipf": 3.79
   },
   {
@@ -1021,7 +1021,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Would you like me to turn the television down?",
     "meaning_my": "တီဗီအသံကို နည်းနည်း တိုးပေးရမလားခင်ဗျာ။",
     "example_de": "Wir sprechen gleich über Ihre Befunde – möchten Sie, dass ich das Fernsehgerät leiser stelle?",
@@ -1054,7 +1054,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2826",
-    "study_order": 6331,
+    "study_order": 6433,
     "zipf": 2.6
   },
   {
@@ -1067,7 +1067,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Patient transport will pick you up shortly for the ultrasound.",
     "meaning_my": "အာထရာဆောင်းရိုက်ဖို့ လူနာပို့ဆောင်ရေးအဖွဲ့က ခဏနေ လာခေါ်ပါလိမ့်မယ်။",
     "example_de": "Halten Sie sich bitte bereit: Der Krankentransport holt Sie gleich zum Ultraschall ab.",
@@ -1100,7 +1100,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2827",
-    "study_order": 6836,
+    "study_order": 6946,
     "zipf": 2.46
   },
   {
@@ -1113,7 +1113,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "I'll put a fresh protective pad in your bed.",
     "meaning_my": "ကုတင်ပေါ်မှာ အခင်းအသစ်တစ်ခု ခင်းပေးပါမယ်နော်။",
     "example_de": "Bevor wir den Verband öffnen: Ich lege Ihnen eine frische Unterlage ins Bett.",
@@ -1146,7 +1146,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2828",
-    "study_order": 4586,
+    "study_order": 4660,
     "zipf": 3.1
   },
   {
@@ -1159,7 +1159,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Do you feel stable enough today for a short walk down the hallway?",
     "meaning_my": "ဒီနေ့ စင်္ကြံလမ်းမှာ ခဏလောက် လမ်းလျှောက်နိုင်လောက်အောင် ခွန်အားရှိပြီလားခင်ဗျာ။",
     "example_de": "Ihr Kreislauf sieht gut aus: Fühlen Sie sich heute stabil genug für einen kurzen Gang über den Flur?",
@@ -1192,7 +1192,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2829",
-    "study_order": 2789,
+    "study_order": 2834,
     "zipf": 3.64
   },
   {
@@ -1205,7 +1205,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "You're welcome to choose a preferred meal today.",
     "meaning_my": "ဒီနေ့ ကြိုက်နှစ်သက်တဲ့ အစားအစာကို ရွေးချယ်မှာယူလို့ ရပါတယ်။",
     "example_de": "Die strenge Schonkost ist vorbei: Sie können sich heute gern eine Wunschmahlzeit aussuchen.",
@@ -1238,7 +1238,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2830",
-    "study_order": 5372,
+    "study_order": 5459,
     "zipf": 2.88
   },
   {
@@ -1251,7 +1251,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "We'll keep you here for one more night for observation.",
     "meaning_my": "စောင့်ကြည့်ဖို့အတွက် ဒီမှာ နောက်တစ်ည ထပ်ထားပါဦးမယ်။",
     "example_de": "Es sieht alles beruhigend aus, aber wir behalten Sie zur Beobachtung noch eine Nacht hier.",
@@ -1284,7 +1284,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2831",
-    "study_order": 1738,
+    "study_order": 1766,
     "zipf": 3.94
   },
   {
@@ -1297,7 +1297,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Please let us know immediately if anything changes.",
     "meaning_my": "တစ်ခုခု ပြောင်းလဲမှုရှိရင် ကျေးဇူးပြုပြီး ချက်ချင်း အကြောင်းကြားပေးပါနော်။",
     "example_de": "Sagen Sie bitte sofort Bescheid, falls sich etwas verändert oder neue Schmerzen auftreten.",
@@ -1330,7 +1330,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2832",
-    "study_order": 1245,
+    "study_order": 1265,
     "zipf": 4.14
   },
   {
@@ -1343,7 +1343,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "I'll just adjust your pillow for you.",
     "meaning_my": "ခေါင်းအုံးကို သက်သောင့်သက်သာဖြစ်အောင် ခဏပြင်ပေးမယ်နော်။",
     "example_de": "Ihr Nacken liegt etwas schief – ich rücke Ihnen das Kissen eben etwas zurecht.",
@@ -1376,7 +1376,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2833",
-    "study_order": 6198,
+    "study_order": 6297,
     "zipf": 2.64
   },
   {
@@ -1390,7 +1390,7 @@
     "valency": "+ an + Akk. / Dat.",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "to knock (on a room door)",
     "meaning_my": "တံခါးခေါက်သည်",
     "example_de": "Vor dem Betreten des Patientenzimmers sollte man immer kurz anklopfen.",
@@ -1423,7 +1423,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2834",
-    "study_order": 3422,
+    "study_order": 3508,
     "zipf": 2.9
   },
   {
@@ -1437,7 +1437,7 @@
     "valency": "+ Akk.",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "to adjust (a bed, backrest, or stand)",
     "meaning_my": "ချိန်ညှိသည် (ကုတင်၊ ခေါင်းရင်း)",
     "example_de": "Mit dieser Fernbedienung können Sie die Höhe des Bettes selbst verstellen.",
@@ -1470,8 +1470,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2835",
-    "study_order": 1597,
-    "zipf": 3.55
+    "study_order": 1650,
+    "zipf": 3.55,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "verb",
@@ -1484,7 +1487,7 @@
     "valency": "+ Akk. / sich",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "to cover up (with a blanket)",
     "meaning_my": "စောင်ခြုံပေးသည် / စောင်ခြုံသည်",
     "example_de": "Soll ich Sie nach der Untersuchung wieder ordentlich zudecken?",
@@ -1517,7 +1520,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2836",
-    "study_order": 2549,
+    "study_order": 2623,
     "zipf": 3.18,
     "textbooks": [
       "fwt",
@@ -1532,7 +1535,7 @@
     "opposite": "bettlägerig",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "ambulatory / able to walk",
     "meaning_my": "လမ်းလျှောက်နိုင်သည့်",
     "example_de": "Frau Richter ist seit heute Morgen wieder selbstständig gehfähig.",
@@ -1565,7 +1568,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2837",
-    "study_order": 7704,
+    "study_order": 7840,
     "zipf": 1.73
   },
   {
@@ -1575,7 +1578,7 @@
     "plural": "Klingelknöpfe",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "call button (at the bedside)",
     "meaning_my": "သူနာပြုခေါ် ခလုတ်",
     "example_de": "Ich klemme den Klingelknopf direkt an Ihr Kopfkissen.",
@@ -1608,7 +1611,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2838",
-    "study_order": 7763,
+    "study_order": 7903,
     "zipf": 1.71
   },
   {
@@ -1618,7 +1621,7 @@
     "plural": "Stationsstützpunkte",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "nurses' station / ward desk",
     "meaning_my": "လူနာဆောင် သူနာပြုကောင်တာ",
     "example_de": "Falls niemand im Zimmer ist, finden Sie uns immer am Stationsstützpunkt.",
@@ -1651,8 +1654,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2839",
-    "study_order": 4592,
-    "zipf": 2.6
+    "study_order": 4717,
+    "zipf": 2.6,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "noun",
@@ -1661,7 +1667,7 @@
     "plural": "Nachtschränke",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "bedside cabinet / hospital nightstand",
     "meaning_my": "ကုတင်ဘေး ဗီရို",
     "example_de": "Ihr Wasserglas und Ihre Brille stehen sicher auf dem Nachtschrank.",
@@ -1694,8 +1700,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2840",
-    "study_order": 7839,
-    "zipf": 1.68
+    "study_order": 7980,
+    "zipf": 1.68,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "phrase",
@@ -1707,7 +1716,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "May I bring the final-year medical student along for the round?",
     "meaning_my": "ဒီနေ့ လူနာလှည့်ကြည့်ရာမှာ အလုပ်သင်ဆရာဝန်မလေးကိုပါ အတူခေါ်လာလို့ ရမလားခင်ဗျာ။",
     "example_de": "Wir sind ein Lehrkrankenhaus: Darf ich die Kollegin im Praktischen Jahr zur Visite mitbringen?",
@@ -1740,7 +1749,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2841",
-    "study_order": 5158,
+    "study_order": 5241,
     "zipf": 2.93
   },
   {
@@ -1753,7 +1762,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Due to the isolation precautions, we have to wear gowns and masks in the room.",
     "meaning_my": "သီးသန့်ခွဲထားကုသတဲ့ စည်းမျဉ်းတွေအရ အခန်းထဲမှာ ဝတ်ရုံနဲ့ နှာခေါင်းစည်း ဝတ်ထားရပါမယ်။",
     "example_de": "Bitte erschrecken Sie nicht über unsere Schutzkleidung: Aufgrund der Isolationsmaßnahmen müssen wir im Zimmer Kittel und Maske tragen.",
@@ -1786,7 +1795,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2842",
-    "study_order": 6584,
+    "study_order": 6689,
     "zipf": 2.54
   },
   {
@@ -1799,7 +1808,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "We are transferring you to the regular ward this afternoon.",
     "meaning_my": "ဒီနေ့ မွန်းလွဲပိုင်းမှာ သာမန်လူနာဆောင်ကို ပြောင်းရွှေ့ပေးပါမယ်။",
     "example_de": "Ihre Werte sind stabil geblieben: Wir verlegen Sie heute Nachmittag auf die Normalstation.",
@@ -1832,7 +1841,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2843",
-    "study_order": 8954,
+    "study_order": 9098,
     "zipf": 1.62
   },
   {
@@ -1845,7 +1854,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Social services will stop by tomorrow to plan your rehabilitation with you.",
     "meaning_my": "ပြန်လည်သန်စွမ်းရေးကုသမှု (Reha) စီစဉ်ဖို့ မနက်ဖြန် လူမှုဝန်ထမ်းဌာနက လာဆွေးနွေးပေးပါလိမ့်မယ်။",
     "example_de": "Sie müssen sich nicht allein um die Anträge kümmern: Der Sozialdienst kommt morgen vorbei, um mit Ihnen die Reha zu planen.",
@@ -1878,7 +1887,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2844",
-    "study_order": 6038,
+    "study_order": 6135,
     "zipf": 2.67
   },
   {
@@ -1891,7 +1900,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Have you placed a living will or healthcare power of attorney on file?",
     "meaning_my": "ကြိုတင်ဆေးကုသမှုဆန္ဒပြုလွှာ ဒါမှမဟုတ် ကိုယ်စားလှယ်လွှဲအပ်လွှာ တင်ထားတာများ ရှိပါသလား။",
     "example_de": "Wir fragen das routinemäßig bei jeder Aufnahme: Haben Sie eine Patientenverfügung oder eine Vorsorgevollmacht hinterlegt?",
@@ -1924,7 +1933,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2845",
-    "study_order": 6902,
+    "study_order": 7013,
     "zipf": 2.45
   },
   {
@@ -1937,7 +1946,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Should I call in our hospital chaplain for you if needed?",
     "meaning_my": "လိုအပ်မယ်ဆိုရင် ဆေးရုံရဲ့ ဘာသာရေးနှစ်သိမ့်ဆွေးနွေးသူကို ခေါ်ပေးရမလားခင်ဗျာ။",
     "example_de": "Unabhängig von Ihrer Konfession: Soll ich Ihnen bei Bedarf unseren Klinikseelsorger hinzuziehen?",
@@ -1970,7 +1979,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2846",
-    "study_order": 9938,
+    "study_order": 10098,
     "zipf": 1.19
   },
   {
@@ -1983,7 +1992,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Today we are bringing in a cardiology colleague for a consultation.",
     "meaning_my": "ဒီနေ့ နှလုံးအထူးကုဌာနက လုပ်ဖော်ကိုင်ဖက်ဆရာဝန်တစ်ဦးကိုပါ တိုင်ပင်စစ်ဆေးဖို့ ခေါ်ထားပါတယ်။",
     "example_de": "Um Ihr EKG genau zu beurteilen: Wir ziehen heute konsiliarisch noch einen Kollegen aus der Kardiologie hinzu.",
@@ -2016,7 +2025,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2847",
-    "study_order": 4893,
+    "study_order": 4971,
     "zipf": 3.02
   },
   {
@@ -2029,7 +2038,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Your medical confidentiality is of course strictly maintained.",
     "meaning_my": "လူနာရဲ့ ကိုယ်ရေးကိုယ်တာ လျှို့ဝှက်ချက်ကို အပြည့်အဝ ထိန်းသိမ်းပေးထားပါတယ်။",
     "example_de": "Ohne Ihre Einwilligung geben wir niemandem Auskunft – Ihre Schweigepflicht wird selbstverständlich streng gewahrt.",
@@ -2062,7 +2071,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2848",
-    "study_order": 4973,
+    "study_order": 5053,
     "zipf": 2.99
   },
   {
@@ -2075,7 +2084,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Bedside Patient Phrases",
+    "topic": "Patient Communication",
     "meaning_en": "Would you like to bring in a professional medical interpreter for the conversation?",
     "meaning_my": "ဒီဆွေးနွေးမှုအတွက် ကျွမ်းကျင်စကားပြန်တစ်ဦး ခေါ်ပေးရမလားခင်ဗျာ။",
     "example_de": "Damit bei der Aufklärung kein Detail verloren geht: Möchten Sie für das Gespräch eine professionelle Sprachmittlung hinzuziehen?",
@@ -2108,7 +2117,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2849",
-    "study_order": 9845,
+    "study_order": 10004,
     "zipf": 1.25
   },
   {
@@ -2121,7 +2130,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Are you in pain at the moment?",
     "meaning_my": "လောလောဆယ် နာကျင်နေတာများ ရှိပါသလားခင်ဗျာ။",
     "example_de": "Guten Morgen, Herr Hof. Haben Sie im Moment Schmerzen?",
@@ -2154,7 +2163,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2850",
-    "study_order": 619,
+    "study_order": 629,
     "zipf": 4.43
   },
   {
@@ -2167,7 +2176,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "How strong is the pain on a scale from zero to ten?",
     "meaning_my": "သုညကနေ ဆယ်အတွင်း အမှတ်ပေးရမယ်ဆိုရင် နာကျင်မှုက ဘယ်လောက်ပြင်းထန်ပါသလဲ။",
     "example_de": "Null bedeutet gar kein Schmerz, zehn ist unerträglich: Wie stark sind die Schmerzen auf einer Skala von null bis zehn?",
@@ -2200,7 +2209,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2851",
-    "study_order": 2604,
+    "study_order": 2646,
     "zipf": 3.68
   },
   {
@@ -2213,7 +2222,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Can you show me exactly where it hurts?",
     "meaning_my": "ဘယ်နေရာက အတိအကျ နာနေတာလဲဆိုတာ လက်ညှိုးထိုးပြပေးနိုင်မလား။",
     "example_de": "Deuten Sie ruhig mit einem Finger darauf: Können Sie mir zeigen, wo genau es wehtut?",
@@ -2246,7 +2255,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2852",
-    "study_order": 4640,
+    "study_order": 4715,
     "zipf": 3.08
   },
   {
@@ -2259,7 +2268,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "How did you sleep last night?",
     "meaning_my": "မနေ့ညက အိပ်လို့ပျော်ရဲ့လားခင်ဗျာ။",
     "example_de": "Guten Morgen, Frau Adler. Wie haben Sie letzte Nacht geschlafen?",
@@ -2292,7 +2301,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2853",
-    "study_order": 1058,
+    "study_order": 1075,
     "zipf": 4.21
   },
   {
@@ -2305,7 +2314,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you feel nauseous, or have you had to vomit?",
     "meaning_my": "ပျို့အန်ချင်သလို ဖြစ်နေသလား၊ ဒါမှမဟုတ် အန်မိတာမျိုး ရှိပါသလား။",
     "example_de": "Nach der Narkose fragen wir immer nach: Ist Ihnen übel, oder mussten Sie sich übergeben?",
@@ -2338,7 +2347,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2854",
-    "study_order": 1499,
+    "study_order": 1524,
     "zipf": 4.02
   },
   {
@@ -2351,7 +2360,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Have you had a bowel movement today?",
     "meaning_my": "ဒီနေ့ ဝမ်းသွားပြီးပြီလားခင်ဗျာ။",
     "example_de": "Eine kurze Routinefrage nach der Operation: Hatten Sie heute schon Stuhlgang?",
@@ -2384,7 +2393,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2855",
-    "study_order": 4427,
+    "study_order": 4498,
     "zipf": 3.12
   },
   {
@@ -2397,7 +2406,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Are you able to breathe easily?",
     "meaning_my": "အသက်ရှူလို့ ကောင်းကောင်းဝပါရဲ့လားခင်ဗျာ။",
     "example_de": "Ich sehe, Sie atmen etwas schneller – bekommen Sie gut Luft?",
@@ -2430,7 +2439,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2856",
-    "study_order": 180,
+    "study_order": 183,
     "zipf": 4.84
   },
   {
@@ -2443,7 +2452,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Have you had any appetite today?",
     "meaning_my": "ဒီနေ့ အစားစားချင်စိတ် နည်းနည်းရှိပါရဲ့လား။",
     "example_de": "Das Tablett steht fast unberührt hier: Haben Sie heute etwas Appetit gehabt?",
@@ -2476,7 +2485,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2857",
-    "study_order": 2057,
+    "study_order": 2090,
     "zipf": 3.81
   },
   {
@@ -2489,7 +2498,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you feel dizzy when you stand up?",
     "meaning_my": "မတ်တတ်ထရပ်လိုက်ရင် ခေါင်းမူးသလို ဖြစ်တတ်ပါသလား။",
     "example_de": "Bevor wir losgehen: Ist Ihnen schwindelig, wenn Sie aufstehen?",
@@ -2522,7 +2531,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2858",
-    "study_order": 4361,
+    "study_order": 4431,
     "zipf": 3.14
   },
   {
@@ -2535,7 +2544,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Is urination going smoothly without discomfort?",
     "meaning_my": "ဆီးသွားရတာ အဆင်ပြေပြီး နာကျင်တာမျိုး မရှိဘူးမဟုတ်လား။",
     "example_de": "Nach dem Ziehen des Katheters frage ich kurz nach: Klappt es mit dem Wasserlassen ohne Beschwerden?",
@@ -2568,7 +2577,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2859",
-    "study_order": 7516,
+    "study_order": 7636,
     "zipf": 2.19
   },
   {
@@ -2581,7 +2590,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Does the pain radiate anywhere?",
     "meaning_my": "နာကျင်မှုက တခြားနေရာတွေဆီ ပြန့်သွားတာမျိုး ရှိပါသလား။",
     "example_de": "Sie beschreiben einen Druck in der Brust – strahlen die Schmerzen irgendwohin aus?",
@@ -2614,7 +2623,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2860",
-    "study_order": 4733,
+    "study_order": 4809,
     "zipf": 3.06
   },
   {
@@ -2627,7 +2636,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "How would you describe the pain – more stabbing, pressing, or pulling?",
     "meaning_my": "နာကျင်မှုပုံစံကို ဘယ်လိုပြောပြနိုင်မလဲ — ထိုးအောင့်သလိုလား၊ ဖိထားသလိုလား၊ ဆွဲနေသလိုလား။",
     "example_de": "Damit ich es besser einschätzen kann: Wie würden Sie den Schmerz beschreiben – eher stechend, drückend oder ziehend?",
@@ -2660,7 +2669,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2861",
-    "study_order": 8208,
+    "study_order": 8340,
     "zipf": 1.93
   },
   {
@@ -2673,7 +2682,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do the symptoms get worse when you take a deep breath?",
     "meaning_my": "အသက်ပြင်းပြင်း ရှူသွင်းလိုက်ရင် ဝေဒနာက ပိုဆိုးလာပါသလား။",
     "example_de": "Werden die Beschwerden beim tiefen Einatmen schlimmer oder beim Husten?",
@@ -2706,7 +2715,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2862",
-    "study_order": 4148,
+    "study_order": 4215,
     "zipf": 3.2
   },
   {
@@ -2719,7 +2728,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Did the painkiller work well?",
     "meaning_my": "အကိုက်အခဲပျောက်ဆေးက ထိရောက်မှုရှိပါရဲ့လား။",
     "example_de": "Vor einer Stunde haben Sie etwas gegen die Schmerzen bekommen – hat das Schmerzmittel gut gewirkt?",
@@ -2752,7 +2761,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2863",
-    "study_order": 4027,
+    "study_order": 4091,
     "zipf": 3.23
   },
   {
@@ -2765,7 +2774,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Did you have chills or heavy sweating last night?",
     "meaning_my": "မနေ့ညက ချမ်းတုန်တာ ဒါမှမဟုတ် ချွေးတွေ အရမ်းထွက်တာမျိုး ရှိခဲ့ပါသလား။",
     "example_de": "Ihre Temperatur war leicht erhöht – hatten Sie heute Nacht Schüttelfrost oder starkes Schwitzen?",
@@ -2798,7 +2807,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2864",
-    "study_order": 6304,
+    "study_order": 6406,
     "zipf": 2.61
   },
   {
@@ -2811,7 +2820,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you have a cough, and if so, do you bring up any phlegm?",
     "meaning_my": "ချောင်းဆိုးနေပါသလား၊ ဆိုးတယ်ဆိုရင် သလိပ်ပါ ပါသလားခင်ဗျာ။",
     "example_de": "Haben Sie Husten, und wenn ja, kommt dabei Auswurf mit – eher klar oder gelblich?",
@@ -2844,7 +2853,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2865",
-    "study_order": 6769,
+    "study_order": 6878,
     "zipf": 2.48
   },
   {
@@ -2857,7 +2866,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Does your abdomen feel bloated or tight?",
     "meaning_my": "ဗိုက်က လေပွနေသလို ဒါမှမဟုတ် တင်းနေသလို ခံစားရပါသလား။",
     "example_de": "Bevor ich den Bauch abtaste: Fühlt sich Ihr Bauch aufgebläht oder gespannt an?",
@@ -2890,7 +2899,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2866",
-    "study_order": 5892,
+    "study_order": 5987,
     "zipf": 2.71
   },
   {
@@ -2903,7 +2912,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you have diarrhea or rather constipation?",
     "meaning_my": "ဝမ်းလျှောနေတာလား၊ ဒါမှမဟုတ် ဝမ်းချုပ်နေတာလားခင်ဗျာ။",
     "example_de": "Wie ist Ihr Stuhlgang aktuell? Haben Sie Durchfall oder eher Verstopfung?",
@@ -2936,7 +2945,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2867",
-    "study_order": 4760,
+    "study_order": 4837,
     "zipf": 3.05
   },
   {
@@ -2949,7 +2958,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Have you noticed any blood in your stool or urine?",
     "meaning_my": "ဝမ်းထဲမှာ ဒါမှမဟုတ် ဆီးထဲမှာ သွေးပါတာမျိုး သတိထားမိပါသလား။",
     "example_de": "Eine wichtige Sicherheitsfrage: Haben Sie Blut im Stuhl oder im Urin bemerkt?",
@@ -2982,7 +2991,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2868",
-    "study_order": 3242,
+    "study_order": 3294,
     "zipf": 3.49
   },
   {
@@ -2995,7 +3004,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you have any tingling or numbness in your fingers or feet?",
     "meaning_my": "လက်ချောင်းတွေ ဒါမှမဟုတ် ခြေထောက်တွေမှာ ကျဉ်နေတာ၊ ထုံနေတာမျိုး ရှိပါသလား။",
     "example_de": "Haben Sie ein Kribbeln oder Taubheitsgefühl in den Fingern oder Füßen bemerkt?",
@@ -3028,7 +3037,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2869",
-    "study_order": 8115,
+    "study_order": 8245,
     "zipf": 1.96
   },
   {
@@ -3041,7 +3050,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you feel your heart racing or skipping beats?",
     "meaning_my": "ရင်တုန်ပြီး နှလုံးခုန်မြန်နေတာ ဒါမှမဟုတ် နှလုံးခုန်ချက် မမှန်သလို ခံစားရပါသလား။",
     "example_de": "Bevor wir das EKG schreiben: Spüren Sie Herzrasen oder Herzstolpern?",
@@ -3074,7 +3083,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2870",
-    "study_order": 9671,
+    "study_order": 9827,
     "zipf": 1.33
   },
   {
@@ -3087,7 +3096,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Is swallowing going smoothly without problems?",
     "meaning_my": "အစာမျိုချရတာ အခက်အခဲမရှိ အဆင်ပြေရဲ့လားခင်ဗျာ။",
     "example_de": "Versuchen Sie erst einen kleinen Schluck Wasser – klappt das Schlucken ohne Probleme?",
@@ -3120,7 +3129,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2871",
-    "study_order": 2364,
+    "study_order": 2402,
     "zipf": 3.72
   },
   {
@@ -3133,7 +3142,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Does your skin itch anywhere, or have you noticed a rash?",
     "meaning_my": "အရေပြားတစ်နေရာရာ ယားယံနေတာ ဒါမှမဟုတ် အနီကွက်ထွက်တာမျိုး သတိထားမိပါသလား။",
     "example_de": "Wir haben gestern ein neues Antibiotikum begonnen: Juckt die Haut irgendwo, oder haben Sie einen Ausschlag bemerkt?",
@@ -3166,7 +3175,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2872",
-    "study_order": 3923,
+    "study_order": 3986,
     "zipf": 3.28
   },
   {
@@ -3179,7 +3188,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Were you able to take in enough fluids yesterday?",
     "meaning_my": "မနေ့က ရေနဲ့အရည်တွေ လုံလုံလောက်လောက် သောက်နိုင်ခဲ့ပါရဲ့လား။",
     "example_de": "Ihre Lippen wirken etwas trocken – konnten Sie gestern genug Flüssigkeit zu sich nehmen?",
@@ -3212,7 +3221,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2873",
-    "study_order": 1844,
+    "study_order": 1873,
     "zipf": 3.88
   },
   {
@@ -3225,7 +3234,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Have you gained or lost weight since admission?",
     "meaning_my": "ဆေးရုံတက်ပြီးနောက်ပိုင်း ကိုယ်အလေးချိန် တက်လာတာ ဒါမှမဟုတ် ကျသွားတာမျိုး ရှိပါသလား။",
     "example_de": "Bei Herzschwäche achten wir genau auf Wassereinlagerungen: Haben Sie seit der Aufnahme an Gewicht zugenommen oder abgenommen?",
@@ -3258,7 +3267,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2874",
-    "study_order": 3176,
+    "study_order": 3227,
     "zipf": 3.53
   },
   {
@@ -3271,7 +3280,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you feel that your legs are less swollen today?",
     "meaning_my": "ဒီနေ့ ခြေထောက်ဖောတာ နည်းနည်းလျော့သွားသလို ခံစားရပါသလား။",
     "example_de": "Die Entwässerung schlägt gut an: Haben Sie das Gefühl, dass die Beine heute weniger geschwollen sind?",
@@ -3304,7 +3313,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2875",
-    "study_order": 4600,
+    "study_order": 4674,
     "zipf": 3.09
   },
   {
@@ -3315,7 +3324,7 @@
     "opposite": "unerträglich",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "tolerable / bearable",
     "meaning_my": "ခံနိုင်ရည်ရှိသော",
     "example_de": "Sind die Schmerzen nach der Infusion jetzt zumindest erträglich?",
@@ -3348,8 +3357,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2876",
-    "study_order": 1410,
-    "zipf": 3.65
+    "study_order": 1448,
+    "zipf": 3.65,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "phrase",
@@ -3361,7 +3373,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Does the pain occur more at rest or only on exertion?",
     "meaning_my": "နာကျင်မှုက နားနေချိန်မှာ ဖြစ်တာလား၊ ဒါမှမဟုတ် လှုပ်ရှားအားစိုက်မှ ဖြစ်တာလား။",
     "example_de": "Das hilft uns sehr bei der Einordnung: Tritt der Schmerz eher in Ruhe oder erst bei Belastung auf?",
@@ -3394,7 +3406,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2877",
-    "study_order": 1910,
+    "study_order": 1941,
     "zipf": 3.86
   },
   {
@@ -3407,7 +3419,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you notice acid reflux or heartburn when lying down?",
     "meaning_my": "လှဲအိပ်လိုက်တဲ့အခါ အချဉ်ရည်ဆန်တက်တာ ဒါမှမဟုတ် ရင်ပူတာမျိုး ဖြစ်တတ်ပါသလား။",
     "example_de": "Manchmal täuscht der Magen Brustschmerzen vor: Bemerken Sie beim Liegen ein saures Aufstoßen oder Sodbrennen?",
@@ -3440,7 +3452,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2878",
-    "study_order": 7009,
+    "study_order": 7122,
     "zipf": 2.41
   },
   {
@@ -3453,7 +3465,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you feel like you cannot empty your bladder completely?",
     "meaning_my": "ဆီးသွားပြီးရင် ဆီးအိမ်ထဲမှာ ဆီးကျန်နေသေးသလို ခံစားရပါသလား။",
     "example_de": "Nach einer Rückenmarksnarkose prüfen wir das immer: Haben Sie das Gefühl, die Blase nicht vollständig entleeren zu können?",
@@ -3486,7 +3498,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2879",
-    "study_order": 5400,
+    "study_order": 5487,
     "zipf": 2.87
   },
   {
@@ -3499,7 +3511,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Does the dizziness feel more spinning like a carousel, or more swaying?",
     "meaning_my": "ခေါင်းမူးတာက ချားရဟတ်စီးသလို ပတ်ချာလည်မူးတာလား၊ ဒါမှမဟုတ် လှေပေါ်ရောက်နေသလို ယိမ်းထိုးမူးတာလား။",
     "example_de": "Das unterscheidet verschiedene Ursachen: Kommt Ihnen der Schwindel eher drehend wie im Karussell oder eher schwankend vor?",
@@ -3532,7 +3544,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2880",
-    "study_order": 7795,
+    "study_order": 7920,
     "zipf": 2.1
   },
   {
@@ -3545,7 +3557,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Does the pain come in cramping waves, or does it stay constantly the same?",
     "meaning_my": "နာကျင်မှုက လှိုင်းလို တက်လိုက်ကျလိုက် ညှစ်နာတာလား၊ ဒါမှမဟုတ် တောက်လျှောက် တစ်သမတ်တည်း နာနေတာလား။",
     "example_de": "Um eine Kolik auszuschließen: Treten die Schmerzen krampfartig in Wellen auf oder bleiben sie dauerhaft gleich?",
@@ -3578,7 +3590,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2881",
-    "study_order": 9764,
+    "study_order": 9921,
     "zipf": 1.29
   },
   {
@@ -3591,7 +3603,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "When standing up or coughing, do you feel like you involuntarily lose urine?",
     "meaning_my": "ထရပ်လိုက်ရင် ဒါမှမဟုတ် ချောင်းဆိုးလိုက်ရင် မထိန်းနိုင်ဘဲ ဆီးထွက်ကျတာမျိုး ဖြစ်တတ်ပါသလား။",
     "example_de": "Bitte scheuen Sie sich nicht, das anzusprechen: Haben Sie beim Aufstehen oder Husten das Gefühl, unwillkürlich Urin zu verlieren?",
@@ -3624,7 +3636,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2882",
-    "study_order": 5652,
+    "study_order": 5742,
     "zipf": 2.8
   },
   {
@@ -3637,7 +3649,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Has your sense of taste changed, or do many things taste metallic?",
     "meaning_my": "အရသာခံအာရုံ ပြောင်းလဲသွားသလား၊ ဒါမှမဟုတ် အစားအစာတွေက သံချေးအရသာလို ဖြစ်နေပါသလား။",
     "example_de": "Unter dieser Therapie kommt das häufiger vor: Hat sich Ihr Geschmackssinn verändert, oder schmeckt vieles metallisch?",
@@ -3670,7 +3682,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2883",
-    "study_order": 7276,
+    "study_order": 7393,
     "zipf": 2.3
   },
   {
@@ -3683,7 +3695,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Do you notice a painful pulling sensation or sudden swelling in one calf at night?",
     "meaning_my": "ညဘက်မှာ ခြေသလုံးတစ်ဖက်တည်း နာကျင်ဆွဲနေတာ ဒါမှမဟုတ် ရုတ်တရက် ရောင်လာတာမျိုး သတိထားမိပါသလား။",
     "example_de": "Nach längerer Bettruhe fragen wir gezielt danach: Bemerken Sie in der Nacht ein schmerzhaftes Ziehen oder eine plötzliche Schwellung in einer Wade?",
@@ -3716,7 +3728,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2884",
-    "study_order": 7316,
+    "study_order": 7434,
     "zipf": 2.28
   },
   {
@@ -3729,7 +3741,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Pain & Symptom Questions",
+    "topic": "Pain",
     "meaning_en": "Does your vision change briefly, such as with double vision or flickering?",
     "meaning_my": "ခဏတာ အမြင်အာရုံ ပြောင်းလဲသွားတာ — ဥပမာ နှစ်ထပ်မြင်တာ ဒါမှမဟုတ် မျက်စိထဲ တလက်လက်ဖြစ်တာမျိုး ရှိပါသလား။",
     "example_de": "Bei sehr hohem Blutdruck klären wir das sofort ab: Verändert sich Ihr Sehvermögen kurzzeitig, etwa mit Doppelbildern oder Flimmern?",
@@ -3762,7 +3774,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2885",
-    "study_order": 9752,
+    "study_order": 9908,
     "zipf": 1.31
   },
   {
@@ -3775,7 +3787,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "There will be a quick prick now.",
     "meaning_my": "အခု နည်းနည်းလေး စူးခနဲ ဖြစ်မယ်နော်။",
     "example_de": "Atmen Sie ruhig weiter – es pikst jetzt kurz.",
@@ -3808,7 +3820,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2886",
-    "study_order": 10032,
+    "study_order": 10193,
     "zipf": 1.1
   },
   {
@@ -3821,7 +3833,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Can you take one deep breath in and breathe back out?",
     "meaning_my": "အသက်တစ်ချက် ပြင်းပြင်းရှူသွင်းပြီး ပြန်ရှူထုတ်ပေးနိုင်မလားခင်ဗျာ။",
     "example_de": "Ich höre jetzt Ihre Lunge ab: Können Sie einmal tief einatmen und wieder ausatmen?",
@@ -3854,7 +3866,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2887",
-    "study_order": 5238,
+    "study_order": 5322,
     "zipf": 2.9
   },
   {
@@ -3867,7 +3879,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm going to check your blood pressure briefly now.",
     "meaning_my": "အခု သွေးပေါင်ချိန် ခဏတိုင်းပေးပါမယ်နော်။",
     "example_de": "Legen Sie den Arm bitte entspannt ab – ich messe jetzt kurz Ihren Blutdruck.",
@@ -3900,7 +3912,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2888",
-    "study_order": 2711,
+    "study_order": 2754,
     "zipf": 3.67
   },
   {
@@ -3913,7 +3925,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm going to draw a little blood from you now.",
     "meaning_my": "အခု သွေးနည်းနည်း ဖောက်ယူပါမယ်နော်။",
     "example_de": "Welcher Arm ist Ihnen lieber? Ich nehme Ihnen jetzt etwas Blut ab.",
@@ -3946,7 +3958,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2889",
-    "study_order": 739,
+    "study_order": 750,
     "zipf": 4.38
   },
   {
@@ -3959,7 +3971,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please make a fist for a moment.",
     "meaning_my": "ခဏလောက် လက်သီးဆုပ်ထားပေးပါနော်။",
     "example_de": "Damit die Vene besser sichtbar wird: Bitte machen Sie einmal kurz eine Faust.",
@@ -3992,7 +4004,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2890",
-    "study_order": 1258,
+    "study_order": 1278,
     "zipf": 4.13
   },
   {
@@ -4005,7 +4017,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please press firmly on the swab for a few minutes.",
     "meaning_my": "ဂွမ်းဖတ်လေးကို မိနစ်အနည်းငယ်လောက် သေချာဖိထားပေးပါနော်။",
     "example_de": "So, die Nadel ist schon draußen – drücken Sie bitte ein paar Minuten fest auf den Tupfer.",
@@ -4038,7 +4050,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2891",
-    "study_order": 6890,
+    "study_order": 7001,
     "zipf": 2.45
   },
   {
@@ -4051,7 +4063,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm going to place an IV line for you now.",
     "meaning_my": "အခု သွေးကြောထဲ ဆေးသွင်းပိုက် (အပ်) တပ်ပေးပါမယ်နော်။",
     "example_de": "Für Ihre Flüssigkeit und Medikamente: Ich lege Ihnen jetzt einen venösen Zugang.",
@@ -4084,7 +4096,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2892",
-    "study_order": 6117,
+    "study_order": 6215,
     "zipf": 2.65
   },
   {
@@ -4097,7 +4109,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Could you please turn slowly onto your side?",
     "meaning_my": "ကျေးဇူးပြုပြီး ဘေးဘက်ကို ဖြည်းဖြည်းချင်း စောင်းလှည့်ပေးနိုင်မလားခင်ဗျာ။",
     "example_de": "Ich helfe Ihnen dabei: Könnten Sie sich bitte langsam auf die Seite drehen?",
@@ -4130,7 +4142,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2893",
-    "study_order": 939,
+    "study_order": 954,
     "zipf": 4.3
   },
   {
@@ -4143,7 +4155,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "First, let's sit at the edge of the bed for a moment.",
     "meaning_my": "ပထမဆုံး ကုတင်အစွန်းမှာ ခဏလောက် ထိုင်ကြည့်ကြမယ်နော်။",
     "example_de": "Nicht zu schnell aufstehen: Wir setzen uns erst einmal kurz an die Bettkante.",
@@ -4176,7 +4188,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2894",
-    "study_order": 6291,
+    "study_order": 6392,
     "zipf": 2.61
   },
   {
@@ -4189,7 +4201,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please tell me right away if it hurts or feels tight anywhere.",
     "meaning_my": "တစ်နေရာရာက နာလာရင် ဒါမှမဟုတ် တင်းလာရင် ကျေးဇူးပြုပြီး ချက်ချင်းပြောပါနော်။",
     "example_de": "Ich taste jetzt vorsichtig Ihren Bauch ab – bitte sagen Sie sofort, wenn es irgendwo wehtut oder spannt.",
@@ -4222,7 +4234,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2895",
-    "study_order": 5386,
+    "study_order": 5472,
     "zipf": 2.87
   },
   {
@@ -4235,7 +4247,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It will feel cold for a moment from the disinfectant.",
     "meaning_my": "ပိုးသတ်ဆေးဖြန်းလိုက်လို့ အခု ခဏအေးခနဲ ဖြစ်သွားမယ်နော်။",
     "example_de": "Nicht erschrecken: Es wird jetzt kurz kalt durch das Desinfektionsmittel.",
@@ -4268,7 +4280,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2896",
-    "study_order": 5120,
+    "study_order": 5202,
     "zipf": 2.95
   },
   {
@@ -4281,7 +4293,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'll clip this little sensor onto your finger.",
     "meaning_my": "ဒီစက်အသေးလေးကို လက်ချောင်းမှာ ခဏညှပ်ထားပေးမယ်နော်။",
     "example_de": "Damit messen wir Puls und Sauerstoff: Ich klippse Ihnen diesen kleinen Sensor an den Finger.",
@@ -4314,7 +4326,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2897",
-    "study_order": 10258,
+    "study_order": 10423,
     "zipf": 0.67
   },
   {
@@ -4327,7 +4339,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We're going to record a quick ECG now; for that I'll stick electrodes onto your chest.",
     "meaning_my": "အခု အီးစီဂျီ ခဏဆွဲပါမယ်၊ အဲဒီအတွက် ရင်ဘတ်ပေါ်မှာ ကပ်ခွာလေးတွေ ကပ်ပေးပါမယ်။",
     "example_de": "Bitte machen Sie den Oberkörper frei: Wir schreiben jetzt ein kurzes EKG, dafür klebe ich Elektroden auf die Brust.",
@@ -4360,7 +4372,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2898",
-    "study_order": 6357,
+    "study_order": 6460,
     "zipf": 2.59
   },
   {
@@ -4373,7 +4385,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'll take a quick look at your wound now and change the dressing.",
     "meaning_my": "အခု အနာကို ခဏကြည့်ပြီး ပတ်တီးအသစ် လဲပေးပါမယ်နော်။",
     "example_de": "Ziehen Sie das Hemd bitte etwas hoch: Ich schaue mir jetzt kurz Ihre Wunde an und wechsle den Verband.",
@@ -4406,7 +4418,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2899",
-    "study_order": 4814,
+    "study_order": 4892,
     "zipf": 3.04
   },
   {
@@ -4419,7 +4431,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The adhesive dressing might tug for a moment when I peel it off.",
     "meaning_my": "ပလာစတာခွာတဲ့အခါ ခဏလောက် ဆွဲသလို နည်းနည်းနာနိုင်ပါတယ်နော်။",
     "example_de": "Ich ziehe es langsam ab, aber das Pflaster ziept beim Abziehen vielleicht einen Moment.",
@@ -4452,7 +4464,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2900",
-    "study_order": 9365,
+    "study_order": 9515,
     "zipf": 1.47
   },
   {
@@ -4465,7 +4477,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Let us know if the IV burns or your arm starts to swell.",
     "meaning_my": "ဆေးသွင်းနေတဲ့နေရာက ပူစပ်စပ်ဖြစ်လာရင် ဒါမှမဟုတ် လက်မောင်းရောင်လာရင် ချက်ချင်းပြောပါနော်။",
     "example_de": "Der Tropf läuft jetzt gleichmäßig – sagen Sie Bescheid, wenn die Infusion brennt oder der Arm dick wird.",
@@ -4498,7 +4510,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2901",
-    "study_order": 5013,
+    "study_order": 5093,
     "zipf": 2.98
   },
   {
@@ -4511,7 +4523,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm going to flush the IV line briefly with saline solution.",
     "meaning_my": "ဆေးသွင်းပိုက်ကို ဆားရည်နဲ့ ခဏ ဆေးကြောစစ်ဆေးပေးပါမယ်နော်။",
     "example_de": "Es kann sich kurz kühl im Arm anfühlen: Ich spüle den Zugang kurz mit Kochsalzlösung durch.",
@@ -4544,7 +4556,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2902",
-    "study_order": 6516,
+    "study_order": 6621,
     "zipf": 2.55
   },
   {
@@ -4557,7 +4569,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please place the nasal cannula loosely into your nostrils.",
     "meaning_my": "အောက်ဆီဂျင်ပိုက်လေးကို နှာခေါင်းပေါက်ထဲမှာ သက်သောင့်သက်သာ ထည့်ထားပေးပါနော်။",
     "example_de": "Die Schläuche kommen hinter die Ohren: Legen Sie die Sauerstoffbrille bitte locker in die Nasenlöcher.",
@@ -4590,7 +4602,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2903",
-    "study_order": 6810,
+    "study_order": 6919,
     "zipf": 2.48
   },
   {
@@ -4603,7 +4615,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please hold your breath briefly – and now breathe normally again.",
     "meaning_my": "အသက်ကို ခဏအောင့်ထားပေးပါ — ကဲ အခု ပုံမှန်အတိုင်း ပြန်ရှူလို့ရပါပြီ။",
     "example_de": "Für die Ultraschallaufnahme der Leber: Halten Sie den Atem bitte kurz an – und jetzt wieder normal weiteratmen.",
@@ -4636,7 +4648,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2904",
-    "study_order": 9913,
+    "study_order": 10072,
     "zipf": 1.2
   },
   {
@@ -4649,7 +4661,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm going to press gently on your belly now – try to keep your abdominal wall relaxed.",
     "meaning_my": "အခု ဗိုက်ကို ဖွဖွလေး စမ်းကြည့်ပါမယ်၊ ဝမ်းဗိုက်ကြွက်သားကို တောင့်မထားဘဲ ဖြေလျှော့ထားပေးပါနော်။",
     "example_de": "Stellen Sie die Beine gern etwas auf: Ich drücke jetzt sanft auf Ihren Bauch – versuchen Sie, die Bauchdecke locker zu lassen.",
@@ -4682,7 +4694,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2905",
-    "study_order": 7196,
+    "study_order": 7311,
     "zipf": 2.32
   },
   {
@@ -4695,7 +4707,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please bend your knees up slightly.",
     "meaning_my": "ဒူးနှစ်ဖက်ကို နည်းနည်း ထောင်ထားပေးပါနော်။",
     "example_de": "So lässt sich der Bauch viel besser untersuchen: Stellen Sie die Beine bitte leicht angewinkelt auf.",
@@ -4728,7 +4740,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2906",
-    "study_order": 7063,
+    "study_order": 7177,
     "zipf": 2.39
   },
   {
@@ -4741,7 +4753,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Could you lean forward for a moment?",
     "meaning_my": "ခဏလောက် အရှေ့ဘက်ကို ကုန်းပေးနိုင်မလားခင်ဗျာ။",
     "example_de": "Ich möchte auch die Rückseite Ihrer Lunge abhören – könnten Sie sich für einen Moment nach vorn beugen?",
@@ -4774,7 +4786,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2907",
-    "study_order": 3216,
+    "study_order": 3268,
     "zipf": 3.52
   },
   {
@@ -4787,7 +4799,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm supporting you securely – push yourself up with me on three.",
     "meaning_my": "ကျွန်တော် သေချာထိန်းပေးထားပါတယ် — သုံးလို့ရေရင် ကျွန်တော်နဲ့အတူ တွန်းထလိုက်မယ်နော်။",
     "example_de": "Keine Hektik, ich stütze Sie sicher ab – drücken Sie sich auf drei mit mir zusammen hoch.",
@@ -4820,7 +4832,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2908",
-    "study_order": 3347,
+    "study_order": 3401,
     "zipf": 3.46
   },
   {
@@ -4833,7 +4845,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please put on sturdy slippers first before you get up.",
     "meaning_my": "အိပ်ရာက မထခင် ခြေချော်မကျအောင် ခိုင်ခံ့တဲ့ အိမ်စီးဖိနပ် အရင်စီးပေးပါနော်။",
     "example_de": "Auf Socken rutscht man hier leicht aus: Nehmen Sie bitte erst feste Hausschuhe, bevor Sie aufstehen.",
@@ -4866,7 +4878,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2909",
-    "study_order": 5198,
+    "study_order": 5282,
     "zipf": 2.91
   },
   {
@@ -4879,7 +4891,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm going to briefly tap your reflexes at your knees now.",
     "meaning_my": "အခု ဒူးခေါင်းက အာရုံကြောတုံ့ပြန်မှုလေးတွေကို ခဏခေါက်စမ်းကြည့်ပါမယ်နော်။",
     "example_de": "Lassen Sie die Beine ganz entspannt baumeln: Ich klopfe jetzt kurz Ihre Reflexe an den Knien ab.",
@@ -4912,7 +4924,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2910",
-    "study_order": 6982,
+    "study_order": 7094,
     "zipf": 2.42
   },
   {
@@ -4926,7 +4938,7 @@
     "valency": "+ Akk.",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to inflate (a blood pressure cuff)",
     "meaning_my": "လေထိုးသည် (သွေးပေါင်ချိန်လက်ပတ်)",
     "example_de": "Die Manschette wird sich gleich kurz fest aufpumpen.",
@@ -4959,8 +4971,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2911",
-    "study_order": 4045,
-    "zipf": 2.72
+    "study_order": 4158,
+    "zipf": 2.72,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "verb",
@@ -4973,7 +4988,7 @@
     "valency": "intransitiv / + Akk.",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to inhale / breathe in",
     "meaning_my": "အသက်ရှူသွင်းသည်",
     "example_de": "Bitte einmal ruhig durch die Nase einatmen und langsam durch den Mund ausatmen.",
@@ -5006,9 +5021,10 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2912",
-    "study_order": 1907,
+    "study_order": 1968,
     "zipf": 3.42,
     "textbooks": [
+      "b1b2",
       "linie1"
     ]
   },
@@ -5023,7 +5039,7 @@
     "valency": "intransitiv / + Akk.",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to exhale / breathe out",
     "meaning_my": "အသက်ရှူထုတ်သည်",
     "example_de": "Versuchen Sie, ganz langsam gegen leicht gespitzte Lippen auszuatmen.",
@@ -5056,9 +5072,10 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2913",
-    "study_order": 2609,
+    "study_order": 2691,
     "zipf": 3.16,
     "textbooks": [
+      "b1b2",
       "linie1"
     ]
   },
@@ -5073,7 +5090,7 @@
     "valency": "+ Akk. / sich + auf + Akk./Dat.",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to support / prop oneself up",
     "meaning_my": "ထောက်ထားသည် / ထိန်းပေးသည်",
     "example_de": "Sie können sich beim Aufstehen ruhig fest auf meinen Unterarm abstützen.",
@@ -5106,8 +5123,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2914",
-    "study_order": 3324,
-    "zipf": 2.93
+    "study_order": 3404,
+    "zipf": 2.93,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "verb",
@@ -5120,7 +5140,7 @@
     "valency": "+ Akk.",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to bare / uncover (a body part for examination)",
     "meaning_my": "စမ်းသပ်ရန် အဝတ်အစား ဖယ်ရှားပေးသည်",
     "example_de": "Könnten Sie bitte kurz Ihren Oberkörper freimachen, damit ich Sie abhören kann?",
@@ -5153,7 +5173,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2915",
-    "study_order": 2888,
+    "study_order": 2969,
     "zipf": 3.07,
     "textbooks": [
       "fokus",
@@ -5171,7 +5191,7 @@
     "valency": "+ Akk. / sich",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to relax / loosen (muscles or a tight bandage)",
     "meaning_my": "ဖြေလျှော့သည်",
     "example_de": "Lassen Sie die Schultern sinken und versuchen Sie, den Arm ganz zu lockern.",
@@ -5204,8 +5224,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2916",
-    "study_order": 1474,
-    "zipf": 3.61
+    "study_order": 1519,
+    "zipf": 3.61,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "phrase",
@@ -5217,7 +5240,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I am now inserting a thin tube through the urethra into the bladder.",
     "meaning_my": "အခု ဆီးလမ်းကြောင်းကနေတစ်ဆင့် ဆီးအိမ်ထဲကို ပိုက်ပါးလေးတစ်ချောင်း ထည့်ပေးပါမယ်။",
     "example_de": "Es gibt ein kurzes Druckgefühl: Ich führe jetzt einen dünnen Schlauch über die Harnröhre in die Blase ein.",
@@ -5250,7 +5273,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2917",
-    "study_order": 6145,
+    "study_order": 6243,
     "zipf": 2.65
   },
   {
@@ -5263,7 +5286,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "For the ultrasound I'll apply a cool gel onto your abdomen.",
     "meaning_my": "အာထရာဆောင်းရိုက်ဖို့ ဗိုက်ပေါ်မှာ အေးမြတဲ့ဂျယ်လ်လေး လိမ်းပေးပါမယ်နော်။",
     "example_de": "Es klebt nicht und lässt sich leicht abwischen: Beim Ultraschall trage ich ein kühles Gel auf den Bauch auf.",
@@ -5296,7 +5319,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2918",
-    "study_order": 5613,
+    "study_order": 5703,
     "zipf": 2.81
   },
   {
@@ -5309,7 +5332,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Today we're taking a small swab sample from your nose and throat.",
     "meaning_my": "ဒီနေ့ နှာခေါင်းနဲ့ လည်ချောင်းကနေ တို့ဖတ်နမူနာ အနည်းငယ် ယူပါမယ်။",
     "example_de": "Das kitzelt kurz und kann die Augen zum Tränen bringen: Wir machen heute eine kleine Abstrichprobe aus Nase und Rachen.",
@@ -5342,7 +5365,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2919",
-    "study_order": 8860,
+    "study_order": 9003,
     "zipf": 1.67
   },
   {
@@ -5355,7 +5378,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "The tiny prick on your finger briefly checks your blood sugar.",
     "meaning_my": "လက်ချောင်းထိပ်လေးကို နည်းနည်းဖောက်ပြီး သွေးတွင်းသကြားဓာတ် ခဏစစ်ပေးပါမယ်နော်။",
     "example_de": "Vor dem Mittagessen gehört das dazu: Der kleine Stich am Finger prüft kurz Ihren Blutzucker.",
@@ -5388,7 +5411,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2920",
-    "study_order": 5359,
+    "study_order": 5445,
     "zipf": 2.88
   },
   {
@@ -5401,7 +5424,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I will numb the skin area locally first so that afterward you will only feel pressure.",
     "meaning_my": "အရေပြားနေရာကို အရင်ဆုံး ထုံဆေးထိုးပေးပါမယ်၊ အဲဒါပြီးရင် ဖိအားလောက်ပဲ ခံစားရတော့မှာပါ။",
     "example_de": "Vor der Punktion bereiten wir alles sorgfältig vor: Ich betäube die Hautstelle zunächst lokal, sodass Sie danach nur noch Druck spüren.",
@@ -5434,7 +5457,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2921",
-    "study_order": 9179,
+    "study_order": 9327,
     "zipf": 1.53
   },
   {
@@ -5447,7 +5470,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "For the arterial blood gas analysis, we briefly puncture a small artery at the wrist.",
     "meaning_my": "သွေးတွင်းအောက်ဆီဂျင်နဲ့ ဓာတ်ငွေ့စစ်ဆေးဖို့ လက်ကောက်ဝတ်က သွေးလွှတ်ကြောအသေးလေးကို ခဏဖောက်ယူပါမယ်။",
     "example_de": "Das ist etwas empfindlicher als eine normale Blutabnahme: Bei der arteriellen Blutgasanalyse punktieren wir kurz eine kleine Schlagader am Handgelenk.",
@@ -5480,7 +5503,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2922",
-    "study_order": 9619,
+    "study_order": 9774,
     "zipf": 1.36
   },
   {
@@ -5493,7 +5516,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "During respiratory therapy we practice breathing deeply into the lower lung regions.",
     "meaning_my": "အသက်ရှူလေ့ကျင့်ခန်းလုပ်တဲ့အခါ အဆုတ်အောက်ပိုင်းတွေအထိ လေရောက်အောင် ပြင်းပြင်းရှူဖို့ လေ့ကျင့်ကြပါမယ်။",
     "example_de": "Das beugt einer Lungenentzündung vor: Während der Atemtherapie üben wir, tief in die unteren Lungenabschnitte zu atmen.",
@@ -5526,7 +5549,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2923",
-    "study_order": 8727,
+    "study_order": 8867,
     "zipf": 1.71
   },
   {
@@ -5539,7 +5562,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We put your compression stockings on in the morning before you get out of bed.",
     "meaning_my": "သွေးခဲကာကွယ်တဲ့ ခြေအိတ်ရှည်တွေကို မနက်ပိုင်း အိပ်ရာကမထခင် စွပ်ပေးပါမယ်။",
     "example_de": "Solange die Beine noch nicht geschwollen sind, sitzen sie optimal: Wir legen Ihnen die Thrombosestrümpfe morgens vor dem Aufstehen an.",
@@ -5572,7 +5595,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2924",
-    "study_order": 8235,
+    "study_order": 8367,
     "zipf": 1.93
   },
   {
@@ -5585,7 +5608,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Explaining Procedures",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "When pulling the drain, you'll briefly feel an unusual tugging sensation in your abdomen, then it's over immediately.",
     "meaning_my": "အရည်ထုတ်ပိုက် ဆွဲထုတ်တဲ့အခါ ဗိုက်ထဲက ခဏလောက် ဆွဲထုတ်သလို ခံစားရမယ်၊ ပြီးတာနဲ့ ချက်ချင်းပြီးသွားမှာပါ။",
     "example_de": "Atmen Sie auf mein Zeichen lang aus: Beim Ziehen der Drainage spüren Sie kurz ein ungewohntes Ziehen im Bauch, dann ist es sofort vorbei.",
@@ -5618,7 +5641,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2925",
-    "study_order": 7289,
+    "study_order": 7406,
     "zipf": 2.3
   },
   {
@@ -5631,7 +5654,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "You are here in the hospital and in safe hands.",
     "meaning_my": "အခု ဆေးရုံမှာ ရောက်နေတာပါ၊ စိတ်ချလက်ချ နေနိုင်ပါတယ်။",
     "example_de": "Ganz ruhig, Frau Kern: Sie sind hier im Krankenhaus und in sicheren Händen.",
@@ -5664,7 +5687,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2926",
-    "study_order": 1605,
+    "study_order": 1631,
     "zipf": 3.97
   },
   {
@@ -5677,7 +5700,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Take your time, there is no rush at all.",
     "meaning_my": "ဖြည်းဖြည်းချင်း လုပ်ပါနော်၊ လုံးဝ အလျင်လိုစရာ မလိုပါဘူး။",
     "example_de": "Beim Aufstehen bitte langsam: Lassen Sie sich Zeit, es gibt überhaupt keine Eile.",
@@ -5710,7 +5733,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2927",
-    "study_order": 2616,
+    "study_order": 2658,
     "zipf": 3.68
   },
   {
@@ -5723,7 +5746,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I can well understand that this worries you.",
     "meaning_my": "ဒီကိစ္စကြောင့် စိတ်ပူနေမယ်ဆိုတာ ကျွန်တော် ကောင်းကောင်း နားလည်ပါတယ်။",
     "example_de": "Es ist völlig nachvollziehbar – ich kann gut verstehen, dass Ihnen das Sorgen macht.",
@@ -5756,7 +5779,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2928",
-    "study_order": 273,
+    "study_order": 277,
     "zipf": 4.7
   },
   {
@@ -5769,7 +5792,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Breathe in and out very calmly together with me.",
     "meaning_my": "ကျွန်တော်နဲ့အတူ အသက်ကို ဖြည်းဖြည်းချင်း ရှူသွင်းရှူထုတ် လုပ်ကြည့်ရအောင်နော်။",
     "example_de": "Schauen Sie mich an: Atmen Sie ganz ruhig mit mir zusammen ein und aus.",
@@ -5802,7 +5825,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2929",
-    "study_order": 1725,
+    "study_order": 1752,
     "zipf": 3.94
   },
   {
@@ -5815,7 +5838,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "You are not alone here, we are staying with you.",
     "meaning_my": "ဒီမှာ တစ်ယောက်တည်း မဟုတ်ပါဘူး၊ ကျွန်တော်တို့ လူနာဘေးမှာ ရှိနေပေးပါမယ်။",
     "example_de": "Halten Sie ruhig meine Hand: Sie sind hier nicht allein, wir bleiben bei Ihnen.",
@@ -5848,7 +5871,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2930",
-    "study_order": 127,
+    "study_order": 129,
     "zipf": 4.91
   },
   {
@@ -5861,7 +5884,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'll explain every step to you beforehand so nothing comes as a surprise.",
     "meaning_my": "ဘာမှ ရုတ်တရက် မလန့်သွားရအောင် အဆင့်တိုင်းကို ကြိုပြီး ရှင်းပြပေးပါမယ်နော်။",
     "example_de": "Sie behalten jederzeit die Kontrolle: Ich erkläre Ihnen jeden Schritt vorher, damit nichts überraschend kommt.",
@@ -5894,7 +5917,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2931",
-    "study_order": 2630,
+    "study_order": 2672,
     "zipf": 3.68
   },
   {
@@ -5907,7 +5930,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm very sorry that you are having to go through this right now.",
     "meaning_my": "အခုလို ခက်ခဲတဲ့အခြေအနေကို ဖြတ်သန်းနေရတဲ့အတွက် ကျွန်တော် တကယ် စိတ်မကောင်းပါဘူး။",
     "example_de": "Das ist eine schwere Nachricht – es tut mir sehr leid, dass Sie das gerade durchmachen müssen.",
@@ -5940,7 +5963,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2932",
-    "study_order": 3774,
+    "study_order": 3835,
     "zipf": 3.33
   },
   {
@@ -5953,7 +5976,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Please feel free to speak up if I talk too fast or anything is unclear.",
     "meaning_my": "ကျွန်တော် စကားပြောတာ မြန်သွားရင် ဒါမှမဟုတ် မရှင်းတာရှိရင် အားမနာဘဲ ပြောပါနော်။",
     "example_de": "Ich weiß, es sind viele Informationen auf einmal: Sprechen Sie mich gern an, wenn ich zu schnell rede oder etwas unklar ist.",
@@ -5986,7 +6009,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2933",
-    "study_order": 1444,
+    "study_order": 1468,
     "zipf": 4.05
   },
   {
@@ -5999,7 +6022,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "We'll take this very calmly step by step today.",
     "meaning_my": "ဒီနေ့တော့ အေးအေးဆေးဆေး တစ်ဆင့်ချင်းစီ သွားကြမယ်နော်။",
     "example_de": "Sie müssen noch nicht alles auf einmal schaffen: Wir gehen das heute ganz ruhig Schritt für Schritt an.",
@@ -6032,7 +6055,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2934",
-    "study_order": 807,
+    "study_order": 820,
     "zipf": 4.35
   },
   {
@@ -6045,7 +6068,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Your feelings are completely understandable in this situation.",
     "meaning_my": "ဒီလိုအခြေအနေမှာ အခုလို ခံစားရတာ လုံးဝ သဘာဝကျပြီး နားလည်နိုင်ပါတယ်။",
     "example_de": "Sie brauchen sich für die Tränen nicht zu entschuldigen: Ihre Gefühle sind in dieser Situation vollkommen verständlich.",
@@ -6078,7 +6101,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2935",
-    "study_order": 1645,
+    "study_order": 1672,
     "zipf": 3.96
   },
   {
@@ -6091,7 +6114,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Today is Tuesday, we are in the hospital, and it is morning.",
     "meaning_my": "ဒီနေ့က အင်္ဂါနေ့ပါ၊ အခု ဆေးရုံမှာ ရောက်နေတာဖြစ်ပြီး မနက်ပိုင်းအချိန်ပါ။",
     "example_de": "Ich helfe Ihnen kurz bei der Orientierung: Heute ist Dienstag, wir sind in der Klinik, und es ist Vormittag.",
@@ -6124,7 +6147,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2936",
-    "study_order": 2030,
+    "study_order": 2063,
     "zipf": 3.81
   },
   {
@@ -6137,7 +6160,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'll sit down at eye level with you for a moment so we can talk calmly.",
     "meaning_my": "အေးအေးဆေးဆေး စကားပြောနိုင်အောင် ကျွန်တော် မျက်နှာချင်းဆိုင် ထိုင်လိုက်ပါမယ်နော်။",
     "example_de": "Ich setze mich kurz auf Ihre Augenhöhe, dann können wir in Ruhe sprechen.",
@@ -6170,7 +6193,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2937",
-    "study_order": 3189,
+    "study_order": 3241,
     "zipf": 3.53
   },
   {
@@ -6183,7 +6206,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "You are doing a really great job.",
     "meaning_my": "အခုလုပ်နေတာ တကယ်ကို အရမ်းကောင်းပါတယ်။",
     "example_de": "Noch zwei kleine Schritte bis zum Stuhl – Sie machen das wirklich großartig.",
@@ -6216,7 +6239,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2938",
-    "study_order": 501,
+    "study_order": 509,
     "zipf": 4.51
   },
   {
@@ -6229,7 +6252,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Would you like to take a short break?",
     "meaning_my": "ခဏလောက် နားလိုက်ကြမလားခင်ဗျာ။",
     "example_de": "Ich merke, das Gespräch strengt Sie an – möchten Sie kurz eine Pause machen?",
@@ -6262,7 +6285,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2939",
-    "study_order": 793,
+    "study_order": 805,
     "zipf": 4.35
   },
   {
@@ -6275,7 +6298,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "No reason to feel embarrassed – we see this every day and are glad to help you.",
     "meaning_my": "ရှက်စရာ လုံးဝမလိုပါဘူးနော် — ကျွန်တော်တို့ ဒါမျိုးနေ့တိုင်း တွေ့နေကျမို့ ကူညီပေးဖို့ အသင့်ပါပဲ။",
     "example_de": "Wenn einmal etwas danebengeht: Kein Grund zur Scham – wir sehen so etwas jeden Tag und helfen Ihnen gern.",
@@ -6308,7 +6331,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2940",
-    "study_order": 2802,
+    "study_order": 2847,
     "zipf": 3.64
   },
   {
@@ -6321,7 +6344,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It's completely fine if you'd like to sleep on it for a night first.",
     "meaning_my": "တစ်ညလောက် အေးအေးဆေးဆေး စဉ်းစားချင်တယ်ဆိုရင်လည်း လုံးဝ အဆင်ပြေပါတယ်။",
     "example_de": "Der Eingriff ist nicht notfallmäßig: Es ist völlig in Ordnung, wenn Sie erst einmal eine Nacht darüber schlafen möchten.",
@@ -6354,7 +6377,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2941",
-    "study_order": 1098,
+    "study_order": 1116,
     "zipf": 4.2
   },
   {
@@ -6367,7 +6390,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I'm listening closely to you – feel free to tell me what is weighing on you most.",
     "meaning_my": "ကျွန်တော် သေချာနားထောင်ပေးနေပါတယ် — စိတ်ထဲမှာ အလေးလံဆုံးဖြစ်နေတာကို အေးအေးဆေးဆေး ပြောပြပါနော်။",
     "example_de": "Ich höre Ihnen genau zu – erzählen Sie ruhig, was Sie am meisten belastet.",
@@ -6400,7 +6423,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2942",
-    "study_order": 2112,
+    "study_order": 2146,
     "zipf": 3.8
   },
   {
@@ -6413,7 +6436,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I understand that you'd love to go home right away.",
     "meaning_my": "ဖြစ်နိုင်ရင် အခုချက်ချင်း အိမ်ပြန်ချင်နေမယ်ဆိုတာ ကျွန်တော် နားလည်ပါတယ်။",
     "example_de": "Niemand liegt gern im Krankenhaus – ich verstehe, dass Sie am liebsten sofort nach Hause möchten.",
@@ -6446,7 +6469,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2943",
-    "study_order": 1286,
+    "study_order": 1306,
     "zipf": 4.12
   },
   {
@@ -6459,7 +6482,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It's good that you brought that up.",
     "meaning_my": "ဒီအကြောင်းကို ပွင့်ပွင့်လင်းလင်း ပြောပြပေးတာ အရမ်းကောင်းပါတယ်။",
     "example_de": "Danke für Ihre Offenheit – es ist gut, dass Sie das angesprochen haben.",
@@ -6492,7 +6515,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2944",
-    "study_order": 860,
+    "study_order": 874,
     "zipf": 4.31
   },
   {
@@ -6505,7 +6528,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "You can hold me to my word – I'll come back this afternoon with the results.",
     "meaning_my": "ကျွန်တော့်စကားကို ယုံထားလိုက်ပါ — ဒီနေ့မွန်းလွဲပိုင်း အဖြေတွေနဲ့အတူ ကျွန်တော် ပြန်လာခဲ့ပါမယ်။",
     "example_de": "Sie bleiben nicht im Ungewissen: Nehmen Sie mich ruhig beim Wort – ich komme heute Nachmittag mit den Ergebnissen zurück.",
@@ -6538,7 +6561,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2945",
-    "study_order": 2191,
+    "study_order": 2226,
     "zipf": 3.78
   },
   {
@@ -6551,7 +6574,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "May I ask what is worrying you most right now?",
     "meaning_my": "လောလောဆယ် စိတ်အပူဆုံး ဖြစ်နေတဲ့ကိစ္စက ဘာလဲဆိုတာ မေးလို့ရမလားခင်ဗျာ။",
     "example_de": "Sie wirken sehr nachdenklich – darf ich fragen, was Sie gerade am meisten beunruhigt?",
@@ -6584,7 +6607,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2946",
-    "study_order": 3256,
+    "study_order": 3308,
     "zipf": 3.49
   },
   {
@@ -6598,7 +6621,7 @@
     "valency": "+ Akk.",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to take seriously",
     "meaning_my": "အလေးအနက်ထားသည်",
     "example_de": "Bitte glauben Sie mir: Ich werde Ihre Beschwerden sehr ernst nehmen.",
@@ -6631,7 +6654,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2947",
-    "study_order": 30,
+    "study_order": 44,
     "zipf": 5.01
   },
   {
@@ -6645,7 +6668,7 @@
     "valency": "+ Akk.",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to cheer up / lift someone's spirits",
     "meaning_my": "စိတ်ဓာတ်မြှင့်တင်ပေးသည် / ရွှင်လန်းစေသည်",
     "example_de": "Ein kurzer Besuch der Enkelkinder kann viele Patienten wunderbar aufmuntern.",
@@ -6678,7 +6701,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2948",
-    "study_order": 3130,
+    "study_order": 3207,
     "zipf": 2.99
   },
   {
@@ -6692,7 +6715,7 @@
     "valency": "+ Akk.",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "to overwhelm / ask too much of",
     "meaning_my": "ဝန်ပိစေသည် / စိတ်ရှုပ်ထွေးစေသည်",
     "example_de": "Ich möchte Sie heute nicht mit zu vielen Fachbegriffen überfordern.",
@@ -6725,8 +6748,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2949",
-    "study_order": 661,
-    "zipf": 4.07
+    "study_order": 697,
+    "zipf": 4.07,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "adj",
@@ -6736,7 +6762,7 @@
     "opposite": "ungeduldig",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "patient (having patience)",
     "meaning_my": "စိတ်ရှည်သော",
     "example_de": "Vielen Dank, dass Sie bei der langen Wartezeit so geduldig geblieben sind.",
@@ -6769,8 +6795,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2950",
-    "study_order": 987,
-    "zipf": 3.83
+    "study_order": 1024,
+    "zipf": 3.83,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "noun",
@@ -6779,7 +6808,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "feeling of safety / security / warmth",
     "meaning_my": "လုံခြုံနွေးထွေးမှု",
     "example_de": "Eine ruhige Stimme vermittelt verunsicherten Patienten sofort etwas Geborgenheit.",
@@ -6812,7 +6841,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2951",
-    "study_order": 2276,
+    "study_order": 2347,
     "zipf": 3.28,
     "textbooks": [
       "fokus"
@@ -6825,7 +6854,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "eye level (literal and respectful equal footing)",
     "meaning_my": "မျက်နှာချင်းဆိုင် / တန်းတူရည်တူအနေအထား",
     "example_de": "Ein gutes Arztgespräch findet immer auf Augenhöhe statt.",
@@ -6858,7 +6887,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2952",
-    "study_order": 1304,
+    "study_order": 1341,
     "zipf": 3.7
   },
   {
@@ -6868,7 +6897,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "emotional backing / support",
     "meaning_my": "စိတ်ပိုင်းဆိုင်ရာ အားကိုးရာ / ပံ့ပိုးမှု",
     "example_de": "Die Unterstützung durch die Familie gibt vielen Patienten enormen Rückhalt.",
@@ -6901,7 +6930,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2953",
-    "study_order": 1627,
+    "study_order": 1681,
     "zipf": 3.54
   },
   {
@@ -6911,7 +6940,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "confidence / realistic hope",
     "meaning_my": "မျှော်လင့်ချက် / ယုံကြည်စိတ်ချမှု",
     "example_de": "Die guten Laborwerte geben uns allen Grund zur Zuversicht.",
@@ -6944,8 +6973,11 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2954",
-    "study_order": 1395,
-    "zipf": 3.66
+    "study_order": 1435,
+    "zipf": 3.66,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "phrase",
@@ -6957,7 +6989,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Temporary confusion like this happens fairly often after surgery – it usually subsides again.",
     "meaning_my": "ခွဲစိတ်ပြီးနောက်ပိုင်း ဒီလို ခဏတာ စိတ်ရှုပ်ထွေးတာမျိုး ဖြစ်တတ်ပါတယ် — များသောအားဖြင့် ပြန်ကောင်းသွားတတ်ပါတယ်။",
     "example_de": "Erschrecken Sie nicht über die Nacht: Nach einer Operation tritt so eine vorübergehende Verwirrtheit häufiger auf – sie klingt meist wieder ab.",
@@ -6990,7 +7022,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2955",
-    "study_order": 6690,
+    "study_order": 6797,
     "zipf": 2.5
   },
   {
@@ -7003,7 +7035,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I see that you are seeing something that scares you – I don't see it, but I'm staying with you.",
     "meaning_my": "ကြောက်စရာတစ်ခုခု မြင်နေရတယ်ဆိုတာ ကျွန်တော် သိပါတယ် — ကျွန်တော်တော့ မမြင်ရပေမဲ့ ဘေးမှာ ရှိနေပေးမယ်နော်။",
     "example_de": "Bei Halluzinationen hilft ruhige Validierung: Ich sehe, dass Sie etwas sehen, das Ihnen Angst macht – ich sehe es nicht, aber ich bleibe bei Ihnen.",
@@ -7036,7 +7068,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2956",
-    "study_order": 1206,
+    "study_order": 1225,
     "zipf": 4.15
   },
   {
@@ -7049,7 +7081,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It helps against nighttime restlessness if plenty of daylight comes into the room during the day and familiar objects are here.",
     "meaning_my": "ညဘက် ဂနာမငြိမ်မဖြစ်အောင် နေ့ဘက်မှာ အခန်းထဲ အလင်းရောင်ကောင်းကောင်းဝင်စေပြီး ရင်းနှီးတဲ့ပစ္စည်းလေးတွေ ထားပေးတာက အထောက်အကူဖြစ်ပါတယ်။",
     "example_de": "Sie können uns toll unterstützen: Es hilft gegen nächtliche Unruhe, wenn tagsüber viel Licht ins Zimmer kommt und vertraute Gegenstände hier stehen.",
@@ -7082,7 +7114,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2957",
-    "study_order": 4800,
+    "study_order": 4877,
     "zipf": 3.05
   },
   {
@@ -7095,7 +7127,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "If you would like, we can bring in our psycho-oncologist for a supportive conversation.",
     "meaning_my": "ဆန္ဒရှိမယ်ဆိုရင် စိတ်ပိုင်းဆိုင်ရာ အားပေးနှစ်သိမ့်ဆွေးနွေးပေးမယ့် ကင်ဆာစိတ်ပညာရှင်ကို ခေါ်ပေးလို့ ရပါတယ်။",
     "example_de": "Niemand muss eine solche Diagnose allein tragen: Wenn Sie möchten, können wir unsere Psychoonkologin für ein entlastendes Gespräch hinzuziehen.",
@@ -7128,7 +7160,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2958",
-    "study_order": 10125,
+    "study_order": 10288,
     "zipf": 1.06
   },
   {
@@ -7141,7 +7173,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "I want to be completely honest with you, even though the news is hard to hear.",
     "meaning_my": "ကြားရတာ ခက်ခဲမယ့်သတင်း ဖြစ်နေပေမဲ့ ကျွန်တော် ပွင့်ပွင့်လင်းလင်း ရိုးသားစွာ ပြောပြချင်ပါတယ်။",
     "example_de": "Bevor ich die Befunde im Detail bespreche: Ich möchte ganz ehrlich zu Ihnen sein, auch wenn die Nachricht schwer zu hören ist.",
@@ -7174,7 +7206,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2959",
-    "study_order": 925,
+    "study_order": 940,
     "zipf": 4.31
   },
   {
@@ -7187,7 +7219,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Would you like to hear all the details today, or is just the most important part enough to start with?",
     "meaning_my": "ဒီနေ့ အသေးစိတ်အချက်အလက် အကုန်လုံး သိချင်ပါသလား၊ ဒါမှမဟုတ် အစပိုင်းမှာ အရေးအကြီးဆုံးအချက်တွေလောက်ပဲ အရင်ပြောပြရမလား။",
     "example_de": "Jeder Mensch geht anders mit Informationen um: Möchten Sie heute alle Einzelheiten hören, oder reicht für den Anfang erst einmal das Wichtigste?",
@@ -7220,7 +7252,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2960",
-    "study_order": 2430,
+    "study_order": 2469,
     "zipf": 3.71
   },
   {
@@ -7233,7 +7265,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "It's important to me that we don't just treat the test results, but pay attention to what matters to you in daily life.",
     "meaning_my": "စစ်ဆေးမှုအဖြေတွေကိုပဲ ကုသနေတာမျိုးမဟုတ်ဘဲ လူနာရဲ့ နေ့စဉ်ဘဝမှာ တကယ်အရေးကြီးတဲ့အရာတွေကိုပါ ဂရုစိုက်ဖို့ ကျွန်တော့်အတွက် အရေးကြီးပါတယ်။",
     "example_de": "Bei der Therapiewahl zählt Ihr Wunsch: Mir ist wichtig, dass wir nicht nur die Befunde behandeln, sondern darauf achten, was für Sie im Alltag zählt.",
@@ -7266,7 +7298,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2961",
-    "study_order": 3734,
+    "study_order": 3794,
     "zipf": 3.34
   },
   {
@@ -7279,7 +7311,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Even if we cannot completely cure the illness, we can relieve your symptoms very effectively.",
     "meaning_my": "ရောဂါကို အမြစ်ပြတ်အောင် မကုသနိုင်ရင်တောင် ဝေဒနာတွေကို အများကြီး သက်သာအောင် ကုသပေးနိုင်ပါတယ်။",
     "example_de": "Wir lassen Sie nicht im Stich: Selbst wenn wir die Erkrankung nicht vollständig heilen können, können wir Ihre Beschwerden sehr gut lindern.",
@@ -7312,7 +7344,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2962",
-    "study_order": 4174,
+    "study_order": 4242,
     "zipf": 3.2
   },
   {
@@ -7325,7 +7357,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Reassurance & Empathy",
+    "topic": "Reassurance & Explaining",
     "meaning_en": "Take a moment to catch your breath first – we don't need to rush anything right now.",
     "meaning_my": "အရင်ဆုံး ခဏလောက် စိတ်အေးအေးထားပြီး အသက်ရှူလိုက်ပါဦး — အခုချက်ချင်း ဘာမှ အလောတကြီး ဆုံးဖြတ်စရာ မလိုပါဘူး။",
     "example_de": "Das war eben sehr viel auf einmal: Nehmen Sie sich erst einmal einen Moment zum Durchatmen – wir müssen jetzt nichts überstürzen.",
@@ -7358,7 +7390,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2963",
-    "study_order": 6450,
+    "study_order": 6554,
     "zipf": 2.57
   },
   {
@@ -7371,7 +7403,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "If everything remains stable, you can probably be discharged tomorrow.",
     "meaning_my": "အားလုံး တည်ငြိမ်နေမယ်ဆိုရင် မနက်ဖြန်လောက် ဆေးရုံဆင်းနိုင်မယ်လို့ ခန့်မှန်းရပါတယ်။",
     "example_de": "Die Entzündungswerte fallen schön ab: Wenn alles stabil bleibt, können Sie voraussichtlich morgen entlassen werden.",
@@ -7404,7 +7436,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2964",
-    "study_order": 2735,
+    "study_order": 2779,
     "zipf": 3.66
   },
   {
@@ -7417,7 +7449,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Here is your preliminary discharge summary for your family doctor.",
     "meaning_my": "မိသားစုဆရာဝန်မဆီ ယူသွားပေးရမယ့် ယာယီဆေးရုံဆင်းမှတ်တမ်းစာရွက်က ဒီမှာပါ။",
     "example_de": "Bitte nehmen Sie ihn zum nächsten Termin mit: Hier ist Ihr vorläufiger Arztbrief für Ihre Hausärztin.",
@@ -7450,7 +7482,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2965",
-    "study_order": 8460,
+    "study_order": 8596,
     "zipf": 1.78
   },
   {
@@ -7463,7 +7495,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Please schedule a follow-up appointment with your family doctor for next week.",
     "meaning_my": "နောက်တစ်ပတ်အတွင်း မိသားစုဆရာဝန်နဲ့ ပြန်လည်စစ်ဆေးဖို့ ရက်ချိန်းယူပေးပါနော်။",
     "example_de": "Die Blutwerte sollten noch einmal überprüft werden – bitte vereinbaren Sie für nächste Woche einen Kontrolltermin beim Hausarzt.",
@@ -7496,7 +7528,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2966",
-    "study_order": 9712,
+    "study_order": 9868,
     "zipf": 1.32
   },
   {
@@ -7509,7 +7541,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "If you develop fever, shortness of breath, or severe pain, please come right back to the emergency department.",
     "meaning_my": "အဖျားတက်တာ၊ အသက်ရှူကျပ်တာ ဒါမှမဟုတ် ပြင်းပြင်းထန်ထန် နာကျင်တာမျိုး ဖြစ်လာရင် အရေးပေါ်ဌာနကို ချက်ချင်းပြန်လာပေးပါနော်။",
     "example_de": "Das sind die wichtigsten Warnzeichen für zu Hause: Bei Fieber, Atemnot oder starken Schmerzen kommen Sie bitte sofort wieder in die Notaufnahme.",
@@ -7542,7 +7574,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2967",
-    "study_order": 5212,
+    "study_order": 5296,
     "zipf": 2.91
   },
   {
@@ -7555,7 +7587,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Please take the antibiotic for exactly as long as it says on the schedule.",
     "meaning_my": "ပဋိဇီဝဆေးကို ဆေးညွှန်းဇယားမှာ ရေးထားတဲ့ရက်အတိုင်း အတိအကျ ကုန်အောင်သောက်ပေးပါနော်။",
     "example_de": "Auch wenn Sie sich schon viel besser fühlen: Nehmen Sie das Antibiotikum bitte genau so lange ein, wie es im Plan steht.",
@@ -7588,7 +7620,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2968",
-    "study_order": 5305,
+    "study_order": 5390,
     "zipf": 2.88
   },
   {
@@ -7601,7 +7633,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Let's go through your new medication schedule together.",
     "meaning_my": "ဆေးသောက်ရမယ့် ဇယားအသစ်ကို ကျွန်တော်တို့ အတူတူ ပြန်စစ်ကြည့်ကြရအောင်နော်။",
     "example_de": "Einige Tabletten haben sich geändert: Lassen Sie uns gemeinsam Ihren neuen Medikationsplan durchgehen.",
@@ -7634,7 +7666,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2969",
-    "study_order": 8634,
+    "study_order": 8773,
     "zipf": 1.72
   },
   {
@@ -7647,7 +7679,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Who is picking you up today, and are you well looked after at home?",
     "meaning_my": "ဒီနေ့ ဘယ်သူလာကြိုမှာလဲခင်ဗျာ၊ အိမ်ပြန်ရောက်ရင်ရော ကူညီပြုစုပေးမယ့်သူ ရှိပါရဲ့လား။",
     "example_de": "Vor der Entlassung klären wir das noch kurz: Wer holt Sie heute ab, und sind Sie zu Hause gut versorgt?",
@@ -7680,7 +7712,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2970",
-    "study_order": 1591,
+    "study_order": 1617,
     "zipf": 3.99
   },
   {
@@ -7693,7 +7725,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Thank you for taking the time for the family meeting.",
     "meaning_my": "မိသားစုဝင်တွေနဲ့ ဆွေးနွေးဖို့ အချိန်ပေးလာရောက်တဲ့အတွက် ကျေးဇူးအများကြီးတင်ပါတယ်။",
     "example_de": "Guten Tag, Frau Wolf – vielen Dank, dass Sie sich die Zeit für das Angehörigengespräch nehmen.",
@@ -7726,7 +7758,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2971",
-    "study_order": 3934,
+    "study_order": 3997,
     "zipf": 3.27
   },
   {
@@ -7739,7 +7771,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Your father is stable today, given the circumstances.",
     "meaning_my": "အဖေရဲ့အခြေအနေက ဒီနေ့ လက်ရှိအခြေအနေနဲ့စာရင် တည်ငြိမ်နေပါတယ်။",
     "example_de": "Ich weiß, Sie machen sich große Sorgen: Ihrem Vater geht es heute den Umständen entsprechend stabil.",
@@ -7772,7 +7804,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2972",
-    "study_order": 1805,
+    "study_order": 1834,
     "zipf": 3.89
   },
   {
@@ -7785,7 +7817,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Without the patient's consent, I am unfortunately not allowed to give out information over the phone.",
     "meaning_my": "လူနာရဲ့ ခွင့်ပြုချက်မရှိဘဲ ဖုန်းကနေတစ်ဆင့် သတင်းအချက်အလက် ပေးခွင့်မရှိတဲ့အတွက် တောင်းပန်ပါတယ်။",
     "example_de": "Ich verstehe Ihre Sorge sehr gut, aber ohne die Einwilligung des Patienten darf ich am Telefon leider keine Auskunft geben.",
@@ -7818,7 +7850,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2973",
-    "study_order": 3295,
+    "study_order": 3348,
     "zipf": 3.48
   },
   {
@@ -7831,7 +7863,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Take it easy during your first days at home and don't lift anything heavy.",
     "meaning_my": "အိမ်ပြန်ရောက်ပြီး ပထမရက်တွေမှာ အနားယူပြီး လေးလံတဲ့ပစ္စည်းတွေ မမပါနဲ့နော်။",
     "example_de": "Nach der Bauchoperation ganz wichtig: Schonen Sie sich in den ersten Tagen zu Hause und heben Sie nichts Schweres.",
@@ -7864,7 +7896,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2974",
-    "study_order": 3694,
+    "study_order": 3753,
     "zipf": 3.34
   },
   {
@@ -7877,7 +7909,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Please keep the wound dry when showering and use a waterproof dressing.",
     "meaning_my": "ရေချိုးတဲ့အခါ အနာကို ခြောက်သွေ့အောင်ထားပြီး ရေစိုခံပလာစတာ ကပ်ပေးပါနော်။",
     "example_de": "Vollbäder sollten Sie noch meiden: Halten Sie die Wunde beim Duschen bitte trocken und verwenden Sie ein wasserfestes Pflaster.",
@@ -7910,7 +7942,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2975",
-    "study_order": 8407,
+    "study_order": 8542,
     "zipf": 1.81
   },
   {
@@ -7923,7 +7955,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "The stitches can be removed at your family doctor's office in about ten days.",
     "meaning_my": "ချုပ်ရိုးတွေကို နောက် ၁၀ ရက်လောက်နေရင် မိသားစုဆရာဝန်ဆီမှာ ဖြည်လို့ရပါပြီ။",
     "example_de": "Wir haben es im Arztbrief vermerkt: Die Fäden können in etwa zehn Tagen beim Hausarzt gezogen werden.",
@@ -7956,7 +7988,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2976",
-    "study_order": 3841,
+    "study_order": 3903,
     "zipf": 3.3
   },
   {
@@ -7969,7 +8001,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "For the weekend, we'll give you the most important tablets directly to take home.",
     "meaning_my": "စနေတနင်္ဂနွေ ပိတ်ရက်အတွက် အရေးကြီးတဲ့ဆေးတွေကို ဒီကနေ တစ်ခါတည်း ထည့်ပေးလိုက်ပါမယ်။",
     "example_de": "Da die Apotheken erst am Montag wieder regulär öffnen: Für das Wochenende geben wir Ihnen die wichtigsten Tabletten direkt mit.",
@@ -8002,7 +8034,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2977",
-    "study_order": 2177,
+    "study_order": 2212,
     "zipf": 3.78
   },
   {
@@ -8015,7 +8047,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Please make sure to regularly write down your blood pressure and weight at home.",
     "meaning_my": "အိမ်ပြန်ရောက်ရင် သွေးပေါင်ချိန်နဲ့ ကိုယ်အလေးချိန်ကို ပုံမှန်မှတ်သားထားပေးဖို့ ဂရုစိုက်ပါနော်။",
     "example_de": "Bringen Sie das kleine Heft gern zum Kontrolltermin mit: Achten Sie bitte darauf, zu Hause regelmäßig Ihren Blutdruck und Ihr Gewicht zu notieren.",
@@ -8048,7 +8080,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2978",
-    "study_order": 4067,
+    "study_order": 4133,
     "zipf": 3.22
   },
   {
@@ -8061,7 +8093,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Did you still need a sick note for your employer?",
     "meaning_my": "အလုပ်ရှင်ဆီတင်ဖို့ ဆေးခွင့်စာရွက် လိုအပ်ပါသေးသလားခင်ဗျာ။",
     "example_de": "Bevor wir die Papiere abschließen: Haben Sie noch eine Krankschreibung für Ihren Arbeitgeber benötigt?",
@@ -8094,7 +8126,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2979",
-    "study_order": 6397,
+    "study_order": 6500,
     "zipf": 2.57
   },
   {
@@ -8107,7 +8139,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "As long as you are taking these painkillers, you are not allowed to drive a car.",
     "meaning_my": "ဒီအကိုက်အခဲပျောက်ဆေးတွေ သောက်နေသရွေ့ ကားမမောင်းရပါဘူးနော်။",
     "example_de": "Sie können müde machen und die Reaktion verlangsamen: Solange Sie diese Schmerzmittel nehmen, dürfen Sie kein Auto fahren.",
@@ -8140,7 +8172,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2980",
-    "study_order": 3496,
+    "study_order": 3552,
     "zipf": 3.4
   },
   {
@@ -8153,7 +8185,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "If your mother agrees, I'd be happy to explain the next steps to you.",
     "meaning_my": "အမေက သဘောတူတယ်ဆိုရင် နောက်ထပ်လုပ်ဆောင်မယ့် အဆင့်တွေကို ကျွန်တော် ရှင်းပြပေးပါမယ်။",
     "example_de": "Kommen Sie ruhig herein: Wenn Ihre Mutter einverstanden ist, erkläre ich Ihnen gern die nächsten Schritte.",
@@ -8186,7 +8218,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2981",
-    "study_order": 2937,
+    "study_order": 2984,
     "zipf": 3.61
   },
   {
@@ -8199,7 +8231,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Please decide who in the family should be our main point of contact.",
     "meaning_my": "မိသားစုထဲက ဘယ်သူ့ကို အဓိကဆက်သွယ်ရမယ့်သူအဖြစ် သတ်မှတ်မလဲဆိုတာ ရွေးချယ်ပေးပါနော်။",
     "example_de": "So vermeiden wir Missverständnisse und zehn verschiedene Telefonate: Legen Sie bitte fest, wer aus der Familie unser Hauptansprechpartner sein soll.",
@@ -8232,7 +8264,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2982",
-    "study_order": 9139,
+    "study_order": 9286,
     "zipf": 1.53
   },
   {
@@ -8245,7 +8277,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "What other questions do you as relatives still have for the time after discharge?",
     "meaning_my": "ဆေးရုံဆင်းပြီးနောက်ပိုင်း ကာလအတွက် မိသားစုဝင်တွေအနေနဲ့ ထပ်မေးချင်တာများ ရှိပါသေးသလား။",
     "example_de": "Sie übernehmen zu Hause einen großen Teil der Pflege: Welche Fragen haben Sie als Angehörige noch für die Zeit nach der Entlassung?",
@@ -8278,7 +8310,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2983",
-    "study_order": 2470,
+    "study_order": 2510,
     "zipf": 3.7
   },
   {
@@ -8291,7 +8323,7 @@
     ],
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Get well soon and all the best for your continued recovery at home.",
     "meaning_my": "အမြန်ဆုံး ပြန်လည်ကျန်းမာပါစေ၊ အိမ်ပြန်ရောက်ရင်လည်း အားလုံးအဆင်ပြေချောမွေ့ပါစေလို့ ဆုတောင်းပေးပါတယ်။",
     "example_de": "Alle Unterlagen sind komplett – gute Besserung und alles Gute für Ihre weitere Genesung zu Hause.",
@@ -8324,7 +8356,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2984",
-    "study_order": 3388,
+    "study_order": 3443,
     "zipf": 3.45
   },
   {
@@ -8338,7 +8370,7 @@
     "valency": "+ Akk.",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "to continue treating (outpatient follow-up)",
     "meaning_my": "ဆက်လက်ကုသပေးသည်",
     "example_de": "Nach der Entlassung wird Ihre Hausärztin Sie ambulant weiterbehandeln.",
@@ -8371,7 +8403,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2985",
-    "study_order": 7329,
+    "study_order": 7463,
     "zipf": 1.85,
     "textbooks": [
       "mib"
@@ -8388,7 +8420,7 @@
     "valency": "+ Akk.",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "to bridge (a gap in medication or care over a weekend)",
     "meaning_my": "ကြားကာလကို ချိတ်ဆက်ဖြည့်ဆည်းပေးသည်",
     "example_de": "Mit dieser kleinen Packung können Sie die Tage bis zum Hausarzttermin problemlos überbrücken.",
@@ -8421,7 +8453,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2986",
-    "study_order": 1599,
+    "study_order": 1653,
     "zipf": 3.55
   },
   {
@@ -8435,7 +8467,7 @@
     "valency": "+ Akk. + über + Akk.",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "to inform / update",
     "meaning_my": "အသိပေးအကြောင်းကြားသည်",
     "example_de": "Sobald die Operation beendet ist, werden wir Ihre Familie telefonisch informieren.",
@@ -8468,8 +8500,12 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2987",
-    "study_order": 53,
-    "zipf": 4.86
+    "study_order": 69,
+    "zipf": 4.86,
+    "textbooks": [
+      "b1b2",
+      "kik"
+    ]
   },
   {
     "type": "adj",
@@ -8479,7 +8515,7 @@
     "opposite": "stationär behandlungsbedürftig",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "fit for discharge",
     "meaning_my": "ဆေးရုံဆင်းရန် အသင့်ဖြစ်သော",
     "example_de": "Aus medizinischer Sicht sind Sie heute Nachmittag sicher entlassungsfähig.",
@@ -8512,7 +8548,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2988",
-    "study_order": 3304,
+    "study_order": 3385,
     "zipf": 2.94
   },
   {
@@ -8522,7 +8558,7 @@
     "plural": "Kontrolltermine",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "follow-up / check-up appointment",
     "meaning_my": "ပြန်လည်စစ်ဆေးရမည့် ရက်ချိန်း",
     "example_de": "Den ersten Kontrolltermin sollten Sie innerhalb von drei Tagen nach der Entlassung wahrnehmen.",
@@ -8555,7 +8591,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2989",
-    "study_order": 8804,
+    "study_order": 8963,
     "zipf": 1.32
   },
   {
@@ -8565,7 +8601,7 @@
     "plural": "Pflegedienste",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "home nursing / outpatient care service",
     "meaning_my": "အိမ်တိုင်ရာရောက် သူနာပြုဝန်ဆောင်မှု",
     "example_de": "Ein ambulanter Pflegedienst kann Ihnen morgens beim Anziehen der Kompressionsstrümpfe helfen.",
@@ -8598,10 +8634,12 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2990",
-    "study_order": 2728,
+    "study_order": 2808,
     "zipf": 3.12,
     "textbooks": [
+      "b1b2",
       "fokus",
+      "kik",
       "linie1"
     ]
   },
@@ -8615,7 +8653,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "We'll issue you a hospital discharge prescription, which is only valid for three business days.",
     "meaning_my": "ဆေးရုံဆင်းဆေးညွှန်းစာ ထုတ်ပေးလိုက်ပါမယ်၊ ဒါက ရုံးဖွင့်ရက် သုံးရက်အတွင်းပဲ အကျုံးဝင်ပါတယ်နော်။",
     "example_de": "Lösen Sie es bitte gleich auf dem Heimweg ein: Wir stellen Ihnen ein Entlassrezept aus, das nur drei Werktage gültig ist.",
@@ -8648,7 +8686,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2991",
-    "study_order": 10231,
+    "study_order": 10396,
     "zipf": 0.76
   },
   {
@@ -8661,7 +8699,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "We are applying for follow-up rehabilitation for you so you can go straight to rehab afterward.",
     "meaning_my": "ဆေးရုံဆင်းပြီးတာနဲ့ တန်းပြီး ပြန်လည်သန်စွမ်းရေးစင်တာ သွားနိုင်အောင် AHB ကုသမှုကို လျှောက်ထားပေးပါမယ်။",
     "example_de": "Nach einem Hüftgelenksersatz ist das ideal: Wir beantragen für Sie eine Anschlussheilbehandlung, damit Sie direkt im Anschluss in die Reha können.",
@@ -8694,7 +8732,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2992",
-    "study_order": 9340,
+    "study_order": 9490,
     "zipf": 1.48
   },
   {
@@ -8707,7 +8745,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "If your relative suddenly seems confused or develops a high fever, please call for medical help immediately.",
     "meaning_my": "မိသားစုဝင်ဖြစ်သူက ရုတ်တရက် စိတ်ရှုပ်ထွေးသလိုဖြစ်လာရင် ဒါမှမဟုတ် အဖျားအရမ်းကြီးလာရင် ဆရာဝန်အကူအညီ ချက်ချင်းခေါ်ပေးပါနော်။",
     "example_de": "Bei älteren Menschen ist Verwirrtheit oft das erste Zeichen eines Infekts: Wenn Ihr Angehöriger plötzlich verwirrt wirkt oder hohes Fieber bekommt, rufen Sie bitte sofort ärztliche Hilfe.",
@@ -8740,7 +8778,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2993",
-    "study_order": 4839,
+    "study_order": 4916,
     "zipf": 3.04
   },
   {
@@ -8753,7 +8791,7 @@
     ],
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Outside office hours, for non-life-threatening symptoms you can reach the on-call medical service.",
     "meaning_my": "ဆေးခန်းပိတ်ချိန်တွေမှာ အသက်အန္တရာယ်မရှိတဲ့ ဝေဒနာတွေအတွက် အရေးပေါ်တာဝန်ကျ ပြင်ပဆရာဝန်ဝန်ဆောင်မှု (116 117) ကို ဆက်သွယ်နိုင်ပါတယ်။",
     "example_de": "Für lebensbedrohliche Notfälle gilt immer der Notruf, ansonsten gilt: Außerhalb der Sprechzeiten erreichen Sie bei nicht lebensbedrohlichen Beschwerden den ärztlichen Bereitschaftsdienst.",
@@ -8786,7 +8824,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2994",
-    "study_order": 7409,
+    "study_order": 7528,
     "zipf": 2.24
   },
   {
@@ -8799,7 +8837,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Should your husband's condition unexpectedly deteriorate, we will of course call you at any hour of the day or night.",
     "meaning_my": "ခင်ပွန်းဖြစ်သူရဲ့ အခြေအနေ မမျှော်လင့်ဘဲ ပိုဆိုးလာခဲ့ရင် နေ့ဖြစ်ဖြစ် ညဖြစ်ဖြစ် အချိန်မရွေး ကျွန်တော်တို့ ချက်ချင်း ဖုန်းဆက်အကြောင်းကြားပါမယ်။",
     "example_de": "Fahren Sie ruhig nach Hause und schlafen Sie etwas: Sollte sich der Zustand Ihres Mannes unerwartet verschlechtern, rufen wir Sie selbstverständlich zu jeder Tages- und Nachtzeit an.",
@@ -8832,7 +8870,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2995",
-    "study_order": 5878,
+    "study_order": 5972,
     "zipf": 2.72
   },
   {
@@ -8845,7 +8883,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "Today we need to discuss together which treatment goal is the right one in keeping with your mother's wishes.",
     "meaning_my": "အမေ့ရဲ့ ဆန္ဒနဲ့အကိုက်ညီဆုံး ဖြစ်မယ့် ကုသမှုရည်မှန်းချက်က ဘာဖြစ်မလဲဆိုတာ ဒီနေ့ ကျွန်တော်တို့ အတူတူ ဆွေးနွေးဖို့ လိုအပ်ပါတယ်။",
     "example_de": "Da sie sich derzeit nicht selbst äußern kann: Wir müssen heute gemeinsam besprechen, welches Therapieziel im Sinne Ihrer Mutter das richtige ist.",
@@ -8878,7 +8916,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2996",
-    "study_order": 8647,
+    "study_order": 8786,
     "zipf": 1.72
   },
   {
@@ -8891,7 +8929,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "A discharge against medical advice is legally possible, but I must clearly inform you about the risks.",
     "meaning_my": "ဆရာဝန်အကြံပြုချက်ကို ဆန့်ကျင်ပြီး ဆေးရုံဆင်းတာက ဥပဒေအရ လုပ်လို့ရပေမဲ့ ဖြစ်လာနိုင်တဲ့ အန္တရာယ်တွေကို ကျွန်တော် ရှင်းရှင်းလင်းလင်း ပြောပြထားဖို့ လိုပါတယ်။",
     "example_de": "Sie sind ein freier Mensch: Eine Entlassung gegen ärztlichen Rat ist rechtlich möglich, aber ich muss Sie klar über die Risiken aufklären.",
@@ -8924,7 +8962,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2997",
-    "study_order": 4253,
+    "study_order": 4321,
     "zipf": 3.17
   },
   {
@@ -8937,7 +8975,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "If care at home reaches its limits, we can consider short-term inpatient nursing care.",
     "meaning_my": "အိမ်မှာ ပြုစုစောင့်ရှောက်ဖို့ အခက်အခဲရှိလာရင် ရေတိုပြုစုစောင့်ရှောက်ရေးဂေဟာ (Kurzzeitpflege) ကို စဉ်းစားလို့ ရပါတယ်။",
     "example_de": "Sie müssen das nicht bis zur Erschöpfung allein stemmen: Falls die häusliche Versorgung an ihre Grenzen stößt, können wir über Kurzzeitpflege nachdenken.",
@@ -8970,7 +9008,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2998",
-    "study_order": 7170,
+    "study_order": 7286,
     "zipf": 2.34
   },
   {
@@ -8983,7 +9021,7 @@
     ],
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Discharge & Relatives",
+    "topic": "Admission, Discharge & Home Care",
     "meaning_en": "I want to assure you and your family that your father will not have to suffer pain.",
     "meaning_my": "အဖေ နာကျင်ဝေဒနာ မခံစားရစေဖို့ အတတ်နိုင်ဆုံး စောင့်ရှောက်ပေးမယ်ဆိုတာ မိသားစုကို အာမခံပြောကြားလိုပါတယ်။",
     "example_de": "In dieser letzten Phase steht sein Wohlbefinden an oberster Stelle: Ich möchte Ihnen und Ihrer Familie versichern, dass Ihr Vater keine Schmerzen leiden muss.",
@@ -9016,7 +9054,7 @@
     "reviewed": false,
     "source_note": "Pack 01 – Bedside patient communication & everyday ward phrases (v1.5)",
     "id": "md-2999",
-    "study_order": 2563,
+    "study_order": 2604,
     "zipf": 3.69
   },
   {
@@ -9026,7 +9064,7 @@
     "plural": "–",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "chest tightness / angina sensation",
     "meaning_my": "ရင်ဘတ်ကျပ်ခြင်း",
     "example_de": "Die Patientin berichtete über eine plötzlich einsetzende Brustenge bei leichter Belastung.",
@@ -9059,8 +9097,11 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3000",
-    "study_order": 2155,
-    "zipf": 3.33
+    "study_order": 2220,
+    "zipf": 3.33,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "noun",
@@ -9069,7 +9110,7 @@
     "plural": "ST-Streckenhebungen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "ST-segment elevation",
     "meaning_my": "EKG တွင် ST အပိုင်း မြင့်တက်ခြင်း",
     "example_de": "In den Brustwandableitungen zeigte sich eine deutliche ST-Streckenhebung.",
@@ -9102,7 +9143,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3001",
-    "study_order": 10207,
+    "study_order": 10355,
     "zipf": 0.0
   },
   {
@@ -9112,7 +9153,7 @@
     "plural": "Schenkelblöcke",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "bundle branch block",
     "meaning_my": "နှလုံးလျှပ်စစ်စီးကြောင်း အခက်ပိတ်ဆို့ခြင်း",
     "example_de": "Ein neu aufgetretener Schenkelblock kann die Beurteilung einer Ischämie im EKG erschweren.",
@@ -9145,7 +9186,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3002",
-    "study_order": 5320,
+    "study_order": 5430,
     "zipf": 2.41
   },
   {
@@ -9155,7 +9196,7 @@
     "plural": "Herzkatheterlabore",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "cardiac catheterization laboratory (cath lab)",
     "meaning_my": "နှလုံးသွေးကြောချဲ့ ဓာတ်ခွဲခန်း",
     "example_de": "Der Patient wurde direkt aus dem Schockraum in das Herzkatheterlabor verlegt.",
@@ -9188,7 +9229,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3003",
-    "study_order": 8431,
+    "study_order": 8584,
     "zipf": 1.47
   },
   {
@@ -9198,7 +9239,7 @@
     "plural": "Perikardergüsse",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "pericardial effusion",
     "meaning_my": "နှလုံးအမြှေးပါးအတွင်း အရည်စုခြင်း",
     "example_de": "In der fokussierten Echokardiografie fiel ein zirkulärer Perikarderguss auf.",
@@ -9231,7 +9272,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3004",
-    "study_order": 9400,
+    "study_order": 9544,
     "zipf": 1.1
   },
   {
@@ -9241,7 +9282,7 @@
     "plural": "Atemwegsobstruktionen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "airway obstruction",
     "meaning_my": "အသက်ရှူလမ်းကြောင်း ပိတ်ဆို့ခြင်း",
     "example_de": "Ein verlängertes Exspirium mit Giemen deutet auf eine ausgeprägte Atemwegsobstruktion hin.",
@@ -9274,7 +9315,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3005",
-    "study_order": 9677,
+    "study_order": 9833,
     "zipf": 0.89
   },
   {
@@ -9284,7 +9325,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "wheezing",
     "meaning_my": "အသက်ရှူရာတွင် တရွှီရွှီမြည်သံ",
     "example_de": "Über beiden Lungenfeldern war ein deutliches exspiratorisches Giemen auskultierbar.",
@@ -9317,7 +9358,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3006",
-    "study_order": 9040,
+    "study_order": 9189,
     "zipf": 1.23
   },
   {
@@ -9327,7 +9368,7 @@
     "plural": "Ateminsuffizienzen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "respiratory failure / insufficiency",
     "meaning_my": "အသက်ရှူစနစ် ချို့ယွင်းအားနည်းခြင်း",
     "example_de": "Wegen einer drohenden Ateminsuffizienz wurde der Patient auf die Intensivstation verlegt.",
@@ -9360,7 +9401,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3007",
-    "study_order": 8898,
+    "study_order": 9053,
     "zipf": 1.28
   },
   {
@@ -9370,7 +9411,7 @@
     "plural": "Kreislaufschocks",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "circulatory shock",
     "meaning_my": "သွေးလည်ပတ်မှု ရှော့ခ်ရခြင်း",
     "example_de": "Kaltschweißige Haut, Tachykardie und Verwirrtheit sind Warnzeichen eines Kreislaufschocks.",
@@ -9403,7 +9444,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3008",
-    "study_order": 9388,
+    "study_order": 9533,
     "zipf": 1.1
   },
   {
@@ -9413,7 +9454,7 @@
     "plural": "Volumenmängel",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "volume depletion / hypovolemia",
     "meaning_my": "ခန္ဓာကိုယ်တွင်း အရည်ဓာတ်/သွေးထုထည် နည်းပါးခြင်း",
     "example_de": "Nach tagelangem Erbrechen zeigte der Patient einen ausgeprägten Volumenmangel.",
@@ -9446,7 +9487,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3009",
-    "study_order": 9410,
+    "study_order": 9553,
     "zipf": 1.09
   },
   {
@@ -9456,7 +9497,7 @@
     "plural": "Stauungen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "congestion / venous engorgement",
     "meaning_my": "သွေး သို့မဟုတ် အရည် ပိတ်ဆို့စုပုံခြင်း",
     "example_de": "Im Röntgenbild des Thorax zeigte sich eine deutliche pulmonale Stauung.",
@@ -9489,7 +9530,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3010",
-    "study_order": 5282,
+    "study_order": 5395,
     "zipf": 2.41
   },
   {
@@ -9499,7 +9540,7 @@
     "plural": "Blutdruckentgleisungen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "hypertensive crisis / severe blood pressure spike",
     "meaning_my": "သွေးပေါင်ချိန် အလွန်အမင်း မြင့်တက်ခြင်း",
     "example_de": "Die Patientin stellte sich wegen einer hypertensiven Blutdruckentgleisung mit Kopfschmerzen vor.",
@@ -9532,7 +9573,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3011",
-    "study_order": 7346,
+    "study_order": 7478,
     "zipf": 1.85
   },
   {
@@ -9542,7 +9583,7 @@
     "plural": "Kollapse",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "collapse / sudden fainting",
     "meaning_my": "ရုတ်တရက် လဲကျခြင်း / သွေးလည်ပတ်မှု ပြိုလဲခြင်း",
     "example_de": "Bei der Hitze erlitt die ältere Dame einen Kreislaufkollaps auf der Straße.",
@@ -9575,7 +9616,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3012",
-    "study_order": 2226,
+    "study_order": 2289,
     "zipf": 3.3
   },
   {
@@ -9585,7 +9626,7 @@
     "plural": "Thrombosen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "thrombosis / blood clot in a vessel",
     "meaning_my": "သွေးကြောအတွင်း သွေးခဲပိတ်ခြင်း",
     "example_de": "Eine einseitige Beinschwellung mit Druckschmerz weckt den Verdacht auf eine tiefe Beinvenenthrombose.",
@@ -9618,11 +9659,13 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3013",
-    "study_order": 2930,
+    "study_order": 3013,
     "zipf": 3.06,
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ]
   },
@@ -9633,7 +9676,7 @@
     "plural": "Tachypnoen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "tachypnea (rapid breathing)",
     "meaning_my": "အသက်ရှူမြန်ခြင်း",
     "example_de": "Eine unerklärte Tachypnoe ist oft das erste klinische Frühwarnzeichen einer Sepsis.",
@@ -9666,7 +9709,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3014",
-    "study_order": 9266,
+    "study_order": 9412,
     "zipf": 1.16
   },
   {
@@ -9676,7 +9719,7 @@
     "plural": "Hämoptysen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "hemoptysis (coughing up blood)",
     "meaning_my": "သွေးအန်ချောင်းဆိုးခြင်း / သလိပ်သွေးပါခြင်း",
     "example_de": "Bei wiederkehrender Hämoptyse müssen unter anderem eine Lungenembolie und ein Tumor abgeklärt werden.",
@@ -9709,7 +9752,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3015",
-    "study_order": 10209,
+    "study_order": 10358,
     "zipf": 0.0
   },
   {
@@ -9719,7 +9762,7 @@
     "plural": "Klappenfehler",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "heart valve defect / valvular heart disease",
     "meaning_my": "နှလုံးအဆို့ရှင် ချို့ယွင်းချက်",
     "example_de": "Die Echokardiografie zeigte einen hochgradigen Klappenfehler der Aortenklappe.",
@@ -9752,7 +9795,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3016",
-    "study_order": 3107,
+    "study_order": 3184,
     "zipf": 3.0
   },
   {
@@ -9762,7 +9805,7 @@
     "plural": "Endokarditiden",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "infective endocarditis",
     "meaning_my": "နှလုံးအတွင်းမြှေး ရောင်ရမ်းခြင်း",
     "example_de": "Bei anhaltendem Fieber und positiven Blutkulturen erhärtete sich der Verdacht auf eine Endokarditis.",
@@ -9795,7 +9838,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3017",
-    "study_order": 6156,
+    "study_order": 6267,
     "zipf": 2.18
   },
   {
@@ -9805,7 +9848,7 @@
     "plural": "Myokarditiden",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "myocarditis",
     "meaning_my": "နှလုံးကြွက်သား ရောင်ရမ်းခြင်း",
     "example_de": "Nach einem viralen Infekt stellte sich der junge Sportler mit Brustschmerzen bei Myokarditis vor.",
@@ -9838,7 +9881,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3018",
-    "study_order": 7621,
+    "study_order": 7757,
     "zipf": 1.76
   },
   {
@@ -9848,7 +9891,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "liver failure",
     "meaning_my": "အသည်းပျက်စီးခြင်း / အသည်းအလုပ်မလုပ်နိုင်တော့ခြင်း",
     "example_de": "Gerinnungsstörung und Bewusstseinstrübung sind Leitsymptome eines akuten Leberversagens.",
@@ -9881,7 +9924,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3019",
-    "study_order": 5727,
+    "study_order": 5841,
     "zipf": 2.28
   },
   {
@@ -9891,7 +9934,7 @@
     "plural": "Speiseröhrenkrampfadern",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "esophageal varix",
     "meaning_my": "အစာပြွန်သွေးပြန်ကြောဖောင်းခြင်း",
     "example_de": "Eine geplatzte Speiseröhrenkrampfader kann innerhalb kurzer Zeit zu massivem Blutverlust führen.",
@@ -9924,7 +9967,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3020",
-    "study_order": 10212,
+    "study_order": 10361,
     "zipf": 0.0
   },
   {
@@ -9934,7 +9977,7 @@
     "plural": "Flankenschmerzen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "flank pain",
     "meaning_my": "ခါးဘေးဘက် နာကျင်ခြင်း",
     "example_de": "Bei Fieber, Schüttelfrost und einseitigem Flankenschmerz liegt häufig eine Nierenbeckenentzündung vor.",
@@ -9967,7 +10010,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3021",
-    "study_order": 4296,
+    "study_order": 4417,
     "zipf": 2.67,
     "textbooks": [
       "fokus"
@@ -9980,7 +10023,7 @@
     "plural": "Hyperkaliämien",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "hyperkalemia (elevated serum potassium)",
     "meaning_my": "သွေးတွင်း ပိုတက်စီယမ်ဓာတ် မြင့်တက်ခြင်း",
     "example_de": "Spitze, zeltförmige T-Wellen im EKG sind ein typisches Warnzeichen einer Hyperkaliämie.",
@@ -10013,7 +10056,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3022",
-    "study_order": 7998,
+    "study_order": 8137,
     "zipf": 1.63
   },
   {
@@ -10023,7 +10066,7 @@
     "plural": "Hyponatriämien",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "hyponatremia (low serum sodium)",
     "meaning_my": "သွေးတွင်း ဆိုဒီယမ်ဓာတ် နည်းပါးခြင်း",
     "example_de": "Eine rasch entstandene Hyponatriämie kann zu Hirnödem und Krampfanfällen führen.",
@@ -10056,7 +10099,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3023",
-    "study_order": 8418,
+    "study_order": 8559,
     "zipf": 1.48
   },
   {
@@ -10066,7 +10109,7 @@
     "plural": "Austrocknungen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "dehydration",
     "meaning_my": "ရေဓာတ်ခန်းခြောက်ခြင်း",
     "example_de": "Stehende Hautfalten und trockene Schleimhäute weisen bei älteren Menschen auf eine Austrocknung hin.",
@@ -10099,7 +10142,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3024",
-    "study_order": 3860,
+    "study_order": 3965,
     "zipf": 2.78,
     "textbooks": [
       "fokus"
@@ -10112,7 +10155,7 @@
     "plural": "Ketoazidosen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "ketoacidosis (especially DKA)",
     "meaning_my": "သွေးတွင်း ကီတုန်းနှင့် အက်စစ်ဓာတ် မြင့်တက်ခြင်း",
     "example_de": "Übelkeit, Bauchschmerzen und ein fruchtiger Atemgeruch sprechen für eine diabetische Ketoazidose.",
@@ -10145,7 +10188,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3025",
-    "study_order": 7859,
+    "study_order": 8000,
     "zipf": 1.68
   },
   {
@@ -10155,7 +10198,7 @@
     "plural": "Stoffwechselentgleisungen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "metabolic decompensation",
     "meaning_my": "ခန္ဓာကိုယ် ဇီဝဖြစ်စဉ် ပြင်းထန်စွာ ကမောက်ကမဖြစ်ခြင်း",
     "example_de": "Ein schwerer Harnwegsinfekt löste bei dem Diabetiker eine akute Stoffwechselentgleisung aus.",
@@ -10188,7 +10231,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3026",
-    "study_order": 8659,
+    "study_order": 8816,
     "zipf": 1.39
   },
   {
@@ -10198,7 +10241,7 @@
     "plural": "Schilddrüsenkrisen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "thyroid storm / thyrotoxic crisis",
     "meaning_my": "သိုင်းရွိုက်ဟော်မုန်း အလွန်အမင်း မြင့်တက်သည့် အရေးပေါ်အခြေအနေ",
     "example_de": "Hohes Fieber, Tachykardie und Agitiertheit nach Jodgabe weckten den Verdacht auf eine Schilddrüsenkrise.",
@@ -10231,7 +10274,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3027",
-    "study_order": 6336,
+    "study_order": 6453,
     "zipf": 2.13
   },
   {
@@ -10241,7 +10284,7 @@
     "plural": "Nebennierenkrisen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "adrenal crisis / Addisonian crisis",
     "meaning_my": "အဒရီနယ်ဂလင်း ဟော်မုန်းပြတ်လပ်မှု အရေးပေါ်အခြေအနေ",
     "example_de": "Bei therapierefraktärer Hypotonie und Hyponatriämie muss an eine Nebennierenkrise gedacht werden.",
@@ -10274,7 +10317,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3028",
-    "study_order": 9086,
+    "study_order": 9237,
     "zipf": 1.22
   },
   {
@@ -10284,7 +10327,7 @@
     "plural": "Sepsen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "sepsis",
     "meaning_my": "ပိုးဝင်၍ ကိုယ်တွင်းအင်္ဂါများ ထိခိုက်သည့် သွေးဆိပ်တက်ခြင်း",
     "example_de": "Bei Verdacht auf eine Sepsis müssen Blutkulturen abgenommen und rasch Antibiotika gegeben werden.",
@@ -10317,7 +10360,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3029",
-    "study_order": 3763,
+    "study_order": 3865,
     "zipf": 2.8
   },
   {
@@ -10327,7 +10370,7 @@
     "plural": "Infektfoki",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "source/focus of infection",
     "meaning_my": "ပိုးဝင်ရောက်ရာ မူလနေရာ",
     "example_de": "Trotz ausführlicher Diagnostik blieb der genaue Infektfokus zunächst unklar.",
@@ -10360,7 +10403,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3030",
-    "study_order": 6881,
+    "study_order": 7000,
     "zipf": 1.99
   },
   {
@@ -10370,7 +10413,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "neck stiffness / nuchal rigidity",
     "meaning_my": "ဇက်တောင့်ခြင်း",
     "example_de": "Bei der neurologischen Prüfung zeigte sich eine schmerzhafte Nackensteifigkeit.",
@@ -10403,7 +10446,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3031",
-    "study_order": 8849,
+    "study_order": 9004,
     "zipf": 1.3
   },
   {
@@ -10413,7 +10456,7 @@
     "plural": "Keimnachweise",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "pathogen identification / microbiological detection",
     "meaning_my": "ရောဂါပိုး ရှာဖွေတွေ့ရှိခြင်း",
     "example_de": "Nach dem kulturellen Keimnachweis konnte die Antibiotikatherapie gezielt deeskaliert werden.",
@@ -10446,7 +10489,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3032",
-    "study_order": 5190,
+    "study_order": 5306,
     "zipf": 2.44
   },
   {
@@ -10456,7 +10499,7 @@
     "plural": "Isolierungen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "patient isolation (infection control)",
     "meaning_my": "ကူးစက်ရောဂါကာကွယ်ရန် သီးသန့်ခွဲထားခြင်း",
     "example_de": "Bei Verdacht auf eine offene Lungentuberkulose wurde sofort eine räumliche Isolierung angeordnet.",
@@ -10489,8 +10532,11 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3033",
-    "study_order": 2041,
-    "zipf": 3.37
+    "study_order": 2100,
+    "zipf": 3.37,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "noun",
@@ -10499,7 +10545,7 @@
     "plural": "Bewusstseinstrübungen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "clouding of consciousness / altered mental status",
     "meaning_my": "သတိမကြည်လင်ခြင်း / သတိလျော့နည်းခြင်း",
     "example_de": "Bei zunehmender Bewusstseinstrübung muss der Schutz der Atemwege regelmäßig überprüft werden.",
@@ -10532,7 +10578,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3034",
-    "study_order": 7900,
+    "study_order": 8039,
     "zipf": 1.66
   },
   {
@@ -10542,7 +10588,7 @@
     "plural": "Lysetherapien",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "thrombolytic therapy / thrombolysis",
     "meaning_my": "သွေးခဲပျော်ဆေးဖြင့် ကုသခြင်း",
     "example_de": "Da der Patient innerhalb des Zeitfensters eintraf, konnte eine systemische Lysetherapie eingeleitet werden.",
@@ -10575,7 +10621,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3035",
-    "study_order": 8632,
+    "study_order": 8787,
     "zipf": 1.4
   },
   {
@@ -10585,7 +10631,7 @@
     "plural": "–",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "organ failure",
     "meaning_my": "ကိုယ်တွင်းအင်္ဂါ ပျက်စီးခြင်း",
     "example_de": "Ohne rasche Behandlung kann eine schwere Sepsis rasch zu einem Multiorganversagen führen.",
@@ -10618,7 +10664,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3036",
-    "study_order": 6207,
+    "study_order": 6322,
     "zipf": 2.17
   },
   {
@@ -10628,7 +10674,7 @@
     "plural": "–",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "risk of pulmonary embolism",
     "meaning_my": "အဆုတ်သွေးကြောပိတ်နိုင်ခြေ",
     "example_de": "Nach einer Knieoperation und längerer Bettlägerigkeit ist das Lungenembolie-Risiko deutlich erhöht.",
@@ -10661,7 +10707,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3037",
-    "study_order": 3942,
+    "study_order": 4046,
     "zipf": 2.76
   },
   {
@@ -10671,7 +10717,7 @@
     "plural": "Venenzugänge",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "intravenous (IV) access / line",
     "meaning_my": "အကြောဆေးသွင်းပိုက် လမ်းကြောင်း",
     "example_de": "Noch vor der weiteren Diagnostik wurden zwei großlumige periphere Venenzugänge gelegt.",
@@ -10705,7 +10751,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "Venenzugänge",
     "id": "md-3038",
-    "study_order": 9406,
+    "study_order": 9551,
     "zipf": 1.09
   },
   {
@@ -10715,7 +10761,7 @@
     "plural": "Überwachungen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "clinical monitoring / observation",
     "meaning_my": "အနီးကပ် စောင့်ကြည့်စစ်ဆေးခြင်း",
     "example_de": "Nach einer unklaren Synkope wurde der Patient zur stationären Überwachung am Monitor aufgenommen.",
@@ -10748,8 +10794,11 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3039",
-    "study_order": 460,
-    "zipf": 4.26
+    "study_order": 493,
+    "zipf": 4.26,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "noun",
@@ -10758,7 +10807,7 @@
     "plural": "Aufnahmebefunde",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "admission examination findings",
     "meaning_my": "ဆေးရုံတက်ချိန် စစ်ဆေးတွေ့ရှိချက်",
     "example_de": "Im Aufnahmebefund waren ein unregelmäßiger Puls und feuchte Rasselgeräusche dokumentiert.",
@@ -10791,7 +10840,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3040",
-    "study_order": 4925,
+    "study_order": 5044,
     "zipf": 2.51
   },
   {
@@ -10801,7 +10850,7 @@
     "plural": "Differenzialdiagnosen",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "differential diagnosis",
     "meaning_my": "ဖြစ်နိုင်ခြေရှိသော အခြားရောဂါများ နှိုင်းယှဉ်စဉ်းစားခြင်း",
     "example_de": "Bei akutem Brustschmerz umfasst die Differenzialdiagnose neben dem Infarkt auch die Lungenembolie und Aortendissektion.",
@@ -10834,7 +10883,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3041",
-    "study_order": 6358,
+    "study_order": 6478,
     "zipf": 2.12
   },
   {
@@ -10844,7 +10893,7 @@
     "plural": "Verschlechterungen",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "clinical deterioration / worsening",
     "meaning_my": "ရောဂါအခြေအနေ ပိုမိုဆိုးရွားလာခြင်း",
     "example_de": "Bei jeder plötzlichen Verschlechterung des Allgemeinzustands muss sofort eine ärztliche Reevaluation erfolgen.",
@@ -10877,7 +10926,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3042",
-    "study_order": 1639,
+    "study_order": 1695,
     "zipf": 3.53,
     "textbooks": [
       "fokus",
@@ -10892,7 +10941,7 @@
     "plural": "Stabilisierungen",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "stabilization",
     "meaning_my": "အခြေအနေ တည်ငြိမ်အောင် ထိန်းညှိခြင်း",
     "example_de": "Oberstes Ziel in der ersten Stunde ist die rasche Stabilisierung von Atmung und Kreislauf.",
@@ -10925,7 +10974,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3043",
-    "study_order": 1642,
+    "study_order": 1699,
     "zipf": 3.53
   },
   {
@@ -10935,7 +10984,7 @@
     "plural": "Aufklärungsgespräche",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "informed consent discussion",
     "meaning_my": "ကုသမှုနှင့် ဘေးထွက်ဆိုးကျိုးများအကြောင်း ရှင်းလင်းသဘောတူညီမှုယူခြင်း",
     "example_de": "Vor der geplanten Spiegelung führte die Ärztin ein ausführliches Aufklärungsgespräch über mögliche Risiken.",
@@ -10968,7 +11017,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3044",
-    "study_order": 7014,
+    "study_order": 7132,
     "zipf": 1.95,
     "textbooks": [
       "fwt",
@@ -10982,7 +11031,7 @@
     "plural": "Schluckechos",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "transesophageal echocardiogram (TEE)",
     "meaning_my": "အစာပြွန်မှတစ်ဆင့် နှလုံးအာထရာဆောင်း ရိုက်ခြင်း",
     "example_de": "Zum sicheren Ausschluss von Vorhofthromben wurde ein Schluckecho in Sedierung durchgeführt.",
@@ -11015,7 +11064,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3045",
-    "study_order": 3944,
+    "study_order": 4049,
     "zipf": 2.76
   },
   {
@@ -11029,7 +11078,7 @@
     "valency": "+ Akk",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "to percuss / tap during exam",
     "meaning_my": "လက်ဖြင့် ခေါက်စစ်ဆေးသည်",
     "example_de": "Die Ärztin klopfte beide Nierenlager sanft ab, um einen Klopfschmerz auszuschließen.",
@@ -11063,8 +11112,11 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "klopfte",
     "id": "md-3046",
-    "study_order": 4698,
-    "zipf": 2.56
+    "study_order": 4825,
+    "zipf": 2.56,
+    "textbooks": [
+      "kik"
+    ]
   },
   {
     "type": "verb",
@@ -11077,7 +11129,7 @@
     "valency": "+ Akk",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "to start / prescribe (a medication or infusion)",
     "meaning_my": "ဆေးဝါးအသစ် စတင်ညွှန်ကြားသည်",
     "example_de": "Zur Sekundärprophylaxe wurde nach dem Infarkt eine doppelte Plättchenhemmung angesetzt.",
@@ -11111,7 +11163,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "angesetzt",
     "id": "md-3047",
-    "study_order": 575,
+    "study_order": 614,
     "zipf": 4.13
   },
   {
@@ -11125,7 +11177,7 @@
     "valency": "(+ Akk)",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "to aspirate (inhale vomit/fluid into airways, or draw back syringe)",
     "meaning_my": "အစာ/အရည် အဆုတ်ထဲသီးဝင်သည် / ဆေးထိုးအပ်ဖြင့် စုပ်ကြည့်သည်",
     "example_de": "Bei tief bewusstlosen Patienten besteht eine hohe Gefahr, Mageninhalt zu aspirieren.",
@@ -11158,8 +11210,11 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3048",
-    "study_order": 6911,
-    "zipf": 1.98
+    "study_order": 7030,
+    "zipf": 1.98,
+    "textbooks": [
+      "b1b2"
+    ]
   },
   {
     "type": "verb",
@@ -11172,7 +11227,7 @@
     "valency": "+ Akk",
     "cefr": "B1",
     "domain": "medical",
-    "topic": "Emergency & Acute Care",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "to keep clear / patent (airways)",
     "meaning_my": "အသက်ရှူလမ်းကြောင်း ပွင့်နေအောင် ထိန်းထားသည်",
     "example_de": "Durch das Überstrecken des Kopfes lassen sich die oberen Atemwege rasch freihalten.",
@@ -11205,7 +11260,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3049",
-    "study_order": 2973,
+    "study_order": 3053,
     "zipf": 3.04
   },
   {
@@ -11219,7 +11274,7 @@
     "valency": "+ Akk",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Infectious & Metabolic",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "to excrete / pass (urine, electrolytes)",
     "meaning_my": "ဆီး/အညစ်အကြေး စွန့်ထုတ်သည်",
     "example_de": "Unter der diuretischen Therapie schied der Patient innerhalb weniger Stunden reichlich Urin aus.",
@@ -11253,11 +11308,13 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "schied",
     "id": "md-3050",
-    "study_order": 595,
+    "study_order": 633,
     "zipf": 4.11,
     "textbooks": [
+      "b1b2",
       "fokus",
       "fwt",
+      "kik",
       "linie1"
     ]
   },
@@ -11272,7 +11329,7 @@
     "valency": "+ Akk",
     "cefr": "B2",
     "domain": "medical",
-    "topic": "Cardiopulmonary & Shock",
+    "topic": "Emergency & Resuscitation",
     "meaning_en": "to diurese / flush out (excess fluid/edema)",
     "meaning_my": "ခန္ဓာကိုယ်တွင်း ပိုလျှံနေသော ရေများကို ဆီးဆေးဖြင့် ထုတ်ပစ်သည်",
     "example_de": "Mithilfe von Schleifendiuretika ließen sich die ausgeprägten Beinödeme rasch ausschwemmen.",
@@ -11305,7 +11362,7 @@
     "reviewed": false,
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "id": "md-3051",
-    "study_order": 7004,
+    "study_order": 7123,
     "zipf": 1.95
   },
   {
@@ -11319,7 +11376,7 @@
     "valency": "sich",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Internal Medicine Core",
+    "topic": "Internal Medicine & Metabolism",
     "meaning_en": "to regress / resolve (of symptoms or deficits)",
     "meaning_my": "ရောဂါလက္ခဏာများ ပြန်လည်သက်သာပျောက်ကင်းသွားသည်",
     "example_de": "Unter der konsequenten Behandlung bildeten sich die Beinödeme innerhalb weniger Tage vollständig zurück.",
@@ -11353,7 +11410,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "bildeten",
     "id": "md-3052",
-    "study_order": 5678,
+    "study_order": 5791,
     "zipf": 2.29
   },
   {
@@ -11367,7 +11424,7 @@
     "valency": "+ Akk",
     "cefr": "C1",
     "domain": "medical",
-    "topic": "Clinical Examination",
+    "topic": "Symptoms & Observation",
     "meaning_en": "to verify by auscultation",
     "meaning_my": "နားကြပ်ဖြင့် နားထောင်အတည်ပြုသည်",
     "example_de": "Nach der Intubation prüfte die Ärztin sofort auskultatorisch die seitengleiche Belüftung beider Lungen.",
@@ -11401,7 +11458,7 @@
     "source_note": "Pack 02 – Internal medicine & emergency acute care vocabulary (v1.5)",
     "cloze": "prüfte",
     "id": "md-3053",
-    "study_order": 10014,
+    "study_order": 10171,
     "zipf": 0.0
   }
 ]
