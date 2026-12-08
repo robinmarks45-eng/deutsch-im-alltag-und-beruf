@@ -544,6 +544,2237 @@
           "explain_my": "\"hat Silvester frei, und umgekehrt\"."
         }
       ]
+    },
+    {
+      "id": "rt-09",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "OP-Plan: Kurzfristige Änderungen",
+      "title_my": "ခွဲစိတ်အစီအစဉ် – နောက်ဆုံးမိနစ် ပြောင်းလဲမှုများ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Liebe Teams, aufgrund eines Notfalls in Saal 2 verschiebt sich das Programm heute um voraussichtlich eineinhalb Stunden.",
+        "Die Hüft-TEP, die für 10 Uhr geplant war, wird in Saal 4 vorgezogen. Das bedeutet, dass das Team aus Saal 4 die Instrumentensiebe für die Endoprothetik bitte bis 9:30 Uhr bereitstellt.",
+        "Die beiden ambulanten Eingriffe am Nachmittag finden wie geplant statt. Die Patienten sind bereits informiert. Bitte achtet darauf, dass die Station rechtzeitig über die neuen Abrufzeiten Bescheid weiß, damit niemand unnötig lange nüchtern bleibt.",
+        "Bei Rückfragen erreicht ihr die OP-Koordination unter der bekannten Durchwahl."
+      ],
+      "summary_my": "Saal 2 မှာ အရေးပေါ်လူနာကြောင့် ဒီနေ့အစီအစဉ် တစ်နာရီခွဲလောက် နောက်ကျမယ်။ ၁၀ နာရီ Hüft-TEP ကို Saal 4 မှာ စောစောလုပ်မယ်၊ Saal 4 အဖွဲ့က Endoprothetik siebe ကို ၉:၃၀ အထိ ပြင်ထားရမယ်။ နေ့လယ် ambulant ခွဲစိတ်နှစ်ခု အစီအစဉ်အတိုင်း။ လူနာတွေ မလိုအပ်ဘဲ ကြာကြာ အစာမစားရ မဖြစ်အောင် ဆောင်ကို ခေါ်ချိန်အသစ် အမြန်ပြောပါ။",
+      "glossary": [
+        {
+          "de": "vorziehen",
+          "en": "to bring forward",
+          "my": "စောပြီးလုပ်သည်"
+        },
+        {
+          "de": "bereitstellen",
+          "en": "to make ready",
+          "my": "အသင့်ပြင်ထားသည်"
+        },
+        {
+          "de": "die Abrufzeit",
+          "en": "time the patient is called to the OR",
+          "my": "လူနာခေါ်ချိန်"
+        },
+        {
+          "de": "die Durchwahl",
+          "en": "direct extension",
+          "my": "တိုက်ရိုက်ဖုန်းနံပါတ်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum verschiebt sich das Programm?",
+          "options": [
+            "Wegen eines Notfalls in Saal 2",
+            "Weil Personal fehlt",
+            "Weil Instrumente fehlen"
+          ],
+          "answer": 0,
+          "explain_my": "Saal 2 မှာ Notfall ကြောင့်ပါ။"
+        },
+        {
+          "q": "Was soll das Team aus Saal 4 tun?",
+          "options": [
+            "Die Station anrufen",
+            "Die Endoprothetik-Siebe bis 9:30 bereitstellen",
+            "Pause machen"
+          ],
+          "answer": 1,
+          "explain_my": "Siebe ကို ၉:၃၀ အထိ ပြင်ထားရမယ်။"
+        },
+        {
+          "q": "Warum soll die Station schnell informiert werden?",
+          "options": [
+            "Damit Patienten nicht unnötig lange nüchtern bleiben",
+            "Damit die Station Betten freigibt",
+            "Damit Angehörige kommen"
+          ],
+          "answer": 0,
+          "explain_my": "\"damit niemand unnötig lange nüchtern bleibt\""
+        }
+      ]
+    },
+    {
+      "id": "rt-10",
+      "domain": "medical",
+      "cefr": "C1",
+      "title": "Fehlerkultur im OP: Was das CIRS leisten kann",
+      "title_my": "ခွဲစိတ်ခန်းမှာ အမှားကို ကိုင်တွယ်ပုံ – CIRS",
+      "paragraphs": [
+        "Übungstext (fiktiv). Ein vertauschtes Etikett, ein vergessenes Instrument, eine falsch verstandene Anordnung: Fast-Fehler passieren in jedem OP. Entscheidend ist, ob man daraus lernt.",
+        "Dafür gibt es das Critical Incident Reporting System, kurz CIRS. Mitarbeitende können dort anonym Ereignisse melden, bei denen beinahe etwas schiefgegangen wäre. Ein Team wertet die Meldungen aus und schlägt Änderungen an Abläufen vor.",
+        "Das funktioniert allerdings nur, wenn niemand Angst vor Konsequenzen hat. Wo Fehler mit Schuldzuweisungen beantwortet werden, wird geschwiegen – und dieselbe Gefahr besteht weiter.",
+        "Eine gute Fehlerkultur fragt deshalb nicht „Wer war es?“, sondern „Wie konnte es passieren, und wie verhindern wir es beim nächsten Mal?“"
+      ],
+      "summary_my": "ခွဲစိတ်ခန်းတိုင်းမှာ ဖြစ်လုနီးပါး အမှားတွေ ဖြစ်တတ်တယ်။ CIRS မှာ နာမည်မဖော်ဘဲ တိုင်ကြားလို့ရပြီး အဖွဲ့တစ်ခုက သုံးသပ်ပြီး လုပ်ငန်းစဉ်ပြောင်းဖို့ အကြံပြုတယ်။ အပြစ်တင်တဲ့နေရာမှာ လူတွေ နှုတ်ဆိတ်နေကြပြီး အန္တရာယ် ဆက်ရှိနေမယ်။ \"ဘယ်သူလုပ်တာလဲ\" မဟုတ်ဘဲ \"ဘယ်လိုဖြစ်တာလဲ၊ နောက်ဘယ်လိုကာကွယ်မလဲ\" လို့ မေးရမယ်။",
+      "glossary": [
+        {
+          "de": "der Beinahe-Fehler / Fast-Fehler",
+          "en": "near miss",
+          "my": "ဖြစ်လုနီးပါးအမှား"
+        },
+        {
+          "de": "auswerten",
+          "en": "to evaluate",
+          "my": "သုံးသပ်သည်"
+        },
+        {
+          "de": "die Schuldzuweisung",
+          "en": "blaming",
+          "my": "အပြစ်ပုံချခြင်း"
+        },
+        {
+          "de": "schiefgehen",
+          "en": "to go wrong",
+          "my": "မှားယွင်းသွားသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was wird im CIRS gemeldet?",
+          "options": [
+            "Nur schwere Unfälle mit Schaden",
+            "Ereignisse, bei denen beinahe etwas passiert wäre",
+            "Beschwerden von Patienten"
+          ],
+          "answer": 1,
+          "explain_my": "ဖြစ်လုနီးပါး ဖြစ်ရပ်တွေပါ။"
+        },
+        {
+          "q": "Wann funktioniert CIRS laut Text nicht?",
+          "options": [
+            "Wenn Mitarbeitende Angst vor Konsequenzen haben",
+            "Wenn es zu viele Meldungen gibt",
+            "Wenn es digital ist"
+          ],
+          "answer": 0,
+          "explain_my": "ကြောက်ရင် နှုတ်ဆိတ်နေကြမယ်။"
+        },
+        {
+          "q": "Welche Frage stellt eine gute Fehlerkultur?",
+          "options": [
+            "Wer war es?",
+            "Wie konnte es passieren und wie verhindern wir es?",
+            "Wer bezahlt den Schaden?"
+          ],
+          "answer": 1,
+          "explain_my": "နောက်ဆုံးစာကြောင်းပါ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-11",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Merkblatt: Lagerung im OP",
+      "title_my": "လက်ကမ်းစာ – ခွဲစိတ်ခန်းမှာ လူနာနေရာချထားခြင်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Eine sorgfältige Lagerung schützt den Patienten vor Druckschäden und Nervenverletzungen, die oft erst Tage nach dem Eingriff bemerkt werden.",
+        "Vor der Lagerung wird der Hautzustand an gefährdeten Stellen kontrolliert und dokumentiert, zum Beispiel an Fersen, Steißbein und Ellenbogen. Gelpolster werden so angebracht, dass keine Falten oder harten Kanten entstehen.",
+        "Die Arme dürfen auf den Armauslagerungen nicht über 90 Grad abgespreizt werden, um den Plexus brachialis nicht zu überdehnen. Nach jeder Umlagerung während der OP wird die Position erneut überprüft.",
+        "Am Ende des Eingriffs kontrolliert die OP-Pflege die Haut noch einmal und vermerkt Auffälligkeiten im Lagerungsprotokoll."
+      ],
+      "summary_my": "သေချာနေရာချထားရင် ဖိအားဒဏ်ရာနဲ့ အာရုံကြောထိခိုက်မှုကို ကာကွယ်တယ်၊ ဒါတွေကို ခွဲပြီး ရက်အနည်းငယ်ကြာမှ သိတတ်တယ်။ မချထားခင် ဖနောင့်၊ မြီးညှောင့်၊ တံတောင်ဆစ် အရေပြားကို စစ်ပြီး မှတ်တမ်းတင်။ Gel pad တွေမှာ အတွန့်/အစွန်းမာ မဖြစ်စေရ။ လက်မောင်းကို ဒီဂရီ ၉၀ ထက်ပို မဖြန့်ရ။ နေရာပြောင်းတိုင်း ပြန်စစ်။ အဆုံးမှာ ပြန်စစ်ပြီး Lagerungsprotokoll မှာ ရေးမှတ်။",
+      "glossary": [
+        {
+          "de": "der Druckschaden",
+          "en": "pressure injury",
+          "my": "ဖိအားဒဏ်ရာ"
+        },
+        {
+          "de": "abspreizen",
+          "en": "to abduct (spread away)",
+          "my": "ဘေးကိုဖြန့်သည်"
+        },
+        {
+          "de": "überdehnen",
+          "en": "to overstretch",
+          "my": "အလွန်ဆွဲဆန့်သည်"
+        },
+        {
+          "de": "vermerken",
+          "en": "to note down",
+          "my": "မှတ်ချက်ရေးသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist sorgfältige Lagerung wichtig?",
+          "options": [
+            "Um Zeit zu sparen",
+            "Um Druckschäden und Nervenverletzungen zu vermeiden",
+            "Damit der Chirurg besser sieht"
+          ],
+          "answer": 1,
+          "explain_my": "ဖိအားဒဏ်ရာနဲ့ အာရုံကြောထိခိုက်မှုကို ကာကွယ်ဖို့။"
+        },
+        {
+          "q": "Wie weit dürfen die Arme abgespreizt werden?",
+          "options": [
+            "Höchstens 90 Grad",
+            "Mindestens 90 Grad",
+            "Beliebig"
+          ],
+          "answer": 0,
+          "explain_my": "၉၀ ဒီဂရီထက် မပိုရ။"
+        },
+        {
+          "q": "Wann wird die Position erneut überprüft?",
+          "options": [
+            "Nur am Anfang",
+            "Nach jeder Umlagerung",
+            "Nur am Ende"
+          ],
+          "answer": 1,
+          "explain_my": "\"Nach jeder Umlagerung\"."
+        }
+      ]
+    },
+    {
+      "id": "rt-12",
+      "domain": "medical",
+      "cefr": "C1",
+      "title": "Interview: „Die Springerin ist das Gedächtnis des Saals“",
+      "title_my": "အင်တာဗျူး – \"Springer က ခွဲစိတ်ခန်းရဲ့ မှတ်ဉာဏ်ပါ\"",
+      "paragraphs": [
+        "Übungstext (fiktiv). Frage: Was unterscheidet die Arbeit als Springerin von der instrumentierenden Pflege?",
+        "Antwort: Ich bin nicht steril, dafür habe ich den Überblick. Ich reiche Material an, dokumentiere, führe gemeinsam mit der Instrumentierenden die Zählkontrolle durch und halte Kontakt zur Anästhesie und zu den anderen Sälen.",
+        "Frage: Was ist dabei die größte Herausforderung? Antwort: Vorausdenken. Wenn der Operateur nach einer bestimmten Naht fragt, sollte sie im Idealfall schon bereitliegen. Und wenn sich der Plan ändert, muss ich sofort reagieren, ohne dass die Sterilität leidet.",
+        "Frage: Was raten Sie neuen Kolleginnen? Antwort: Fragen Sie lieber einmal zu viel nach. Im OP gibt es keine dummen Fragen – nur gefährliche Missverständnisse."
+      ],
+      "summary_my": "Springer က steril မဖြစ်ပေမယ့် တစ်ခန်းလုံးကို ခြုံငုံသိရတယ်: ပစ္စည်းပေး၊ မှတ်တမ်းတင်၊ instrumentierende နဲ့ အတူ ရေတွက်စစ်ဆေး၊ မေ့ဆေးအဖွဲ့နဲ့ အခြားအခန်းတွေနဲ့ ဆက်သွယ်။ အခက်ဆုံးက ကြိုတွေးတာ – ခွဲစိတ်ဆရာဝန် ချုပ်ကြိုးတောင်းခင် အသင့်ရှိနေရမယ်။ အစီအစဉ်ပြောင်းရင် sterility မပျက်စေဘဲ ချက်ချင်းတုံ့ပြန်ရမယ်။ အသစ်တွေကို အကြံ: အများကြီး မေးပါ၊ OP မှာ မေးခွန်းညံ့ဆိုတာ မရှိဘူး၊ အန္တရာယ်ရှိတဲ့ နားလည်မှုလွဲတာပဲ ရှိတယ်။",
+      "glossary": [
+        {
+          "de": "anreichen",
+          "en": "to hand (sterile items) to",
+          "my": "လှမ်းပေးသည်"
+        },
+        {
+          "de": "vorausdenken",
+          "en": "to think ahead",
+          "my": "ကြိုတွေးသည်"
+        },
+        {
+          "de": "die Sterilität leidet",
+          "en": "sterility is compromised",
+          "my": "sterility ပျက်သည်"
+        },
+        {
+          "de": "das Missverständnis",
+          "en": "misunderstanding",
+          "my": "နားလည်မှုလွဲခြင်း"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was gehört NICHT zu den Aufgaben der Springerin laut Interview?",
+          "options": [
+            "Material anreichen",
+            "Steril instrumentieren",
+            "Dokumentieren"
+          ],
+          "answer": 1,
+          "explain_my": "Springer က steril မဟုတ်ပါ။"
+        },
+        {
+          "q": "Was ist die größte Herausforderung?",
+          "options": [
+            "Vorausdenken",
+            "Schnell laufen",
+            "Laut sprechen"
+          ],
+          "answer": 0,
+          "explain_my": "\"Vorausdenken\"."
+        },
+        {
+          "q": "Was rät sie neuen Kolleginnen?",
+          "options": [
+            "Möglichst wenig fragen",
+            "Lieber einmal zu viel nachfragen",
+            "Nur den Operateur fragen"
+          ],
+          "answer": 1,
+          "explain_my": "\"lieber einmal zu viel nach\"."
+        }
+      ]
+    },
+    {
+      "id": "rt-13",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Hygiene: Umgang mit MRSA-Patienten auf Station",
+      "title_my": "သန့်ရှင်းရေး – MRSA လူနာကို ဆောင်မှာ ကိုင်တွယ်ခြင်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). MRSA-Keime sind gegen viele Antibiotika unempfindlich. Für gesunde Menschen sind sie meist harmlos, für frisch operierte Patienten können sie jedoch gefährlich werden.",
+        "Betroffene Patienten werden in der Regel in einem Einzelzimmer untergebracht. Vor dem Betreten legt das Personal Schutzkittel, Handschuhe und bei Bedarf einen Mund-Nasen-Schutz an. Materialien, die im Zimmer benutzt werden, bleiben möglichst dort.",
+        "Besonders wichtig ist die Händedesinfektion beim Verlassen des Zimmers. Angehörige werden angeleitet, wie sie sich schützen; ein Besuchsverbot ist normalerweise nicht nötig.",
+        "Vor einer Operation wird geprüft, ob eine Sanierung, also eine Behandlung zur Entfernung der Keime, möglich ist."
+      ],
+      "summary_my": "MRSA က ပဋိဇီဝဆေး အများစုကို ခံနိုင်ရည်ရှိတယ်၊ ကျန်းမာသူအတွက် များသောအားဖြင့် အန္တရာယ်မရှိပေမယ့် ခွဲစိတ်ခါစလူနာအတွက် အန္တရာယ်ရှိနိုင်တယ်။ တစ်ယောက်ခန်းမှာထားပြီး ဝင်ခင် ဝတ်ရုံ၊ လက်အိတ်၊ လိုအပ်ရင် mask ဝတ်။ ပစ္စည်းတွေ အခန်းထဲမှာထား။ ထွက်ရင် လက်ပိုးသတ်တာ အရေးကြီးဆုံး။ ဆွေမျိုးတွေကို သင်ပေး၊ ဧည့်သည်တားမြစ်ဖို့ ပုံမှန်မလို။ ခွဲစိတ်မခင် Sanierung (ပိုးဖယ်ရှားကုသမှု) ဖြစ်နိုင်မလား စစ်တယ်။",
+      "glossary": [
+        {
+          "de": "unempfindlich gegen",
+          "en": "resistant to",
+          "my": "ခံနိုင်ရည်ရှိသော"
+        },
+        {
+          "de": "unterbringen",
+          "en": "to accommodate",
+          "my": "နေရာထားသည်"
+        },
+        {
+          "de": "anleiten",
+          "en": "to instruct",
+          "my": "လမ်းညွှန်သင်ပြသည်"
+        },
+        {
+          "de": "die Sanierung",
+          "en": "decolonisation",
+          "my": "ပိုးဖယ်ရှားကုသမှု"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Für wen ist MRSA besonders gefährlich?",
+          "options": [
+            "Für gesunde Besucher",
+            "Für frisch operierte Patienten",
+            "Für Kinder in der Schule"
+          ],
+          "answer": 1,
+          "explain_my": "ခွဲစိတ်ခါစလူနာတွေအတွက်။"
+        },
+        {
+          "q": "Wann ist die Händedesinfektion besonders wichtig?",
+          "options": [
+            "Beim Verlassen des Zimmers",
+            "Nur vor dem Essen",
+            "Nur am Dienstende"
+          ],
+          "answer": 0,
+          "explain_my": "\"beim Verlassen des Zimmers\"."
+        },
+        {
+          "q": "Dürfen Angehörige den Patienten besuchen?",
+          "options": [
+            "Nein, nie",
+            "Ja, nach Anleitung",
+            "Nur mit ärztlicher Erlaubnis"
+          ],
+          "answer": 1,
+          "explain_my": "ဧည့်သည်တားမြစ်ဖို့ ပုံမှန်မလို၊ သင်ပြပေးတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-14",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Aushang: Betriebliches Gesundheitsmanagement",
+      "title_my": "ကြော်ငြာ – ဝန်ထမ်းကျန်းမာရေး အစီအစဉ်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Rückenschmerzen nach dem Spätdienst? Schlafprobleme nach Nachtschichten? Unser Betriebliches Gesundheitsmanagement bietet ab Januar neue Kurse für alle Beschäftigten an.",
+        "Im Angebot sind ein Rückenkurs speziell für Pflegeberufe, ein Workshop zum Thema „Gesund schlafen im Schichtdienst“ sowie eine Laufgruppe, die sich zweimal pro Woche nach dem Frühdienst trifft.",
+        "Die Kurse sind kostenlos und finden teilweise während der Arbeitszeit statt. Die Teilnahme muss mit der Stationsleitung abgesprochen werden. Anmeldungen sind bis Ende Dezember im Intranet möglich; die Plätze sind begrenzt."
+      ],
+      "summary_my": "ဇန်နဝါရီကစပြီး ဝန်ထမ်းကျန်းမာရေးအစီအစဉ်က သင်တန်းအသစ်တွေ ပေးမယ်: သူနာပြုအတွက် ကျောသင်တန်း၊ ဂျူတီလှည့်အလုပ်မှာ ကောင်းကောင်းအိပ်နည်း workshop၊ မနက်ဂျူတီပြီး တစ်ပတ်နှစ်ခါ ပြေးအဖွဲ့။ အခမဲ့ဖြစ်ပြီး တချို့ အလုပ်ချိန်အတွင်းမှာ။ ဆောင်တာဝန်ခံနဲ့ ညှိရမယ်။ ဒီဇင်ဘာကုန်အထိ Intranet မှာ စာရင်းပေး၊ နေရာကန့်သတ်။",
+      "glossary": [
+        {
+          "de": "die Beschäftigten",
+          "en": "employees",
+          "my": "ဝန်ထမ်းများ"
+        },
+        {
+          "de": "das Angebot",
+          "en": "offer",
+          "my": "ကမ်းလှမ်းချက်"
+        },
+        {
+          "de": "begrenzt",
+          "en": "limited",
+          "my": "ကန့်သတ်ထားသော"
+        },
+        {
+          "de": "absprechen mit",
+          "en": "to agree with",
+          "my": "… နဲ့ ညှိသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kostet die Teilnahme?",
+          "options": [
+            "Nichts",
+            "10 Euro pro Kurs",
+            "Das hängt vom Kurs ab"
+          ],
+          "answer": 0,
+          "explain_my": "\"kostenlos\"."
+        },
+        {
+          "q": "Wann trifft sich die Laufgruppe?",
+          "options": [
+            "Am Wochenende",
+            "Zweimal pro Woche nach dem Frühdienst",
+            "Jeden Abend"
+          ],
+          "answer": 1,
+          "explain_my": "တစ်ပတ်နှစ်ခါ မနက်ဂျူတီပြီးနောက်။"
+        },
+        {
+          "q": "Was muss man vor der Teilnahme tun?",
+          "options": [
+            "Ein Attest bringen",
+            "Mit der Stationsleitung sprechen",
+            "Den Betriebsrat fragen"
+          ],
+          "answer": 1,
+          "explain_my": "Stationsleitung နဲ့ ညှိရမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-15",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Leserbrief: Mehr Mitsprache für die Pflege",
+      "title_my": "စာဖတ်သူစာ – သူနာပြုတွေ ပိုပြီး ပါဝင်ပြောဆိုခွင့်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Mit Interesse habe ich Ihren Artikel über die geplante Umstrukturierung unseres Klinikums gelesen. Was mir allerdings fehlt, ist die Perspektive derjenigen, die die Änderungen am Ende umsetzen müssen: der Pflegekräfte.",
+        "Entscheidungen über Stationszusammenlegungen werden häufig in Gremien getroffen, in denen die Pflege kaum vertreten ist. Dabei wissen gerade wir, welche Wege zu lang sind, wo Material fehlt und wann die Belastung kippt.",
+        "Ich plädiere deshalb dafür, dass in jeder Projektgruppe mindestens eine Pflegekraft aus der Praxis mitarbeitet – und zwar mit Stimmrecht, nicht nur als Zuhörerin. Das würde die Akzeptanz der Veränderungen deutlich erhöhen."
+      ],
+      "summary_my": "ဆေးရုံ ပြန်လည်ဖွဲ့စည်းမှုဆောင်းပါးကို ဖတ်ပြီး အဲဒီပြောင်းလဲမှုကို လက်တွေ့လုပ်ရမယ့် သူနာပြုတွေရဲ့ အမြင် မပါဘူးလို့ ရေးတယ်။ ဆောင်ပေါင်းတာလို ဆုံးဖြတ်ချက်တွေကို သူနာပြုကိုယ်စားလှယ် နည်းတဲ့ ကော်မတီတွေမှာ ချတယ်။ ဘယ်လမ်းရှည်လဲ၊ ဘာပစ္စည်းလိုလဲ ကျွန်မတို့ပဲ သိတယ်။ Project group တိုင်းမှာ မဲပေးခွင့်ရှိတဲ့ သူနာပြုတစ်ယောက် ပါရမယ်လို့ တောင်းဆိုတယ်၊ ဒါဆို လက်ခံမှု ပိုများမယ်။",
+      "glossary": [
+        {
+          "de": "die Umstrukturierung",
+          "en": "restructuring",
+          "my": "ပြန်လည်ဖွဲ့စည်းခြင်း"
+        },
+        {
+          "de": "das Gremium",
+          "en": "committee",
+          "my": "ကော်မတီ"
+        },
+        {
+          "de": "plädieren für",
+          "en": "to argue for",
+          "my": "… ကို ထောက်ခံတောင်းဆိုသည်"
+        },
+        {
+          "de": "das Stimmrecht",
+          "en": "voting right",
+          "my": "မဲပေးခွင့်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kritisiert die Verfasserin am Artikel?",
+          "options": [
+            "Er enthält Fehler.",
+            "Die Sicht der Pflegekräfte fehlt.",
+            "Er ist zu lang."
+          ],
+          "answer": 1,
+          "explain_my": "သူနာပြုတွေရဲ့ အမြင်မပါလို့။"
+        },
+        {
+          "q": "Was fordert sie konkret?",
+          "options": [
+            "Mehr Gehalt",
+            "Eine Pflegekraft mit Stimmrecht in jeder Projektgruppe",
+            "Keine Umstrukturierung"
+          ],
+          "answer": 1,
+          "explain_my": "Project group တိုင်းမှာ မဲပေးခွင့်ရှိတဲ့ သူနာပြု။"
+        },
+        {
+          "q": "Was bedeutet „wann die Belastung kippt“?",
+          "options": [
+            "Wann die Arbeit zu viel wird",
+            "Wann der Dienst endet",
+            "Wann Betten umfallen"
+          ],
+          "answer": 0,
+          "explain_my": "ဝန်ပိလွန်းသွားတဲ့အချိန်ကို ဆိုလိုတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-16",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Bericht: Neue Busverbindung zum Klinikum",
+      "title_my": "သတင်း – ဆေးရုံသို့ ဘတ်စ်ကားလိုင်းအသစ်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Ab dem Fahrplanwechsel im Dezember fährt eine neue Buslinie direkt vom Bahnhof zum Klinikum. Die Busse verkehren werktags im 20-Minuten-Takt, am Wochenende stündlich.",
+        "Vor allem Beschäftigte im Schichtdienst profitieren: Die ersten Fahrten starten bereits um 5:10 Uhr, die letzten um 23:40 Uhr, sodass Früh- und Spätdienst ohne Auto erreichbar sind.",
+        "Das Klinikum beteiligt sich an den Kosten eines Jobtickets. Mitarbeitende zahlen dadurch monatlich deutlich weniger als für ein reguläres Abo. Informationen gibt es in der Personalabteilung."
+      ],
+      "summary_my": "ဒီဇင်ဘာ အချိန်ဇယားပြောင်းချိန်ကစပြီး ဘူတာကနေ ဆေးရုံကို ဘတ်စ်လိုင်းအသစ် တိုက်ရိုက်ပြေးမယ်။ အလုပ်ရက်တွေ မိနစ် ၂၀ တစ်စီး၊ စနေတနင်္ဂနွေ တစ်နာရီတစ်စီး။ ပထမဆုံးကား ၅:၁၀၊ နောက်ဆုံး ၂၃:၄၀ မို့ ဂျူတီလှည့်ဝန်ထမ်းတွေ ကားမပါဘဲ သွားလို့ရတယ်။ ဆေးရုံက Jobticket ကုန်ကျစရိတ် တစ်စိတ်တစ်ပိုင်း ပေးလို့ ပုံမှန်ထက် အများကြီး သက်သာတယ်။",
+      "glossary": [
+        {
+          "de": "der Fahrplanwechsel",
+          "en": "timetable change",
+          "my": "အချိန်ဇယားပြောင်းခြင်း"
+        },
+        {
+          "de": "verkehren",
+          "en": "to run (transport)",
+          "my": "ပြေးဆွဲသည်"
+        },
+        {
+          "de": "der Takt",
+          "en": "interval (regular)",
+          "my": "ပုံမှန်ကြားကာလ"
+        },
+        {
+          "de": "sich beteiligen an",
+          "en": "to contribute to",
+          "my": "ပါဝင်ကျခံသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie oft fährt der Bus am Samstag?",
+          "options": [
+            "Alle 20 Minuten",
+            "Stündlich",
+            "Gar nicht"
+          ],
+          "answer": 1,
+          "explain_my": "စနေတနင်္ဂနွေ တစ်နာရီတစ်စီး။"
+        },
+        {
+          "q": "Warum ist die Linie gut für Schichtarbeiter?",
+          "options": [
+            "Sie ist kostenlos.",
+            "Sie fährt früh und spät.",
+            "Sie hält vor jedem Haus."
+          ],
+          "answer": 1,
+          "explain_my": "၅:၁၀ မှ ၂၃:၄၀ အထိ။"
+        },
+        {
+          "q": "Wo bekommt man Infos zum Jobticket?",
+          "options": [
+            "Am Bahnhof",
+            "In der Personalabteilung",
+            "Beim Busfahrer"
+          ],
+          "answer": 1,
+          "explain_my": "Personalabteilung မှာ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-17",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Ratgeber: Was tun bei einer Mieterhöhung?",
+      "title_my": "လမ်းညွှန် – အိမ်လခတိုးရင် ဘာလုပ်မလဲ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Flattert eine Mieterhöhung ins Haus, sollte man nicht sofort unterschreiben. Zunächst lohnt es sich zu prüfen, ob die Erhöhung begründet ist, zum Beispiel mit dem örtlichen Mietspiegel.",
+        "In der Regel hat man bis zum Ende des übernächsten Monats Zeit, um zuzustimmen. Wer unsicher ist, kann sich an einen Mieterverein wenden; dort gibt es gegen einen Mitgliedsbeitrag eine Rechtsberatung.",
+        "Wichtig: Die Miete darf innerhalb von drei Jahren nur begrenzt steigen. Wie hoch diese Grenze ist, hängt vom Wohnort ab. Eine Erhöhung nach einer Modernisierung folgt eigenen Regeln."
+      ],
+      "summary_my": "အိမ်လခတိုးစာရောက်ရင် ချက်ချင်းလက်မှတ်မထိုးနဲ့။ ဒေသ Mietspiegel နဲ့ ကိုက်မကိုက် စစ်ပါ။ သဘောတူဖို့ ပုံမှန် နောက်လ၏နောက်လကုန်အထိ အချိန်ရတယ်။ မသေချာရင် Mieterverein ကို သွား၊ အသင်းဝင်ကြေးနဲ့ ဥပဒေအကြံပေးတယ်။ သုံးနှစ်အတွင်း တိုးနိုင်တာ ကန့်သတ်ထားပြီး နေရာအလိုက် ကွာတယ်။ Modernisierung ပြီးနောက် တိုးတာက စည်းမျဉ်းသီးသန့်။",
+      "glossary": [
+        {
+          "de": "der Mietspiegel",
+          "en": "local rent index",
+          "my": "ဒေသအိမ်လခ ညွှန်းကိန်း"
+        },
+        {
+          "de": "zustimmen",
+          "en": "to agree",
+          "my": "သဘောတူသည်"
+        },
+        {
+          "de": "der Mieterverein",
+          "en": "tenants' association",
+          "my": "အိမ်ငှားသူအသင်း"
+        },
+        {
+          "de": "begrenzt steigen",
+          "en": "to rise only to a limit",
+          "my": "ကန့်သတ်ချက်အတွင်း တိုးသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was soll man zuerst tun?",
+          "options": [
+            "Sofort unterschreiben",
+            "Prüfen, ob die Erhöhung begründet ist",
+            "Ausziehen"
+          ],
+          "answer": 1,
+          "explain_my": "ချက်ချင်းမထိုးဘဲ စစ်ပါ။"
+        },
+        {
+          "q": "Was bietet ein Mieterverein?",
+          "options": [
+            "Kostenlose Wohnungen",
+            "Rechtsberatung gegen Mitgliedsbeitrag",
+            "Umzugshilfe"
+          ],
+          "answer": 1,
+          "explain_my": "အသင်းဝင်ကြေးနဲ့ ဥပဒေအကြံ။"
+        },
+        {
+          "q": "Wovon hängt die Grenze für Erhöhungen ab?",
+          "options": [
+            "Vom Wohnort",
+            "Vom Einkommen",
+            "Vom Alter des Mieters"
+          ],
+          "answer": 0,
+          "explain_my": "\"hängt vom Wohnort ab\"."
+        }
+      ]
+    },
+    {
+      "id": "rt-18",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Nachricht: Warnstreik im Nahverkehr",
+      "title_my": "သတင်း – ဒေသခံ သယ်ယူပို့ဆောင်ရေး သတိပေးသပိတ်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Die Gewerkschaft hat für Donnerstag zu einem ganztägigen Warnstreik im öffentlichen Nahverkehr aufgerufen. Betroffen sind Busse und Straßenbahnen in mehreren hessischen Städten.",
+        "Die Verkehrsbetriebe empfehlen, auf andere Verkehrsmittel auszuweichen oder Fahrgemeinschaften zu bilden. S-Bahnen und Regionalzüge sind nicht betroffen, da sie von einem anderen Unternehmen betrieben werden.",
+        "Hintergrund sind stockende Tarifverhandlungen. Die Gewerkschaft fordert höhere Löhne und eine Entlastung bei den Schichtzeiten. Die Arbeitgeber bezeichnen die Forderungen als nicht finanzierbar."
+      ],
+      "summary_my": "ကြာသပတေးနေ့မှာ ဟက်ဆန်မြို့တွေမှာ ဘတ်စ်နဲ့ Straßenbahn တစ်နေကုန် သတိပေးသပိတ်။ တခြားယာဉ်သုံးဖို့ ဒါမှမဟုတ် ကားတွဲစီးဖို့ အကြံပြုတယ်။ S-Bahn နဲ့ ဒေသရထားတွေ မထိခိုက်ဘူး၊ ကုမ္ပဏီကွဲလို့။ လစာစေ့စပ်ညှိနှိုင်းမှု ရပ်တန့်နေလို့ – ယူနီယံက လစာတိုး၊ ဂျူတီချိန် သက်သာစေဖို့ တောင်းတယ်၊ အလုပ်ရှင်က မတတ်နိုင်ဘူးတဲ့။",
+      "glossary": [
+        {
+          "de": "der Warnstreik",
+          "en": "warning strike",
+          "my": "သတိပေးသပိတ်"
+        },
+        {
+          "de": "ausweichen auf",
+          "en": "to switch to (alternative)",
+          "my": "… ကို ပြောင်းသုံးသည်"
+        },
+        {
+          "de": "die Fahrgemeinschaft",
+          "en": "car pool",
+          "my": "ကားတွဲစီးခြင်း"
+        },
+        {
+          "de": "stockend",
+          "en": "stalling",
+          "my": "ရပ်တန့်နေသော"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was fährt am Donnerstag trotzdem?",
+          "options": [
+            "Busse",
+            "Straßenbahnen",
+            "S-Bahnen und Regionalzüge"
+          ],
+          "answer": 2,
+          "explain_my": "S-Bahn နဲ့ ဒေသရထား မထိခိုက်။"
+        },
+        {
+          "q": "Was fordert die Gewerkschaft?",
+          "options": [
+            "Kürzere Strecken",
+            "Höhere Löhne und Entlastung bei Schichtzeiten",
+            "Mehr Fahrgäste"
+          ],
+          "answer": 1,
+          "explain_my": "လစာတိုး၊ ဂျူတီချိန်သက်သာ။"
+        },
+        {
+          "q": "Wie reagieren die Arbeitgeber?",
+          "options": [
+            "Sie stimmen zu.",
+            "Sie halten die Forderungen für nicht finanzierbar.",
+            "Sie streiken auch."
+          ],
+          "answer": 1,
+          "explain_my": "\"nicht finanzierbar\"."
+        }
+      ]
+    },
+    {
+      "id": "rt-19",
+      "domain": "everyday",
+      "cefr": "C1",
+      "title": "Essay: Heimat im Plural",
+      "title_my": "စာစီစာကုံး – \"အိမ်\" ဆိုတာ အများကိန်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Wer mit dreißig in ein neues Land zieht, hört oft die Frage: „Und, fühlst du dich schon zu Hause?“ Die ehrliche Antwort ist kompliziert.",
+        "Heimat ist für viele Migrantinnen kein einzelner Ort, sondern ein Geflecht aus Gerüchen, Stimmen und Gewohnheiten. Der Geschmack von Tee mit Kondensmilch kann ebenso Heimat sein wie der vertraute Weg zur Frühschicht in einer hessischen Kleinstadt.",
+        "Integration bedeutet in diesem Sinne nicht, das Alte abzulegen, sondern Neues hinzuzufügen. Man spricht in einer Sprache über die Arbeit und träumt vielleicht in einer anderen. Das ist kein Mangel, sondern ein Reichtum – auch wenn er sich manchmal wie Zerrissenheit anfühlt."
+      ],
+      "summary_my": "အသက်သုံးဆယ်မှာ နိုင်ငံသစ်ပြောင်းလာသူကို \"အိမ်လိုခံစားရပြီလား\" မေးကြတယ်။ ရိုးရိုးသားသား အဖြေက ရှုပ်ထွေးတယ်။ ရွှေ့ပြောင်းသူအတွက် \"အိမ်\" ဆိုတာ နေရာတစ်ခုတည်း မဟုတ်ဘဲ အနံ့၊ အသံ၊ အလေ့အထတွေ ရောယှက်နေတာ – နို့ဆီလက်ဖက်ရည်လည်း ဖြစ်နိုင်သလို ဟက်ဆန်မြို့လေးမှာ မနက်ဂျူတီသွားတဲ့လမ်းလည်း ဖြစ်နိုင်တယ်။ ပေါင်းစည်းခြင်းဆိုတာ အဟောင်းကို စွန့်တာမဟုတ်ဘဲ အသစ်ကို ထပ်ဖြည့်တာ။ ဒါက ချို့ယွင်းချက်မဟုတ်ဘဲ ကြွယ်ဝမှု၊ တခါတလေ ခွဲခြမ်းခံရသလို ခံစားရပေမယ့်။",
+      "glossary": [
+        {
+          "de": "das Geflecht",
+          "en": "web, network",
+          "my": "ရောယှက်ကွန်ယက်"
+        },
+        {
+          "de": "ablegen",
+          "en": "to put aside, give up",
+          "my": "စွန့်ပစ်သည်"
+        },
+        {
+          "de": "der Reichtum",
+          "en": "richness, wealth",
+          "my": "ကြွယ်ဝမှု"
+        },
+        {
+          "de": "die Zerrissenheit",
+          "en": "feeling torn",
+          "my": "စိတ်နှစ်ခြမ်းကွဲခြင်း"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie beschreibt die Autorin Heimat?",
+          "options": [
+            "Als einen bestimmten Ort",
+            "Als ein Geflecht aus Sinneseindrücken und Gewohnheiten",
+            "Als den Geburtsort"
+          ],
+          "answer": 1,
+          "explain_my": "အနံ့၊ အသံ၊ အလေ့အထ ရောယှက်မှု။"
+        },
+        {
+          "q": "Was bedeutet Integration laut Text?",
+          "options": [
+            "Das Alte ablegen",
+            "Neues hinzufügen",
+            "Nur Deutsch sprechen"
+          ],
+          "answer": 1,
+          "explain_my": "\"Neues hinzuzufügen\"."
+        },
+        {
+          "q": "Wie bewertet die Autorin das Leben mit zwei Sprachen?",
+          "options": [
+            "Als Mangel",
+            "Als Reichtum, der sich manchmal zerrissen anfühlt",
+            "Als unwichtig"
+          ],
+          "answer": 1,
+          "explain_my": "ကြွယ်ဝမှု၊ တခါတလေ ခွဲခြမ်းခံရသလို။"
+        }
+      ]
+    },
+    {
+      "id": "rt-20",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Infobrief: Elternzeit und Elterngeld",
+      "title_my": "အသိပေးစာ – မိဘခွင့်နဲ့ မိဘထောက်ပံ့ငွေ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Nach der Geburt eines Kindes können Mütter und Väter Elternzeit nehmen, also eine unbezahlte Freistellung von der Arbeit. Der Arbeitsplatz bleibt in dieser Zeit geschützt.",
+        "Als finanzieller Ausgleich gibt es das Elterngeld. Es richtet sich nach dem Nettoeinkommen vor der Geburt und wird bei der zuständigen Elterngeldstelle beantragt, nicht beim Arbeitgeber.",
+        "Die Elternzeit muss beim Arbeitgeber schriftlich angemeldet werden, und zwar spätestens sieben Wochen vor Beginn. Wer in Teilzeit weiterarbeiten möchte, sollte das frühzeitig mit der Leitung besprechen."
+      ],
+      "summary_my": "ကလေးမွေးပြီးရင် အမေ/အဖေ Elternzeit (လစာမဲ့ အလုပ်နားခွင့်) ယူလို့ရတယ်၊ အလုပ်ကာကွယ်ထားတယ်။ ငွေကြေးအတွက် Elterngeld ရတယ်၊ မွေးခင် အသားတင်ဝင်ငွေအလိုက်ဖြစ်ပြီး Elterngeldstelle မှာ လျှောက်ရတယ် – အလုပ်ရှင်ဆီ မဟုတ်ဘူး။ Elternzeit ကို စတင်မယ့်အချိန် အနည်းဆုံး ခုနစ်ပတ်အလိုမှာ အလုပ်ရှင်ကို စာနဲ့ အကြောင်းကြားရမယ်။ Teilzeit ဆက်လုပ်ချင်ရင် စောစော ညှိပါ။",
+      "glossary": [
+        {
+          "de": "die Freistellung",
+          "en": "leave (release from work)",
+          "my": "အလုပ်နားခွင့်"
+        },
+        {
+          "de": "der Ausgleich",
+          "en": "compensation",
+          "my": "လျော်ကြေး/ဖြည့်ဆည်းမှု"
+        },
+        {
+          "de": "sich richten nach",
+          "en": "to depend on",
+          "my": "… အပေါ်မူတည်သည်"
+        },
+        {
+          "de": "anmelden",
+          "en": "to register, notify",
+          "my": "အကြောင်းကြားသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo beantragt man Elterngeld?",
+          "options": [
+            "Beim Arbeitgeber",
+            "Bei der Elterngeldstelle",
+            "Bei der Krankenkasse"
+          ],
+          "answer": 1,
+          "explain_my": "Elterngeldstelle မှာ။"
+        },
+        {
+          "q": "Wann muss Elternzeit angemeldet werden?",
+          "options": [
+            "Spätestens sieben Wochen vorher",
+            "Am ersten Tag",
+            "Nach der Geburt beliebig"
+          ],
+          "answer": 0,
+          "explain_my": "ခုနစ်ပတ်အလို။"
+        },
+        {
+          "q": "Wonach richtet sich das Elterngeld?",
+          "options": [
+            "Nach dem Nettoeinkommen vor der Geburt",
+            "Nach der Zahl der Kinder",
+            "Nach dem Wohnort"
+          ],
+          "answer": 0,
+          "explain_my": "မွေးခင် အသားတင်ဝင်ငွေ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-21",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Protokoll der Teambesprechung",
+      "title_my": "အဖွဲ့အစည်းအဝေး မှတ်တမ်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Teilnehmende: Stationsleitung, 9 Pflegekräfte, 1 Auszubildende. Protokoll: N. Becker.",
+        "TOP 1 – Übergabe: Ab nächstem Monat wird die Übergabe im Spätdienst testweise am Patientenbett durchgeführt. Sensible Informationen werden weiterhin im Stationszimmer besprochen. Auswertung nach vier Wochen.",
+        "TOP 2 – Materialbestellung: Es kam wiederholt vor, dass Verbandsmaterial am Wochenende fehlte. Künftig kontrolliert der Frühdienst freitags den Bestand und bestellt bei Bedarf nach.",
+        "TOP 3 – Verschiedenes: Die Weihnachtsfeier findet am 18.12. statt. Wer im Dienst ist, bekommt Essen auf die Station."
+      ],
+      "summary_my": "TOP 1: နောက်လကစပြီး ညနေဂျူတီ လွှဲပြောင်းမှုကို ကုတင်ဘေးမှာ စမ်းလုပ်မယ်၊ အထိခိုက်လွယ်တဲ့အချက်တွေ ရုံးခန်းမှာပဲ ပြောမယ်၊ လေးပတ်ကြာမှ သုံးသပ်မယ်။ TOP 2: စနေတနင်္ဂနွေမှာ ပတ်တီးပစ္စည်း မကြာခဏ ပြတ်လို့ သောကြာနေ့ မနက်ဂျူတီက stock စစ်ပြီး လိုရင် မှာမယ်။ TOP 3: ခရစ္စမတ်ပွဲ ၁၈.၁၂၊ ဂျူတီဆင်းနေသူတွေအတွက် အစားအစာ ဆောင်ကို ပို့မယ်။",
+      "glossary": [
+        {
+          "de": "der TOP (Tagesordnungspunkt)",
+          "en": "agenda item",
+          "my": "အစီအစဉ်အမှတ်"
+        },
+        {
+          "de": "testweise",
+          "en": "on a trial basis",
+          "my": "စမ်းသပ်သည့်အနေဖြင့်"
+        },
+        {
+          "de": "der Bestand",
+          "en": "stock",
+          "my": "လက်ကျန်ပစ္စည်း"
+        },
+        {
+          "de": "nachbestellen",
+          "en": "to reorder",
+          "my": "ထပ်မှာသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo werden sensible Informationen besprochen?",
+          "options": [
+            "Am Patientenbett",
+            "Im Stationszimmer",
+            "Auf dem Flur"
+          ],
+          "answer": 1,
+          "explain_my": "ရုံးခန်း (Stationszimmer) မှာ။"
+        },
+        {
+          "q": "Wer kontrolliert freitags den Materialbestand?",
+          "options": [
+            "Der Nachtdienst",
+            "Der Frühdienst",
+            "Die Stationsleitung"
+          ],
+          "answer": 1,
+          "explain_my": "မနက်ဂျူတီ။"
+        },
+        {
+          "q": "Was bekommen Kolleginnen im Dienst am 18.12.?",
+          "options": [
+            "Frei",
+            "Essen auf die Station",
+            "Einen Bonus"
+          ],
+          "answer": 1,
+          "explain_my": "အစားအစာ ဆောင်ကို ပို့မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-22",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Stellenanzeige: Fachkraft für den OP (m/w/d)",
+      "title_my": "အလုပ်ခေါ်စာ – ခွဲစိတ်ခန်း ကျွမ်းကျင်ဝန်ထမ်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Für unser Zentral-OP suchen wir zum nächstmöglichen Zeitpunkt eine Pflegefachkraft oder Operationstechnische Assistenz in Voll- oder Teilzeit.",
+        "Ihre Aufgaben: Instrumentieren und Springertätigkeit in der Allgemein- und Unfallchirurgie, Vor- und Nachbereitung der Säle, Mitwirkung an der Einarbeitung neuer Kolleginnen und Kollegen.",
+        "Wir bieten: eine strukturierte Einarbeitung mit festem Mentor, Vergütung nach Tarif, Zuschläge für Bereitschaftsdienste, die Möglichkeit zur Fachweiterbildung OP sowie Unterstützung bei der Wohnungssuche.",
+        "Bewerberinnen und Bewerber mit ausländischem Abschluss sind ausdrücklich willkommen; wir begleiten Sie im Anerkennungsverfahren."
+      ],
+      "summary_my": "ဗဟိုခွဲစိတ်ဌာနအတွက် Pflegefachkraft ဒါမှမဟုတ် OTA (full/part time) ခေါ်တယ်။ တာဝန်: instrumentieren၊ springer၊ ခွဲစိတ်ခန်း ပြင်ဆင်/သိမ်းဆည်း၊ အသစ်တွေကို သင်ပေးရာမှာ ပါဝင်။ ပေးမှာ: mentor နဲ့ Einarbeitung၊ tarif လစာ၊ Bereitschaft ဆုကြေး၊ Fachweiterbildung OP အခွင့်၊ အိမ်ရှာရာမှာ အကူအညီ။ နိုင်ငံခြားဘွဲ့ရှိသူတွေကို ကြိုဆိုပြီး အသိအမှတ်ပြုမှုလုပ်ငန်းစဉ်မှာ ကူညီမယ်။",
+      "glossary": [
+        {
+          "de": "zum nächstmöglichen Zeitpunkt",
+          "en": "as soon as possible",
+          "my": "အမြန်ဆုံးဖြစ်နိုင်သောအချိန်"
+        },
+        {
+          "de": "die Vergütung",
+          "en": "pay",
+          "my": "လစာ"
+        },
+        {
+          "de": "der Zuschlag",
+          "en": "supplement, extra pay",
+          "my": "ထပ်ဆောင်းကြေး"
+        },
+        {
+          "de": "das Anerkennungsverfahren",
+          "en": "recognition procedure",
+          "my": "အသိအမှတ်ပြုမှု လုပ်ငန်းစဉ်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welche Aufgabe gehört dazu?",
+          "options": [
+            "Narkoseführung",
+            "Instrumentieren und Springertätigkeit",
+            "Patientenaufnahme in der Notaufnahme"
+          ],
+          "answer": 1,
+          "explain_my": "Instrumentieren နဲ့ Springer။"
+        },
+        {
+          "q": "Was bietet die Klinik Bewerbern mit ausländischem Abschluss?",
+          "options": [
+            "Begleitung im Anerkennungsverfahren",
+            "Keine Chance",
+            "Einen Sprachtest"
+          ],
+          "answer": 0,
+          "explain_my": "အသိအမှတ်ပြုမှုမှာ ကူညီမယ်။"
+        },
+        {
+          "q": "Was ist ein „Zuschlag für Bereitschaftsdienste“?",
+          "options": [
+            "Extra Geld für Bereitschaft",
+            "Freizeit",
+            "Ein Parkplatz"
+          ],
+          "answer": 0,
+          "explain_my": "Bereitschaft အတွက် ထပ်ဆောင်းငွေ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-23",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Info: Was tun bei einer Nadelstichverletzung?",
+      "title_my": "သတင်းအချက်အလက် – အပ်စူးဒဏ်ရာရရင် ဘာလုပ်မလဲ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Eine Stichverletzung mit einer benutzten Kanüle kann jedem passieren. Wichtig ist, schnell und richtig zu handeln.",
+        "Lassen Sie die Wunde kurz bluten und desinfizieren Sie sie gründlich mit einem geeigneten Antiseptikum. Informieren Sie anschließend sofort Ihre Vorgesetzte und melden Sie sich beim Betriebsarzt oder außerhalb der Dienstzeit in der Notaufnahme.",
+        "Wenn möglich, wird mit Einverständnis des Patienten dessen Infektionsstatus bestimmt. Die Verletzung muss als Arbeitsunfall dokumentiert werden – auch wenn sie harmlos erscheint. Nur so sind Sie bei späteren Folgen versichert."
+      ],
+      "summary_my": "သုံးပြီးသား အပ်စူးတာ ဘယ်သူ့ကိုမဆို ဖြစ်နိုင်တယ်၊ မြန်မြန်မှန်မှန် လုပ်ရမယ်။ ဒဏ်ရာကို ခဏသွေးထွက်ခံပြီး ပိုးသတ်ဆေးနဲ့ သေချာပိုးသတ်။ ပြီးရင် အထက်လူကို ချက်ချင်းပြော၊ Betriebsarzt (အလုပ်ချိန်ပြင်ပ Notaufnahme) ကို သွား။ လူနာသဘောတူရင် သူ့ရောဂါပိုး အခြေအနေ စစ်တယ်။ အန္တရာယ်မရှိသလို ထင်ရင်တောင် Arbeitsunfall အဖြစ် မှတ်တမ်းတင်ရမယ်၊ ဒါမှ နောက်ဆက်တွဲအတွက် အာမခံရမယ်။",
+      "glossary": [
+        {
+          "de": "die Stichverletzung",
+          "en": "needlestick injury",
+          "my": "အပ်စူးဒဏ်ရာ"
+        },
+        {
+          "de": "der Betriebsarzt",
+          "en": "company/occupational doctor",
+          "my": "လုပ်ငန်းခွင်ဆရာဝန်"
+        },
+        {
+          "de": "das Einverständnis",
+          "en": "consent",
+          "my": "သဘောတူညီချက်"
+        },
+        {
+          "de": "der Arbeitsunfall",
+          "en": "work accident",
+          "my": "လုပ်ငန်းခွင်မတော်တဆမှု"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht man zuerst mit der Wunde?",
+          "options": [
+            "Sofort verbinden",
+            "Kurz bluten lassen und desinfizieren",
+            "Nichts"
+          ],
+          "answer": 1,
+          "explain_my": "ခဏသွေးထွက်စေပြီး ပိုးသတ်။"
+        },
+        {
+          "q": "Wohin geht man außerhalb der Dienstzeit?",
+          "options": [
+            "Zum Hausarzt am nächsten Tag",
+            "In die Notaufnahme",
+            "In die Apotheke"
+          ],
+          "answer": 1,
+          "explain_my": "Notaufnahme။"
+        },
+        {
+          "q": "Warum muss auch eine harmlose Verletzung gemeldet werden?",
+          "options": [
+            "Wegen der Statistik",
+            "Damit man bei späteren Folgen versichert ist",
+            "Damit man frei bekommt"
+          ],
+          "answer": 1,
+          "explain_my": "နောက်ဆက်တွဲအတွက် အာမခံဖို့။"
+        }
+      ]
+    },
+    {
+      "id": "rt-24",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Patienteninformation: Thromboseprophylaxe nach der OP",
+      "title_my": "လူနာအသိပေးစာ – ခွဲစိတ်ပြီး သွေးခဲမှုကာကွယ်ခြင်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Nach einer Operation ist das Risiko für Blutgerinnsel in den Beinvenen erhöht, weil man sich weniger bewegt. Ein solches Gerinnsel kann sich lösen und in die Lunge gelangen.",
+        "Deshalb erhalten Sie von uns eine Thromboseprophylaxe. Dazu gehören in vielen Fällen Spritzen, die Sie später auch selbst geben können, sowie gut sitzende Kompressionsstrümpfe.",
+        "Am wichtigsten ist aber Bewegung: Bewegen Sie schon im Bett regelmäßig die Füße, als würden Sie Gas geben und bremsen. Stehen Sie, sobald es erlaubt ist, mit Hilfe auf.",
+        "Melden Sie sich sofort, wenn ein Bein anschwillt, schmerzt oder Sie plötzlich Atemnot bekommen."
+      ],
+      "summary_my": "ခွဲစိတ်ပြီးရင် လှုပ်ရှားမှုနည်းလို့ ခြေထောက်သွေးကြောထဲ သွေးခဲနိုင်ခြေ မြင့်တယ်၊ အဲဒါ ကွာထွက်ပြီး အဆုတ်ထဲ ရောက်နိုင်တယ်။ ဒါကြောင့် ထိုးဆေး (နောက်မှ ကိုယ်တိုင်ထိုးလို့ရ) နဲ့ Kompressionsstrümpfe ပေးတယ်။ အရေးကြီးဆုံးက လှုပ်ရှားမှု – ကုတင်ပေါ်မှာတင် ခြေဖဝါးကို လီဗာနင်း/ဘရိတ်နင်းသလို လှုပ်ပါ၊ ခွင့်ပြုတာနဲ့ အကူနဲ့ ထရပ်ပါ။ ခြေထောက်ဖောင်း၊ နာ၊ ရုတ်တရက်အသက်ရှူကျပ်ရင် ချက်ချင်းပြောပါ။",
+      "glossary": [
+        {
+          "de": "das Blutgerinnsel",
+          "en": "blood clot",
+          "my": "သွေးခဲ"
+        },
+        {
+          "de": "sich lösen",
+          "en": "to come loose",
+          "my": "ကွာထွက်သည်"
+        },
+        {
+          "de": "anschwellen",
+          "en": "to swell",
+          "my": "ဖောင်းလာသည်"
+        },
+        {
+          "de": "die Atemnot",
+          "en": "shortness of breath",
+          "my": "အသက်ရှူကျပ်ခြင်း"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist das Thromboserisiko nach einer OP erhöht?",
+          "options": [
+            "Wegen weniger Bewegung",
+            "Wegen des Essens",
+            "Wegen der Narkose allein"
+          ],
+          "answer": 0,
+          "explain_my": "လှုပ်ရှားမှုနည်းလို့။"
+        },
+        {
+          "q": "Was ist laut Text am wichtigsten?",
+          "options": [
+            "Spritzen",
+            "Strümpfe",
+            "Bewegung"
+          ],
+          "answer": 2,
+          "explain_my": "\"Am wichtigsten ist aber Bewegung\"."
+        },
+        {
+          "q": "Wann soll sich der Patient sofort melden?",
+          "options": [
+            "Bei Hunger",
+            "Bei Schwellung, Schmerz im Bein oder Atemnot",
+            "Bei Müdigkeit"
+          ],
+          "answer": 1,
+          "explain_my": "ခြေဖောင်း၊ နာ၊ အသက်ရှူကျပ်ရင်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-25",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Nüchtern vor der Operation – was gilt?",
+      "title_my": "ခွဲစိတ်မီ အစာရှောင်ခြင်း – ဘာတွေ သတ်မှတ်ထားလဲ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Merkblatt der Anästhesie für Station und OP.",
+        "Feste Nahrung ist bis sechs Stunden vor der Narkoseeinleitung erlaubt. Klare Flüssigkeiten wie Wasser oder Tee ohne Milch dürfen die Patienten nach unserer hausinternen Regel bis zwei Stunden vorher trinken.",
+        "Leider bleiben viele Patienten deutlich länger nüchtern als nötig, oft seit Mitternacht. Das führt zu Durst, Kopfschmerzen und Kreislaufproblemen und bringt keinen zusätzlichen Nutzen.",
+        "Verschiebt sich eine Operation, soll die Station deshalb bei der OP-Koordination nachfragen, ob der Patient noch etwas trinken darf. Im Zweifel entscheidet die zuständige Anästhesistin."
+      ],
+      "summary_my": "Anästhesie ရဲ့ လမ်းညွှန်: အစာမာ ကို မေ့ဆေးမပေးခင် ၆ နာရီအထိ စားလို့ရပြီး ရေ၊ နို့မပါတဲ့လက်ဖက်ရည်လို ကြည်တဲ့အရည်ကို ဆေးရုံစည်းမျဉ်းအရ ၂ နာရီအထိ သောက်လို့ရတယ်။ လူနာအများစုက လိုတာထက် ကြာကြာ (ညသန်းခေါင်ကတည်းက) ရှောင်နေရလို့ ရေငတ်၊ ခေါင်းကိုက်၊ သွေးပေါင်ကျတာတွေ ဖြစ်တယ်။ ခွဲစိတ်ချိန် ရွှေ့ရင် ဆောင်က OP-Koordination ကို မေးရမယ်၊ မသေချာရင် anaesthetist က ဆုံးဖြတ်တယ်။",
+      "glossary": [
+        {
+          "de": "nüchtern",
+          "en": "fasting, nil by mouth",
+          "my": "အစာမစားဘဲ"
+        },
+        {
+          "de": "die Narkoseeinleitung",
+          "en": "induction of anaesthesia",
+          "my": "မေ့ဆေးစတင်ပေးခြင်း"
+        },
+        {
+          "de": "klare Flüssigkeiten",
+          "en": "clear fluids",
+          "my": "ကြည်သောအရည်များ"
+        },
+        {
+          "de": "im Zweifel",
+          "en": "when in doubt",
+          "my": "မသေချာလျှင်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Bis wann dürfen Patienten laut Merkblatt Wasser trinken?",
+          "options": [
+            "Bis Mitternacht",
+            "Bis zwei Stunden vor der Einleitung",
+            "Bis sechs Stunden vor der Einleitung",
+            "Gar nicht"
+          ],
+          "answer": 1,
+          "explain_my": "စာပိုဒ် ၂ မှာ ကြည်တဲ့အရည်ကို ၂ နာရီအထိ ရတယ်လို့ ပါတယ်။"
+        },
+        {
+          "q": "Welches Problem beschreibt der Text?",
+          "options": [
+            "Patienten essen heimlich",
+            "Patienten bleiben zu lange nüchtern",
+            "Die Narkose dauert zu lange",
+            "Es gibt zu wenig Tee"
+          ],
+          "answer": 1,
+          "explain_my": "လိုတာထက် ကြာကြာ အစာရှောင်နေရတာ ပြဿနာ။"
+        },
+        {
+          "q": "Wer entscheidet im Zweifel?",
+          "options": [
+            "Die Stationsleitung",
+            "Der Patient",
+            "Die zuständige Anästhesistin",
+            "Die OP-Koordination"
+          ],
+          "answer": 2,
+          "explain_my": "နောက်ဆုံးစာကြောင်း – Anästhesistin က ဆုံးဖြတ်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-26",
+      "domain": "medical",
+      "cefr": "C1",
+      "title": "Postoperatives Delir: Unterschätzt und oft vermeidbar",
+      "title_my": "ခွဲစိတ်ပြီးနောက် Delir – လျှော့တွက်ခံရပြီး ကာကွယ်နိုင်တာများ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Fachartikel aus einer Pflegezeitschrift.",
+        "Ein postoperatives Delir ist eine akute Störung von Aufmerksamkeit und Bewusstsein, die sich innerhalb von Stunden bis Tagen entwickelt. Besonders gefährdet sind ältere Menschen, Patienten mit vorbestehenden kognitiven Einschränkungen sowie Menschen, die viele Medikamente einnehmen.",
+        "Tückisch ist vor allem die hypoaktive Form: Die Betroffenen wirken ruhig und angepasst, sind aber tatsächlich desorientiert. Sie fallen im hektischen Stationsalltag kaum auf und werden deshalb häufig übersehen.",
+        "Dabei lässt sich das Risiko mit einfachen Mitteln senken: Brille und Hörgerät sollten so früh wie möglich zurückgegeben werden, eine Uhr im Blickfeld erleichtert die Orientierung, und Angehörige können durch vertraute Gespräche Sicherheit vermitteln.",
+        "Auch der OP-Bereich kann einen Beitrag leisten, etwa indem unnötig lange Nüchternzeiten vermieden und Wartezeiten in der Schleuse kurz gehalten werden."
+      ],
+      "summary_my": "Postoperatives Delir ဆိုတာ အာရုံစူးစိုက်မှုနဲ့ သတိ ရုတ်တရက် ချို့ယွင်းတာ။ သက်ကြီးရွယ်အို၊ မှတ်ဉာဏ်ချို့ယွင်းပြီးသားသူ၊ ဆေးများများသောက်သူတွေ အန္တရာယ်များတယ်။ hypoaktiv ပုံစံက ငြိမ်နေပေမယ့် တကယ်က လမ်းကြောင်းပျောက်နေလို့ မျက်ခြေပြတ်လွယ်တယ်။ မျက်မှန်/နားကြားကိရိယာ စောစောပြန်ပေး၊ နာရီထား၊ မိသားစုနဲ့ စကားပြောခိုင်းရင် အန္တရာယ်လျော့တယ်။ OP ဘက်ကလည်း အစာရှောင်ချိန်နဲ့ Schleuse စောင့်ချိန် တိုအောင် ကူညီနိုင်တယ်။",
+      "glossary": [
+        {
+          "de": "die Aufmerksamkeit",
+          "en": "attention",
+          "my": "အာရုံစူးစိုက်မှု"
+        },
+        {
+          "de": "tückisch",
+          "en": "treacherous, insidious",
+          "my": "လှည့်စားတတ်သော"
+        },
+        {
+          "de": "übersehen",
+          "en": "to overlook",
+          "my": "မျက်ခြေပြတ်သည်"
+        },
+        {
+          "de": "vorbestehend",
+          "en": "pre-existing",
+          "my": "ရှိပြီးသား"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum wird die hypoaktive Form oft übersehen?",
+          "options": [
+            "Sie ist sehr selten",
+            "Die Patienten wirken ruhig",
+            "Sie tritt nur nachts auf",
+            "Sie betrifft nur junge Menschen"
+          ],
+          "answer": 1,
+          "explain_my": "ငြိမ်ပြီး အေးဆေးပုံပေါ်လို့ မျက်ခြေပြတ်တယ်။"
+        },
+        {
+          "q": "Welche Maßnahme nennt der Text NICHT?",
+          "options": [
+            "Brille früh zurückgeben",
+            "Uhr im Blickfeld",
+            "Angehörige einbeziehen",
+            "Patienten fixieren"
+          ],
+          "answer": 3,
+          "explain_my": "Fixieren ကို စာထဲမှာ မဖော်ပြထားဘူး။"
+        },
+        {
+          "q": "Wie kann der OP-Bereich helfen?",
+          "options": [
+            "Durch mehr Beruhigungsmittel",
+            "Durch kurze Wartezeiten in der Schleuse",
+            "Durch längere Narkosen",
+            "Durch Besuchsverbote"
+          ],
+          "answer": 1,
+          "explain_my": "နောက်ဆုံးစာပိုဒ် – Schleuse စောင့်ချိန် တိုအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-27",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Händedesinfektion: Die fünf Momente",
+      "title_my": "လက်ပိုးသတ်ခြင်း – အချိန် ၅ ခု",
+      "paragraphs": [
+        "Übungstext (fiktiv). Auszug aus einer Hygieneschulung.",
+        "Die Händedesinfektion ist die wichtigste Einzelmaßnahme, um Krankenhausinfektionen zu verhindern. Die Weltgesundheitsorganisation beschreibt fünf Momente, in denen sie notwendig ist.",
+        "Vor dem Patientenkontakt, vor aseptischen Tätigkeiten, nach dem Kontakt mit potenziell infektiösem Material, nach dem Patientenkontakt und nach dem Kontakt mit der unmittelbaren Patientenumgebung.",
+        "Das Desinfektionsmittel muss auf trockene Hände gegeben und etwa 30 Sekunden lang eingerieben werden, bis die Hände wieder trocken sind. Schmuck, Uhren und lange oder künstliche Fingernägel sind im klinischen Bereich nicht erlaubt.",
+        "Handschuhe ersetzen die Händedesinfektion nicht. Nach dem Ausziehen der Handschuhe müssen die Hände ebenfalls desinfiziert werden."
+      ],
+      "summary_my": "လက်ပိုးသတ်ခြင်းက ဆေးရုံရောဂါကူးစက်မှု ကာကွယ်ဖို့ အရေးအကြီးဆုံး။ WHO ရဲ့ အချိန် ၅ ခု: လူနာမထိခင်၊ aseptic အလုပ်မလုပ်ခင်၊ ကူးစက်နိုင်တဲ့ပစ္စည်း ထိပြီးနောက်၊ လူနာထိပြီးနောက်၊ လူနာပတ်ဝန်းကျင် ထိပြီးနောက်။ ခြောက်နေတဲ့လက်ပေါ် ဆေးထည့်ပြီး စက္ကန့် ၃၀ ခန့် ပွတ်ရမယ်။ လက်ဝတ်ရတနာ၊ နာရီ၊ လက်သည်းရှည်/အတု မရ။ လက်အိတ်က လက်ပိုးသတ်ခြင်းကို အစားမထိုးနိုင်၊ လက်အိတ်ချွတ်ပြီးလည်း ပိုးသတ်ရမယ်။",
+      "glossary": [
+        {
+          "de": "die Einzelmaßnahme",
+          "en": "single measure",
+          "my": "တစ်ခုတည်းသော အစီအမံ"
+        },
+        {
+          "de": "einreiben",
+          "en": "to rub in",
+          "my": "ပွတ်လိမ်းသည်"
+        },
+        {
+          "de": "die Patientenumgebung",
+          "en": "patient surroundings",
+          "my": "လူနာပတ်ဝန်းကျင်"
+        },
+        {
+          "de": "ersetzen",
+          "en": "to replace",
+          "my": "အစားထိုးသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange soll das Mittel eingerieben werden?",
+          "options": [
+            "5 Sekunden",
+            "Etwa 30 Sekunden",
+            "2 Minuten",
+            "Bis die Hände nass sind"
+          ],
+          "answer": 1,
+          "explain_my": "စက္ကန့် ၃၀ ခန့်၊ လက်ပြန်ခြောက်တဲ့အထိ။"
+        },
+        {
+          "q": "Was ist im klinischen Bereich nicht erlaubt?",
+          "options": [
+            "Kurze Fingernägel",
+            "Künstliche Fingernägel",
+            "Handcreme nach Dienstende",
+            "Händewaschen"
+          ],
+          "answer": 1,
+          "explain_my": "လက်သည်းအတု မရ။"
+        },
+        {
+          "q": "Was gilt für Handschuhe?",
+          "options": [
+            "Sie ersetzen die Desinfektion",
+            "Nach dem Ausziehen desinfiziert man die Hände",
+            "Man trägt sie immer doppelt",
+            "Man desinfiziert sie mehrmals"
+          ],
+          "answer": 1,
+          "explain_my": "လက်အိတ်ချွတ်ပြီး လက်ကို ပိုးသတ်ရမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-28",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Dienste tauschen – so funktioniert es",
+      "title_my": "တာဝန်ချိန် လဲလှယ်ခြင်း – ဘယ်လိုလုပ်ရလဲ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Rundmail der Pflegedienstleitung.",
+        "Liebe Kolleginnen und Kollegen, in den letzten Wochen gab es mehrfach Missverständnisse beim Tausch von Diensten. Deshalb möchten wir das Verfahren noch einmal erklären.",
+        "Ein Diensttausch ist grundsätzlich möglich, muss aber vorher von der OP-Leitung genehmigt werden. Tragt den Tausch bitte in das Formular im Intranet ein. Beide Beteiligten müssen zustimmen.",
+        "Achtet dabei auf die gesetzlichen Ruhezeiten: Zwischen zwei Diensten müssen in der Regel mindestens elf Stunden liegen. Ein Spätdienst, auf den direkt ein Frühdienst folgt, ist deshalb meistens nicht zulässig.",
+        "Mündliche Absprachen allein reichen nicht. Wenn ein Tausch nicht eingetragen ist, gilt der ursprüngliche Dienstplan."
+      ],
+      "summary_my": "Dienst လဲလှယ်ရာမှာ နားလည်မှုလွဲတာတွေ ဖြစ်လို့ လုပ်ထုံးကို ပြန်ရှင်းတယ်။ လဲလို့ရပေမယ့် OP-Leitung ခွင့်ပြုချက် ကြိုယူရမယ်၊ Intranet form ဖြည့်ရမယ်၊ နှစ်ဦးစလုံး သဘောတူရမယ်။ ဥပဒေအရ Dienst နှစ်ခုကြား အနည်းဆုံး ၁၁ နာရီ နားရမယ်၊ ဒါကြောင့် Spätdienst ပြီး Frühdienst ချက်ချင်း ဆက်တာ ယေဘုယျအားဖြင့် မရ။ နှုတ်နဲ့ပဲ ပြောထားရင် မလုံလောက်၊ မဖြည့်ထားရင် မူလ Dienstplan အတိုင်း။",
+      "glossary": [
+        {
+          "de": "genehmigen",
+          "en": "to approve",
+          "my": "ခွင့်ပြုသည်"
+        },
+        {
+          "de": "die Ruhezeit",
+          "en": "rest period",
+          "my": "အနားယူချိန်"
+        },
+        {
+          "de": "zulässig",
+          "en": "permissible",
+          "my": "ခွင့်ပြုထားသော"
+        },
+        {
+          "de": "die Absprache",
+          "en": "arrangement, agreement",
+          "my": "သဘောတူညီချက်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist für einen Diensttausch nötig?",
+          "options": [
+            "Nur ein Gespräch mit der Kollegin",
+            "Genehmigung und Eintrag im Formular",
+            "Eine E-Mail an den Betriebsrat",
+            "Nichts"
+          ],
+          "answer": 1,
+          "explain_my": "OP-Leitung ခွင့်ပြုချက် + form ဖြည့်ခြင်း။"
+        },
+        {
+          "q": "Warum ist Spät- direkt vor Frühdienst meist nicht erlaubt?",
+          "options": [
+            "Wegen der Ruhezeit von elf Stunden",
+            "Wegen der Bezahlung",
+            "Weil die Leitung es nicht mag",
+            "Wegen des Busfahrplans"
+          ],
+          "answer": 0,
+          "explain_my": "Ruhezeit ၁၁ နာရီ မပြည့်လို့။"
+        },
+        {
+          "q": "Was gilt, wenn der Tausch nicht eingetragen ist?",
+          "options": [
+            "Der neue Plan",
+            "Der ursprüngliche Dienstplan",
+            "Keiner muss kommen",
+            "Die Leitung entscheidet spontan"
+          ],
+          "answer": 1,
+          "explain_my": "မူလ Dienstplan အတိုင်း။"
+        }
+      ]
+    },
+    {
+      "id": "rt-29",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Kommentar: Anerkennung braucht mehr als ein Zeugnis",
+      "title_my": "သုံးသပ်ချက် – အသိအမှတ်ပြုခြင်းဆိုတာ လက်မှတ်တစ်ခုထက် ပိုလိုတယ်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Kommentar in einer Fachzeitschrift.",
+        "Deutsche Kliniken werben intensiv um Pflegefachkräfte aus dem Ausland. Doch wer angekommen ist, erlebt oft, dass mit der formalen Anerkennung der Berufsabschlüsse die eigentliche Integration erst beginnt.",
+        "Viele Kolleginnen bringen umfangreiche Erfahrung mit, etwa in der Intensiv- oder OP-Pflege. Im deutschen Stationsalltag werden sie jedoch nicht selten auf Hilfstätigkeiten reduziert, weil ihre Sprache noch nicht perfekt ist oder weil niemand nach ihren Kompetenzen fragt.",
+        "Es wäre ein Gewinn für alle Seiten, wenn Teams strukturiert einarbeiten, Mentorinnen benennen und Fachsprache gezielt fördern würden. Umgekehrt ist es hilfreich, wenn neue Kolleginnen ihre Erfahrung selbstbewusst ansprechen.",
+        "Anerkennung ist eben nicht nur ein Verwaltungsakt, sondern eine Haltung."
+      ],
+      "summary_my": "ဂျာမန်ဆေးရုံတွေက နိုင်ငံခြား သူနာပြုတွေကို အပြင်းအထန် ခေါ်နေပေမယ့် ဘွဲ့အသိအမှတ်ပြုပြီးမှ တကယ့် integration စတာ။ အတွေ့အကြုံများတဲ့သူတွေကို ဘာသာစကား မပြည့်စုံသေးလို့ ဒါမှမဟုတ် စွမ်းရည်ကို ဘယ်သူမှ မမေးလို့ အကူအလုပ်ပဲ ခိုင်းတာ မကြာခဏ ဖြစ်တယ်။ အဖွဲ့တွေက စနစ်တကျ သင်ပေး၊ mentor ခန့်၊ Fachsprache ကို ကူညီသင့်ပြီး လူသစ်တွေကလည်း ကိုယ့်အတွေ့အကြုံကို ယုံကြည်မှုရှိရှိ ပြောသင့်တယ်။ အသိအမှတ်ပြုခြင်းဆိုတာ စီမံရေးလုပ်ငန်းတစ်ခုတည်း မဟုတ်ဘဲ သဘောထား။",
+      "glossary": [
+        {
+          "de": "werben um",
+          "en": "to court, to recruit",
+          "my": "ဆွဲဆောင်ခေါ်ယူသည်"
+        },
+        {
+          "de": "die Anerkennung",
+          "en": "recognition",
+          "my": "အသိအမှတ်ပြုခြင်း"
+        },
+        {
+          "de": "einarbeiten",
+          "en": "to train in a new employee",
+          "my": "အလုပ်သစ်သင်ပေးသည်"
+        },
+        {
+          "de": "die Haltung",
+          "en": "attitude",
+          "my": "သဘောထား"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist laut Autorin oft das Problem?",
+          "options": [
+            "Fehlende Zeugnisse",
+            "Erfahrene Kräfte werden auf Hilfstätigkeiten reduziert",
+            "Zu hohe Gehälter",
+            "Zu viele Mentorinnen"
+          ],
+          "answer": 1,
+          "explain_my": "အတွေ့အကြုံရှိသူကို အကူအလုပ်သာ ခိုင်းတာ။"
+        },
+        {
+          "q": "Was erwartet die Autorin von neuen Kolleginnen?",
+          "options": [
+            "Dass sie schweigen",
+            "Dass sie ihre Erfahrung selbstbewusst ansprechen",
+            "Dass sie die Stelle wechseln",
+            "Dass sie nur Englisch sprechen"
+          ],
+          "answer": 1,
+          "explain_my": "ယုံကြည်မှုရှိရှိ ပြောဖို့။"
+        },
+        {
+          "q": "Was bedeutet der letzte Satz?",
+          "options": [
+            "Anerkennung ist nur Papierkram",
+            "Anerkennung zeigt sich im Umgang miteinander",
+            "Anerkennung ist unmöglich",
+            "Die Verwaltung ist schuld"
+          ],
+          "answer": 1,
+          "explain_my": "Haltung = လူချင်းဆက်ဆံပုံမှာ ပေါ်တဲ့ သဘောထား။"
+        }
+      ]
+    },
+    {
+      "id": "rt-30",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Hausordnung: Mülltrennung und Ruhezeiten",
+      "title_my": "အိမ်ရာစည်းကမ်း – အမှိုက်ခွဲခြင်းနှင့် တိတ်ဆိတ်ချိန်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Aushang der Hausverwaltung im Treppenhaus.",
+        "Liebe Mieterinnen und Mieter, leider landen in der gelben Tonne immer wieder Essensreste und Papier. Bitte trennen Sie den Müll sorgfältig: Verpackungen aus Plastik und Metall gehören in die gelbe Tonne, Papier und Karton in die blaue, Essensreste in die Biotonne.",
+        "Glas bringen Sie bitte zu den Containern an der Ecke. Dort darf zwischen 20 Uhr und 7 Uhr sowie an Sonn- und Feiertagen kein Glas eingeworfen werden.",
+        "Außerdem erinnern wir an die Mittagsruhe von 13 bis 15 Uhr und die Nachtruhe ab 22 Uhr. Wir wissen, dass manche von Ihnen im Schichtdienst arbeiten, und bitten deshalb um gegenseitige Rücksicht.",
+        "Vielen Dank für Ihr Verständnis. Ihre Hausverwaltung"
+      ],
+      "summary_my": "အိမ်ငှားတွေကို ကြေညာစာ: gelbe Tonne ထဲ အစားအစာကျန်နဲ့ စက္ကူ ထည့်နေတယ်။ ပလတ်စတစ်/သတ္တုထုပ်ပိုး → အဝါ၊ စက္ကူ/ကတ်ထူ → အပြာ၊ အစားအစာကျန် → Biotonne။ ဖန်ကို လမ်းထောင့် container ကိုယူသွား၊ ည ၈ နာရီမှ မနက် ၇ နာရီနဲ့ တနင်္ဂနွေ/အားလပ်ရက် မထည့်ရ။ နေ့လယ် ၁–၃ နာရီ နဲ့ ည ၁၀ နာရီကစပြီး တိတ်ဆိတ်ရမယ်၊ shift အလုပ်သမားတွေ ရှိလို့ အပြန်အလှန် ငဲ့ညှာပါ။",
+      "glossary": [
+        {
+          "de": "die Tonne",
+          "en": "bin",
+          "my": "အမှိုက်ပုံး"
+        },
+        {
+          "de": "einwerfen",
+          "en": "to throw in",
+          "my": "ထည့်သည်"
+        },
+        {
+          "de": "die Rücksicht",
+          "en": "consideration",
+          "my": "ငဲ့ညှာမှု"
+        },
+        {
+          "de": "der Aushang",
+          "en": "notice (posted)",
+          "my": "ကြေညာစာ"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wohin gehört Karton?",
+          "options": [
+            "Gelbe Tonne",
+            "Blaue Tonne",
+            "Biotonne",
+            "Glascontainer"
+          ],
+          "answer": 1,
+          "explain_my": "စက္ကူ/ကတ်ထူ → အပြာ။"
+        },
+        {
+          "q": "Wann darf man kein Glas einwerfen?",
+          "options": [
+            "Um 10 Uhr vormittags",
+            "Am Sonntag",
+            "Am Mittwochnachmittag",
+            "Um 18 Uhr"
+          ],
+          "answer": 1,
+          "explain_my": "တနင်္ဂနွေနဲ့ အားလပ်ရက် မရ။"
+        },
+        {
+          "q": "Warum erwähnt die Verwaltung den Schichtdienst?",
+          "options": [
+            "Um Schichtarbeiter zu kritisieren",
+            "Um um gegenseitige Rücksicht zu bitten",
+            "Um die Miete zu erhöhen",
+            "Um neue Regeln einzuführen"
+          ],
+          "answer": 1,
+          "explain_my": "shift အလုပ်သမားတွေ ရှိလို့ ငဲ့ညှာဖို့။"
+        }
+      ]
+    },
+    {
+      "id": "rt-31",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Die Steuererklärung – lohnt sich das?",
+      "title_my": "အခွန်ကြေညာလွှာ – တင်ရကျိုးနပ်လား",
+      "paragraphs": [
+        "Übungstext (fiktiv). Ratgeberartikel einer Verbraucherseite.",
+        "Viele Arbeitnehmer verzichten auf die Steuererklärung, weil sie den Aufwand scheuen. Dabei bekommen die meisten von ihnen Geld zurück.",
+        "Absetzen lassen sich zum Beispiel die Fahrten zur Arbeit, Arbeitskleidung, Fortbildungskosten und Fachbücher. Wer im Schichtdienst arbeitet, sollte außerdem prüfen, ob Zuschläge für Nacht- und Feiertagsarbeit richtig berücksichtigt wurden.",
+        "Die Erklärung kann online über das Portal der Finanzverwaltung abgegeben werden. Wer unsicher ist, kann sich an einen Lohnsteuerhilfeverein wenden, der gegen einen Mitgliedsbeitrag hilft.",
+        "Wichtig: Belege sollte man das ganze Jahr über sammeln, zum Beispiel in einem Ordner oder als Foto auf dem Handy."
+      ],
+      "summary_my": "အလုပ်သမားအများစုက ပင်ပန်းမှာစိုးလို့ အခွန်ကြေညာလွှာ မတင်ကြပေမယ့် တော်တော်များများ ငွေပြန်ရတယ်။ အလုပ်သွားခရီး၊ အလုပ်ဝတ်စုံ၊ သင်တန်းစရိတ်၊ ပညာရပ်စာအုပ်တွေ နုတ်လို့ရတယ်။ shift အလုပ်သမားတွေ ညဘက်/အားလပ်ရက် ထပ်ဆောင်းငွေ မှန်မမှန် စစ်သင့်တယ်။ Finanzverwaltung portal မှာ online တင်လို့ရပြီး မသေချာရင် Lohnsteuerhilfeverein ကို အသင်းဝင်ကြေးပေးပြီး အကူအညီတောင်းလို့ရ။ ပြေစာတွေကို တစ်နှစ်လုံး စုထားပါ။",
+      "glossary": [
+        {
+          "de": "absetzen",
+          "en": "to deduct (tax)",
+          "my": "အခွန်မှ နုတ်သည်"
+        },
+        {
+          "de": "der Aufwand",
+          "en": "effort",
+          "my": "အားထုတ်ရမှု"
+        },
+        {
+          "de": "der Zuschlag",
+          "en": "supplement, bonus pay",
+          "my": "ထပ်ဆောင်းငွေ"
+        },
+        {
+          "de": "der Beleg",
+          "en": "receipt",
+          "my": "ပြေစာ"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum geben viele keine Steuererklärung ab?",
+          "options": [
+            "Sie dürfen nicht",
+            "Sie scheuen den Aufwand",
+            "Sie müssen immer nachzahlen",
+            "Es gibt kein Portal"
+          ],
+          "answer": 1,
+          "explain_my": "ပင်ပန်းမှာ စိုးလို့။"
+        },
+        {
+          "q": "Was kann man laut Text absetzen?",
+          "options": [
+            "Urlaubsreisen",
+            "Fachbücher",
+            "Lebensmittel",
+            "Kinokarten"
+          ],
+          "answer": 1,
+          "explain_my": "Fachbücher ပါတယ်။"
+        },
+        {
+          "q": "Was rät der Text zu Belegen?",
+          "options": [
+            "Erst im Dezember suchen",
+            "Das ganze Jahr sammeln",
+            "Wegwerfen",
+            "Nur digital beim Finanzamt anfragen"
+          ],
+          "answer": 1,
+          "explain_my": "တစ်နှစ်လုံး စုထားပါ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-32",
+      "domain": "everyday",
+      "cefr": "C1",
+      "title": "Essay: Warum Ehrenamt mehr ist als Freizeit",
+      "title_my": "Essay – စေတနာ့ဝန်ထမ်းဆိုတာ အားလပ်ချိန်ထက် ပိုတယ်",
+      "paragraphs": [
+        "Übungstext (fiktiv). Essay aus einer Wochenendbeilage.",
+        "In Deutschland engagiert sich ein großer Teil der Bevölkerung ehrenamtlich: in Sportvereinen, bei der Feuerwehr, in der Flüchtlingshilfe oder in Kirchengemeinden. Ohne diese unbezahlte Arbeit würden viele Angebote schlicht nicht existieren.",
+        "Für Zugewanderte kann ein Ehrenamt eine Brücke sein. Man lernt Menschen außerhalb der Arbeit kennen, übt die Sprache in entspannter Atmosphäre und erfährt, wie die Gesellschaft vor Ort funktioniert.",
+        "Kritiker wenden ein, der Staat verlasse sich zu sehr auf Freiwillige und spare dadurch an der falschen Stelle. Dieser Einwand ist berechtigt, ändert aber nichts daran, dass Ehrenamt Gemeinschaft stiftet.",
+        "Vielleicht ist genau das sein größter Wert: Es schafft Zugehörigkeit, die sich nicht kaufen lässt."
+      ],
+      "summary_my": "ဂျာမနီမှာ လူအများကြီး အားကစားအသင်း၊ မီးသတ်၊ ဒုက္ခသည်ကူညီရေး၊ ဘုရားကျောင်းတွေမှာ စေတနာ့ဝန်ထမ်း လုပ်ကြတယ်။ နိုင်ငံခြားကလာသူတွေအတွက် လူသစ်တွေနဲ့ တွေ့၊ ဘာသာစကား အေးအေးဆေးဆေး လေ့ကျင့်၊ ဒေသလူ့အဖွဲ့အစည်း နားလည်ဖို့ တံတားဖြစ်တယ်။ အစိုးရက စေတနာ့ဝန်ထမ်းကို အားကိုးလွန်းတယ်လို့ ဝေဖန်တာ မှန်ပေမယ့် Ehrenamt က အသိုင်းအဝိုင်း တည်ဆောက်ပေးတယ်။ အကြီးဆုံးတန်ဖိုးက ဝယ်လို့မရတဲ့ ပိုင်ဆိုင်မှုခံစားချက်။",
+      "glossary": [
+        {
+          "de": "sich engagieren",
+          "en": "to get involved",
+          "my": "ပါဝင်ဆောင်ရွက်သည်"
+        },
+        {
+          "de": "einwenden",
+          "en": "to object",
+          "my": "ကန့်ကွက်သည်"
+        },
+        {
+          "de": "stiften",
+          "en": "to create, to found",
+          "my": "ဖန်တီးပေးသည်"
+        },
+        {
+          "de": "die Zugehörigkeit",
+          "en": "belonging",
+          "my": "ပိုင်ဆိုင်မှုခံစားချက်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Welchen Vorteil hat Ehrenamt für Zugewanderte laut Text?",
+          "options": [
+            "Höheres Gehalt",
+            "Sprache üben und Menschen kennenlernen",
+            "Schnellere Einbürgerung",
+            "Weniger Steuern"
+          ],
+          "answer": 1,
+          "explain_my": "ဘာသာစကား လေ့ကျင့်ပြီး လူတွေနဲ့ တွေ့ရတယ်။"
+        },
+        {
+          "q": "Wie bewertet der Autor die Kritik?",
+          "options": [
+            "Als völlig falsch",
+            "Als berechtigt, aber nicht entscheidend",
+            "Als Lüge",
+            "Er erwähnt keine Kritik"
+          ],
+          "answer": 1,
+          "explain_my": "berechtigt ပေမယ့် Gemeinschaft တည်ဆောက်တာကို မပြောင်းဘူး။"
+        },
+        {
+          "q": "Was ist laut Schluss der größte Wert?",
+          "options": [
+            "Geld sparen",
+            "Zugehörigkeit",
+            "Freizeit",
+            "Karriere"
+          ],
+          "answer": 1,
+          "explain_my": "Zugehörigkeit။"
+        }
+      ]
+    },
+    {
+      "id": "rt-33",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Der Weg eines Instruments: Die AEMP",
+      "title_my": "ခွဲစိတ်ကိရိယာ တစ်ခုရဲ့ ခရီး – AEMP",
+      "paragraphs": [
+        "Übungstext (fiktiv). Infotext für neue Mitarbeitende im OP.",
+        "Nach jeder Operation beginnt für die Instrumente ein genau festgelegter Kreislauf. Zuerst werden grobe Verschmutzungen noch im Saal entfernt, ohne dass die Instrumente antrocknen. Danach werden sie in geschlossenen Containern in die Aufbereitungseinheit für Medizinprodukte, kurz AEMP, gebracht.",
+        "Dort werden sie maschinell gereinigt und desinfiziert, anschließend auf Schäden und Funktion geprüft und nach Packliste in Siebe sortiert. Zum Schluss werden sie sterilisiert, meistens mit Dampf.",
+        "Jedes Sieb erhält ein Etikett mit Chargennummer und Verfallsdatum. So lässt sich später nachvollziehen, bei welchem Patienten welches Sieb verwendet wurde.",
+        "Fehlt ein Instrument oder ist eines defekt, muss das im OP sofort dokumentiert und an die AEMP gemeldet werden."
+      ],
+      "summary_my": "ခွဲစိတ်ပြီးတိုင်း ကိရိယာတွေ သတ်မှတ်ထားတဲ့ စက်ဝန်းထဲ ဝင်တယ်။ Saal ထဲမှာ အညစ်အကြေး ခြောက်မသွားခင် ဖယ်၊ ပိတ်ထားတဲ့ container နဲ့ AEMP ကို ပို့တယ်။ စက်နဲ့ ဆေး၊ ပိုးသတ်၊ ပျက်စီး/အလုပ်လုပ် စစ်၊ Packliste အတိုင်း Sieb ထဲစီ၊ နောက်ဆုံး ရေနွေးငွေ့နဲ့ sterilize လုပ်တယ်။ Sieb တိုင်းမှာ Chargennummer နဲ့ သက်တမ်းကုန်ရက် label ပါလို့ ဘယ်လူနာမှာ သုံးလဲ ပြန်ခြေရာခံနိုင်တယ်။ ကိရိယာ ပျောက်/ပျက်ရင် OP မှာ ချက်ချင်း မှတ်တမ်းတင်ပြီး AEMP ကို အကြောင်းကြားရမယ်။",
+      "glossary": [
+        {
+          "de": "antrocknen",
+          "en": "to dry on",
+          "my": "ခြောက်ကပ်သည်"
+        },
+        {
+          "de": "die Aufbereitung",
+          "en": "reprocessing",
+          "my": "ပြန်လည်ပြုပြင်သန့်စင်ခြင်း"
+        },
+        {
+          "de": "die Chargennummer",
+          "en": "batch number",
+          "my": "အသုတ်နံပါတ်"
+        },
+        {
+          "de": "nachvollziehen",
+          "en": "to trace",
+          "my": "ပြန်ခြေရာခံသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was passiert direkt nach der OP im Saal?",
+          "options": [
+            "Sterilisation",
+            "Grobe Verschmutzungen werden entfernt",
+            "Etikettierung",
+            "Nichts"
+          ],
+          "answer": 1,
+          "explain_my": "Saal ထဲမှာ အညစ်အကြေးကြမ်း ဖယ်တယ်။"
+        },
+        {
+          "q": "Wozu dient die Chargennummer?",
+          "options": [
+            "Für den Preis",
+            "Zur Rückverfolgung zum Patienten",
+            "Für die Farbe des Siebs",
+            "Für den Dienstplan"
+          ],
+          "answer": 1,
+          "explain_my": "ဘယ်လူနာမှာ သုံးလဲ ခြေရာခံဖို့။"
+        },
+        {
+          "q": "Was tut man, wenn ein Instrument fehlt?",
+          "options": [
+            "Ignorieren",
+            "Sofort dokumentieren und melden",
+            "Ein anderes kaufen",
+            "Bis Dienstende warten"
+          ],
+          "answer": 1,
+          "explain_my": "ချက်ချင်း မှတ်တမ်းတင်ပြီး အကြောင်းကြား။"
+        }
+      ]
+    },
+    {
+      "id": "rt-34",
+      "domain": "medical",
+      "cefr": "C1",
+      "title": "Checklisten im OP: Warum sie nur so gut sind wie das Team",
+      "title_my": "OP checklist – အဖွဲ့ကောင်းမှသာ အသုံးဝင်တဲ့အကြောင်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Gastbeitrag einer OP-Leiterin.",
+        "Seit Jahren gehört die OP-Sicherheitscheckliste in vielen Kliniken zum Standard. Sie soll sicherstellen, dass vor dem Schnitt Identität, Eingriffsart und Seite geklärt sind und dass alle Beteiligten wissen, was sie erwartet.",
+        "In der Praxis wird die Checkliste jedoch manchmal nur abgehakt, während die Hälfte des Teams noch mit anderen Dingen beschäftigt ist. Dann verliert sie ihren eigentlichen Sinn.",
+        "Entscheidend ist nicht das Papier, sondern der Moment des Innehaltens: Alle unterbrechen ihre Tätigkeit, hören zu und haben ausdrücklich das Recht, Bedenken zu äußern – unabhängig von ihrer Position in der Hierarchie.",
+        "Gerade neue oder ausländische Kolleginnen trauen sich oft nicht, etwas zu sagen. Leitungen sollten deshalb aktiv dazu ermutigen. Ein einziger Satz wie „Mir ist da etwas unklar“ kann einen schweren Fehler verhindern."
+      ],
+      "summary_my": "OP-Sicherheitscheckliste က မခွဲခင် လူနာ၊ ခွဲစိတ်အမျိုးအစား၊ ဘက် တွေကို သေချာစေဖို့။ လက်တွေ့မှာ အဖွဲ့တစ်ဝက် တခြားအလုပ်လုပ်နေတုန်း ဖြတ်ကနဲ check လုပ်လိုက်ရင် အဓိပ္ပာယ်မရှိတော့ဘူး။ အရေးကြီးတာက စက္ကူမဟုတ်ဘဲ အားလုံး ခဏရပ်၊ နားထောင်ပြီး ရာထူးမရွေး စိုးရိမ်ချက် ပြောခွင့်ရှိတာ။ လူသစ်/နိုင်ငံခြားသားတွေ မပြောရဲတတ်လို့ ခေါင်းဆောင်တွေက အားပေးသင့်တယ်။ „Mir ist da etwas unklar“ ဆိုတဲ့ စာကြောင်းတစ်ကြောင်းက အမှားကြီး တားနိုင်တယ်။",
+      "glossary": [
+        {
+          "de": "abhaken",
+          "en": "to tick off",
+          "my": "အမှန်ခြစ်သည်"
+        },
+        {
+          "de": "das Innehalten",
+          "en": "pausing",
+          "my": "ခဏရပ်ခြင်း"
+        },
+        {
+          "de": "Bedenken äußern",
+          "en": "to voice concerns",
+          "my": "စိုးရိမ်ချက်ပြောသည်"
+        },
+        {
+          "de": "ermutigen",
+          "en": "to encourage",
+          "my": "အားပေးသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann verliert die Checkliste ihren Sinn?",
+          "options": [
+            "Wenn sie laut vorgelesen wird",
+            "Wenn sie nur abgehakt wird, ohne dass alle zuhören",
+            "Wenn sie auf Papier ist",
+            "Wenn die Leitung anwesend ist"
+          ],
+          "answer": 1,
+          "explain_my": "အားလုံး နားမထောင်ဘဲ ခြစ်ရုံပဲ ဆိုရင်။"
+        },
+        {
+          "q": "Wer darf Bedenken äußern?",
+          "options": [
+            "Nur die Operateurin",
+            "Nur die Anästhesie",
+            "Alle, unabhängig von der Position",
+            "Niemand während des Time-outs"
+          ],
+          "answer": 2,
+          "explain_my": "ရာထူးမရွေး အားလုံး။"
+        },
+        {
+          "q": "Was rät die Autorin Leitungen?",
+          "options": [
+            "Weniger Checklisten",
+            "Neue Kolleginnen aktiv ermutigen",
+            "Mehr Hierarchie",
+            "Kürzere Pausen"
+          ],
+          "answer": 1,
+          "explain_my": "အားပေးဖို့။"
+        }
+      ]
+    },
+    {
+      "id": "rt-35",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Schmerzen messen: Die numerische Ratingskala",
+      "title_my": "နာကျင်မှုတိုင်းခြင်း – NRS",
+      "paragraphs": [
+        "Übungstext (fiktiv). Aus dem Einarbeitungsordner des Aufwachraums.",
+        "Schmerz ist subjektiv. Deshalb fragen wir die Patienten selbst und verwenden die numerische Ratingskala, kurz NRS. Null bedeutet „keine Schmerzen“, zehn bedeutet „die stärksten vorstellbaren Schmerzen“.",
+        "Die Frage lautet zum Beispiel: „Wie stark sind Ihre Schmerzen gerade auf einer Skala von null bis zehn?“ Wichtig ist, sowohl in Ruhe als auch bei Bewegung zu fragen, etwa beim Husten.",
+        "Liegt der Wert über dem im Schmerzstandard festgelegten Grenzwert, wird nach ärztlicher Anordnung behandelt und nach einer festgelegten Zeit erneut gemessen.",
+        "Bei Patienten, die sich nicht äußern können, zum Beispiel bei Demenz, werden Beobachtungsskalen verwendet, die Mimik, Körperhaltung und Laute bewerten."
+      ],
+      "summary_my": "နာကျင်မှုက ကိုယ်တိုင်ခံစားမှုမို့ လူနာကိုယ်တိုင် မေးပြီး NRS သုံးတယ် – ၀ = မနာ၊ ၁၀ = စိတ်ကူးနိုင်သမျှ အနာဆုံး။ အနားယူနေစဉ်နဲ့ လှုပ်ရှားစဉ် (ချောင်းဆိုးတဲ့အခါ) နှစ်မျိုးလုံး မေးရမယ်။ Schmerzstandard ရဲ့ ကန့်သတ်တန်ဖိုး ကျော်ရင် ဆရာဝန်ညွှန်ကြားချက်အတိုင်း ကုပြီး သတ်မှတ်ချိန်မှာ ပြန်တိုင်းမယ်။ Demenz လို ကိုယ်တိုင်မပြောနိုင်သူတွေအတွက် မျက်နှာအမူအရာ၊ ကိုယ်ဟန်၊ အသံကို ကြည့်တဲ့ scale သုံးတယ်။",
+      "glossary": [
+        {
+          "de": "vorstellbar",
+          "en": "imaginable",
+          "my": "စိတ်ကူးနိုင်သော"
+        },
+        {
+          "de": "der Grenzwert",
+          "en": "threshold",
+          "my": "ကန့်သတ်တန်ဖိုး"
+        },
+        {
+          "de": "die Anordnung",
+          "en": "order (medical)",
+          "my": "ညွှန်ကြားချက်"
+        },
+        {
+          "de": "die Mimik",
+          "en": "facial expression",
+          "my": "မျက်နှာအမူအရာ"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was bedeutet NRS 0?",
+          "options": [
+            "Stärkste Schmerzen",
+            "Keine Schmerzen",
+            "Mittlere Schmerzen",
+            "Patient schläft"
+          ],
+          "answer": 1,
+          "explain_my": "၀ = မနာ။"
+        },
+        {
+          "q": "Wann soll man nach Schmerzen fragen?",
+          "options": [
+            "Nur in Ruhe",
+            "In Ruhe und bei Bewegung",
+            "Nur nachts",
+            "Nur vor der OP"
+          ],
+          "answer": 1,
+          "explain_my": "နှစ်မျိုးလုံး။"
+        },
+        {
+          "q": "Was nutzt man bei Patienten mit Demenz?",
+          "options": [
+            "Gar nichts",
+            "Beobachtungsskalen",
+            "Nur die NRS",
+            "Einen Fragebogen auf Englisch"
+          ],
+          "answer": 1,
+          "explain_my": "Beobachtungsskalen။"
+        }
+      ]
+    },
+    {
+      "id": "rt-36",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Fachweiterbildung OP-Pflege: Infoabend",
+      "title_my": "OP သူနာပြု အထူးပြုသင်တန်း – သတင်းအချက်အလက်ည",
+      "paragraphs": [
+        "Übungstext (fiktiv). Einladung des Bildungszentrums.",
+        "Sie arbeiten bereits im OP und möchten sich weiter qualifizieren? Dann laden wir Sie herzlich zu unserem Infoabend zur zweijährigen berufsbegleitenden Fachweiterbildung für den Operationsdienst ein.",
+        "Die Weiterbildung besteht aus theoretischen Blöcken im Bildungszentrum und praktischen Einsätzen in verschiedenen Fachdisziplinen. Am Ende stehen eine schriftliche, eine praktische und eine mündliche Prüfung.",
+        "Voraussetzung ist eine abgeschlossene Ausbildung in der Pflege und in der Regel Berufserfahrung im OP. Für Kolleginnen mit ausländischem Abschluss ist zusätzlich die staatliche Anerkennung erforderlich.",
+        "Die Kosten übernimmt in vielen Fällen der Arbeitgeber, oft verbunden mit einer Bindungsklausel. Bitte sprechen Sie vorher mit Ihrer Leitung. Anmeldung bis Ende des Monats per E-Mail."
+      ],
+      "summary_my": "OP မှာ အလုပ်လုပ်နေပြီး ထပ်တိုးသင်ချင်သူတွေကို အလုပ်လုပ်ရင်း တက်ရတဲ့ ၂ နှစ် Fachweiterbildung infoabend ကို ဖိတ်တယ်။ သီအိုရီ block နဲ့ ဌာနအမျိုးမျိုးမှာ လက်တွေ့၊ နောက်ဆုံးမှာ စာတွေ့/လက်တွေ့/နှုတ် စာမေးပွဲ။ သူနာပြုသင်တန်းပြီး OP အတွေ့အကြုံရှိရမယ်၊ နိုင်ငံခြားဘွဲ့ဆိုရင် staatliche Anerkennung လိုတယ်။ ကုန်ကျစရိတ်ကို အလုပ်ရှင်က ပေးလေ့ရှိပြီး Bindungsklausel (သတ်မှတ်ကာလ ဆက်လုပ်ရမယ့်စည်းကမ်း) ပါတတ်တယ်။ Leitung နဲ့ ကြိုပြောပါ၊ လကုန်အထိ email နဲ့ စာရင်းပေး။",
+      "glossary": [
+        {
+          "de": "berufsbegleitend",
+          "en": "alongside work",
+          "my": "အလုပ်လုပ်ရင်း"
+        },
+        {
+          "de": "die Voraussetzung",
+          "en": "requirement",
+          "my": "လိုအပ်ချက်"
+        },
+        {
+          "de": "die Bindungsklausel",
+          "en": "retention clause",
+          "my": "ဆက်လုပ်ရမည့်စည်းကမ်း"
+        },
+        {
+          "de": "sich qualifizieren",
+          "en": "to gain qualifications",
+          "my": "အရည်အချင်းမြှင့်သည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange dauert die Weiterbildung?",
+          "options": [
+            "Ein Jahr",
+            "Zwei Jahre",
+            "Sechs Monate",
+            "Drei Jahre"
+          ],
+          "answer": 1,
+          "explain_my": "၂ နှစ်။"
+        },
+        {
+          "q": "Was brauchen Kolleginnen mit ausländischem Abschluss zusätzlich?",
+          "options": [
+            "Einen Führerschein",
+            "Die staatliche Anerkennung",
+            "Ein Studium",
+            "Nichts"
+          ],
+          "answer": 1,
+          "explain_my": "staatliche Anerkennung။"
+        },
+        {
+          "q": "Was ist eine Bindungsklausel?",
+          "options": [
+            "Eine Pflicht, eine Zeit lang beim Arbeitgeber zu bleiben",
+            "Eine Prüfungsregel",
+            "Ein Rabatt",
+            "Eine Urlaubsregel"
+          ],
+          "answer": 0,
+          "explain_my": "သတ်မှတ်ကာလ ဆက်လုပ်ရမယ့် တာဝန်။"
+        }
+      ]
+    },
+    {
+      "id": "rt-37",
+      "domain": "work",
+      "cefr": "C1",
+      "title": "Konflikte im Team ansprechen – aber wie?",
+      "title_my": "အဖွဲ့ထဲက ပဋိပက္ခကို ဘယ်လိုပြောမလဲ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Ratgeberkolumne „Stark im Job“.",
+        "Unausgesprochene Konflikte vergiften die Stimmung schneller als offene Kritik. Wer sich zum Beispiel ständig übergangen fühlt, sollte das nicht monatelang hinunterschlucken.",
+        "Bewährt hat sich ein Gespräch unter vier Augen, zu einem ruhigen Zeitpunkt und nicht direkt nach einer stressigen Situation. Hilfreich sind Ich-Botschaften: Statt „Du ignorierst mich immer“ besser „Ich habe den Eindruck, dass meine Vorschläge oft nicht gehört werden“.",
+        "Konkrete Beispiele machen das Anliegen nachvollziehbar. Gleichzeitig sollte man bereit sein, die Sicht der anderen Person anzuhören – vielleicht beruht der Konflikt auf einem Missverständnis.",
+        "Bleibt das Gespräch ohne Ergebnis, kann eine neutrale dritte Person, etwa die Leitung oder eine Mediatorin, vermitteln."
+      ],
+      "summary_my": "မပြောဘဲထားတဲ့ ပဋိပက္ခက ပွင့်လင်းတဲ့ဝေဖန်မှုထက် လေထုကို မြန်မြန်ဖျက်တယ်။ လျစ်လျူရှုခံရတယ်လို့ ခံစားရရင် လအတော်ကြာ မျိုသိပ်မထားနဲ့။ နှစ်ယောက်တည်း၊ အေးဆေးတဲ့အချိန် (stress ဖြစ်ပြီးချက်ချင်း မဟုတ်) ပြောပါ။ „Du ignorierst mich“ အစား Ich-Botschaft သုံးပါ။ ဥပမာ တိတိကျကျ ပေးပြီး တစ်ဖက်လူရဲ့ အမြင်ကိုလည်း နားထောင်ပါ – နားလည်မှုလွဲတာ ဖြစ်နိုင်တယ်။ မပြေလည်ရင် Leitung ဒါမှမဟုတ် Mediatorin လို ကြားနေသူ ကူညီနိုင်တယ်။",
+      "glossary": [
+        {
+          "de": "übergehen",
+          "en": "to pass over, ignore",
+          "my": "ကျော်ဖြတ်လျစ်လျူရှုသည်"
+        },
+        {
+          "de": "hinunterschlucken",
+          "en": "to swallow (feelings)",
+          "my": "မျိုသိပ်သည်"
+        },
+        {
+          "de": "unter vier Augen",
+          "en": "in private",
+          "my": "နှစ်ယောက်တည်း"
+        },
+        {
+          "de": "vermitteln",
+          "en": "to mediate",
+          "my": "ကြားဝင်ညှိနှိုင်းသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann sollte man das Gespräch führen?",
+          "options": [
+            "Direkt nach einem Streit im OP",
+            "Zu einem ruhigen Zeitpunkt",
+            "Vor dem ganzen Team",
+            "Nie"
+          ],
+          "answer": 1,
+          "explain_my": "အေးဆေးတဲ့အချိန်။"
+        },
+        {
+          "q": "Welcher Satz ist eine Ich-Botschaft?",
+          "options": [
+            "Du hörst nie zu.",
+            "Ich habe den Eindruck, dass meine Vorschläge nicht gehört werden.",
+            "Alle sind gegen mich.",
+            "Das ist deine Schuld."
+          ],
+          "answer": 1,
+          "explain_my": "ကိုယ့်ခံစားချက်ကို Ich နဲ့ ပြောတာ။"
+        },
+        {
+          "q": "Was tun, wenn das Gespräch nichts bringt?",
+          "options": [
+            "Kündigen",
+            "Eine neutrale Person einbeziehen",
+            "Schweigen",
+            "Eine Beschwerde in der Zeitung"
+          ],
+          "answer": 1,
+          "explain_my": "ကြားနေသူ ခေါ်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-38",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Krank – was muss ich tun?",
+      "title_my": "နေမကောင်းရင် ဘာလုပ်ရမလဲ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Informationsblatt für neue Beschäftigte.",
+        "Wenn Sie krank sind, melden Sie sich bitte vor Dienstbeginn telefonisch bei Ihrer Leitung oder der zuständigen Vertretung. Eine Nachricht an eine Kollegin reicht nicht aus.",
+        "In der Regel brauchen Sie ab dem vierten Krankheitstag eine ärztliche Arbeitsunfähigkeitsbescheinigung. Ihr Arbeitsvertrag kann aber vorsehen, dass Sie sie schon früher vorlegen müssen.",
+        "Seit 2023 ruft der Arbeitgeber die Bescheinigung bei gesetzlich Versicherten elektronisch bei der Krankenkasse ab. Den Papierausdruck müssen Sie deshalb meist nicht mehr abgeben. Ihre Pflicht, sich krankzumelden, bleibt aber bestehen.",
+        "Werden Sie während des Urlaubs krank und lassen Sie sich das ärztlich bescheinigen, werden diese Tage nicht als Urlaub gezählt."
+      ],
+      "summary_my": "နေမကောင်းရင် Dienst မစခင် Leitung ဒါမှမဟုတ် ကိုယ်စားလှယ်ကို ဖုန်းဆက်ပါ၊ လုပ်ဖော်ကိုင်ဖက်ကို message ပို့ရုံ မလုံလောက်။ ယေဘုယျအားဖြင့် ၄ ရက်မြောက်နေ့ကစပြီး ဆရာဝန် AU လက်မှတ် လိုတယ်၊ စာချုပ်မှာ စောလိုတယ်လို့ ပါနိုင်တယ်။ ၂၀၂၃ ကစပြီး gesetzlich versichert ဆိုရင် အလုပ်ရှင်က Krankenkasse ကနေ electronic နဲ့ ယူတယ်၊ စက္ကူ မပို့ရတော့ပေမယ့် ကိုယ်တိုင် ဖုန်းဆက်အကြောင်းကြားရမယ့် တာဝန်ကတော့ ရှိနေဆဲ။ ခွင့်ရက်အတွင်း နေမကောင်းပြီး ဆရာဝန်လက်မှတ်ရရင် အဲဒီရက်တွေ ခွင့်ထဲ မတွက်ဘူး။",
+      "glossary": [
+        {
+          "de": "die Arbeitsunfähigkeitsbescheinigung",
+          "en": "sick note",
+          "my": "အလုပ်မလုပ်နိုင်ကြောင်း ဆရာဝန်လက်မှတ်"
+        },
+        {
+          "de": "abrufen",
+          "en": "to retrieve",
+          "my": "ရယူသည်"
+        },
+        {
+          "de": "vorlegen",
+          "en": "to present, submit",
+          "my": "တင်ပြသည်"
+        },
+        {
+          "de": "sich krankmelden",
+          "en": "to call in sick",
+          "my": "နေမကောင်းကြောင်း အကြောင်းကြားသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie meldet man sich krank?",
+          "options": [
+            "Per Nachricht an eine Kollegin",
+            "Telefonisch bei der Leitung vor Dienstbeginn",
+            "Gar nicht, die Kasse meldet es",
+            "Nach dem Dienst per Post"
+          ],
+          "answer": 1,
+          "explain_my": "Dienst မစခင် Leitung ကို ဖုန်း။"
+        },
+        {
+          "q": "Was hat sich seit 2023 geändert?",
+          "options": [
+            "Man braucht keine Krankmeldung mehr",
+            "Der Arbeitgeber ruft die Bescheinigung elektronisch ab",
+            "Man muss sofort zum Amt",
+            "Krankheitstage zählen als Urlaub"
+          ],
+          "answer": 1,
+          "explain_my": "electronic eAU။"
+        },
+        {
+          "q": "Was passiert mit bescheinigten Krankheitstagen im Urlaub?",
+          "options": [
+            "Sie zählen als Urlaub",
+            "Sie zählen nicht als Urlaub",
+            "Sie werden nicht bezahlt",
+            "Man muss sie nacharbeiten"
+          ],
+          "answer": 1,
+          "explain_my": "ခွင့်ထဲ မတွက်ဘူး။"
+        }
+      ]
+    },
+    {
+      "id": "rt-39",
+      "domain": "everyday",
+      "cefr": "B2",
+      "title": "Neu im Sportverein",
+      "title_my": "အားကစားအသင်း အသစ်ဝင်ခြင်း",
+      "paragraphs": [
+        "Übungstext (fiktiv). Blogeintrag einer Neu-Wetzlarerin.",
+        "Nach drei Monaten in Wetzlar hatte ich zwar Kolleginnen, aber kaum Kontakte außerhalb der Klinik. Eine Nachbarin hat mir dann den Turnverein empfohlen, in dem sie selbst Yoga macht.",
+        "Ich war skeptisch, weil ich dachte, dort kennen sich alle schon seit Jahrzehnten. Tatsächlich wurde ich aber sehr freundlich aufgenommen. Nach dem Training geht die Gruppe oft noch gemeinsam etwas trinken.",
+        "Der Mitgliedsbeitrag ist überschaubar, und die ersten zwei Probetrainings waren kostenlos. Weil die Kurse abends stattfinden, passt es allerdings nicht zu jedem Dienstplan. Ich gehe deshalb nur, wenn ich Frühdienst habe.",
+        "Mein Deutsch hat davon jedenfalls profitiert: Im Verein lernt man ganz andere Wörter als im OP – und sogar ein bisschen Hessisch."
+      ],
+      "summary_my": "Wetzlar မှာ ၃ လနေပြီးနောက် ဆေးရုံအပြင် အဆက်အသွယ် မရှိလို့ အိမ်နီးချင်းက Turnverein ကို ညွှန်းတယ်။ လူဟောင်းတွေချည်းပဲ ထင်ခဲ့ပေမယ့် ဖော်ဖော်ရွေရွေ လက်ခံတယ်၊ လေ့ကျင့်ပြီးရင် အတူ သောက်ကြတယ်။ အသင်းကြေး မများ၊ ပထမ စမ်းလေ့ကျင့်မှု ၂ ကြိမ် အခမဲ့။ ညဘက်သင်တန်းမို့ Frühdienst ရှိမှ သွားနိုင်တယ်။ OP မှာ မကြားရတဲ့ စကားလုံးတွေနဲ့ Hessisch နည်းနည်းတောင် သင်ရတယ်။",
+      "glossary": [
+        {
+          "de": "aufnehmen",
+          "en": "to welcome, admit",
+          "my": "လက်ခံသည်"
+        },
+        {
+          "de": "überschaubar",
+          "en": "manageable, modest",
+          "my": "သင့်တင့်သော"
+        },
+        {
+          "de": "das Probetraining",
+          "en": "trial session",
+          "my": "စမ်းသပ်လေ့ကျင့်ခန်း"
+        },
+        {
+          "de": "profitieren von",
+          "en": "to benefit from",
+          "my": "အကျိုးရသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ging die Autorin in den Verein?",
+          "options": [
+            "Wegen der Arbeit",
+            "Um Kontakte außerhalb der Klinik zu finden",
+            "Weil es Pflicht ist",
+            "Um Geld zu verdienen"
+          ],
+          "answer": 1,
+          "explain_my": "ဆေးရုံအပြင် လူတွေနဲ့ တွေ့ဖို့။"
+        },
+        {
+          "q": "Was war ihre Befürchtung?",
+          "options": [
+            "Zu teuer",
+            "Dass sich alle schon lange kennen",
+            "Zu weit weg",
+            "Kein Yoga"
+          ],
+          "answer": 1,
+          "explain_my": "လူဟောင်းတွေချည်းပဲ ထင်တယ်။"
+        },
+        {
+          "q": "Wann geht sie zum Training?",
+          "options": [
+            "Immer",
+            "Nur wenn sie Frühdienst hat",
+            "Nur am Wochenende",
+            "Nie"
+          ],
+          "answer": 1,
+          "explain_my": "Frühdienst ရှိမှ။"
+        }
+      ]
+    },
+    {
+      "id": "rt-40",
+      "domain": "everyday",
+      "cefr": "C1",
+      "title": "Glosse: Der Termin",
+      "title_my": "ဟာသဆောင်းပါး – ချိန်းဆိုမှု",
+      "paragraphs": [
+        "Übungstext (fiktiv). Glosse aus einer Lokalzeitung.",
+        "Man sagt, die Deutschen lieben Termine. Das stimmt nicht ganz: Sie lieben es, einen Termin zu haben, den man anderen gegenüber erwähnen kann. „Da kann ich leider nicht, da habe ich einen Termin“ ist ein Satz, gegen den kein Widerspruch möglich ist.",
+        "Der Termin beim Bürgeramt etwa ist ein Mythos, von dem man sich in der Kantine erzählt. Wer einen ergattert hat, wird bewundert wie jemand, der im Lotto gewonnen hat.",
+        "Ganz anders der Termin beim Facharzt: Er wird so früh vergeben, dass man zum Zeitpunkt der Untersuchung bereits vergessen hat, weshalb man ihn eigentlich vereinbart hatte.",
+        "Zugewanderte lernen schnell, dass Spontaneität hier nicht verboten ist. Sie muss nur rechtzeitig eingeplant werden."
+      ],
+      "summary_my": "ဂျာမန်တွေ ချိန်းဆိုမှု ကြိုက်တယ်ဆိုတာ အပြည့်အဝ မမှန်ဘူး – သူများကို ပြောလို့ရတဲ့ Termin ရှိတာကို ကြိုက်တာ။ „Da habe ich einen Termin“ ကို ဘယ်သူမှ မငြင်းနိုင်ဘူး။ Bürgeramt Termin က ဒဏ္ဍာရီလို၊ ရသူကို ထီပေါက်သူလို အားကျကြတယ်။ Facharzt Termin ကတော့ ကြာလွန်းလို့ စစ်ဆေးချိန်ရောက်ရင် ဘာကြောင့် ချိန်းခဲ့လဲ မေ့သွားပြီ။ နောက်ဆုံး ဟာသ – ရုတ်တရက်လုပ်တာ မတားမြစ်ပါဘူး၊ အချိန်မီ ကြိုစီစဉ်ထားရုံပဲ။",
+      "glossary": [
+        {
+          "de": "der Widerspruch",
+          "en": "objection",
+          "my": "ငြင်းဆိုမှု"
+        },
+        {
+          "de": "ergattern",
+          "en": "to manage to get (hard)",
+          "my": "ကြိုးစားပြီးရရှိသည်"
+        },
+        {
+          "de": "vergeben",
+          "en": "to allocate",
+          "my": "ခွဲဝေပေးသည်"
+        },
+        {
+          "de": "einplanen",
+          "en": "to plan in",
+          "my": "ကြိုစီစဉ်ထည့်သည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was lieben die Deutschen laut Glosse wirklich?",
+          "options": [
+            "Spontane Treffen",
+            "Einen Termin zu haben, den man erwähnen kann",
+            "Lange Wartezeiten",
+            "Lotto"
+          ],
+          "answer": 1,
+          "explain_my": "ပြောလို့ရတဲ့ Termin ရှိခြင်း။"
+        },
+        {
+          "q": "Womit wird ein Bürgeramtstermin verglichen?",
+          "options": [
+            "Mit einem Lottogewinn",
+            "Mit einer Strafe",
+            "Mit Urlaub",
+            "Mit einer OP"
+          ],
+          "answer": 0,
+          "explain_my": "ထီပေါက်ခြင်း။"
+        },
+        {
+          "q": "Wie ist der letzte Satz gemeint?",
+          "options": [
+            "Wörtlich und ernst",
+            "Ironisch",
+            "Als Gesetz",
+            "Als Werbung"
+          ],
+          "answer": 1,
+          "explain_my": "Spontaneität ကို ကြိုစီစဉ်ရတယ်ဆိုတာ ဟာသ/ironisch။"
+        }
+      ]
     }
   ],
   "writing": [
@@ -666,5 +2897,68 @@
       "model": "Meiner Erfahrung nach ist die Arbeit als Pflegekraft in Deutschland fachlich sehr gut organisiert: Es gibt klare Standards, moderne Geräte und regelmäßige Fortbildungen. Zwar war der Anfang schwer, vor allem wegen der Fachsprache und der vielen Dokumentation, aber nach einigen Monaten wurde vieles zur Routine. Schwierig finde ich bis heute den Personalmangel, der manchmal zu sehr anstrengenden Diensten führt, und den Dialekt mancher Patienten. Was mir geholfen hat, war eine feste Ansprechpartnerin im Team und ein Sprachkurs speziell für Pflege. Mein Rat: Lerne vor der Ausreise so viel Deutsch wie möglich, frage im Dienst ohne Scheu nach und suche dir Kontakte außerhalb der Arbeit."
     }
   ],
-  "note": "Practice texts written by Claude in December 2026 (fictional, marked Übungstext). Not checked by a native speaker."
+  "note": "Practice texts written by Claude in December 2026 (fictional, marked Übungstext). Not checked by a native speaker.",
+  "outside": [
+    {
+      "name": "DW – Langsam gesprochene Nachrichten",
+      "kind": "podcast / news",
+      "level": "B1–B2",
+      "what_my": "နေ့စဉ်သတင်းကို ဖြည်းဖြည်း ဖတ်ပြတာ၊ စာသားပါတယ်။ ပင်ပန်းတဲ့နေ့တွေအတွက် ကောင်းတယ်။",
+      "where": "learngerman.dw.com, podcast apps",
+      "url": "https://learngerman.dw.com"
+    },
+    {
+      "name": "tagesschau in 100 Sekunden",
+      "kind": "news video / audio",
+      "level": "B2–C1",
+      "what_my": "သတင်းကြေညာသူရဲ့ တကယ့်အသံ၊ ပုံမှန်အမြန်နှုန်း။ ဒီ app ရဲ့ robot voice ပြီးရင် ဒါနဲ့ စစ်ပါ။",
+      "where": "tagesschau.de, tagesschau app",
+      "url": "https://www.tagesschau.de"
+    },
+    {
+      "name": "tagesschau in Einfacher Sprache",
+      "kind": "news (easy German)",
+      "level": "B1",
+      "what_my": "ရိုးရှင်းတဲ့ ဂျာမန်နဲ့ သတင်း၊ shift ပင်ပန်းပြီးချိန်အတွက်။",
+      "where": "tagesschau.de",
+      "url": "https://www.tagesschau.de"
+    },
+    {
+      "name": "hessenschau / hr (Hessischer Rundfunk)",
+      "kind": "regional news, radio",
+      "level": "B2–C1",
+      "what_my": "Hessen ဒေသသတင်း၊ interview တွေထဲမှာ Hessisch accent အစစ် ကြားရတယ်။ Wetzlar/Gießen သတင်းလည်း ပါတတ်တယ်။",
+      "where": "hessenschau.de (hessenschau zum Hören), hr radio",
+      "url": "https://www.hessenschau.de"
+    },
+    {
+      "name": "TakeCARE – Dein Pflege-Podcast (Thieme)",
+      "kind": "nursing podcast",
+      "level": "C1",
+      "what_my": "သူနာပြုလုပ်ငန်းအကြောင်း ဂျာမန်သူနာပြုတွေ ပြောတာ – Fachsprache နဲ့ အလုပ်ခွင်စကားပြော။",
+      "where": "podcast apps (search 'TakeCARE Thieme')"
+    },
+    {
+      "name": "gepflegt gefragt (Apotheken Umschau)",
+      "kind": "care podcast",
+      "level": "B2–C1",
+      "what_my": "ပြုစုစောင့်ရှောက်မှုဆိုင်ရာ မေးခွန်းတွေ၊ လူနာ/ဆွေမျိုးဘက်က စကားလုံးတွေ သင်ရတယ်။",
+      "where": "podcast apps"
+    },
+    {
+      "name": "Real voices at work",
+      "kind": "practice idea",
+      "level": "all",
+      "what_my": "လုပ်ဖော်ကိုင်ဖက်တစ်ယောက်ကို Übergabe စာကြောင်း ၃ ကြောင်း ဖုန်းထဲ record လုပ်ခိုင်းပါ (လူနာအချက်အလက် မပါစေနဲ့)။ ဒေသ accent ကို ဒီနည်းက အမြန်ဆုံး သင်ရတယ်။",
+      "where": "OP, Pausenraum"
+    },
+    {
+      "name": "Hessisch im Alltag",
+      "kind": "practice idea",
+      "level": "B2+",
+      "what_my": "„Ei gude, wie?“, „babbeln“ (=reden) လို စကားလုံးတွေ ကြားရင် Notes ထဲ ချရေးပြီး လုပ်ဖော်ကိုင်ဖက်ကို အဓိပ္ပာယ်မေးပါ။ Verein/ဈေးမှာ နားထောင်ပါ။",
+      "where": "Wetzlar: Verein, Markt, Kantine"
+    }
+  ],
+  "note_outside": "Resources checked Dec 2026; programmes and links can change. The app's own audio is a robot voice, so combine it with real voices."
 }

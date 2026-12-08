@@ -74,6 +74,19 @@ function wireQuiz(root, t, ctx, rerender) {
 }
 
 // ---- Listening ----
+// Folded list of real-voice resources outside the app (data/texts.json "outside").
+function outsideHtml(ctx) {
+  const list = (ctx.texts && ctx.texts.outside) || [];
+  if (!list.length) return '';
+  return `<details class="callout" style="margin:0.5rem 0;"><summary><strong>Outside practice: real voices</strong> <span class="small muted">(${list.length})</span></summary>
+    <ul style="padding-left:1.1rem;margin:0.4rem 0 0;">${list.map((o) => `<li style="margin:0.35rem 0;">
+      <strong>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.name)}</a>` : esc(o.name)}</strong>
+      <span class="small muted">· ${esc(o.kind)} · ${esc(o.level)}</span>
+      <div class="small my-text">${esc(o.what_my)}</div>
+      <div class="small muted">Where: ${esc(o.where)}</div></li>`).join('')}</ul>
+    ${ctx.texts.note_outside ? `<p class="small muted" style="margin:0.3rem 0 0;">${esc(ctx.texts.note_outside)}</p>` : ''}</details>`;
+}
+
 export function renderListening(container, ctx) {
   const items = [
     ...reading(ctx).map((t) => ({ id: t.id, kind: 'text', label: `[${t.cefr}] ${t.title}`, t, lines: t.paragraphs.flatMap(splitSentences).map((s) => ({ de: s })) })),
@@ -87,6 +100,7 @@ export function renderListening(container, ctx) {
   container.innerHTML = `
     <div class="section-head"><div><h2>Listening</h2>
       <p class="muted small" style="margin:0.15rem 0 0;">Listen first without the text. Then answer the questions or open the text sentence by sentence. Uses the phone's German voice (robot voice, not a native speaker).</p></div></div>
+    ${outsideHtml(ctx)}
     <div class="filters-bar">
       <select id="ls-sel" class="grow" aria-label="Choose a text">${items.map((x) => `<option value="${esc(x.id)}" ${x.id === it.id ? 'selected' : ''}>${esc(x.label)}${doneMark(ctx.progress, x.id)}</option>`).join('')}</select>
       <select id="ls-rate" aria-label="Speed">${[[0.75, 'Slow'], [0.9, 'Normal'], [1.05, 'Fast']].map(([r, l]) => `<option value="${r}" ${S.rate === r ? 'selected' : ''}>${l}</option>`).join('')}</select>
