@@ -1,4 +1,5 @@
 import { esc, saveProgress, exportProgressJSON, validateAndImportProgress, resetProgress } from './store.js';
+import { reportList, reportsText, removeReport, REPORT_FIELDS } from './reports.js';
 import { speakGerman, speechSynthesisAvailable, hasGermanVoice, isSpeechRecognitionSupported } from './speech.js';
 
 function fmtDate(ts) {
@@ -13,6 +14,8 @@ export function renderSettings(container, ctx) {
   const tts = speechSynthesisAvailable();
   const de = tts && hasGermanVoice();
   const asr = isSpeechRecognitionSupported();
+  const reports = reportList(progress, allVocab);
+  const fieldLabel = (k) => (REPORT_FIELDS.find((f) => f[0] === k) || [k, k])[1];
 
   container.innerHTML = `
     <div class="section-head"><div><h2>Settings</h2>
@@ -62,6 +65,27 @@ export function renderSettings(container, ctx) {
         <label class="btn btn-sm" style="cursor:pointer;">Import progress (.json)
           <input id="set-import" type="file" accept="application/json,.json" style="display:none;" /></label>
       </div>
+    </div>
+
+    <div class="card" id="set-reports-card">
+      <h3>Reported mistakes (${reports.length})</h3>
+      <p class="small muted" style="margin-top:0;">Open any word and use “⚑ Report a mistake” when the Burmese (or anything else) looks wrong. <span class="my-text">စကားလုံးတစ်ခုဖွင့်ပြီး “⚑ Report a mistake” နှိပ်ပါ။ ပြီးရင် ဒီကနေ ပို့ပါ။</span></p>
+      ${reports.length ? `<div class="report-list">${reports.map(({ id, r, v }) => `<div class="report-item">
+          <div style="display:flex;justify-content:space-between;gap:0.5rem;align-items:flex-start;">
+            <button class="btn btn-ghost btn-sm" data-rep-open="${esc(id)}" style="text-align:left;padding-left:0;"><strong>${esc(v ? ((v.type === 'noun' && v.article ? v.article + ' ' : '') + v.de) : id)}</strong></button>
+            <button class="btn btn-sm btn-ghost" data-rep-del="${esc(id)}" aria-label="Remove report">✕</button>
+          </div>
+          <div class="small">${esc(r.fields.map(fieldLabel).join(', ') || '—')}${r.fix ? ` → <span class="my-text">${esc(r.fix)}</span>` : ''}</div>
+          ${r.note ? `<div class="small muted">${esc(r.note)}</div>` : ''}
+        </div>`).join('')}</div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.6rem;">
+          <button class="btn btn-primary btn-sm" id="set-rep-send">Send / share list</button>
+          <button class="btn btn-sm" id="set-rep-copy">Copy as text</button>
+          <button class="btn btn-sm btn-ghost" id="set-rep-clear">Clear all after sending</button>
+        </div>
+        <textarea id="set-rep-text" rows="6" readonly class="hidden" style="margin-top:0.6rem;width:100%;"></textarea>`
+      : '<p class="small muted" style="margin-bottom:0;">No reports yet.</p>'}
+      <p class="small muted" style="margin-bottom:0;">Reports are also kept in the progress backup.</p>
     </div>
 
     <div class="card">
@@ -147,6 +171,33 @@ export function renderSettings(container, ctx) {
   };
 
   $('#set-go-roleplay').onclick = () => navigate('roleplay');
+
+  // ---- mistake reports ----
+  const repText = () => reportsText(progress, allVocab);
+  const showText = () => { const ta = $('#set-rep-text'); ta.value = repText(); ta.classList.remove('hidden'); ta.focus(); ta.select(); };
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(repText()); toast('Copied. Paste it into a message or mail.'); }
+    catch { showText(); toast('Select the text below and copy it.'); }
+  };
+  container.querySelectorAll('[data-rep-open]').forEach((b) => { b.onclick = () => ctx.openVocabDetail(b.dataset.repOpen); });
+  container.querySelectorAll('[data-rep-del]').forEach((b) => {
+    b.onclick = () => { removeReport(progress, b.dataset.repDel); saveProgress(progress); refresh(); };
+  });
+  if ($('#set-rep-send')) $('#set-rep-send').onclick = async () => {
+    if (navigator.share) {
+      try { await navigator.share({ title: 'Deutsch – reported mistakes', text: repText() }); return; }
+      catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    copy();
+  };
+  if ($('#set-rep-copy')) $('#set-rep-copy').onclick = copy;
+  if ($('#set-rep-clear')) $('#set-rep-clear').onclick = async () => {
+    if (!(await confirmDialog('Clear all reports?', 'Only do this after you have sent the list. The reports cannot be brought back (unless they are in a backup).', 'Clear', true))) return;
+    progress.reports = {};
+    saveProgress(progress);
+    toast('Reports cleared.');
+    refresh();
+  };
 
   $('#set-reset').onclick = async () => {
     const ok = await confirmDialog('Reset progress?', 'All review history, streak, notes, favourites and added words on this device will be deleted. Export a backup first if you might want them back.', 'Reset everything', true);

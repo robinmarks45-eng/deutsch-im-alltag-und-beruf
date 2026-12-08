@@ -1,12 +1,15 @@
 import { esc, todayKey, saveProgress, currentStreak } from './store.js';
 import { summarizeVocabStates, computeCardStatus, dailyCounts } from './srs.js';
 import { resolveBatches, peekNext, todayBatches, setsOn, setWords } from './daily.js';
+import { genusTodo } from './genus.js';
+import { queueGenusRound } from './ui-genus.js';
 
 const ROUTINE_STEPS = [
   { id: 'r1', label: 'Today’s session (~8 min)', desc: 'Press “Start today’s session” above: due words first, then a few new ones.' },
   { id: 'r2', label: 'Study 3–5 new chunks (~4 min)', desc: 'Open an entry and read the collocations, register and common mistake aloud.' },
   { id: 'r3', label: 'One dialogue or speaking drill (~5 min)', desc: 'Use "Say It Yourself" or a 60-second prompt.' },
-  { id: 'r4', label: 'Weak-word repair (~3 min)', desc: 'Re-practice any weak items via dictation or sentence building.' }
+  { id: 'r4', label: 'Weak-word repair (~3 min)', desc: 'Re-practice any weak items via dictation or sentence building.' },
+  { id: 'r5', label: 'One Der · Die · Das round (~3 min)', desc: 'Articles and plurals of your nouns. Ticks itself when you finish a round.', go: 'genus' }
 ];
 
 export function renderDashboard(container, ctx) {
@@ -39,6 +42,13 @@ export function renderDashboard(container, ctx) {
       <div class="progress-bar"><div class="progress-fill" style="width:${Math.round((done / Math.max(1, w.length)) * 100)}%"></div></div></div>
       <button class="btn ${done < w.length ? 'btn-primary' : ''}" id="dash-daily">${done < w.length ? 'Continue' : 'Open Daily'}</button></div>`;
   }
+
+  // Der · Die · Das drill: what is waiting, and whether today's round is done.
+  const gt = genusTodo(allVocab, progress, ctx.daily);
+  const genusDone = !!todayRec.routine?.r5;
+  const genusHtml = `<div class="card daily-mini"><div style="flex:1;min-width:0;"><h3 style="margin:0;">Der · Die · Das${genusDone ? ' ✓' : ''}</h3>
+      <p class="small muted" style="margin:0.1rem 0 0;">${genusDone ? `Done today (${todayRec.genus || 0} nouns). Another round is welcome.` : 'Article and plural drill, about 3 minutes.'}${gt.mistakes ? ` · <strong>${gt.mistakes}</strong> to repair` : ''}${gt.fresh ? ` · ${gt.fresh} of your nouns not drilled yet` : ''}</p></div>
+      <button class="btn ${genusDone ? '' : 'btn-primary'}" id="dash-genus">${genusDone ? 'Another round' : 'Start round'}</button></div>`;
 
   const cefrLevels = ['B1', 'B2', 'C1'];
   const domains = [
@@ -91,6 +101,8 @@ export function renderDashboard(container, ctx) {
 
     ${dailyHtml}
 
+    ${genusHtml}
+
     <div class="grid-4" style="margin-bottom:1rem;">
       <div class="stat-card">
         <div class="stat-label">Today's Activity</div>
@@ -124,6 +136,7 @@ export function renderDashboard(container, ctx) {
               <div>
                 <strong>${esc(s.label)}</strong>
                 <div class="small muted">${esc(s.desc)}</div>
+                ${s.go ? `<button type="button" class="btn btn-sm btn-ghost routine-go" data-go="${s.go}" style="margin-top:0.25rem;padding-left:0;">Open →</button>` : ''}
               </div>
             </label>
           `).join('')}
@@ -214,6 +227,8 @@ export function renderDashboard(container, ctx) {
   on('#dash-extra', () => navigate('train', { scope: 'extra', mode: 'mixed', autostart: true }));
   on('#dash-practice', () => navigate('train', { scope: 'all', mode: 'mixed' }));
   on('#dash-daily', () => navigate('daily'));
+  on('#dash-genus', () => { queueGenusRound(); navigate('genus'); });
+  container.querySelectorAll('.routine-go').forEach((b) => { b.onclick = (e) => { e.preventDefault(); navigate(b.dataset.go); }; });
 
   container.querySelectorAll('.routine-cb').forEach(cb => {
     cb.onchange = () => {

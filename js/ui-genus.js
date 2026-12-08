@@ -1,11 +1,14 @@
 // Practice → "Der · Die · Das": article + plural drill for nouns.
 // Step 1: tap der / die / das. Step 2: pick the plural from four choices. Then a short ending rule.
-import { esc, saveProgress, recordActivity } from './store.js';
+import { esc, saveProgress, recordActivity, todayKey } from './store.js';
 import { speakGerman } from './speech.js';
 import { articleClass } from './text.js';
 import { ARTICLES, NO_PLURAL, genusPool, recordGenus, pluralChoices, genderHint, hasPlural, genusStats } from './genus.js';
 
-const G = { scope: 'seen', domain: 'all', level: 'all', size: 20, run: null };
+const G = { scope: 'seen', domain: 'all', level: 'all', size: 20, run: null, auto: false };
+
+/** Dashboard button: the next time the drill opens, start a round right away (own words first, else all nouns). */
+export function queueGenusRound() { G.run = null; G.auto = true; }
 
 const DOMAINS = [['all', 'Any'], ['everyday', 'Everyday'], ['work', 'Workplace'], ['medical', 'Nursing']];
 const LEVELS = [['all', 'Any'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1']];
@@ -17,6 +20,15 @@ const askPlural = (v) => hasPlural(v) || !/plural/i.test(v.meaning_en || '');
 export function renderGenus(container, ctx) {
   if (G.run) return renderCard(container, ctx);
   const { allVocab, progress, daily } = ctx;
+  if (G.auto) {
+    G.auto = false;
+    let quick = genusPool(allVocab, progress, daily, { scope: 'seen' });
+    if (!quick.length) quick = genusPool(allVocab, progress, daily, { scope: 'all' });
+    if (quick.length) {
+      G.run = { items: quick.slice(0, G.size), i: 0, step: 'a', chosen: null, wrong: [], right: 0, plural: null };
+      return renderCard(container, ctx);
+    }
+  }
   const pool = genusPool(allVocab, progress, daily, G);
   const s = genusStats(progress);
   const chips = (key, opts) => `<div class="opt-group"><div class="opt-title">${{ scope: 'Words', domain: 'Topic area', level: 'Level', size: 'How many' }[key]}</div>
@@ -118,7 +130,16 @@ function renderCard(container, ctx) {
 
 function renderSummary(container, ctx) {
   const R = G.run;
-  recordActivity(ctx.progress, R.items.length);
+  if (!R.logged) {
+    R.logged = true;
+    recordActivity(ctx.progress, R.items.length);
+    // Daily routine on the Dashboard: one finished round ticks the "Der · Die · Das" step.
+    const rec = (ctx.progress.dailyLog[todayKey()] ||= { reviews: 0, newSeen: 0, routine: {} });
+    rec.routine = rec.routine || {};
+    rec.routine.r5 = true;
+    rec.genus = (rec.genus || 0) + R.items.length;
+    saveProgress(ctx.progress);
+  }
   const wrong = [...new Map(R.wrong.map((v) => [v.id, v])).values()];
   container.innerHTML = `<div class="section-head"><div><h2>Der · Die · Das</h2></div></div>
     <div class="card">

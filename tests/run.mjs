@@ -4,7 +4,8 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gradeTyped, gradeHeadword, gradeDictation, norm, essentialForms, articleClass } from '../js/text.js';
 import { makeCloze } from '../js/cloze.js';
-import { isDrillable, hasPlural, genusPool, recordGenus, mergeGenus, pluralChoices, genderHint, umlaut, seenIds, NO_PLURAL } from '../js/genus.js';
+import { isDrillable, hasPlural, genusPool, recordGenus, mergeGenus, pluralChoices, genderHint, umlaut, seenIds, genusTodo, NO_PLURAL } from '../js/genus.js';
+import { saveReport, removeReport, mergeReports, reportList, reportsText } from '../js/reports.js';
 import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, studiedBatches, mergeDays, levelPool, levelCounts, addLevelSet, removeSet, setsOn, studiedSets, mergeSets, pickWords, setLabel } from '../js/daily.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 
@@ -343,12 +344,52 @@ t('genus: every drillable noun in the data has a plural that is a word or –', 
   ok(v.plural === '–' || /^[A-ZÄÖÜ]|^[a-zA-Z]+-[A-ZÄÖÜ]/.test(v.plural), v.id + ' plural: ' + v.plural);
 }));
 
+t('genus: plural distractors follow the ending (no Kissenen, Kontoe, Prozesss, Kriteriume)', () => {
+  const opts = (de, plural) => pluralChoices({ de, plural }).options;
+  for (let k = 0; k < 20; k++) {
+    ok(!opts('Kissen', 'Kissen').some((o) => /enen$|ene$|nn$/.test(o)), 'Kissen');
+    ok(!opts('Wagen', 'Wagen').includes('Wägen'), 'Wägen is also correct');
+    ok(!opts('Konto', 'Konten').some((o) => /Kontoe|Kontö|^Kontos$|^Konti$/.test(o)), 'Konto');
+    ok(!opts('Prozess', 'Prozesse').some((o) => /sss/.test(o)), 'Prozess');
+    ok(!opts('Kriterium', 'Kriterien').some((o) => /iume/.test(o)), 'Kriterium');
+    ok(opts('Fitnessstudio', 'Fitnessstudios').length >= 3, 'triple letters in the word itself are fine');
+  }
+  const all = new Set(); for (let k = 0; k < 30; k++) opts('Kriterium', 'Kriterien').forEach((o) => all.add(o));
+  ok(all.has('Kriteria') || all.has('Kriteriums'), 'Latin -um distractors');
+});
+t('genus: every drillable noun gets at least 2 options and no doubled endings', () => vocab.filter(isDrillable).forEach((v) => {
+  const sg = v.de.trim();
+  const c = pluralChoices(v);
+  ok(c.options.length >= 2 && new Set(c.options).size === c.options.length, v.id + ' options');
+  c.options.filter((o) => o !== c.correct).forEach((o) => {
+    ok(!(/enen$/.test(o) && !/in$/.test(sg) && o !== sg + 'n') && !(/nn$/.test(o) && !/nn$/.test(sg)) && !(/ene$/.test(o) && /en$/.test(sg)), `${v.id} ${sg}: ${o}`);
+  });
+}));
+t('genus: dashboard counts mistakes and undrilled own nouns', () => {
+  const V = [{ id: 'n1', type: 'noun', article: 'die', de: 'Wunde' }, { id: 'n2', type: 'noun', article: 'der', de: 'Arzt' }, { id: 'n3', type: 'noun', article: 'das', de: 'Bett' }];
+  const p = { srs: { n2: {}, n3: {} }, genus: {} };
+  recordGenus(p, 'n1', 'a', false); recordGenus(p, 'n3', 'a', true);
+  eq(genusTodo(V, p, null), { mistakes: 1, fresh: 1 });
+});
+t('reports: save, empty removes, merge keeps newer, text lists current Burmese', () => {
+  const p = {};
+  saveReport(p, 'w1', { fields: ['my', 'bogus'], fix: ' ပြင်ချက် ', note: '' }, 5);
+  eq(p.reports.w1, { fields: ['my'], fix: 'ပြင်ချက်', note: '', t: 5 });
+  eq(saveReport(p, 'w2', {}), null); ok(!p.reports.w2);
+  eq(mergeReports({ w1: { t: 5, fields: ['my'] } }, { w1: { t: 9, fields: ['en'] }, w3: { t: 1, fields: [] } }).w1.fields, ['en']);
+  const V = [{ id: 'w1', type: 'noun', article: 'die', de: 'Wunde', meaning_my: 'အနာ', meaning_en: 'wound' }];
+  eq(reportList(p, V)[0].v.de, 'Wunde');
+  const txt = reportsText(p, V, new Date('2026-12-08'));
+  ok(txt.includes('die Wunde  [w1]') && txt.includes('Burmese now: အနာ') && txt.includes('Better: ပြင်ချက်') && txt.includes('"w1"'), txt);
+  removeReport(p, 'w1'); eq(p.reports, {});
+});
+
 // ---- service worker precache list matches real files ----
 const sw = readFileSync(path.join(root, 'sw.js'), 'utf8');
 const listed = [...sw.matchAll(/'\.\/([^']*)'/g)].map((m) => m[1]).filter((p) => p && p !== '');
 t('sw precache files exist', () => listed.forEach((p) => ok(existsSync(path.join(root, p)), 'missing ' + p)));
 t('every js/data file is precached', () => {
-  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2)];
+  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', 'js/reports.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2)];
   need.forEach((p) => ok(listed.includes(p), 'not precached: ' + p));
 });
 
