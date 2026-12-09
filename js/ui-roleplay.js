@@ -34,7 +34,7 @@ function summarize(history) {
   return n;
 }
 
-async function callByokAI(ai, systemPrompt, messages) {
+export async function callByokAI(ai, systemPrompt, messages) {
   if (ai.provider === 'gemini') {
     const model = encodeURIComponent(ai.model || 'gemini-2.5-flash');
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;

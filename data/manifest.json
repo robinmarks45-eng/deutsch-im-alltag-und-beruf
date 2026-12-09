@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
+  "version": "2.8.0",
   "vocab_files": [
     "./data/vocab/everyday.json",
     "./data/vocab/everyday-2.json",
@@ -68,5 +68,6 @@
   "speaking_file": "./data/speaking.json",
   "roleplays_file": "./data/roleplays.json",
   "daily_file": "./data/daily.json",
-  "texts_file": "./data/texts.json"
+  "texts_file": "./data/texts.json",
+  "ward_file": "./data/ward.json"
 }

@@ -42,6 +42,7 @@ export function defaultProgress() {
     genus: {},                // Der·Die·Das drill: id -> {a:[right,wrong], p:[right,wrong], t}
     texts: {},                // Listening / Reading / Writing: id -> {best:[right,total], draft, t}
     reports: {},              // mistake reports: id -> {fields:[], fix, note, t}
+    ward: {},                 // Practice → Ward German: grammar topic / abbreviation / 'nums' -> {best:[right,total] | k,m, t}
     streak: { current: 0, lastActiveDate: null },
     lastExport: 0
   };
@@ -76,6 +77,7 @@ function mergeWithDefaults(parsed) {
     genus: p.genus && typeof p.genus === 'object' ? p.genus : {},
     reports: p.reports && typeof p.reports === 'object' && !Array.isArray(p.reports) ? p.reports : {},
     texts: p.texts && typeof p.texts === 'object' && !Array.isArray(p.texts) ? p.texts : {},
+    ward: p.ward && typeof p.ward === 'object' && !Array.isArray(p.ward) ? p.ward : {},
     streak: p.streak && typeof p.streak === 'object' ? { ...def.streak, ...p.streak } : def.streak
   };
 }
@@ -201,6 +203,7 @@ export function validateAndImportProgress(rawText, currentProg, mode = 'merge') 
   out.genus = mergeGenus(out.genus, incoming.genus);
   out.reports = mergeReports(out.reports, incoming.reports);
   out.texts = mergeTexts(out.texts, incoming.texts);
+  out.ward = mergeTexts(out.ward, incoming.ward); // same rule: the newer record per id wins
   if ((incoming.streak.lastActiveDate || '') > (out.streak.lastActiveDate || '')) out.streak = incoming.streak;
   saveProgress(out);
   return out;

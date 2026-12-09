@@ -1,7 +1,7 @@
 // Service worker: network-first for everything on this origin, cache as the offline fallback.
 // With network-first there is no need to bump a version for every content change: online users
 // always get the newest files, offline users get the last copy they saw.
-const CACHE_NAME = 'dab-cache-v18';
+const CACHE_NAME = 'dab-cache-v19';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -32,6 +32,8 @@ const CORE_ASSETS = [
   './js/reports.js',
   './js/texts.js',
   './js/ui-texts.js',
+  './js/ward.js',
+  './js/ui-ward.js',
   './data/manifest.json',
   './data/vocab/everyday.json',
   './data/vocab/everyday-2.json',
@@ -97,14 +99,31 @@ const CORE_ASSETS = [
   './data/speaking.json',
   './data/roleplays.json',
   './data/daily.json',
-  './data/texts.json'
+  './data/texts.json',
+  './data/ward.json'
 ];
 const NETWORK_TIMEOUT_MS = 4000;
 
+// Install caches the files one by one: with cache.addAll a single failed download (a flaky connection
+// during the 12 MB of vocabulary) would abort the whole install. A file that fails here is copied from
+// the previous cache if it is there, and is cached anyway the next time it is fetched online.
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting())
-  );
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    const failed = [];
+    await Promise.all(CORE_ASSETS.map(async (url) => {
+      try {
+        const res = await fetch(url, { cache: 'no-cache' });
+        if (!res.ok) throw new Error(String(res.status));
+        await cache.put(url, res);
+      } catch (e) { failed.push(url); }
+    }));
+    for (const url of failed) {
+      const old = await caches.match(url);
+      if (old) await cache.put(url, old);
+    }
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (event) => {

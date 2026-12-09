@@ -2775,6 +2775,142 @@
           "explain_my": "Spontaneität ကို ကြိုစီစဉ်ရတယ်ဆိုတာ ဟာသ/ironisch။"
         }
       ]
+    },
+    {
+      "id": "rt-41",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Merkblatt: Schweigepflicht und Datenschutz auf Station",
+      "title_my": "လက်ကမ်းစာ – လျှို့ဝှက်ချက်ထိန်းသိမ်းရေးနှင့် ဒေတာကာကွယ်ရေး",
+      "paragraphs": [
+        "Übungstext (fiktiv). Alles, was Sie bei der Arbeit über Patientinnen und Patienten erfahren, unterliegt der Schweigepflicht. Das gilt auch gegenüber Angehörigen, Nachbarn und Freunden – und auch nach Dienstende.",
+        "Auskünfte am Telefon geben Sie nur, wenn Sie sicher wissen, wer anruft, und wenn der Patient zugestimmt hat. Im Zweifel bitten Sie um einen Rückruf oder verweisen an die behandelnde Ärztin. Diagnosen und Befunde erklärt grundsätzlich der ärztliche Dienst.",
+        "Patientendaten dürfen nicht über private Messenger oder private E-Mail-Konten verschickt werden. Fotos von Wunden werden nur mit den dafür vorgesehenen Geräten und mit Einwilligung gemacht.",
+        "Bildschirme im Stationszimmer werden gesperrt, wenn Sie den Platz verlassen. Übergaben im Flur oder im Aufzug vermeiden Sie, weil Unbeteiligte zuhören können. Verstöße können arbeitsrechtliche und strafrechtliche Folgen haben."
+      ],
+      "summary_my": "အလုပ်မှာ လူနာအကြောင်း သိရသမျှ လျှို့ဝှက်ထားရမယ်၊ ဆွေမျိုး၊ အိမ်နီးချင်း၊ သူငယ်ချင်းကိုလည်း မပြောရ၊ အလုပ်ချိန်ပြီးရင်လည်း မပြောရ။ ဖုန်းမှာ ဘယ်သူလဲ သေချာသိပြီး လူနာ သဘောတူမှ ပြော၊ မသေချာရင် ပြန်ခေါ်ခိုင်း ဒါမှမဟုတ် ဆရာဝန်ဆီ လွှဲ။ ရောဂါနဲ့ စစ်ဆေးချက်ကို ဆရာဝန်က ရှင်းပြတယ်။ ကိုယ်ပိုင် messenger/email နဲ့ လူနာဒေတာ မပို့ရ၊ ဒဏ်ရာဓာတ်ပုံကို သတ်မှတ်ထားတဲ့ ကိရိယာနဲ့ သဘောတူမှ ရိုက်။ နေရာက ထွက်ရင် screen lock လုပ်၊ စင်္ကြံ/ဓာတ်လှေကားထဲ handover မလုပ်နဲ့။ ချိုးဖောက်ရင် အလုပ်နဲ့ ဥပဒေ အရေးယူခံရနိုင်တယ်။",
+      "glossary": [
+        {
+          "de": "die Schweigepflicht",
+          "en": "duty of confidentiality",
+          "my": "လျှို့ဝှက်ချက် ထိန်းသိမ်းရမည့် တာဝန်"
+        },
+        {
+          "de": "die Auskunft",
+          "en": "information (given on request)",
+          "my": "သတင်းအချက်အလက် ပေးခြင်း"
+        },
+        {
+          "de": "die Einwilligung",
+          "en": "consent",
+          "my": "သဘောတူခွင့်ပြုချက်"
+        },
+        {
+          "de": "der Verstoß",
+          "en": "violation",
+          "my": "ချိုးဖောက်မှု"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann dürfen Sie am Telefon Auskunft geben?",
+          "options": [
+            "Immer, wenn Angehörige anrufen",
+            "Wenn Sie wissen, wer anruft, und der Patient zugestimmt hat",
+            "Nur nach Dienstende"
+          ],
+          "answer": 1,
+          "explain_my": "ခေါ်သူကို သေချာသိပြီး လူနာ သဘောတူမှ။"
+        },
+        {
+          "q": "Wer erklärt Diagnosen und Befunde?",
+          "options": [
+            "Die Pflege",
+            "Der ärztliche Dienst",
+            "Die Verwaltung"
+          ],
+          "answer": 1,
+          "explain_my": "ဆရာဝန်က ရှင်းပြတယ်။"
+        },
+        {
+          "q": "Warum soll man keine Übergabe im Aufzug machen?",
+          "options": [
+            "Weil es zu laut ist",
+            "Weil Unbeteiligte zuhören können",
+            "Weil es verboten ist zu sprechen"
+          ],
+          "answer": 1,
+          "explain_my": "မဆိုင်သူတွေ ကြားနိုင်လို့။"
+        }
+      ]
+    },
+    {
+      "id": "rt-42",
+      "domain": "medical",
+      "cefr": "B2",
+      "title": "Bluttransfusion: Was die Pflege beachtet",
+      "title_my": "သွေးသွင်းခြင်း – သူနာပြု သတိထားရမည့်အချက်များ",
+      "paragraphs": [
+        "Übungstext (fiktiv). Die Transfusion ordnet die Ärztin an; sie führt auch den Bedside-Test direkt am Bett durch und leitet die Transfusion ein. Die Pflege bereitet vor, prüft mit und beobachtet den Patienten. Es gelten immer die Regeln des eigenen Hauses.",
+        "Vor dem Anschließen wird verglichen, ob Name, Geburtsdatum, Blutgruppe und Konservennummer auf Konserve, Begleitschein und Patientenarmband übereinstimmen. Stimmt etwas nicht, wird die Konserve nicht angeschlossen.",
+        "Besonders in den ersten Minuten kann es zu einer Transfusionsreaktion kommen. Warnzeichen sind Schüttelfrost, Fieber, Unruhe, Atemnot, Rückenschmerzen oder ein Blutdruckabfall. Deshalb werden die Vitalzeichen vor, während und nach der Transfusion kontrolliert.",
+        "Bei einem Verdacht wird die Transfusion sofort gestoppt, der Zugang bleibt offen, und die Ärztin wird gerufen. Konserve und Begleitschein werden aufbewahrt, alles wird dokumentiert."
+      ],
+      "summary_my": "သွေးသွင်းဖို့ ဆရာဝန်က အမိန့်ပေးပြီး ကုတင်ဘေးမှာ Bedside-Test ကို ဆရာဝန်ကိုယ်တိုင် လုပ်ကာ စတင်တယ်။ သူနာပြုက ပြင်ဆင်၊ အတူစစ်ဆေး၊ လူနာကို စောင့်ကြည့်တယ်။ ဆေးရုံ့ကိုယ်ပိုင် စည်းမျဉ်း အမြဲ ဦးစားပေး။ မချိတ်ခင် နာမည်၊ မွေးနေ့၊ သွေးအုပ်စု၊ အိတ်နံပါတ်တို့ သွေးအိတ်၊ လိုက်ပါစာရွက်၊ လက်ပတ် သုံးခုမှာ ကိုက်မကိုက် စစ်၊ မကိုက်ရင် မချိတ်ရ။ အစပိုင်း မိနစ်တွေမှာ တုံ့ပြန်မှု ဖြစ်နိုင်တယ်: ချမ်းတုန်၊ အဖျား၊ ဂနာမငြိမ်၊ အသက်ရှူခက်၊ ကျောနာ၊ သွေးပေါင်ကျ။ ဒါကြောင့် အရင်၊ အတွင်း၊ အပြီး vital signs စစ်။ သံသယရှိရင် ချက်ချင်း ရပ်၊ လမ်းကြောင်း ဖွင့်ထား၊ ဆရာဝန်ခေါ်၊ အိတ်နဲ့ စာရွက် သိမ်းထား၊ အားလုံး မှတ်တမ်းတင်။",
+      "glossary": [
+        {
+          "de": "die Blutkonserve",
+          "en": "unit of blood",
+          "my": "သွေးအိတ်"
+        },
+        {
+          "de": "der Begleitschein",
+          "en": "accompanying form",
+          "my": "လိုက်ပါစာရွက်"
+        },
+        {
+          "de": "der Schüttelfrost",
+          "en": "chills with shivering",
+          "my": "ချမ်းတုန်ခြင်း"
+        },
+        {
+          "de": "übereinstimmen",
+          "en": "to match",
+          "my": "ကိုက်ညီသည်"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer führt den Bedside-Test durch?",
+          "options": [
+            "Die Pflegekraft allein",
+            "Die Ärztin",
+            "Das Labor"
+          ],
+          "answer": 1,
+          "explain_my": "ဆရာဝန်က ကုတင်ဘေးမှာ လုပ်တယ်။"
+        },
+        {
+          "q": "Was passiert, wenn die Daten nicht übereinstimmen?",
+          "options": [
+            "Man schließt die Konserve trotzdem an",
+            "Die Konserve wird nicht angeschlossen",
+            "Man ändert den Begleitschein"
+          ],
+          "answer": 1,
+          "explain_my": "မကိုက်ရင် မချိတ်ရ။"
+        },
+        {
+          "q": "Was tun Sie bei Schüttelfrost während der Transfusion?",
+          "options": [
+            "Langsamer laufen lassen",
+            "Sofort stoppen, Zugang offen lassen, Ärztin rufen",
+            "Bis zum Ende warten"
+          ],
+          "answer": 1,
+          "explain_my": "ချက်ချင်း ရပ်၊ လမ်းကြောင်းဖွင့်ထား၊ ဆရာဝန်ခေါ်။"
+        }
+      ]
     }
   ],
   "writing": [
@@ -2795,7 +2931,8 @@
         "Könnten Sie bitte",
         "Vielen Dank im Voraus"
       ],
-      "model": "Liebe Frau Weber,\n\nich möchte Ihnen mitteilen, dass ich meinen Frühdienst am 14. Dezember mit Frau Klein getauscht habe. Ich habe an diesem Tag einen Termin bei der Ausländerbehörde, den ich nicht verschieben kann. Frau Klein übernimmt meinen Frühdienst, und ich arbeite dafür am 18. Dezember ihren Spätdienst.\n\nKönnten Sie bitte den Dienstplan entsprechend ändern? Vielen Dank im Voraus.\n\nViele Grüße\nYamin Ei"
+      "model": "Liebe Frau Weber,\n\nich möchte Ihnen mitteilen, dass ich meinen Frühdienst am 14. Dezember mit Frau Klein getauscht habe. Ich habe an diesem Tag einen Termin bei der Ausländerbehörde, den ich nicht verschieben kann. Frau Klein übernimmt meinen Frühdienst, und ich arbeite dafür am 18. Dezember ihren Spätdienst.\n\nKönnten Sie bitte den Dienstplan entsprechend ändern? Vielen Dank im Voraus.\n\nViele Grüße\nYamin Ei",
+      "kind": "letter"
     },
     {
       "id": "wt-02",
@@ -2815,7 +2952,8 @@
         "informiert",
         "Sturzprotokoll"
       ],
-      "model": "Pat. um 02:40 Uhr neben dem Bett sitzend aufgefunden, wollte nach eigener Aussage allein zur Toilette gehen. Pat. wach, orientiert, gibt Schmerzen an der linken Hüfte an (NRS 3). Vitalzeichen stabil, keine sichtbaren Verletzungen, Bewegung beider Beine möglich. Mit zwei Pflegekräften ins Bett mobilisiert. Diensthabender Arzt um 02:50 Uhr informiert, Untersuchung erfolgt. Klingel in Reichweite gelegt, Pat. erneut auf Klingel hingewiesen. Sturzprotokoll ausgefüllt."
+      "model": "Pat. um 02:40 Uhr neben dem Bett sitzend aufgefunden, wollte nach eigener Aussage allein zur Toilette gehen. Pat. wach, orientiert, gibt Schmerzen an der linken Hüfte an (NRS 3). Vitalzeichen stabil, keine sichtbaren Verletzungen, Bewegung beider Beine möglich. Mit zwei Pflegekräften ins Bett mobilisiert. Diensthabender Arzt um 02:50 Uhr informiert, Untersuchung erfolgt. Klingel in Reichweite gelegt, Pat. erneut auf Klingel hingewiesen. Sturzprotokoll ausgefüllt.",
+      "kind": "doc"
     },
     {
       "id": "wt-03",
@@ -2836,7 +2974,8 @@
         "Mietminderung",
         "Mit freundlichen Grüßen"
       ],
-      "model": "Sehr geehrte Damen und Herren,\n\nin meiner Wohnung (Bahnhofstraße 12, 2. OG links) ist die Heizung bereits mehrfach ausgefallen, zuletzt am 2. und am 6. Dezember. Seit gestern Abend ist die Wohnung wieder kalt; die Raumtemperatur liegt bei etwa 15 Grad.\n\nIch bitte Sie, den Schaden bis spätestens 12. Dezember dauerhaft beheben zu lassen. Sollte die Heizung bis dahin nicht zuverlässig funktionieren, behalte ich mir eine Mietminderung vor.\n\nFür eine kurze Bestätigung bin ich Ihnen dankbar.\n\nMit freundlichen Grüßen\nYamin Ei"
+      "model": "Sehr geehrte Damen und Herren,\n\nin meiner Wohnung (Bahnhofstraße 12, 2. OG links) ist die Heizung bereits mehrfach ausgefallen, zuletzt am 2. und am 6. Dezember. Seit gestern Abend ist die Wohnung wieder kalt; die Raumtemperatur liegt bei etwa 15 Grad.\n\nIch bitte Sie, den Schaden bis spätestens 12. Dezember dauerhaft beheben zu lassen. Sollte die Heizung bis dahin nicht zuverlässig funktionieren, behalte ich mir eine Mietminderung vor.\n\nFür eine kurze Bestätigung bin ich Ihnen dankbar.\n\nMit freundlichen Grüßen\nYamin Ei",
+      "kind": "letter"
     },
     {
       "id": "wt-04",
@@ -2855,7 +2994,8 @@
         "Dagegen spricht allerdings",
         "Ich schlage … vor"
       ],
-      "model": "Meines Erachtens sollten wir die Übergabe am Bett zumindest ausprobieren. Dafür spricht vor allem, dass wir den Patienten direkt sehen und Fragen sofort klären können; außerdem fühlen sich die Patienten einbezogen. Dagegen spricht allerdings, dass in Mehrbettzimmern nicht alles vor anderen besprochen werden kann. Ich schlage deshalb vor, die Übergabe vier Wochen lang am Bett zu machen und sensible Informationen weiterhin kurz im Stationszimmer zu ergänzen. Danach könnten wir gemeinsam auswerten, ob es sich bewährt hat."
+      "model": "Meines Erachtens sollten wir die Übergabe am Bett zumindest ausprobieren. Dafür spricht vor allem, dass wir den Patienten direkt sehen und Fragen sofort klären können; außerdem fühlen sich die Patienten einbezogen. Dagegen spricht allerdings, dass in Mehrbettzimmern nicht alles vor anderen besprochen werden kann. Ich schlage deshalb vor, die Übergabe vier Wochen lang am Bett zu machen und sensible Informationen weiterhin kurz im Stationszimmer zu ergänzen. Danach könnten wir gemeinsam auswerten, ob es sich bewährt hat.",
+      "kind": "chat"
     },
     {
       "id": "wt-05",
@@ -2874,7 +3014,8 @@
         "aber",
         "Ich hoffe, du findest"
       ],
-      "model": "Hallo Anna, danke, dass du an mich gedacht hast! Samstag schaffe ich leider nicht, ich hatte jetzt sechs Dienste am Stück und brauche dringend einen freien Tag. Aber Sonntagnachmittag könnte ich kommen, falls dir das hilft. Ich hoffe, du findest jemanden für Samstag! Liebe Grüße, Yamin"
+      "model": "Hallo Anna, danke, dass du an mich gedacht hast! Samstag schaffe ich leider nicht, ich hatte jetzt sechs Dienste am Stück und brauche dringend einen freien Tag. Aber Sonntagnachmittag könnte ich kommen, falls dir das hilft. Ich hoffe, du findest jemanden für Samstag! Liebe Grüße, Yamin",
+      "kind": "chat"
     },
     {
       "id": "wt-06",
@@ -2894,7 +3035,8 @@
         "Was mir geholfen hat",
         "Mein Rat"
       ],
-      "model": "Meiner Erfahrung nach ist die Arbeit als Pflegekraft in Deutschland fachlich sehr gut organisiert: Es gibt klare Standards, moderne Geräte und regelmäßige Fortbildungen. Zwar war der Anfang schwer, vor allem wegen der Fachsprache und der vielen Dokumentation, aber nach einigen Monaten wurde vieles zur Routine. Schwierig finde ich bis heute den Personalmangel, der manchmal zu sehr anstrengenden Diensten führt, und den Dialekt mancher Patienten. Was mir geholfen hat, war eine feste Ansprechpartnerin im Team und ein Sprachkurs speziell für Pflege. Mein Rat: Lerne vor der Ausreise so viel Deutsch wie möglich, frage im Dienst ohne Scheu nach und suche dir Kontakte außerhalb der Arbeit."
+      "model": "Meiner Erfahrung nach ist die Arbeit als Pflegekraft in Deutschland fachlich sehr gut organisiert: Es gibt klare Standards, moderne Geräte und regelmäßige Fortbildungen. Zwar war der Anfang schwer, vor allem wegen der Fachsprache und der vielen Dokumentation, aber nach einigen Monaten wurde vieles zur Routine. Schwierig finde ich bis heute den Personalmangel, der manchmal zu sehr anstrengenden Diensten führt, und den Dialekt mancher Patienten. Was mir geholfen hat, war eine feste Ansprechpartnerin im Team und ein Sprachkurs speziell für Pflege. Mein Rat: Lerne vor der Ausreise so viel Deutsch wie möglich, frage im Dienst ohne Scheu nach und suche dir Kontakte außerhalb der Arbeit.",
+      "kind": "chat"
     },
     {
       "id": "wt-07",
@@ -2913,7 +3055,8 @@
         "Zählkontrolle vollständig",
         "keine Besonderheiten"
       ],
-      "model": "Lagerung in Rückenlage, rechtes Bein im Beinhalter. Fersen und Ellenbogen abgepolstert, Arme auf Armauslagern gesichert. Neutralelektrode am linken Oberschenkel, Haut vor und nach der OP intakt. Blutsperre durch Anästhesie dokumentiert. Zählkontrolle vollständig und korrekt. Kein Präparat. Intraoperativ keine Besonderheiten. Patient mit Verband an den Aufwachraum übergeben."
+      "model": "Lagerung in Rückenlage, rechtes Bein im Beinhalter. Fersen und Ellenbogen abgepolstert, Arme auf Armauslagern gesichert. Neutralelektrode am linken Oberschenkel, Haut vor und nach der OP intakt. Blutsperre durch Anästhesie dokumentiert. Zählkontrolle vollständig und korrekt. Kein Präparat. Intraoperativ keine Besonderheiten. Patient mit Verband an den Aufwachraum übergeben.",
+      "kind": "doc"
     },
     {
       "id": "wt-08",
@@ -2932,7 +3075,8 @@
         "für unser Team",
         "Ich würde mich über eine positive Rückmeldung freuen"
       ],
-      "model": "Sehr geehrte Frau Hartmann,\n\nich würde gern an der zweitägigen Fortbildung „Lagerung im OP“ teilnehmen, die am 12. und 13. März im Bildungszentrum in Gießen stattfindet. In den letzten Monaten habe ich häufig in der Unfallchirurgie gearbeitet, wo die Lagerung besonders anspruchsvoll ist. Ich glaube, dass das Wissen auch für unser Team nützlich wäre, deshalb könnte ich die Inhalte danach in einer kurzen Teambesprechung vorstellen.\n\nFür beide Tage habe ich bereits mit Herrn Roth gesprochen, der meine Dienste übernehmen würde.\n\nIch würde mich über eine positive Rückmeldung freuen.\n\nMit freundlichen Grüßen\nYamin Ei"
+      "model": "Sehr geehrte Frau Hartmann,\n\nich würde gern an der zweitägigen Fortbildung „Lagerung im OP“ teilnehmen, die am 12. und 13. März im Bildungszentrum in Gießen stattfindet. In den letzten Monaten habe ich häufig in der Unfallchirurgie gearbeitet, wo die Lagerung besonders anspruchsvoll ist. Ich glaube, dass das Wissen auch für unser Team nützlich wäre, deshalb könnte ich die Inhalte danach in einer kurzen Teambesprechung vorstellen.\n\nFür beide Tage habe ich bereits mit Herrn Roth gesprochen, der meine Dienste übernehmen würde.\n\nIch würde mich über eine positive Rückmeldung freuen.\n\nMit freundlichen Grüßen\nYamin Ei",
+      "kind": "letter"
     },
     {
       "id": "wt-09",
@@ -2951,7 +3095,8 @@
         "begünstigt",
         "Vorschlag zur Vermeidung"
       ],
-      "model": "Was ist passiert: Bei der Vorbereitung eines Eingriffs wurde aus dem Regal ein Nahtmaterial entnommen, das in Größe und Farbe der Verpackung fast identisch mit dem angeforderten war. Die Verwechslung fiel erst beim Anreichen durch das Vorlesen der Beschriftung auf. Es handelte sich also um ein Beinahe-Ereignis, ein Schaden ist nicht entstanden.\n\nWas hat das Ereignis begünstigt: Beide Produkte lagern direkt nebeneinander im selben Fach. Zudem war es Spätdienst mit hohem Zeitdruck und der Saal war schlecht ausgeleuchtet.\n\nVorschlag zur Vermeidung: Ähnliche Produkte räumlich trennen und die Fächer mit gut lesbaren, farbigen Etiketten markieren. Außerdem wäre es sinnvoll, im Team daran zu erinnern, Verpackungen vor dem Öffnen laut vorzulesen."
+      "model": "Was ist passiert: Bei der Vorbereitung eines Eingriffs wurde aus dem Regal ein Nahtmaterial entnommen, das in Größe und Farbe der Verpackung fast identisch mit dem angeforderten war. Die Verwechslung fiel erst beim Anreichen durch das Vorlesen der Beschriftung auf. Es handelte sich also um ein Beinahe-Ereignis, ein Schaden ist nicht entstanden.\n\nWas hat das Ereignis begünstigt: Beide Produkte lagern direkt nebeneinander im selben Fach. Zudem war es Spätdienst mit hohem Zeitdruck und der Saal war schlecht ausgeleuchtet.\n\nVorschlag zur Vermeidung: Ähnliche Produkte räumlich trennen und die Fächer mit gut lesbaren, farbigen Etiketten markieren. Außerdem wäre es sinnvoll, im Team daran zu erinnern, Verpackungen vor dem Öffnen laut vorzulesen.",
+      "kind": "doc"
     },
     {
       "id": "wt-10",
@@ -2970,7 +3115,8 @@
         "Durch die Weiterbildung möchte ich",
         "Ich bin überzeugt, dass"
       ],
-      "model": "Meine bisherige Erfahrung im Operationsdienst stammt aus mehreren Jahren in einem großen Krankenhaus in Myanmar, wo ich überwiegend in der Allgemein- und Unfallchirurgie instrumentiert habe. Seit meiner Anerkennung arbeite ich im Zentral-OP in Wetzlar. Hier habe ich gelernt, wie wichtig standardisierte Abläufe, eine genaue Dokumentation und eine offene Kommunikation im Team sind.\n\nBesonders wichtig ist mir die Patientensicherheit. Ich habe erlebt, dass ein klar ausgesprochener Hinweis während des Team-Time-outs einen Fehler verhindern kann, und ich möchte selbst noch sicherer werden, solche Situationen zu erkennen und anzusprechen.\n\nDurch die Weiterbildung möchte ich mein Fachwissen vertiefen, insbesondere in der Endoprothetik und der minimalinvasiven Chirurgie, und später neue Kolleginnen einarbeiten. Ich bin überzeugt, dass ich meine internationale Erfahrung und meine Motivation gewinnbringend einbringen kann."
+      "model": "Meine bisherige Erfahrung im Operationsdienst stammt aus mehreren Jahren in einem großen Krankenhaus in Myanmar, wo ich überwiegend in der Allgemein- und Unfallchirurgie instrumentiert habe. Seit meiner Anerkennung arbeite ich im Zentral-OP in Wetzlar. Hier habe ich gelernt, wie wichtig standardisierte Abläufe, eine genaue Dokumentation und eine offene Kommunikation im Team sind.\n\nBesonders wichtig ist mir die Patientensicherheit. Ich habe erlebt, dass ein klar ausgesprochener Hinweis während des Team-Time-outs einen Fehler verhindern kann, und ich möchte selbst noch sicherer werden, solche Situationen zu erkennen und anzusprechen.\n\nDurch die Weiterbildung möchte ich mein Fachwissen vertiefen, insbesondere in der Endoprothetik und der minimalinvasiven Chirurgie, und später neue Kolleginnen einarbeiten. Ich bin überzeugt, dass ich meine internationale Erfahrung und meine Motivation gewinnbringend einbringen kann.",
+      "kind": "letter"
     },
     {
       "id": "wt-11",
@@ -2989,7 +3135,8 @@
         "einen neuen Termin",
         "Mit freundlichen Grüßen"
       ],
-      "model": "Sehr geehrte Damen und Herren,\n\nleider kann ich meinen Termin am Dienstag, den 9. Januar, um 10:30 Uhr nicht wahrnehmen, weil sich mein Dienstplan im Krankenhaus kurzfristig geändert hat. Meine Buchungsnummer lautet 4471-B.\n\nIch möchte Sie bitten, mir einen neuen Termin zu geben. Am besten passen mir Termine am Nachmittag ab 15 Uhr oder an einem Freitag.\n\nVielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nYamin Ei"
+      "model": "Sehr geehrte Damen und Herren,\n\nleider kann ich meinen Termin am Dienstag, den 9. Januar, um 10:30 Uhr nicht wahrnehmen, weil sich mein Dienstplan im Krankenhaus kurzfristig geändert hat. Meine Buchungsnummer lautet 4471-B.\n\nIch möchte Sie bitten, mir einen neuen Termin zu geben. Am besten passen mir Termine am Nachmittag ab 15 Uhr oder an einem Freitag.\n\nVielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nYamin Ei",
+      "kind": "letter"
     },
     {
       "id": "wt-12",
@@ -3008,7 +3155,8 @@
         "Einsicht in die Belege",
         "bis zum"
       ],
-      "model": "Sehr geehrter Herr Schneider,\n\nhiermit widerspreche ich der Nebenkostenabrechnung für das Jahr 2025, die ich am 2. Dezember erhalten habe.\n\nDie Heizkosten sind im Vergleich zum Vorjahr um fast 60 Prozent gestiegen, obwohl sich weder die Größe der Wohnung noch mein Heizverhalten verändert haben. Außerdem war ich wegen meiner Arbeit im Schichtdienst häufig tagsüber nicht zu Hause. Aus der Abrechnung geht für mich nicht hervor, wie dieser Anstieg zustande kommt.\n\nIch bitte Sie daher um Einsicht in die Belege, insbesondere in die Rechnungen des Energieversorgers und die Ablesewerte meiner Heizkörper. Bitte teilen Sie mir bis zum 31. Dezember mit, wann eine Einsicht möglich ist. Bis zur Klärung werde ich die Nachzahlung unter Vorbehalt zurückhalten.\n\nMit freundlichen Grüßen\nYamin Ei"
+      "model": "Sehr geehrter Herr Schneider,\n\nhiermit widerspreche ich der Nebenkostenabrechnung für das Jahr 2025, die ich am 2. Dezember erhalten habe.\n\nDie Heizkosten sind im Vergleich zum Vorjahr um fast 60 Prozent gestiegen, obwohl sich weder die Größe der Wohnung noch mein Heizverhalten verändert haben. Außerdem war ich wegen meiner Arbeit im Schichtdienst häufig tagsüber nicht zu Hause. Aus der Abrechnung geht für mich nicht hervor, wie dieser Anstieg zustande kommt.\n\nIch bitte Sie daher um Einsicht in die Belege, insbesondere in die Rechnungen des Energieversorgers und die Ablesewerte meiner Heizkörper. Bitte teilen Sie mir bis zum 31. Dezember mit, wann eine Einsicht möglich ist. Bis zur Klärung werde ich die Nachzahlung unter Vorbehalt zurückhalten.\n\nMit freundlichen Grüßen\nYamin Ei",
+      "kind": "letter"
     },
     {
       "id": "wt-13",
@@ -3027,7 +3175,8 @@
         "Bitte denkt daran",
         "Bei Fragen"
       ],
-      "model": "Hallo Spätdienst,\n\nin Saal 3 läuft noch die Hüft-TEP, voraussichtliches Ende gegen 15 Uhr. Saal 1 ist fertig und gereinigt. Das große Laparoskopie-Sieb ist noch in der AEMP und kommt laut Telefonat um 14:30 Uhr zurück. Die 30-Grad-Optik ist nachbestellt. Bitte denkt daran, dass der letzte Patient in Saal 2 eine Latexallergie hat, der Saal ist schon entsprechend vorbereitet.\n\nBei Fragen bin ich bis 15:30 Uhr erreichbar.\nYamin"
+      "model": "Hallo Spätdienst,\n\nin Saal 3 läuft noch die Hüft-TEP, voraussichtliches Ende gegen 15 Uhr. Saal 1 ist fertig und gereinigt. Das große Laparoskopie-Sieb ist noch in der AEMP und kommt laut Telefonat um 14:30 Uhr zurück. Die 30-Grad-Optik ist nachbestellt. Bitte denkt daran, dass der letzte Patient in Saal 2 eine Latexallergie hat, der Saal ist schon entsprechend vorbereitet.\n\nBei Fragen bin ich bis 15:30 Uhr erreichbar.\nYamin",
+      "kind": "doc"
     },
     {
       "id": "wt-14",
@@ -3046,7 +3195,8 @@
         "Davon würden",
         "Gern bin ich bereit"
       ],
-      "model": "Sehr geehrte Frau Hartmann,\n\nmir ist aufgefallen, dass neue Kolleginnen, vor allem aus dem Ausland, in den ersten Wochen oft mit wechselnden Ansprechpartnerinnen arbeiten. Dadurch bekommen sie unterschiedliche Informationen, und viele trauen sich nicht, mehrmals dieselbe Frage zu stellen.\n\nKonkret schlage ich vor, für jede neue Kollegin für die ersten acht Wochen eine feste Mentorin zu benennen. Zusätzlich könnten wir eine kurze Liste mit den wichtigsten Begriffen und Abläufen in unserem OP erstellen, zum Beispiel zur Patientenübernahme, zur Zählkontrolle und zum Sign-out.\n\nDavon würden nicht nur die neuen Kolleginnen profitieren, sondern das ganze Team, weil Fehler und Rückfragen abnehmen. Gern bin ich bereit, an der Begriffsliste mitzuarbeiten.\n\nMit freundlichen Grüßen\nYamin Ei"
+      "model": "Sehr geehrte Frau Hartmann,\n\nmir ist aufgefallen, dass neue Kolleginnen, vor allem aus dem Ausland, in den ersten Wochen oft mit wechselnden Ansprechpartnerinnen arbeiten. Dadurch bekommen sie unterschiedliche Informationen, und viele trauen sich nicht, mehrmals dieselbe Frage zu stellen.\n\nKonkret schlage ich vor, für jede neue Kollegin für die ersten acht Wochen eine feste Mentorin zu benennen. Zusätzlich könnten wir eine kurze Liste mit den wichtigsten Begriffen und Abläufen in unserem OP erstellen, zum Beispiel zur Patientenübernahme, zur Zählkontrolle und zum Sign-out.\n\nDavon würden nicht nur die neuen Kolleginnen profitieren, sondern das ganze Team, weil Fehler und Rückfragen abnehmen. Gern bin ich bereit, an der Begriffsliste mitzuarbeiten.\n\nMit freundlichen Grüßen\nYamin Ei",
+      "kind": "letter"
     },
     {
       "id": "wt-15",
@@ -3065,7 +3215,8 @@
         "Zwar … aber",
         "Statt"
       ],
-      "model": "Mit Interesse habe ich Ihren Artikel „Notlösung aus dem Ausland?“ gelesen. Als Pflegefachkraft aus Myanmar, die seit zwei Jahren in einem hessischen Krankenhaus arbeitet, möchte ich dazu Stellung nehmen.\n\nZwar ist es richtig, dass die Sprache am Anfang eine Hürde ist, aber das bedeutet nicht, dass wir weniger qualifiziert sind. Aus eigener Erfahrung kann ich sagen, dass viele meiner Kolleginnen aus dem Ausland jahrelange Berufserfahrung mitbringen, zum Beispiel in der Intensiv- oder OP-Pflege.\n\nStatt von einer Notlösung zu sprechen, sollten wir fragen, wie Integration im Team gelingen kann: durch gute Einarbeitung, Sprachförderung und gegenseitigen Respekt. Dann profitieren am Ende vor allem die Patientinnen und Patienten.\n\nYamin Ei, Wetzlar"
+      "model": "Mit Interesse habe ich Ihren Artikel „Notlösung aus dem Ausland?“ gelesen. Als Pflegefachkraft aus Myanmar, die seit zwei Jahren in einem hessischen Krankenhaus arbeitet, möchte ich dazu Stellung nehmen.\n\nZwar ist es richtig, dass die Sprache am Anfang eine Hürde ist, aber das bedeutet nicht, dass wir weniger qualifiziert sind. Aus eigener Erfahrung kann ich sagen, dass viele meiner Kolleginnen aus dem Ausland jahrelange Berufserfahrung mitbringen, zum Beispiel in der Intensiv- oder OP-Pflege.\n\nStatt von einer Notlösung zu sprechen, sollten wir fragen, wie Integration im Team gelingen kann: durch gute Einarbeitung, Sprachförderung und gegenseitigen Respekt. Dann profitieren am Ende vor allem die Patientinnen und Patienten.\n\nYamin Ei, Wetzlar",
+      "kind": "letter"
     },
     {
       "id": "wt-16",
@@ -3084,7 +3235,50 @@
         "Würde es",
         "Danke euch"
       ],
-      "model": "Hallo zusammen,\n\nab nächster Woche benutzen wir ja das neue Saug-Spül-System in Saal 4. Ich hatte noch keine Einweisung, weil ich beim Termin im Urlaub war. Könnte mir jemand das Gerät kurz zeigen, bevor ich damit eingeteilt bin? Würde es euch am Freitag nach dem Frühdienst passen, so gegen 14 Uhr? Eine halbe Stunde würde wahrscheinlich reichen.\n\nDanke euch!\nYamin"
+      "model": "Hallo zusammen,\n\nab nächster Woche benutzen wir ja das neue Saug-Spül-System in Saal 4. Ich hatte noch keine Einweisung, weil ich beim Termin im Urlaub war. Könnte mir jemand das Gerät kurz zeigen, bevor ich damit eingeteilt bin? Würde es euch am Freitag nach dem Frühdienst passen, so gegen 14 Uhr? Eine halbe Stunde würde wahrscheinlich reichen.\n\nDanke euch!\nYamin",
+      "kind": "chat"
+    },
+    {
+      "id": "wt-17",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "Meldung: Nadelstichverletzung",
+      "title_my": "အစီရင်ခံစာ – အပ်စူးဒဏ်ရာ",
+      "task": "Write a short e-mail to your ward manager and the occupational health service (Betriebsarzt): today during the late shift you pricked yourself with a used needle after a blood sample. Say when and how it happened, what you did straight away, and that you will come for the follow-up. Factual, no blame.",
+      "words": [
+        60,
+        110
+      ],
+      "chunks": [
+        "Hiermit melde ich",
+        "beim Entsorgen",
+        "Ich habe die Wunde",
+        "als Arbeitsunfall",
+        "Mit freundlichen Grüßen"
+      ],
+      "kind": "doc",
+      "model": "Sehr geehrte Frau Weber, sehr geehrter Herr Dr. Lang,\n\nhiermit melde ich eine Nadelstichverletzung. Heute, am 9. Dezember, habe ich mich um 16:40 Uhr in Zimmer 8 nach einer Blutentnahme beim Entsorgen der Kanüle in den linken Zeigefinger gestochen. Ich habe die Wunde sofort bluten lassen und desinfiziert und die Schichtleitung informiert. Der Patient hat einer Blutuntersuchung zugestimmt.\n\nBitte erfassen Sie den Vorfall als Arbeitsunfall. Ich komme morgen um 8 Uhr zur Nachsorge in die Sprechstunde.\n\nMit freundlichen Grüßen\nYamin Ei"
+    },
+    {
+      "id": "wt-18",
+      "domain": "work",
+      "cefr": "B2",
+      "title": "E-Mail: Überstunden ausgleichen",
+      "title_my": "E-Mail – အချိန်ပို ပြန်ယူခြင်း",
+      "task": "Write an e-mail to your ward manager: you have about 20 overtime hours from the last two months. Ask politely whether you can take two days off in January (give dates) to balance them, and offer an alternative.",
+      "words": [
+        60,
+        100
+      ],
+      "chunks": [
+        "Ich habe in den letzten",
+        "Überstunden",
+        "Wäre es möglich",
+        "Alternativ könnte ich",
+        "Vielen Dank für Ihre Rückmeldung"
+      ],
+      "kind": "letter",
+      "model": "Liebe Frau Weber,\n\nich habe in den letzten zwei Monaten etwa 20 Überstunden gesammelt, vor allem wegen der Krankheitsausfälle im November. Wäre es möglich, dass ich zwei davon am 15. und 16. Januar als freie Tage ausgleiche? Alternativ könnte ich auch Ende Januar freinehmen, wenn das für die Planung besser passt.\n\nVielen Dank für Ihre Rückmeldung.\n\nViele Grüße\nYamin Ei"
     }
   ],
   "note": "Practice texts written by Claude in December 2026 (fictional, marked Übungstext). Not checked by a native speaker.",
