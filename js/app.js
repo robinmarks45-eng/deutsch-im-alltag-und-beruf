@@ -20,6 +20,7 @@ const state = {
   speaking: { discourse: [], repair: [], prompts: [] },
   roleplays: [],
   texts: { reading: [], writing: [] },
+  ward: { abbreviations: [], grammar: [], registers: [] },
   progress: loadProgress(),
   ready: false
 };
@@ -112,6 +113,7 @@ function makeCtx() {
     speaking: state.speaking,
     roleplays: state.roleplays,
     texts: state.texts,
+    ward: state.ward,
     progress: state.progress,
     navigate,
     refresh: renderCurrentView,
@@ -230,6 +232,10 @@ async function loadData() {
   // Listening / Reading / Writing texts are optional, like the Daily list.
   if (manifest.texts_file) {
     try { state.texts = await fetchJSON(manifest.texts_file); } catch (e) { console.warn('Texts not loaded:', e); }
+  }
+  // Ward German (abbreviations, grammar, register) is optional too.
+  if (manifest.ward_file) {
+    try { state.ward = await fetchJSON(manifest.ward_file); } catch (e) { console.warn('Ward German not loaded:', e); }
   }
   // The Daily 30 list is optional: a missing or broken file must not stop the rest of the app.
   if (manifest.daily_file) {

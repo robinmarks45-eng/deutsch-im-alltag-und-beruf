@@ -2124,5 +2124,236 @@
         "my": "သန်းခေါင်ကစပြီး ဘာမှမစားရ၊ ရေကြည်ကို မနက် ၆ နာရီအထိ သောက်လို့ရတယ်။"
       }
     ]
+  },
+  {
+    "id": "dlg-033",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Finding an Unresponsive Patient (Resuscitation Call)",
+    "title_de": "Notfall auf Station: Reanimation",
+    "situation": "Night shift. You find fictional patient Herr Krämer (Room 6) unresponsive and not breathing normally. You call for help, a colleague starts the alarm, the resuscitation team arrives and you hand over in one breath. Your ward’s own emergency number and algorithm come first.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Ich brauche Hilfe in Zimmer 6",
+      "Bitte Reanimationsalarm auslösen",
+      "Ich beginne mit der Herzdruckmassage",
+      "Seit etwa"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Herr Krämer? Herr Krämer, hören Sie mich? – Keine Reaktion, keine normale Atmung.",
+        "en": "Mr Krämer? Mr Krämer, can you hear me? – No response, no normal breathing.",
+        "my": "Herr Krämer? ကြားလား? – တုံ့ပြန်မှု မရှိ၊ ပုံမှန် အသက်မရှူ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich brauche Hilfe in Zimmer 6! Sofort!",
+        "en": "I need help in Room 6! Now!",
+        "my": "အခန်း ၆ မှာ အကူအညီ လိုတယ်! ချက်ချင်း!"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Ich komme! Was ist los?",
+        "en": "I’m coming! What’s going on?",
+        "my": "လာပြီ! ဘာဖြစ်တာလဲ?"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Er ist bewusstlos und atmet nicht normal. Bitte Reanimationsalarm auslösen und den Notfallwagen mit Defi bringen.",
+        "en": "He is unconscious and not breathing normally. Please trigger the resuscitation alarm and bring the crash trolley with the defibrillator.",
+        "my": "သတိလစ်နေပြီး ပုံမှန် အသက်မရှူဘူး။ Reanimation alarm ခေါ်ပြီး Defi ပါတဲ့ အရေးပေါ်လှည်း ယူလာပေးပါ။"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Alarm ist raus, ich hole den Wagen.",
+        "en": "The alarm is out, I’m getting the trolley.",
+        "my": "Alarm ခေါ်ပြီးပြီ၊ လှည်း သွားယူမယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ich beginne mit der Herzdruckmassage. Eins, zwei, drei …",
+        "en": "I’m starting chest compressions. One, two, three …",
+        "my": "ရင်ဘတ် ဖိနှိပ်မှု စလုပ်မယ်။ တစ်၊ နှစ်၊ သုံး …"
+      },
+      {
+        "speaker": "Kollegin",
+        "de": "Defi ist da, ich klebe die Elektroden. Soll ich übernehmen?",
+        "en": "The defibrillator is here, I’m sticking on the pads. Shall I take over?",
+        "my": "Defi ရောက်ပြီ၊ electrode ကပ်နေတယ်။ ကျွန်မ လဲလုပ်ရမလား?"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Ja, nach dem nächsten Zyklus wechseln wir. – Jetzt du.",
+        "en": "Yes, we swap after the next cycle. – Your turn now.",
+        "my": "ဟုတ်၊ နောက်တစ်ပတ်ပြီးရင် လဲမယ်။ – အခု နင့်အလှည့်။"
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Reanimationsteam. Was ist passiert?",
+        "en": "Resuscitation team. What happened?",
+        "my": "Reanimation အဖွဲ့ပါ။ ဘာဖြစ်တာလဲ?"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Herr Krämer, 74, zweiter Tag nach Hüft-OP. Seit etwa vier Minuten bewusstlos ohne normale Atmung, Herzdruckmassage seit drei Minuten, Defi ist angeschlossen, noch kein Schock.",
+        "en": "Mr Krämer, 74, day two after hip surgery. Unconscious without normal breathing for about four minutes, chest compressions for three minutes, defibrillator attached, no shock yet.",
+        "my": "Herr Krämer၊ အသက် ၇၄၊ တင်ပါးဆုံရိုး ခွဲစိတ်ပြီး ဒုတိယနေ့။ လေးမိနစ်လောက် သတိလစ်၊ ပုံမှန် အသက်မရှူ၊ ရင်ဘတ်ဖိတာ သုံးမိနစ်၊ Defi တပ်ပြီး၊ shock မပေးရသေး။"
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Danke. Wir übernehmen. Bitte holen Sie die Akte und dokumentieren Sie die Zeiten.",
+        "en": "Thank you. We’ll take over. Please get the chart and document the times.",
+        "my": "ကျေးဇူး။ ကျွန်တော်တို့ လွှဲယူမယ်။ မှတ်တမ်းဖိုင် ယူပြီး အချိန်တွေ မှတ်ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-034",
+    "domain": "medical",
+    "cefr": "B2",
+    "title": "Blood Transfusion: Checking and Observing",
+    "title_de": "Bluttransfusion: Kontrolle und Überwachung",
+    "situation": "Fictional patient Frau Albers (Room 3) gets a red cell unit. The doctor does the bedside test and starts the transfusion; you check identity with her and observe the patient. Your hospital’s transfusion rules come first.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Können Sie mir bitte Ihren Namen und Ihr Geburtsdatum sagen",
+      "Die Konserve stimmt mit",
+      "melden Sie sich bitte sofort",
+      "Ich messe in einer Viertelstunde"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Frau Albers, Sie bekommen gleich eine Blutkonserve. Können Sie mir bitte Ihren Namen und Ihr Geburtsdatum sagen?",
+        "en": "Mrs Albers, you are about to get a unit of blood. Can you please tell me your name and date of birth?",
+        "my": "Frau Albers၊ ခဏနေ သွေးသွင်းမယ်။ နာမည်နဲ့ မွေးနေ့ ပြောပြပေးပါ။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Albers, Ingrid, 12. März 1951.",
+        "en": "Albers, Ingrid, 12 March 1951.",
+        "my": "Albers, Ingrid၊ ၁၉၅၁ မတ်လ ၁၂။"
+      },
+      {
+        "speaker": "Ärztin",
+        "de": "Danke. Der Bedside-Test ist gemacht, Blutgruppe A positiv.",
+        "en": "Thank you. The bedside test is done, blood group A positive.",
+        "my": "ကျေးဇူး။ Bedside test လုပ်ပြီးပြီ၊ သွေးအုပ်စု A positive။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Die Konserve stimmt mit dem Begleitschein und dem Patientenarmband überein: Name, Geburtsdatum und Konservennummer.",
+        "en": "The unit matches the accompanying form and the patient wristband: name, date of birth and unit number.",
+        "my": "သွေးအိတ်က လိုက်ပါစာရွက်နဲ့ လူနာလက်ပတ်နဲ့ ကိုက်တယ်: နာမည်၊ မွေးနေ့၊ အိတ်နံပါတ်။"
+      },
+      {
+        "speaker": "Ärztin",
+        "de": "Gut. Ich schließe sie jetzt an und bleibe am Anfang hier.",
+        "en": "Good. I’m connecting it now and will stay here at the start.",
+        "my": "ကောင်းပြီ။ အခု ချိတ်မယ်၊ အစပိုင်း ဒီမှာ နေမယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Frau Albers, melden Sie sich bitte sofort, wenn Ihnen kalt wird, Sie zittern, Atemnot oder Rückenschmerzen bekommen.",
+        "en": "Mrs Albers, please tell us immediately if you feel cold, start shivering, get short of breath or back pain.",
+        "my": "Frau Albers၊ ချမ်းလာရင်၊ တုန်လာရင်၊ အသက်ရှူခက်ရင် ဒါမှမဟုတ် ကျောနာရင် ချက်ချင်း ပြောပါ။"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Mache ich. Wie lange dauert das?",
+        "en": "I will. How long does it take?",
+        "my": "ပြောပါ့မယ်။ ဘယ်လောက်ကြာမလဲ?"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Etwa ein bis zwei Stunden. Ich messe in einer Viertelstunde wieder Blutdruck, Puls und Temperatur.",
+        "en": "About one to two hours. I’ll measure blood pressure, pulse and temperature again in a quarter of an hour.",
+        "my": "တစ်နာရီကနေ နှစ်နာရီလောက်။ ၁၅ မိနစ်နေရင် သွေးပေါင်၊ သွေးခုန်၊ အပူချိန် ပြန်တိုင်းမယ်။"
+      },
+      {
+        "speaker": "Ärztin",
+        "de": "Bei einer Reaktion bitte sofort stoppen, den Zugang offen lassen und mich anrufen.",
+        "en": "If there is a reaction, please stop at once, keep the line open and call me.",
+        "my": "တုံ့ပြန်မှု ဖြစ်ရင် ချက်ချင်း ရပ်၊ ပိုက်လမ်းကြောင်း ဖွင့်ထား၊ ကျွန်မကို ဖုန်းဆက်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Verstanden: stoppen, Zugang offen lassen, Sie anrufen.",
+        "en": "Understood: stop, keep the line open, call you.",
+        "my": "နားလည်ပါပြီ: ရပ်မယ်၊ လမ်းကြောင်း ဖွင့်ထားမယ်၊ ဆရာမကို ဖုန်းဆက်မယ်။"
+      }
+    ]
+  },
+  {
+    "id": "dlg-035",
+    "domain": "medical",
+    "cefr": "B1",
+    "title": "A Patient Refuses to Get Up",
+    "title_de": "Ein Patient möchte nicht aufstehen",
+    "situation": "Day one after abdominal surgery. Fictional patient Herr Özdemir is supposed to get up for the first time but refuses. You find out why, explain calmly and agree on a plan, without pressure.",
+    "learner_role": "Pflegekraft",
+    "key_phrases": [
+      "Darf ich fragen, warum",
+      "Das verstehe ich",
+      "Wie wäre es, wenn",
+      "Ich sage der Ärztin Bescheid"
+    ],
+    "lines": [
+      {
+        "speaker": "Pflegekraft",
+        "de": "Guten Morgen, Herr Özdemir. Heute würden wir gern zum ersten Mal mit Ihnen aufstehen.",
+        "en": "Good morning, Mr Özdemir. Today we would like to get you up for the first time.",
+        "my": "မင်္ဂလာနံနက်ခင်းပါ Herr Özdemir။ ဒီနေ့ ပထမဆုံး အတူတူ ထကြည့်ချင်တယ်။"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Nein, heute nicht. Ich bleibe liegen.",
+        "en": "No, not today. I’m staying in bed.",
+        "my": "မထချင်ဘူး၊ ဒီနေ့ မဟုတ်ဘူး။ အိပ်ပဲ နေမယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Darf ich fragen, warum Sie heute nicht aufstehen möchten?",
+        "en": "May I ask why you don’t want to get up today?",
+        "my": "ဘာလို့ ဒီနေ့ မထချင်တာလဲ မေးလို့ရမလား?"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Ich habe Angst, dass die Naht aufgeht. Und es tut weh.",
+        "en": "I’m afraid the stitches will open. And it hurts.",
+        "my": "ချုပ်ရိုး ပြဲမှာ ကြောက်တယ်။ ပြီးတော့ နာတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Das verstehe ich. Die Naht hält das aus, und Bewegung schützt Sie vor Thrombose und Lungenentzündung.",
+        "en": "I understand. The stitches can take it, and moving protects you from thrombosis and pneumonia.",
+        "my": "နားလည်ပါတယ်။ ချုပ်ရိုးက ခံနိုင်ပါတယ်၊ လှုပ်ရှားတာက သွေးခဲတာနဲ့ အဆုတ်ရောင်တာကို ကာကွယ်ပေးတယ်။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Wie wäre es, wenn Sie zuerst ein Schmerzmittel bekommen und wir es in einer halben Stunde versuchen?",
+        "en": "How about you get a painkiller first and we try in half an hour?",
+        "my": "အရင် အကိုက်အခဲပျောက်ဆေး သောက်ပြီး နာရီဝက်နေမှ စမ်းကြည့်ရင် ဘယ်လိုလဲ?"
+      },
+      {
+        "speaker": "Patient",
+        "de": "Na gut. Aber nur bis zum Stuhl.",
+        "en": "All right. But only as far as the chair.",
+        "my": "ကောင်းပြီ။ ဒါပေမဲ့ ကုလားထိုင်အထိပဲ။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Einverstanden. Ich halte Ihren Bauch mit einem Kissen, dann zieht es weniger.",
+        "en": "Agreed. I’ll support your belly with a pillow, then it pulls less.",
+        "my": "သဘောတူတယ်။ ဗိုက်ကို ခေါင်းအုံးနဲ့ ထိန်းပေးမယ်၊ ဒါဆို သိပ်မဆွဲဘူး။"
+      },
+      {
+        "speaker": "Pflegekraft",
+        "de": "Wenn Sie später doch nicht möchten, ist das in Ordnung. Ich sage der Ärztin Bescheid, damit sie mit Ihnen spricht.",
+        "en": "If you still don’t want to later, that’s all right. I’ll let the doctor know so she can talk with you.",
+        "my": "နောက်မှ မထချင်သေးရင်လည်း ရပါတယ်။ ဆရာဝန်မကို ပြောထားမယ်၊ သူ စကားလာပြောလိမ့်မယ်။"
+      }
+    ]
   }
 ]

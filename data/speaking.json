@@ -1235,6 +1235,102 @@
       "example_de": "Bewohnerin wirkt seit dem Mittag unruhiger als sonst, ruft häufig, Temperatur 37,9 °C, Hausarzt informiert.",
       "example_en": "Resident has seemed more restless than usual since noon, calls out often, temperature 37.9 °C, GP informed.",
       "note": "Care-report style: describe behaviour + measurable sign + what you did."
+    },
+    {
+      "id": "sp-d104",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ich brauche sofort Hilfe in Zimmer …!",
+      "en": "I need help in Room … right now!",
+      "my": "အခန်း … မှာ ချက်ချင်း အကူအညီ လိုတယ်!",
+      "example_de": "Ich brauche sofort Hilfe in Zimmer 6, Patient nicht ansprechbar!",
+      "example_en": "I need help in Room 6 at once, patient unresponsive!",
+      "note": "Name the room first; short and loud. No Konjunktiv in an emergency."
+    },
+    {
+      "id": "sp-d105",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Der Patient ist nicht ansprechbar.",
+      "en": "The patient is unresponsive.",
+      "my": "လူနာ ခေါ်လို့ မထူး။",
+      "example_de": "Der Patient ist nicht ansprechbar und atmet nicht normal.",
+      "example_en": "The patient is unresponsive and not breathing normally.",
+      "note": "ansprechbar = reacts when spoken to."
+    },
+    {
+      "id": "sp-d106",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Bitte Reanimationsalarm auslösen!",
+      "en": "Please trigger the resuscitation alarm!",
+      "my": "Reanimation alarm ခေါ်ပေးပါ!",
+      "example_de": "Bitte Reanimationsalarm auslösen und den Notfallwagen bringen!",
+      "example_en": "Please trigger the resuscitation alarm and bring the crash trolley!",
+      "note": "The number and the alarm system differ by hospital: learn yours on the first day."
+    },
+    {
+      "id": "sp-d107",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Ich übernehme die Herzdruckmassage.",
+      "en": "I’ll take over chest compressions.",
+      "my": "ရင်ဘတ်ဖိနှိပ်မှုကို ကျွန်မ လွှဲယူမယ်။",
+      "example_de": "Ich übernehme die Herzdruckmassage, du machst die Beatmung.",
+      "example_en": "I’ll take over compressions, you do the ventilation.",
+      "note": "Say who does what: clear roles prevent gaps."
+    },
+    {
+      "id": "sp-d108",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Starke Blutung aus der Wunde, bitte kommen Sie sofort!",
+      "en": "Heavy bleeding from the wound, please come at once!",
+      "my": "ဒဏ်ရာက သွေးအများကြီး ထွက်နေတယ်၊ ချက်ချင်း လာပေးပါ!",
+      "example_de": "Starke Blutung aus der Wunde in Zimmer 4, ich komprimiere, bitte kommen Sie sofort!",
+      "example_en": "Heavy bleeding from the wound in Room 4, I’m applying pressure, please come at once!",
+      "note": "Say what you are doing already (ich komprimiere)."
+    },
+    {
+      "id": "sp-d109",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Der Blutdruck fällt, aktuell … zu …",
+      "en": "Blood pressure is falling, currently … over …",
+      "my": "သွေးပေါင် ကျနေတယ်၊ အခု … / …",
+      "example_de": "Der Blutdruck fällt, aktuell 80 zu 45, Puls 128.",
+      "example_en": "Blood pressure is falling, currently 80 over 45, pulse 128.",
+      "note": "Numbers first, interpretation second."
+    },
+    {
+      "id": "sp-d110",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Wiederholen Sie bitte: …",
+      "en": "Please repeat back: …",
+      "my": "ပြန်ပြောပြပေးပါ: …",
+      "example_de": "Wiederholen Sie bitte: Transfusion gestoppt, Zugang offen, Ärztin kommt.",
+      "example_en": "Please repeat back: transfusion stopped, line open, doctor coming.",
+      "note": "Closed-loop communication: the other person repeats the order."
+    },
+    {
+      "id": "sp-d111",
+      "category": "Emergency (Notfall)",
+      "cefr": "B1",
+      "register": "neutral",
+      "de": "Stopp! Ich bitte um einen Team-Time-out.",
+      "en": "Stop! I’m asking for a team time-out.",
+      "my": "ရပ်ပါ! Team Time-out လုပ်ဖို့ တောင်းဆိုပါတယ်။",
+      "example_de": "Stopp! Ich bitte um einen Team-Time-out, die Seitenmarkierung fehlt.",
+      "example_en": "Stop! I’m asking for a team time-out, the site marking is missing.",
+      "note": "Safety stop in the OR: say STOP, then the reason in one sentence."
     }
   ],
   "repair": [

@@ -2,8 +2,9 @@
 import { esc, saveProgress, recordActivity } from './store.js';
 import { speakGerman, speakSequence, speechSynthesisAvailable, stopSpeaking } from './speech.js';
 import { buildLookup, lookupWord, splitSentences, wordCount, chunkHits, recordQuiz, saveDraft } from './texts.js';
+import { callByokAI } from './ui-roleplay.js';
 
-const S = { listenId: null, readId: null, writeId: null, rate: 0.9, showText: false, cur: -1, stop: null, answers: {}, lookup: null, lookupFor: null };
+const S = { aiFor: null, aiText: '', aiBusy: false, listenId: null, readId: null, writeId: null, rate: 0.9, showText: false, cur: -1, stop: null, answers: {}, lookup: null, lookupFor: null };
 
 export function cleanupTexts() {
   if (S.stop) { S.stop(); S.stop = null; }
@@ -180,6 +181,23 @@ export function renderReading(container, ctx) {
 }
 
 // ---- Writing ----
+// Self-check before opening the model text. The common points first, then the ones for the kind of text.
+const CHECK_COMMON = [
+  'Verb in position 2 in every main clause (Heute <u>habe</u> ich …).',
+  'After weil, dass, ob, wenn: the verb at the end.',
+  'Every noun with the right article; case after the preposition (mit dem, für den, wegen des).',
+  'Capital letters on all nouns.'
+];
+const CHECK_KIND = {
+  letter: ['Greeting and closing match: Sehr geehrte … / Mit freundlichen Grüßen, or Liebe … / Viele Grüße.', 'Sie / Ihnen / Ihr with capital letters, and the same form all through.', 'Your request is a clear sentence: Könnten Sie bitte … / Ich bitte um …'],
+  doc: ['Time, place and what was observed, in order.', 'Measured values instead of impressions (RR 85/50, not "Blutdruck niedrig").', 'What you did and whom you informed (Arzt informiert).', 'No feelings, no guessing, no "komisch": observation, not interpretation.'],
+  chat: ['du or Sie as the team uses it, the same form all through.', 'Short sentences; one point per sentence.', 'A clear question or next step at the end.']
+};
+const WRITING_AI_PROMPT = (task, kind) => `You are a German teacher for a Burmese nurse (B2) working in a German hospital. Task she was given: "${task}". Text type: ${kind === 'doc' ? 'nursing documentation / report (objective, concise, factual)' : kind === 'letter' ? 'formal e-mail or letter' : 'message to colleagues'}.
+Check her German text. List at most 8 corrections, most important first, each as:
+❌ her words → ✅ corrected words — reason in simple English (one short line).
+Then one line on register / tone, and one improved version of her text. Do not invent facts. Ignore tiny style preferences.`;
+
 export function renderWriting(container, ctx) {
   const list = writing(ctx);
   if (!list.length) { container.innerHTML = '<p class="muted">No tasks loaded.</p>'; return; }
@@ -188,7 +206,7 @@ export function renderWriting(container, ctx) {
   const rec = (ctx.progress.texts && ctx.progress.texts[w.id]) || {};
   container.innerHTML = `
     <div class="section-head"><div><h2>Writing</h2>
-      <p class="muted small" style="margin:0.15rem 0 0;">Write it yourself first. The draft is saved on this phone. The checker only counts words and target phrases; it cannot correct grammar.</p></div></div>
+      <p class="muted small" style="margin:0.15rem 0 0;">Write it yourself first. The draft is saved on this phone. The checker only counts words and target phrases; it cannot correct grammar. Use the self-check list, and AI feedback if you have saved your own key.</p></div></div>
     <div class="filters-bar">
       <select id="wr-sel" class="grow" aria-label="Choose a task">${list.map((x) => `<option value="${esc(x.id)}" ${x.id === w.id ? 'selected' : ''}>[${x.cefr} · ${esc(x.domain)}] ${esc(x.title)}${ctx.progress.texts && ctx.progress.texts[x.id] && ctx.progress.texts[x.id].draft ? ' ✎' : ''}</option>`).join('')}</select>
     </div>
@@ -203,7 +221,13 @@ export function renderWriting(container, ctx) {
         <p lang="de" style="white-space:pre-line;margin:0.4rem 0;">${tappable(w.model)}</p>
         <button class="btn btn-sm btn-ghost" id="wr-say">🔊 Listen</button>
         <p class="small muted" style="margin:0.3rem 0 0;">One possible answer, AI-drafted, not checked by a native speaker. Compare: structure, register (Sie/du), set phrases.</p></details>
-      <p class="small muted">Want real correction? Copy your text to a teacher, a colleague, or the AI roleplay with your own key.</p>
+      <details class="callout"><summary><strong>Check it yourself</strong> <span class="small muted">(before the model text)</span></summary>
+        <ul style="margin:0.4rem 0 0 1.1rem;padding:0;">${[...CHECK_COMMON, ...(CHECK_KIND[w.kind] || [])].map((c) => `<li class="small">${c}</li>`).join('')}</ul></details>
+      ${ctx.progress.settings.aiConfig && ctx.progress.settings.aiConfig.apiKey
+        ? `<div style="margin-top:0.5rem;"><button class="btn" id="wr-ai" ${S.aiBusy ? 'disabled' : ''}>${S.aiBusy ? 'Asking …' : '✨ AI feedback (online, your key)'}</button>
+          <span class="small muted">Sends only this text and the task to your provider. The feedback can contain mistakes.</span></div>
+          ${S.aiFor === w.id && S.aiText ? `<div class="callout" style="white-space:pre-line;margin-top:0.5rem;">${esc(S.aiText)}</div>` : ''}`
+        : '<p class="small muted">Want real correction? Ask a teacher or a colleague. With your own AI key (Practice → Roleplay → Optional AI mode) a feedback button appears here.</p>'}
     </div>`;
   const ta = container.querySelector('#wr-text');
   const update = () => {
@@ -224,5 +248,16 @@ export function renderWriting(container, ctx) {
     S.writeId = e.target.value; renderWriting(container, ctx);
   };
   container.querySelector('#wr-say').onclick = () => speakGerman(w.model, S.rate);
+  const aiBtn = container.querySelector('#wr-ai');
+  if (aiBtn) aiBtn.onclick = async () => {
+    if (wordCount(ta.value) < 15) { ctx.toast('Write at least a few sentences first.'); return; }
+    if (!navigator.onLine) { ctx.toast('AI feedback needs an internet connection.'); return; }
+    saveDraft(ctx.progress, w.id, ta.value); saveProgress(ctx.progress);
+    S.aiBusy = true; S.aiFor = w.id; S.aiText = ''; renderWriting(container, ctx);
+    try { S.aiText = await callByokAI(ctx.progress.settings.aiConfig, WRITING_AI_PROMPT(w.task, w.kind), [{ role: 'user', content: ta.value }]); }
+    catch (e) { S.aiText = `Could not get feedback (${e.message}). Check the key and model under Practice → Roleplay → Optional AI mode.`; }
+    S.aiBusy = false;
+    if (S.writeId === w.id && document.body.contains(container)) renderWriting(container, ctx);
+  };
   wireTappable(container, ctx);
 }

@@ -13,6 +13,7 @@ import { resolveBatches, addBatch, removeLastBatch, peekNext, todayBatches, stud
 import { validateAndImportProgress, defaultProgress } from '../js/store.js';
 import { buildLookup, lookupWord, splitSentences, wordCount, chunkHits, recordQuiz, saveDraft, mergeTexts } from '../js/texts.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
+import { VITAL_KINDS, makeVital, numbersIn, gradeNumbers, recordWard, recordAbbr, abbrOrder, dueForecast, activityDays } from '../js/ward.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const J = (p) => JSON.parse(readFileSync(path.join(root, p), 'utf8'));
@@ -551,5 +552,52 @@ t('level sets: Grundpflege and Care home areas pick the right medical topics', (
   ok(vocab.filter((v) => inArea(v, 'grundpflege')).length >= 300, 'Grundpflege words');
 });
 t('level sets: label names the area', () => { eq(setLabel({ level: 'B1', domain: 'carehome', type: 'noun' }), 'B1 care-home nouns'); eq(setLabel({ level: 'all', domain: 'grundpflege', type: 'all' }), 'Grundpflege set'); });
+
+// ---- Ward German (data/ward.json, js/ward.js) ----
+const ward = J('data/ward.json');
+t('ward: ids unique, fields filled', () => {
+  const seen = new Set();
+  [...ward.abbreviations, ...ward.grammar, ...ward.registers].forEach((x) => { ok(x.id && !seen.has(x.id), 'dup/missing id ' + x.id); seen.add(x.id); });
+  ward.abbreviations.forEach((a) => ['abbr', 'de', 'en', 'my', 'group'].forEach((k) => ok(String(a[k] || '').trim(), a.id + ' missing ' + k)));
+  ward.registers.forEach((r) => ['situation', 'situation_my', 'patient', 'team', 'doku'].forEach((k) => ok(String(r[k] || '').trim(), r.id + ' missing ' + k)));
+  ok(ward.abbreviations.length >= 80 && ward.grammar.length >= 8 && ward.registers.length >= 12, 'enough ward content');
+});
+t('ward: abbreviations not listed twice', () => { const s = new Set(); ward.abbreviations.forEach((a) => { ok(!s.has(a.abbr), 'twice: ' + a.abbr); s.add(a.abbr); }); });
+t('ward: grammar drills are answerable', () => ward.grammar.forEach((g) => {
+  ok(g.rule.length && g.examples.length >= 3 && g.drill.length >= 5, g.id + ' too short');
+  g.drill.forEach((d, i) => {
+    ok(d.options.length >= 2 && d.answer >= 0 && d.answer < d.options.length, `${g.id} #${i} answer out of range`);
+    ok(new Set(d.options).size === d.options.length, `${g.id} #${i} duplicate option`);
+    ok(d.explain_my && /[က-႟]/.test(d.explain_my), `${g.id} #${i} needs a Burmese explanation`);
+  });
+}));
+t('ward: Burmese fields contain Burmese', () => [...ward.abbreviations.map((a) => a.my), ...ward.registers.map((r) => r.situation_my), ...ward.grammar.map((g) => g.rule_my)].forEach((m) => ok(/[က-႟]/.test(m), 'no Burmese: ' + m)));
+t('numbers: parsing', () => { eq(numbersIn('135/85'), [135, 85]); eq(numbersIn('38,4'), [38.4]); eq(numbersIn('um 14:30'), [14, 30]); eq(numbersIn(''), []); });
+t('numbers: grading', () => {
+  ok(gradeNumbers('135 / 85', [135, 85]).ok); ok(!gradeNumbers('135', [135, 85]).ok); ok(!gradeNumbers('135 85 7', [135, 85]).ok);
+  ok(gradeNumbers('38.4', [38.4]).ok); ok(!gradeNumbers('38,5', [38.4]).ok);
+});
+t('numbers: every kind says what it expects', () => {
+  let seed = 7; const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  VITAL_KINDS.forEach((k) => { for (let i = 0; i < 30; i++) { const it = makeVital(k.id, rand); ok(gradeNumbers(it.say, it.expect).ok, `${k.id}: "${it.say}" vs ${it.expect}`); } });
+});
+t('ward: results and abbreviation order', () => {
+  const p = {};
+  recordWard(p, 'gr-x', 4, 6, 1); recordWard(p, 'gr-x', 3, 6, 2); eq(p.ward['gr-x'].best, [4, 6]); eq(p.ward['gr-x'].last, [3, 6]);
+  recordAbbr(p, 'ab-1', false, 3); recordAbbr(p, 'ab-2', true, 3);
+  eq(abbrOrder([{ id: 'ab-2' }, { id: 'ab-3' }, { id: 'ab-1' }], p, () => 0.5).map((a) => a.id), ['ab-1', 'ab-3', 'ab-2']);
+});
+t('ward progress survives a backup merge', () => {
+  const cur = defaultProgress(); cur.ward = { 'gr-a': { best: [6, 6], t: 5 } };
+  const inc = defaultProgress(); inc.ward = { 'gr-a': { best: [2, 6], t: 1 }, 'ab-001': { k: 1, m: 0, t: 9 } };
+  const out = validateAndImportProgress(JSON.stringify(inc), cur, 'merge');
+  eq(out.ward['gr-a'].best, [6, 6]); eq(out.ward['ab-001'].k, 1);
+});
+t('due forecast and activity grid', () => {
+  const now = new Date(2026, 11, 9, 15).getTime(); const day = 86400000;
+  const p = { srs: { a: { dueAt: now - 3 * day }, b: { dueAt: now + day }, c: { dueAt: now + 30 * day }, d: { dueAt: 0 } }, dailyLog: { '2026-12-08': { reviews: 12 } } };
+  eq(dueForecast(p, 7, now), [1, 1, 0, 0, 0, 0, 0]);
+  const g = activityDays(p, 2, now); eq(g.length, 14); eq(g[13].date, '2026-12-09'); eq(g[12].reviews, 12);
+});
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

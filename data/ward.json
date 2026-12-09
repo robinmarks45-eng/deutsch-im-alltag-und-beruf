@@ -1,0 +1,1718 @@
+{
+ "note": "AI-drafted by Claude (December 2026), not yet checked by a native speaker. Abbreviations: common usage varies by hospital; your ward’s own list comes first.",
+ "abbreviations": [
+  {
+   "id": "ab-001",
+   "abbr": "i.v.",
+   "de": "intravenös",
+   "en": "into a vein",
+   "my": "သွေးပြန်ကြောထဲသို့ (ဆေးထိုး/ဆေးရည်)",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-002",
+   "abbr": "i.m.",
+   "de": "intramuskulär",
+   "en": "into a muscle",
+   "my": "ကြွက်သားထဲသို့ ထိုးသည်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-003",
+   "abbr": "s.c.",
+   "de": "subkutan",
+   "en": "under the skin",
+   "my": "အရေပြားအောက်သို့ ထိုးသည်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-004",
+   "abbr": "i.c.",
+   "de": "intrakutan",
+   "en": "into the skin",
+   "my": "အရေပြားထဲသို့ ထိုးသည်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-005",
+   "abbr": "p.o.",
+   "de": "per os (oral)",
+   "en": "by mouth",
+   "my": "ပါးစပ်မှ သောက်/စားသည်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-006",
+   "abbr": "s.l.",
+   "de": "sublingual",
+   "en": "under the tongue",
+   "my": "လျှာအောက်တွင် ထားသည်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-007",
+   "abbr": "p.r.",
+   "de": "per rectum (rektal)",
+   "en": "rectally",
+   "my": "စအိုမှ ထည့်သည်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-008",
+   "abbr": "b.B.",
+   "de": "bei Bedarf",
+   "en": "as needed (PRN)",
+   "my": "လိုအပ်မှ ပေးရန်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-009",
+   "abbr": "KI",
+   "de": "Kurzinfusion",
+   "en": "short infusion",
+   "my": "အချိန်တို ဆေးရည်သွင်းခြင်း",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-010",
+   "abbr": "BTM",
+   "de": "Betäubungsmittel",
+   "en": "controlled drug (opioids etc.)",
+   "my": "ထိန်းချုပ်ဆေး (မူးယစ်ဆေးဝါးဥပဒေအောက်ရှိ ဆေး)",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-011",
+   "abbr": "Amp.",
+   "de": "Ampulle",
+   "en": "ampoule",
+   "my": "ဆေးပုလင်းငယ် (ampoule)",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-012",
+   "abbr": "Tbl.",
+   "de": "Tablette",
+   "en": "tablet",
+   "my": "ဆေးပြား",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-013",
+   "abbr": "Trpf.",
+   "de": "Tropfen",
+   "en": "drops",
+   "my": "ဆေးစက်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-014",
+   "abbr": "Supp.",
+   "de": "Suppositorium (Zäpfchen)",
+   "en": "suppository",
+   "my": "စအိုထည့်ဆေးတောင့်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-015",
+   "abbr": "NaCl",
+   "de": "Natriumchloridlösung (Kochsalzlösung)",
+   "en": "saline solution",
+   "my": "ဆားရည် (NaCl)",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-016",
+   "abbr": "PVK",
+   "de": "peripherer Venenverweilkatheter (Viggo, Braunüle)",
+   "en": "peripheral IV cannula",
+   "my": "လက်/ခြေ သွေးကြောထဲ ထားသော ပိုက်ငယ်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-017",
+   "abbr": "ZVK",
+   "de": "zentraler Venenkatheter",
+   "en": "central venous catheter",
+   "my": "ဗဟိုသွေးပြန်ကြော ပိုက်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-018",
+   "abbr": "DK",
+   "de": "Dauerkatheter (transurethraler Blasenverweilkatheter)",
+   "en": "indwelling urinary catheter",
+   "my": "ဆီးပိုက် (အမြဲထည့်ထားသော)",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-019",
+   "abbr": "SPK",
+   "de": "suprapubischer Katheter",
+   "en": "suprapubic catheter",
+   "my": "ဆီးအိမ်အပေါ် ဗိုက်နံရံမှ ထည့်သော ဆီးပိုက်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-020",
+   "abbr": "PEG",
+   "de": "perkutane endoskopische Gastrostomie",
+   "en": "feeding tube through the abdominal wall",
+   "my": "ဗိုက်နံရံမှ အစာအိမ်ထဲ ထည့်ထားသော အစာပိုက်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-021",
+   "abbr": "MS",
+   "de": "Magensonde",
+   "en": "nasogastric tube",
+   "my": "နှာခေါင်းမှ အစာအိမ်ပိုက်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-022",
+   "abbr": "O₂",
+   "de": "Sauerstoff",
+   "en": "oxygen",
+   "my": "အောက်ဆီဂျင်",
+   "group": "Medikamente & Zugänge"
+  },
+  {
+   "id": "ab-023",
+   "abbr": "RR",
+   "de": "Blutdruck (nach Riva-Rocci)",
+   "en": "blood pressure",
+   "my": "သွေးပေါင်",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-024",
+   "abbr": "HF",
+   "de": "Herzfrequenz",
+   "en": "heart rate",
+   "my": "နှလုံးခုန်နှုန်း",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-025",
+   "abbr": "P",
+   "de": "Puls",
+   "en": "pulse",
+   "my": "သွေးခုန်နှုန်း",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-026",
+   "abbr": "AF",
+   "de": "Atemfrequenz",
+   "en": "respiratory rate",
+   "my": "အသက်ရှူနှုန်း",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-027",
+   "abbr": "SpO₂",
+   "de": "Sauerstoffsättigung (Pulsoxymetrie)",
+   "en": "oxygen saturation",
+   "my": "သွေးထဲ အောက်ဆီဂျင် ပြည့်ဝမှု",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-028",
+   "abbr": "Temp.",
+   "de": "Temperatur",
+   "en": "temperature",
+   "my": "ကိုယ်အပူချိန်",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-029",
+   "abbr": "BZ",
+   "de": "Blutzucker",
+   "en": "blood glucose",
+   "my": "သွေးချို",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-030",
+   "abbr": "GCS",
+   "de": "Glasgow Coma Scale",
+   "en": "Glasgow Coma Scale (consciousness)",
+   "my": "သတိရှိမှု အဆင့် စကေး",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-031",
+   "abbr": "NRS",
+   "de": "numerische Rating-Skala",
+   "en": "numeric pain scale 0–10",
+   "my": "နာကျင်မှု အဆင့် (၀ မှ ၁၀)",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-032",
+   "abbr": "BMI",
+   "de": "Body-Mass-Index",
+   "en": "body mass index",
+   "my": "ကိုယ်အလေးချိန်–အရပ် အချိုး",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-033",
+   "abbr": "Hb",
+   "de": "Hämoglobin",
+   "en": "haemoglobin",
+   "my": "ဟီမိုဂလိုဘင် (သွေးနီဥ ပစ္စည်း)",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-034",
+   "abbr": "Leukos",
+   "de": "Leukozyten",
+   "en": "white blood cells",
+   "my": "သွေးဖြူဥ",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-035",
+   "abbr": "CRP",
+   "de": "C-reaktives Protein",
+   "en": "C-reactive protein (inflammation marker)",
+   "my": "ရောင်ရမ်းမှု ညွှန်ပြ သွေးတန်ဖိုး",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-036",
+   "abbr": "INR",
+   "de": "International Normalized Ratio",
+   "en": "clotting value",
+   "my": "သွေးခဲမှု တန်ဖိုး",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-037",
+   "abbr": "K⁺",
+   "de": "Kalium",
+   "en": "potassium",
+   "my": "ပိုတက်စီယမ်",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-038",
+   "abbr": "Krea",
+   "de": "Kreatinin",
+   "en": "creatinine (kidney value)",
+   "my": "ကျောက်ကပ် လုပ်ဆောင်မှု တန်ဖိုး",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-039",
+   "abbr": "BGA",
+   "de": "Blutgasanalyse",
+   "en": "blood gas analysis",
+   "my": "သွေးထဲ ဓာတ်ငွေ့ စစ်ဆေးခြင်း",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-040",
+   "abbr": "Bil.",
+   "de": "Bilanz (Ein- und Ausfuhr)",
+   "en": "fluid balance",
+   "my": "အရည် ဝင်/ထွက် စာရင်း",
+   "group": "Vitalzeichen & Laborwerte"
+  },
+  {
+   "id": "ab-041",
+   "abbr": "Pat.",
+   "de": "Patient / Patientin",
+   "en": "patient",
+   "my": "လူနာ",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-042",
+   "abbr": "V.a.",
+   "de": "Verdacht auf",
+   "en": "suspected …",
+   "my": "… ဖြစ်နိုင်သည်ဟု သံသယရှိ",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-043",
+   "abbr": "Z.n.",
+   "de": "Zustand nach",
+   "en": "status post (after …)",
+   "my": "… ပြီးနောက် အခြေအနေ",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-044",
+   "abbr": "o.B.",
+   "de": "ohne (krankhaften) Befund",
+   "en": "no abnormal findings",
+   "my": "ထူးခြားချက် မတွေ့",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-045",
+   "abbr": "DD",
+   "de": "Differenzialdiagnose",
+   "en": "differential diagnosis",
+   "my": "ဖြစ်နိုင်သော အခြား ရောဂါရှာဖွေချက်",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-046",
+   "abbr": "AZ",
+   "de": "Allgemeinzustand",
+   "en": "general condition",
+   "my": "ယေဘုယျ ကျန်းမာရေး အခြေအနေ",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-047",
+   "abbr": "EZ",
+   "de": "Ernährungszustand",
+   "en": "nutritional state",
+   "my": "အာဟာရ အခြေအနေ",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-048",
+   "abbr": "ggf.",
+   "de": "gegebenenfalls",
+   "en": "if necessary / if applicable",
+   "my": "လိုအပ်လျှင်",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-049",
+   "abbr": "re. / li.",
+   "de": "rechts / links",
+   "en": "right / left",
+   "my": "ညာ / ဘယ်",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-050",
+   "abbr": "bds.",
+   "de": "beidseits",
+   "en": "on both sides",
+   "my": "နှစ်ဘက်လုံး",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-051",
+   "abbr": "präop. / postop.",
+   "de": "präoperativ / postoperativ",
+   "en": "before / after the operation",
+   "my": "ခွဲစိတ်မီ / ခွဲစိတ်ပြီး",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-052",
+   "abbr": "Anam.",
+   "de": "Anamnese",
+   "en": "medical history",
+   "my": "ရောဂါ ရာဇဝင်",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-053",
+   "abbr": "Dg.",
+   "de": "Diagnose",
+   "en": "diagnosis",
+   "my": "ရောဂါ အမည်/ရောဂါရှာဖွေချက်",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-054",
+   "abbr": "ED",
+   "de": "Erstdiagnose",
+   "en": "first diagnosis",
+   "my": "ပထမဆုံး ရောဂါတွေ့ရှိချက်",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-055",
+   "abbr": "TEP",
+   "de": "Totalendoprothese",
+   "en": "total joint replacement",
+   "my": "အဆစ်အစားထိုး (တစ်ခုလုံး)",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-056",
+   "abbr": "KG",
+   "de": "Krankengymnastik (Physiotherapie)",
+   "en": "physiotherapy",
+   "my": "ကိုယ်လက်လှုပ်ရှားကုထုံး",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-057",
+   "abbr": "KH",
+   "de": "Krankenhaus",
+   "en": "hospital",
+   "my": "ဆေးရုံ",
+   "group": "Dokumentation & Befund"
+  },
+  {
+   "id": "ab-058",
+   "abbr": "Rö.",
+   "de": "Röntgen",
+   "en": "X-ray",
+   "my": "ဓာတ်မှန်",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-059",
+   "abbr": "CT",
+   "de": "Computertomografie",
+   "en": "CT scan",
+   "my": "CT ဓာတ်မှန်",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-060",
+   "abbr": "MRT",
+   "de": "Magnetresonanztomografie",
+   "en": "MRI scan",
+   "my": "MRI ဓာတ်မှန်",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-061",
+   "abbr": "Sono",
+   "de": "Sonografie (Ultraschall)",
+   "en": "ultrasound",
+   "my": "အာထရာဆောင်း",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-062",
+   "abbr": "EKG",
+   "de": "Elektrokardiogramm",
+   "en": "ECG",
+   "my": "နှလုံးလှိုင်း မှတ်တမ်း",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-063",
+   "abbr": "ÖGD",
+   "de": "Ösophagogastroduodenoskopie (Magenspiegelung)",
+   "en": "upper GI endoscopy",
+   "my": "အစာအိမ် မှန်ပြောင်းကြည့်ခြင်း",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-064",
+   "abbr": "BE",
+   "de": "Blutentnahme",
+   "en": "blood sampling",
+   "my": "သွေးဖောက်ယူခြင်း",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-065",
+   "abbr": "BK",
+   "de": "Blutkultur",
+   "en": "blood culture",
+   "my": "သွေးပိုးမွေးစစ်ခြင်း",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-066",
+   "abbr": "U-Status",
+   "de": "Urinstatus",
+   "en": "urinalysis",
+   "my": "ဆီးစစ်ခြင်း",
+   "group": "Diagnostik"
+  },
+  {
+   "id": "ab-067",
+   "abbr": "OP",
+   "de": "Operation / Operationssaal",
+   "en": "operation / operating theatre",
+   "my": "ခွဲစိတ်ခြင်း / ခွဲစိတ်ခန်း",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-068",
+   "abbr": "ITN",
+   "de": "Intubationsnarkose",
+   "en": "general anaesthesia with intubation",
+   "my": "ပိုက်သွင်းပြီး မေ့ဆေးပေးခြင်း",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-069",
+   "abbr": "LMA / LAMA",
+   "de": "Larynxmaske",
+   "en": "laryngeal mask airway",
+   "my": "လည်ချောင်းထဲ ထည့်သော လေလမ်းကြောင်း ကိရိယာ",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-070",
+   "abbr": "SPA",
+   "de": "Spinalanästhesie",
+   "en": "spinal anaesthesia",
+   "my": "ကျောရိုးမှ ထုံဆေး",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-071",
+   "abbr": "PDK",
+   "de": "Periduralkatheter",
+   "en": "epidural catheter",
+   "my": "ကျောရိုး epidural ပိုက်",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-072",
+   "abbr": "PONV",
+   "de": "postoperative Übelkeit und Erbrechen",
+   "en": "postoperative nausea and vomiting",
+   "my": "ခွဲစိတ်ပြီး ပျို့အန်ခြင်း",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-073",
+   "abbr": "AWR",
+   "de": "Aufwachraum",
+   "en": "recovery room (PACU)",
+   "my": "မေ့ဆေးပြေခန်း",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-074",
+   "abbr": "ASA",
+   "de": "ASA-Klassifikation (Narkoserisiko)",
+   "en": "ASA physical status class",
+   "my": "မေ့ဆေး အန္တရာယ် အဆင့်",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-075",
+   "abbr": "EK",
+   "de": "Erythrozytenkonzentrat",
+   "en": "packed red blood cells",
+   "my": "သွေးနီဥ အာရုံစူး (သွေးသွင်းရန်)",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-076",
+   "abbr": "FFP",
+   "de": "gefrorenes Frischplasma",
+   "en": "fresh frozen plasma",
+   "my": "အေးခဲ သွေးရည်ကြည်",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-077",
+   "abbr": "TK",
+   "de": "Thrombozytenkonzentrat",
+   "en": "platelet concentrate",
+   "my": "သွေးဥမွှား အာရုံစူး",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-078",
+   "abbr": "OTA",
+   "de": "Operationstechnische Assistentin / Assistent",
+   "en": "operating theatre technician",
+   "my": "ခွဲစိတ်ခန်း နည်းပညာ လက်ထောက်",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-079",
+   "abbr": "ATA",
+   "de": "Anästhesietechnische Assistentin / Assistent",
+   "en": "anaesthesia technician",
+   "my": "မေ့ဆေး နည်းပညာ လက်ထောက်",
+   "group": "OP & Anästhesie"
+  },
+  {
+   "id": "ab-080",
+   "abbr": "ITS",
+   "de": "Intensivstation",
+   "en": "intensive care unit",
+   "my": "အထူးကြပ်မတ်ကုသဆောင်",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-081",
+   "abbr": "IMC",
+   "de": "Intermediate Care (Überwachungsstation)",
+   "en": "intermediate care unit",
+   "my": "စောင့်ကြည့်ဆောင် (ICU နှင့် ward ကြား)",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-082",
+   "abbr": "ZNA",
+   "de": "zentrale Notaufnahme",
+   "en": "emergency department",
+   "my": "အရေးပေါ်ဌာန",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-083",
+   "abbr": "AEMP",
+   "de": "Aufbereitungseinheit für Medizinprodukte (früher ZSVA)",
+   "en": "sterile services department",
+   "my": "ကိရိယာ ပိုးသတ်/ပြန်ပြင်ဆင်ရေး ဌာန",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-084",
+   "abbr": "PDL",
+   "de": "Pflegedienstleitung",
+   "en": "director of nursing",
+   "my": "သူနာပြု ဌာနမှူး",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-085",
+   "abbr": "PSA",
+   "de": "persönliche Schutzausrüstung",
+   "en": "personal protective equipment",
+   "my": "ကိုယ်ပိုင် အကာအကွယ် ပစ္စည်း",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-086",
+   "abbr": "MRSA",
+   "de": "Methicillin-resistenter Staphylococcus aureus",
+   "en": "MRSA (resistant bacteria)",
+   "my": "ဆေးမတိုးသော Staph ဘက်တီးရီးယား",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-087",
+   "abbr": "MRGN",
+   "de": "multiresistente gramnegative Erreger",
+   "en": "multi-resistant gram-negative bacteria",
+   "my": "ဆေးများစွာ မတိုးသော gram-negative ပိုးများ",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-088",
+   "abbr": "VRE",
+   "de": "Vancomycin-resistente Enterokokken",
+   "en": "vancomycin-resistant enterococci",
+   "my": "Vancomycin မတိုးသော Enterococcus ပိုး",
+   "group": "Bereiche, Berufe & Hygiene"
+  },
+  {
+   "id": "ab-089",
+   "abbr": "PG",
+   "de": "Pflegegrad (1–5)",
+   "en": "care level 1–5",
+   "my": "စောင့်ရှောက်မှု လိုအပ်ချက် အဆင့် (၁–၅)",
+   "group": "Pflegeheim & Recht"
+  },
+  {
+   "id": "ab-090",
+   "abbr": "MD",
+   "de": "Medizinischer Dienst",
+   "en": "medical service of the insurers",
+   "my": "ကျန်းမာရေးအာမခံ၏ ဆေးဘက်ဆိုင်ရာ စစ်ဆေးရေးဌာန",
+   "group": "Pflegeheim & Recht"
+  },
+  {
+   "id": "ab-091",
+   "abbr": "PV",
+   "de": "Patientenverfügung",
+   "en": "advance directive",
+   "my": "ကြိုတင် ဆန္ဒပြဌာန်းစာ (ကုသမှုဆိုင်ရာ)",
+   "group": "Pflegeheim & Recht"
+  },
+  {
+   "id": "ab-092",
+   "abbr": "FEM",
+   "de": "freiheitsentziehende Maßnahme",
+   "en": "measure restricting freedom (bed rails, belts)",
+   "my": "လွတ်လပ်စွာ လှုပ်ရှားခွင့် ကန့်သတ်သော နည်းလမ်း",
+   "group": "Pflegeheim & Recht"
+  },
+  {
+   "id": "ab-093",
+   "abbr": "DNR",
+   "de": "Do not resuscitate (keine Reanimation)",
+   "en": "do not resuscitate",
+   "my": "အသက်ပြန်မကယ်ရ (CPR မလုပ်ရ) ဆန္ဒ",
+   "group": "Pflegeheim & Recht"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "gr-passiv",
+   "title": "Passiv in der Dokumentation",
+   "title_my": "မှတ်တမ်းရေးရာတွင် Passiv",
+   "cefr": "B2",
+   "why": "Nursing notes say what was done, not who did it: \"Der Verband wurde gewechselt.\"",
+   "rule": [
+    "Präsens: wird + Partizip II (Der Patient wird mobilisiert.)",
+    "Präteritum: wurde + Partizip II (Der Verband wurde gewechselt.) – the usual tense in reports",
+    "Perfekt: ist + Partizip II + worden (Der Arzt ist informiert worden.)",
+    "With a modal verb: muss/soll + Partizip II + werden (Die Drainage muss entfernt werden.)",
+    "Who did it, if needed: von + Dativ (… vom Stationsarzt angeordnet)"
+   ],
+   "rule_my": "ဘယ်သူလုပ်လဲ ထက် ဘာလုပ်ပြီးပြီလဲ ကို ပြောချင်ရင် Passiv သုံးပါတယ်။ werden ကို ပုံစံပြောင်းပြီး Partizip II ကို ဝါကျအဆုံး ထားပါ။ Pflegebericht မှာ Präteritum (wurde) အများဆုံး သုံးတယ်။",
+   "examples": [
+    {
+     "de": "Der Verband wurde um 10 Uhr gewechselt.",
+     "en": "The dressing was changed at 10 o’clock."
+    },
+    {
+     "de": "Die Patientin wird heute zum ersten Mal mobilisiert.",
+     "en": "The patient is being mobilised for the first time today."
+    },
+    {
+     "de": "Der Stationsarzt ist informiert worden.",
+     "en": "The ward doctor has been informed."
+    },
+    {
+     "de": "Die Vitalzeichen müssen stündlich kontrolliert werden.",
+     "en": "Vital signs must be checked every hour."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Der Blasenkatheter ___ um 8 Uhr entfernt.",
+     "options": [
+      "wurde",
+      "hat",
+      "war"
+     ],
+     "answer": 0,
+     "explain_my": "Präteritum Passiv = wurde + Partizip II။"
+    },
+    {
+     "q": "Die Wunde ___ täglich kontrolliert.",
+     "options": [
+      "wird",
+      "ist",
+      "hat"
+     ],
+     "answer": 0,
+     "explain_my": "ယခု အမြဲလုပ်နေတာ = Präsens Passiv: wird + Partizip II။"
+    },
+    {
+     "q": "Der Arzt ist bereits informiert ___.",
+     "options": [
+      "worden",
+      "geworden",
+      "wurde"
+     ],
+     "answer": 0,
+     "explain_my": "Perfekt Passiv မှာ geworden မဟုတ်ဘဲ worden ဖြစ်တယ်။"
+    },
+    {
+     "q": "Die Drainage muss heute entfernt ___.",
+     "options": [
+      "werden",
+      "wird",
+      "worden"
+     ],
+     "answer": 0,
+     "explain_my": "Modalverb + Partizip II + werden (infinitive)။"
+    },
+    {
+     "q": "Die Medikamente wurden ___ Stationsarzt angeordnet.",
+     "options": [
+      "vom",
+      "durch den",
+      "von der"
+     ],
+     "answer": 0,
+     "explain_my": "လုပ်သူ = von + Dativ; der Arzt → vom (von dem) Arzt။"
+    },
+    {
+     "q": "Der Patient ___ gestern operiert.",
+     "options": [
+      "wurde",
+      "wird",
+      "ist worden"
+     ],
+     "answer": 0,
+     "explain_my": "မနေ့က = အတိတ် → wurde operiert။"
+    }
+   ]
+  },
+  {
+   "id": "gr-k2",
+   "title": "Konjunktiv II: höflich bitten",
+   "title_my": "Konjunktiv II – ယဉ်ယဉ်ကျေးကျေး တောင်းဆိုခြင်း",
+   "cefr": "B1",
+   "why": "With doctors, colleagues and patients a polite request sounds less like an order.",
+   "rule": [
+    "könnte, würde, hätte, wäre, dürfte are the polite forms",
+    "Könnten Sie mir bitte …? / Würden Sie bitte …?",
+    "Ich hätte eine Frage. / Es wäre gut, wenn …",
+    "Dürfte ich kurz stören?",
+    "In an emergency keep it short: polite but direct (\"Ich brauche sofort Hilfe.\")"
+   ],
+   "rule_my": "Kannst du / Geben Sie ထက် Könnten Sie … ? Würden Sie … ? က ပိုယဉ်ကျေးတယ်။ ဆရာဝန်၊ လုပ်ဖော်ကိုင်ဖက်၊ လူနာ ကို တောင်းဆိုရာမှာ သုံးပါ။ အရေးပေါ်မှာတော့ တိုတိုတုတ်တုတ် ပြောပါ။",
+   "examples": [
+    {
+     "de": "Könnten Sie mir bitte die Klemme reichen?",
+     "en": "Could you pass me the clamp, please?"
+    },
+    {
+     "de": "Würden Sie sich bitte kurz auf die Seite drehen?",
+     "en": "Would you please turn onto your side for a moment?"
+    },
+    {
+     "de": "Ich hätte noch eine Frage zur Medikation.",
+     "en": "I would have one more question about the medication."
+    },
+    {
+     "de": "Es wäre gut, wenn Sie heute viel trinken.",
+     "en": "It would be good if you drink a lot today."
+    }
+   ],
+   "drill": [
+    {
+     "q": "___ Sie mir bitte kurz helfen?",
+     "options": [
+      "Könnten",
+      "Können",
+      "Konnten"
+     ],
+     "answer": 0,
+     "explain_my": "Könnten = ယဉ်ကျေးသော Konjunktiv II။ Konnten က အတိတ်။"
+    },
+    {
+     "q": "Ich ___ eine Frage zur Anordnung.",
+     "options": [
+      "hätte",
+      "habe gehabt",
+      "hatte"
+     ],
+     "answer": 0,
+     "explain_my": "hätte = ယဉ်ကျေးစွာ \"မေးစရာ ရှိပါတယ်\"။"
+    },
+    {
+     "q": "___ Sie bitte den Arm frei machen?",
+     "options": [
+      "Würden",
+      "Werden",
+      "Wurden"
+     ],
+     "answer": 0,
+     "explain_my": "Würden Sie bitte … ? = ယဉ်ကျေးသော တောင်းဆိုချက်။"
+    },
+    {
+     "q": "Es ___ schön, wenn Sie heute aufstehen.",
+     "options": [
+      "wäre",
+      "war",
+      "ist gewesen"
+     ],
+     "answer": 0,
+     "explain_my": "wäre = \"… ဆိုရင် ကောင်းမယ်\"။"
+    },
+    {
+     "q": "___ ich kurz stören?",
+     "options": [
+      "Dürfte",
+      "Durfte",
+      "Darf gehabt"
+     ],
+     "answer": 0,
+     "explain_my": "Dürfte ich … ? = ခွင့်တောင်းခြင်း (အလွန်ယဉ်ကျေး)။"
+    },
+    {
+     "q": "Patient fällt, Sie brauchen sofort Hilfe. Was passt?",
+     "options": [
+      "Ich brauche sofort Hilfe in Zimmer 5!",
+      "Würden Sie eventuell kurz kommen?",
+      "Hätten Sie vielleicht später Zeit?"
+     ],
+     "answer": 0,
+     "explain_my": "အရေးပေါ်မှာ ယဉ်ကျေးမှုထက် ရှင်းလင်းမှု အရေးကြီးတယ်။"
+    }
+   ]
+  },
+  {
+   "id": "gr-nebensatz",
+   "title": "Verb am Ende: weil, dass, ob, wenn",
+   "title_my": "Nebensatz – ကြိယာ ဝါကျအဆုံး",
+   "cefr": "B1",
+   "why": "Reasons and reports: \"Ich rufe an, weil der Patient Fieber hat.\"",
+   "rule": [
+    "After weil, dass, ob, wenn, als, obwohl, damit the conjugated verb goes to the end",
+    "Two verbs: the conjugated one is last (…, weil er nicht schlafen kann.)",
+    "Perfekt: …, dass er gestürzt ist.",
+    "If the Nebensatz comes first, the main clause starts with the verb (Wenn der Arzt kommt, sage ich Bescheid.)",
+    "denn is different: normal word order (…, denn er hat Fieber.)"
+   ],
+   "rule_my": "weil/dass/ob/wenn နောက်က ဝါကျမှာ ပုံစံပြောင်းထားတဲ့ ကြိယာကို အဆုံးဆုံး ထားရတယ်။ denn ကတော့ ပုံမှန် အစီအစဉ်။ Nebensatz ကို ရှေ့ထားရင် နောက်ဝါကျ ကြိယာနဲ့ စတယ်။",
+   "examples": [
+    {
+     "de": "Ich rufe an, weil Herr Weber Fieber hat.",
+     "en": "I’m calling because Mr Weber has a fever."
+    },
+    {
+     "de": "Die Patientin sagt, dass sie nicht schlafen konnte.",
+     "en": "The patient says that she couldn’t sleep."
+    },
+    {
+     "de": "Können Sie prüfen, ob die Blutkonserve schon da ist?",
+     "en": "Can you check whether the blood unit is here yet?"
+    },
+    {
+     "de": "Wenn der Arzt kommt, sage ich Ihnen Bescheid.",
+     "en": "When the doctor comes, I’ll let you know."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Ich melde mich, weil der Patient starke Schmerzen ___.",
+     "options": [
+      "hat",
+      "hat er",
+      "haben"
+     ],
+     "answer": 0,
+     "explain_my": "weil → ကြိယာ အဆုံး: … starke Schmerzen hat။"
+    },
+    {
+     "q": "Er sagt, dass er heute Nacht ___ ___.",
+     "options": [
+      "gestürzt ist",
+      "ist gestürzt",
+      "sei gestürzt worden"
+     ],
+     "answer": 0,
+     "explain_my": "dass + Perfekt: Partizip II, ပြီးမှ ist။"
+    },
+    {
+     "q": "Wenn die OP vorbei ist, ___ ich Sie an.",
+     "options": [
+      "rufe",
+      "ich rufe",
+      "rufe ich nicht"
+     ],
+     "answer": 0,
+     "explain_my": "Nebensatz ရှေ့မှာ → နောက်ဝါကျ ကြိယာနဲ့ စ: rufe ich Sie an။"
+    },
+    {
+     "q": "Ich weiß nicht, ___ die Patientin nüchtern ist.",
+     "options": [
+      "ob",
+      "dass",
+      "wenn"
+     ],
+     "answer": 0,
+     "explain_my": "ဟုတ်/မဟုတ် မသိရင် ob။"
+    },
+    {
+     "q": "Er kann nicht aufstehen, ___ ihm schwindelig ist.",
+     "options": [
+      "weil",
+      "denn",
+      "deshalb"
+     ],
+     "answer": 0,
+     "explain_my": "ကြိယာ (ist) အဆုံးမှာ ရှိလို့ weil။ denn ဆိုရင် \"denn ihm ist schwindelig\"။"
+    },
+    {
+     "q": "Wählen Sie den richtigen Satz:",
+     "options": [
+      "Ich komme später, weil ich noch eine Übergabe habe.",
+      "Ich komme später, weil ich habe noch eine Übergabe.",
+      "Ich komme später, weil habe ich noch eine Übergabe."
+     ],
+     "answer": 0,
+     "explain_my": "weil + … + habe (အဆုံး)။"
+    }
+   ]
+  },
+  {
+   "id": "gr-wechsel",
+   "title": "Wo? oder wohin? (Wechselpräpositionen)",
+   "title_my": "Wo? Wohin? – Dativ / Akkusativ",
+   "cefr": "B1",
+   "why": "Positioning and moving patients and material: \"auf das Bett\" vs \"auf dem Bett\".",
+   "rule": [
+    "in, an, auf, über, unter, vor, hinter, neben, zwischen",
+    "Wohin? (movement to a place) → Akkusativ: Ich lege die Patientin auf den Rücken.",
+    "Wo? (position) → Dativ: Sie liegt auf dem Rücken.",
+    "Typical pairs: legen/liegen, stellen/stehen, setzen/sitzen, hängen (both)",
+    "in das → ins, in dem → im, an dem → am"
+   ],
+   "rule_my": "ရွှေ့နေတာ (Wohin?) ဆိုရင် Akkusativ၊ နေရာမှာ ရှိနေတာ (Wo?) ဆိုရင် Dativ။ legen/stellen/setzen = ရွှေ့တာ (Akk.)၊ liegen/stehen/sitzen = ရှိနေတာ (Dat.)။",
+   "examples": [
+    {
+     "de": "Ich lege die Patientin auf den Rücken.",
+     "en": "I put the patient on her back."
+    },
+    {
+     "de": "Die Patientin liegt jetzt auf dem Rücken.",
+     "en": "The patient is now lying on her back."
+    },
+    {
+     "de": "Stellen Sie die Flasche bitte auf den Nachttisch.",
+     "en": "Please put the bottle on the bedside table."
+    },
+    {
+     "de": "Der Patient wird in den OP gebracht. – Er ist im OP.",
+     "en": "The patient is taken to theatre. – He is in theatre."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Ich lege das Kissen unter ___ Knie.",
+     "options": [
+      "das",
+      "dem",
+      "den"
+     ],
+     "answer": 0,
+     "explain_my": "legen = ရွှေ့ (Wohin?) → Akkusativ: das Knie။"
+    },
+    {
+     "q": "Das Kissen liegt unter ___ Knie.",
+     "options": [
+      "dem",
+      "das",
+      "den"
+     ],
+     "answer": 0,
+     "explain_my": "liegen = ရှိနေ (Wo?) → Dativ: dem Knie။"
+    },
+    {
+     "q": "Wir bringen den Patienten jetzt ___ Aufwachraum.",
+     "options": [
+      "in den",
+      "im",
+      "in dem"
+     ],
+     "answer": 0,
+     "explain_my": "bringen = ရွှေ့ → in + Akk.: in den Aufwachraum။"
+    },
+    {
+     "q": "Der Patient ist noch ___ Aufwachraum.",
+     "options": [
+      "im",
+      "in den",
+      "ins"
+     ],
+     "answer": 0,
+     "explain_my": "ist = ရှိနေ → in dem = im။"
+    },
+    {
+     "q": "Setzen Sie sich bitte auf ___ Bettkante.",
+     "options": [
+      "die",
+      "der",
+      "den"
+     ],
+     "answer": 0,
+     "explain_my": "setzen = ရွှေ့ → Akk.: die Bettkante။"
+    },
+    {
+     "q": "Die Infusion hängt schon an ___ Ständer.",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "answer": 0,
+     "explain_my": "hängt (ရှိနေ) → Dat.: an dem Ständer (der Ständer)။"
+    }
+   ]
+  },
+  {
+   "id": "gr-dativ",
+   "title": "Dativ: helfen, mit, bei – und dem Patienten",
+   "title_my": "Dativ နှင့် n-Deklination (dem Patienten)",
+   "cefr": "B1",
+   "why": "\"Ich helfe dem Patienten\" – Dativ verbs, Dativ prepositions and the -en of Patient, Kollege, Herr.",
+   "rule": [
+    "Verbs with Dativ: helfen, danken, antworten, gefallen, gehören, wehtun, schwindelig sein (mir ist schwindelig)",
+    "Give/show someone something: geben, zeigen, bringen, erklären + Dativ (person) + Akkusativ (thing)",
+    "Prepositions always with Dativ: aus, bei, mit, nach, seit, von, zu",
+    "n-Deklination: der Patient → den/dem/des Patienten; der Kollege → dem Kollegen; der Herr → Herrn (Ich rufe wegen Herrn Weber an.)"
+   ],
+   "rule_my": "helfen, danken စတဲ့ ကြိယာ၊ mit/bei/nach/von/zu/aus/seit ပြီးရင် Dativ။ Patient, Kollege, Herr စတဲ့ နာမ်တွေက der ကလွဲရင် -en/-n ထပ်ရတယ် (dem Patienten, Herrn Weber)။",
+   "examples": [
+    {
+     "de": "Ich helfe dem Patienten beim Aufstehen.",
+     "en": "I help the patient to get up."
+    },
+    {
+     "de": "Können Sie der Patientin das Medikament erklären?",
+     "en": "Can you explain the medication to the patient?"
+    },
+    {
+     "de": "Ich rufe wegen Herrn Bergmann an.",
+     "en": "I’m calling about Mr Bergmann."
+    },
+    {
+     "de": "Nach der Visite spreche ich mit dem Kollegen.",
+     "en": "After the ward round I’ll talk to the colleague."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Ich helfe ___ Patientin beim Waschen.",
+     "options": [
+      "der",
+      "die",
+      "den"
+     ],
+     "answer": 0,
+     "explain_my": "helfen + Dativ → die Patientin → der Patientin။"
+    },
+    {
+     "q": "Bitte geben Sie ___ Patienten ein Glas Wasser.",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "answer": 0,
+     "explain_my": "geben: လူ = Dativ → dem Patienten (n-Deklination: -en)။"
+    },
+    {
+     "q": "Ich komme gleich mit ___ Rollstuhl.",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "answer": 0,
+     "explain_my": "mit + Dativ: der Rollstuhl → dem Rollstuhl။"
+    },
+    {
+     "q": "Ich rufe wegen ___ Weber an.",
+     "options": [
+      "Herrn",
+      "Herr",
+      "Herren"
+     ],
+     "answer": 0,
+     "explain_my": "Herr → Herrn (Nominativ မဟုတ်ရင်)။"
+    },
+    {
+     "q": "Haben Sie schon mit ___ Kollegen gesprochen?",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "answer": 0,
+     "explain_my": "mit + Dat.; der Kollege → dem Kollegen။"
+    },
+    {
+     "q": "___ ist schwindelig, sagt die Patientin.",
+     "options": [
+      "Mir",
+      "Ich",
+      "Mich"
+     ],
+     "answer": 0,
+     "explain_my": "schwindelig sein: လူကို Dativ နဲ့ ပြော → Mir ist schwindelig။"
+    }
+   ]
+  },
+  {
+   "id": "gr-verbprep",
+   "title": "Verben mit Präposition",
+   "title_my": "Präposition ပါသော ကြိယာများ",
+   "cefr": "B2",
+   "why": "Fixed pairs used every shift: warten auf, sich kümmern um, informieren über, fragen nach.",
+   "rule": [
+    "Learn the verb, preposition and case together",
+    "+ Akkusativ: warten auf, achten auf, sich kümmern um, informieren über, sich beschweren über, hinweisen auf, sich vorbereiten auf",
+    "+ Dativ: fragen nach, sich erkundigen nach, leiden an, teilnehmen an, sprechen mit, sich bedanken bei",
+    "Things → da-/wo- words: Worauf warten Sie? – Darauf, dass …"
+   ],
+   "rule_my": "ကြိယာ + Präposition + Kasus ကို တွဲပြီး အလွတ်ကျက်ပါ။ warten auf + Akk., fragen nach + Dat. စသဖြင့်။ အရာဝတ္ထုကို ပြန်ညွှန်းရင် darauf, worauf သုံးတယ်။",
+   "examples": [
+    {
+     "de": "Der Patient wartet auf den Transport.",
+     "en": "The patient is waiting for transport."
+    },
+    {
+     "de": "Ich kümmere mich um die Neuaufnahme.",
+     "en": "I’ll take care of the new admission."
+    },
+    {
+     "de": "Die Tochter erkundigt sich nach ihrem Vater.",
+     "en": "The daughter asks about her father."
+    },
+    {
+     "de": "Bitte achten Sie auf Zeichen einer Blutung.",
+     "en": "Please watch for signs of bleeding."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Wir warten noch ___ den Laborbefund.",
+     "options": [
+      "auf",
+      "für",
+      "nach"
+     ],
+     "answer": 0,
+     "explain_my": "warten auf + Akk.။"
+    },
+    {
+     "q": "Ich kümmere mich ___ Herrn Schulz.",
+     "options": [
+      "um",
+      "für",
+      "an"
+     ],
+     "answer": 0,
+     "explain_my": "sich kümmern um + Akk.။"
+    },
+    {
+     "q": "Die Angehörigen fragen ___ dem Befund.",
+     "options": [
+      "nach",
+      "über",
+      "um"
+     ],
+     "answer": 0,
+     "explain_my": "fragen nach + Dat.။"
+    },
+    {
+     "q": "Der Patient leidet ___ Diabetes.",
+     "options": [
+      "an",
+      "unter",
+      "mit"
+     ],
+     "answer": 0,
+     "explain_my": "leiden an + Dat. (ရောဂါ)။"
+    },
+    {
+     "q": "Ich informiere die Patientin ___ den Ablauf.",
+     "options": [
+      "über",
+      "von",
+      "nach"
+     ],
+     "answer": 0,
+     "explain_my": "informieren über + Akk.။"
+    },
+    {
+     "q": "___ warten Sie? – Auf die Ärztin.",
+     "options": [
+      "Worauf",
+      "Auf was für",
+      "Wofür"
+     ],
+     "answer": 0,
+     "explain_my": "warten auf → မေးခွန်း Worauf … ? (Auf wen? = လူအတွက်လည်း ရ)။"
+    }
+   ]
+  },
+  {
+   "id": "gr-trennbar",
+   "title": "Trennbare Verben (anlegen, abnehmen)",
+   "title_my": "ခွဲနိုင်သော ကြိယာများ",
+   "cefr": "B1",
+   "why": "Many care verbs split: einen Verband anlegen → Ich lege den Verband an.",
+   "rule": [
+    "Main clause: prefix goes to the end (Ich lege den Verband an.)",
+    "Perfekt: ge between prefix and verb (angelegt, abgenommen, aufgestanden)",
+    "zu-infinitive: anzulegen, aufzustehen",
+    "Nebensatz: verb stays together at the end (…, weil ich den Verband anlege.)",
+    "Not separable: be-, ver-, ent-, er-, zer-, ge- (verabreichen → verabreicht, entfernen → entfernt)"
+   ],
+   "rule_my": "an-, ab-, auf-, aus-, ein-, mit-, zu- စတဲ့ prefix တွေက ပုံမှန်ဝါကျမှာ အဆုံးကို သွားတယ်။ Perfekt မှာ an-ge-legt။ be-, ver-, ent- တို့က မခွဲ (verabreicht)။",
+   "examples": [
+    {
+     "de": "Ich lege jetzt den Verband an.",
+     "en": "I’m putting on the dressing now."
+    },
+    {
+     "de": "Wir nehmen Ihnen gleich Blut ab.",
+     "en": "We’ll take some blood from you in a moment."
+    },
+    {
+     "de": "Die Patientin ist heute zum ersten Mal aufgestanden.",
+     "en": "The patient got up for the first time today."
+    },
+    {
+     "de": "Das Medikament wurde um 8 Uhr verabreicht.",
+     "en": "The medication was given at 8 o’clock."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Ich ___ Ihnen jetzt Blut ___.",
+     "options": [
+      "nehme … ab",
+      "abnehme … –",
+      "nehme … an"
+     ],
+     "answer": 0,
+     "explain_my": "abnehmen → nehme … ab။"
+    },
+    {
+     "q": "Der Patient ist heute schon ___.",
+     "options": [
+      "aufgestanden",
+      "geaufstanden",
+      "aufgesteht"
+     ],
+     "answer": 0,
+     "explain_my": "aufstehen → auf-ge-standen။"
+    },
+    {
+     "q": "Der Katheter wurde gestern ___.",
+     "options": [
+      "entfernt",
+      "entgefernt",
+      "geentfernt"
+     ],
+     "answer": 0,
+     "explain_my": "ent- = မခွဲ၊ ge- မထည့် → entfernt။"
+    },
+    {
+     "q": "Bitte vergessen Sie nicht, die Strümpfe ___.",
+     "options": [
+      "anzuziehen",
+      "zu anziehen",
+      "anziehen zu"
+     ],
+     "answer": 0,
+     "explain_my": "zu-Infinitiv: an-zu-ziehen။"
+    },
+    {
+     "q": "Ich warte, bis die Kollegin den Verband ___.",
+     "options": [
+      "anlegt",
+      "legt an",
+      "an legt"
+     ],
+     "answer": 0,
+     "explain_my": "Nebensatz → prefix မခွဲ၊ အဆုံးမှာ တွဲလျက်: anlegt။"
+    },
+    {
+     "q": "Sagen Sie Bescheid, wenn Sie ___ möchten.",
+     "options": [
+      "aufstehen",
+      "stehen auf",
+      "auf stehen"
+     ],
+     "answer": 0,
+     "explain_my": "Nebensatz → ကြိယာ အတူတူ အဆုံး: aufstehen möchten။"
+    }
+   ]
+  },
+  {
+   "id": "gr-relativ",
+   "title": "Relativsätze: der Patient, der …",
+   "title_my": "Relativsatz – \"… သော လူနာ\"",
+   "cefr": "B2",
+   "why": "Precise reference in handover: \"der Patient, der gestern operiert wurde\".",
+   "rule": [
+    "Relative pronoun = gender/number of the noun, case = its role in the relative clause",
+    "der Patient, der … (Nom.) / den ich … (Akk.) / dem ich … (Dat.) / dessen Tochter … (Gen.)",
+    "die Patientin, die … / der ich … / deren Sohn …",
+    "das Medikament, das … / dem …; Plural: die, die / denen / deren",
+    "Verb at the end; commas around the clause"
+   ],
+   "rule_my": "Relativpronomen ရဲ့ der/die/das က ရှေ့က နာမ်အတိုင်း၊ Kasus ကတော့ နောက်ဝါကျထဲမှာ ဘယ်လို အခန်းကဏ္ဍလဲ ပေါ်မူတည်တယ်။ ကြိယာ အဆုံးမှာ။",
+   "examples": [
+    {
+     "de": "Der Patient, der gestern operiert wurde, hat Fieber.",
+     "en": "The patient who was operated on yesterday has a fever."
+    },
+    {
+     "de": "Die Patientin, der ich gerade geholfen habe, möchte die Ärztin sprechen.",
+     "en": "The patient I just helped wants to speak to the doctor."
+    },
+    {
+     "de": "Herr Lang, dessen Tochter angerufen hat, schläft jetzt.",
+     "en": "Mr Lang, whose daughter called, is asleep now."
+    },
+    {
+     "de": "Die Unterlagen, die wir brauchen, liegen im Stationszimmer.",
+     "en": "The documents we need are in the ward office."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Der Patient, ___ in Zimmer 4 liegt, hat Schmerzen.",
+     "options": [
+      "der",
+      "den",
+      "dem"
+     ],
+     "answer": 0,
+     "explain_my": "liegt ရဲ့ ကတ္တား → Nominativ: der။"
+    },
+    {
+     "q": "Die Kollegin, ___ ich angerufen habe, kommt gleich.",
+     "options": [
+      "die",
+      "der",
+      "deren"
+     ],
+     "answer": 0,
+     "explain_my": "anrufen + Akk. → die Kollegin → die။"
+    },
+    {
+     "q": "Der Patient, ___ ich das Medikament gegeben habe, schläft.",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "answer": 0,
+     "explain_my": "geben: လူ = Dativ → dem။"
+    },
+    {
+     "q": "Frau Kraus, ___ Sohn heute kommt, ist nervös.",
+     "options": [
+      "deren",
+      "dessen",
+      "die"
+     ],
+     "answer": 0,
+     "explain_my": "ပိုင်ဆိုင်မှု (Gen.)၊ die Frau → deren။"
+    },
+    {
+     "q": "Die Patienten, ___ wir die Ergebnisse mitgeteilt haben, sind erleichtert.",
+     "options": [
+      "denen",
+      "den",
+      "die"
+     ],
+     "answer": 0,
+     "explain_my": "Plural Dativ → denen။"
+    },
+    {
+     "q": "Das Gerät, ___ wir gestern bekommen haben, ist neu.",
+     "options": [
+      "das",
+      "dem",
+      "dessen"
+     ],
+     "answer": 0,
+     "explain_my": "bekommen + Akk.; das Gerät → das။"
+    }
+   ]
+  },
+  {
+   "id": "gr-genitiv",
+   "title": "Genitiv in formalen Texten",
+   "title_my": "တရားဝင်စာများတွင် Genitiv",
+   "cefr": "B2",
+   "why": "Letters, SOPs and reports use Genitiv: \"aufgrund des Fiebers\", \"während der Operation\".",
+   "rule": [
+    "Articles: des (der/das, + -s/-es), der (die and plural)",
+    "des Patienten (n-Deklination: -en, not -s)",
+    "Prepositions: wegen, während, aufgrund, trotz, innerhalb, außerhalb, anstatt",
+    "In speech wegen + Dativ is common; in writing use Genitiv",
+    "Proper names: Herrn Webers Tochter / die Tochter von Herrn Weber"
+   ],
+   "rule_my": "စာရေးတဲ့အခါ wegen, während, aufgrund, trotz, innerhalb ပြီးရင် Genitiv။ der/das → des (+s)၊ die/plural → der။ Patient → des Patienten။",
+   "examples": [
+    {
+     "de": "Aufgrund des Fiebers wurde die OP verschoben.",
+     "en": "Because of the fever, the operation was postponed."
+    },
+    {
+     "de": "Während der Operation war der Patient stabil.",
+     "en": "During the operation the patient was stable."
+    },
+    {
+     "de": "Die Angehörigen des Patienten warten draußen.",
+     "en": "The patient’s relatives are waiting outside."
+    },
+    {
+     "de": "Innerhalb einer Stunde muss der Befund vorliegen.",
+     "en": "The result must be available within an hour."
+    }
+   ],
+   "drill": [
+    {
+     "q": "Während ___ Nacht war die Patientin unruhig.",
+     "options": [
+      "der",
+      "die",
+      "dem"
+     ],
+     "answer": 0,
+     "explain_my": "während + Gen.; die Nacht → der Nacht။"
+    },
+    {
+     "q": "Aufgrund ___ Blutung wurde der Arzt gerufen.",
+     "options": [
+      "der",
+      "die",
+      "dem"
+     ],
+     "answer": 0,
+     "explain_my": "aufgrund + Gen.; die Blutung → der Blutung။"
+    },
+    {
+     "q": "Die Akte ___ Patienten liegt im Stationszimmer.",
+     "options": [
+      "des",
+      "dem",
+      "den"
+     ],
+     "answer": 0,
+     "explain_my": "Genitiv: der Patient → des Patienten။"
+    },
+    {
+     "q": "Trotz ___ Schmerzmittels hat er noch Schmerzen.",
+     "options": [
+      "des",
+      "dem",
+      "das"
+     ],
+     "answer": 0,
+     "explain_my": "trotz + Gen.; das Schmerzmittel → des Schmerzmittels။"
+    },
+    {
+     "q": "Innerhalb ___ Woche muss der Antrag gestellt werden.",
+     "options": [
+      "einer",
+      "eine",
+      "einem"
+     ],
+     "answer": 0,
+     "explain_my": "innerhalb + Gen.; eine Woche → einer Woche။"
+    },
+    {
+     "q": "Wegen ___ Verspätung beginnt die OP später. (schriftlich)",
+     "options": [
+      "der",
+      "die",
+      "den"
+     ],
+     "answer": 0,
+     "explain_my": "စာရေးရင် wegen + Gen.: die Verspätung → der Verspätung။"
+    }
+   ]
+  }
+ ],
+ "registers": [
+  {
+   "id": "rg-01",
+   "situation": "Wound looks fine",
+   "situation_my": "ဒဏ်ရာ ကောင်းနေ",
+   "patient": "Die Wunde sieht gut aus, alles ist schön trocken.",
+   "team": "Die Wunde ist reizlos und trocken.",
+   "doku": "Wunde reizlos, trocken, kein Sekret."
+  },
+  {
+   "id": "rg-02",
+   "situation": "Wound is red and warm",
+   "situation_my": "ဒဏ်ရာ နီပြီး ပူနေ",
+   "patient": "Die Haut um die Wunde ist etwas rot. Ich sage der Ärztin Bescheid, damit sie es sich ansieht.",
+   "team": "Die Wundumgebung ist gerötet und überwärmt, ich habe die Ärztin informiert.",
+   "doku": "Wundumgebung gerötet und überwärmt, Stationsärztin informiert."
+  },
+  {
+   "id": "rg-03",
+   "situation": "Patient is confused",
+   "situation_my": "လူနာ စိတ်ရှုပ်ထွေး",
+   "patient": "Sie sind im Krankenhaus in Wetzlar. Heute ist Dienstag. Ich bleibe kurz bei Ihnen.",
+   "team": "Er ist seit heute Nacht zeitlich und örtlich nicht orientiert.",
+   "doku": "Pat. zeitlich und örtlich desorientiert, fragt wiederholt nach dem Datum."
+  },
+  {
+   "id": "rg-04",
+   "situation": "Pain after the operation",
+   "situation_my": "ခွဲစိတ်ပြီး နာကျင်",
+   "patient": "Wie stark sind Ihre Schmerzen von null bis zehn? Ich bringe Ihnen gleich etwas dagegen.",
+   "team": "Sie gibt Schmerzen von sechs auf der NRS an, Bedarfsmedikation ist angeordnet.",
+   "doku": "Schmerzen NRS 6 bei Bewegung, Bedarfsmedikation nach Anordnung verabreicht."
+  },
+  {
+   "id": "rg-05",
+   "situation": "Patient did not eat",
+   "situation_my": "လူနာ မစား",
+   "patient": "Haben Sie keinen Appetit? Möchten Sie vielleicht etwas anderes oder später essen?",
+   "team": "Sie hat vom Mittagessen kaum etwas gegessen.",
+   "doku": "Mittagessen zu ca. einem Viertel gegessen, Trinkmenge ca. 600 ml."
+  },
+  {
+   "id": "rg-06",
+   "situation": "Patient fell",
+   "situation_my": "လူနာ လဲကျ",
+   "patient": "Bleiben Sie bitte liegen, ich schaue erst, ob Sie sich verletzt haben.",
+   "team": "Frau K. ist im Bad gestürzt, sie ist wach und hat Schmerzen an der rechten Hüfte.",
+   "doku": "Pat. um 14:20 Uhr im Bad gestürzt, wach, orientiert, klagt über Schmerzen re. Hüfte, Arzt informiert, Sturzprotokoll angelegt."
+  },
+  {
+   "id": "rg-07",
+   "situation": "Short of breath",
+   "situation_my": "အသက်ရှူ ခက်",
+   "patient": "Atmen Sie ruhig ein und aus. Ich setze Sie etwas höher hin.",
+   "team": "Er ist kurzatmig, die Sättigung liegt bei 89 Prozent.",
+   "doku": "Pat. dyspnoisch, SpO₂ 89 % unter Raumluft, Oberkörper hochgelagert, Arzt informiert."
+  },
+  {
+   "id": "rg-08",
+   "situation": "Restless at night",
+   "situation_my": "ညတွင် ဂနာမငြိမ်",
+   "patient": "Können Sie nicht schlafen? Möchten Sie etwas trinken oder soll ich das Licht ausmachen?",
+   "team": "Sie war heute Nacht sehr unruhig und hat kaum geschlafen.",
+   "doku": "Nachts unruhig, kaum Schlaf, mehrfach geklingelt."
+  },
+  {
+   "id": "rg-09",
+   "situation": "Patient refuses medication",
+   "situation_my": "လူနာ ဆေးမသောက်ချင်",
+   "patient": "Darf ich fragen, warum Sie die Tablette nicht nehmen möchten?",
+   "team": "Er lehnt die Abendmedikation ab, weil ihm übel ist.",
+   "doku": "Pat. lehnt Abendmedikation wegen Übelkeit ab, Arzt informiert."
+  },
+  {
+   "id": "rg-10",
+   "situation": "Mobilised for the first time",
+   "situation_my": "ပထမဆုံး ထလမ်းလျှောက်",
+   "patient": "Wir stehen jetzt zusammen auf. Sagen Sie mir bitte sofort, wenn Ihnen schwindelig wird.",
+   "team": "Sie war heute mit Unterstützung zum ersten Mal am Waschbecken.",
+   "doku": "Erstmobilisation mit Unterstützung an das Waschbecken, Kreislauf stabil."
+  },
+  {
+   "id": "rg-11",
+   "situation": "Dressing soaked through",
+   "situation_my": "ပတ်တီး စိုရွှဲ",
+   "patient": "Ich wechsle jetzt Ihren Verband, das geht ganz schnell.",
+   "team": "Der Verband war durchgeblutet, ich habe ihn gewechselt.",
+   "doku": "Verband durchgeblutet, Verbandswechsel durchgeführt, Wunde nachblutend, Arzt informiert."
+  },
+  {
+   "id": "rg-12",
+   "situation": "Fever",
+   "situation_my": "အဖျား",
+   "patient": "Sie haben etwas Fieber. Ich bringe Ihnen etwas zu trinken und sage dem Arzt Bescheid.",
+   "team": "Er hat 38,6 Grad Fieber, Blutkulturen sind angeordnet.",
+   "doku": "Temp. 38,6 °C, Arzt informiert, BK nach Anordnung abgenommen."
+  },
+  {
+   "id": "rg-13",
+   "situation": "Resident with dementia calls out",
+   "situation_my": "စိတ်ဖောက်ပြန်သူ အော်နေ",
+   "patient": "Ich bin da, Frau M. Sie sind hier sicher. Wollen wir zusammen ein Stück gehen?",
+   "team": "Frau M. ruft seit dem Nachmittag immer wieder, sie lässt sich aber durch Begleitung beruhigen.",
+   "doku": "Bewohnerin ruft seit 15 Uhr wiederholt, durch Begleitung beruhigbar."
+  },
+  {
+   "id": "rg-14",
+   "situation": "Relative complains",
+   "situation_my": "ဆွေမျိုး မကျေနပ်",
+   "patient": "Ich verstehe, dass Sie sich Sorgen machen. Ich kläre das und melde mich bei Ihnen.",
+   "team": "Die Tochter von Herrn L. ist unzufrieden mit der Information, bitte sprich nachher mit ihr.",
+   "doku": "Tochter äußert Unzufriedenheit über Informationsfluss, Gespräch mit Stationsleitung vereinbart."
+  }
+ ]
+}

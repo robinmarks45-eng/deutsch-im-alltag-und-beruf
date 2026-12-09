@@ -3,6 +3,7 @@ import { summarizeVocabStates, computeCardStatus, dailyCounts } from './srs.js';
 import { resolveBatches, peekNext, todayBatches, setsOn, setWords } from './daily.js';
 import { genusTodo } from './genus.js';
 import { queueGenusRound } from './ui-genus.js';
+import { dueForecast, activityDays } from './ward.js';
 
 const ROUTINE_STEPS = [
   { id: 'r1', label: 'Today’s session (~8 min)', desc: 'Press “Start today’s session” above: due words first, then a few new ones.' },
@@ -49,6 +50,28 @@ export function renderDashboard(container, ctx) {
   const genusHtml = `<div class="card daily-mini"><div style="flex:1;min-width:0;"><h3 style="margin:0;">Der · Die · Das${genusDone ? ' ✓' : ''}</h3>
       <p class="small muted" style="margin:0.1rem 0 0;">${genusDone ? `Done today (${todayRec.genus || 0} nouns). Another round is welcome.` : 'Article and plural drill, about 3 minutes.'}${gt.mistakes ? ` · <strong>${gt.mistakes}</strong> to repair` : ''}${gt.fresh ? ` · ${gt.fresh} of your nouns not drilled yet` : ''}</p></div>
       <button class="btn ${genusDone ? '' : 'btn-primary'}" id="dash-genus">${genusDone ? 'Another round' : 'Start round'}</button></div>`;
+
+  // Planning around shifts: words coming due in the next 7 days, and study days of the last 8 weeks.
+  const fc = dueForecast(progress, 7);
+  const fcMax = Math.max(1, ...fc);
+  const dayName = (i) => (i === 0 ? 'Today' : i === 1 ? 'Tmrw' : new Date(Date.now() + i * 86400000).toLocaleDateString('en-GB', { weekday: 'short' }));
+  const act = activityDays(progress, 8);
+  const actDays = act.filter((d) => d.reviews > 0).length;
+  const shade = (n) => (n === 0 ? 'var(--border)' : n < 10 ? 'color-mix(in srgb, var(--accent) 35%, transparent)' : n < 30 ? 'color-mix(in srgb, var(--accent) 65%, transparent)' : 'var(--accent)');
+  const planHtml = `<div class="grid-2">
+      <div class="card"><h3>Due in the next 7 days</h3>
+        <div style="display:flex;align-items:flex-end;gap:0.4rem;height:90px;" role="img" aria-label="${fc.map((n, i) => `${dayName(i)} ${n}`).join(', ')}">
+          ${fc.map((n, i) => `<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;">
+            <span class="small">${n}</span><div style="width:100%;max-width:28px;height:${Math.round((n / fcMax) * 60)}px;min-height:2px;background:var(--accent);border-radius:3px;"></div>
+            <span class="small muted">${dayName(i)}</span></div>`).join('')}
+        </div>
+        <p class="small muted" style="margin:0.5rem 0 0;">Words you have already practised, by the day they come back. Before a run of late shifts, do a few extra reviews to flatten a big day.</p></div>
+      <div class="card"><h3>Last 8 weeks</h3>
+        <div style="display:grid;grid-template-columns:repeat(8, 1fr);grid-auto-flow:column;grid-template-rows:repeat(7, 12px);gap:3px;max-width:220px;" role="img" aria-label="${actDays} study days in the last 8 weeks">
+          ${act.map((d) => `<span title="${d.date}: ${d.reviews} reviews" style="background:${shade(d.reviews)};border-radius:2px;"></span>`).join('')}
+        </div>
+        <p class="small muted" style="margin:0.5rem 0 0;">${actDays} study day${actDays === 1 ? '' : 's'} · each column is a week, darker = more reviews. Days off between shifts are fine; regular short sessions matter more than long ones.</p></div>
+    </div>`;
 
   const cefrLevels = ['B1', 'B2', 'C1'];
   const domains = [
@@ -103,6 +126,8 @@ export function renderDashboard(container, ctx) {
 
     ${genusHtml}
 
+    <p class="small muted" style="margin:-0.4rem 0 0.9rem;">Two ways in: <strong>Today’s session</strong> shows due words first and then at most ${newLimit} new words a day (Settings → new words per day). <strong>Daily 30</strong> is a word list you add yourself; its “Practise these words” trains the whole set at once, without that limit. Either way, words you practised come back here when they are due.</p>
+
     <div class="grid-4" style="margin-bottom:1rem;">
       <div class="stat-card">
         <div class="stat-label">Today's Activity</div>
@@ -125,6 +150,8 @@ export function renderDashboard(container, ctx) {
         <div class="small muted">Consistent daily practice</div>
       </div>
     </div>
+
+    ${planHtml}
 
     <div class="grid-2">
       <div class="card">
