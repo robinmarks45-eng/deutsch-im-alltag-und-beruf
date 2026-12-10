@@ -3,6 +3,7 @@ import { computeCardStatus } from './srs.js';
 import { speakGerman } from './speech.js';
 import { headwordHtml, formsLineHtml, essentialForms } from './text.js';
 import { REPORT_FIELDS, saveReport, removeReport } from './reports.js';
+import { makeQuery, rankEntry, warmSearch } from './search.js';
 
 const filters = { q: '', type: 'all', cefr: 'all', domain: 'all', topic: 'all', book: 'all', register: 'all', status: 'all', tier: 'all', basis: 'all', sort: 'default' };
 
@@ -22,36 +23,48 @@ let filtersOpen = false;
 const ADV_KEYS = ['domain', 'cefr', 'topic', 'book', 'register', 'status', 'tier', 'basis'];
 const activeAdv = () => ADV_KEYS.filter((k) => filters[k] !== 'all').length + (filters.sort !== 'default' ? 1 : 0);
 let visibleLimit = PAGE_SIZE;
+let warmed = null;
+function warmSearchOnce(list) { if (warmed !== list.length) { warmed = list.length; warmSearch(list); } }
 
-function getFilteredVocab(allVocab, progress) {
+export function getFilteredVocab(allVocab, progress, f = filters) {
+  const q = makeQuery(f.q);
+  const needStatus = f.status === 'weak' || f.status === 'mastered';
+  const rank = new Map();
   const out = allVocab.filter(v => {
-    const st = computeCardStatus(progress, v.id);
-    if (filters.type !== 'all' && v.type !== filters.type) return false;
-    if (filters.cefr !== 'all' && v.cefr !== filters.cefr) return false;
-    if (filters.domain !== 'all' && v.domain !== filters.domain) return false;
-    if (filters.topic !== 'all' && v.topic !== filters.topic) return false;
-    if (filters.book === 'any' && !(v.textbooks || []).length) return false;
-    if (filters.book !== 'all' && filters.book !== 'any' && !(v.textbooks || []).includes(filters.book)) return false;
-    if (filters.register !== 'all' && v.register !== filters.register) return false;
-    if (filters.status === 'fav' && !progress.favorites.includes(v.id)) return false;
-    if (filters.status === 'weak' && st !== 'weak') return false;
-    if (filters.status === 'mastered' && st !== 'mastered') return false;
-    if (filters.status === 'doubt' && !(v.check && !progress.reviewedLocal[v.id])) return false;
-    if (filters.status === 'reported' && !(progress.reports && progress.reports[v.id])) return false;
-    if (filters.status === 'custom' && !String(v.id).startsWith('custom-')) return false;
-    if (filters.q) {
-      const hay = [
-        v.de, v.article, v.meaning_en, v.meaning_my, v.topic,
-        v.example_de, ...(v.collocations || []).map(c => c.phrase)
-      ].join(' ').toLowerCase();
-      if (!hay.includes(filters.q.toLowerCase())) return false;
+    // Cheap field checks first; the search runs over every entry in the app, not only the open set.
+    if (f.type !== 'all' && v.type !== f.type) return false;
+    if (f.cefr !== 'all' && v.cefr !== f.cefr) return false;
+    if (f.domain !== 'all' && v.domain !== f.domain) return false;
+    if (f.topic !== 'all' && v.topic !== f.topic) return false;
+    if (f.book === 'any' && !(v.textbooks || []).length) return false;
+    if (f.book !== 'all' && f.book !== 'any' && !(v.textbooks || []).includes(f.book)) return false;
+    if (f.register !== 'all' && v.register !== f.register) return false;
+    if (f.tier !== 'all' && (v.tier || 'common') !== f.tier) return false;
+    if (f.basis !== 'all' && (v.tier_basis || 'ai_estimate') !== f.basis) return false;
+    if (f.status === 'fav' && !progress.favorites.includes(v.id)) return false;
+    if (f.status === 'doubt' && !(v.check && !progress.reviewedLocal[v.id])) return false;
+    if (f.status === 'reported' && !(progress.reports && progress.reports[v.id])) return false;
+    if (f.status === 'custom' && !String(v.id).startsWith('custom-')) return false;
+    if (needStatus) {
+      const st = computeCardStatus(progress, v.id);
+      if (f.status === 'weak' && st !== 'weak') return false;
+      if (f.status === 'mastered' && st !== 'mastered') return false;
     }
-    if (filters.tier !== 'all' && (v.tier || 'common') !== filters.tier) return false;
-    if (filters.basis !== 'all' && (v.tier_basis || 'ai_estimate') !== filters.basis) return false;
+    if (q) {
+      const r = rankEntry(v, q);
+      if (r < 0) return false;
+      rank.set(v, r);
+    }
     return true;
   });
-  if (filters.sort === 'freq') out.sort((a, b) => (a.study_order ?? 99999) - (b.study_order ?? 99999));
-  else if (filters.sort === 'az') out.sort((a, b) => String(a.de).localeCompare(String(b.de), 'de'));
+  if (f.sort === 'freq') out.sort((a, b) => (a.study_order ?? 99999) - (b.study_order ?? 99999));
+  else if (f.sort === 'az') out.sort((a, b) => String(a.de).localeCompare(String(b.de), 'de'));
+  else if (q) {
+    // Best match first: headword, then word forms, meanings, compounds, topics, and examples last.
+    out.sort((a, b) => (rank.get(a) - rank.get(b)) ||
+      ((a.study_order ?? 99999) - (b.study_order ?? 99999)) ||
+      (String(a.de).length - String(b.de).length));
+  }
   return out;
 }
 
@@ -220,7 +233,7 @@ export function renderVocab(container, ctx) {
         <option value="ai_estimate" ${filters.basis==='ai_estimate'?'selected':''}>Tier is an AI estimate</option>
       </select>
       <select id="f-sort" aria-label="Sort">
-        <option value="default" ${filters.sort==='default'?'selected':''}>Sort: topic order</option>
+        <option value="default" ${filters.sort==='default'?'selected':''}>Sort: best match (topic order without search)</option>
         <option value="freq" ${filters.sort==='freq'?'selected':''}>Sort: most useful first</option>
         <option value="az" ${filters.sort==='az'?'selected':''}>Sort: A–Z</option>
       </select>
@@ -231,6 +244,7 @@ export function renderVocab(container, ctx) {
     <div id="vocab-list-root" class="vocab-list"></div>
   `;
 
+  warmSearchOnce(ctx.allVocab);
   // Update only the cards grid so search input keeps focus on every keystroke!
   let searchTimer = null;
   const bind = (sel, key) => {
