@@ -4,6 +4,7 @@ import { esc, saveProgress, recordActivity } from './store.js';
 import { shuffle } from './text.js';
 import { speakGerman, speechSynthesisAvailable, stopSpeaking } from './speech.js';
 import { VITAL_KINDS, makeVital, gradeNumbers, recordWard, recordAbbr, abbrOrder } from './ward.js';
+import { makeQuery, textMatches } from './search.js';
 
 const W = {
   sub: 'abbr', abbrQ: '', abbrGroup: '', abbrCards: null, abbrIdx: 0, abbrShown: false, abbrRound: [0, 0],
@@ -38,9 +39,9 @@ export function renderWard(container, ctx) {
 function renderAbbr(body, ctx, list, rerender) {
   if (W.abbrCards) return renderAbbrCards(body, ctx, rerender);
   const groups = [...new Set(list.map((a) => a.group))];
-  const q = W.abbrQ.trim().toLowerCase();
+  const q = makeQuery(W.abbrQ);
   const shown = list.filter((a) => (!W.abbrGroup || a.group === W.abbrGroup) &&
-    (!q || [a.abbr, a.de, a.en].some((s) => s.toLowerCase().includes(q))));
+    textMatches(q, [a.abbr, a.de, a.en]));
   const rec = ctx.progress.ward || {};
   body.innerHTML = `
     <div class="filters-bar">

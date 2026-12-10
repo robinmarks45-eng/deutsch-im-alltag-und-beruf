@@ -14,6 +14,7 @@ import { validateAndImportProgress, defaultProgress } from '../js/store.js';
 import { buildLookup, lookupWord, splitSentences, wordCount, chunkHits, recordQuiz, saveDraft, mergeTexts } from '../js/texts.js';
 import { reviewCard, computeCardStatus, buildSession, pickMixedMode, isProductionMode } from '../js/srs.js';
 import { VITAL_KINDS, makeVital, numbersIn, gradeNumbers, recordWard, recordAbbr, abbrOrder, dueForecast, activityDays } from '../js/ward.js';
+import { makeQuery, rankEntry, textMatches } from '../js/search.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const J = (p) => JSON.parse(readFileSync(path.join(root, p), 'utf8'));
@@ -398,7 +399,7 @@ const sw = readFileSync(path.join(root, 'sw.js'), 'utf8');
 const listed = [...sw.matchAll(/'\.\/([^']*)'/g)].map((m) => m[1]).filter((p) => p && p !== '');
 t('sw precache files exist', () => listed.forEach((p) => ok(existsSync(path.join(root, p)), 'missing ' + p)));
 t('every js/data file is precached', () => {
-  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', 'js/reports.js', 'js/texts.js', 'js/ui-texts.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2), manifest.texts_file.slice(2)];
+  const need = ['js/app.js', 'js/store.js', 'js/text.js', 'js/search.js', 'js/cloze.js', 'js/srs.js', 'js/speech.js', 'js/daily.js', 'js/ui-daily.js', 'js/ui-practice.js', 'js/ui-dashboard.js', 'js/ui-vocab.js', 'js/ui-train.js', 'js/ui-dialogues.js', 'js/ui-speaking.js', 'js/ui-roleplay.js', 'js/ui-settings.js', 'js/genus.js', 'js/ui-genus.js', 'js/reports.js', 'js/texts.js', 'js/ui-texts.js', ...manifest.vocab_files.map((f) => f.slice(2)), manifest.dialogues_files[0].slice(2), manifest.speaking_file.slice(2), manifest.roleplays_file.slice(2), manifest.daily_file.slice(2), manifest.texts_file.slice(2)];
   need.forEach((p) => ok(listed.includes(p), 'not precached: ' + p));
 });
 
@@ -599,5 +600,21 @@ t('due forecast and activity grid', () => {
   eq(dueForecast(p, 7, now), [1, 1, 0, 0, 0, 0, 0]);
   const g = activityDays(p, 2, now); eq(g.length, 14); eq(g[13].date, '2026-12-09'); eq(g[12].reviews, 12);
 });
+
+// ---- search ----
+{
+  const all = J('data/manifest.json').vocab_files.flatMap((f) => J(f.slice(2)));
+  const search = (q) => { const qq = makeQuery(q); return all.map((v) => [v, rankEntry(v, qq)]).filter(([, r]) => r >= 0).sort((a, b) => (a[1] - b[1]) || ((a[0].study_order ?? 99999) - (b[0].study_order ?? 99999))).map(([v]) => v); };
+  const first = all.find((v) => v.type === 'noun' && /ü/.test(v.de) && v.article);
+  t('search umlaut-free typing finds ü words', () => { const plain = first.de.replace(/ü/g, 'u'), ue = first.de.replace(/ü/g, 'ue'); ok(search(plain).includes(first), plain); ok(search(ue).includes(first), ue); ok(search(first.de.toUpperCase()).includes(first), 'upper'); });
+  t('search article + noun is exact headword', () => eq(rankEntry(first, makeQuery(first.article + ' ' + first.de)), 0));
+  t('search ß as ss', () => { const v = all.find((x) => /ß/.test(x.de)); ok(search(v.de.replace(/ß/g, 'ss')).includes(v)); });
+  t('search headword ranks above examples', () => { const r = search('Bett'); ok(/bett/i.test(r[0].de), r[0].de); const exOnly = r.findIndex((v) => rankEntry(v, makeQuery('Bett')) === 9); const lastHead = r.map((v) => /bett/i.test(v.de)).lastIndexOf(true); ok(exOnly < 0 || exOnly > lastHead, 'example match before headword match'); });
+  t('search spans every domain', () => { const doms = new Set(search('Patient').map((v) => v.domain)); ok(doms.size >= 2, [...doms].join()); });
+  t('search Burmese and English meanings', () => { const v = all.find((x) => x.meaning_my && x.meaning_my.length > 3); ok(search(v.meaning_my).includes(v), 'my'); ok(search('nevertheless').some((x) => x.de === 'nichtsdestotrotz'), 'en'); });
+  t('search no match / empty', () => { eq(search('zzqqxx').length, 0); eq(makeQuery('  '), null); });
+  t('search abbreviation helper', () => { ok(textMatches('i.v.', ['i.v.', 'intravenös'])); ok(textMatches('intravenos', ['i.v.', 'intravenös'])); ok(!textMatches('xyz', ['i.v.'])); });
+  t('search is fast', () => { const t0 = Date.now(); for (const q of ['b', 'be', 'bet', 'bett', 'kran', 'schmerz']) search(q); ok(Date.now() - t0 < 1500, String(Date.now() - t0)); });
+}
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
